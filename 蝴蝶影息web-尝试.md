@@ -1,4 +1,3 @@
-# web-json
 {
   "document_version": "1.0-2026-09-30",
   "project": {
