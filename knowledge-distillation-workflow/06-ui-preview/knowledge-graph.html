@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="世界设计史知识蒸馏：马格林《世界设计史》试点语料的知识图谱。">
+<title>世界设计史知识图谱 · 试点蒸馏</title>
+<script src="vendor/d3.v7.9.0.min.js"></script>
+<script src="knowledge-graph-data.js"></script>
+<style>
+:root{
+  --ink:#111827; --ink-soft:#374151; --muted:#6b7280;
+  --line:#e5e7eb; --surface:#ffffff; --surface-soft:#f8fafc; --page:#f3f4f6;
+  --primary:#2563eb; --radius:12px;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 10px 30px rgba(15,23,42,.06);
+  --font-ui:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--page);font-family:var(--font-ui);font-size:14px;line-height:1.6}
+a{color:var(--primary)}
+.site-header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.brand{font-size:17px;font-weight:700}
+.brand small{font-weight:400;color:var(--muted)}
+.stat-line{color:var(--muted);font-size:12.5px}
+.layout{max-width:1240px;margin:18px auto 40px;padding:0 20px;display:grid;grid-template-columns:300px 1fr;gap:16px}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.side{padding:14px 16px}
+.side h2{margin:4px 0 8px;font-size:14px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;cursor:pointer;background:var(--surface);color:var(--ink-soft);user-select:none}
+.chip.active{border-color:transparent;color:#fff}
+.chip .cnt{opacity:.75;margin-left:4px}
+.search{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin-bottom:12px}
+.legend{font-size:12px;color:var(--muted);line-height:1.9}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:baseline}
+.hier{font-size:12.5px;color:var(--ink-soft);line-height:1.8;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.hier .lvl{color:var(--muted)}
+.stage{height:74vh;min-height:520px;position:relative;border-radius:var(--radius);overflow:hidden}
+.svg-stage{width:100%;height:100%;background:var(--surface-soft)}
+.link{stroke:#c7ccd6;stroke-opacity:.55;stroke-width:1.2}
+.link.hl{stroke:var(--primary);stroke-opacity:.9;stroke-width:2}
+.node circle{stroke:#fff;stroke-width:1.5;cursor:pointer}
+.node.dim{opacity:.12;pointer-events:none}
+.node text{font-size:10.5px;fill:var(--ink-soft);pointer-events:none}
+.node text.hllabel{font-size:12px;fill:var(--ink);font-weight:600}
+.detail{position:absolute;right:12px;top:12px;width:300px;max-height:calc(100% - 24px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:12px 14px;display:none}
+.detail h3{margin:2px 0 4px;font-size:15px}
+.detail .meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.detail .desc{font-size:12.5px;color:var(--ink-soft)}
+.detail .rel{font-size:12px;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
+.detail .rel a{text-decoration:none}
+.footer{max-width:1240px;margin:0 auto 30px;padding:0 20px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand">世界设计史知识图谱 <small>World Design History · pilot distillation</small></span>
+    <span class="stat-line" id="statLine"></span>
+  </div>
+</header>
+<div class="layout">
+  <aside class="panel side">
+    <h2>类型筛选</h2>
+    <div class="chips" id="typeChips"></div>
+    <input class="search" id="search" type="search" placeholder="搜索名称 / 标签…">
+    <div class="legend" id="legend"></div>
+    <div class="hier" id="hier"></div>
+  </aside>
+  <main class="panel stage">
+    <div class="svg-stage" id="stage"><svg id="graph" class="svg-stage" xmlns="http://www.w3.org/2000/svg"></svg></div>
+    <div class="detail" id="detail"></div>
+  </main>
+</div>
+<div class="footer">
+  数据来源：马格林《世界设计史》第一卷前置部分 + 第二卷导论（MinerU 解析文本；来源见 02-sources 两个登记包）。
+  生成器：<code>05-scripts/build_knowledge_graph_data.py</code>；数据：<code>knowledge-graph-data.js</code>（window.KNOWLEDGE_GRAPH_DATA）。
+  全部知识元处于 tentative / source_backed 状态，外部核验前不得视为确认事实。
+</div>
+<script>
+const DATA = window.KNOWLEDGE_GRAPH_DATA || {nodes:[],links:[],structure:{},stats:{}};
+const stats = DATA.stats || {};
+document.getElementById('statLine').textContent =
+  `${stats.total_nodes||0} 个知识元 · ${stats.total_links||0} 条 KU 关系（relation index 共 ${stats.relation_index_total||0} 条）· 层级挂载 ${(stats.hierarchy&&stats.hierarchy.dimension_assigned)||0}/${stats.total_nodes||0}`;
+
+const TYPE_ZH = {person:'人物',institution:'机构',publication:'出版物',event:'事件',term:'术语',work:'作品',place:'地点',polity:'政治实体',procedure:'程序'};
+const nodes = DATA.nodes.map(n => Object.assign({}, n));
+const nodeById = new Map(nodes.map(n => [n.id, n]));
+const links = (DATA.links||[]).filter(l => nodeById.has(l.source) && nodeById.has(l.target)).map(l => Object.assign({}, l));
+
+const TYPES = ['person','institution','publication','event','term','work','place','polity'];
+const activeTypes = new Set(TYPES);
+const colors = {};
+nodes.forEach(n => { if (!colors[n.type]) colors[n.type] = n.color; });
+TYPES.forEach(t => { if (!colors[t]) colors[t] = '#9CA3AF'; });
+
+const chips = d3.select('#typeChips');
+TYPES.forEach(t => {
+  const cnt = nodes.filter(n => n.type === t).length;
+  if (!cnt) return;
+  const chip = chips.append('span').attr('class','chip active').style('background', colors[t])
+    .html(`${TYPE_ZH[t]}<span class="cnt">${cnt}</span>`);
+  chip.datum(t).on('click', (e,d) => {
+    if (activeTypes.has(d)) { activeTypes.delete(d); chip.classed('active', false).style('background','var(--surface)'); }
+    else { activeTypes.add(d); chip.classed('active', true).style('background', colors[d]); }
+    applyFilter();
+  });
+});
+
+const legend = d3.select('#legend');
+TYPES.forEach(t => {
+  if (!nodes.some(n=>n.type===t)) return;
+  legend.append('div').html(`<b style="background:${colors[t]}"></b>${TYPE_ZH[t]} · ${nodes.filter(n=>n.type===t).length}`);
+});
+
+const st = DATA.structure || {};
+const hier = document.getElementById('hier');
+hier.innerHTML = `
+  <div class="lvl">Domain (L1)</div><div>${(st.domains&&st.domains[0])?(st.domains[0].title||st.domains[0].id):'—'}</div>
+  <div class="lvl">Dimension (L2) · ${(st.dimensions||[]).length}</div>
+  <div>${(st.dimensions||[]).map(x=>`${x.code||''} ${x.title||x.id}`).join('；')}</div>
+  <div class="lvl">Theme (L3) · ${(st.themes||[]).length}</div><div>${(st.themes||[]).map(x=>`${x.code||''} ${x.title||x.id}`).join('；')}</div>
+  <div class="lvl">Topic (L6) · ${(st.topics||[]).length}</div><div>${(st.topics||[]).map(x=>x.title||x.id).join('；')}</div>`;
+
+const stage = document.getElementById('stage');
+const width = stage.clientWidth || 900, height = stage.clientHeight || 700;
+const svg = d3.select('#graph').attr('viewBox', [0,0,width,height]).style('width','100%').style('height','100%');
+const g = svg.append('g');
+svg.call(d3.zoom().scaleExtent([0.25,5]).on('zoom', e => g.attr('transform', e.transform)));
+
+const sim = d3.forceSimulation(nodes)
+  .force('link', d3.forceLink(links).id(d => d.id).distance(75).strength(.35))
+  .force('charge', d3.forceManyBody().strength(-240))
+  .force('center', d3.forceCenter(width/2, height/2))
+  .force('collide', d3.forceCollide(20));
+
+const link = g.append('g').selectAll('line').data(links).join('line').attr('class','link');
+link.append('title').text(d => `${nodeById.get(d.source.id||d.source).title} —${d.relation_type}→ ${nodeById.get(d.target.id||d.target).title}`);
+
+const node = g.append('g').selectAll('g').data(nodes).join('g').attr('class','node');
+node.append('circle').attr('r', d => 6 + Math.min(10, (parseInt(d.source_count)||1)*2)).attr('fill', d => d.color || '#9CA3AF');
+node.append('title').text(d => d.title);
+node.append('text').attr('dx', 11).attr('dy', 4).text(d => (d.title||'').split('（')[0]);
+
+const detail = document.getElementById('detail');
+node.on('click', (e, d) => {
+  e.stopPropagation();
+  const rels = links.filter(l => (l.source.id||l.source)===d.id || (l.target.id||l.target)===d.id).slice(0,40);
+  const relHtml = rels.map(l => {
+    const other = nodeById.get((l.source.id||l.source)===d.id ? (l.target.id||l.target) : (l.source.id||l.source));
+    const arrow = (l.target.id||l.target)===d.id ? `←${l.relation_type}—` : `—${l.relation_type}→`;
+    return `<div>${arrow} <a href="#" data-id="${other.id}">${other.title}</a></div>`;
+  }).join('');
+  detail.innerHTML = `
+    <h3>${d.title}</h3>
+    <div class="meta">${d.type_zh||d.type} · ${d.sub_type||''} · confidence: ${d.confidence||''} · consensus: ${d.consensus||''} · evidence: ${d.evidence_status||''}</div>
+    <div class="desc">${d.description||''}</div>
+    <div class="meta" style="margin-top:6px">主题：${d.primary_theme||''}${(d.secondary_themes&&d.secondary_themes.length)?(' · '+d.secondary_themes.join(',')):''}</div>
+    <div class="desc" style="font-size:12px">文件：${d.path||''}</div>
+    <div class="rel"><b>关系（${rels.length}）</b>${relHtml||'<div>无</div>'}</div>`;
+  detail.style.display = 'block';
+  detail.querySelectorAll('a[data-id]').forEach(a => a.addEventListener('click', ev => {
+    ev.preventDefault();
+    const nd = nodeById.get(a.dataset.id);
+    node.filter(x => x===nd).dispatch('click');
+  }));
+  highlight(d);
+});
+svg.on('click', () => { detail.style.display='none'; dehighlight(); });
+
+function highlight(d){
+  const neighbor = new Set([d.id]);
+  links.forEach(l => { if((l.source.id||l.source)===d.id) neighbor.add(l.target.id||l.target); if((l.target.id||l.target)===d.id) neighbor.add(l.source.id||l.source); });
+  node.classed('dim', n => !neighbor.has(n.id));
+  link.classed('hl', l => (l.source.id||l.source)===d.id || (l.target.id||l.target)===d.id);
+}
+function dehighlight(){
+  node.classed('dim', n => !activeTypes.has(n.type));
+  link.classed('hl', false);
+}
+function applyFilter(){
+  node.classed('dim', n => !activeTypes.has(n.type));
+  link.style('display', l => (activeTypes.has(nodeById.get(l.source.id||l.source).type) && activeTypes.has(nodeById.get(l.target.id||l.target).type)) ? null : 'none');
+}
+applyFilter();
+
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  if (!q) { applyFilter(); return; }
+  node.classed('dim', n => !(n.title||'').toLowerCase().includes(q) && !(n.name_en||'').toLowerCase().includes(q) && !(n.tags||[]).join(' ').toLowerCase().includes(q));
+});
+
+sim.on('tick', () => {
+  link.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+  node.attr('transform', d => `translate(${d.x},${d.y})`);
+});
+</script>
+</body>
+</html>

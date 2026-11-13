@@ -1,0 +1,909 @@
+generated: '2026-11-13'
+total: 151
+index:
+- slug: persons/adolf-hitler
+  type: persons
+  name_en: Adolf Hitler
+  title: 阿道夫·希特勒（Adolf Hitler）
+  name_original: Adolf Hitler
+  language_original: en
+- slug: persons/benito-mussolini
+  type: persons
+  name_en: Benito Mussolini
+  title: 贝尼托·墨索里尼（Benito Mussolini）
+  name_original: Benito Mussolini
+  language_original: en
+- slug: persons/clive-dilnot
+  type: persons
+  name_en: Clive Dilnot
+  title: 克莱夫·迪尔洛特（Clive Dilnot）
+  name_original: Clive Dilnot
+  language_original: en
+- slug: persons/edmund-rumpler
+  type: persons
+  name_en: Edmund Rumpler
+  title: 爱德蒙·仑普勒（Edmund Rumpler）
+  name_original: Edmund Rumpler
+  language_original: en
+- slug: persons/el-lissitzky
+  type: persons
+  name_en: El Lissitzky
+  title: 埃尔·李西茨基（El Lissitzky）
+  name_original: El Lissitzky
+  language_original: en
+- slug: persons/ernst-may
+  type: persons
+  name_en: Ernst May
+  title: 恩斯特·梅（Ernst May）
+  name_original: Ernst May
+  language_original: en
+- slug: persons/fernand-braudel
+  type: persons
+  name_en: Fernand Braudel
+  title: 费尔南·布罗代尔（Fernand Braudel）
+  name_original: Fernand Braudel
+  language_original: en
+- slug: persons/francisco-franco
+  type: persons
+  name_en: Francisco Franco
+  title: 弗朗西斯科·弗朗哥（Francisco Franco）
+  name_original: Francisco Franco
+  language_original: en
+- slug: persons/grete-schutte-lihotzky
+  type: persons
+  name_en: Grete Schütte-Lihotzky
+  title: 玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky）
+  name_original: Grete Schütte-Lihotzky
+  language_original: en
+- slug: persons/guy-julier
+  type: persons
+  name_en: Guy Julier
+  title: 盖·尤利耶尔（Guy Julier）
+  name_original: Guy Julier
+  language_original: en
+- slug: persons/hannah-hoch
+  type: persons
+  name_en: Hannah Höch
+  title: 汉娜·霍克（Hannah Höch）
+  name_original: Hannah Höch
+  language_original: en
+- slug: persons/hannes-meyer
+  type: persons
+  name_en: Hannes Meyer
+  title: 汉斯·迈耶（Hannes Meyer）
+  name_original: Hannes Meyer
+  language_original: en
+- slug: persons/henry-cole
+  type: persons
+  name_en: Henry Cole
+  title: 亨利·科尔（Henry Cole）
+  name_original: Henry Cole
+  language_original: en
+- slug: persons/herbert-bayer
+  type: persons
+  name_en: Herbert Bayer
+  title: 赫伯特·拜耳（Herbert Bayer）
+  name_original: Herbert Bayer
+  language_original: en
+- slug: persons/jan-tschichold
+  type: persons
+  name_en: Jan Tschichold
+  title: 扬·奇肖尔德（Jan Tschichold）
+  name_original: Jan Tschichold
+  language_original: en
+- slug: persons/johannes-itten
+  type: persons
+  name_en: Johannes Itten
+  title: 约翰内斯·伊顿（Johannes Itten）
+  name_original: Johannes Itten
+  language_original: en
+- slug: persons/john-heartfield
+  type: persons
+  name_en: John Heartfield
+  title: 约翰·哈特菲尔德（John Heartfield）
+  name_original: John Heartfield
+  language_original: en
+- slug: persons/john-heskett
+  type: persons
+  name_en: John Heskett
+  title: 约翰·赫斯克特（John Heskett）
+  name_original: John Heskett
+  language_original: en
+- slug: persons/john-ruskin
+  type: persons
+  name_en: John Ruskin
+  title: 约翰·拉斯金（John Ruskin）
+  name_original: John Ruskin
+  language_original: en
+- slug: persons/king-minos
+  type: persons
+  name_en: '"King Minos"'
+  title: '"弥诺斯王（King Minos）"'
+  name_original: Minos
+  language_original: ''
+- slug: persons/klaus-krippendorff
+  type: persons
+  name_en: Klaus Krippendorff
+  title: 克劳斯·克里彭多夫（Klaus Krippendorff）
+  name_original: Klaus Krippendorff
+  language_original: en
+- slug: persons/kurt-schwitters
+  type: persons
+  name_en: Kurt Schwitters
+  title: 库尔特·施维特斯（Kurt Schwitters）
+  name_original: Kurt Schwitters
+  language_original: en
+- slug: persons/laszlo-moholy-nagy
+  type: persons
+  name_en: László Moholy-Nagy
+  title: 拉兹洛·莫霍利-纳吉（László Moholy-Nagy）
+  name_original: László Moholy-Nagy
+  language_original: en
+- slug: persons/lewis-mumford
+  type: persons
+  name_en: Lewis Mumford
+  title: 刘易斯·芒福德（Lewis Mumford）
+  name_original: Lewis Mumford
+  language_original: en
+- slug: persons/li-yanzu
+  type: persons
+  name_en: Li Yanzu
+  title: 李砚祖（Li Yanzu）
+  name_original: 李砚祖
+  language_original: zh
+- slug: persons/marcel-breuer
+  type: persons
+  name_en: Marcel Breuer
+  title: 马塞尔·布劳耶（Marcel Breuer）
+  name_original: Marcel Breuer
+  language_original: en
+- slug: persons/marianne-brandt
+  type: persons
+  name_en: Marianne Brandt
+  title: 玛瑞安·布兰德（Marianne Brandt）
+  name_original: Marianne Brandt
+  language_original: en
+- slug: persons/mies-van-der-rohe
+  type: persons
+  name_en: Mies van der Rohe
+  title: 密斯·凡·德·罗（Mies van der Rohe）
+  name_original: Mies van der Rohe
+  language_original: en
+- slug: persons/nikolaus-pevsner
+  type: persons
+  name_en: Nikolaus Pevsner
+  title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  name_original: Nikolaus Pevsner
+  language_original: en
+- slug: persons/paul-renner
+  type: persons
+  name_en: Paul Renner
+  title: 保罗·伦纳（Paul Renner）
+  name_original: Paul Renner
+  language_original: en
+- slug: persons/penny-sparke
+  type: persons
+  name_en: Penny Sparke
+  title: 潘尼·斯帕克（Penny Sparke）
+  name_original: Penny Sparke
+  language_original: en
+- slug: persons/peter-behrens
+  type: persons
+  name_en: Peter Behrens
+  title: 彼得·贝伦斯（Peter Behrens）
+  name_original: Peter Behrens
+  language_original: en
+- slug: persons/philip-meggs
+  type: persons
+  name_en: Philip Meggs
+  title: 菲利普·梅格斯（Philip Meggs）
+  name_original: Philip Meggs
+  language_original: en
+- slug: persons/siegfried-giedion
+  type: persons
+  name_en: Siegfried Giedion
+  title: 齐格弗里德·吉迪恩（Siegfried Giedion）
+  name_original: Siegfried Giedion
+  language_original: en
+- slug: persons/victor-margolin
+  type: persons
+  name_en: Victor Margolin
+  title: 维克多·马格林（Victor Margolin）
+  name_original: Victor Margolin
+  language_original: en
+- slug: persons/vladimir-lenin
+  type: persons
+  name_en: Vladimir Lenin
+  title: 弗拉基米尔·列宁（Vladimir Lenin）
+  name_original: Vladimir Lenin
+  language_original: en
+- slug: persons/walter-gropius
+  type: persons
+  name_en: Walter Gropius
+  title: 沃尔特·格罗皮乌斯（Walter Gropius）
+  name_original: Walter Gropius
+  language_original: en
+- slug: persons/wang-shuliang
+  type: persons
+  name_en: Wang Shuliang
+  title: 王树良（Wang Shuliang）
+  name_original: 王树良
+  language_original: zh
+- slug: persons/wassily-kandinsky
+  type: persons
+  name_en: Wassily Kandinsky
+  title: 瓦西里·康定斯基（Wassily Kandinsky）
+  name_original: Wassily Kandinsky
+  language_original: en
+- slug: persons/william-morris
+  type: persons
+  name_en: William Morris
+  title: 威廉·莫里斯（William Morris）
+  name_original: William Morris
+  language_original: en
+- slug: persons/woodrow-wilson
+  type: persons
+  name_en: Woodrow Wilson
+  title: 伍德罗·威尔逊（Woodrow Wilson）
+  name_original: Woodrow Wilson
+  language_original: en
+- slug: terms/automobile
+  type: terms
+  name_en: '"Automobile"'
+  title: '"汽车（Automobile）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/civilization-concept
+  type: terms
+  name_en: '"Civilization"'
+  title: '"文明（Civilization）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/clay-mold
+  type: terms
+  name_en: '"Clay mold"'
+  title: '"陶土模具（Clay mold）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/colonialism
+  type: terms
+  name_en: Colonialism
+  title: 殖民主义（colonialism）
+  name_original: colonialism
+  language_original: ''
+- slug: terms/craftsman
+  type: terms
+  name_en: '"Craftsman"'
+  title: '"工匠（Craftsman）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/culture-concept
+  type: terms
+  name_en: '"Culture"'
+  title: '"文化（Culture）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/culture-of-design
+  type: terms
+  name_en: Culture of Design
+  title: 设计文化（culture of design）
+  name_original: culture of design
+  language_original: ''
+- slug: terms/cuneiform
+  type: terms
+  name_en: '"Cuneiform"'
+  title: '"楔形文字（Cuneiform）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/cylinder-seal
+  type: terms
+  name_en: '"Cylinder seal"'
+  title: '"圆柱印章（Cylinder seal）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/ding-vessel
+  type: terms
+  name_en: '"Ding"'
+  title: '"鼎（Ding）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/german-modern-design
+  type: terms
+  name_en: German Modern Design
+  title: 德国现代设计范本（German modern design exemplar）
+  name_original: German modern design exemplar
+  language_original: ''
+- slug: terms/grammar-of-ornament-principle
+  type: terms
+  name_en: '"Grammar of ornament"'
+  title: '"装饰规则（Grammar of ornament）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/homo-habilis
+  type: terms
+  name_en: '"Homo habilis"'
+  title: '"能人（Homo habilis）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/homo-sapiens
+  type: terms
+  name_en: '"Homo sapiens"'
+  title: '"智人（Homo sapiens）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/lowercase-design
+  type: terms
+  name_en: Lowercase Design
+  title: 小写d的设计（lowercase design）
+  name_original: lowercase design
+  language_original: ''
+- slug: terms/machine-aesthetics
+  type: terms
+  name_en: Machine Aesthetic
+  title: 机器美学（machine aesthetic）
+  name_original: machine aesthetic
+  language_original: ''
+- slug: terms/mass-production
+  type: terms
+  name_en: Mass Production
+  title: 批量生产（mass production）
+  name_original: mass production
+  language_original: ''
+- slug: terms/modernity
+  type: terms
+  name_en: Modernity
+  title: 现代性（modernity）
+  name_original: modernity
+  language_original: ''
+- slug: terms/new-life-movement
+  type: terms
+  name_en: '"New Life Movement"'
+  title: '"新生活运动（New Life Movement）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/new-typography
+  type: terms
+  name_en: New Typography
+  title: 新版式（Die Neue Typographie）
+  name_original: Die Neue Typographie
+  language_original: ''
+- slug: terms/pharaoh
+  type: terms
+  name_en: '"Pharaoh"'
+  title: '"法老（Pharaoh）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/photomontage
+  type: terms
+  name_en: Photomontage
+  title: 蒙太奇（photomontage）
+  name_original: photomontage
+  language_original: ''
+- slug: terms/poster
+  type: terms
+  name_en: '"Poster"'
+  title: '"海报（Poster）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/printing-technology
+  type: terms
+  name_en: '"Printing technology"'
+  title: '"印刷术（Printing technology）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/proto-design
+  type: terms
+  name_en: Proto-design
+  title: 准设计（proto-design）
+  name_original: proto-design
+  language_original: ''
+- slug: terms/qing-dynasty
+  type: terms
+  name_en: '"Qing dynasty"'
+  title: '"清王朝（Qing dynasty）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/qipao
+  type: terms
+  name_en: '"Qipao"'
+  title: '"旗袍（Qipao）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/rationalization
+  type: terms
+  name_en: Rationalization
+  title: 合理化（Rationalization）
+  name_original: Rationalization
+  language_original: ''
+- slug: terms/standardization
+  type: terms
+  name_en: '"Standardization"'
+  title: '"标准化（Standardization）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/sumerians
+  type: terms
+  name_en: '"Sumerians"'
+  title: '"苏美尔人（Sumerians）"'
+  name_original: ''
+  language_original: ''
+- slug: terms/trireme
+  type: terms
+  name_en: '"Trireme"'
+  title: '"三排桨座战船（Trireme）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/a-history-of-graphic-design
+  type: publications
+  name_en: A History of Graphic Design
+  title: 《平面设计史》（A History of Graphic Design）
+  name_original: A History of Graphic Design
+  language_original: en
+- slug: publications/arbeiter-illustrierte-zeitung
+  type: publications
+  name_en: Arbeiter Illustrierte Zeitung
+  title: 《工人画报》（Arbeiter Illustrierte Zeitung）
+  name_original: Arbeiter Illustrierte Zeitung
+  language_original: en
+- slug: publications/bauhaus-manifest-1919
+  type: publications
+  name_en: Bauhaus Manifesto
+  title: 包豪斯宣言（Bauhaus Manifesto 1919）
+  name_original: Bauhaus Manifesto 1919
+  language_original: en
+- slug: publications/berliner-illustrierte-zeitung
+  type: publications
+  name_en: Berliner Illustrirte Zeitung
+  title: 《柏林画报》（Berliner Illustrirte Zeitung）
+  name_original: Berliner Illustrirte Zeitung
+  language_original: en
+- slug: publications/book-of-the-dead
+  type: publications
+  name_en: '"Book of the Dead"'
+  title: '"《死亡之书》（Book of the Dead）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/civilization-and-capitalism
+  type: publications
+  name_en: Civilization and Capitalism, 15th-18th Centuries
+  title: 《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th-18th Centuries）
+  name_original: Civilization and Capitalism, 15th-18th Centuries
+  language_original: en
+- slug: publications/dawes-plan-1924
+  type: publications
+  name_en: Dawes Plan
+  title: 道威斯计划（Dawes Plan 1924）
+  name_original: ''
+  language_original: ''
+- slug: publications/de-stijl-magazine
+  type: publications
+  name_en: '"De Stijl magazine"'
+  title: '"《风格》（De Stijl magazine）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/design-discourse
+  type: publications
+  name_en: Design Discourse
+  title: 《设计论述》（Design Discourse）
+  name_original: Design Discourse
+  language_original: en
+- slug: publications/design-issues
+  type: publications
+  name_en: Design Issues
+  title: 《设计问题》（Design Issues）
+  name_original: Design Issues
+  language_original: en
+- slug: publications/die-neue-typographie
+  type: publications
+  name_en: Die Neue Typographie
+  title: 《新版式》（Die Neue Typographie 1928）
+  name_original: Die Neue Typographie 1928
+  language_original: en
+- slug: publications/five-year-plan
+  type: publications
+  name_en: '"Five-Year Plan"'
+  title: '"五年计划（Five-Year Plan）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/gebrauchsgraphik
+  type: publications
+  name_en: Gebrauchsgraphik / International Advertising Art
+  title: 《国际广告艺术》（Gebrauchsgraphik）
+  name_original: Gebrauchsgraphik
+  language_original: en
+- slug: publications/global-design-history
+  type: publications
+  name_en: Global Design History
+  title: 《全球设计史》（Global Design History）
+  name_original: Global Design History
+  language_original: en
+- slug: publications/grammar-of-ornament
+  type: publications
+  name_en: '"The Grammar of Ornament"'
+  title: '"《装饰法则》（The Grammar of Ornament）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/history-of-design-1400-2000
+  type: publications
+  name_en: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
+  title: '''《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）'''
+  name_original: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
+  language_original: en
+- slug: publications/industrial-design
+  type: publications
+  name_en: Industrial Design
+  title: 《工业设计》（Industrial Design）
+  name_original: Industrial Design
+  language_original: en
+- slug: publications/introduction-to-design-and-culture
+  type: publications
+  name_en: Introduction to Design and Culture in the 20th Century
+  title: 《20世纪的设计与文化导论》（Introduction to Design and Culture in the 20th Century）
+  name_original: Introduction to Design and Culture in the 20th Century
+  language_original: en
+- slug: publications/journal-of-design-history
+  type: publications
+  name_en: Journal of Design History
+  title: 《设计史学报》（Journal of Design History）
+  name_original: Journal of Design History
+  language_original: en
+- slug: publications/kaogongji
+  type: publications
+  name_en: '"Kaogongji"'
+  title: '"《考工记》（Kaogongji）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/mechanization-takes-command
+  type: publications
+  name_en: Mechanization Takes Command
+  title: 《机械至上》（Mechanization Takes Command）
+  name_original: Mechanization Takes Command
+  language_original: en
+- slug: publications/merz-magazine
+  type: publications
+  name_en: Merz
+  title: 《墨茨》杂志（Merz）
+  name_original: Merz
+  language_original: en
+- slug: publications/new-youth
+  type: publications
+  name_en: '"New Youth"'
+  title: '"《新青年》（New Youth）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/pioneers-of-the-modern-movement
+  type: publications
+  name_en: Pioneers of the Modern Movement from William Morris to Walter Gropius
+  title: 《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）
+  name_original: Pioneers of the Modern Movement from William Morris to Walter Gropius
+  language_original: en
+- slug: publications/technics-and-civilization
+  type: publications
+  name_en: Technics and Civilization
+  title: 《技术与文明》（Technics and Civilization）
+  name_original: Technics and Civilization
+  language_original: en
+- slug: publications/the-culture-of-design
+  type: publications
+  name_en: The Culture of Design
+  title: 《设计文化》（The Culture of Design）
+  name_original: The Culture of Design
+  language_original: en
+- slug: publications/the-semantic-turn
+  type: publications
+  name_en: The Semantic Turn
+  title: 《语义转折》（The Semantic Turn）
+  name_original: The Semantic Turn
+  language_original: en
+- slug: publications/the-state-of-design-history
+  type: publications
+  name_en: The State of Design History
+  title: 《设计史状态》（The State of Design History）
+  name_original: The State of Design History
+  language_original: en
+- slug: publications/treaty-of-nanking
+  type: publications
+  name_en: '"Treaty of Nanking"'
+  title: '"《南京条约》（Treaty of Nanking）"'
+  name_original: ''
+  language_original: ''
+- slug: publications/world-history-of-design
+  type: publications
+  name_en: World History of Design
+  title: 《世界设计史》（World History of Design）
+  name_original: World History of Design
+  language_original: en
+- slug: works/barcelona-pavilion
+  type: works
+  name_en: Barcelona Pavilion
+  title: 巴塞罗那德国馆（Barcelona Pavilion）
+  name_original: Barcelona Pavilion
+  language_original: en
+- slug: works/bauhaus-dessau-building
+  type: works
+  name_en: Bauhaus Dessau Building
+  title: 德绍包豪斯校舍（Bauhaus Dessau Building）
+  name_original: Bauhaus Dessau Building
+  language_original: en
+- slug: works/bronze-square-ding
+  type: works
+  name_en: '"Bronze square ding"'
+  title: '"青铜方鼎（Bronze square ding）"'
+  name_original: ''
+  language_original: ''
+- slug: works/cesca-chair
+  type: works
+  name_en: Cesca Chair
+  title: 西斯卡椅（Cesca Chair）
+  name_original: Cesca Chair
+  language_original: en
+- slug: works/crystal-palace
+  type: works
+  name_en: '"Crystal Palace"'
+  title: '"水晶宫（Crystal Palace）"'
+  name_original: ''
+  language_original: ''
+- slug: works/fagus-factory
+  type: works
+  name_en: Fagus Factory
+  title: 法格斯鞋楦厂（Fagus Factory）
+  name_original: Fagus Factory
+  language_original: en
+- slug: works/first-argentine-silent-film
+  type: works
+  name_en: '"First Argentine silent film"'
+  title: '"阿根廷第一部无声电影（First Argentine silent film）"'
+  name_original: ''
+  language_original: ''
+- slug: works/ford-model-t
+  type: works
+  name_en: '"Ford Model T"'
+  title: '"福特 T 型车（Ford Model T）"'
+  name_original: ''
+  language_original: ''
+- slug: works/frankfurt-kitchen
+  type: works
+  name_en: Frankfurt Kitchen
+  title: 法兰克福厨房（Frankfurt Kitchen）
+  name_original: Frankfurt Kitchen
+  language_original: en
+- slug: works/futura-typeface
+  type: works
+  name_en: Futura
+  title: 未来体（Futura）
+  name_original: Futura
+  language_original: en
+- slug: works/haus-am-horn
+  type: works
+  name_en: Haus am Horn
+  title: 霍恩街住宅（Haus am Horn）
+  name_original: Haus am Horn
+  language_original: en
+- slug: works/jedermann-sein-eigner-fussball-cover
+  type: works
+  name_en: '"Jedermann sein eigner Fussball cover"'
+  title: '"《人人足球》封面（Jedermann sein eigner Fussball cover）"'
+  name_original: ''
+  language_original: ''
+- slug: works/kandem-lamp
+  type: works
+  name_en: Kandem Bedside Lamp
+  title: 康登床头灯（Kandem Lamp）
+  name_original: Kandem Lamp
+  language_original: en
+- slug: works/new-york-crystal-palace
+  type: works
+  name_en: '"New York Crystal Palace"'
+  title: '"纽约水晶宫（New York Crystal Palace）"'
+  name_original: ''
+  language_original: ''
+- slug: works/parthenon
+  type: works
+  name_en: '"Parthenon"'
+  title: '"帕特农神庙（Parthenon）"'
+  name_original: ''
+  language_original: ''
+- slug: works/tiger-balm-hexagonal-tin
+  type: works
+  name_en: '"Tiger Balm hexagonal tin"'
+  title: '"虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）"'
+  name_original: ''
+  language_original: ''
+- slug: works/wassily-chair
+  type: works
+  name_en: Wassily Chair
+  title: 瓦西里椅（Wassily Chair）
+  name_original: Wassily Chair
+  language_original: en
+- slug: works/xie-zhiguang-meili-cigarette-ad
+  type: works
+  name_en: '"Xie Zhiguang Meili cigarette advertisement"'
+  title: '"谢之光“美丽牌香烟”广告（Xie Zhiguang Meili cigarette advertisement）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/aeg
+  type: institutions
+  name_en: AEG (Allgemeine Elektricitäts-Gesellschaft)
+  title: 德国通用电气公司（AEG）
+  name_original: AEG
+  language_original: en
+- slug: institutions/bard-graduate-center
+  type: institutions
+  name_en: Bard Graduate Center
+  title: 巴德研究中心（Bard Graduate Center）
+  name_original: Bard Graduate Center
+  language_original: en
+- slug: institutions/bauhaus
+  type: institutions
+  name_en: Bauhaus
+  title: 包豪斯（Bauhaus）
+  name_original: Bauhaus
+  language_original: en
+- slug: institutions/british-east-india-company
+  type: institutions
+  name_en: '"British East India Company"'
+  title: '"英国东印度公司（British East India Company）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/burg-giebichenstein-halle
+  type: institutions
+  name_en: Burg Giebichenstein
+  title: 哈雷艺术和设计学院（Burg Giebichenstein, Halle）
+  name_original: Burg Giebichenstein, Halle
+  language_original: en
+- slug: institutions/canadian-pacific-railway
+  type: institutions
+  name_en: '"Canadian Pacific Railway"'
+  title: '"加拿大太平洋铁路公司（Canadian Pacific Railway）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/central-academy-of-arts-and-design
+  type: institutions
+  name_en: Central Academy of Arts and Design
+  title: 中央工艺美术学院（Central Academy of Arts and Design）
+  name_original: 中央工艺美术学院
+  language_original: zh
+- slug: institutions/china-industrial-design-association
+  type: institutions
+  name_en: China Industrial Design Association
+  title: 中国工业设计协会（China Industrial Design Association）
+  name_original: 中国工业设计协会
+  language_original: zh
+- slug: institutions/dada-club
+  type: institutions
+  name_en: '"Dada Club"'
+  title: '"达达俱乐部（Dada Club）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/design-history-forum
+  type: institutions
+  name_en: Design History Forum
+  title: 设计史论坛（Design History Forum）
+  name_original: Design History Forum
+  language_original: en
+- slug: institutions/design-history-society
+  type: institutions
+  name_en: Design History Society
+  title: 设计史学会（Design History Society）
+  name_original: Design History Society
+  language_original: en
+- slug: institutions/deutscher-werkbund
+  type: institutions
+  name_en: Deutscher Werkbund
+  title: 德意志制造联盟（Deutscher Werkbund）
+  name_original: Deutscher Werkbund
+  language_original: en
+- slug: institutions/exhibition-organizing-committee
+  type: institutions
+  name_en: '"Exhibition organizing committee"'
+  title: '"博览会组委会（Exhibition organizing committee）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/german-standards-committee
+  type: institutions
+  name_en: German Standards Committee
+  title: 德国标准委员会（German Standards Committee / DIN）
+  name_original: German Standards Committee / DIN
+  language_original: en
+- slug: institutions/haw-par-brothers
+  type: institutions
+  name_en: '"Haw Par Brothers"'
+  title: '"虎豹有限公司（Haw Par Brothers）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/icdhds
+  type: institutions
+  name_en: International Committee for Design History and Design Studies
+  title: 国际设计史与设计研究委员会（ICDHDS）
+  name_original: ICDHDS
+  language_original: en
+- slug: institutions/jiangsu-phoenix-fine-arts-publishing
+  type: institutions
+  name_en: Jiangsu Phoenix Fine Arts Publishing House
+  title: 江苏凤凰美术出版社（Jiangsu Phoenix Fine Arts Publishing House）
+  name_original: 江苏凤凰美术出版社
+  language_original: zh
+- slug: institutions/kensington-museum
+  type: institutions
+  name_en: Kensington Museum
+  title: 肯辛顿博物馆（Kensington Museum）
+  name_original: Kensington Museum
+  language_original: en
+- slug: institutions/kpm
+  type: institutions
+  name_en: Königliche Porzellan-Manufaktur Berlin
+  title: 柏林皇家瓷厂（KPM）
+  name_original: KPM
+  language_original: en
+- slug: institutions/kuomintang
+  type: institutions
+  name_en: '"Kuomintang"'
+  title: '"国民党（Kuomintang）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/league-of-nations
+  type: institutions
+  name_en: League of Nations
+  title: 国际同盟（League of Nations）
+  name_original: League of Nations
+  language_original: en
+- slug: institutions/london-underground
+  type: institutions
+  name_en: '"London Underground"'
+  title: '"伦敦地铁（London Underground）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/malik-verlag
+  type: institutions
+  name_en: Malik-Verlag
+  title: 马利克出版社（Malik-Verlag）
+  name_original: Malik-Verlag
+  language_original: en
+- slug: institutions/museum-of-modern-art
+  type: institutions
+  name_en: '"Museum of Modern Art"'
+  title: '"现代艺术博物馆（Museum of Modern Art）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/nazi-party
+  type: institutions
+  name_en: '"Nazi Party"'
+  title: '"纳粹党（Nazi Party）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/new-frankfurt-program
+  type: institutions
+  name_en: The New Frankfurt
+  title: 新法兰克福计划（The New Frankfurt）
+  name_original: The New Frankfurt
+  language_original: en
+- slug: institutions/peoples-commissariat-of-enlightenment
+  type: institutions
+  name_en: '"People''s Commissariat of Enlightenment"'
+  title: '"人民教育委员会（People''s Commissariat of Enlightenment）"'
+  name_original: ''
+  language_original: ''
+- slug: institutions/thonet
+  type: institutions
+  name_en: Thonet
+  title: 托尼特公司（Thonet）
+  name_original: Thonet
+  language_original: en
+- slug: institutions/ullstein-verlag
+  type: institutions
+  name_en: Ullstein Verlag
+  title: 乌尔斯坦因出版公司（Ullstein Verlag）
+  name_original: Ullstein Verlag
+  language_original: en
+- slug: institutions/university-of-illinois-chicago
+  type: institutions
+  name_en: University of Illinois Chicago
+  title: 芝加哥伊利诺伊大学（University of Illinois Chicago）
+  name_original: University of Illinois Chicago
+  language_original: en
+- slug: institutions/vienna-secession
+  type: institutions
+  name_en: '"Vienna Secession"'
+  title: '"维也纳分离派（Vienna Secession）"'
+  name_original: ''
+  language_original: ''

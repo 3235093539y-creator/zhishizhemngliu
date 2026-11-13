@@ -1,0 +1,84 @@
+{
+  "status": "initialized",
+  "total_entries": 7,
+  "entries": [
+    {
+      "date": "2026-11-04",
+      "change": "add_type",
+      "type": "polity",
+      "from": "none",
+      "to": "polity",
+      "reason": "政治实体/政治主体无法由 place、institution 或 term 单独承载；经用户确认新增第 9 类",
+      "migration": "no existing KUs; temporary place.sub_type=political_entity is migrated to polity when encountered",
+      "sub_types": ["city_state", "kingdom", "empire", "nation_state", "colonial_territory", "other"]
+    },
+    {
+      "date": "2026-11-04",
+      "change": "add_structure_node_type",
+      "type": "civilization",
+      "from": "none",
+      "to": "civilization",
+      "reason": "文明综合体包含多个文化、政体、朝代和 KU；theme/topic 无法承载其容器语义",
+      "migration": "no existing nodes; new nodes use structure/civilizations/ and parent_theme"
+    },
+    {
+      "date": "2026-11-04",
+      "change": "add_structure_node_type",
+      "type": "culture",
+      "from": "none",
+      "to": "culture",
+      "reason": "考古学/区域文化以共同物质遗存组合界定，需与文明、政体、地点分层",
+      "migration": "no existing nodes; new nodes use structure/cultures/ and parent_civilization or parent_theme"
+    },
+    {
+      "date": "2026-11-11",
+      "change": "add_subtype_vocabulary",
+      "type": "all",
+      "from": "v4.0: type-only registry",
+      "to": "v5.0: nine-type canonical sub_type vocabulary + legacy aliases",
+      "reason": "37-chapter analysis and 257 KUs use mixed Chinese/English sub_types; no authoritative vocabulary",
+      "migration": "no KU file rewrite; legacy Chinese values map at read time; event.movement deprecated to term.design_movement; place.design_institution/museum/school moved to institution; place.political_entity moved to polity"
+    },
+    {
+      "date": "2026-11-11",
+      "change": "add_17_types_from_boundary_groups",
+      "type": "all",
+      "from": "v5.0: 9 base types + 213 sub_types",
+      "to": "v6.0: 26 types (9 base + 17 boundary-promoted)",
+      "reason": "user approved promoting the 17 boundary groups from 00-分析 §15.1 to top-level KU types",
+      "new_types": ["type_name", "architecture", "carrier", "device", "knowledge_system", "social_group", "political_entity", "organization", "regime", "period", "movement", "genre", "assertion", "civilization_entity", "symbol", "series", "infrastructure"],
+      "migration": "no existing KU rewrite in this round; new directories and registry entries only; affected 257 KUs remain in the original 9 types until a later per-type migration"
+    },
+    {
+      "date": "2026-11-11",
+      "change": "reduce_to_17_types",
+      "type": "all",
+      "from": "v6.0: 26 types (9 base + 17 boundary-promoted)",
+      "to": "v7.0: 17 types (9 base + 8 boundary-promoted)",
+      "reason": "user requested a total of 17 types; keep semantically independent boundary classes",
+      "kept_new_types": ["carrier", "device", "period", "movement", "genre", "symbol", "series", "infrastructure"],
+      "downgraded_types": {
+        "type_name": "term.sub_type",
+        "architecture": "work.sub_type",
+        "knowledge_system": "term.sub_type",
+        "social_group": "term.sub_type",
+        "political_entity": "polity",
+        "organization": "institution",
+        "regime": "polity.sub_type",
+        "assertion": "claim layer / term",
+        "civilization_entity": "structure/civilizations"
+      },
+      "migration": "removed the 9 downgraded type directories; no existing KU rewrite; registry v7.0 and 17-type directories"
+    },
+    {
+      "date": "2026-11-11",
+      "change": "migrate_257_kus_to_17_types",
+      "type": "all",
+      "from": "257 KUs in 9 base type directories with mixed Chinese/English sub_types",
+      "to": "253 KUs across 16 of 17 type directories; 37 type moves; 125 sub_type normalizations; 4 duplicate events archived",
+      "reason": "user requested careful classification and migration of all 257 KUs to the v7.0 17-type taxonomy",
+      "migration": "ledger at 06-runtime/automation/ku-migration-17/ledger.csv; duplicate events archived to 06-runtime/archive/ku-duplicates/; relation targets rewritten; relation/translation/knowledge-graph/runtime/output indexes regenerated",
+      "counts": {"before": 257, "archived": 4, "after": 253, "type_moves": 37, "sub_type_normalized": 125, "unchanged": 91}
+    }
+  ]
+}

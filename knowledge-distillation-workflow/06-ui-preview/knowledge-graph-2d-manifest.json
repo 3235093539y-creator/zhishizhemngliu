@@ -1,0 +1,10 @@
+{
+  "hash_mode": "sha256-lf-normalized-v1",
+  "generated_at": "2026-11-10",
+  "note": "frozen 2D archive of the world-design-history graph; main entry is knowledge-graph.html",
+  "sha256": {
+    "knowledge-graph-2d.html": "sha256:f9a1da427cbb23058f66c4fde8aa4d4f87cfb5fc214f887aff281cdc0428cbe7",
+    "knowledge-graph-2d-data.json": "sha256:a4b679cdfec956443f0588cbf41e2348a113563c61e40cff9b73df9d6c8ed263",
+    "knowledge-graph-2d-data.js": "sha256:57520f1e0b93c9663f3220ac792e3267b7f2f64bbe3fde92621c2de480d0ed1a"
+  }
+}

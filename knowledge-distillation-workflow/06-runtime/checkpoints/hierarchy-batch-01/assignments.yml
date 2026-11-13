@@ -1,0 +1,1394 @@
+schema_version: hierarchy-assignment-plan-v1
+reviewed_by: Claude
+reviewed_at: '2026-11-13'
+existing_hierarchy_policy: reject
+assignments:
+- unit: 03-knowledge/units/carriers/clay-tablet.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：泥板文书按边界例举的主类型判为 `work`（`carrier`）。 判定依据：文本 publication，载体 work 例举表归属：`work`（carrier）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/carriers/oracle-bone-fragment.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：甲骨文片按边界例举的主类型判为 `work`（`carrier`）。 判定依据：卜辞是 publication/inscription，甲骨文片是载体 例举表归属：`work`（c；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/carriers/papyrus-scroll.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：莎草纸卷轴按边界例举的主类型判为 `work`（`carrier`）。 判定依据：物质载体 例举表归属：`work`（carrier）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/devices/plow.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：犁是翻耕土壤的农具：犁铧切开表土，犁壁把土垡抬起、翻转并破碎，用于播种前松土、埋草和改善排水。它把畜力或机械力转化为持续的土壤翻动，是农业技术史上最早、最关键的复合工具之一。；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/devices/potters-wheel.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：陶轮是借助旋转惯性把黏土拉坯成型的装置。慢轮用于辅助盘筑，快轮用于定中心、开孔、提壁、修坯与装饰；它把陶工的双手动作转化为连续、对称的旋转成型过程。；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/devices/printing-press.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  - topic: topics/print-and-exhibition-culture.md
+    role: representative_work
+    primary: false
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+  basis: 来源 ch8, ch23；正文线索：印刷机按边界例举的主类型判为 `work`（`machine`）。 判定依据：装置 例举表归属：`work`（machine）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/devices/teotihuacan-clay-molds.md
+  primary_theme: C.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch5；正文线索：特奥蒂瓦坎陶土模具群按边界例举的主类型判为 `work`（`tool`）。 判定依据：15,000 多件具体模具群 例举表归属：`work`（tool）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/events/may-fourth-movement.md
+  primary_theme: E.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：五四运动是 1919 年 5 月 4 日爆发的学生抗议及其后 1917–1921 年的思想/社会改革运动；以反帝、反封建、科学与民主、白话文为核心，是近代中国思想与设计文化转型的关；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/events/meiji-restoration.md
+  primary_theme: E.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch15；正文线索：明治维新是 1868 年以“王政复古”为核心的政治变革，结束江户幕府、重建天皇亲政，并开启明治政府的近代化改革；它不是单次事件，而是 1867–1871 年间一系列政变、战争与制度；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/events/treaty-of-versailles-signing.md
+  primary_theme: E.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21, ch35；正文线索：《凡尔赛条约》于 1919 年 6 月 28 日在凡尔赛宫签署，是第一次世界大战后对德和约；条约含 440 条、15 部分，建立国际联盟，规定德国裁军、赔款与战争责任。；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/infrastructures/canadian-pacific-line.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes:
+  - C.1
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  - topic: topics/production-organization-and-standardization.md
+    role: historical_context
+    primary: false
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch14, ch31；正文线索：加拿大太平洋线按边界例举的主类型判为 `work`（`infrastructure`）。 判定依据：建成物/线路 例举表归属：`work`（infrastructure）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/infrastructures/london-underground-lines.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes:
+  - C.1
+  memberships:
+  - topic: topics/design-under-political-economy.md
+    role: historical_context
+    primary: true
+  - topic: topics/production-organization-and-standardization.md
+    role: historical_context
+    primary: false
+  scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch23；正文线索：伦敦地铁线路按边界例举的主类型判为 `work`（`infrastructure`）。 判定依据：建成物 例举表归属：`work`（infrastructure）；Topic「经济体系与帝国框架中的设计」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/british-east-india-company.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch16, ch34；正文线索：英国东印度公司按边界例举的主类型判为 `institution`（`company`）。 判定依据：公司；同名三家需国别限定 例举表归属：`institution`（company；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/canadian-pacific-railway.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch14, ch31；正文线索：加拿大太平洋铁路公司按边界例举的主类型判为 `institution`（`railway_company`）。 判定依据：公司 例举表归属：`institution`（railwa；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/dada-club.md
+  primary_theme: D.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21；正文线索：达达俱乐部按边界例举的主类型判为 `institution`（`artist_group`）。 判定依据：组织 例举表归属：`institution`（artist_group）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/domus-nova.md
+  primary_theme: C.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch27；正文线索：多姆斯·诺娃按边界例举的主类型判为 `institution`（`other`）。 判定依据：组织 → institution；设计理念 → term 例举表归属：组织 → ins；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: low
+- unit: 03-knowledge/units/institutions/exhibition-organizing-committee.md
+  primary_theme: D.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch9；正文线索：博览会组委会按边界例举的主类型判为 `institution`（`other`）。 判定依据：原文无独立组委会名称 例举表归属：不建（无专名）；有专名时 `institution`；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/institutions/haw-par-brothers.md
+  primary_theme: D.1
+  role_in_theme: key_institution
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: key_institution
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: key_institution
+    primary: false
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch34；正文线索：虎豹有限公司按边界例举的主类型判为 `institution`（`company`）。 判定依据：公司 例举表归属：`institution`（company）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/kuomintang.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：国民党（中国国民党，Kuomintang/KMT）是孙中山创立的中国政党。前身兴中会于 1894 年 11 月 24 日在檀香山成立；1919 年 10 月 10 日，孙中山在上海；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/london-underground.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/design-under-political-economy.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch23；正文线索：伦敦地铁按边界例举的主类型判为 `institution`（`government_body/company`）。 判定依据：运营组织 例举表归属：`institution`（go；Topic「经济体系与帝国框架中的设计」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/museum-of-modern-art.md
+  primary_theme: D.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch28；正文线索：现代艺术博物馆按边界例举的主类型判为 `institution`（`museum`）。 判定依据：组织实体 例举表归属：`institution`（museum）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/nazi-party.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21, ch37；正文线索：纳粹党按边界例举的主类型判为 `institution`（`party`）。 判定依据：政党 例举表归属：`institution`（party）；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/peoples-commissariat-of-enlightenment.md
+  primary_theme: E.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch20；正文线索：人民教育委员会按边界例举的主类型判为 `institution`（`government_body`）。 判定依据：具体部门 例举表归属：`institution`（governm；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/institutions/vienna-secession.md
+  primary_theme: D.1
+  role_in_theme: key_institution
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_institution
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch12, ch18, ch17, ch27；正文线索：维也纳分离派按边界例举的主类型判为 `institution`（`artist_group`）。 判定依据：组织；风格义另建 `term` 例举表归属：`institution`（；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/movements/bauhaus-style.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: term_anchor
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: term_anchor
+    primary: false
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch21；正文线索：包豪斯风格按边界例举的主类型判为 `term`（`style`）。 判定依据：风格 例举表归属：`term`（style）；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/movements/dada.md
+  primary_theme: D.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（战争、革命与政治符号）为次要分析轴。
+  basis: 来源 ch21；正文线索：达达是第一次世界大战期间兴起的国际艺术运动，1916 年起源于苏黎世，迅速扩散至柏林、巴黎、纽约等地；以反艺术、偶然、拼贴、现成品与挑衅为特征，对 20 世纪先锋派与平面设计影响深；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/movements/de-stijl.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: term_anchor
+    primary: true
+  - topic: topics/print-and-exhibition-culture.md
+    role: term_anchor
+    primary: false
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+  basis: 来源 ch24；正文线索：风格派按边界例举的主类型判为 `term`（`design_movement`）。 判定依据：运动 例举表归属：`term`（design_movement）；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/movements/modernism.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: term_anchor
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: term_anchor
+    primary: false
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch17, ch24；正文线索：现代主义按边界例举的主类型判为 `term`（`design_movement`）。 判定依据：运动/风格；具体主张才是 claim 例举表归属：`term`（design_mov；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/periods/bronze-age.md
+  primary_theme: C.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：青铜时代按边界例举的主类型判为 `term`（`period`）。 判定依据：时期 例举表归属：`term`（period）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/periods/industrial-revolution.md
+  primary_theme: C.1
+  role_in_theme: historical_context
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/production-organization-and-standardization.md
+    role: historical_context
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: historical_context
+    primary: false
+  scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch8；正文线索：工业革命按边界例举的主类型判为 `term`（`period`）。 判定依据：作为时代分期；具体节点另建 event 例举表归属：`term`（period）；Topic「生产组织、标准化与工业化」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/periods/interwar-period.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/design-under-political-economy.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch25；正文线索：两次世界大战间期按边界例举的主类型判为 `term`（`period`）。 判定依据：纪年标签 例举表归属：`term`（period）；Topic「经济体系与帝国框架中的设计」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/periods/war-communism.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch20；正文线索：战时共产主义按边界例举的主类型判为 `term`（`period`）。 判定依据：政策时期 → term（period）；政策实施节点 → event 例举表归属：政策时期 → t；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/persons/king-minos.md
+  primary_theme: B.1
+  role_in_theme: civilization_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: civilization_context
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：弥诺斯是希腊神话中克里特岛的传奇国王，与克诺索斯宫殿、迷宫和米诺陶洛斯相连；“米诺斯文明”是 19 世纪考古学家以他的名字命名的现代术语，不能反推历史上存在一位可确认的弥诺斯王。；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: low
+- unit: 03-knowledge/units/places/austria.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：奥地利按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；参战国政权另加国号 例举表归属：地理义 place；参战国政权另加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/belgium.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：比利时按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；参战国政权另加国号 例举表归属：地理义 place；参战国政权另加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/china.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2, ch35；正文线索：中国按边界例举的主类型判为 `place`（`country`）。 判定依据：地理区域 例举表归属：`place`；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/czechoslovakia.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：捷克斯洛伐克按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义归 place；政权义另加国号。 例举表归属：同上；战时政权加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/denmark.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：丹麦按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；参战国政权另加国号 例举表归属：地理义 place；参战国政权另加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/egypt.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2, ch32；正文线索：埃及按边界例举的主类型判为 `place`（`country`）。 判定依据：地理区域；文明是结构节点，王国是 polity 例举表归属：`place`；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/france.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch22, ch19, ch32, ch37；正文线索：法国按边界例举的主类型判为 `place`（`country`）。 判定依据：地理区域 例举表归属：`place`；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/germany.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch19, ch32, ch37；正文线索：德国按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义保留 place；政权义改用“德意志帝国/魏玛共和国/纳粹德国”，不建同名两条 例举表归属：地理；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/india.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch34；正文线索：印度是南亚国家，北接巴基斯坦、中国、尼泊尔、不丹、孟加拉国与缅甸，东临孟加拉湾、西临阿拉伯海、南临印度洋；首都新德里。作为地理区域，印度与“英属印度”政权、“印度人”族群名分别建条；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/japan.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch36, ch32；正文线索：日本按边界例举的主类型判为 `place`（`country`）。 判定依据：地理区域 例举表归属：`place`；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/mesopotamia.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：美索不达米亚按边界例举的主类型判为 `place`（`region`）。 判定依据：地理区域 例举表归属：`place`；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/mexico.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：墨西哥按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义归 place；政权义另加国号。 例举表归属：同上；战时政权加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/netherlands.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：荷兰按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；参战国政权另加国号 例举表归属：地理义 place；参战国政权另加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/new-zealand.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：新西兰按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义归 place；政权义另加国号。 例举表归属：同上；战时政权加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/norway.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：挪威按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；参战国政权另加国号 例举表归属：地理义 place；参战国政权另加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/poland.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37；正文线索：波兰按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义归 place；政权义另加国号。 例举表归属：同上；战时政权加国号；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/united-kingdom.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch10, ch19, ch32, ch37；正文线索：英国按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；政权义用“联合王国/大英帝国” 例举表归属：地理义 place；政权义用“联合王国；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/places/united-states.md
+  primary_theme: E.1
+  role_in_theme: geographical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: geographical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch19, ch29, ch32, ch37；正文线索：美国按边界例举的主类型判为 `place`（`country`）。 判定依据：地理义 place；政权义用“美利坚合众国”，战时语境标 `polity` 例举表归属：地理义 pla；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/british-india.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch34；正文线索：英属印度按边界例举的主类型判为 `polity`（`colonial_territory`）。 判定依据：殖民地政权 例举表归属：`polity`（colonial_territo；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/empire-of-japan.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch36；正文线索：日本帝国（大日本帝国，Empire of Japan）是 1868 年明治维新至 1947 年《日本国宪法》施行之间的日本国家形态；名义上由天皇统治，1889 年明治宪法后为半立宪；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/french-third-republic.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch22；正文线索：法兰西第三共和国按边界例举的主类型判为 `polity`（`republic`）。 判定依据：政权 例举表归属：`polity`（republic）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/nationalist-government.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：南京国民政府按边界例举的主类型判为 `polity`（`regime`）。 判定依据：作为政权整体 例举表归属：`polity`（regime）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/nazi-germany.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21, ch37；正文线索：纳粹德国按边界例举的主类型判为 `polity`（`regime`）。 判定依据：政权 例举表归属：`polity`（regime）；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/qing-empire.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：清帝国按边界例举的主类型判为 `polity`（`empire`）。 判定依据：王朝国家政权 例举表归属：`polity`（empire）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/polities/republic-of-china.md
+  primary_theme: E.1
+  role_in_theme: historical_context
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: historical_context
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：中华民国按边界例举的主类型判为 `polity`（`republic`）。 判定依据：共和国政权 例举表归属：`polity`（republic）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/bronze-piece-mold-casting.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：青铜范铸按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：制模、翻范、合范、浇铸 例举表归属：`procedure`；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/cuneiform-writing.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：楔形文字书写按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：可执行动作 例举表归属：`procedure`；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/exhibition-design.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21, ch22, ch23, ch25, ch26, ch27, ch28, ch37, ch20；正文线索：展览设计按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：按建议裁决记录主类型；另一义见 disambiguation。 例举表归属：同上；具体展陈归 ；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/intaglio-printing.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 章节未载；正文线索：凹版印刷按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：具体工艺 → procedure；印刷门类 → term，加限定 例举表归属：具体工艺 → p；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/interior-design.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch22, ch23, ch29；正文线索：室内设计按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：按建议裁决记录主类型；另一义见 disambiguation。 例举表归属：同上；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/iron-smelting.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：冶铁按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：可执行工艺；铁器时代是 `term`（period） 例举表归属：`procedure`；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/letterpress-printing.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 章节未载；正文线索：凸版印刷按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：具体工艺 → procedure；印刷门类 → term，加限定 例举表归属：具体工艺 → p；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/lithography.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 章节未载；正文线索：平版印刷按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：具体工艺 → procedure；印刷门类 → term，加限定 例举表归属：具体工艺 → p；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/packaging-design.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch17；正文线索：包装设计按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：按建议裁决记录主类型；另一义见 disambiguation。 例举表归属：同上；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/photography.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch21, ch11；正文线索：摄影按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：拍摄方法 → procedure；摄影门类 → term 例举表归属：拍摄方法 → procedu；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/plowing.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：犁耕按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：使用方法 例举表归属：`procedure`；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/printing.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch8, ch23；正文线索：印刷按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：可执行方法 例举表归属：`procedure`；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/screen-printing.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 章节未载；正文线索：丝网印刷按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：具体工艺 → procedure；印刷门类 → term，加限定 例举表归属：具体工艺 → p；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/standardized-production.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/production-organization-and-standardization.md
+    role: procedure
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: procedure
+    primary: false
+  scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch17, ch21, ch4, ch11, ch23, ch24, ch27, ch37, ch31；正文线索：标准化生产按边界例举的主类型判为 `procedure`（`production_system`）。 判定依据：流程 例举表归属：`procedure`（production_sy；Topic「生产组织、标准化与工业化」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/type-design.md
+  primary_theme: D.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch17, ch21, ch22, ch23, ch26, ch27, ch28；正文线索：字体设计按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：定一个主类型；另一义用 `practice_of` 关系或加“字体设计业/方法”限定 例举表归；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/procedures/wheel-throwing.md
+  primary_theme: C.1
+  role_in_theme: procedure
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: procedure
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：陶轮制陶按边界例举的主类型判为 `procedure`（`craft`）。 判定依据：使用方法 例举表归属：`procedure`；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/book-of-the-dead.md
+  primary_theme: D.1
+  role_in_theme: key_publication
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_publication
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch2；正文线索：《死亡之书》是古埃及新王国至托勒密时期流行的丧葬文本集合，由约 200 篇咒语与图示组成，帮助死者通过冥界审判；它不是单一固定文本，不同纸草版本的内容与顺序不同。；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/publications/de-stijl-magazine.md
+  primary_theme: D.1
+  role_in_theme: key_publication
+  secondary_themes:
+  - C.1
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_publication
+    primary: true
+  - topic: topics/materials-tools-and-techniques.md
+    role: key_publication
+    primary: false
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch24；正文线索：《风格》（De Stijl）是 1917 年由 Theo van Doesburg 与 Piet Mondrian 在荷兰创办的艺术/建筑杂志，也是同名运动的机关刊；以水平/垂直几；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/five-year-plan.md
+  primary_theme: E.1
+  role_in_theme: key_publication
+  secondary_themes: []
+  memberships:
+  - topic: topics/design-under-political-economy.md
+    role: key_publication
+    primary: true
+  scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch37, ch20, ch27, ch32；正文线索：五年计划按边界例举的主类型判为 `publication`（`plan`）。 判定依据：政策文本 → publication；政策概念 → term 例举表归属：政策文本 → pu；Topic「经济体系与帝国框架中的设计」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/grammar-of-ornament.md
+  primary_theme: D.1
+  role_in_theme: key_publication
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_publication
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。
+  basis: 来源 ch9；正文线索：《装饰法则》（*The Grammar of Ornament*）是 Owen Jones 1856 年在伦敦 Day and Son 出版的装饰图案图集；100 幅对开石版图由 ；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/kaogongji.md
+  primary_theme: C.1
+  role_in_theme: key_publication
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: key_publication
+    primary: true
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_publication
+    primary: false
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+  basis: 来源 ch2；正文线索：《考工记》是中国早期技术/工艺文献，约成书于公元前 5 世纪或前 300 年；汉代被编入《周礼》以补《冬官》之阙，是中国最早的技术百科之一，也是研究先秦手工业、城市规划与青铜工艺的；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/new-youth.md
+  primary_theme: D.1
+  role_in_theme: key_publication
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_publication
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21, ch35；正文线索：《新青年》按边界例举的主类型判为 `publication`（`periodical`）。 判定依据：德国 1919 年刊物，同名异实 例举表归属：`publication`（pe；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/publications/treaty-of-nanking.md
+  primary_theme: E.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：《南京条约》于 1842 年 8 月 29 日在停泊于南京的 HMS Cornwallis 上签署，是第一次鸦片战争后中英之间的不平等条约；1843 年 6 月 26 日在香港互换；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/series/milan-triennale.md
+  primary_theme: D.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 章节未载；正文线索：米兰三年展按边界例举的主类型判为 `term`（`concept`）。 判定依据：系列 → term；单届 → event；场馆 → work；组委会 → institution ；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/series/salon-exhibition.md
+  primary_theme: D.1
+  role_in_theme: evidence_event
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: evidence_event
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 章节未载；正文线索：沙龙展按边界例举的主类型判为 `term`（`concept`）。 判定依据：系列 → term；单届 → event；场馆 → work；组委会 → institution 例举；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/series/worlds-fair.md
+  primary_theme: D.1
+  role_in_theme: evidence_event
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: evidence_event
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: evidence_event
+    primary: false
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch9；正文线索：世界博览会按边界例举的主类型判为 `term`（`series/concept`）。 判定依据：系列/制度 例举表归属：`term`（series/concept）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/hammer-and-sickle.md
+  primary_theme: E.1
+  role_in_theme: representative_work
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: representative_work
+    primary: true
+  - topic: topics/print-and-exhibition-culture.md
+    role: representative_work
+    primary: false
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+  basis: 来源 ch20；正文线索：锤子与镰刀标志按边界例举的主类型判为 `work`（`logo`）。 判定依据：具体标志 例举表归属：`work`（logo）；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/his-masters-voice-logo.md
+  primary_theme: D.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch13；正文线索：《主人的声音》商标画按边界例举的主类型判为 `work`（`logo`）。 判定依据：具体商标画 例举表归属：`work`（logo）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/meili-cigarettes.md
+  primary_theme: D.1
+  role_in_theme: representative_work
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: representative_work
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: representative_work
+    primary: false
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch35；正文线索：美丽牌香烟按边界例举的主类型判为 `term`（`brand`）。 判定依据：品牌；具体广告才是 work 例举表归属：`term`（brand）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/swastika.md
+  primary_theme: E.1
+  role_in_theme: representative_work
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: representative_work
+    primary: true
+  - topic: topics/print-and-exhibition-culture.md
+    role: representative_work
+    primary: false
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+  basis: 来源 ch27；正文线索：卐字按边界例举的主类型判为 `term`（`symbol_type`）。 判定依据：符号类型；具体旗帜/标志才是 work 例举表归属：`term`（symbol_type）；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/tiger-balm-leaping-tiger-logo.md
+  primary_theme: D.1
+  role_in_theme: representative_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: representative_work
+    primary: true
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch34；正文线索：虎标万金油跃虎商标按边界例举的主类型判为 `work`（`logo`）。 判定依据：具体商标 例举表归属：`work`（logo）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/symbols/tiger-balm.md
+  primary_theme: D.1
+  role_in_theme: representative_work
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: representative_work
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: representative_work
+    primary: false
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch34；正文线索：虎标万金油（Tiger Balm）是以薄荷脑、樟脑等为活性成分的外用止痛软膏/万金油，由胡文虎、胡文豹兄弟在仰光创立的家族企业推广；1918 年正式采用 Tiger Balm 品牌；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/automobile.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/production-organization-and-standardization.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。
+  basis: 来源 ch17, ch28；正文线索：汽车按边界例举的主类型判为 `term`（`vehicle_type`）。 判定依据：类型名 例举表归属：`term`（vehicle_type）；Topic「生产组织、标准化与工业化」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/civilization-concept.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：文明按边界例举的主类型判为 `term`（`concept`）。 判定依据：概念 例举表归属：`term`（concept）；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/terms/clay-mold.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch5；正文线索：陶土模具按边界例举的主类型判为 `term`（`tool_type`）。 判定依据：类型名 例举表归属：`term`（tool_type）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/craftsman.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：工匠按边界例举的主类型判为 `term`（`role`）。 判定依据：职业/阶层 例举表归属：`term`（role）；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/culture-concept.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：文化按边界例举的主类型判为 `term`（`concept`）。 判定依据：概念 例举表归属：`term`（concept）；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/terms/cuneiform.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：楔形文字按边界例举的主类型判为 `term`（`script`）。 判定依据：文字系统 例举表归属：`term`（script）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/cylinder-seal.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：圆柱印章按边界例举的主类型判为 `term`（`seal_type`）。 判定依据：类型名；具体那枚才是 work 例举表归属：`term`（seal_type）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/ding-vessel.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：鼎按边界例举的主类型判为 `term`（`vessel_type`）。 判定依据：类型名；图 2.10 青铜方鼎才是 work 例举表归属：`term`（vessel_type）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/grammar-of-ornament-principle.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/design-definition-boundary.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（设计的定义与学科划界）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch9；正文线索：装饰规则按边界例举的主类型判为 `term`（`principle`）。 判定依据：1830 年代原则 例举表归属：`term`（principle）；Topic「设计的定义与学科划界」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/homo-habilis.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch1；正文线索：能人按边界例举的主类型判为 `term`（`species`）。 判定依据：物种 例举表归属：`term`（species）；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/homo-sapiens.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch1；正文线索：智人（*Homo sapiens*）是人属中唯一现存物种，也是分布最广、数量最多的灵长类。其学名意为“智慧的人”；以直立行走、脑容量大、语言与累积文化为主要特征。；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/new-life-movement.md
+  primary_theme: E.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：新生活运动按边界例举的主类型判为 `term`（`campaign`）。 判定依据：运动本体 term，1934 年发起节点 event 例举表归属：`term`（campaign；Topic「战争、革命与政治符号」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/pharaoh.md
+  primary_theme: E.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：法老是古埃及君主的称号，源自埃及语 *pr ꜥꜣ*（“大房子”），原指王宫或王室行政机构；新王国时期成为对国王的尊称，后世泛指古埃及统治者。；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/poster.md
+  primary_theme: D.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch9, ch21, ch35；正文线索：海报按边界例举的主类型判为 `term`（`poster_type`）。 判定依据：类型名 例举表归属：`term`（poster_type）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/printing-technology.md
+  primary_theme: D.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch8；正文线索：印刷术按边界例举的主类型判为 `term`（`technology`）。 判定依据：技术知识体系 例举表归属：`term`（technology）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/qing-dynasty.md
+  primary_theme: E.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/empires-colonies-and-nation-states.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：清王朝按边界例举的主类型判为 `term`（`dynasty`）。 判定依据：朝代；清帝国才是 polity 例举表归属：`term`（dynasty）；Topic「帝国、殖民与民族国家」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/qipao.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 D.1（品牌、商标与大众消费）为次要分析轴。
+  basis: 来源 ch35；正文线索：旗袍按边界例举的主类型判为 `term`（`garment_type`）。 判定依据：类型名；具体服饰才是 work 例举表归属：`term`（garment_type）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/terms/standardization.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes:
+  - E.1
+  memberships:
+  - topic: topics/production-organization-and-standardization.md
+    role: term_anchor
+    primary: true
+  - topic: topics/design-under-political-economy.md
+    role: term_anchor
+    primary: false
+  scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+  basis: 来源 ch17, ch21；正文线索：标准化按边界例举的主类型判为 `term`（`principle`）。 判定依据：原则/知识体系 例举表归属：`term`（principle）；Topic「生产组织、标准化与工业化」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/terms/sumerians.md
+  primary_theme: B.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/humanity-civilization-and-culture.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：苏美尔人按边界例举的主类型判为 `term`（`ethnic_group`）。 判定依据：族群 例举表归属：`term`（ethnic_group）；Topic「人类、文明与文化概念」研究边界匹配。
+  confidence: medium
+- unit: 03-knowledge/units/terms/trireme.md
+  primary_theme: C.1
+  role_in_theme: term_anchor
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: term_anchor
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：三排桨座战船按边界例举的主类型判为 `term`（`ship_type`）。 判定依据：船型；浮雕是 work 例举表归属：`term`（ship_type）；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/bronze-square-ding.md
+  primary_theme: C.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/materials-tools-and-techniques.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch2；正文线索：青铜方鼎是商周青铜礼器中的方形鼎式：方腹、四足、双耳，表面常饰饕餮/夔龙纹。本章图 2.10 的方鼎是具体器物，形制与晚商青铜方鼎一致；后母戊鼎是同类标准器，但不能据此认定图 2.；Topic「材料、工具与制作技术」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/crystal-palace.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes:
+  - C.1
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_work
+    primary: true
+  - topic: topics/production-organization-and-standardization.md
+    role: key_work
+    primary: false
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch9；正文线索：水晶宫按边界例举的主类型判为 `work`（`architecture`）。 判定依据：1851 年博览会主场馆，作为设计物讨论 例举表归属：`work`（architecture；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/first-argentine-silent-film.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch30；正文线索：阿根廷第一部无声电影按边界例举的主类型判为 `work`（`film`）。 判定依据：影片本体 例举表归属：`work`（film）；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/ford-model-t.md
+  primary_theme: C.1
+  role_in_theme: key_work
+  secondary_themes:
+  - D.1
+  memberships:
+  - topic: topics/production-organization-and-standardization.md
+    role: key_work
+    primary: true
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: key_work
+    primary: false
+  scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。
+  basis: 来源 ch17, ch28；正文线索：福特 T 型车按边界例举的主类型判为 `work`（`vehicle`）。 判定依据：具体型号 例举表归属：`work`（vehicle）；Topic「生产组织、标准化与工业化」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/jedermann-sein-eigner-fussball-cover.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch21；正文线索：《人人足球》（*Jedermann sein eigner Fussball*）是 1919 年 2 月 15 日由柏林 Malik-Verlag 出版的讽刺画报（Illustri；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/new-york-crystal-palace.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes:
+  - C.1
+  memberships:
+  - topic: topics/print-and-exhibition-culture.md
+    role: key_work
+    primary: true
+  - topic: topics/production-organization-and-standardization.md
+    role: key_work
+    primary: false
+  scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。
+  basis: 来源 ch13；正文线索：纽约水晶宫是 1853–1854 年纽约“万国工业博览会”（Exhibition of the Industry of All Nations）的展馆，位于今布莱恩特公园，是美国第；Topic「印刷与展览文化中的设计改良」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/parthenon.md
+  primary_theme: C.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/industrial-production-and-craft.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch3；正文线索：帕特农神庙是雅典卫城上的多立克式神庙，建于公元前 447–432 年，献给雅典娜·帕特农；建筑师为 Iktinos 与 Kallikrates，主要使用彭特利库斯大理石。它是古典希；Topic「手工艺理想与工业生产」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/tiger-balm-hexagonal-tin.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 C.1（材料、工具与制作技术）为次要分析轴。
+  basis: 来源 ch34；正文线索：虎标万金油六角金属罐及纸盒按边界例举的主类型判为 `work`（`packaging`）。 判定依据：具体包装 例举表归属：`work`（packaging）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high
+- unit: 03-knowledge/units/works/xie-zhiguang-meili-cigarette-ad.md
+  primary_theme: D.1
+  role_in_theme: key_work
+  secondary_themes: []
+  memberships:
+  - topic: topics/brands-trademarks-and-mass-consumption.md
+    role: key_work
+    primary: true
+  scope_note: 主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。
+  basis: 来源 ch35；正文线索：谢之光“美丽牌香烟”广告按边界例举的主类型判为 `work`（`graphic`）。 判定依据：具体广告作品 例举表归属：`work`（graphic）；Topic「品牌、商标与大众消费」研究边界匹配。
+  confidence: high

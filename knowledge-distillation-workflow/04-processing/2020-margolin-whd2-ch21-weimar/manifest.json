@@ -1,0 +1,111 @@
+{
+  "doc_id": "2020-margolin-whd2-ch21-weimar",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-10",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md",
+      "sha256": "sha256:9bd2a22c8c5823daaa60674086c199488161130c1aa979a028c49eb9d4f560a2"
+    }
+  ],
+  "input_fingerprint": "sha256:2a5e3ffd6f74bc09d285a07ecf83a386f8ee5eb26d4532db93efb2c07cacadcc",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 20,
+    "source_blocks_reviewed": 20,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 596,
+    "scope_lines_reviewed": 596
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent",
+    "reviewed_at": "2026-11-10",
+    "source_version": "sha256:2a5e3ffd6f74bc09d285a07ecf83a386f8ee5eb26d4532db93efb2c07cacadcc",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 对第21章全文（595行）逐段复读；发现为宝马成立年、普利茅斯归属、Gebrauchsgraphik创刊年、同刊异译、利霍茨基国籍表述、梅赴苏纪年等中译疑误，均已记录，未构成知识遗漏。次要人物未建条目为有意的规模裁决，事实保留于摘要。"
+  },
+  "outputs": {
+    "units_written": [
+      "polities/weimar-republic.md",
+      "events/dawes-plan-1924.md",
+      "events/first-international-dada-fair-1920.md",
+      "events/bauhaus-1923-exhibition.md",
+      "events/weissenhof-exhibition-1927.md",
+      "events/form-ohne-ornament-exhibition-1924.md",
+      "persons/walter-gropius.md",
+      "persons/peter-behrens.md",
+      "persons/johannes-itten.md",
+      "persons/wassily-kandinsky.md",
+      "persons/laszlo-moholy-nagy.md",
+      "persons/marcel-breuer.md",
+      "persons/herbert-bayer.md",
+      "persons/marianne-brandt.md",
+      "persons/hannes-meyer.md",
+      "persons/mies-van-der-rohe.md",
+      "persons/john-heartfield.md",
+      "persons/hannah-hoch.md",
+      "persons/kurt-schwitters.md",
+      "persons/el-lissitzky.md",
+      "persons/paul-renner.md",
+      "persons/grete-schutte-lihotzky.md",
+      "persons/ernst-may.md",
+      "persons/edmund-rumpler.md",
+      "institutions/bauhaus.md",
+      "institutions/deutscher-werkbund.md",
+      "institutions/aeg.md",
+      "institutions/german-standards-committee.md",
+      "institutions/kpm.md",
+      "institutions/new-frankfurt-program.md",
+      "institutions/thonet.md",
+      "institutions/malik-verlag.md",
+      "institutions/ullstein-verlag.md",
+      "institutions/burg-giebichenstein-halle.md",
+      "works/fagus-factory.md",
+      "works/bauhaus-manifest-1919.md",
+      "works/haus-am-horn.md",
+      "works/bauhaus-dessau-building.md",
+      "works/wassily-chair.md",
+      "works/cesca-chair.md",
+      "works/barcelona-pavilion.md",
+      "works/frankfurt-kitchen.md",
+      "works/kandem-lamp.md",
+      "works/futura-typeface.md",
+      "terms/new-typography.md",
+      "terms/photomontage.md",
+      "terms/berlin-dada.md",
+      "terms/neue-sachlichkeit.md",
+      "terms/rationalization.md",
+      "publications/die-neue-typographie.md",
+      "publications/berliner-illustrierte-zeitung.md",
+      "publications/arbeiter-illustrierte-zeitung.md",
+      "publications/gebrauchsgraphik.md",
+      "publications/merz-magazine.md",
+      "places/weimar.md",
+      "places/dessau.md",
+      "places/berlin.md",
+      "places/frankfurt-am-main.md"
+    ],
+    "enriched_units": [
+      "terms/streamlined-design.md",
+      "persons/jan-tschichold.md"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ccbcf77c70519ebcc20bd500f87a2e58d14b9c51c9f9173aa8c84d0deae4ddb3",
+    "semantic-units.jsonl": "sha256:2cc871e580e41abbb7c3c81415505a4fe4b415ab8c64605b6d2e74835412ebc3",
+    "candidate-ledger.jsonl": "sha256:070697d3e6ef68cb6921e18bad2b05820994e9cfb8d85bc8256992d649207fcf",
+    "summary.md": "sha256:340273eeca2055daa0c41cb1fe3b402ac049f5e9e7dba350e41b097baf54b593"
+  }
+}

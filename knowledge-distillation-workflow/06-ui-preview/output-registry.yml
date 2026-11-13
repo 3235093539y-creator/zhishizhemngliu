@@ -1,0 +1,55 @@
+# 输出登记：知识图谱与浏览导航输出（批次一：卷一前置；批次二：卷二导论串联）
+records:
+  - output_id: knowledge-graph-pilot-2026-11-10
+    output_type: knowledge_graph
+    generated_by: 05-scripts/build_knowledge_graph_data.py
+    generated_at: "2026-11-10"
+    used_units: 76
+    used_claims: 0
+    used_relations: 286
+    artifact_patterns:
+      - "06-ui-preview/knowledge-graph.html"
+      - "06-ui-preview/knowledge-graph-data.js"
+      - "06-ui-preview/knowledge-graph-data.json"
+      - "06-ui-preview/vendor/*"
+      - "06-ui-preview/knowledge-graph-2d.html"
+      - "06-ui-preview/knowledge-graph-2d-data.js"
+      - "06-ui-preview/knowledge-graph-2d-data.json"
+      - "06-ui-preview/knowledge-graph-2d-manifest.json"
+      - "06-ui-preview/index/index.md"
+      - "06-ui-preview/index/.gitkeep"
+      - "06-ui-preview/exports/.gitkeep"
+      - "06-ui-preview/assets/*"
+      - "06-ui-preview/knowledge-graph-v2.css"
+    source_refs:
+      - doc_id: 2020-margolin-whd1-frontmatter
+        package: 04-processing/2020-margolin-whd1-frontmatter
+      - doc_id: 2020-margolin-whd2-introduction
+        package: 04-processing/2020-margolin-whd2-introduction
+    uncertain_points:
+      - claim-registry 为空（断言层未建），图谱仅呈现 KU 与 relation 层
+      - 肯辛顿博物馆与 V&A 前身名称关系未核验
+      - 卷二导论"1929年希特勒与苏联签署和平协定"纪年疑误（通行史实为1939），已在对应 KU 标注
+    file_back_status: candidates_deferred
+    candidate_refs: []
+  - output_id: type-nav-indexes-2026-11-10
+    output_type: navigation_index
+    generated_by: 06-runtime/automation/build_output_nav.py
+    generated_at: "2026-11-10"
+    used_units: 76
+    used_claims: 0
+    used_relations: 0
+    artifact_patterns:
+      - "06-ui-preview/index/persons.md"
+      - "06-ui-preview/index/places.md"
+      - "06-ui-preview/index/publications.md"
+      - "06-ui-preview/index/works.md"
+    source_refs:
+      - doc_id: 2020-margolin-whd1-frontmatter
+        package: 04-processing/2020-margolin-whd1-frontmatter
+      - doc_id: 2020-margolin-whd2-introduction
+        package: 04-processing/2020-margolin-whd2-introduction
+    uncertain_points:
+      - 导航层为派生快照，KU 增删后需重跑 build_output_nav.py
+    file_back_status: candidates_deferred
+    candidate_refs: []

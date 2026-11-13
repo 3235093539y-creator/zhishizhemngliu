@@ -1,0 +1,765 @@
+{
+  "timestamp": "2026-11-13T18:55:20",
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "summary": {
+    "total_units": 253,
+    "type_coverage": "16/17",
+    "base_type_coverage": "16/17",
+    "structure_node_coverage": "4/6",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "v1.0.0"
+  },
+  "structure_node_counts": {
+    "domains": 1,
+    "dimensions": 5,
+    "themes": 5,
+    "civilizations": 0,
+    "cultures": 0,
+    "topics": 13
+  },
+  "structure_node_type_issues": [],
+  "hierarchy_structure_issues": [],
+  "hierarchy_assignment": {
+    "total_units": 253,
+    "complete_assignments": 253,
+    "units_missing_any_assignment": 0,
+    "field_coverage": {
+      "primary_domain": "253/253",
+      "primary_dimension": "253/253",
+      "primary_theme": "253/253",
+      "topic_memberships": "253/253"
+    }
+  },
+  "counts_by_type": {
+    "persons": 41,
+    "institutions": 31,
+    "places": 25,
+    "polities": 10,
+    "works": 18,
+    "publications": 30,
+    "terms": 31,
+    "procedures": 16,
+    "events": 15,
+    "carriers": 4,
+    "devices": 4,
+    "periods": 4,
+    "movements": 11,
+    "genres": 0,
+    "symbols": 7,
+    "series": 4,
+    "infrastructures": 2
+  },
+  "required_field_missing": {
+    "title": [],
+    "name_en": [],
+    "type": [],
+    "sources": [],
+    "created": [],
+    "updated": [],
+    "confidence": [],
+    "consensus": [],
+    "source_count": [],
+    "last_verified": [],
+    "review_due": [],
+    "version": []
+  },
+  "recommended_field_missing": {
+    "sub_type": [],
+    "tags": [],
+    "evidence_status": []
+  },
+  "recommended_field_missing_by_type": {
+    "persons": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "institutions": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "places": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "polities": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "works": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "publications": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "terms": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "procedures": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "events": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "carriers": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "devices": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "periods": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "movements": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "symbols": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "series": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "infrastructures": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    }
+  },
+  "frontmatter_missing": [],
+  "frontmatter_malformed": [],
+  "body_only_field_issues": [],
+  "type_mismatches": [],
+  "invalid_enums": {
+    "invalid_confidence": [],
+    "invalid_consensus": []
+  },
+  "field_contract": {
+    "deprecated_fields": [],
+    "invalid_dates": [],
+    "invalid_enums": {},
+    "source_count_mismatch": [],
+    "unknown_fields": [],
+    "missing_conditional": [],
+    "invalid_language": [],
+    "duplicate_keys": [],
+    "yaml_errors": [],
+    "error_count": 0,
+    "warning_count": 0
+  },
+  "type_body_coverage": {
+    "person": {
+      "total": 41,
+      "coverage": {
+        "birth_death": "1/41",
+        "nationality": "1/41",
+        "occupation": "36/41",
+        "contribution_scope": "25/41",
+        "representative_works": "4/41",
+        "associated_institutions": "0/41"
+      }
+    },
+    "institution": {
+      "total": 31,
+      "coverage": {
+        "official_name": "0/31",
+        "institution_type": "20/31",
+        "location": "4/31",
+        "active_period": "4/31",
+        "parent_institution": "0/31",
+        "collections": "1/31"
+      }
+    },
+    "place": {
+      "total": 25,
+      "coverage": {
+        "modern_name": "7/25",
+        "historical_names": "0/25",
+        "coordinates": "0/25",
+        "spatial_scope": "7/25",
+        "administrative_context": "0/25",
+        "related_events": "0/25"
+      }
+    },
+    "polity": {
+      "total": 10,
+      "coverage": {
+        "polity_type": "2/10",
+        "period_active": "2/10",
+        "capital": "0/10",
+        "territory": "1/10",
+        "government_form": "1/10",
+        "sovereignty": "0/10",
+        "ruling_house": "0/10",
+        "predecessor": "0/10",
+        "successor": "0/10",
+        "related_peoples": "0/10",
+        "related_places": "0/10",
+        "related_events": "0/10"
+      }
+    },
+    "work": {
+      "total": 18,
+      "coverage": {
+        "title_original": "0/18",
+        "creator": "9/18",
+        "year": "0/18",
+        "medium": "0/18",
+        "format": "0/18",
+        "collection": "0/18",
+        "image_assets": "0/18",
+        "visual_features": "0/18"
+      }
+    },
+    "publication": {
+      "total": 30,
+      "coverage": {
+        "title_original": "1/30",
+        "author": "15/30",
+        "publication_year": "6/30",
+        "publisher": "8/30",
+        "doi": "0/30",
+        "isbn": "0/30",
+        "worldcat": "0/30",
+        "archive_url": "0/30",
+        "edition": "0/30"
+      }
+    },
+    "term": {
+      "total": 31,
+      "coverage": {
+        "term_original": "11/31",
+        "name_zh": "11/31",
+        "definition": "11/31",
+        "scope_note": "1/31",
+        "broader_terms": "0/31",
+        "narrower_terms": "0/31",
+        "related_terms": "2/31"
+      }
+    },
+    "procedure": {
+      "total": 16,
+      "coverage": {
+        "action_name": "0/16",
+        "steps": "0/16",
+        "inputs": "0/16",
+        "outputs": "0/16",
+        "constraints": "0/16",
+        "example_works": "0/16",
+        "historical_context": "0/16"
+      }
+    },
+    "event": {
+      "total": 15,
+      "coverage": {
+        "date": "11/15",
+        "location": "8/15",
+        "participants": "1/15",
+        "cause": "1/15",
+        "result": "11/15",
+        "associated_works": "0/15",
+        "source_basis": "0/15"
+      }
+    },
+    "carrier": {
+      "total": 4,
+      "coverage": {
+        "carrier_type": "0/4",
+        "material": "0/4",
+        "inscribed_text": "0/4",
+        "collection": "0/4",
+        "dimensions": "0/4"
+      }
+    },
+    "device": {
+      "total": 4,
+      "coverage": {
+        "device_type": "0/4",
+        "inventor": "0/4",
+        "year": "0/4",
+        "power_source": "0/4",
+        "related_works": "0/4"
+      }
+    },
+    "period": {
+      "total": 4,
+      "coverage": {
+        "period_type": "0/4",
+        "start_year": "0/4",
+        "end_year": "0/4",
+        "region": "0/4",
+        "related_events": "0/4"
+      }
+    },
+    "movement": {
+      "total": 11,
+      "coverage": {
+        "movement_type": "0/11",
+        "period_active": "0/11",
+        "key_persons": "0/11",
+        "key_works": "0/11",
+        "key_publications": "0/11"
+      }
+    },
+    "symbol": {
+      "total": 7,
+      "coverage": {
+        "symbol_type": "1/7",
+        "creator": "1/7",
+        "year": "1/7",
+        "owner": "1/7",
+        "visual_features": "1/7"
+      }
+    },
+    "series": {
+      "total": 4,
+      "coverage": {
+        "series_type": "0/4",
+        "start_year": "0/4",
+        "end_year": "0/4",
+        "organizer": "0/4",
+        "editions": "0/4"
+      }
+    },
+    "infrastructure": {
+      "total": 2,
+      "coverage": {
+        "infrastructure_type": "0/2",
+        "route": "0/2",
+        "year": "0/2",
+        "operator": "0/2",
+        "related_places": "0/2"
+      }
+    }
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "verification_state_conflicts": [],
+  "unverified_by_type": {},
+  "migration_todo_sources": [],
+  "obsidian_syntax": [],
+  "local_file_issues": [],
+  "markdown_link_issues": [],
+  "duplicate_basenames": {},
+  "disambiguation": {
+    "duplicate_basenames": 0,
+    "duplicates_with_disambiguation": 0,
+    "duplicates_without_disambiguation": 0
+  },
+  "growth_candidate_signals": {
+    "unknown_type_dirs": [],
+    "duplicate_basename_groups": 0,
+    "type_candidate_rows": 3,
+    "dimension_candidate_rows": 1
+  },
+  "dataflow_issues": [
+    "2020-margolin-whd1-ch01-prehistory: missing processing directory",
+    "2020-margolin-whd1-ch02-early-civilizations: missing processing directory",
+    "2020-margolin-whd1-ch03-classical-byzantium: missing processing directory",
+    "2020-margolin-whd1-ch04-medieval-europe-islam: missing processing directory",
+    "2020-margolin-whd1-ch05-asia-africa-americas: missing processing directory",
+    "2020-margolin-whd1-ch06-renaissance-ottoman: missing processing directory",
+    "2020-margolin-whd1-ch07-cultural-exchange: missing processing directory",
+    "2020-margolin-whd1-ch08-industrial-revolution: missing processing directory",
+    "2020-margolin-whd1-ch09-exhibition-era-britain: missing processing directory",
+    "2020-margolin-whd1-ch10-arts-and-crafts: missing processing directory",
+    "2020-margolin-whd1-ch11-exhibition-era-europe: missing processing directory",
+    "2020-margolin-whd1-ch12-art-nouveau: missing processing directory",
+    "2020-margolin-whd1-ch13-america: missing processing directory",
+    "2020-margolin-whd1-ch14-canada-australia-nz: missing processing directory",
+    "2020-margolin-whd1-ch15-early-industrialization: missing processing directory",
+    "2020-margolin-whd1-ch16-asia-africa-preindustrial: missing processing directory",
+    "2020-margolin-whd1-ch17-euro-american-modern: missing processing directory",
+    "2020-margolin-whd1-ch18-avant-garde: missing processing directory",
+    "2020-margolin-whd1-ch19-world-war-one: missing processing directory",
+    "2020-margolin-whd1-frontmatter: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
+    "2020-margolin-whd1-frontmatter: compact-v4 missing output_hashes.summary.md does not match",
+    "2020-margolin-whd2-ch20-soviet-union: missing processing directory",
+    "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
+    "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.summary.md does not match",
+    "2020-margolin-whd2-ch22-france: missing processing directory",
+    "2020-margolin-whd2-ch23-britain: missing processing directory",
+    "2020-margolin-whd2-ch24-western-southern-europe: missing processing directory",
+    "2020-margolin-whd2-ch25-central-eastern-europe: missing processing directory",
+    "2020-margolin-whd2-ch26-scandinavia: missing processing directory",
+    "2020-margolin-whd2-ch27-italy-germany-ussr-portugal: missing processing directory",
+    "2020-margolin-whd2-ch28-america: missing processing directory",
+    "2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil: missing processing directory",
+    "2020-margolin-whd2-ch30-latin-america-chile-argentina: missing processing directory",
+    "2020-margolin-whd2-ch31-commonwealth: missing processing directory",
+    "2020-margolin-whd2-ch32-near-middle-east: missing processing directory",
+    "2020-margolin-whd2-ch33-africa: missing processing directory",
+    "2020-margolin-whd2-ch34-asia-india-burma: missing processing directory",
+    "2020-margolin-whd2-ch35-asia-china-siam: missing processing directory",
+    "2020-margolin-whd2-ch36-asia-japan: missing processing directory",
+    "2020-margolin-whd2-ch37-world-war-two: missing processing directory",
+    "2020-margolin-whd2-introduction: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
+    "2020-margolin-whd2-introduction: compact-v4 missing output_hashes.summary.md does not match"
+  ],
+  "snapshot_disclaimer_missing": [],
+  "current_health_exists": true,
+  "governance_backlog_exists": true,
+  "chunk_meta": {
+    "total_chunks": 0,
+    "chunk_meta_missing": 0
+  },
+  "evidence_ref": {
+    "sources_with_evidence_ref": 247,
+    "sources_without_evidence_ref": 6,
+    "evidence_ref_resolvable": 145,
+    "evidence_ref_broken": 102
+  },
+  "claim_traceability": {
+    "claim_registry_exists": true,
+    "total_claims": 0,
+    "claims_with_source": 0,
+    "claims_with_source_span": 0,
+    "claims_with_supports": 0,
+    "claims_with_supported_by": 0,
+    "claims_with_statement_en": 0
+  },
+  "relation_traceability": {
+    "relation_index_exists": true,
+    "explicit_relations": 184,
+    "explicit_relations_with_evidence": 184
+  },
+  "source_hash": {
+    "total_sources": 0,
+    "source_hash_missing": 0,
+    "source_hash_drift": 0,
+    "declared_source_assets": 0,
+    "metadata_files": 0,
+    "reopened_packages": [],
+    "missing_sample": [],
+    "drift_sample": []
+  },
+  "verification_schema": {
+    "missing_evidence_status": {
+      "count": 0,
+      "files": []
+    },
+    "missing_verification_level_when_not_tentative": {
+      "count": 0,
+      "files": []
+    }
+  },
+  "recall_quality": {
+    "total_chapters": 3,
+    "chapters_without_candidate": [],
+    "chapters_without_decision": [],
+    "chapters_without_recall": [],
+    "semantic_maps_with_unresolved": [],
+    "manifests_scaffolded": 0
+  },
+  "semantic_artifact_integrity": {
+    "metric_label": "语义工件完整性",
+    "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
+    "total_chapters": 3,
+    "chapters_without_reading_ledger": [],
+    "chapters_without_continuity_map": [],
+    "chapters_without_semantic_stitch_log": [],
+    "chapters_without_source_structure_map": [],
+    "chapters_without_extraction_coverage_matrix": []
+  },
+  "semantic_acceptance": {
+    "metric_kind": "unscored_agent_semantic_acceptance",
+    "total_packages": 3,
+    "legacy_packages_without_acceptance": 0,
+    "legacy_sample": [],
+    "accepted": 0,
+    "accepted_with_findings": 3,
+    "pending_or_invalid": 0,
+    "reopened_source_drift": 0,
+    "packages": [
+      {
+        "package": "04-processing/2020-margolin-whd1-frontmatter",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:2210118f592725b3ac16699b88267025b3b9a7699d0270e6223f2c96f597b59f",
+        "omission_count": 0,
+        "acceptance_boundary": "Agent 对五份来源全文逐段复读；发现为 OCR 噪声（toc 表格、序号错位）与个别专名译法不确定，均已在 KU/语义单元记录，未构成知识遗漏。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch21-weimar",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:2a5e3ffd6f74bc09d285a07ecf83a386f8ee5eb26d4532db93efb2c07cacadcc",
+        "omission_count": 0,
+        "acceptance_boundary": "Agent 对第21章全文（595行）逐段复读；发现为宝马成立年、普利茅斯归属、Gebrauchsgraphik创刊年、同刊异译、利霍茨基国籍表述、梅赴苏纪年等中译疑误，均已记录，未构成知识遗漏。次要人物未建条目为有意的规模裁决，事实保留于摘要。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-introduction",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:0135747e194cf6f3ddc7795366425193138586936e2f7cdbb8964ddaa5d2841c",
+        "omission_count": 0,
+        "acceptance_boundary": "Agent 对导论全文逐段复读；发现为'1929年希特勒与苏联签署和平协定'的纪年疑误与卷二出版铭缺失，均已记录，未构成知识遗漏。"
+      }
+    ]
+  },
+  "rule_drift": {
+    "findings": 0,
+    "details": []
+  },
+  "architecture_drift": {
+    "deprecated_type_drift": 0,
+    "deprecated_details": {},
+    "hierarchy_version": "v1.0.0",
+    "hierarchy_has_old_type_refs": false,
+    "hierarchy_has_old_statistics": false
+  },
+  "translation_health": {
+    "persons": {
+      "total": 41,
+      "coverage": {
+        "name_original": "41/41",
+        "language_original": "40/41",
+        "name_zh": "41/41",
+        "translation_status": "40/41"
+      }
+    },
+    "institutions": {
+      "total": 31,
+      "coverage": {
+        "name_original": "20/31",
+        "language_original": "20/31",
+        "name_zh": "20/31",
+        "translation_status": "20/31"
+      }
+    },
+    "works": {
+      "total": 18,
+      "coverage": {
+        "title_original": "9/18",
+        "language_original": "9/18",
+        "name_zh": "9/18"
+      }
+    },
+    "publications": {
+      "total": 30,
+      "coverage": {
+        "title_original": "22/30",
+        "language_original": "22/30",
+        "name_zh": "22/30"
+      }
+    },
+    "terms": {
+      "total": 31,
+      "coverage": {
+        "term_original": "11/31",
+        "language_original": "0/31",
+        "name_zh": "11/31",
+        "translation_status": "11/31"
+      }
+    }
+  },
+  "translation_index_integrity": {
+    "index_exists": true,
+    "expected": 151,
+    "indexed": 151,
+    "declared_total": 151,
+    "missing": [],
+    "stale": [],
+    "duplicate": [],
+    "declared_total_mismatch": false
+  },
+  "relation_health": {
+    "relation_index_exists": true,
+    "relation_index_total": 529,
+    "explicit_relation_count": 184,
+    "inferred_relation_count": 345,
+    "migrated_from_related_count": 0,
+    "weak_inference_count": 0,
+    "weak_evidence_count": 0,
+    "needs_evidence_count": 0,
+    "relation_type_coverage": "38/74"
+  },
+  "output_file_back": {
+    "total_outputs": 2,
+    "status_counts": {
+      "candidates_deferred": 2
+    },
+    "deferred": 2
+  },
+  "runtime_artifact_retention": {
+    "files": 66,
+    "r1_provenance": 66,
+    "r2_validated": 0,
+    "review_required": 0,
+    "ephemeral_residue": 0,
+    "duplicate_capacity_signal": 0,
+    "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
+  },
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 93,
+    "rule_authority": 20,
+    "frontmatter": 0,
+    "verification_semantics": 20,
+    "traceability": 8,
+    "dataflow": 0,
+    "report_freshness": 10,
+    "engineering_safety": 5,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_structure_quality": {
+    "score_kind": "knowledge_schema_and_state_integrity",
+    "max_score": 65,
+    "total": 65,
+    "disambiguation": 15,
+    "type_correctness": 10,
+    "enum_validity": 10,
+    "verification_coverage": 10,
+    "recommended_fields": 10,
+    "hierarchy_assignment": 10
+  },
+  "evidence_quality": {
+    "score_kind": "evidence_chain_integrity",
+    "max_score": 55,
+    "total": 54,
+    "evidence_ref_coverage": 19,
+    "chunk_meta_completeness": 15,
+    "source_hash_completeness": 10,
+    "verification_schema_coverage": 10
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 253,
+    "source_count_distribution": {
+      "multi_source": 73,
+      "single_source": 174,
+      "zero": 6
+    },
+    "confidence_distribution": {
+      "low": 7,
+      "medium": 246
+    },
+    "consensus_distribution": {
+      "tentative": 253
+    },
+    "evidence_status_distribution": {
+      "source_backed": 247,
+      "unverified": 6
+    },
+    "isolated_units": {
+      "count": 119,
+      "sample": [
+        "carriers/clay-tablet.md",
+        "carriers/oracle-bone-fragment.md",
+        "carriers/papyrus-scroll.md",
+        "devices/plow.md",
+        "devices/potters-wheel.md",
+        "devices/printing-press.md",
+        "devices/teotihuacan-clay-molds.md",
+        "events/may-fourth-movement.md",
+        "events/meiji-restoration.md",
+        "events/treaty-of-versailles-signing.md",
+        "infrastructures/canadian-pacific-line.md",
+        "infrastructures/london-underground-lines.md",
+        "institutions/british-east-india-company.md",
+        "institutions/canadian-pacific-railway.md",
+        "institutions/dada-club.md",
+        "institutions/exhibition-organizing-committee.md",
+        "institutions/haw-par-brothers.md",
+        "institutions/kuomintang.md",
+        "institutions/london-underground.md",
+        "institutions/museum-of-modern-art.md",
+        "institutions/nazi-party.md",
+        "institutions/peoples-commissariat-of-enlightenment.md",
+        "institutions/vienna-secession.md",
+        "movements/bauhaus-style.md",
+        "movements/dada.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {}
+    },
+    "candidate_inventory": {
+      "total": 150,
+      "by_origin_type": {
+        "source": 150
+      },
+      "by_candidate_type": {
+        "hierarchy_change": 16,
+        "unit": 134
+      },
+      "by_state": {
+        "applied": 150
+      },
+      "by_lifecycle_class": {
+        "terminal": 150
+      }
+    },
+    "research_debt": {
+      "single_source_units": 174,
+      "tentative_units": 253,
+      "low_confidence_units": 7,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 0
+    }
+  },
+  "content_quality": {
+    "metric_kind": "deterministic_content_integrity",
+    "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
+    "empty_body": 0,
+    "empty_frontmatter_values": 0,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format_issues": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0,
+    "total_files": 253,
+    "total_findings": 0
+  }
+}

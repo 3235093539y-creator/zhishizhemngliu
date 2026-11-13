@@ -1,0 +1,719 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch30-latin-america-chile-argentina
+  volume: 2
+  chapter_no: 30
+  chapter_zh: "第30章 拉丁美洲：智利、阿根廷"
+  pkg_file: ch30-latin-america-chile-argentina.md
+  file_prefix: ch30
+  translation_issues:
+    - "章题写作“哥伦比亚、委内瑞拉和乌拉土”，“乌拉土”应为“乌拉圭”，属排版/译名错误。"
+    - "第447行把“巴特列·奥多涅斯”（Battle y Ordóñez）译作“奥特洛斯战役（Battle y Ordóñez）”，把人名误作战役名，并把 Batlle 拼作 Battle。"
+    - "同一人名前后译法不一：“何塞·巴特列·奥多涅斯”（第413行）与“奥特洛斯战役”（第447行）；“伊瓦涅斯”（第13行起）与“伊巴涅斯”（第55行）并存。"
+    - "贝雷塔一人两处生卒年矛盾：第433行作“米洛·贝雷塔（Mira Beretta, 1875—1935）”，第459行作“米洛·贝雷塔（Milo Beretta, 1881—1935）”；名字 Mira/Milo 亦不一致。"
+    - "男性雕塑家 Virginio Arias 被译作“弗吉尼亚·阿里亚斯”（第67行），建筑师 Virginio Colombo 译作“弗吉尼亚·科伦坡”（第189行），“弗吉尼亚”为女性名，属性别误译。"
+    - "第447行“其计划确认并延展了‘奥特洛斯战役’的前期愿景”一句系承上误译，语义无法读通。"
+  debt:
+    - "智利、哥伦比亚、委内瑞拉、乌拉圭四国的工业产量与关税数据正文仅零星提及（如1915年7800余家工厂、哥伦比亚咖啡出口3%份额），未与统计年鉴核对，保持源内表述。"
+    - "本章多数人物生卒年正文未给出（如马泽西、卡拉斯科、佩罗蒂），未外部补全。"
+    - "阿根廷1930年政变、乌拉圭工作大学等条目仅作背景叙述，未单独立 KU。"
+
+blocks:
+  - [1, "章题与智利政治经济（1900—1941）"]
+  - [23, "智利私营企业的出现"]
+  - [45, "智利政府对工业的支持"]
+  - [59, "智利行业与应用艺术教育"]
+  - [89, "智利平面设计：印刷与排版"]
+  - [97, "智利期刊与书籍出版"]
+  - [130, "智利广告、标识与海报"]
+  - [168, "智利左翼图形"]
+  - [178, "阿根廷：移民、外资与早期工业"]
+  - [222, "阿根廷插图杂志与报纸"]
+  - [245, "阿根廷广告、马泽西与电影海报"]
+  - [263, "阿根廷书籍设计"]
+  - [279, "哥伦比亚：工业化初步努力"]
+  - [303, "哥伦比亚1910年独立百年与后续工业化"]
+  - [321, "哥伦比亚手工艺人培训与平面设计"]
+  - [357, "委内瑞拉政治经济"]
+  - [373, "委内瑞拉杂志、报纸与书籍"]
+  - [397, "委内瑞拉广告"]
+  - [409, "乌拉圭：政治经济与“美术圈”"]
+  - [425, "乌拉圭地域主义及其反对意见"]
+  - [435, "乌拉圭工业学校"]
+  - [453, "乌拉圭平面设计：广告、杂志、书籍"]
+  - [475, "参考文献评述"]
+  - [479, "图书与文章目录"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch30-b01]
+    summary: "1900年起智利致力于议会制民主，硝石矿工成为新工人阶级基础：1909年成立智利工人联合会（FOCh），1912年雷卡瓦伦创办社会主义工人党，1922年改组为智利共产党。一战前英德为最大投资者，智利靠硝酸盐出口并大量进口消费品；战后转向进口替代，美国自1920年代取代英德。1925年新宪法实行政教分离与承认工人组织权，1927年伊瓦涅斯操纵选举上台并镇压工会与左派，1931年出逃阿根廷；1932年亚历山德里重掌政权，左派与温和派组成人民阵线，1938年激进党的阿吉雷尔·塞尔达当选，1939年创立智利经济发展局（CORFO），以国家资本主义推进工业化。同期本土法西斯团体（1932年MNS、1938年PNF、1940年国家社会主义运动）以制服、街头示威与自办报纸宣传；1941年里奥斯继任后经CORFO促成国家电力、国家石油与太平洋钢铁三家国企，瓦奇巴托钢铁厂投产。"
+    uncertainty: "正文未给出1938年人民阵线得票、CORFO初始资本等数据。"
+  - id: su-2
+    blocks: [ch30-b02, ch30-b03]
+    summary: "智利工业化由1879—1883年南美太平洋战争的军需订单推动，1811年成立的军工厂FAMAE是主要武器制造商。1883年工业促进协会（SFF）成立，办工业培训学校、鼓励参加国际展览并主张高关税，正文称其在一定程度上堪比德意志制造联盟但缺少艺术家参与；1904年SFF主办工农业展览，1910年借独立百年庆典推广国货。1894年成立的金属加工企业后改名国立容器及搪瓷器皿厂，1912年斯密斯·龙顿合并床具厂组成CIC；1886年国有铸造厂造出智利第一台机车，1887年智利社会铸造厂造出第126号机车，因政府订单不连续未能形成装配线。1915年智利有7800多家工厂，满足约80%国内消费需求；1920年代起美国公司（福特、通用、胜家、RCA）以子公司与装配厂方式主导大规模私营工业。1887年政府设工业和公共工程部，1927年伊瓦涅斯设发展部与制造业总局，并与SFF合作实行关税保护；1929年塞维利亚伊比利亚美洲博览会与1939年纽约世博会的智利馆分别委托马丁内斯、史密斯-米勒设计，由莫里监督装饰，展示矿业模型与马普切工艺品。1939年CORFO以美国进出口银行资金向重工业与消费品企业放贷（MADESMA、MADECO等），推进进口替代。"
+    uncertainty: ""
+  - id: su-3
+    blocks: [ch30-b04]
+    summary: "1849年智利政府在圣地亚哥创办艺术和贸易学院，培养铸造、锅炉、木工与电工等工种；1905年该校教授与建筑师、工程师创办月刊《工业艺术》。1927年该校课程随教育改革修订并增设工业工程师课程。同年成立的美术学院1904年起争论艺术如何转化为生产，1907年在院长阿里亚斯支持下创办装饰艺术学校，课程仿法国体系。1928年伊斯米特关闭装饰艺术学院，改建为课程与智利经济需要相联系的应用艺术学院，设陶瓷、玻璃、编织、金属、金匠、木工、装饰雕塑、平面艺术等工作室，并把马普切与民俗纳入教学。1931年古铁雷斯出版《智利土著绘画》，从土著陶器提取可用于工业品与建筑装饰的图案。1929年起佩罗蒂任院长二十余年，主张艺术是大众的、纯艺术与应用艺术无区别；评论认为其毕业生对工业影响有限，但智利海报设计成为两次世界大战间拉美最强院校之一。"
+    uncertainty: "正文“直到1928年，智利才有了第一所应用艺术学院”与1849年艺术和贸易学院、1907年装饰艺术学校的叙述存在口径张力，疑为“正规应用艺术学院”之谓。"
+  - id: su-4
+    blocks: [ch30-b05, ch30-b06]
+    summary: "19世纪末智利约有200家印刷厂，最大三家为塞万提斯印刷、巴塞罗那平版印刷与社会宇宙平版印刷，字体与插图多来自英法；1892年《杂志印刷》《图文新闻》由西班牙移民拉莫斯·乔托尔纳编辑，介绍照相凸版等新技术。印刷工人自1878年《排版人》起组织工会，1892年成立智利印刷艺术总会，1921年成立全国性智利印刷工人联合会。1910年前智利有400多种报刊，1923年增至700多种；1897年《小丑》为第一份用照相制版印刷的插图杂志，弗雷与罗哈斯是首批商业艺术家。1905年爱德华兹·马克-克鲁尔创办蜿蜒出版社，1907年推出全彩低价《蜿蜒》杂志，聘法国艺术家杜弗雷斯任艺术总监，汇聚弗拉多利、佐尔齐、马丁、博佐、迪兰等插画与漫画家；1919年出版社售予赫夫曼。书籍出版方面多数出版商不重视封面设计，仅纳西门托出版社重视印刷与排版；1936年埃尔西利亚出版社目录已有800多个书名，1937年卡拉斯科为智利作家图书馆设计封面，1940年波兰移民阿姆斯特专任蜿蜒出版社艺术总监。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch30-b07, ch30-b08]
+    summary: "1900年智利已形成发达广告文化，1906年首家广告公司南美洲开业；1928年博菲尔开设广告工作室，1935年与爱德华兹合并为博菲尔-爱德华兹公司，同行还有芬克宣传公司、彼得罗维奇与鲁克·阿隆广告公司。商标在1920—1930年代流行，塞尔为圣卡洛琳娜葡萄园设计商标。海报方面，1906年罗哈斯为两家茶业公司设计平版海报，1916年乔治以平面化人物赢得学生海报比赛，其后卡韦松连续三年获奖并赴巴黎学习，1928年在美术学院开设智利第一个装饰构成与海报设计工作室，后因学院关闭而终止；1930年代初科尔特斯在应用艺术学院讲授海报设计，主张海报首先是设计而非插图。1930年代毕业生阿德里亚佐拉、特龙科斯、纳蒂诺等成为海报主力，莫里为最活跃者；1930年代末奥地利移民戈德曼与捷克斯洛伐克移民奥塔带来现代风格。左翼图形延续19世纪形式，社会党、共产党等团体各有机关报刊；马科斯为社会主义青年联合会设计海报，借鉴俄国革命、墨西哥与西班牙内战图形；莫里、萨格雷多、纳蒂诺、奥维多等共产党设计师中，莫里保持欧式概念化风格，1940年为《世纪》复刊设计剪影呼喊的海报，奥维多创办北方工作室以丝网印刷制作廉价海报。"
+    uncertainty: ""
+  - id: su-6
+    blocks: [ch30-b09, ch30-b10]
+    summary: "世纪之交阿根廷拥有拉美最大中产阶级，但工业在一战前发展缓慢，1914年三分之二工业企业为外资所有；英国公司建铁路、电车、肉类包装并设哈罗兹分公司。1883年创立的阿尔帕戈塔斯以帆布黄麻便鞋起家，1907年扩至巴西，1933年改用硫化橡胶鞋底。1910年五月革命百年博览会在布宜诺斯艾利斯举办，设工业馆与外国馆，贾诺蒂、科伦坡等意大利建筑师设计了新艺术风格展馆并留下大量城市别墅，其特征为彩色玻璃与铁艺。20年代工业在阿根廷工业联盟推动下发展，1924年通用汽车输入雪佛兰双辉腾，次年建装配线并推出“特别阿根廷”车型；1928年该底盘被用于本土设计的公共汽车“集体”。1929年股市暴跌重创出口，1930年军事政变后军人执政至二战结束，1946年庇隆当选。家具多作为建筑组成部分：布斯蒂略1939年设计李奥-李奥宾馆并与“孔德小组”合作室内与家具，1939年让-米歇尔·弗兰克加入并设计“大象椅”；阿科斯塔1929年到阿根廷，设计悬臂钢管椅并影响建筑教育。1938—1939年南方集团设计BKF椅；1905年社会党人创立工人住房合作社，建廉价住宅与“超级合作”超市网络，1934年举办理想家居展。1939年纽约世博会阿根廷馆由安斯与伯格合作设计，以纪念塔与彩色字母塑造工业国形象。布宜诺斯艾利斯插图杂志以1890年创刊、1898年移师本地的《面孔与面具》为楷模，1912年刊出最早连环画；曹、西里奥等艺术家奠定其图像水准；海恩斯创办《家》《世界》等刊物与报纸；《我们》《马丁·费罗》《棱镜》《弓》《南方》等文学刊物与明晰出版社、洛萨达出版社共同构成出版生态。"
+    uncertainty: "正文称“1880年它才正式成为阿根廷的首都”与通常“1880年联邦化”表述相近但未给出处。"
+  - id: su-7
+    blocks: [ch30-b11, ch30-b12]
+    summary: "阿根廷广告随日报周刊数量增长而成熟，史蒂伯格与特拉维萨将其演变概括为19世纪轶事插图、新艺术、1920—1930年代美国装饰艺术与写实绘画三阶段。法国海报艺术家马泽西1927—1932年旅居布宜诺斯艾利斯，开设马泽西海报出版社，为拜耳、克罗斯利、克兰芬、季里奥、阿尔帕戈塔斯等客户创作，以平版色彩、手绘字体与情感意象提供全新视觉语汇；其前学生波卡西莱短期合作。电影海报与卡片质量较低，多为明星照片加线框；1896年卢米埃影片在布宜诺斯艾利斯上映，1899年阿根廷拍摄第一部无声纪录片。书籍设计方面，1936年阿根廷已成为世界最大西班牙语书籍出版国；多数印刷厂工人是无政府主义者，社会主义、无政府主义与构成主义观念随移民进入。1922年萨莫拉创办明晰出版社，先出《思想家》平价译丛，1926年创办杂志《明晰》，封面采用法国《明晰》报头式样；1938年洛萨达出版社成立，罗西任艺术总监并设计《普拉特罗和我》封面；塞亚内1939年起为艾莫西出版社设计系列书籍，1943年创办诺瓦出版社与《文学邮件》。"
+    uncertainty: ""
+  - id: su-8
+    blocks: [ch30-b13, ch30-b14, ch30-b15]
+    summary: "哥伦比亚在1899—1902年千日战争中进入20世纪，1903年议会拒绝巴拿马运河方案后巴拿马分离。咖啡主导经济，1904—1909年总统雷耶斯·佩雷托以高关税、电力引入扶植工业，1907年麦德林柯特耶尔纺织厂等受其支持。经济由数千小作坊构成，巴拿马帽多由女性手工编织，1892年出口约32万顶；安蒂奥基亚与桑坦德有大量编织车间。1907年雷耶斯设百年纪念委员会，1910年独立百年博览会在波哥大举办，设工业馆与机械馆（仿1889年巴黎机器展廊），工业馆由桑斯设计，展品以纺织品为最突出。此后工厂增长集中于波哥大与麦德林，实业家研读泰勒与法约尔；1925—1930年进口困难推动进口替代。手工艺教育自1870年代起在传统工艺与现代行业课程间摇摆，1904年雷耶斯设装饰工业艺术专业学校，首任校长圣塔·马利亚。平面设计方面，伦多、墨西亚等人在1910年成立的麦德林美术学院受训并创办“洛斯·潘尼达斯”；1910年周刊《图形》推动广告，1911年《天气》创刊，1916年《科洛莫斯》创刊；1924年柯塔巴科设广告部由波萨达·埃切维里任艺术总监；1925年伦多为“北美印第安人”卷烟设计包装，墨西亚为弗里斯克拉设计广告并被梅迪纳视为哥伦比亚早期广告里程碑。1938年玻利瓦尔运动会的海报由特鲁希略·马格纳特创作，他同时任《印度杂志》《铃铃》艺术总监；马丁内斯·德尔加多则为《文化》《印刷》工作。"
+    uncertainty: "正文称哥伦比亚“约占世界咖啡出口3%的份额”，数值疑为排版或换算误差，未核。"
+  - id: su-9
+    blocks: [ch30-b16, ch30-b17, ch30-b18]
+    summary: "委内瑞拉19世纪至20世纪长期由塔奇拉州军阀统治：1899年卡斯特罗接管政府，1909年戈麦斯继位并铁腕统治至1935年。1920年代戈麦斯开发石油，标准石油、壳牌与海湾石油几乎买下全部资源，石油收入抬高进口消费却削弱本土工业动力；1930年代委内瑞拉成为拉美最富国家与世界最大石油出口国之一。戈麦斯死后洛佩斯·孔特雷拉斯允许一年自由主义改革，改组美术学院为加拉加斯造型艺术与应用艺术学院并设应用艺术科；1938年启动三年计划，并为1939年纽约世博会委托斯基德莫尔&奥因斯与莫尔斯设计现代主义展馆，室内由洛佩斯·梅德兹设计。1941年梅迪亚纳·安加里塔继任，允许政党活动并赋予妇女投票权。平面设计方面，《插图跛子》（1892—1915）为烟草厂促销刊物，印刷精美；德国移民施莱格特的商业平版印刷和活板印刷首次印出委内瑞拉四色封面；1919年德·古鲁萨加创办瓦加斯活版印刷，1925年推出《精英》，1930年儿童杂志《鹦鹉》；马丁内斯（笔名“莱昂”）与皮门特尔1923年创办《面具》并批评戈麦斯政权，1912年其文章促成“美术圈”成立；里奥罗·奥拉马斯编辑《鹦鹉》并为《精英》与精英出版社设计封面，克鲁兹-迭斯称其为委内瑞拉第一位平面设计师。广告方面，1921年桑塔纳开设首家广告工作室，1924年阿尔法与里奥罗·奥拉马斯创办“图形总和”，1925年委内瑞拉公共广告公司率先做户外广告，1938年弗里亚斯创办ARS广告并按美国模式分设广播、电影、海报与新闻部门。"
+    uncertainty: ""
+  - id: su-10
+    blocks: [ch30-b19, ch30-b20, ch30-b21, ch30-b22]
+    summary: "乌拉圭以牛肉、皮革与羊毛出口为主，1900年人口不足百万，一战起才逐步自给；意大利移民工匠在蒙得维的亚建立家具、铁艺、彩色玻璃与瓷砖作坊。巴特列·奥多涅斯1903—1907、1911—1915年两度任总统并主导政治至1929年去世，推行分权宪法修正与工业艺术教育。1905年商人、知识分子与艺术家成立“美术圈”，设石膏、铁工、木工与建筑装饰工作室并教授平面艺术，首任校长埃雷拉；其毕业生形成现代艺术运动普兰西莫，1923年起该团体停办装饰艺术课程。1915年建筑学院引入装饰艺术课程；国立工艺美术学院在菲加里任内（1915—1917）引入土著设计研究，1916年举办区域艺术展，菲加里因理性主义批评去职。1916年政府立法设高等工业教育委员会，由菲加里、后由维亚勒领导，在蒙得维的亚建建筑、装饰艺术与妇女工业三所学校，并出版《工作》杂志；1942年成立工作大学。广告与刊物方面，蒙得维的亚广告业依托“美术圈”与工业学校毕业生发展；1916年《世界年鉴》、1919年《乌拉圭世界》先后创刊，后者以摄影为特色并聘顶尖摄影师；文学刊物《羽毛》尝试国际平面语汇收效甚微；托雷斯-加西亚1934年回国创立建筑艺术协会并自行设计书籍字体，1944年创办《瑞莫乌多》。"
+    uncertainty: "正文将巴特列·奥多涅斯误作“奥特洛斯战役”，本摘要按人物处理，见 translation_issues。"
+  - id: su-11
+    blocks: [ch30-b23, ch30-b24]
+    summary: "作者说明本章所依据的研究文献：智利工业化参考基尔希《传统社会中的工业发展》与卡斯蒂略·埃斯皮诺萨关于智利大学应用艺术学院（1928—1968）的著作与论文；智利平面设计史主要依据阿尔瓦雷斯·卡塞利的《智利平面设计史》与《智利：注册商标》，政治图形依据埃斯皮诺萨《拳头和字体》，海报依据戈多伊《智利海报史》；阿根廷部分参考《明晰：先锋队的奋斗》展览目录，哥伦比亚参考梅迪纳《哥伦比亚20年代和30年代的艺术》，委内瑞拉参考阿玛斯·阿隆索《平面设计在委内瑞拉》，乌拉圭参考展览目录《二十：乌拉圭项目》。其后按国别列出图书与文章书目。"
+    uncertainty: ""
+
+kus:
+  - t: place
+    slug: chile
+    title: 智利（Chile）
+    en: Chile
+    sub: country
+    desc: "南美洲国家。19世纪末在北部硝石矿区形成新的工人阶级，20世纪上半叶经历议会民主、军人独裁与人民阵线的交替。本章以智利为拉丁美洲国家干预工业化的案例，叙述其从出口导向转向进口替代的过程。"
+    core:
+      - [period, "1900—1946"]
+      - [key_export, 硝酸盐、铜]
+      - [state_agency, 智利经济发展局（CORFO）]
+    tags: [拉丁美洲, 进口替代, 国家资本主义]
+    src: [[7, 21], [45, 57]]
+    dim: E
+    theme: E.1
+    role: regional_overview
+    topics:
+      - [design-under-political-economy, regional_overview]
+    rel:
+      - [sociedad-de-fomento-fabril, contains, "1883年成立的全国性工业家组织"]
+      - [corporacion-de-fomento-de-la-produccion, contains, "1939年设立的国家工业金融机构"]
+    su: [su-1, su-2]
+
+  - t: institution
+    slug: sociedad-de-fomento-fabril
+    title: 工业促进协会（Sociedad de Fomento Fabril）
+    en: Sociedad de Fomento Fabril
+    sub: association
+    desc: "1883年成立的智利实业家组织，创办工业培训学校、推动企业参加国际展览，并主张高进口税以抵御外国竞争。正文称其在一定程度上堪比德意志制造联盟，但因应用艺术在智利发展不足而缺少艺术家参与。"
+    core:
+      - [founded, "1883"]
+      - [functions, 工业培训学校、国际展览、关税保护]
+      - [contrast, 缺少应用艺术家参与]
+    tags: [行业协会, 关税保护, 工业教育]
+    src: [[27, 29], [49, 49]]
+    dim: E
+    theme: E.1
+    role: key_institution
+    topics:
+      - [design-under-political-economy, key_institution]
+    rel:
+      - [chile, located_at, "智利全国性工业家组织"]
+      - [deutscher-werkbund, overlaps_with, "正文称SFF在一定程度上堪比德意志制造联盟，但没有艺术家参与"]
+      - [carlos-ibanez-del-campo, associated_person, "伊瓦涅斯任内与其在关税问题上密切合作"]
+    su: [su-2]
+
+  - t: person
+    slug: carlos-ibanez-del-campo
+    title: 卡洛斯·伊瓦涅斯·德尔坎波（Carlos Ibáñez del Campo）
+    en: Carlos Ibáñez del Campo
+    sub: military
+    desc: "智利军人、政治家，1927年操纵选举上台，1931年因大萧条冲击出逃阿根廷。任内设立发展部与制造业总局，与工业促进协会合作实行关税保护，发起“选择智利产品”运动并推行教育改革，同时镇压工会与左派。"
+    core:
+      - [term, "1927—1931"]
+      - [agencies, 发展部、制造业总局]
+      - [campaign, “选择智利产品”标识运动]
+    tags: [独裁, 关税保护, 进口替代]
+    src: [[13, 17], [47, 57]]
+    dim: E
+    theme: E.1
+    role: historical_context
+    topics:
+      - [design-under-political-economy, historical_context]
+    rel:
+      - [chile, ruler_of, "1927—1931年任总统，1931年辞职出逃阿根廷"]
+      - [sociedad-de-fomento-fabril, associated_institution, "任内与该协会在关税保护上密切合作"]
+    su: [su-1, su-2]
+
+  - t: institution
+    slug: corporacion-de-fomento-de-la-produccion
+    title: 智利经济发展局（Corporación de Fomento de la Producción）
+    en: Corporación de Fomento de la Producción
+    sub: government_body
+    desc: "1939年由总统阿吉雷尔·塞尔达创立的智利国家经济发展机构，最初为大地震灾民提供救济，随后向各经济部门企业放贷。资金大量来自美国进出口银行，重点在重工业与国内消费品生产，推进进口替代进程。"
+    core:
+      - [founded, "1939"]
+      - [founder, 佩德罗·阿吉雷尔·塞尔达]
+      - [borrowers, MADESMA、MADECO等金属与消费品企业]
+    tags: [国家资本主义, 进口替代, 工业贷款]
+    src: [[17, 17], [57, 57]]
+    dim: E
+    theme: E.1
+    role: key_institution
+    topics:
+      - [design-under-political-economy, key_institution]
+    rel:
+      - [chile, located_at, "国家级工业发展与信贷机构"]
+      - [sociedad-de-fomento-fabril, overlaps_with, "同为国家工业扶植通道，CORFO以贷款与国营企业为主"]
+    su: [su-1, su-2]
+
+  - t: institution
+    slug: escuela-de-artes-aplicadas-universidad-de-chile
+    title: 智利大学应用艺术学院（Escuela de Artes Aplicadas, Universidad de Chile）
+    en: Escuela de Artes Aplicadas, Universidad de Chile
+    sub: design_school
+    desc: "1928年由伊斯米特在关闭装饰艺术学院后改组设立的应用艺术学校，课程涵盖陶瓷、玻璃、编织、金属、金匠、木工、装饰雕塑与平面艺术。正文认为其毕业生对智利工业发展影响有限，但其海报设计教学使该国成为两次世界大战间拉美最强的海报设计中心之一。"
+    core:
+      - [founded, "1928"]
+      - [founder, 卡洛斯·伊斯米特]
+      - [programmes, 陶瓷、玻璃、编织、金属、金匠、木工、装饰雕塑、平面艺术]
+    tags: [应用艺术教育, 国家认同, 海报设计]
+    src: [[69, 73], [84, 84]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [carlos-isamitt, associated_person, "1928年改组设立并任院长"]
+      - [chile, located_at, "设于圣地亚哥，隶属智利大学"]
+    su: [su-3]
+
+  - t: person
+    slug: carlos-isamitt
+    title: 卡洛斯·伊斯米特（Carlos Isamitt）
+    en: Carlos Isamitt
+    sub: educator
+    desc: "画家、作曲家，曾任智利美术学院院长。1928年他关闭装饰艺术学院并改建为应用艺术学院，主张课程应联系智利经济需要，并把马普切土著文化与民俗引入应用艺术教学。"
+    core:
+      - [dates, "1887—1974"]
+      - [roles, 美术学院院长、应用艺术学院创办者]
+    tags: [应用艺术教育, 马普切, 国家认同]
+    src: [[71, 73]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [escuela-de-artes-aplicadas-universidad-de-chile, creator_of, "1928年改组设立应用艺术学院"]
+      - [mapuche, has_subject, "把马普切文化与民俗引入应用艺术教学"]
+    su: [su-3]
+
+  - t: term
+    slug: mapuche
+    title: 马普切人（Mapuche）
+    en: Mapuche
+    sub: ethnic_group
+    desc: "智利中南部原住民族。本章记述其手工艺品在1929年塞维利亚伊比利亚美洲博览会与1939年纽约世博会智利馆中作为“本土遗产”被展出，并被伊斯米特、古铁雷斯用作应用艺术的装饰母题来源。"
+    core:
+      - [region, 智利中南部]
+      - [use, 展陈素材与装饰图案来源]
+    tags: [原住民, 装饰母题, 民族认同]
+    src: [[51, 53], [71, 75]]
+    dim: B
+    theme: B.1
+    role: key_term
+    topics:
+      - [design-definition-boundary, key_term]
+    rel:
+      - [chile, located_at, "分布于智利中南部"]
+      - [escuela-de-artes-aplicadas-universidad-de-chile, subject_of, "其图案被该院教学用作设计母题"]
+    su: [su-2, su-3]
+
+  - t: person
+    slug: camilo-mori
+    title: 卡米洛·莫里（Camilo Mori）
+    en: Camilo Mori
+    sub: designer
+    desc: "智利画家与海报设计师，蒙帕纳斯集团创始成员，曾任国家美术馆馆长。1939年纽约世博会智利馆装饰由其监督，1942年出任智利海报设计师联盟主席，并为共产党报纸《世纪》复刊设计海报。"
+    core:
+      - [dates, "1896—1973"]
+      - [roles, 海报设计师、国家美术馆馆长、联盟主席]
+    tags: [海报, 左翼图形, 展览装饰]
+    src: [[53, 53], [154, 166]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [union-cartelistas-de-chile, associated_person, "1942年任联盟主席"]
+      - [chile, located_at, "在圣地亚哥执业并主持国家美术馆"]
+    su: [su-2, su-5]
+
+  - t: institution
+    slug: union-cartelistas-de-chile
+    title: 智利海报设计师联盟（Unión Cartelistas de Chile）
+    en: Unión Cartelistas de Chile
+    sub: association
+    desc: "1942年由一群智利海报设计师成立的行业组织，主席为左翼活动家卡米洛·莫里，成员包括本国著名海报设计师与几位移民艺术家。联盟计划的年度沙龙与技术简报未实现，但1944年成功举办了一次当代海报展览。"
+    core:
+      - [founded, "1942"]
+      - [chair, 卡米洛·莫里]
+    tags: [海报, 行业组织, 展览]
+    src: [[166, 166]]
+    dim: A
+    theme: A.1
+    role: key_institution
+    topics:
+      - [design-history-institutionalization, key_institution]
+    rel:
+      - [camilo-mori, associated_person, "首任主席"]
+      - [chile, located_at, "全国性海报设计师组织"]
+    su: [su-5]
+
+  - t: institution
+    slug: editorial-zig-zag
+    title: 蜿蜒出版社（Editorial Zig-Zag）
+    en: Editorial Zig-Zag
+    sub: publisher
+    desc: "1905年由爱德华兹·马克-克鲁尔在圣地亚哥创办的出版集团，出版《蜿蜒》杂志及儿童、女性与艺术刊物。它购置美国印刷设备、聘请法国艺术总监，一度成为智利插图出版与商业艺术的核心，1919年售予宇宙印刷公司老板赫夫曼。"
+    core:
+      - [founded, "1905"]
+      - [founder, 奥古斯丁·爱德华兹·马克-克鲁尔]
+      - [organs, 《蜿蜒》《青年》《选择》《家庭》]
+    tags: [出版, 插图杂志, 印刷]
+    src: [[107, 116]]
+    dim: D
+    theme: D.1
+    role: key_institution
+    topics:
+      - [print-and-exhibition-culture, key_institution]
+    rel:
+      - [chile, located_at, "1905年由爱德华兹·马克-克鲁尔创办于圣地亚哥"]
+      - [art-nouveau, influenced_by, "封面与插图大量采用新艺术装饰与字体"]
+    su: [su-4]
+
+  - t: place
+    slug: argentina
+    title: 阿根廷（Argentina）
+    en: Argentina
+    sub: country
+    desc: "到20世纪初拥有拉丁美洲规模最大中产阶级的国家，其工业在一战前发展缓慢，1914年三分之二工业企业为外资所有。本章记述其新艺术风格建筑、BKF椅、工人住房合作社，以及以《面孔与面具》为中心的插图出版与广告文化。"
+    core:
+      - [period, "1900—1946"]
+      - [foreign_capital, 英国铁路与肉类包装、美国汽车装配]
+    tags: [拉丁美洲, 移民, 出版]
+    src: [[178, 217]]
+    dim: E
+    theme: E.1
+    role: regional_overview
+    topics:
+      - [design-under-political-economy, regional_overview]
+    rel:
+      - [grupo-austral, contains, "在布宜诺斯艾利斯活动的建筑师团体"]
+      - [great-depression, influenced_by, "1929年股市暴跌重创阿根廷出口，1930年发生军事政变"]
+    su: [su-6, su-7]
+
+  - t: institution
+    slug: grupo-austral
+    title: 南方集团（Grupo Austral）
+    en: Grupo Austral
+    sub: design_firm
+    desc: "由波内特、法拉利-哈达伊与库昌组成的阿根廷建筑师小组，三人都曾在勒·柯布西耶巴黎工作室工作，波内特还曾是加泰罗尼亚现代建筑团体GATPAC成员。1938—1939年该组设计出BKF椅，因形似蝴蝶又称“蝴蝶椅”。"
+    core:
+      - [members, 波内特、法拉利-哈达伊、库昌]
+      - [work, BKF椅（1938—1939）]
+    tags: [现代家具, 建筑师团体, 钢管与皮革]
+    src: [[211, 211]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [bfk-chair, creator_of, "1938—1939年设计BKF椅"]
+      - [argentina, located_at, "在布宜诺斯艾利斯活动"]
+    su: [su-6]
+
+  - t: work
+    slug: bfk-chair
+    title: BKF椅（BKF Chair / Butterfly Chair）
+    en: BKF Chair
+    sub: furniture
+    desc: "1938—1939年由南方集团三名建筑师设计的悬臂椅，雏形为铁框上拉伸皮革吊带，因阿根廷牛多而使用皮革较为合算。广泛生产后以廉价帆布吊带取代皮革，亦称“硬座椅”或“蝴蝶椅”。"
+    core:
+      - [date, "1938—1939"]
+      - [material, 铁框、皮革吊带（量产后改为帆布）]
+      - [alias, 硬座椅、蝴蝶椅]
+    tags: [现代家具, 悬臂结构, 拉美现代主义]
+    src: [[211, 211]]
+    dim: C
+    theme: C.1
+    role: key_work
+    topics:
+      - [industrial-production-and-craft, key_work]
+    rel:
+      - [grupo-austral, created_by, "由南方集团三名建筑师设计"]
+    su: [su-6]
+
+  - t: publication
+    slug: caras-y-caretas
+    title: 《面孔与面具》（Caras y Caretas）
+    en: Caras y Caretas
+    sub: periodical
+    desc: "1890年由佩利塞尔在蒙得维的亚创刊、1898年在布宜诺斯艾利斯以周刊重新推出的插图杂志，被视为阿根廷插图杂志的楷模。它以大量插图把幽默与严肃新闻结合，1912年刊出该国最早的连环画雏形。"
+    core:
+      - [founded, "1890（蒙得维的亚）/1898（布宜诺斯艾利斯）"]
+      - [founder, 欧斯塔基奥·佩利塞尔]
+      - [span, "1898—1941"]
+    tags: [插图杂志, 漫画, 版式]
+    src: [[228, 232]]
+    dim: D
+    theme: D.1
+    role: key_publication
+    topics:
+      - [print-and-exhibition-culture, key_publication]
+    rel:
+      - [argentina, located_at, "1898年起以周刊形式在布宜诺斯艾利斯出版"]
+      - [art-nouveau, influenced_by, "版式与字体模仿新艺术风格"]
+    su: [su-6]
+
+  - t: person
+    slug: achille-mauzan
+    title: 阿喀琉斯·马泽西（Achille Mauzan）
+    en: Achille Mauzan
+    sub: designer
+    desc: "法国海报艺术家，曾旅居意大利，与霍恩斯坦、梅替科维茨并称20世纪初意大利最著名的海报艺术家。1927—1932年他在布宜诺斯艾利斯开设马泽西海报出版社，以平版色彩、手绘字体与情感化图像为阿根廷广告带来全新视觉语汇。"
+    core:
+      - [period_in_argentina, "1927—1932"]
+      - [studio, 马泽西海报出版社]
+      - [clients, 拜耳、克罗斯利、克兰芬、季里奥、阿尔帕戈塔斯]
+    tags: [海报, 平版印刷, 手绘字体]
+    src: [[253, 259]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [argentina, located_at, "1927—1932年在布宜诺斯艾利斯开设工作室并执业"]
+    su: [su-7]
+
+  - t: person
+    slug: attilio-rossi
+    title: 阿蒂利奥·罗西（Attilio Rossi）
+    en: Attilio Rossi
+    sub: designer
+    desc: "意大利画家与平面设计师，1933年参与创办意大利第一本现代平面设计杂志《坎普画报》，同年为逃避法西斯政权迁居布宜诺斯艾利斯。1938年起任洛萨达出版社艺术总监，把现代欧洲书籍设计知识带入阿根廷。"
+    core:
+      - [arrival, "1933年迁居布宜诺斯艾利斯"]
+      - [journal, 《坎普画报》（1933）]
+      - [role, 洛萨达出版社艺术总监]
+    tags: [书籍设计, 移民设计师, 现代主义]
+    src: [[275, 275]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [argentina, located_at, "1933年迁居布宜诺斯艾利斯"]
+      - [achille-mauzan, overlaps_with, "同为在布宜诺斯艾利斯执业的欧洲移民平面设计师，先后带来现代商业艺术语汇"]
+    su: [su-7]
+
+  - t: place
+    slug: colombia
+    title: 哥伦比亚（Colombia）
+    en: Colombia
+    sub: country
+    desc: "20世纪初以咖啡出口为主、工业由数千小作坊构成的国家，1899—1902年千日战争后进入保守党与自由党交替的政治格局。本章记述雷耶斯·佩雷托的工业扶植、1910年独立百年博览会，以及以柯塔巴科广告部为中心的商业艺术。"
+    core:
+      - [period, "1900—1945"]
+      - [export, 咖啡、巴拿马帽]
+    tags: [拉丁美洲, 进口替代, 商业艺术]
+    src: [[279, 301]]
+    dim: E
+    theme: E.1
+    role: regional_overview
+    topics:
+      - [design-under-political-economy, regional_overview]
+    rel:
+      - [colombian-centenary-exhibition-1910, host_of, "1910年在波哥大举办独立百年博览会"]
+      - [rafael-reyes-prieto, associated_person, "1904—1909年任总统，以高关税与电力引入扶植工业"]
+    su: [su-8]
+
+  - t: person
+    slug: rafael-reyes-prieto
+    title: 拉斐尔·雷耶斯·佩雷托（Rafael Reyes Prieto）
+    en: Rafael Reyes Prieto
+    sub: politician
+    desc: "1904—1909年任哥伦比亚总统，此前在努涅斯政府任推广和商业部长，坚信工业能力是国家现代性的体现。任内以高关税保护、引入电力扶植柯特耶尔纺织厂等企业，并于1907年设立组织独立百年纪念活动的委员会。"
+    core:
+      - [term, "1904—1909"]
+      - [policies, 高关税保护、工业扶植、电力引入]
+    tags: [工业化, 关税, 博览会]
+    src: [[287, 287], [305, 309]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+    rel:
+      - [colombian-centenary-exhibition-1910, associated_person, "1907年设立百年纪念委员会筹备博览会"]
+      - [colombia, ruler_of, "1904—1909年任总统"]
+    su: [su-8]
+
+  - t: event
+    slug: colombian-centenary-exhibition-1910
+    title: 1910年哥伦比亚独立百年博览会（Exposición del Centenario）
+    en: Exposición del Centenario 1910
+    sub: exhibition
+    desc: "1910年为纪念脱离西班牙独立一百年而在波哥大举办的工业和农业博览会，分设工业馆与机械馆，后者仿1889年巴黎世博会的机器展廊。工业馆由建筑师桑斯设计，展品以纺织品最突出，兼有玻璃、电动时钟、咖啡研磨机与化妆品等。"
+    core:
+      - [date, "1910"]
+      - [venue, 波哥大]
+      - [pavilions, 工业馆、机械馆]
+    tags: [博览会, 工业化形象, 新艺术风格]
+    src: [[303, 311]]
+    dim: D
+    theme: D.1
+    role: evidence_event
+    topics:
+      - [print-and-exhibition-culture, evidence_event]
+    rel:
+      - [colombia, occurred_at, "在波哥大举办"]
+      - [art-nouveau, instantiates, "工业馆等建筑折中欧洲风格，主要回溯新艺术而非展望现代"]
+    su: [su-8]
+
+  - t: person
+    slug: sergio-trujillo-magnenat
+    title: 塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat）
+    en: Sergio Trujillo Magnenat
+    sub: designer
+    desc: "哥伦比亚设计师，毕业于波哥大美术学院并任该校装饰艺术课程主任，被视为波哥大平面设计的先驱。1938年他创作纪念玻利瓦尔运动会与波哥大建城四百年的海报系列，并担任教育部刊物《印度杂志》与儿童杂志《铃铃》的艺术总监。"
+    core:
+      - [dates, "1911—1999"]
+      - [works, 1938年玻利瓦尔运动会海报系列]
+      - [roles, 艺术总监、插画家]
+    tags: [海报, 字体, 教育出版]
+    src: [[345, 347]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [colombia, located_at, "在波哥大从事设计与教学"]
+      - [colombian-centenary-exhibition-1910, associated_work, "同为波哥大城市纪念主题的视觉宣传"]
+    su: [su-8]
+
+  - t: place
+    slug: venezuela
+    title: 委内瑞拉（Venezuela）
+    en: Venezuela
+    sub: country
+    desc: "20世纪上半叶长期由塔奇拉州军阀统治的国家，1920年代开发石油后成为拉美最富国家与世界最大石油出口国之一。本章记述戈麦斯与洛佩斯·孔特雷拉斯时期的石油经济、美术学院改组，以及加拉加斯的商业艺术与广告业。"
+    core:
+      - [period, "1900—1945"]
+      - [export, 石油、咖啡、可可]
+    tags: [石油经济, 军阀政治, 商业艺术]
+    src: [[357, 371]]
+    dim: E
+    theme: E.1
+    role: regional_overview
+    topics:
+      - [design-under-political-economy, regional_overview]
+    rel:
+      - [escuela-de-artes-plasticas-y-aplicadas-de-caracas, contains, "加拉加斯造型艺术与应用艺术学院所在"]
+      - [juan-vicente-gomez, ruled_by, "1908—1935年由戈麦斯铁腕统治"]
+    su: [su-9]
+
+  - t: person
+    slug: juan-vicente-gomez
+    title: 胡安·维森特·戈麦斯（Juan Vicente Gómez）
+    en: Juan Vicente Gómez
+    sub: politician
+    desc: "1908—1935年铁腕统治委内瑞拉的军人总统，几乎把全部石油资源出让给标准石油、壳牌与海湾石油等公司。他不鼓励工业发展、不容异议并压制新闻界，使石油收入增长与本土工业停滞并存。"
+    core:
+      - [term, "1908—1935"]
+      - [policy, 出让石油资源、压制异议与新闻]
+    tags: [独裁, 石油, 经济结构]
+    src: [[361, 365]]
+    dim: E
+    theme: E.1
+    role: historical_context
+    topics:
+      - [design-under-political-economy, historical_context]
+    rel:
+      - [venezuela, ruler_of, "1908—1935年铁腕统治委内瑞拉"]
+    su: [su-9]
+
+  - t: institution
+    slug: escuela-de-artes-plasticas-y-aplicadas-de-caracas
+    title: 加拉加斯造型艺术与应用艺术学院（Escuela de Artes Plásticas y Artes Aplicadas de Caracas）
+    en: Escuela de Artes Plásticas y Artes Aplicadas de Caracas
+    sub: design_school
+    desc: "洛佩斯·孔特雷拉斯任内由美术学院改组而成的艺术学校，校长孟山都主张艺术不能独立于社会。学院设应用艺术科，并成立平面艺术、彩色玻璃、技术绘画、纺织品、壁画、陶瓷与石雕木雕工作室，成为战后委内瑞拉培养设计师的主要场所。"
+    core:
+      - [reformed, "1930年代（洛佩斯·孔特雷拉斯任内）"]
+      - [head, 安东尼奥·埃德蒙多·孟山都]
+      - [units, 应用艺术科与七类工作室]
+    tags: [设计教育, 应用艺术, 国家工业化]
+    src: [[367, 367]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [venezuela, located_at, "设于加拉加斯"]
+    su: [su-9]
+
+  - t: person
+    slug: rafael-rivero-oramas
+    title: 拉斐尔·里奥罗·奥拉马斯（Rafael Rivero Oramas）
+    en: Rafael Rivero Oramas
+    sub: designer
+    desc: "委内瑞拉艺术家、艺术总监、插画家与电影导演，为瓦加斯活版印刷所属的精英出版社设计书籍封面与《精英》杂志版面。他为加列戈斯《芭芭拉夫人》设计的封面以抽象元素冲突表现现代文明与乡村平原的对立，被克鲁兹-迭斯称为委内瑞拉第一位平面设计师。"
+    core:
+      - [dates, "1904—1992"]
+      - [works, 《芭芭拉夫人》封面、儿童杂志《鹦鹉》]
+    tags: [书籍设计, 报头, 抽象构成]
+    src: [[393, 395]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [venezuela, located_at, "在加拉加斯从事设计与出版工作"]
+    su: [su-9]
+
+  - t: place
+    slug: uruguay
+    title: 乌拉圭（Uruguay）
+    en: Uruguay
+    sub: country
+    desc: "20世纪初人口不足百万、以牛肉、皮革与羊毛出口为主的国家，一战起才逐步实现自给。本章记述巴特列·奥多涅斯时期的工业与国家改革、蒙得维的亚的“美术圈”、地域主义争论与工业学校体系。"
+    core:
+      - [period, "1900—1945"]
+      - [export, 牛肉、皮革、羊毛]
+    tags: [拉丁美洲, 福利国家, 工艺教育]
+    src: [[409, 415]]
+    dim: E
+    theme: E.1
+    role: regional_overview
+    topics:
+      - [design-under-political-economy, regional_overview]
+    rel:
+      - [jose-batlle-y-ordonez, ruled_by, "1903—1907、1911—1915年任总统并主导政治至1929年"]
+    su: [su-10]
+
+  - t: person
+    slug: jose-batlle-y-ordonez
+    title: 何塞·巴特列·奥多涅斯（José Batlle y Ordóñez）
+    en: José Batlle y Ordóñez
+    sub: politician
+    desc: "1903—1907年与1911—1915年两度任乌拉圭总统，至1929年去世前主导该国政治。他推行经济、社会与政治改革，包括分权宪法修正，并坚决支持工业发展，其结果之一是广泛的工业艺术教育计划。"
+    core:
+      - [terms, "1903—1907、1911—1915"]
+      - [reforms, 分权宪法修正、工业艺术教育]
+    tags: [改革, 工业化, 教育]
+    src: [[413, 415]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+    rel:
+      - [uruguay, ruler_of, "两度任总统并长期主导政治"]
+    su: [su-10]
+
+  - t: person
+    slug: pedro-figari
+    title: 佩德罗·菲加里（Pedro Figari）
+    en: Pedro Figari
+    sub: artist
+    desc: "乌拉圭律师、艺术家，1915—1917年任国立工艺美术学院校长，在课程中引入土著设计研究，主张以源自乌拉圭印第安文化的图案创造国家认同。他支持的1916年区域艺术展展出家具、柳条制品、陶瓷、彩色玻璃与织物，因“原始”取向遭建筑学院理性主义者批评，1917年去职。"
+    core:
+      - [dates, "1861—1938"]
+      - [tenure, "1915—1917年任国立工艺美术学院校长"]
+      - [exhibition, 1916年区域艺术展]
+    tags: [地域主义, 工艺教育, 土著图案]
+    src: [[427, 433]]
+    dim: B
+    theme: B.1
+    role: key_person
+    topics:
+      - [design-definition-boundary, key_person]
+    rel:
+      - [uruguay, located_at, "在蒙得维的亚主持工艺美术教育"]
+    su: [su-10]
+
+  - t: person
+    slug: joaquin-torres-garcia
+    title: 华金·托雷斯-加西亚（Joaquín Torres-García）
+    en: Joaquín Torres-García
+    sub: artist
+    desc: "乌拉圭艺术家，巴黎抽象艺术家团体“圆和方”创始人之一，1934年回国后创立建筑艺术协会并出版依据其构成主义讲稿整理的书籍。他自行为书籍设计封面与字体，1944年成立工作室并创办构成主义杂志《瑞莫乌多》。"
+    core:
+      - [dates, "1874—1949"]
+      - [org, 建筑艺术协会（1934）]
+      - [journal, 《瑞莫乌多》（1944）]
+    tags: [构成主义, 书籍设计, 字体]
+    src: [[471, 473]]
+    dim: B
+    theme: B.1
+    role: key_person
+    topics:
+      - [design-definition-boundary, key_person]
+    rel:
+      - [uruguay, located_at, "1934年回到蒙得维的亚"]
+    su: [su-10]
+
+  - t: term
+    slug: art-nouveau
+    title: 新艺术运动（Art Nouveau）
+    en: Art Nouveau
+    sub: design_movement
+    src: [[189, 193], [249, 249]]
+    rel:
+      - [editorial-zig-zag, influenced, "《蜿蜒》封面与插图大量采用新艺术装饰与字体"]
+      - [caras-y-caretas, influenced, "《面孔与面具》版式与字体模仿新艺术风格"]
+      - [colombian-centenary-exhibition-1910, associated_institution, "博览会建筑折中欧洲风格，主要回溯新艺术"]
+    dim: B
+    theme: B.1
+    role: key_term
+    topics:
+      - [design-definition-boundary, key_term]
+    su: [su-6, su-8]
+
+  - t: event
+    slug: great-depression
+    title: 大萧条（Great Depression）
+    en: Great Depression
+    sub: crisis
+    src: [[13, 13], [55, 57], [199, 199]]
+    rel:
+      - [chile, occurred_at, "重创智利硝石出口，间接促成伊瓦涅斯1931年辞职"]
+      - [argentina, occurred_at, "1929年股市暴跌重创阿根廷出口，次年发生军事政变"]
+    dim: E
+    theme: E.1
+    role: historical_context
+    topics:
+      - [design-under-political-economy, historical_context]
+    su: [su-1, su-6]

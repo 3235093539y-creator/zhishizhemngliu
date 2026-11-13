@@ -1,0 +1,78 @@
+---
+title: 托尼特公司（Thonet）
+name_en: Thonet
+type: institution
+sub_type: "manufacturer"
+tags:
+- 钢管家具
+- 量产
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+  location: 第21章 魏玛德国（行 352-356）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+    chapter_id: ch21-weimar
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-10'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: E
+primary_theme: E.1
+role_in_theme: key_institution
+topic_memberships:
+- topic: topics/design-under-political-economy.md
+  role: key_institution
+relations:
+- target: persons/marcel-breuer.md
+  relation_type: associated_person
+  note: 买断其'标准家具'目录设计并率先量产其钢管椅
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Thonet
+language_original: en
+name_zh: 托尼特公司
+translation_status: source_established
+---
+
+## 描述
+
+奥地利家具生产商，'第一家向大众市场介绍钢管家具的商家'：从布劳耶'标准家具'目录中买断其所有设计并最初向市场推出19件不同产品；自1932年起继续生产米斯的部分设计（含两件魏森霍夫椅），并采用勒·柯布西耶、吕尔萨及'很可能由托尼特虚拟出来的法国建筑师贝威（Béwé）'的设计；以标准化生产方式降低钢管椅市场售价（较廉价木质产品略贵）；20世纪30年代晚期委托并生产数百个设计、在新材料（弯木座椅）上突破，后停止钢管家具生产（产品被国内外众多公司模仿）。
+
+## 核心内容
+
+- **institution_type**: 家具制造商
+- **contribution_scope**: 钢管家具大众市场化
+- **note**: 贝威（Béwé）疑为托尼特虚拟人物，作者已存疑
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: E
+- primary_theme: E.1
+- role_in_theme: key_institution
+- topic_memberships: topics/design-under-political-economy.md（key_institution）
+- scope_note: 详见 frontmatter hierarchy_scope_note
+
+## 相关知识元
+
+- [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：买断其'标准家具'目录设计并率先量产其钢管椅）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-10
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第21章魏玛德国），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+- 卷二出版铭未见于本摄入语料，引用信息待核
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。

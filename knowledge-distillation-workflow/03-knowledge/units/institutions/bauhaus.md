@@ -1,0 +1,108 @@
+---
+title: 包豪斯（Bauhaus）
+name_en: Bauhaus
+type: institution
+sub_type: "design_school"
+tags:
+- 包豪斯
+- 现代设计教育
+- 魏玛德国
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+  location: 第21章 魏玛德国（行 107-168）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+    chapter_id: ch21-weimar
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+  location: 第21章 魏玛德国（行 223-285）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+    chapter_id: ch21-weimar
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-10'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: E
+primary_theme: E.1
+role_in_theme: key_institution
+topic_memberships:
+- topic: topics/design-under-political-economy.md
+  role: key_institution
+relations:
+- target: places/weimar.md
+  relation_type: located_at
+  note: 1919—1925年校址
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: places/dessau.md
+  relation_type: located_at
+  note: 1925年复校至1932年校址
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: places/berlin.md
+  relation_type: located_at
+  note: 1932年迁柏林电话工厂，1933年8月关闭
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: events/bauhaus-1923-exhibition.md
+  relation_type: host_of
+  note: 1923年主办校展
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/deutscher-werkbund.md
+  relation_type: associated_institution
+  note: 格罗皮乌斯、陶特等核心成员均为联盟成员
+  evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Bauhaus
+language_original: en
+name_zh: 包豪斯
+translation_status: source_established
+---
+
+## 描述
+
+1919年4月成立于魏玛（沿用凡·德·维尔德校舍与部分教员），格罗皮乌斯任校长；早期以'大教堂'构建范本组织工作室（形式导师+工作室导师双轨，重视手工艺）；1923年展览后转向艺术与技术结合；1924年图林根议会（右翼）缩减经费关闭学校，1925年在德绍复校（赫西市长支持），德绍时期为现代产品风格诞生的温床，工作室成为'为批量生产新范本不断尝试的实验室'；1926年完成玻璃幕墙校舍；1928年格罗皮乌斯辞职后迈耶任校长（社会学方向、政治化），1930年去职后米斯接任（建筑方向）；1932年末纳粹占多数的德绍议会关闭学校，迁柏林电话工厂，1933年8月被迫终校；'包豪斯中无论是社会主义、共产主义还是简单的现代主义价值观，都与纳粹政党的看法截然不同'；始终只在极有限范围内服务于欧洲工业生产（未覆盖汽车、飞机、收音机等类别）。校徽为施莱默1922年设计的人物侧面头像。
+
+## 核心内容
+
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: E
+- primary_theme: E.1
+- role_in_theme: key_institution
+- topic_memberships: topics/design-under-political-economy.md（key_institution）
+- scope_note: 详见 frontmatter hierarchy_scope_note
+
+## 相关知识元
+
+- [魏玛（Weimar）](../places/weimar.md)（位于：1919—1925年校址）
+- [德绍（Dessau）](../places/dessau.md)（位于：1925年复校至1932年校址）
+- [柏林（Berlin）](../places/berlin.md)（位于：1932年迁柏林电话工厂，1933年8月关闭）
+- [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（主办：1923年主办校展）
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：格罗皮乌斯、陶特等核心成员均为联盟成员）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-10
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第21章魏玛德国），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+- 卷二出版铭未见于本摄入语料，引用信息待核
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。

@@ -1,0 +1,606 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch01-prehistory
+  volume: 1
+  chapter_no: 1
+  chapter_zh: "第1章 史前时代"
+  pkg_file: ch01-prehistory.md
+  file_prefix: ch01
+  translation_issues:
+    - "正文第11行句末'就像我'、第25行句首'统相区分'、第93行句末'它们是根'三处句子被截断，疑为源文件转换丢字，影响第9—11、23—25、91—93行段落的完整理解。"
+    - "'克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）'人名拼合混乱，规范名为克里斯蒂安·于尔根森·汤姆森（Christian Jürgensen Thomsen），中译'托姆森/汤姆森'前后不一。"
+    - "'候姆皋弓（Holmgaard bow）'通行译名为霍尔姆加德弓（Holmegaard，丹麦地名），'候姆皋'疑为音译误写。"
+    - "图1.01图注'玛卡龚杜雷（Melka Kunrure）'，埃塞俄比亚遗址通行拼写为 Melka Kunture，中译疑误。"
+    - "图1.03图注定年'公元前37,000至公元前28,000年间'与正文'47,000到41,000年前'的奥瑞纳文化年代不一致（公元前纪年与距今纪年口径混用）。"
+    - "'穴居人'系尼安德特人（Neanderthal）的意译，正文未给出原名，与通行译名'尼安德特人'存在同物异译风险。"
+    - "第97—99行'文献综述'标题下混入正文段落（撒哈拉阿杰尔高原岩画内容），参考文献区块编排错乱。"
+  debt:
+    - "庞廷《世界历史：新观点》、罗伯茨《世界历史》、霍诺与弗莱明《视觉艺术》、斯托克斯塔德《艺术史》作为本章叙述范本仅在文献综述提及，未建 KU，待史学层补充。"
+    - "奥杜韦、阿舍利、莫斯特、奥瑞纳等考古学'文化/工业'按 taxonomy v5.0 属 culture 结构节点候选，本章以 term(technology) 暂记，待结构层升级。"
+    - "阿纳姆地岩画、兰代尔派克绿岩斧工场、扁斧、弓箭类型、独木舟等实体未单独建档，其史实已压缩进语义单元。"
+    - "文末参考文献著录（Honour & Fleming 等）与文献综述所述书目部分重合，版本信息待核。"
+  acceptance_note: "已通读全文113行并逐块核对行号；正文三处截断（第11、25、93行）已记入 translation_issues。"
+
+blocks:
+  - [4, "图版与章题"]
+  - [12, "简介：设计的史前起源与术语正当性"]
+  - [18, "史前史定义之争与芒福德的文明/文化观"]
+  - [26, "语言的发端"]
+  - [32, "石器时代的迁徙：走出非洲理论"]
+  - [40, "最早的工具与奥杜韦文化"]
+  - [46, "阿舍利工具与手斧"]
+  - [58, "图1.01—1.03：工具图版与图注"]
+  - [64, "莫斯特、奥瑞纳与细石器、弓箭、独木舟"]
+  - [68, "三时代系统与石器时代分期"]
+  - [74, "图1.04与新石器时代定居转变"]
+  - [78, "绿岩斧、扁斧与镰刀"]
+  - [84, "图1.05与陶器、绳文陶罐"]
+  - [94, "洞穴和岩石绘画"]
+  - [null, "参考文献与文献综述"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch01-b01, ch01-b02, ch01-b03]
+    summary: "本章把设计史的起点追溯至260万至170万年前旧石器时代早期的工具制造者'能人'，并以工具制造与后世批量生产设计之间的目的相似性论证用'设计'一词归纳该活动的正当性；'史前'一词曾与原始概念相连，但近几十年学者已认识到早期人类的创造力与适应力远超旧说。作者采纳从人类留下可解释其生活方式的语言痕迹开始理解历史的立场，以新石器时期定居生活为叙述起点；刘易斯·芒福德在《人类进化过程》中将早期文明相关活动视作文明的表现，把文化定义为与狩猎采集者小社会组织方式相分离。石器时代的结束大致与'文明'社会的出现同时。"
+    uncertainty: ""
+  - id: su-2
+    blocks: [ch01-b04]
+    summary: "口语起源不明，有肢体动作起源与交谈基础两说；声音经重复固定词义后与视觉符号对等，最早的音标符号可视为创造公共交流工具的初始尝试。洞穴与岩石艺术家对狩猎故事的视觉描绘不同于语言交流，传达意义的图片为书写系统铺路。书写系统的首批例证在石器时代之后独立出现于世界各地：约公元前3200年的美索不达米亚、约公元前1800年的中国、约公元前600年的中美洲。"
+    uncertainty: ""
+  - id: su-3
+    blocks: [ch01-b05]
+    summary: "关于早期人类的全球分布，克里斯托弗·斯特林格的'走出非洲'理论获得最广泛支持，主张现代人类10万余年前起源于非洲并于10万至5万年间迁出；米尔福德·沃尔波夫的对抗理论主张人类在各地独立由早期物种进化而来。近期以澳大利亚和美拉尼西亚土著人DNA样本所作的比较支持'走出非洲'说，认为智人迁出非洲后未与当地早期物种发生基因混合。工具制造、语言、艺术和写作均依当地地理条件创造，须警惕线性演变叙事；进展伴随交易系统发展与权力征服。"
+    uncertainty: ""
+  - id: su-4
+    blocks: [ch01-b06, ch01-b07, ch01-b08]
+    summary: "工具是对人类身体的延伸或弥补。与能人及东非直立人相关的奥杜韦文化（Mode 1）得名于坦桑尼亚奥杜韦峡谷，路易斯·利基于20世纪30年代在那里发现第一批此类工具；奥杜韦工具以溪流岩心（鹅卵石）为材，用石锤击打剥离锋利鳞片石。170万年前起，阿舍利工具（Mode 2）传播到非洲、亚洲及欧洲，以心形、锥形、卵形手斧及切肉刀、刮刀等为特征，石头两端对称处理故称两面器；马雷克·科恩与史蒂芬·米森认为许多手斧因显示超越使用需求的技巧与对称而可能具有象征目的，甚至可能是男性展示力量的物品。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch01-b09]
+    summary: "Mode 3莫斯特类型由阿舍利石器演变而来，以勒瓦卢瓦技术系统制作；该技术与穴居人相关，穴居人最初出现于60万至35万年前，与智人共存至约3万年前。Mode 4工具与47,000至41,000年前欧洲和西南亚的奥瑞纳文化有关，以长火石刀和处理过的骨、角工具为代表，同期出现的项链、手镯和象牙珠表明身体装饰的自觉。智人又发明Mode 5细石器，用树脂、筋或皮条固定于杆状物上制成矛、箭等复合工具；弓箭被认为是第一种复合抛射武器，现存最古老完好的弓是丹麦的候姆皋弓（约公元前9000年），第一艘船即独木舟亦被认为出现于该时期。"
+    uncertainty: ""
+  - id: su-6
+    blocks: [ch01-b10, ch01-b11, ch01-b12, ch01-b13]
+    summary: "石器时代是丹麦考古学家托姆森（1788—1865）于19世纪初总结的三时代体系之一；丹尼尔·威尔逊在苏格兰以三时代系统为依据仿效托姆森排列古器物，并于1851年出版专著向英语大众介绍'史前'一词。石器时代细分为旧石器（200万年前至公元前10000年）、中石器（公元前10000—前7000年）与新石器时代（公元前7000—前2300年），各地区进程不一。新石器时代是从游牧狩猎采集向粮食耕作、动物驯养和固定居所定居社群转变的重大变革期；英国湖区出产绿岩磨制斧头，扁斧作为复合工具用于砍伐建耕。镰刀可追溯至18,000至8,000年前（巴勒斯坦附近与约旦境内），早于定居农业。中国湖南出土18,000年前陶器碎片，日本绳文时代（约公元前12000—前300年）陶罐被普遍视为世界最古老陶器之一；陶罐不是身体行动的延伸而是装盛器皿，其基本功能沿用至今，绳纹装饰显示人类最早的装饰冲动。"
+    uncertainty: ""
+  - id: su-7
+    blocks: [ch01-b14, ch01-b15]
+    summary: "洞穴和岩石绘画被认为是人类制作的首批图像。中央邦礼堂洞穴石刻被认为至少有290,000年历史；澳大利亚南部欧莱里地区及北部阿纳姆地亦有大量早期岩画。最受关注的是法国西南部瓦隆蓬达尔克及佩什摩尔、拉斯科、哥姆洞穴和西班牙北部阿尔塔米拉、卡斯蒂约的岩画，其起源被归于旧石器时代晚期（约公元前40000—前10000年）。这些图画多描绘鸟、动物和狩猎场景，魔力说与宗教说已被否定，目前多被诠释为对狩猎者实际观察的描述，表明艺术家能从日常生活中筛选重大事件并提炼表现形式。文献综述指出早期岩石雕刻与第一个类文字标记有明显联系，但向文字符号的过渡并非必然；岩石艺术与早期文字系统都体现群体价值而非个人价值。"
+    uncertainty: ""
+
+kus:
+  - t: term
+    slug: homo-habilis
+    title: "能人（Homo habilis）"
+    en: Homo habilis
+    src: [[7, 9]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [homo-sapiens, predecessor_of, "能人生存于260万至170万年前的旧石器时代早期，是早于智人的工具制造者"]
+
+  - t: term
+    slug: homo-sapiens
+    title: "智人（Homo sapiens）"
+    en: Homo sapiens
+    src: [[17, 17], [59, 63]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [homo-habilis, successor_of, "智人约20万年前起源，与穴居人共存至约3万年前，制造了奥瑞纳与Mode 5细石器工具"]
+
+  - t: person
+    slug: lewis-mumford
+    title: "刘易斯·芒福德（Lewis Mumford）"
+    en: Lewis Mumford
+    src: [[15, 15]]
+    topics: [[design-history-institutionalization, key_person]]
+    dim: A
+    theme: A.1
+    role: key_person
+    rel:
+      - [the-transformations-of-man, author_of, "本章引其《人类进化过程》中对文明与文化的界定"]
+
+  - t: term
+    slug: bronze-age
+    title: "青铜时代（Bronze Age）"
+    en: Bronze Age
+    src: [[15, 15], [65, 67]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [three-age-system, part_of, "青铜时代是托姆森三时代系统之一，其开始与'文明'社会的出现大致同步"]
+
+  - t: place
+    slug: mesopotamia
+    title: "美索不达米亚（Mesopotamia）"
+    en: Mesopotamia
+    src: [[25, 25], [101, 101]]
+    topics: [[print-and-exhibition-culture, historical_context]]
+    dim: D
+    theme: D.1
+    role: historical_context
+    rel:
+      - [cuneiform, host_of, "最早的书写系统（楔形文字）约公元前3200年出现于此；创造文字系统后撒哈拉地区仍长期维持口语传统"]
+
+  - t: term
+    slug: civilization-concept
+    title: "文明（Civilization）"
+    en: Civilization
+    src: [[15, 15]]
+    topics: [[design-history-institutionalization, key_term]]
+    dim: A
+    theme: A.1
+    role: key_term
+    rel:
+      - [culture-concept, overlaps_with, "芒福德将早期文明相关活动视作文明的表现，把文化定义为与狩猎采集者小社会组织方式的分离"]
+
+  - t: term
+    slug: stone-age
+    title: "石器时代（Stone Age）"
+    en: Stone Age
+    sub: period
+    desc: "丹麦考古学家托姆森于19世纪初系统总结的三时代之一。学者将其进一步划分为旧石器时代（200万年前至公元前10000年）、中石器时代（公元前10000—前7000年）和新石器时代（公元前7000—前2300年），旧石器时代又分早、中、晚三期。各地区脱离石器时代的时间相差数千年。"
+    core:
+      - [subdivisions, "旧石器、中石器、新石器时代"]
+      - [proposer, "托姆森（19世纪初）"]
+    tags: [史前分期, 三时代系统]
+    src: [[65, 67]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [three-age-system, part_of, "石器时代是三时代系统中持续时间最长的时代"]
+      - [bronze-age, predecessor_of, "石器时代先于青铜时代，其结束大致与'文明'社会出现同时"]
+    su: [su-6]
+
+  - t: term
+    slug: three-age-system
+    title: "三时代系统（Three-age system）"
+    en: Three-age system
+    sub: concept
+    desc: "以石头、青铜、铁三种原材料的使用将史前人类工具制造划分为三个时期的分类体系，由丹麦考古学家托姆森于19世纪初提出，目的是为不同地区、不同时代的史前古器物建立可按外观、材料等因素联系并按年代顺序排列的分类。该系统也让人们能更好理解制造石器的人类及其祖先。"
+    core:
+      - [proposer, "克里斯蒂安·于尔根森·汤姆森"]
+      - [divisions, "石器时代、青铜时代、铁器时代"]
+    tags: [考古学分类, 史前史]
+    src: [[65, 65], [103, 103]]
+    topics: [[design-history-institutionalization, key_term]]
+    dim: A
+    theme: A.1
+    role: key_term
+    rel:
+      - [christian-jurgensen-thomsen, introduced_by, "由托姆森于19世纪初提出"]
+    su: [su-6]
+
+  - t: term
+    slug: oldowan
+    title: "奥杜韦文化（Oldowan）"
+    en: Oldowan
+    sub: technology
+    desc: "与能人及东非直立人、直立猿人相关的最早可辨识石器工业（Mode 1），得名于坦桑尼亚奥杜韦峡谷，1930年代路易斯·利基在此发现第一批此类工具。原材料多为溪流中的光滑岩心（鹅卵石），工具制造者用球面石锤击打岩心剥离锋利的薄鳞片石，鳞片石用于切割、岩心用于砍斫。奥杜韦文化在东非繁盛后传播至南非、南亚、西南亚和欧洲多地。"
+    core:
+      - [mode, "Mode 1"]
+      - [raw_material, "河流岩心/鹅卵石"]
+      - [discoverer, "路易斯·利基（20世纪30年代）"]
+    tags: [石器工业, 史前技术]
+    src: [[37, 39]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [acheulean, predecessor_of, "奥杜韦工业（Mode 1）先于阿舍利工业（Mode 2）"]
+      - [olduvai-gorge, located_at, "得名于坦桑尼亚奥杜韦峡谷并最早发现于此"]
+    su: [su-4]
+
+  - t: term
+    slug: acheulean
+    title: "阿舍利工具（Acheulean）"
+    en: Acheulean
+    sub: technology
+    desc: "继奥杜韦之后的新式石器工业（Mode 2），170万年前即奥杜韦衰落期开始传播到整个非洲及亚洲、欧洲大多数地方，由智人之前的原始人创造；名称源于法国亚眠郊区圣阿舍利。以心形、锥形、卵形手斧及切肉刀、刮刀、再加工鳞片刀为特征，石头两端经对称处理故称两面器，材料除鹅卵石外还有火石、石英，并使用骨、角、木。马雷克·科恩与史蒂芬·米森认为许多手斧显示出超越使用需求的技巧、设计与对称，可能具有象征性目的，甚至是男性展示力量的物品。"
+    core:
+      - [mode, "Mode 2"]
+      - [signature_artifacts, "手斧（心形、锥形、卵形）、两面器"]
+      - [interpretation, "科恩与米森的手斧象征说"]
+    tags: [石器工业, 手斧, 史前技术]
+    src: [[39, 45]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [oldowan, successor_of, "阿舍利工具在170万年前奥杜韦工具制造衰落时期开始传播"]
+      - [mousterian, predecessor_of, "莫斯特类型（Mode 3）由阿舍利石器演变而来"]
+    su: [su-4]
+
+  - t: term
+    slug: mousterian
+    title: "莫斯特类型（Mousterian）"
+    en: Mousterian
+    sub: technology
+    desc: "石器时代第三种工具制造技术（Mode 3），由阿舍利石器演变而来，其特点是以勒瓦卢瓦技术制作工具。该技术与穴居人有关；穴居人最初出现于60万至35万年前，与智人共存至约3万年前。"
+    core:
+      - [mode, "Mode 3"]
+      - [associated_hominin, "穴居人"]
+    tags: [石器工业, 史前技术]
+    src: [[59, 59]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [acheulean, derived_from, "莫斯特类型由阿舍利石器演变而来"]
+      - [levallois-technique, uses_procedure, "莫斯特工具以勒瓦卢瓦技术制作"]
+    su: [su-5]
+
+  - t: term
+    slug: aurignacian
+    title: "奥瑞纳文化（Aurignacian）"
+    en: Aurignacian
+    sub: technology
+    desc: "Mode 4工具所属的考古文化，与47,000至41,000年前欧洲和西南亚地区相关，因最早发现于法国南部村庄奥瑞纳克得名，由迁徙到欧洲的智人制造。代表器物为用精制岩心打造的长火石刀和处理过的骨头或鹿角工具；同期智人还制造项链、手镯和象牙珠，身体装饰的出现在工具制造中引入新元素，暗示人开始有意识地注意自己在他人面前的形象。"
+    core:
+      - [mode, "Mode 4"]
+      - [date_range, "47,000—41,000年前"]
+      - [maker, "迁徙至欧洲的智人"]
+    tags: [石器工业, 身体装饰]
+    src: [[61, 61]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [mousterian, successor_of, "奥瑞纳（Mode 4）晚于莫斯特（Mode 3）"]
+      - [homo-sapiens, introduced_by, "迁徙到欧洲的智人制造了这些工具"]
+    su: [su-5]
+
+  - t: term
+    slug: microlith
+    title: "细石器（Microlith）"
+    en: Microlith
+    sub: tool_type
+    desc: "智人发明的Mode 5工具，由小块石头制成，用作矛等狩猎武器的尖端，之后也用作箭头；用树脂、动物筋或皮条制成的捆绑物固定在木条、骨头等杆状物体上，属复合工具。"
+    core:
+      - [mode, "Mode 5"]
+      - [use, "矛尖、箭头"]
+    tags: [史前工具, 复合工具]
+    src: [[63, 63]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [homo-sapiens, introduced_by, "细石器由智人发明"]
+      - [composite-tool, part_of, "细石器作为尖端部件与其他材料结合成复合工具"]
+    su: [su-5]
+
+  - t: term
+    slug: composite-tool
+    title: "复合工具（Composite tool）"
+    en: Composite tool
+    sub: tool_type
+    desc: "由两种不同材料结合在一起组成的工具。矛和箭被认为是复合式工具，最早的镰刀（火石刀片插入弯木或骨块）也是复合工具；弓与箭的结合被视为第一种复合抛射武器。"
+    core:
+      - [definition, "两种不同材料结合组成的工具"]
+      - [examples, "矛、箭、镰刀、弓箭"]
+    tags: [史前工具, 工具类型]
+    src: [[63, 63], [77, 77]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [sickle, contains, "最早的镰刀是火石锯齿刀片插入弯木或骨块的复合工具"]
+      - [holmegaard-bow, contains, "弓与箭被学者认为是第一种复合抛射武器"]
+    su: [su-5]
+
+  - t: term
+    slug: sickle
+    title: "镰刀（Sickle）"
+    en: Sickle
+    sub: tool_type
+    desc: "用来割草或谷物的弯刀片工具，可追溯至18,000至8,000年前，残余发现于巴勒斯坦附近和约旦境内，表明在农业成为定居社会主要活动之前原始耕作工具就已长期存在。第一批镰刀是复合工具，火石锯齿形刀片插入弯曲的木头或骨头块中，使用拉锯动作而非后来金属镰刀的扫除式收割姿势。"
+    core:
+      - [date_range, "18,000—8,000年前"]
+      - [findspots, "巴勒斯坦附近、约旦境内"]
+      - [construction, "火石刀片插入弯木或骨块"]
+    tags: [农具, 复合工具]
+    src: [[77, 77]]
+    topics: [[industrial-production-and-craft, key_term]]
+    dim: C
+    theme: C.1
+    role: key_term
+    rel:
+      - [composite-tool, part_of, "镰刀是典型的复合工具"]
+    su: [su-6]
+
+  - t: term
+    slug: out-of-africa-theory
+    title: "走出非洲理论（Out of Africa theory）"
+    en: Out of Africa theory
+    sub: concept
+    desc: "克里斯托弗·斯特林格提出并获最广泛支持的现代人类起源理论，推定现代人类起源于100,000多年前的非洲，随后在100,000至50,000年间迁至各大陆。与之对抗的是米尔福德·沃尔波夫主张的人类在世界各地相互独立由早期物种进化而来的理论。近期以澳大利亚和美拉尼西亚土著人DNA样本比较早期人类遗传特征的研究支持'走出非洲'说，认为智人迁出非洲后未与当地早期物种发生基因混合。"
+    core:
+      - [proposer, "克里斯托弗·斯特林格"]
+      - [rival_theory, "沃尔波夫多地区起源说"]
+    tags: [人类起源, 迁徙理论]
+    src: [[29, 29]]
+    topics: [[design-under-political-economy, historical_context]]
+    dim: E
+    theme: E.1
+    role: historical_context
+    rel:
+      - [christopher-stringer, introduced_by, "斯特林格提出该理论并获得最广泛支持"]
+      - [homo-sapiens, has_subject, "该理论主张智人从非洲移民到世界各地居住"]
+    su: [su-3]
+
+  - t: procedure
+    slug: levallois-technique
+    title: "勒瓦卢瓦技术（Levallois technique）"
+    en: Levallois technique
+    sub: craft
+    desc: "莫斯特类型工具所用的复杂制作工序，是一种系统方法，能将鳞片石石芯像龟甲一样通体磨光。"
+    core:
+      - [associated_industry, "莫斯特（Mode 3）"]
+    tags: [石器工艺, 史前技术]
+    src: [[59, 59]]
+    topics: [[industrial-production-and-craft, key_procedure]]
+    dim: C
+    theme: C.1
+    role: key_procedure
+    rel:
+      - [mousterian, procedure_used_by, "勒瓦卢瓦技术被莫斯特类型工具使用"]
+    su: [su-5]
+
+  - t: work
+    slug: holmegaard-bow
+    title: "候姆皋弓（Holmgaard bow）"
+    en: Holmegaard bow
+    sub: weapon
+    desc: "现存最古老完好的弓，来自丹麦，可追溯至约公元前9,000年。制作需将木条从大木块削制并塑形以赋予拉伸强度，木材须有弹性，表明制作人需熟悉射箭过程中各部分如何结合，是那个时代的先进物品，今天人们仍遵循这种设计制造弓箭。中译名'候姆皋'疑为 Holmegaard 的音译误写。"
+    core:
+      - [date, "约公元前9000年"]
+      - [findspot, "丹麦"]
+      - [significance, "现存最古老完好的弓"]
+    tags: [复合武器, 史前器物]
+    src: [[63, 63]]
+    topics: [[industrial-production-and-craft, evidence_work]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    rel:
+      - [composite-tool, instantiates, "弓是比石器更复杂的复合抛射武器的实例"]
+    su: [su-5]
+
+  - t: work
+    slug: jomon-pottery
+    title: "绳文陶罐（Jomon pottery）"
+    en: Jomon pottery
+    sub: ceramic
+    desc: "与日本绳文时代（约公元前12000—前300年）相关的早期陶器样本，被普遍认为是世界上最古老的陶器之一。陶罐不同于作为身体延伸的工具，是装盛器皿，其用途在找到泥土制造技术前已被构想，基本功能自发明以来几个世纪未变；常用绳按压形成图案装饰，重复的几何图形可能仅有装饰功能，代表早期工艺而非工具制造，即设计生成了一种物的恒定形态。中国湖南亦出土18,000年前的陶器碎片，表明陶器历史比原先想象的更悠久。"
+    core:
+      - [date_range, "约公元前12000年起"]
+      - [findspot, "日本"]
+      - [decoration, "绳纹按压图案"]
+    tags: [陶器, 绳文时代, 早期工艺]
+    src: [[83, 83]]
+    topics: [[industrial-production-and-craft, evidence_work]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    rel:
+      - [japan, located_at, "绳文陶器出自日本绳文时代"]
+    su: [su-6]
+
+  - t: place
+    slug: lascaux
+    title: "拉斯科（Lascaux）"
+    en: Lascaux
+    sub: archaeological_site
+    desc: "法国西南部旧石器时代晚期岩画遗址，与佩什摩尔、哥姆洞穴及西班牙北部的阿尔塔米拉、卡斯蒂约同为最受关注的早期岩画地点，其图画起源被归于约公元前40000年至公元前10000年，远早于新石器时代定居文化的开始。"
+    core:
+      - [location, "法国西南部"]
+      - [date_range, "约公元前40000—前10000年"]
+    tags: [岩画, 旧石器时代晚期]
+    src: [[89, 89], [99, 99]]
+    topics: [[print-and-exhibition-culture, evidence_site]]
+    dim: D
+    theme: D.1
+    role: evidence_site
+    rel:
+      - [altamira, overlaps_with, "同属旧石器时代晚期法国—西班牙岩画遗址群"]
+    su: [su-7]
+
+  - t: place
+    slug: altamira
+    title: "阿尔塔米拉（Altamira）"
+    en: Altamira
+    sub: archaeological_site
+    desc: "西班牙北部旧石器时代晚期岩画遗址，与拉斯科等同为最受关注的早期岩画地点；图画多描绘鸟、动物和狩猎场景，近年研究者倾向于将其诠释为对狩猎者实际观察的描述。"
+    core:
+      - [location, "西班牙北部"]
+      - [date_range, "约公元前40000—前10000年"]
+    tags: [岩画, 旧石器时代晚期]
+    src: [[89, 89], [99, 99]]
+    topics: [[print-and-exhibition-culture, evidence_site]]
+    dim: D
+    theme: D.1
+    role: evidence_site
+    rel:
+      - [lascaux, overlaps_with, "同属旧石器时代晚期法国—西班牙岩画遗址群"]
+    su: [su-7]
+
+  - t: place
+    slug: auditorium-cave
+    title: "中央邦礼堂洞穴（Auditorium Cave, Madhya Pradesh）"
+    en: Auditorium Cave, Madhya Pradesh
+    sub: archaeological_site
+    desc: "印度中央邦的洞穴遗址，许多学者称其石刻是最古老的岩石艺术，认为至少有290,000年历史，并推断随碳年代测定技术精确化其历史可能达到700,000年。"
+    core:
+      - [location, "印度中央邦"]
+      - [date, "至少290,000年（或达700,000年）"]
+    tags: [岩石艺术, 石刻]
+    src: [[87, 87]]
+    topics: [[print-and-exhibition-culture, evidence_site]]
+    dim: D
+    theme: D.1
+    role: evidence_site
+    rel:
+      - [lascaux, predecessor_of, "礼堂洞穴石刻被认为远早于拉斯科等旧石器时代晚期岩画"]
+    su: [su-7]
+
+  - t: place
+    slug: olduvai-gorge
+    title: "奥杜韦峡谷（Olduvai Gorge）"
+    en: Olduvai Gorge
+    sub: archaeological_site
+    desc: "坦桑尼亚的峡谷，奥杜韦文化由此得名；20世纪30年代考古学家路易斯·利基在此发现第一批该类型的工具。"
+    core:
+      - [location, "坦桑尼亚"]
+      - [discovery, "路易斯·利基，20世纪30年代"]
+    tags: [考古遗址, 石器工业]
+    src: [[37, 37]]
+    topics: [[industrial-production-and-craft, evidence_site]]
+    dim: C
+    theme: C.1
+    role: evidence_site
+    rel:
+      - [louis-leakey, associated_person, "利基于20世纪30年代在此发现第一批奥杜韦工具"]
+      - [oldowan, associated_work, "奥杜韦文化得名于此峡谷"]
+    su: [su-4]
+
+  - t: person
+    slug: christopher-stringer
+    title: "克里斯托弗·斯特林格（Christopher Stringer）"
+    en: Christopher Stringer
+    sub: scholar
+    desc: "古人类学家，'走出非洲'理论的提出者，该理论得到最广泛支持。生卒年本章未给出（待核）。"
+    core:
+      - [known_for, "走出非洲理论"]
+    tags: [古人类学, 人类起源]
+    src: [[29, 29]]
+    topics: [[design-under-political-economy, key_person]]
+    dim: E
+    theme: E.1
+    role: key_person
+    rel:
+      - [out-of-africa-theory, creator_of, "提出'走出非洲'理论"]
+    su: [su-3]
+
+  - t: person
+    slug: louis-leakey
+    title: "路易斯·利基（Louis Leakey）"
+    en: Louis Leakey
+    sub: scholar
+    desc: "考古学家，20世纪30年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦类型工具。生卒年本章未给出（待核）。"
+    core:
+      - [discovery, "奥杜韦峡谷的第一批奥杜韦工具"]
+    tags: [考古学, 石器工业]
+    src: [[37, 37]]
+    topics: [[industrial-production-and-craft, key_person]]
+    dim: C
+    theme: C.1
+    role: key_person
+    rel:
+      - [olduvai-gorge, located_at, "其发掘工作集中于奥杜韦峡谷"]
+    su: [su-4]
+
+  - t: person
+    slug: marek-kohn
+    title: "马雷克·科恩（Marek Kohn）"
+    en: Marek Kohn
+    sub: scholar
+    desc: "与史蒂芬·米森共同提出许多阿舍利手斧可能具有象征性目的的学者：手斧显示出超越使用需求的高度技巧、设计和对称性，且一些斧头在实际使用时不是太大就是太小，可能是男性寻找配偶的展示品。生卒年本章未给出（待核）。"
+    core:
+      - [claim, "手斧象征性目的说"]
+    tags: [史前研究, 手斧]
+    src: [[45, 45]]
+    topics: [[industrial-production-and-craft, key_person]]
+    dim: C
+    theme: C.1
+    role: key_person
+    rel:
+      - [steven-mithen, associated_person, "科恩与米森共同提出手斧象征说"]
+    su: [su-4]
+
+  - t: person
+    slug: steven-mithen
+    title: "史蒂芬·米森（Steven Mithen）"
+    en: Steven Mithen
+    sub: scholar
+    desc: "与马雷克·科恩共同提出阿舍利手斧象征性目的说的学者。生卒年本章未给出（待核）。"
+    core:
+      - [claim, "手斧象征性目的说"]
+    tags: [史前研究, 手斧]
+    src: [[45, 45]]
+    topics: [[industrial-production-and-craft, key_person]]
+    dim: C
+    theme: C.1
+    role: key_person
+    rel:
+      - [acheulean, has_subject, "米森（与科恩）的研究以阿舍利手斧的象征性解读为主题"]
+    su: [su-4]
+
+  - t: person
+    slug: christian-jurgensen-thomsen
+    title: "克里斯蒂安·于尔根森·汤姆森（Christian Jürgensen Thomsen）"
+    en: Christian Jürgensen Thomsen
+    sub: scholar
+    desc: "丹麦考古学家（1788—1865），于19世纪初系统总结石器、青铜、铁器三时代体系，目的是为不同地区、不同时代的史前古器物建立分类体系，使相似器物可基于外观、材料等因素相联系并按年代顺序排列。中译本将其名误排为'克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）'。"
+    core:
+      - [dates, "1788—1865"]
+      - [contribution, "三时代系统"]
+    tags: [考古学, 史前分期]
+    src: [[65, 65]]
+    topics: [[design-history-institutionalization, key_person]]
+    dim: A
+    theme: A.1
+    role: key_person
+    rel:
+      - [three-age-system, creator_of, "于19世纪初提出三时代系统"]
+    su: [su-6]
+
+  - t: person
+    slug: daniel-wilson
+    title: "丹尼尔·威尔逊（Daniel Wilson）"
+    en: Daniel Wilson
+    sub: scholar
+    desc: "苏格兰考古学家（1816—1892），以三时代系统为依据在丹麦国家博物馆模仿托姆森的古器物排列方式，并于1851年发表专著，向以英语为母语的大众介绍'史前'一词。"
+    core:
+      - [dates, "1816—1892"]
+      - [contribution, "向英语世界介绍'史前'概念（1851）"]
+    tags: [考古学, 史前概念]
+    src: [[65, 65]]
+    topics: [[design-history-institutionalization, key_person]]
+    dim: A
+    theme: A.1
+    role: key_person
+    rel:
+      - [christian-jurgensen-thomsen, associated_person, "威尔逊仿效托姆森的古器物排列方式"]
+    su: [su-6]
+
+  - t: publication
+    slug: the-transformations-of-man
+    title: "《人类进化过程》（The Transformations of Man）"
+    en: The Transformations of Man
+    sub: monograph
+    desc: "刘易斯·芒福德的著作。本章引用该书观点：将早期文明相关的活动视作文明的表现，将文化定义为与狩猎者和采集者小社会组织方式的分离。出版信息本章未给出（待核）。"
+    core:
+      - [author, "刘易斯·芒福德"]
+    tags: [文明理论, 史学著作]
+    src: [[15, 15]]
+    topics: [[design-history-institutionalization, evidence_work]]
+    dim: A
+    theme: A.1
+    role: evidence_work
+    rel:
+      - [lewis-mumford, authored_by, "芒福德著"]
+    su: [su-1]

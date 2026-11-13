@@ -1,0 +1,1645 @@
+{
+  "generated": "2026-11-11T22:45:46",
+  "dry_run": false,
+  "schema_version": "2.1",
+  "files_scanned": 253,
+  "files_changed": 110,
+  "changes": {
+    "frontmatter": 160,
+    "body": 18
+  },
+  "renames": {
+    "name_original_language": "language_original",
+    "title_original_language": "language_original",
+    "title_zh": "name_zh",
+    "term_zh": "name_zh",
+    "academic_translation_status": "translation_status"
+  },
+  "language_values": {
+    "English": "en",
+    "english": "en",
+    "中文": "zh",
+    "Chinese": "zh",
+    "chinese": "zh"
+  },
+  "files": [
+    {
+      "file": "03-knowledge/units/carriers/book-of-kells.md",
+      "changes": [
+        {
+          "line": 36,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 37,
+          "from": "title_zh: 《凯尔经》",
+          "to": "name_zh: 《凯尔经》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/aeg.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/bard-graduate-center.md",
+      "changes": [
+        {
+          "line": 35,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/bauhaus.md",
+      "changes": [
+        {
+          "line": 64,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/burg-giebichenstein-halle.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/central-academy-of-arts-and-design.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "name_original_language: 中文",
+          "to": "language_original: zh",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/china-industrial-design-association.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "name_original_language: 中文",
+          "to": "language_original: zh",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/design-history-forum.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/design-history-society.md",
+      "changes": [
+        {
+          "line": 35,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/deutscher-werkbund.md",
+      "changes": [
+        {
+          "line": 67,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/german-standards-committee.md",
+      "changes": [
+        {
+          "line": 37,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/icdhds.md",
+      "changes": [
+        {
+          "line": 36,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/jiangsu-phoenix-fine-arts-publishing.md",
+      "changes": [
+        {
+          "line": 42,
+          "from": "name_original_language: 中文",
+          "to": "language_original: zh",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/kensington-museum.md",
+      "changes": [
+        {
+          "line": 36,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/kpm.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/league-of-nations.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/malik-verlag.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/new-frankfurt-program.md",
+      "changes": [
+        {
+          "line": 45,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/thonet.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/ullstein-verlag.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/institutions/university-of-illinois-chicago.md",
+      "changes": [
+        {
+          "line": 46,
+          "from": "name_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/art-nouveau.md",
+      "changes": [
+        {
+          "line": 43,
+          "from": "term_zh: 新艺术运动",
+          "to": "name_zh: 新艺术运动",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 44,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 54,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/arts-and-crafts-movement.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "term_zh: 工艺美术运动",
+          "to": "name_zh: 工艺美术运动",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 48,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 58,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/avant-garde.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "term_zh: 先锋派",
+          "to": "name_zh: 先锋派",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 51,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/berlin-dada.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "term_zh: 柏林达达",
+          "to": "name_zh: 柏林达达",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 55,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/neue-sachlichkeit.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "term_zh: 新写实主义",
+          "to": "name_zh: 新写实主义",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 55,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/streamlined-design.md",
+      "changes": [
+        {
+          "line": 56,
+          "from": "term_zh: 流线型设计",
+          "to": "name_zh: 流线型设计",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 57,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 67,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/movements/world-history-movement.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "term_zh: 世界史运动",
+          "to": "name_zh: 世界史运动",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 51,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/adolf-hitler.md",
+      "changes": [
+        {
+          "line": 36,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/benito-mussolini.md",
+      "changes": [
+        {
+          "line": 35,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/clive-dilnot.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/edmund-rumpler.md",
+      "changes": [
+        {
+          "line": 37,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/el-lissitzky.md",
+      "changes": [
+        {
+          "line": 51,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/ernst-may.md",
+      "changes": [
+        {
+          "line": 46,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/fernand-braudel.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/francisco-franco.md",
+      "changes": [
+        {
+          "line": 35,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/grete-schutte-lihotzky.md",
+      "changes": [
+        {
+          "line": 38,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/guy-julier.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/hannah-hoch.md",
+      "changes": [
+        {
+          "line": 49,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/hannes-meyer.md",
+      "changes": [
+        {
+          "line": 52,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/henry-cole.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/herbert-bayer.md",
+      "changes": [
+        {
+          "line": 55,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/jan-tschichold.md",
+      "changes": [
+        {
+          "line": 55,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/johannes-itten.md",
+      "changes": [
+        {
+          "line": 52,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/john-heartfield.md",
+      "changes": [
+        {
+          "line": 56,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/john-heskett.md",
+      "changes": [
+        {
+          "line": 48,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/john-ruskin.md",
+      "changes": [
+        {
+          "line": 36,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/klaus-krippendorff.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/kurt-schwitters.md",
+      "changes": [
+        {
+          "line": 48,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/laszlo-moholy-nagy.md",
+      "changes": [
+        {
+          "line": 67,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/lewis-mumford.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/li-yanzu.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: 中文",
+          "to": "language_original: zh",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/marcel-breuer.md",
+      "changes": [
+        {
+          "line": 58,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/marianne-brandt.md",
+      "changes": [
+        {
+          "line": 48,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/mies-van-der-rohe.md",
+      "changes": [
+        {
+          "line": 48,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/nikolaus-pevsner.md",
+      "changes": [
+        {
+          "line": 46,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/paul-renner.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/penny-sparke.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/peter-behrens.md",
+      "changes": [
+        {
+          "line": 58,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/philip-meggs.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/siegfried-giedion.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/victor-margolin.md",
+      "changes": [
+        {
+          "line": 77,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/vladimir-lenin.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/walter-gropius.md",
+      "changes": [
+        {
+          "line": 65,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/wang-shuliang.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "language_original: 中文",
+          "to": "language_original: zh",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/wassily-kandinsky.md",
+      "changes": [
+        {
+          "line": 54,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/william-morris.md",
+      "changes": [
+        {
+          "line": 46,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/persons/woodrow-wilson.md",
+      "changes": [
+        {
+          "line": 35,
+          "from": "language_original: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/a-history-of-graphic-design.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《平面设计史》",
+          "to": "name_zh: 《平面设计史》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/arbeiter-illustrierte-zeitung.md",
+      "changes": [
+        {
+          "line": 49,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 50,
+          "from": "title_zh: 《工人画报》",
+          "to": "name_zh: 《工人画报》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/bauhaus-manifest-1919.md",
+      "changes": [
+        {
+          "line": 51,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 52,
+          "from": "title_zh: 包豪斯宣言",
+          "to": "name_zh: 包豪斯宣言",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/berliner-illustrierte-zeitung.md",
+      "changes": [
+        {
+          "line": 48,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 49,
+          "from": "title_zh: 《柏林画报》",
+          "to": "name_zh: 《柏林画报》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/civilization-and-capitalism.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "title_zh: 《15到18世纪的文明和资本主义》",
+          "to": "name_zh: 《15到18世纪的文明和资本主义》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/design-discourse.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 40,
+          "from": "title_zh: 《设计论述》",
+          "to": "name_zh: 《设计论述》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/design-issues.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 48,
+          "from": "title_zh: 《设计问题》",
+          "to": "name_zh: 《设计问题》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/die-neue-typographie.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《新版式》",
+          "to": "name_zh: 《新版式》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/gebrauchsgraphik.md",
+      "changes": [
+        {
+          "line": 42,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 43,
+          "from": "title_zh: 《国际广告艺术》",
+          "to": "name_zh: 《国际广告艺术》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/global-design-history.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "title_zh: 《全球设计史》",
+          "to": "name_zh: 《全球设计史》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/history-of-design-1400-2000.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《设计史：1400—2000年的装饰艺术和物质文化》",
+          "to": "name_zh: 《设计史：1400—2000年的装饰艺术和物质文化》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/industrial-design.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《工业设计》",
+          "to": "name_zh: 《工业设计》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/introduction-to-design-and-culture.md",
+      "changes": [
+        {
+          "line": 43,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 44,
+          "from": "title_zh: 《20世纪的设计与文化导论》",
+          "to": "name_zh: 《20世纪的设计与文化导论》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/journal-of-design-history.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《设计史学报》",
+          "to": "name_zh: 《设计史学报》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/mechanization-takes-command.md",
+      "changes": [
+        {
+          "line": 43,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 44,
+          "from": "title_zh: 《机械至上》",
+          "to": "name_zh: 《机械至上》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/merz-magazine.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《墨茨》杂志",
+          "to": "name_zh: 《墨茨》杂志",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/pioneers-of-the-modern-movement.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 48,
+          "from": "title_zh: 《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》",
+          "to": "name_zh: 《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/technics-and-civilization.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 40,
+          "from": "title_zh: 《技术与文明》",
+          "to": "name_zh: 《技术与文明》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/the-culture-of-design.md",
+      "changes": [
+        {
+          "line": 43,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 44,
+          "from": "title_zh: 《设计文化》",
+          "to": "name_zh: 《设计文化》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/the-semantic-turn.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 《语义转折》",
+          "to": "name_zh: 《语义转折》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/the-state-of-design-history.md",
+      "changes": [
+        {
+          "line": 43,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 44,
+          "from": "title_zh: 《设计史状态》",
+          "to": "name_zh: 《设计史状态》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/publications/world-history-of-design.md",
+      "changes": [
+        {
+          "line": 57,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 58,
+          "from": "title_zh: 《世界设计史》",
+          "to": "name_zh: 《世界设计史》",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/colonialism.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "term_zh: 殖民主义",
+          "to": "name_zh: 殖民主义",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 48,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 58,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/culture-of-design.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "term_zh: 设计文化",
+          "to": "name_zh: 设计文化",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 40,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 50,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/german-modern-design.md",
+      "changes": [
+        {
+          "line": 52,
+          "from": "term_zh: 德国现代设计范本",
+          "to": "name_zh: 德国现代设计范本",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 53,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 63,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/lowercase-design.md",
+      "changes": [
+        {
+          "line": 39,
+          "from": "term_zh: 小写d的设计",
+          "to": "name_zh: 小写d的设计",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 40,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 50,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/machine-aesthetics.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "term_zh: 机器美学",
+          "to": "name_zh: 机器美学",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 51,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/mass-production.md",
+      "changes": [
+        {
+          "line": 42,
+          "from": "term_zh: 批量生产",
+          "to": "name_zh: 批量生产",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 43,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 53,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/modernity.md",
+      "changes": [
+        {
+          "line": 47,
+          "from": "term_zh: 现代性",
+          "to": "name_zh: 现代性",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 48,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 58,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/new-typography.md",
+      "changes": [
+        {
+          "line": 56,
+          "from": "term_zh: 新版式",
+          "to": "name_zh: 新版式",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 57,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 67,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/photomontage.md",
+      "changes": [
+        {
+          "line": 63,
+          "from": "term_zh: 蒙太奇",
+          "to": "name_zh: 蒙太奇",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 64,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 74,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/proto-design.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "term_zh: 准设计",
+          "to": "name_zh: 准设计",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 51,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/terms/rationalization.md",
+      "changes": [
+        {
+          "line": 52,
+          "from": "term_zh: 合理化",
+          "to": "name_zh: 合理化",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 53,
+          "from": "academic_translation_status: source_established",
+          "to": "translation_status: source_established",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 63,
+          "from": "**term_zh**:",
+          "to": "**name_zh**:",
+          "kind": "body"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/barcelona-pavilion.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 巴塞罗那德国馆",
+          "to": "name_zh: 巴塞罗那德国馆",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/bauhaus-dessau-building.md",
+      "changes": [
+        {
+          "line": 49,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 50,
+          "from": "title_zh: 德绍包豪斯校舍",
+          "to": "name_zh: 德绍包豪斯校舍",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/cesca-chair.md",
+      "changes": [
+        {
+          "line": 44,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 45,
+          "from": "title_zh: 西斯卡椅",
+          "to": "name_zh: 西斯卡椅",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/fagus-factory.md",
+      "changes": [
+        {
+          "line": 40,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 41,
+          "from": "title_zh: 法格斯鞋楦厂",
+          "to": "name_zh: 法格斯鞋楦厂",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/frankfurt-kitchen.md",
+      "changes": [
+        {
+          "line": 45,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 46,
+          "from": "title_zh: 法兰克福厨房",
+          "to": "name_zh: 法兰克福厨房",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/futura-typeface.md",
+      "changes": [
+        {
+          "line": 45,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 46,
+          "from": "title_zh: 未来体",
+          "to": "name_zh: 未来体",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/haus-am-horn.md",
+      "changes": [
+        {
+          "line": 45,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 46,
+          "from": "title_zh: 霍恩街住宅",
+          "to": "name_zh: 霍恩街住宅",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/kandem-lamp.md",
+      "changes": [
+        {
+          "line": 45,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 46,
+          "from": "title_zh: 康登床头灯",
+          "to": "name_zh: 康登床头灯",
+          "kind": "frontmatter"
+        }
+      ]
+    },
+    {
+      "file": "03-knowledge/units/works/wassily-chair.md",
+      "changes": [
+        {
+          "line": 55,
+          "from": "title_original_language: English",
+          "to": "language_original: en",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 56,
+          "from": "title_zh: 瓦西里椅",
+          "to": "name_zh: 瓦西里椅",
+          "kind": "frontmatter"
+        }
+      ]
+    }
+  ]
+}

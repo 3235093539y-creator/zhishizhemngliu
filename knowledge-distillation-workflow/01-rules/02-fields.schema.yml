@@ -1,0 +1,487 @@
+# 知识元字段 schema v2.1
+# 本文件是 01-rules/02-fields.md 的机读镜像，供 05-scripts/audit_repo.py 读取。
+# 修改字段名、枚举或类型时，必须同步修改 02-fields.md、本文件与 knowledge-unit-field-contract.md。
+# 字段语义以 02-fields.md 为准；本文件只描述可机检的结构。
+
+version: 2.1
+authority: 01-rules/02-fields.md
+contract: .agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md
+
+required:
+  - title
+  - name_en
+  - type
+  - sources
+  - created
+  - updated
+  - confidence
+  - consensus
+  - source_count
+  - last_verified
+  - review_due
+  - version
+
+recommended:
+  - sub_type
+  - tags
+  - evidence_status
+
+conditional:
+  verification_level: "consensus != tentative"
+
+enums:
+  type:
+    - person
+    - institution
+    - place
+    - polity
+    - work
+    - publication
+    - term
+    - procedure
+    - event
+    - carrier
+    - device
+    - period
+    - movement
+    - genre
+    - symbol
+    - series
+    - infrastructure
+  confidence:
+    - low
+    - medium
+    - high
+  consensus:
+    - confirmed
+    - disputed
+    - tentative
+  evidence_status:
+    - unverified
+    - source_backed
+    - partially_verified
+    - externally_verified
+    - model_supported
+  verification_level:
+    - L1
+    - L2
+    - L3
+    - L4
+    - L5
+    - L6
+    - L7
+  translation_status:
+    - original
+    - source_established
+    - provisional
+    - disputed
+    - machine_suggested
+  role_in_theme:
+    - term_anchor
+    - representative_work
+    - key_person
+    - key_institution
+    - geographical_context
+    - civilization_context
+    - culture_context
+    - source_publication
+    - key_work
+    - key_publication
+    - procedure
+    - evidence_event
+    - historical_context
+    - counterexample
+    - boundary_case
+    - supporting_source
+    - contested_claim
+
+date_fields:
+  - created
+  - updated
+  - last_verified
+  - review_due
+
+integer_fields:
+  source_count:
+    min: 0
+  version:
+    min: 1
+
+deprecated:
+  name_original_language: language_original
+  title_original_language: language_original
+  title_zh: name_zh
+  term_zh: name_zh
+  academic_translation_status: translation_status
+
+sources:
+  item_required:
+    - citation
+    - location
+    - evidence_ref
+  evidence_ref_required:
+    - doc_id
+    - source_file
+    - chapter_id
+    - chunk_id
+  item_optional:
+    - source_file_status
+  source_file_status_values:
+    - needs_precise_source_file
+  dedupe_key:
+    - citation
+    - location
+    - evidence_ref.doc_id
+    - evidence_ref.source_file
+    - evidence_ref.chapter_id
+    - evidence_ref.chunk_id
+
+fields:
+  title:
+    type: string
+    level: required
+  name_en:
+    type: string
+    level: required
+  type:
+    type: enum
+    enum: type
+    level: required
+  sources:
+    type: list
+    level: required
+  created:
+    type: date
+    level: required
+  updated:
+    type: date
+    level: required
+  confidence:
+    type: enum
+    enum: confidence
+    level: required
+  consensus:
+    type: enum
+    enum: consensus
+    level: required
+  source_count:
+    type: integer
+    level: required
+  last_verified:
+    type: date
+    level: required
+  review_due:
+    type: date
+    level: required
+  version:
+    type: integer
+    level: required
+  sub_type:
+    type: string
+    level: recommended
+  tags:
+    type: list
+    level: recommended
+  evidence_status:
+    type: enum
+    enum: evidence_status
+    level: recommended
+  verification_level:
+    type: enum
+    enum: verification_level
+    level: conditional
+  verification_methods:
+    type: list
+    level: optional
+  disambiguation:
+    type: string
+    level: optional
+  doc_id:
+    type: string
+    level: optional
+  name_original:
+    type: string
+    level: optional
+  title_original:
+    type: string
+    level: optional
+  term_original:
+    type: string
+    level: optional
+  language_original:
+    type: string
+    level: optional
+    pattern: "^[a-z]{2}(-[A-Z]{2})?$"
+  script_original:
+    type: string
+    level: optional
+  name_latinized:
+    type: string
+    level: optional
+  name_ascii:
+    type: string
+    level: optional
+  name_zh:
+    type: string
+    level: optional
+  aliases:
+    type: list
+    level: optional
+  authority_sources:
+    type: list
+    level: optional
+  translation_status:
+    type: enum
+    enum: translation_status
+    level: optional
+  translation_note:
+    type: string
+    level: optional
+  uncertainty_note:
+    type: string
+    level: optional
+  primary_domain:
+    type: string
+    level: optional
+  secondary_domains:
+    type: list
+    level: optional
+  primary_dimension:
+    type: string
+    level: optional
+  secondary_dimensions:
+    type: list
+    level: optional
+  primary_theme:
+    type: string
+    level: optional
+  secondary_themes:
+    type: list
+    level: optional
+  primary_civilization:
+    type: string
+    level: optional
+  primary_culture:
+    type: string
+    level: optional
+  role_in_theme:
+    type: string
+    level: optional
+  topic_memberships:
+    type: list
+    level: optional
+  hierarchy_scope_note:
+    type: string
+    level: optional
+  relations:
+    type: list
+    level: optional
+  weak_associations:
+    type: list
+    level: optional
+  related:
+    type: list
+    level: optional
+    legacy: true
+  conflicts:
+    type: list
+    level: optional
+    legacy: true
+
+identity_fields:
+  name_original:
+    - person
+    - institution
+    - place
+    - polity
+    - event
+    - device
+    - period
+    - infrastructure
+    - procedure
+  title_original:
+    - work
+    - publication
+    - carrier
+    - series
+  term_original:
+    - term
+    - movement
+    - genre
+
+types:
+  person:
+    directory: persons
+    identity_field: name_original
+    body_fields:
+      - birth_death
+      - nationality
+      - occupation
+      - contribution_scope
+      - representative_works
+      - associated_institutions
+  institution:
+    directory: institutions
+    identity_field: name_original
+    body_fields:
+      - official_name
+      - institution_type
+      - location
+      - active_period
+      - parent_institution
+      - collections
+  place:
+    directory: places
+    identity_field: name_original
+    body_fields:
+      - modern_name
+      - historical_names
+      - coordinates
+      - spatial_scope
+      - administrative_context
+      - related_events
+  polity:
+    directory: polities
+    identity_field: name_original
+    body_fields:
+      - polity_type
+      - period_active
+      - capital
+      - territory
+      - government_form
+      - sovereignty
+      - ruling_house
+      - predecessor
+      - successor
+      - related_peoples
+      - related_places
+      - related_events
+  work:
+    directory: works
+    identity_field: title_original
+    body_fields:
+      - title_original
+      - creator
+      - year
+      - medium
+      - format
+      - collection
+      - image_assets
+      - visual_features
+  publication:
+    directory: publications
+    identity_field: title_original
+    body_fields:
+      - title_original
+      - author
+      - publication_year
+      - publisher
+      - doi
+      - isbn
+      - worldcat
+      - archive_url
+      - edition
+  term:
+    directory: terms
+    identity_field: term_original
+    body_fields:
+      - term_original
+      - name_zh
+      - definition
+      - scope_note
+      - broader_terms
+      - narrower_terms
+      - related_terms
+  procedure:
+    directory: procedures
+    identity_field: name_original
+    body_fields:
+      - action_name
+      - steps
+      - inputs
+      - outputs
+      - constraints
+      - example_works
+      - historical_context
+  event:
+    directory: events
+    identity_field: name_original
+    body_fields:
+      - date
+      - location
+      - participants
+      - cause
+      - result
+      - associated_works
+      - source_basis
+  carrier:
+    directory: carriers
+    identity_field: title_original
+    body_fields:
+      - carrier_type
+      - material
+      - inscribed_text
+      - collection
+      - dimensions
+  device:
+    directory: devices
+    identity_field: name_original
+    body_fields:
+      - device_type
+      - inventor
+      - year
+      - power_source
+      - related_works
+  period:
+    directory: periods
+    identity_field: name_original
+    body_fields:
+      - period_type
+      - start_year
+      - end_year
+      - region
+      - related_events
+  movement:
+    directory: movements
+    identity_field: term_original
+    body_fields:
+      - movement_type
+      - period_active
+      - key_persons
+      - key_works
+      - key_publications
+  genre:
+    directory: genres
+    identity_field: term_original
+    body_fields:
+      - genre_type
+      - medium
+      - typical_length
+      - examples
+  symbol:
+    directory: symbols
+    identity_field: name_original
+    body_fields:
+      - symbol_type
+      - creator
+      - year
+      - owner
+      - visual_features
+  series:
+    directory: series
+    identity_field: title_original
+    body_fields:
+      - series_type
+      - start_year
+      - end_year
+      - organizer
+      - editions
+  infrastructure:
+    directory: infrastructures
+    identity_field: name_original
+    body_fields:
+      - infrastructure_type
+      - route
+      - year
+      - operator
+      - related_places

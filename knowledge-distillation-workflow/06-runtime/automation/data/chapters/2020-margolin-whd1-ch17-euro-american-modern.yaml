@@ -1,0 +1,698 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+  volume: 1
+  chapter_no: 17
+  chapter_zh: "第17章 欧美现代设计"
+  pkg_file: ch17-euro-american-modern.md
+  file_prefix: ch17
+  translation_issues:
+    - "第32行“直到1924年本茨和二者最终合并”：戴姆勒与奔驰公司合并史实为1926年，且“本茨和二者”句式不通。"
+    - "第38—40行米其林段把设计师笔名欧家洛普（O'Galup）与轮胎人名称 Bibendum 混为一人（“他同时也被称作‘Bibendum’，是拉丁语饮料的意思”），Bibendum 意为“当饮”（出自 Nunc est bibendum），译文表述混乱。"
+    - "第58行布加蒂段开头“术后裔。”句子残缺，上文明显脱漏。"
+    - "第62行日本首台燃油汽车“田栗”（应为 Takuri 号）与“内山·克玛诺萨克”译名存疑；“马克·别澳格凯特（Marc Birgkit）”应为 Marc Birkigt。"
+    - "第103行威廉·C.杜兰特生卒作“1861—1974年”，卒年应为1947年。"
+    - "第105行“国家先进出纳公司”应为（美国）国家收银机公司（National Cash Register），cash register 误译为“出纳”。"
+    - "艾姆克生年前后矛盾：第133行作“Fritz Helmuth Ehmcke, 1878—1865年”排印讹误，第242行作“Fritz Hellmut Ehmcke, 1868—1865年”（生年1868与1878两见，实为1878；卒年均应为1965）。"
+    - "第147行“埃恩斯特·诺依曼－奈安德（Ernst Neumann-Neanderd）”与第228行“恩斯特·诺伊曼－尼安德（Ernst Neumann-Neander）”同一人两种译名、两种拉丁转写。"
+    - "第212行“朱利叶斯·吉普开斯·尔特（Julius Gipkens.Erdt）……他是尔特的一位学徒”把两位设计师 Julius Gipkens 与 Hans Rudi Erdt 误并为一人。"
+    - "第257行埃米尔·多普勒生卒作“1919—1945年”，严重错误（Emil Doepler 应为1848—1905年）。"
+    - "第259行“美国称为‘莱诺铸排机’，英国称为‘莫诺铸排机’”：Linotype 与 Monotype 的国别归属表述有误，两国均通用两种机器。"
+    - "第263—265行夹入德文小说残段（“Dredolino et Dinko…”），非正文内容，系排版错误。"
+    - "第275行“埃默里·沃克（Emory Walker）”应为 Emery Walker。"
+    - "第485行“具有日晷特征的机器”：dial 此处义为“表盘”，误译为“日晷”。"
+    - "第487行 CTR 公司“1915年更名为计算平板记录公司（International Business Machines Company）……1924年公司正式命名为 IBM”：更名时间实为1924年，前后两次表述重复且译名不当。"
+    - "第515行德国基兹扎纳公司“在1990年引进”自动贩卖机：应为1890年代，“1990”为纪年讹误。"
+    - "第177行“西文粗体字（Antiqua）”：Antiqua 为罗马衬线体，译作“西文粗体字”不当，且与贝伦斯、韦斯的字体叙述同物异名。"
+    - "第297行段末孤立数字“1915”，为排版残留残句。"
+  debt:
+    - "霍尔维恩、贝格斯塔夫兄弟、吉尔布雷斯夫妇、桑德斯猪仔超市、欧米茄工坊、德律阿得斯公司、丘纳德邮轮、菲亚特、潘哈德-勒瓦索尔、米其林、ATF与本顿父子、莱比锡1914图书展等次级实体未单独建条，史实保留在语义单元摘要中。"
+    - "戴姆勒—奔驰合并年份（本章作1924年）、CTR更名IBM（1915/1924两说）等纪年待核。"
+    - "第263—265行德文残段与第58行布加蒂残句需对照原书补全。"
+  acceptance_note: "对第17章全文（含图版说明与参考文献）逐块通读；因每章KU上限30，大规模裁剪次级实体入语义单元，四国分区各保留代表性人物/机构/作品。"
+
+blocks:
+  - [18, "章题与简介：技术变革、德国制造联盟与美国生产模式"]
+  - [33, "欧洲汽车的起源：蒸汽先驱与戴姆勒、迈巴赫、本茨的内燃机"]
+  - [41, "法国汽车工业：潘哈德、标致、德·迪翁与米其林充气轮胎"]
+  - [67, "法国车身与道路系统、意英及其他国家早期汽车业"]
+  - [85, "早期美国汽车：杜里埃、奥茨、车身制造业与凯迪拉克"]
+  - [100, "亨利·福特与美式大规模生产"]
+  - [118, "汽车设计的其他改进与飞机的发明"]
+  - [128, "德国：工业背景与德意志制造联盟的创立"]
+  - [136, "穆特修斯与德国工艺美术教育改革"]
+  - [150, "凡·德·维尔德、瑙曼与制造联盟的早期项目"]
+  - [183, "AEG与彼得·贝伦斯的艺术总监实践"]
+  - [199, "1914年科隆展会与穆特修斯—凡·德·维尔德标准化论战"]
+  - [227, "德国商业艺术：伯恩哈德与“适当的海报派”"]
+  - [258, "慕尼黑海报群体、《海报》杂志与德法克、哈丹克的商标设计"]
+  - [280, "德国铸字业与图书设计"]
+  - [318, "法国：装饰与纯艺术之间的相互作用、波烈与立体派宅院"]
+  - [351, "英国：德律阿得斯、欧米茄工坊、设计与产业协会与丘纳德邮轮"]
+  - [386, "伦敦地铁、海报和排版"]
+  - [423, "意大利：工业发展、蒙台梭利与奥利维蒂"]
+  - [440, "意大利的海报与排版"]
+  - [466, "批量生产与工艺品：斯堪的纳维亚、荷兰与俄罗斯"]
+  - [490, "美国：科学的管理"]
+  - [516, "效率运动向办公室、家庭与零售业的扩展"]
+  - [548, "审美标准的缺乏与广告、插图"]
+  - [634, "美国的排版与印刷"]
+  - [null, "参考文献与文献综述"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch17-b01]
+    summary: "20世纪初期工业生产与国际贸易由英法美德少数国家掌控，电力广泛使用与内燃机发明催生新一轮技术变革，为汽车和飞机制造奠基；德国1907年成立德意志制造联盟，成为首个把设计师与工艺制作者联合起来的国家，并以《海报》等杂志认可商业艺术的工业价值；美国以流水线作业领先并产出泰勒“科学管理”与斯科特的广告说服心理学，其他工业国家同时效仿美德两条路线。"
+    uncertainty: ""
+  - id: su-2
+    blocks: [ch17-b02, ch17-b03, ch17-b04]
+    summary: "内燃机革新前有库诺1769年蒸汽炮车、埃文斯1789年美国首项蒸汽车专利与特里维希克1801年蒸汽马车等先驱。戴姆勒、迈巴赫与本茨1880年代中期完善内燃机：1885年首辆摩托车与四冲程专利，1886年本茨三轮燃油汽车、戴姆勒四轮机动车；本茨一号系列为首辆系列型汽车，戴姆勒公司1896年造出首辆卡车。戴姆勒授权潘哈德-勒瓦索尔生产发动机并使汽车业传入法国，该公司1891年确立发动机前置后轮驱动布局；标致自自行车业转型，德·迪翁与伯顿转向燃油机，1894年路面试验淘汰蒸汽车。米其林兄弟自1895年起推广充气轮胎并创米其林橡胶人标识（罗西永/欧家洛普设计），皮雷利与邓洛普为竞争者。法国凭借官方法定高标准道路系统、旅游俱乐部道路标识与通用汽车协会15项警示标识领先汽车设计；雷诺造出首个全封闭驾驶室轿车。意大利菲亚特1899年由阿涅利创立于都灵，兰吉雅、布加蒂（1909年建厂、1911年革命性赛车）继起；英国有罗伊斯的劳斯莱斯银魂（1907）与奥斯汀；另有西斯巴诺-苏伊扎、日本田栗（内山）、芬兰比尔公司汽车及其民歌史诗海报。"
+    uncertainty: "本章称戴姆勒与本茨的公司“1924年合并”，通常史实为1926年，待核。"
+  - id: su-3
+    blocks: [ch17-b05, ch17-b06, ch17-b07]
+    summary: "美国早期汽车同样面向富人，奥茨率先开拓低价市场；杜里埃兄弟1893年造出美国首台燃油机动车；奥斯莫比以曲面仪表盘为设计亮点；车身业分化为批量、定制与半定制三类并由威尔逊、费希博德等五公司垄断；教皇公司1897年销售哥伦比亚电动车，凯迪拉克在利兰主持下采用标准配件提高生产效率，1908年别克、奥兹、凯迪拉克等合并为通用汽车。福特以低价路线销售Model A，1908年推出最便宜的Model T，1910年高地公园工厂以每十秒一台的速度生产，产量从1910年3.2万辆增至1916年73.5万辆；底盘组装流水线把时间从12小时以上压缩到3小时以内，大幅降低对工人技术的要求，一战时福特占据一半市场；加兰主持开发“汽车犁”并于1917年量产福特森F型拖拉机销往苏维埃俄国。纽约车辆设计工艺技术学院（原车厢制造学院）在约翰逊主持下转向汽车外形设计；凯特林的德科公司改进照明点火并发明电启动，1916年并入通用。莱特兄弟1903年试飞成功第一架动力飞机并在风道中试验200余个模型，1909年获美国军方购机合同；李林塔尔1891年试飞滑翔机遇难，桑托斯-杜蒙特1906年造出欧洲第一架飞机，布莱里奥1909年飞越英吉利海峡，容克斯1910年获双翼机专利并在德绍建厂，1911年意机空袭的黎波里，1912年英国皇家飞行队组建。"
+    uncertainty: "本章称新西兰人皮尔斯的竹架单翼机与莱特兄弟同期，为存疑并列叙述。"
+  - id: su-4
+    blocks: [ch17-b08, ch17-b09, ch17-b10]
+    summary: "世纪初德国是欧洲最具活力的经济体，威廉二世的海军与殖民野心促成英法俄1907年协约；工业家、政治家与理论家共求世界经济地位。穆特修斯1896—1903年任驻伦敦使馆建筑专员，1904年出版三卷《英国之家》，首度向德国系统介绍英国工艺美术运动，随后主持普鲁士工艺美术教育改革，任命贝伦斯（杜塞尔多夫）、波尔兹格（布雷斯劳）、保罗（柏林）等执掌院校；贝伦斯设材料体验预科课程，劳依里克斯的几何网格教学影响深远；保罗建立类似包豪斯双系统的工作室制。凡·德·维尔德1902年应萨克森-魏玛大公之邀任艺术顾问，1908年建成新工艺美术学校并任教至一战爆发。瑙曼视审美为社会政治问题，参与1907年10月慕尼黑成立大会、订立章程并撰《德国实用艺术》手册；施密特（德累斯顿工作室创立者）与瑙曼共绘组织蓝图。联盟会员1909年达700人（含格罗皮乌斯与密斯），项目涵盖诺依曼-奈安德车身、贝伦斯/格罗皮乌斯/波尔兹格工厂、保罗汽船内饰与恩代尔火车设计；本贝等传统家具商承办轮船内饰与皇家城堡室内；保罗1908年为北德轮船公司客船所作极简内饰成为联盟理念的典范。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch17-b11]
+    summary: "AEG 创始人拉特瑙最早获得爱迪生白炽灯泡德国生产权，把公司建成世界最大的发电机、有线电台与发动机制造商。1907年聘贝伦斯为艺术总监，是设计师首次执掌一个大公司的整个设计过程：他分工管理工厂建筑（1909年与工程师伯恩哈德合作的涡轮机工厂奠定其工业建筑师声望）、展馆展台、工人住房，以及电扇、闹钟、台灯、电水壶等消费品——水壶归纳为圆、八边、椭圆三种基本形，配不同材质肌理与把手底座，并设计产品目录；平面设计从早期施瓦奇滕的复古标识与艾克曼1900年巴黎博览会目录转向蜂窝状六边形标识、源自罗马铭文的 Antiqua 字体与“金属线灯”海报，装饰融入结构而非附加。1914年雇佣关系结束，原因不明。"
+    uncertainty: "贝伦斯离职原因本章未说明。"
+  - id: su-6
+    blocks: [ch17-b12]
+    summary: "1914年制造联盟独立举办科隆展会，展出格罗皮乌斯与迈耶的理性风格模型工厂、凡·德·维尔德的传统写实剧院设计与陶特为德国玻璃工业设计的玻璃展台（呼应谢尔巴特的神秘主义哲学）。同时举行的会议上，穆特修斯传阅十项主张，提出类型化/标准化形式是保证“有效通用和一贯的好品位”并服务出口工业的最好办法，大型公司应维持不被艺术家个人风格轻易改变的标准风格；凡·德·维尔德激烈反驳，重申1909年发言，主张艺术家是“燃烧的理想主义者、自由不羁的创作者”，风格发展必须优先于固定形式，并称出口需要是“对我们工业的诅咒”。漫画家阿诺德在《同步画派》以“个人主义椅子/标准化椅子/木工真正能坐的椅子”嘲讽双方。一战后随魏玛共和国与俄国革命，格罗皮乌斯、陶特等重提凡·德·维尔德一方主张，联盟重心转向政治意味更淡的现代主义表达。"
+    uncertainty: ""
+  - id: su-7
+    blocks: [ch17-b13, ch17-b14, ch17-b15]
+    summary: "德国商业艺术：萨克斯1905年建海报之友协会、1910年创办《海报》杂志，把讨论扩展到包装、商标等工业领域并催生“功能性图形”职业想象与院校课程（莱曼学院）。伯恩哈德受比格斯塔夫兄弟启发，以普里斯特火柴公司海报大赛获奖作品开创“适当的海报派”（实情招贴）——单一物体加粗体文字，后为玛诺利香烟、欧宝等设计并推出自家铅字（1913弗林施）。尔特（欧宝海报）、吉普开斯、克林格尔与奥本海姆（LO字体）同属此派或近似；诺伊曼-尼安德首将上色与版画复制用于商业绘画后转汽车设计；慕尼黑 G.Schuh 公司旗下 Die Sechs 小组（格拉斯等六人）为德国最早的商业艺术工作室之一；霍尔维恩以构图与人物设计著称，面向中产客户，其强壮男性形象后来演变为纳粹海报中的雅利安人像，亦擅长异域形象。艾姆克与贝尔维、克莱肯斯创 Steglitzer 工作坊（1900），后任教杜塞尔多夫与慕尼黑并为联盟设计图标海报；德法克与亨基尔斯1916年出版《商标与企业标识》提出好商标定义并追溯至印度吉祥标识，后为军队、海军、国家铁路设计徽章；哈丹克被视为复杂包装与企业标识设计第一人。铸字业：韦斯的维斯哥特字体（1913经鲍尔发布）为罗马明晰与德文活字结合最成功者；施奈德勒、蒂曼（1906年与波舍尔创首家私人出版社杰纳斯出版社）、库奇（金世博，卡贝尔字体）各具贡献；沃克鸽子出版社的现代排版法影响德国私人出版；1914年莱比锡图书工业和图形艺术国际展览会汇集战前成就并设“妇女之家”，但女性设计师仍然稀少。"
+    uncertainty: "本章暗示德法克书中的印度吉祥印记与1921年希特勒采用卐字记号之间的关联，明言“没有任何证据”。"
+  - id: su-8
+    blocks: [ch17-b16]
+    summary: "法国实用艺术家须为反对美术/实用艺术等级制度而斗争：罗杰·马克思自1880年呼吁开放沙龙，1891年国家美术协会沙龙承认实用艺术，1894年巴黎装饰艺术大会促成艺术家装饰协会（1901年成立，1904年起办展），并导向1925年国际装饰艺术与现代工业博览会。先锋绘画（修拉点彩、塞尚平面、毕加索与布拉克立体主义、野兽派、德洛内抽象）与佳吉列夫带来的俄罗斯芭蕾（1909年，尼金斯基、巴克斯特、斯特拉文斯基）构成两大冲击；乔代恩、盖拉德、塞勒斯海姆引进无关法国传统的现代家具。波烈推出以直线为基础的古典女装，1911年创马丁工作室（工人家庭女孩的装饰艺术工作室，运营至1929）与马丁之家商店，首个推香水系列的法国时装设计师，并以艾里布、莱帕普画册（后成《时尚公报》插画原型）开创时尚插画营销。1910年沙龙慕尼黑工作室18个房间的展示震动法国，催生“建设者”与善用色彩者两派；弗朗茨·乔代恩之子弗朗西斯为建设者代表，1912年建现代工作室并以功能为家具设计准则；盖拉德1906年出版《关于家具》主张“美观且实用”；塞勒斯海姆兄弟的折叠床被讥为“囚犯的家具”遭拒。1912年沙龙展出马尔领衔、杜尚-维伦设计立面的立体派宅院，与建设者思想竞争延续至1920年代。勒·柯布西耶1912年出版《德国的装饰艺术运动》，批评法国“不管格拉塞，不管拉斯金，不管莫里斯”并赞扬德国实用艺术新方向，1917年定居巴黎。"
+    uncertainty: ""
+  - id: su-9
+    blocks: [ch17-b17, ch17-b18]
+    summary: "英国：工艺美术运动过全盛期后，展览协会品质因一战伤亡下降，成员对社会主义价值持保留态度。皮奇1907年创德律阿得斯手工艺公司，与设计师弗莱彻以藤条曲线开发高品质藤家具并畅销本土与殖民地，1912年再创德律阿得斯金属产品公司但未成功。弗莱1913年创欧米茄工坊（格兰特与贝尔共管，布鲁姆斯伯里群体），为面料、家具、陶瓷等创建受马蒂斯影响的强烈设计，纺织品最为成功，但阿什比斥之为“违背真理与美的犯罪”。1915年设计与产业协会成立（皮克、海奥、斯塔博、里奇等，精神领袖莱斯比），座右铭“适用性”，以平价朴素诚信商品为目标，对工业生产比制造联盟更有保留。丘纳德公司为与德国邮轮竞争，由帕斯凯迪设计卢西塔尼亚号与毛里塔尼亚号（1907）及阿基塔尼亚号（1914），雇不同设计师为各船舱作复兴风格内饰，从巴勒斯坦引入300名工匠做木饰；白星公司奥运号（1911）与泰坦尼克号（1912沉没，导致白星被丘纳德收购）为其对手。伦敦地铁：皮克1909年任交通发展主任，规管地铁站广告并提供发光板，委托哈索尔、阿特维尔、布兰奇温、泰勒等风格多样的艺术家；1915年起聘用刚抵伦敦的美国艺术家考夫（日本版画式构图），并因不满既有字体委托约翰斯顿设计出清晰饱满、带书法笔触的铁路体（1916）与红圆蓝条地铁标志，成为系统最持久的视觉资产。"
+    uncertainty: ""
+  - id: su-10
+    blocks: [ch17-b19, ch17-b20]
+    summary: "意大利1896—1913年工业产值翻倍，乔利蒂政府推行禁童工等社会改革；蒙台梭利创设基于材料的教育体系，设计“物化的抽象”教具（彩棒、立方体、片状物）与儿童尺度橱柜、水池，把教室从独裁空间改为可自由活动的空间，其先例为裴斯塔洛齐与弗勒贝尔，但她重构整个教育环境的努力未被理解为设计。自由风格对欧洲影响甚微。铁路统一催生“3701号”机车等新设计；比安奇公司自自行车制造发展出四轮车与摩托车；奥利维蒂1908年由卡米约创立于都灵生产打字机，MI模型于1911年都灵展览会亮相，以“优雅与严肃”定位与但丁海报把打字机塑造为文化成就而非单纯办公用品，并以明亮车间善待员工。平面设计：里科尔迪公司的达多维奇为那不勒斯 Mele 百货设计海报（受众为新兴中产阶级），莫萨恩自1912年为其工作并创“嚣”广告业务；内比奥罗铸造厂1911年基于拉特多尔特1476年字母表造出威尼斯字体，续出人文字体与鲁诺字体，伯捷里据此主张去装饰的国民印刷风格。"
+    uncertainty: ""
+  - id: su-11
+    blocks: [ch17-b21]
+    summary: "世纪初设计师面对工艺美术（小规模个人技艺，如德律阿得斯）与德意志制造联盟（面向批量生产）两种模式。斯堪的纳维亚：丹麦詹森1904年在哥本哈根开银器工作室，罗德1915年设计橡木餐具，公司最终拥有约90名设计师；制造业公司有瑞典爱立信、丹麦力奇真空清洁机（1910，欧洲第一台电清洁机）、达伦炉灶与伊莱克斯（1912力士1号），但设计概念仍限于家具、玻璃、陶瓷等国内产业。荷兰1904年成立工艺与工业艺术协会，约1914年筹划“三联盟”因一战中断；飞利浦1891年创灯泡公司，1903年成为欧洲第三大灯泡商。俄罗斯工业化受文盲农民与非产业贵族阻碍，维特主导下外资集中于铁路与资源开采；普梯洛夫公司以克虏伯为原型，1903年获大额政府军订单后转为大炮主要供应商并造舰艇，革命前设计以工程为主并与工艺方向分离。"
+    uncertainty: ""
+  - id: su-12
+    blocks: [ch17-b22, ch17-b23]
+    summary: "美国：福特1913年在底特律附近工厂推广移动装配流水线，证明汽车可以是中产消费者买得起的批量商品。泰勒为效率理论最伟大者：以伯利恒钢铁厂把工人从500减至140为例，主张中央计划部门规划工作、以计时器分析任务并设定固定工时，其理论以牺牲工作满意度为代价，与拉斯金、莫里斯的手工艺理论对立，吸引德英法派员来美学习。吉尔布雷斯夫妇以延时摄影做动作研究。效率转向办公室（斯科特1911年《提高企业的人类管理效率》分析广告心理；听写机、开放办公平台、分区办公）、家庭（弗雷德里克1915年《家务工程》自任家庭效率工程师，规划标准高度台面与省力设备）与零售（桑德斯1916—1917年孟菲斯猪仔超市自助杂货店并授经销权，推动预包装商品与冷冻柜）。时间记录仪（邦迪秘钥时钟、戴伊时间暂存器）、CTR合并（1911，含霍尔瑞斯打孔卡）至1924年更名IBM，把机器角色从物理动作转向信息处理；收银机（瑞迪兄弟发明、帕特森的国家收银机公司促销、凯特灵电动收银机）与自动贩卖机（霍恩与哈达特1902年费城无人餐馆）加速交易。"
+    uncertainty: "本章称 CTR 于1915年更名为 IBM 公司、1924年正式命名 IBM，纪年前后不一致。"
+  - id: su-13
+    blocks: [ch17-b24, ch17-b25]
+    summary: "美国新产品外观普遍缺乏有辨识度的现代设计（普罗斯批评照搬旧图案书与新艺术装饰），根源之一是美术设计教育缺失。黑人学院提供工业培训但毕业生就业受种族歧视阻碍，杜波依斯1902年编辑的《黑人艺术家》记录低薪水、竞争与认知障碍。达纳主持的纽瓦克博物馆1912年办“现代德国实用艺术”展（1300件制造联盟选定样品，为现代欧洲设计首次在美国展出），大都会艺术博物馆先拒后于1917年自藏办“设计师和博物馆”展。广告业：杂志成为首要载体，1912年标准24张广告牌海报全国通行；斯科特《广告理论》（1903）与《广告心理学》奠定广告心理学；商标多基于情感而非设计原则（菲斯克轮胎睡衣男孩、金宝来儿童、黄孩子、莫顿盐伞女孩，以及种族刻板形象）。包装自史密斯兄弟咳嗽药水（1872）发展为考虑顾客偏好的科学。插图成熟（丹吉布森女孩、雷恩德克箭领男士、各杂志封面插画家）。排版印刷：ATF（1892年23家铸造厂合并）与本顿父子（自动切字机、260余种字体、富兰克林哥特风1912）主导；科尔威手绘字体被引进（1916）；奥沃字体（1911）与面向移民语言的部落字体（米吉它、1883年克利夫兰中文字体）出现；1914年纽约成立美国平面设计协会（AIGA）。"
+    uncertainty: ""
+  - id: su-14
+    blocks: [ch17-b26]
+    summary: "本章参考文献按通史、汽车与飞机史、英德法意俄美国别设计史、科学管理与大规模生产、广告与印刷排版分组，另含论文与网络资料，构成1900—1917年欧美现代设计研究的基本书目框架。"
+    uncertainty: ""
+
+kus:
+  - t: person
+    slug: karl-benz
+    title: "卡尔·本茨（Karl Benz）"
+    en: "Karl Benz"
+    sub: entrepreneur
+    desc: "德国工程师与汽车制造先驱。与戴姆勒、迈巴赫同期于1880年代中期完善内燃机，1886年设计制造首辆由发动机驱动的三轮燃油汽车，其妻子与两个儿子完成65英里试驾后大众开始购买；1894年奔驰一号系列获专利，为首辆系列型汽车，其公司还生产了首台机动公交车。"
+    core:
+      - [dates, "1844—1929"]
+      - [works, "奔驰一号系列、首辆三轮燃油汽车、首台机动公交车"]
+    tags: [汽车工业, 内燃机]
+    src: [[25, 32]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [gottlieb-daimler, associated_person, "激烈竞争者；本章称两家公司1924年合并（通说为1926年）"]
+    su: [su-2]
+  - t: person
+    slug: gottlieb-daimler
+    title: "戈特利布·戴姆勒（Gottlieb Daimler）"
+    en: "Gottlieb Daimler"
+    sub: engineer
+    desc: "德国工程师。虽非内燃机发明者，但将其变得更小更轻并提升转速，与迈巴赫1885年共获四冲程内燃机专利并造出世界第一辆摩托车；1886年定制车身装高速引擎成首台四轮机动车，1896年其公司为英国客户造出世界第一辆卡车；授权法国潘哈德-勒瓦索尔公司生产发动机，把汽车制造业传播到法国。"
+    core:
+      - [dates, "1834—1900"]
+      - [works, "首辆摩托车、首台四轮机动车、首辆卡车"]
+    tags: [内燃机, 汽车工业]
+    src: [[25, 34]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [karl-benz, associated_person, "同行与竞争者，两公司后合并"]
+    su: [su-2]
+  - t: person
+    slug: henry-ford
+    title: "亨利·福特（Henry Ford）"
+    en: "Henry Ford"
+    sub: entrepreneur
+    desc: "美国汽车制造商，自行车机械师出身，1896年造出四轮机动车。认识到合理价格会带来更广泛购买人群，1908年推出最便宜的 Model T，1910年开高地公园工厂，以每十秒一台的速度生产，产量从1910年3.2万辆增至1916年73.5万辆；以连续传送带与底盘组装流水线把组装时间从12小时以上压到3小时以内，降低对工人技术要求，一战时占据一半市场；拒绝改变造型并坚持黑色，另经加兰开发福特森F型拖拉机销往苏维埃俄国。"
+    core:
+      - [dates, "1863—1947"]
+      - [works, "Model A、Model T、福特森F型拖拉机、高地公园工厂"]
+    tags: [流水线, 批量生产, 汽车工业]
+    src: [[86, 99]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [ford-model-t, creator_of, "1908年设计制造 Model T"]
+      - [william-morris, influenced_by, "其工厂体系正是莫里斯与艺术与手工艺改革者所批判的对象"]
+    su: [su-3, su-12]
+  - t: work
+    slug: ford-model-t
+    title: "福特 T 型车（Ford Model T）"
+    en: "Ford Model T"
+    sub: vehicle
+    desc: "合并条目：1908年推出的最廉价汽车，1910年起在高地公园工厂以底盘流水线量产，把组装时间从12小时以上降到3小时以内，使汽车成为中产消费者可负担的批量商品。"
+    src: [[88, 97]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [henry-ford, created_by, "亨利·福特主持设计生产"]
+      - [mass-production, instantiates, "移动装配流水线量产的典型产品"]
+    su: [su-3, su-12]
+  - t: person
+    slug: wright-brothers
+    title: "莱特兄弟（Wilbur and Orville Wright）"
+    en: "Wilbur and Orville Wright"
+    sub: inventor
+    desc: "美国自行车机械师兄弟，被公认为第一架动力飞机的设计者。1903年试飞成功，此前试验过一系列滑翔机并在风道中试验200个以上模型；1909年以发明赢得美国军方购机合同，开启军用航空并促成本章所述1930年代民用航空时代的到来。本章并记新西兰人皮尔斯的竹架单翼机与其同期之说。"
+    core:
+      - [dates, "威尔伯 1867—1912；奥维尔 1871—1948"]
+      - [works, "第一架动力飞机（1903）"]
+    tags: [航空, 动力飞行]
+    src: [[107, 117]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [wright-flyer, creator_of, "1903年设计并试飞成功的第一架动力飞机"]
+    su: [su-3]
+  - t: work
+    slug: wright-flyer
+    title: "莱特飞行者一号（Wright Flyer）"
+    en: "Wright Flyer"
+    sub: aircraft
+    desc: "莱特兄弟设计的第一架动力飞机，1903年试飞成功。木质框架覆帆布、双翼外张以捕捉气流，动力系统依托内燃机技术；其成功开启了军用与民用航空的序列。"
+    core:
+      - [dates, "1903年"]
+      - [设计者, "威尔伯与奥维尔·莱特"]
+    tags: [飞机, 动力飞行]
+    src: [[109, 117]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [wright-brothers, created_by, "莱特兄弟设计制造"]
+    su: [su-3]
+  - t: institution
+    slug: deutscher-werkbund
+    title: "德意志制造联盟（Deutscher Werkbund）"
+    en: "Deutscher Werkbund"
+    sub: association
+    desc: "合并条目：1907年成立于慕尼黑，由制造商、政治家、教育学者与设计师组成，致力于联合艺术家与工业人士打造更优品质的德国产品；经穆特修斯教育改革、瑙曼章程与贝伦斯在AEG的实践，成为德国艺术与工业结合的制度样板，1914年科隆展会爆发标准化论战，魏玛年代重心转向政治意味更淡的现代主义。"
+    src: [[121, 149], [184, 198]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [hermann-muthesius, associated_person, "创立中的领导者"]
+      - [peter-behrens, associated_person, "最早加入的领先设计师之一"]
+      - [modernism, overlaps_with, "魏玛年代重心转为政治意味更淡薄的现代主义表达"]
+    su: [su-4, su-6]
+  - t: person
+    slug: hermann-muthesius
+    title: "赫尔曼·穆特修斯（Hermann Muthesius）"
+    en: "Hermann Muthesius"
+    sub: architect
+    desc: "德国建筑专员、批评家与教育改革者。1896—1903年任驻伦敦使馆建筑专员，向德国传回英国建筑、手工艺与设计报告；1904年出版三卷《英国之家》；回国后入普鲁士商业贸易部门主持工艺美术教育改革，任命新艺术设计师执掌重点院校；1907年就任柏林商学院名誉主席并以演讲“实用艺术的意义”抨击华而不实的装饰；1914年科隆会议上提出类型化/标准化十项主张，引发与凡·德·维尔德的著名论战。"
+    core:
+      - [dates, "本章未给出（待核）"]
+      - [works, "《英国之家》、演讲“实用艺术的意义”"]
+      - [主张, "类型化/标准化以保证有效通用与一贯的好品位"]
+    tags: [教育改革, 标准化, 制造联盟]
+    src: [[127, 141], [186, 190]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [deutscher-werkbund, member_of, "创立领导者"]
+      - [das-englische-haus, author_of, "1904年出版三卷本"]
+    su: [su-4, su-6]
+  - t: publication
+    slug: das-englische-haus
+    title: "《英国之家》（Das Englische Haus）"
+    en: "Das Englische Haus"
+    sub: monograph
+    desc: "穆特修斯1904年出版的三卷本著作，详细列举并描述英国的艺术、手工艺、唯美主义、建筑、室内与家具设计，含1851年世界博览会编年史及皮金的新哥特主义与拉斯金的哲学；是第一本向德国民众全面介绍工艺美术运动历史的著作，以完整文献与插图成为建筑师与设计师的珍贵资源。"
+    core:
+      - [dates, "1904年"]
+      - [作者, "赫尔曼·穆特修斯"]
+    tags: [工艺美术运动, 英国设计]
+    src: [[129, 131]]
+    dim: D
+    theme: D.1
+    role: evidence_publication
+    topics:
+      - [print-and-exhibition-culture, evidence_publication]
+    rel:
+      - [hermann-muthesius, authored_by, "穆特修斯著"]
+      - [arts-and-crafts-movement, has_subject, "首部向德国系统介绍英国工艺美术运动的著作"]
+      - [john-ruskin, cites, "呈现拉斯金的哲学"]
+    su: [su-4]
+  - t: person
+    slug: henry-van-de-velde
+    title: "亨利·凡·德·维尔德（Henry van de Velde）"
+    en: "Henry van de Velde"
+    sub: designer
+    desc: "比利时新艺术设计师，1899年移居柏林开设设计公司，早期代表作有哈比理发店与哈瓦那烟草公司雪茄店室内；1902年应萨克森-魏玛大公之邀任艺术顾问，后任新建工艺美术学校校长，开展工艺培训并建立学生与当地艺术家、企业家的合作，任教至1914年一战爆发；1914年科隆论战中反对穆特修斯的标准化主张，捍卫艺术家个人自由，称出口需要是“对我们工业的诅咒”。"
+    core:
+      - [dates, "本章未给出（待核）"]
+      - [works, "魏玛工艺美术学校、哈比理发店室内"]
+      - [主张, "艺术家是燃烧的理想主义者、自由不羁的创作者"]
+    tags: [新艺术, 教育改革, 标准化论战]
+    src: [[137, 149], [186, 198]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [deutscher-werkbund, member_of, "最早加盟的领先实用艺术家"]
+      - [hermann-muthesius, associated_person, "1914年科隆标准化论战对手"]
+      - [art-nouveau, associated_work, "其装饰性线条融入结构的设计被广泛认可"]
+    su: [su-4, su-6]
+  - t: institution
+    slug: aeg
+    title: "德国通用电力公司（AEG）"
+    en: "AEG (Allgemeine Elektricitäts-Gesellschaft)"
+    sub: manufacturer
+    desc: "合并条目：拉特瑙创立的德国电气巨头，最早获爱迪生白炽灯泡德国生产权，后成为世界最大的发电机、有线电台、通讯设备与发动机制造商；1907年聘彼得·贝伦斯为艺术总监监管从工厂建筑、电器到标识、字体与海报的全部设计，是设计师首次执掌一个大公司的整体设计过程。"
+    src: [[151, 184]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [peter-behrens, associated_person, "1907—1914年聘为艺术总监"]
+      - [deutscher-werkbund, associated_institution, "其设计实践被视为制造联盟理念的最大典范"]
+    su: [su-5]
+  - t: person
+    slug: peter-behrens
+    title: "彼得·贝伦斯（Peter Behrens）"
+    en: "Peter Behrens"
+    sub: architect
+    desc: "合并条目：经穆特修斯任命执掌杜塞尔多夫工艺美院，为设计专业学生设置与包豪斯预科类似的材料体验课程；1907—1914年任 AEG 艺术总监，负责工厂建筑（1909年涡轮机工厂）、电水壶等消费品（三种基本形配多材质肌理）、蜂窝六边形标识、Antiqua 字体与“金属线灯”海报等，把装饰融入结构而非附加，成为首个执掌大公司整体设计的设计师；一战后因制造联盟与德国对外政策的联系而退出联盟。"
+    src: [[133, 133], [151, 184]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [aeg, associated_institution, "1907—1914年任艺术总监"]
+      - [deutscher-werkbund, member_of, "最早加入的设计师，后因联盟与德国对外政策联系而退出"]
+      - [hermann-muthesius, associated_person, "经穆特修斯任命执掌杜塞尔多夫工艺美院"]
+      - [bauhaus, influenced, "其预科课程被叙述为包豪斯预备课程的先声"]
+    su: [su-4, su-5]
+  - t: publication
+    slug: das-plakat
+    title: "《海报》（Das Plakat）"
+    en: "Das Plakat"
+    sub: periodical
+    desc: "汉斯·萨克斯1910年创办的月刊，起步阶段针对海报艺术，此后11年间扩展到海报、包装、商标等工业领域的商业艺术运用；通过展示当代设计与批判文章，使年轻艺术家看到作为商业设计师谋生的可能，并影响实用艺术院校开设商业艺术课程（如柏林莱曼学院），其影响被比照德意志制造联盟对产品设计、室内与建筑的提升。"
+    core:
+      - [dates, "1910年创刊"]
+      - [创办人, "汉斯·萨克斯"]
+    tags: [商业艺术, 海报, 期刊]
+    src: [[200, 202], [240, 240]]
+    dim: D
+    theme: D.1
+    role: evidence_publication
+    topics:
+      - [print-and-exhibition-culture, evidence_publication]
+    rel:
+      - [sachplakat, has_subject, "率先集中发布实情招贴等商业艺术阐述与讨论"]
+      - [deutscher-werkbund, influenced_by, "其影响被作者比照制造联盟对德国设计的提升"]
+    su: [su-7]
+  - t: person
+    slug: lucian-bernhard
+    title: "卢西恩·伯恩哈德（Lucian Bernhard）"
+    en: "Lucian Bernhard"
+    sub: designer
+    desc: "德国平面设计师。受比格斯塔夫兄弟简洁图形影响，以普里斯特火柴公司海报大赛获奖作品（火柴堆叠拼出文字 Priester）开创“适当的海报派”；此后为格罗瓦尔德公司等设计商业海报，惯用大字体实心框架文字与绿、赭、黑等背景的强烈对比，对象为鞋、打字机、香烟等静物；后自创字型，1913年由弗林施铸字厂推出。"
+    core:
+      - [dates, "1883—1972"]
+      - [works, "普里斯特火柴海报、玛诺利香烟海报、伯恩哈德字型"]
+    tags: [实情招贴, 商业艺术, 海报]
+    src: [[204, 212]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [priester-match-poster, creator_of, "普里斯特火柴海报大赛获奖设计"]
+    su: [su-7]
+  - t: term
+    slug: sachplakat
+    title: "适当的海报派（Sachplakat）"
+    en: "Sachplakat"
+    sub: style
+    desc: "又译“实情招贴”，由伯恩哈德开创的德国商业海报风格：单一写实物体配粗体框架文字与不寻常底色，以强烈对比取代叙事场景，是法国谢列特式陈述海报的对立物；尔特、吉普开斯、奥本海姆等亦以此风格创作，成为德国战前商业艺术的标志。"
+    core:
+      - [时期, "约1906—1918年"]
+      - [开创者, "卢西恩·伯恩哈德"]
+    tags: [海报, 商业艺术, 德国平面设计]
+    src: [[206, 210], [222, 222]]
+    dim: D
+    theme: D.1
+    role: key_term
+    topics:
+      - [print-and-exhibition-culture, key_term]
+    rel:
+      - [lucian-bernhard, popularized_by, "伯恩哈德以普里斯特海报开创并推广"]
+      - [modernism, overlaps_with, "其去叙事的简洁图形被视为通向现代平面设计的一支"]
+    su: [su-7]
+  - t: work
+    slug: priester-match-poster
+    title: "普里斯特火柴海报（Priester Matches poster）"
+    en: "Priester Matches poster"
+    sub: poster
+    desc: "伯恩哈德为普里斯特火柴公司海报大赛设计的获奖作品：以木质火柴的堆叠映射出文字 Priester，黑色大理石纹路背景与火柴图样形成鲜明对比，是“适当的海报派”的奠基之作；评审团包括格罗瓦尔德、豪乐鲍姆和施密特。"
+    core:
+      - [dates, "约1906年"]
+      - [设计者, "卢西恩·伯恩哈德"]
+    tags: [实情招贴, 海报, 火柴]
+    src: [[208, 210]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [lucian-bernhard, created_by, "伯恩哈德设计"]
+      - [sachplakat, instantiates, "实情招贴的奠基实例"]
+    su: [su-7]
+  - t: person
+    slug: frederick-taylor
+    title: "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）"
+    en: "Frederick Winslow Taylor"
+    sub: engineer
+    desc: "美国效率工程师，工作效率最伟大的理论家。以伯利恒钢铁厂项目把工人从500人减到140人，重新设计工人铁铲；主张工作计划由中央管理部门规划、以计时器分析任务耗时、移除不必要动作并设定固定工时；1911年出版《科学管理的原则》，声称保证雇主与雇员成功的最大可能性，但以牺牲工作满意度为条件，与拉斯金、莫里斯的手工艺理论对立；德英法曾派研究人员赴美学习其方法。"
+    core:
+      - [dates, "1865—1915"]
+      - [works, "《科学管理的原则》（1911）"]
+    tags: [科学管理, 效率, 时间研究]
+    src: [[471, 483]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [scientific-management, creator_of, "系统提出并推广科学管理体系"]
+    su: [su-12]
+  - t: procedure
+    slug: scientific-management
+    title: "科学管理（Scientific management）"
+    en: "Scientific management"
+    sub: management_method
+    desc: "泰勒提出的管理方法：规范工人工作表现，把人力劳动集成到更大的生产系统；由中央计划部门规划并监督，用计时器分析任务、移除冗余动作、设定固定工时。其原则随后被吉尔布雷斯夫妇的动作研究、办公室与家务管理（斯科特、弗雷德里克）乃至零售业（桑德斯自助超市）扩展，深刻限制工人自主决策权。"
+    core:
+      - [提出者, "弗雷德里克·温斯洛·泰勒"]
+      - [标志文本, "《科学管理的原则》（1911）"]
+    tags: [效率, 管理方法, 生产系统]
+    src: [[17, 17], [471, 483]]
+    dim: C
+    theme: C.1
+    role: key_term
+    topics:
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [frederick-taylor, introduced_by, "泰勒系统提出并推广"]
+      - [mass-production, procedure_used_by, "为批量生产与流水线提供管理基础"]
+    su: [su-1, su-12]
+  - t: event
+    slug: newark-modern-german-applied-arts-exhibition
+    title: "纽瓦克“现代德国实用艺术”展（Modern German Applied Arts, Newark 1912）"
+    en: "Modern German Applied Arts exhibition, Newark Museum"
+    sub: exhibition
+    desc: "1912年纽瓦克博物馆举办、馆长约翰·科顿·达纳提出的展览，展出1300件由德意志制造联盟挑选的德国实用与图形艺术样品，是现代欧洲设计首次在美国展出；达纳原向大都会艺术博物馆提供展品遭拒（该馆不展商用产品），展览成功促使大都会改变态度并于1917年办“设计师和博物馆”展，意味着美国设计审美意识的推动者已经出现。"
+    core:
+      - [dates, "1912年"]
+      - [地点, "纽瓦克博物馆"]
+      - [主持人, "约翰·科顿·达纳"]
+    tags: [展览, 美国设计教育, 制造联盟]
+    src: [[525, 527]]
+    dim: D
+    theme: D.1
+    role: evidence_event
+    topics:
+      - [print-and-exhibition-culture, evidence_event]
+    rel:
+      - [united-states, occurred_at, "纽瓦克博物馆举办"]
+      - [deutscher-werkbund, has_subject, "展出由制造联盟挑选的1300件德国实用与图形艺术样品"]
+    su: [su-13]
+  - t: institution
+    slug: london-underground
+    title: "伦敦地铁（London Underground）"
+    en: "London Underground"
+    sub: railway_company
+    desc: "合并条目：1906年皮克加入时由三家有轨电车/运输公司组成的松散系统，同年三条新线完工；1909年起皮克以交通发展主任身份掌管其完整可视化环境——海报、地图、车站标志与印刷布告，通过委托多样风格的艺术家、约翰斯顿铁路体与红圆蓝条标志，成为英国现代平面风格的孵化器。"
+    src: [[352, 385]]
+    dim: D
+    theme: D.1
+    role: key_institution
+    topics:
+      - [print-and-exhibition-culture, key_institution]
+    rel:
+      - [frank-pick, associated_person, "皮克自1909年起掌管其可视化环境"]
+      - [johnston-railway-type, associated_work, "1916年起采用的公司字体"]
+    su: [su-9]
+  - t: person
+    slug: frank-pick
+    title: "弗兰克·皮克（Frank Pick）"
+    en: "Frank Pick"
+    sub: official
+    desc: "伦敦地铁交通发展主任。虽无图形艺术背景，1909年上任后规划公交线路、整顿地铁站广告（特制发光板与海报分区），委托哈索尔、阿特维尔、布兰奇温、泰勒、考夫等风格多样的艺术家，并委托约翰斯顿设计新字体与地铁标志，为伦敦地铁设定明显的现代图形风格；亦是设计与产业协会的创建参与者。"
+    core:
+      - [dates, "1878—1941"]
+      - [职务, "伦敦地铁交通发展主任"]
+    tags: [设计管理, 公共图形, 伦敦地铁]
+    src: [[352, 381]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [london-underground, associated_institution, "1909年任交通发展主任"]
+      - [edward-johnston, associated_person, "委托其设计地铁字体与标志"]
+      - [design-and-industries-association, member_of, "1915年创建参与者之一"]
+    su: [su-9]
+  - t: person
+    slug: edward-johnston
+    title: "爱德华·约翰斯顿（Edward Johnston）"
+    en: "Edward Johnston"
+    sub: designer
+    desc: "英国书法家，中央工艺美术学校莱斯比的得意门生，后任教皇家艺术学院。1906年出版名著《写作、照明与刻字》，在欧洲大陆与英格兰均负盛名，被视为理解手写字体与印刷模型关系的专家；受皮克委托于1916年为伦敦地铁研究出清晰、饱满、带微妙书法笔触与非凡分寸感的新字体，并把红圆蓝条地铁标志的字样改为自己的整齐字体。"
+    core:
+      - [dates, "本章未给出（待核）"]
+      - [works, "《写作、照明与刻字》（1906）、铁路体（1916）"]
+    tags: [字体设计, 书法, 伦敦地铁]
+    src: [[368, 385]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [johnston-railway-type, creator_of, "1916年为伦敦地铁设计"]
+      - [london-underground, associated_institution, "受皮克委托为地铁系统设计字体与标志"]
+    su: [su-9]
+  - t: work
+    slug: johnston-railway-type
+    title: "铁路体（Johnston's Railway type）"
+    en: "Johnston's Railway type"
+    sub: typeface
+    desc: "约翰斯顿1916年为伦敦地铁设计的无衬线字体：清晰、饱满、带微妙书法笔触与非凡分寸感；起初以平版印刷字模应用，一战后制成不同字号与材质的版本，是这个时代英国字体设计思路的特例，也是地铁系统最持久的视觉资产之一。"
+    core:
+      - [dates, "1916年"]
+      - [设计者, "爱德华·约翰斯顿"]
+      - [委托方, "伦敦地铁（弗兰克·皮克）"]
+    tags: [无衬线字体, 公共图形, 伦敦地铁]
+    src: [[370, 381]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [edward-johnston, created_by, "约翰斯顿设计"]
+      - [frank-pick, commissioned_by, "受伦敦地铁皮克委托"]
+    su: [su-9]
+  - t: institution
+    slug: design-and-industries-association
+    title: "设计与产业协会（Design and Industries Association）"
+    en: "Design and Industries Association"
+    sub: association
+    desc: "1915年成立于英国，由设计师、教育者与制造商（皮克、海奥、斯塔博、里奇等，精神领袖莱斯比）为回应手工艺展览协会的金融失败而创建，目的是使朴素诚信的商品以平实价格面向公众，座右铭“适用性”；早期活动仿效制造联盟在展览中说服厂家生产符合其目标的货物，但对工业模型比制造联盟有更多保留。"
+    core:
+      - [dates, "1915年成立"]
+      - [座右铭, "适用性（fitness for purpose）"]
+    tags: [设计改革, 英国, 适用性]
+    src: [[342, 350]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [deutscher-werkbund, influenced_by, "思想来源为德意志制造联盟，但对工业生产更有保留"]
+      - [frank-pick, associated_person, "创建参与者"]
+    su: [su-9]
+  - t: person
+    slug: paul-poiret
+    title: "保罗·波烈（Paul Poiret）"
+    en: "Paul Poiret"
+    sub: designer
+    desc: "法国时装设计师，曾为收藏家多塞特工作。推出以直线为基础的更古典的女装，融合俄罗斯芭蕾舞与穆斯林头巾元素；承认时尚属装饰艺术更大范畴，1911年访德后回巴黎创马丁工作室（工人家庭年轻女孩的装饰艺术工作室，运营至1929）与马丁之家商店，是法国第一个创新香水系列的时装设计师，并以艾里布、莱帕普画册开创时尚插画营销。"
+    core:
+      - [dates, "1879—1944"]
+      - [works, "直线古典女装、马丁工作室、马丁之家、香水系列"]
+    tags: [时装, 装饰艺术, 时尚插画]
+    src: [[291, 299]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [vienna-secession, influenced_by, "接受维也纳分离派及欧洲其他艺术思想"]
+      - [deutscher-werkbund, associated_institution, "对维也纳工坊与慕尼黑联合工坊感兴趣并1911年访德会见相关人物"]
+    su: [su-8]
+  - t: person
+    slug: le-corbusier
+    title: "勒·柯布西耶（Le Corbusier）"
+    en: "Le Corbusier"
+    sub: architect
+    desc: "瑞士出生的建筑师（本名查尔斯·让娜雷），在法国积极介绍现代建筑与设计原则。1912年出版《德国的装饰艺术运动》，批评法国装饰艺术“不管格拉塞，不管拉斯金，不管莫里斯”，并称赞其在德国观察到的实用艺术新方向；1917年定居巴黎，进行建筑实践并建工作室生产现代家具，把法国建筑与设计进一步推向现代。"
+    core:
+      - [dates, "1887—1965"]
+      - [works, "《德国的装饰艺术运动》（1912）"]
+    tags: [现代建筑, 法国设计]
+    src: [[291, 315]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [deutscher-werkbund, influenced_by, "1912年著书肯定制造联盟代表的德国实用艺术新方向"]
+    su: [su-8]
+  - t: person
+    slug: maria-montessori
+    title: "玛丽亚·蒙台梭利（Maria Montessori）"
+    en: "Maria Montessori"
+    sub: educator
+    desc: "意大利教育家。从心理失常儿童转向1906年前后接管的罗马圣洛伦佐学校正常儿童，抛弃办公桌而代以小桌椅，设计“物化的抽象”教具（多彩的棒、立方体、片状物）、储物橱柜与儿童尺度水池，把教室从教师在前、学生成行的独裁空间重构为更有活力、更解放的空间；其先例为裴斯塔洛齐与弗勒贝尔，但她是第一个认识到重构整个教育环境可增强儿童自主性与独立性的人，其努力在一定程度上没有被理解为设计。"
+    core:
+      - [dates, "1870—1952"]
+      - [works, "蒙台梭利教具、重构的教室环境"]
+    tags: [教育设计, 儿童家具, 教具]
+    src: [[393, 404]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [montessori-materials, creator_of, "设计“物化的抽象”系列教具与环境"]
+    su: [su-10]
+  - t: work
+    slug: montessori-materials
+    title: "蒙台梭利教具（Montessori materials）"
+    en: "Montessori materials"
+    sub: tool
+    desc: "蒙台梭利设计的系列教育器材：多彩的棒、立方体与片状物等“物化的抽象”，使儿童关注长度、大小、颜色等物体特质并逐步吸收其体现的概念；另含帮助儿童练习扣衬衫扣子等日常任务的设备、储存橱柜与儿童可自行清洁的水池，是设计思维进入教育环境的代表案例。"
+    core:
+      - [设计者, "玛丽亚·蒙台梭利"]
+      - [性质, "物化的抽象"]
+    tags: [教具, 教育设计]
+    src: [[395, 404]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [maria-montessori, created_by, "蒙台梭利设计"]
+    su: [su-10]
+  - t: person
+    slug: camillo-olivetti
+    title: "卡米约·奥利维蒂（Camillo Olivetti）"
+    en: "Camillo Olivetti"
+    sub: entrepreneur
+    desc: "意大利工程师、企业家，都灵理工学院电气工程出身，曾赴美学习自动化与新兴机械。1908年创立奥利维蒂公司生产打字机；与美国厂商把打字机推销为办公用品不同，他把打字机与传统手写联系起来、视为文化成就，MI 模型1911年在都灵展览会亮相，并以但丁指认打字机的海报与善待员工的明亮车间进行文化营销；后由雕塑家尼扎索利负责产品设计使后续模型更加出众。"
+    core:
+      - [dates, "1868—1943"]
+      - [works, "MI 打字机（1911）"]
+    tags: [打字机, 企业文化, 意大利工业]
+    src: [[412, 418]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [olivetti, associated_institution, "1908年创立奥利维蒂公司"]
+    su: [su-10]
+  - t: institution
+    slug: olivetti
+    title: "奥利维蒂公司（Olivetti）"
+    en: "Olivetti & Company"
+    sub: manufacturer
+    desc: "卡米约·奥利维蒂1908年在都灵创立的打字机制造公司，生产头号意大利产打字机。以不同于美国同行的制造方法取胜：理解科技的文化内涵并使其体现在设计、公司组织与产品宣传中；从建厂之初即提供干净明亮、配备最新设备的工作场所，其后的产品设计（如经尼扎索利之手）与企业形象成为意大利工业设计的先声。"
+    core:
+      - [dates, "1908年创立"]
+      - [地点, "都灵"]
+    tags: [打字机, 意大利工业设计]
+    src: [[412, 418]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [camillo-olivetti, associated_person, "创始人"]
+    su: [su-10]

@@ -1,0 +1,5 @@
+version: 1
+sources: []
+# 来源登记脚手架：从各来源 README / _catalog.md 补登。
+# 每条建议字段：path / url / independence_group / status / added_date
+# 不伪造来源条目；空列表表示尚未登记。

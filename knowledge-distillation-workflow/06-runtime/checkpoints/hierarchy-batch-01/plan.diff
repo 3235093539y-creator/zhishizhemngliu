@@ -1,0 +1,4695 @@
+--- 03-knowledge/units/carriers/clay-tablet.md
++++ 03-knowledge/units/carriers/clay-tablet.md
+@@ -2,6 +2,18 @@
+ title: "泥板文书（Clay tablet）"
+ name_en: "Clay tablet"
+ type: carrier
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "tablet"
+ tags:
+ - "work vs publication"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/carriers/oracle-bone-fragment.md
++++ 03-knowledge/units/carriers/oracle-bone-fragment.md
+@@ -2,6 +2,18 @@
+ title: "甲骨文片（Oracle bone fragment）"
+ name_en: "Oracle bone fragment"
+ type: carrier
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "oracle_bone"
+ tags:
+ - "work vs publication"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/carriers/papyrus-scroll.md
++++ 03-knowledge/units/carriers/papyrus-scroll.md
+@@ -2,6 +2,18 @@
+ title: "莎草纸卷轴（Papyrus scroll）"
+ name_en: "Papyrus scroll"
+ type: carrier
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "scroll"
+ tags:
+ - "work vs publication"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/devices/plow.md
++++ 03-knowledge/units/devices/plow.md
+@@ -2,6 +2,18 @@
+ title: "犁（Plow）"
+ name_en: "Plow"
+ type: device
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "tool"
+ tags:
+ - "work vs procedure"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/devices/potters-wheel.md
++++ 03-knowledge/units/devices/potters-wheel.md
+@@ -2,6 +2,18 @@
+ title: "陶轮（Potter's wheel）"
+ name_en: "Potter's wheel"
+ type: device
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "machine"
+ tags:
+ - "work vs procedure"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/devices/printing-press.md
++++ 03-knowledge/units/devices/printing-press.md
+@@ -2,6 +2,21 @@
+ title: "印刷机（Printing press）"
+ name_en: "Printing press"
+ type: device
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [D]
++primary_theme: C.1
++secondary_themes: [D.1]
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++  - topic: topics/print-and-exhibition-culture.md
++    role: representative_work
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
+ sub_type: "machine"
+ tags:
+ - "work vs procedure"
+@@ -24,15 +39,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/devices/teotihuacan-clay-molds.md
++++ 03-knowledge/units/devices/teotihuacan-clay-molds.md
+@@ -2,6 +2,18 @@
+ title: "特奥蒂瓦坎陶土模具群（Teotihuacan clay molds）"
+ name_en: "Teotihuacan clay molds"
+ type: device
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "tool"
+ tags:
+ - "work vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/events/may-fourth-movement.md
++++ 03-knowledge/units/events/may-fourth-movement.md
+@@ -2,6 +2,18 @@
+ title: "五四运动（May Fourth Movement）"
+ name_en: "May Fourth Movement"
+ type: event
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "campaign"
+ tags:
+ - "event vs period / proces"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/events/meiji-restoration.md
++++ 03-knowledge/units/events/meiji-restoration.md
+@@ -2,6 +2,18 @@
+ title: "明治维新（Meiji Restoration）"
+ name_en: "Meiji Restoration"
+ type: event
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "campaign"
+ tags:
+ - "event vs period / proces"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/events/treaty-of-versailles-signing.md
++++ 03-knowledge/units/events/treaty-of-versailles-signing.md
+@@ -2,6 +2,18 @@
+ title: "凡尔赛条约签署（Signing of the Treaty of Versailles）"
+ name_en: "Signing of the Treaty of Versailles"
+ type: event
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "treaty_signing"
+ tags:
+ - "work vs publication"
+@@ -25,15 +37,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/infrastructures/canadian-pacific-line.md
++++ 03-knowledge/units/infrastructures/canadian-pacific-line.md
+@@ -2,6 +2,21 @@
+ title: "加拿大太平洋线（Canadian Pacific line）"
+ name_en: "Canadian Pacific line"
+ type: infrastructure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: [C]
++primary_theme: E.1
++secondary_themes: [C.1]
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++  - topic: topics/production-organization-and-standardization.md
++    role: historical_context
++    primary: false
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "transport"
+ tags:
+ - "film / infrastructure / "
+@@ -24,15 +39,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/infrastructures/london-underground-lines.md
++++ 03-knowledge/units/infrastructures/london-underground-lines.md
+@@ -2,6 +2,21 @@
+ title: "伦敦地铁线路（London Underground lines）"
+ name_en: "London Underground lines"
+ type: infrastructure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: [C]
++primary_theme: E.1
++secondary_themes: [C.1]
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/design-under-political-economy.md
++    role: historical_context
++    primary: true
++  - topic: topics/production-organization-and-standardization.md
++    role: historical_context
++    primary: false
++hierarchy_scope_note: "主挂载 E.1（经济体系与帝国框架中的设计）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "transport"
+ tags:
+ - "place vs institution"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/british-east-india-company.md
++++ 03-knowledge/units/institutions/british-east-india-company.md
+@@ -2,6 +2,18 @@
+ title: "英国东印度公司（British East India Company）"
+ name_en: "British East India Company"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "company"
+ tags:
+ - "institution vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/canadian-pacific-railway.md
++++ 03-knowledge/units/institutions/canadian-pacific-railway.md
+@@ -2,6 +2,18 @@
+ title: "加拿大太平洋铁路公司（Canadian Pacific Railway）"
+ name_en: "Canadian Pacific Railway"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "railway_company"
+ tags:
+ - "film / infrastructure / "
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/dada-club.md
++++ 03-knowledge/units/institutions/dada-club.md
+@@ -2,6 +2,18 @@
+ title: "达达俱乐部（Dada Club）"
+ name_en: "Dada Club"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "artist_group"
+ tags:
+ - "movement / style / schoo"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+       source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/domus-nova.md
++++ 03-knowledge/units/institutions/domus-nova.md
+@@ -2,6 +2,18 @@
+ title: "多姆斯·诺娃（Domus Nova）"
+ name_en: "Domus Nova"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "other"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "institution / term"
+ ---
+ 
+--- 03-knowledge/units/institutions/exhibition-organizing-committee.md
++++ 03-knowledge/units/institutions/exhibition-organizing-committee.md
+@@ -2,6 +2,18 @@
+ title: "博览会组委会（Exhibition organizing committee）"
+ name_en: "Exhibition organizing committee"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "other"
+ tags:
+ - "exhibition / venue / org"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/haw-par-brothers.md
++++ 03-knowledge/units/institutions/haw-par-brothers.md
+@@ -2,6 +2,21 @@
+ title: "虎豹有限公司（Haw Par Brothers）"
+ name_en: "Haw Par Brothers"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [E]
++primary_theme: D.1
++secondary_themes: [E.1]
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: key_institution
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: key_institution
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "company"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/kuomintang.md
++++ 03-knowledge/units/institutions/kuomintang.md
+@@ -2,6 +2,18 @@
+ title: "国民党（Kuomintang）"
+ name_en: "Kuomintang"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "party"
+ tags:
+ - "institution vs polity"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/london-underground.md
++++ 03-knowledge/units/institutions/london-underground.md
+@@ -2,6 +2,18 @@
+ title: "伦敦地铁（London Underground）"
+ name_en: "London Underground"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/design-under-political-economy.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（经济体系与帝国框架中的设计）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "government_body"
+ tags:
+ - "place vs institution"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/museum-of-modern-art.md
++++ 03-knowledge/units/institutions/museum-of-modern-art.md
+@@ -2,6 +2,18 @@
+ title: "现代艺术博物馆（Museum of Modern Art）"
+ name_en: "Museum of Modern Art"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "museum"
+ tags:
+ - "place vs institution"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/nazi-party.md
++++ 03-knowledge/units/institutions/nazi-party.md
+@@ -2,6 +2,18 @@
+ title: "纳粹党（Nazi Party）"
+ name_en: "Nazi Party"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "party"
+ tags:
+ - "institution vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/peoples-commissariat-of-enlightenment.md
++++ 03-knowledge/units/institutions/peoples-commissariat-of-enlightenment.md
+@@ -2,6 +2,18 @@
+ title: "人民教育委员会（People's Commissariat of Enlightenment）"
+ name_en: "People's Commissariat of Enlightenment"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "government_body"
+ tags:
+ - "institution vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/institutions/vienna-secession.md
++++ 03-knowledge/units/institutions/vienna-secession.md
+@@ -2,6 +2,18 @@
+ title: "维也纳分离派（Vienna Secession）"
+ name_en: "Vienna Secession"
+ type: institution
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_institution
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_institution
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "artist_group"
+ tags:
+ - "movement / style / schoo"
+@@ -38,15 +50,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 4
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/movements/bauhaus-style.md
++++ 03-knowledge/units/movements/bauhaus-style.md
+@@ -2,6 +2,21 @@
+ title: "包豪斯风格（Bauhaus style）"
+ name_en: "Bauhaus style"
+ type: movement
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [E]
++primary_theme: C.1
++secondary_themes: [E.1]
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: term_anchor
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: term_anchor
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "style"
+ tags:
+ - "movement / style / schoo"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+       source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/movements/dada.md
++++ 03-knowledge/units/movements/dada.md
+@@ -2,6 +2,18 @@
+ title: "达达（Dada）"
+ name_en: "Dada"
+ type: movement
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（战争、革命与政治符号）为次要分析轴。"
+ sub_type: "design_movement"
+ tags:
+ - "movement / style / schoo"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+       source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/movements/de-stijl.md
++++ 03-knowledge/units/movements/de-stijl.md
+@@ -2,6 +2,21 @@
+ title: "风格派（De Stijl）"
+ name_en: "De Stijl"
+ type: movement
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [D]
++primary_theme: C.1
++secondary_themes: [D.1]
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: term_anchor
++    primary: true
++  - topic: topics/print-and-exhibition-culture.md
++    role: term_anchor
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
+ sub_type: "design_movement"
+ tags:
+ - "movement / style / schoo"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/movements/modernism.md
++++ 03-knowledge/units/movements/modernism.md
+@@ -2,6 +2,21 @@
+ title: "现代主义（Modernism）"
+ name_en: "Modernism"
+ type: movement
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [E]
++primary_theme: C.1
++secondary_themes: [E.1]
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: term_anchor
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: term_anchor
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "design_movement"
+ tags:
+ - "term vs claim"
+@@ -24,15 +39,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/periods/bronze-age.md
++++ 03-knowledge/units/periods/bronze-age.md
+@@ -2,6 +2,18 @@
+ title: "青铜时代（Bronze Age）"
+ name_en: "Bronze Age"
+ type: period
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "age"
+ tags:
+ - "civilization / culture /"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/periods/industrial-revolution.md
++++ 03-knowledge/units/periods/industrial-revolution.md
+@@ -2,6 +2,21 @@
+ title: "工业革命（Industrial Revolution）"
+ name_en: "Industrial Revolution"
+ type: period
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [E]
++primary_theme: C.1
++secondary_themes: [E.1]
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/production-organization-and-standardization.md
++    role: historical_context
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: historical_context
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "era"
+ tags:
+ - "event vs period / proces"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/periods/interwar-period.md
++++ 03-knowledge/units/periods/interwar-period.md
+@@ -2,6 +2,18 @@
+ title: "两次世界大战间期（Interwar period）"
+ name_en: "Interwar period"
+ type: period
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/design-under-political-economy.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "interwar"
+ tags:
+ - "event vs period / proces"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/periods/war-communism.md
++++ 03-knowledge/units/periods/war-communism.md
+@@ -2,6 +2,18 @@
+ title: "战时共产主义（War communism）"
+ name_en: "War communism"
+ type: period
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "other"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "event / term"
+ ---
+ 
+--- 03-knowledge/units/persons/king-minos.md
++++ 03-knowledge/units/persons/king-minos.md
+@@ -7,6 +7,18 @@
+ - "弥诺斯"
+ - "Minos"
+ type: person
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: civilization_context
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: civilization_context
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "other"
+ tags:
+ - "person vs term"
+@@ -22,15 +34,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/places/austria.md
++++ 03-knowledge/units/places/austria.md
+@@ -2,6 +2,18 @@
+ title: "奥地利（Austria）"
+ name_en: "Austria"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/belgium.md
++++ 03-knowledge/units/places/belgium.md
+@@ -2,6 +2,18 @@
+ title: "比利时（Belgium）"
+ name_en: "Belgium"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/china.md
++++ 03-knowledge/units/places/china.md
+@@ -2,6 +2,18 @@
+ title: "中国（China）"
+ name_en: "China"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "place vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/czechoslovakia.md
++++ 03-knowledge/units/places/czechoslovakia.md
+@@ -2,6 +2,18 @@
+ title: "捷克斯洛伐克（Czechoslovakia）"
+ name_en: "Czechoslovakia"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/denmark.md
++++ 03-knowledge/units/places/denmark.md
+@@ -2,6 +2,18 @@
+ title: "丹麦（Denmark）"
+ name_en: "Denmark"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/egypt.md
++++ 03-knowledge/units/places/egypt.md
+@@ -2,6 +2,18 @@
+ title: "埃及（Egypt）"
+ name_en: "Egypt"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "place vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/france.md
++++ 03-knowledge/units/places/france.md
+@@ -2,6 +2,18 @@
+ title: "法国（France）"
+ name_en: "France"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "place vs polity"
+@@ -38,15 +50,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 4
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/germany.md
++++ 03-knowledge/units/places/germany.md
+@@ -2,6 +2,18 @@
+ title: "德国（Germany）"
+ name_en: "Germany"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -31,15 +43,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 3
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/india.md
++++ 03-knowledge/units/places/india.md
+@@ -2,6 +2,18 @@
+ title: "印度（India）"
+ name_en: "India"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "place vs polity"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/japan.md
++++ 03-knowledge/units/places/japan.md
+@@ -2,6 +2,18 @@
+ title: "日本（Japan）"
+ name_en: "Japan"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "place vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/mesopotamia.md
++++ 03-knowledge/units/places/mesopotamia.md
+@@ -2,6 +2,18 @@
+ title: "美索不达米亚（Mesopotamia）"
+ name_en: "Mesopotamia"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "region"
+ tags:
+ - "civilization / culture /"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/places/mexico.md
++++ 03-knowledge/units/places/mexico.md
+@@ -2,6 +2,18 @@
+ title: "墨西哥（Mexico）"
+ name_en: "Mexico"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/netherlands.md
++++ 03-knowledge/units/places/netherlands.md
+@@ -2,6 +2,18 @@
+ title: "荷兰（Netherlands）"
+ name_en: "Netherlands"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/new-zealand.md
++++ 03-knowledge/units/places/new-zealand.md
+@@ -2,6 +2,18 @@
+ title: "新西兰（New Zealand）"
+ name_en: "New Zealand"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/norway.md
++++ 03-knowledge/units/places/norway.md
+@@ -2,6 +2,18 @@
+ title: "挪威（Norway）"
+ name_en: "Norway"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/poland.md
++++ 03-knowledge/units/places/poland.md
+@@ -2,6 +2,18 @@
+ title: "波兰（Poland）"
+ name_en: "Poland"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/united-kingdom.md
++++ 03-knowledge/units/places/united-kingdom.md
+@@ -2,6 +2,18 @@
+ title: "英国（United Kingdom）"
+ name_en: "United Kingdom"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -38,15 +50,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 4
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/places/united-states.md
++++ 03-knowledge/units/places/united-states.md
+@@ -2,6 +2,18 @@
+ title: "美国（United States）"
+ name_en: "United States"
+ type: place
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: geographical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: geographical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "country"
+ tags:
+ - "待人工统一口径"
+@@ -38,15 +50,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 4
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "place / polity"
+ ---
+ 
+--- 03-knowledge/units/polities/british-india.md
++++ 03-knowledge/units/polities/british-india.md
+@@ -2,6 +2,18 @@
+ title: "英属印度（British India）"
+ name_en: "British India"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "colonial_territory"
+ tags:
+ - "place vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/empire-of-japan.md
++++ 03-knowledge/units/polities/empire-of-japan.md
+@@ -2,6 +2,18 @@
+ title: "日本帝国（Empire of Japan）"
+ name_en: "Empire of Japan"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "empire"
+ tags:
+ - "place vs polity"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/french-third-republic.md
++++ 03-knowledge/units/polities/french-third-republic.md
+@@ -2,6 +2,18 @@
+ title: "法兰西第三共和国（French Third Republic）"
+ name_en: "French Third Republic"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "republic"
+ tags:
+ - "place vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/nationalist-government.md
++++ 03-knowledge/units/polities/nationalist-government.md
+@@ -2,6 +2,18 @@
+ title: "南京国民政府（Nationalist Government）"
+ name_en: "Nationalist Government"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "regime"
+ tags:
+ - "institution vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/nazi-germany.md
++++ 03-knowledge/units/polities/nazi-germany.md
+@@ -2,6 +2,18 @@
+ title: "纳粹德国（Nazi Germany）"
+ name_en: "Nazi Germany"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "regime"
+ tags:
+ - "institution vs polity"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/qing-empire.md
++++ 03-knowledge/units/polities/qing-empire.md
+@@ -2,6 +2,18 @@
+ title: "清帝国（Qing Empire）"
+ name_en: "Qing Empire"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "empire"
+ tags:
+ - "place vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/polities/republic-of-china.md
++++ 03-knowledge/units/polities/republic-of-china.md
+@@ -2,6 +2,18 @@
+ title: "中华民国（Republic of China）"
+ name_en: "Republic of China"
+ type: polity
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: historical_context
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: historical_context
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "republic"
+ tags:
+ - "place vs polity"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/bronze-piece-mold-casting.md
++++ 03-knowledge/units/procedures/bronze-piece-mold-casting.md
+@@ -2,6 +2,18 @@
+ title: "青铜范铸（Bronze piece-mold casting）"
+ name_en: "Bronze piece-mold casting"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "work vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/cuneiform-writing.md
++++ 03-knowledge/units/procedures/cuneiform-writing.md
+@@ -2,6 +2,18 @@
+ title: "楔形文字书写（Cuneiform writing）"
+ name_en: "Cuneiform writing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "term vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/exhibition-design.md
++++ 03-knowledge/units/procedures/exhibition-design.md
+@@ -2,6 +2,18 @@
+ title: "展览设计（Exhibition design）"
+ name_en: "Exhibition design"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+@@ -73,15 +85,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 9
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/intaglio-printing.md
++++ 03-knowledge/units/procedures/intaglio-printing.md
+@@ -2,21 +2,32 @@
+ title: "凹版印刷（Intaglio printing）"
+ name_en: "Intaglio printing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/interior-design.md
++++ 03-knowledge/units/procedures/interior-design.md
+@@ -2,6 +2,18 @@
+ title: "室内设计（Interior design）"
+ name_en: "Interior design"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+@@ -31,15 +43,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 3
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/iron-smelting.md
++++ 03-knowledge/units/procedures/iron-smelting.md
+@@ -2,6 +2,18 @@
+ title: "冶铁（Iron smelting）"
+ name_en: "Iron smelting"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "term vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/letterpress-printing.md
++++ 03-knowledge/units/procedures/letterpress-printing.md
+@@ -2,21 +2,32 @@
+ title: "凸版印刷（Letterpress printing）"
+ name_en: "Letterpress printing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/lithography.md
++++ 03-knowledge/units/procedures/lithography.md
+@@ -2,21 +2,32 @@
+ title: "平版印刷（Lithography）"
+ name_en: "Lithography"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/packaging-design.md
++++ 03-knowledge/units/procedures/packaging-design.md
+@@ -2,6 +2,18 @@
+ title: "包装设计（Packaging design）"
+ name_en: "Packaging design"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/photography.md
++++ 03-knowledge/units/procedures/photography.md
+@@ -2,6 +2,18 @@
+ title: "摄影（Photography）"
+ name_en: "Photography"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/plowing.md
++++ 03-knowledge/units/procedures/plowing.md
+@@ -2,6 +2,18 @@
+ title: "犁耕（Plowing）"
+ name_en: "Plowing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "work vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/printing.md
++++ 03-knowledge/units/procedures/printing.md
+@@ -2,6 +2,18 @@
+ title: "印刷（Printing）"
+ name_en: "Printing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "work vs procedure"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/screen-printing.md
++++ 03-knowledge/units/procedures/screen-printing.md
+@@ -2,21 +2,32 @@
+ title: "丝网印刷（Screen printing）"
+ name_en: "Screen printing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/standardized-production.md
++++ 03-knowledge/units/procedures/standardized-production.md
+@@ -2,6 +2,21 @@
+ title: "标准化生产（Standardized production）"
+ name_en: "Standardized production"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [E]
++primary_theme: C.1
++secondary_themes: [E.1]
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/production-organization-and-standardization.md
++    role: procedure
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: procedure
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "production_system"
+ tags:
+ - "term vs procedure"
+@@ -73,15 +88,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 9
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/procedures/type-design.md
++++ 03-knowledge/units/procedures/type-design.md
+@@ -2,6 +2,18 @@
+ title: "字体设计（Type design）"
+ name_en: "Type design"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "craft"
+ tags:
+ - "待人工统一口径"
+@@ -59,15 +71,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 7
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "procedure / term"
+ ---
+ 
+--- 03-knowledge/units/procedures/wheel-throwing.md
++++ 03-knowledge/units/procedures/wheel-throwing.md
+@@ -2,6 +2,18 @@
+ title: "陶轮制陶（Wheel throwing）"
+ name_en: "Wheel throwing"
+ type: procedure
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: procedure
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: procedure
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "craft"
+ tags:
+ - "work vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/publications/book-of-the-dead.md
++++ 03-knowledge/units/publications/book-of-the-dead.md
+@@ -2,6 +2,18 @@
+ title: "《死亡之书》（Book of the Dead）"
+ name_en: "Book of the Dead"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_publication
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "religious_text"
+ tags:
+ - "work vs publication"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/publications/de-stijl-magazine.md
++++ 03-knowledge/units/publications/de-stijl-magazine.md
+@@ -2,6 +2,21 @@
+ title: "《风格》（De Stijl magazine）"
+ name_en: "De Stijl magazine"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [C]
++primary_theme: D.1
++secondary_themes: [C.1]
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_publication
++    primary: true
++  - topic: topics/materials-tools-and-techniques.md
++    role: key_publication
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "periodical"
+ tags:
+ - "movement / style / schoo"
+@@ -17,15 +32,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/publications/five-year-plan.md
++++ 03-knowledge/units/publications/five-year-plan.md
+@@ -2,6 +2,18 @@
+ title: "五年计划（Five-Year Plan）"
+ name_en: "Five-Year Plan"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/design-under-political-economy.md
++    role: key_publication
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "plan"
+ tags:
+ - "待人工统一口径"
+@@ -38,15 +50,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 4
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ disambiguation: "publication / term"
+ ---
+ 
+--- 03-knowledge/units/publications/grammar-of-ornament.md
++++ 03-knowledge/units/publications/grammar-of-ornament.md
+@@ -2,6 +2,18 @@
+ title: "《装饰法则》（The Grammar of Ornament）"
+ name_en: "The Grammar of Ornament"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_publication
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。"
+ sub_type: "technical_manual"
+ tags:
+ - "publication vs term"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/publications/kaogongji.md
++++ 03-knowledge/units/publications/kaogongji.md
+@@ -2,6 +2,21 @@
+ title: "《考工记》（Kaogongji）"
+ name_en: "Kaogongji"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [D]
++primary_theme: C.1
++secondary_themes: [D.1]
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: key_publication
++    primary: true
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_publication
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
+ sub_type: "technical_manual"
+ tags:
+ - "publication vs term"
+@@ -17,15 +32,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/publications/new-youth.md
++++ 03-knowledge/units/publications/new-youth.md
+@@ -2,6 +2,18 @@
+ title: "《新青年》（New Youth）"
+ name_en: "New Youth"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_publication
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_publication
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "periodical"
+ tags:
+ - "publication vs term"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/publications/treaty-of-nanking.md
++++ 03-knowledge/units/publications/treaty-of-nanking.md
+@@ -2,6 +2,18 @@
+ title: "《南京条约》（Treaty of Nanking）"
+ name_en: "Treaty of Nanking"
+ type: publication
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "treaty"
+ tags:
+ - "work vs publication"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/series/milan-triennale.md
++++ 03-knowledge/units/series/milan-triennale.md
+@@ -2,21 +2,32 @@
+ title: "米兰三年展（Milan Triennale）"
+ name_en: "Milan Triennale"
+ type: series
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "exhibition_series"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "series / event / venue / organizer"
+ ---
+ 
+--- 03-knowledge/units/series/salon-exhibition.md
++++ 03-knowledge/units/series/salon-exhibition.md
+@@ -2,21 +2,32 @@
+ title: "沙龙展（Salon exhibition）"
+ name_en: "Salon exhibition"
+ type: series
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: evidence_event
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "exhibition_series"
+ tags:
+ - "待人工统一口径"
+ - "边界例举"
+ sources: []
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: low
+ consensus: tentative
+ source_count: 0
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: unverified
+-primary_domain: world-design-history
+ disambiguation: "series / event / venue / organizer"
+ ---
+ 
+--- 03-knowledge/units/series/worlds-fair.md
++++ 03-knowledge/units/series/worlds-fair.md
+@@ -2,6 +2,21 @@
+ title: "世界博览会（World's fair）"
+ name_en: "World's fair"
+ type: series
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [E]
++primary_theme: D.1
++secondary_themes: [E.1]
++role_in_theme: evidence_event
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: evidence_event
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: evidence_event
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "exhibition_series"
+ tags:
+ - "event vs period / proces"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/hammer-and-sickle.md
++++ 03-knowledge/units/symbols/hammer-and-sickle.md
+@@ -2,6 +2,21 @@
+ title: "锤子与镰刀标志（Hammer and sickle）"
+ name_en: "Hammer and sickle"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: [D]
++primary_theme: E.1
++secondary_themes: [D.1]
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: representative_work
++    primary: true
++  - topic: topics/print-and-exhibition-culture.md
++    role: representative_work
++    primary: false
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
+ sub_type: "logo"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/his-masters-voice-logo.md
++++ 03-knowledge/units/symbols/his-masters-voice-logo.md
+@@ -2,6 +2,18 @@
+ title: "《主人的声音》商标画（His Master's Voice trademark）"
+ name_en: "His Master's Voice trademark"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "logo"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/meili-cigarettes.md
++++ 03-knowledge/units/symbols/meili-cigarettes.md
+@@ -2,6 +2,21 @@
+ title: "美丽牌香烟（Meili cigarettes）"
+ name_en: "Meili cigarettes"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [E]
++primary_theme: D.1
++secondary_themes: [E.1]
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: representative_work
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: representative_work
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "brand"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/swastika.md
++++ 03-knowledge/units/symbols/swastika.md
+@@ -2,6 +2,21 @@
+ title: "卐字（Swastika）"
+ name_en: "Swastika"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: [D]
++primary_theme: E.1
++secondary_themes: [D.1]
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: representative_work
++    primary: true
++  - topic: topics/print-and-exhibition-culture.md
++    role: representative_work
++    primary: false
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
+ sub_type: "symbol"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/tiger-balm-leaping-tiger-logo.md
++++ 03-knowledge/units/symbols/tiger-balm-leaping-tiger-logo.md
+@@ -2,6 +2,18 @@
+ title: "虎标万金油跃虎商标（Tiger Balm leaping tiger logo）"
+ name_en: "Tiger Balm leaping tiger logo"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: representative_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "logo"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/symbols/tiger-balm.md
++++ 03-knowledge/units/symbols/tiger-balm.md
+@@ -2,6 +2,21 @@
+ title: "虎标万金油（Tiger Balm）"
+ name_en: "Tiger Balm"
+ type: symbol
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [E]
++primary_theme: D.1
++secondary_themes: [E.1]
++role_in_theme: representative_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: representative_work
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: representative_work
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "brand"
+ tags:
+ - "logo / symbol / brand / "
+@@ -17,15 +32,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/automobile.md
++++ 03-knowledge/units/terms/automobile.md
+@@ -2,6 +2,18 @@
+ title: "汽车（Automobile）"
+ name_en: "Automobile"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/production-organization-and-standardization.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。"
+ sub_type: "vehicle_type"
+ tags:
+ - "work vs term"
+@@ -24,15 +36,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/civilization-concept.md
++++ 03-knowledge/units/terms/civilization-concept.md
+@@ -2,6 +2,18 @@
+ title: "文明（Civilization）"
+ name_en: "Civilization"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "concept"
+ tags:
+ - "term vs claim"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/clay-mold.md
++++ 03-knowledge/units/terms/clay-mold.md
+@@ -2,6 +2,18 @@
+ title: "陶土模具（Clay mold）"
+ name_en: "Clay mold"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "tool_type"
+ tags:
+ - "work vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/craftsman.md
++++ 03-knowledge/units/terms/craftsman.md
+@@ -2,6 +2,18 @@
+ title: "工匠（Craftsman）"
+ name_en: "Craftsman"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "role"
+ tags:
+ - "person vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/culture-concept.md
++++ 03-knowledge/units/terms/culture-concept.md
+@@ -2,6 +2,18 @@
+ title: "文化（Culture）"
+ name_en: "Culture"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "concept"
+ tags:
+ - "term vs claim"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/cuneiform.md
++++ 03-knowledge/units/terms/cuneiform.md
+@@ -2,6 +2,18 @@
+ title: "楔形文字（Cuneiform）"
+ name_en: "Cuneiform"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "script"
+ tags:
+ - "term vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/cylinder-seal.md
++++ 03-knowledge/units/terms/cylinder-seal.md
+@@ -2,6 +2,18 @@
+ title: "圆柱印章（Cylinder seal）"
+ name_en: "Cylinder seal"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "seal_type"
+ tags:
+ - "work vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/ding-vessel.md
++++ 03-knowledge/units/terms/ding-vessel.md
+@@ -2,6 +2,18 @@
+ title: "鼎（Ding）"
+ name_en: "Ding"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "vessel_type"
+ tags:
+ - "work vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/grammar-of-ornament-principle.md
++++ 03-knowledge/units/terms/grammar-of-ornament-principle.md
+@@ -2,6 +2,18 @@
+ title: "装饰规则（Grammar of ornament）"
+ name_en: "Grammar of ornament"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/design-definition-boundary.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（设计的定义与学科划界）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "principle"
+ tags:
+ - "publication vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/homo-habilis.md
++++ 03-knowledge/units/terms/homo-habilis.md
+@@ -2,6 +2,18 @@
+ title: "能人（Homo habilis）"
+ name_en: "Homo habilis"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "species"
+ tags:
+ - "person vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/homo-sapiens.md
++++ 03-knowledge/units/terms/homo-sapiens.md
+@@ -2,6 +2,18 @@
+ title: "智人（Homo sapiens）"
+ name_en: "Homo sapiens"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "species"
+ tags:
+ - "person vs term"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/new-life-movement.md
++++ 03-knowledge/units/terms/new-life-movement.md
+@@ -2,6 +2,18 @@
+ title: "新生活运动（New Life Movement）"
+ name_en: "New Life Movement"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/war-revolution-and-political-symbols.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "campaign"
+ tags:
+ - "event vs period / proces"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/pharaoh.md
++++ 03-knowledge/units/terms/pharaoh.md
+@@ -2,6 +2,18 @@
+ title: "法老（Pharaoh）"
+ name_en: "Pharaoh"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "role"
+ tags:
+ - "person vs term"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/poster.md
++++ 03-knowledge/units/terms/poster.md
+@@ -2,6 +2,18 @@
+ title: "海报（Poster）"
+ name_en: "Poster"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "poster_type"
+ tags:
+ - "work vs term"
+@@ -31,15 +43,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 3
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/printing-technology.md
++++ 03-knowledge/units/terms/printing-technology.md
+@@ -2,6 +2,18 @@
+ title: "印刷术（Printing technology）"
+ name_en: "Printing technology"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "technology"
+ tags:
+ - "term vs procedure"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/qing-dynasty.md
++++ 03-knowledge/units/terms/qing-dynasty.md
+@@ -2,6 +2,18 @@
+ title: "清王朝（Qing dynasty）"
+ name_en: "Qing dynasty"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: E
++secondary_dimensions: []
++primary_theme: E.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/empires-colonies-and-nation-states.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "dynasty"
+ tags:
+ - "civilization / culture /"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/qipao.md
++++ 03-knowledge/units/terms/qipao.md
+@@ -2,6 +2,18 @@
+ title: "旗袍（Qipao）"
+ name_en: "Qipao"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 D.1（品牌、商标与大众消费）为次要分析轴。"
+ sub_type: "garment_type"
+ tags:
+ - "work vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/standardization.md
++++ 03-knowledge/units/terms/standardization.md
+@@ -2,6 +2,21 @@
+ title: "标准化（Standardization）"
+ name_en: "Standardization"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [E]
++primary_theme: C.1
++secondary_themes: [E.1]
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/production-organization-and-standardization.md
++    role: term_anchor
++    primary: true
++  - topic: topics/design-under-political-economy.md
++    role: term_anchor
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
+ sub_type: "principle"
+ tags:
+ - "term vs procedure"
+@@ -24,15 +39,14 @@
+       chunk_id: null
+       source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/sumerians.md
++++ 03-knowledge/units/terms/sumerians.md
+@@ -2,6 +2,18 @@
+ title: "苏美尔人（Sumerians）"
+ name_en: "Sumerians"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: B
++secondary_dimensions: []
++primary_theme: B.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/humanity-civilization-and-culture.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "ethnic_group"
+ tags:
+ - "person vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/terms/trireme.md
++++ 03-knowledge/units/terms/trireme.md
+@@ -2,6 +2,18 @@
+ title: "三排桨座战船（Trireme）"
+ name_en: "Trireme"
+ type: term
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: term_anchor
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: term_anchor
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "ship_type"
+ tags:
+ - "work vs term"
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/bronze-square-ding.md
++++ 03-knowledge/units/works/bronze-square-ding.md
+@@ -2,6 +2,18 @@
+ title: "青铜方鼎（Bronze square ding）"
+ name_en: "Bronze square ding"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/materials-tools-and-techniques.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "metalwork"
+ tags:
+ - "work vs term"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/works/crystal-palace.md
++++ 03-knowledge/units/works/crystal-palace.md
+@@ -2,6 +2,21 @@
+ title: "水晶宫（Crystal Palace）"
+ name_en: "Crystal Palace"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [C]
++primary_theme: D.1
++secondary_themes: [C.1]
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_work
++    primary: true
++  - topic: topics/production-organization-and-standardization.md
++    role: key_work
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "architecture"
+ tags:
+ - "work vs place"
+@@ -16,15 +31,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/first-argentine-silent-film.md
++++ 03-knowledge/units/works/first-argentine-silent-film.md
+@@ -2,6 +2,18 @@
+ title: "阿根廷第一部无声电影（First Argentine silent film）"
+ name_en: "First Argentine silent film"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "film"
+ tags:
+ - "film / infrastructure / "
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/ford-model-t.md
++++ 03-knowledge/units/works/ford-model-t.md
+@@ -2,6 +2,21 @@
+ title: "福特 T 型车（Ford Model T）"
+ name_en: "Ford Model T"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: [D]
++primary_theme: C.1
++secondary_themes: [D.1]
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/production-organization-and-standardization.md
++    role: key_work
++    primary: true
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: key_work
++    primary: false
++hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。"
+ sub_type: "vehicle"
+ tags:
+ - "work vs term"
+@@ -24,15 +39,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 2
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/jedermann-sein-eigner-fussball-cover.md
++++ 03-knowledge/units/works/jedermann-sein-eigner-fussball-cover.md
+@@ -2,6 +2,18 @@
+ title: "《人人足球》封面（Jedermann sein eigner Fussball cover）"
+ name_en: "Jedermann sein eigner Fussball cover"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "poster"
+ tags:
+ - "work vs term"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+       source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/new-york-crystal-palace.md
++++ 03-knowledge/units/works/new-york-crystal-palace.md
+@@ -2,6 +2,21 @@
+ title: "纽约水晶宫（New York Crystal Palace）"
+ name_en: "New York Crystal Palace"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: [C]
++primary_theme: D.1
++secondary_themes: [C.1]
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/print-and-exhibition-culture.md
++    role: key_work
++    primary: true
++  - topic: topics/production-organization-and-standardization.md
++    role: key_work
++    primary: false
++hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
+ sub_type: "architecture"
+ tags:
+ - "work vs place"
+@@ -17,15 +32,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ ## 描述
+ 
+--- 03-knowledge/units/works/parthenon.md
++++ 03-knowledge/units/works/parthenon.md
+@@ -2,6 +2,18 @@
+ title: "帕特农神庙（Parthenon）"
+ name_en: "Parthenon"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: C
++secondary_dimensions: []
++primary_theme: C.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/industrial-production-and-craft.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "architecture"
+ tags:
+ - "work vs place"
+@@ -17,15 +29,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/tiger-balm-hexagonal-tin.md
++++ 03-knowledge/units/works/tiger-balm-hexagonal-tin.md
+@@ -2,6 +2,18 @@
+ title: "虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）"
+ name_en: "Tiger Balm hexagonal tin"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 C.1（材料、工具与制作技术）为次要分析轴。"
+ sub_type: "packaging"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述
+--- 03-knowledge/units/works/xie-zhiguang-meili-cigarette-ad.md
++++ 03-knowledge/units/works/xie-zhiguang-meili-cigarette-ad.md
+@@ -2,6 +2,18 @@
+ title: "谢之光“美丽牌香烟”广告（Xie Zhiguang Meili cigarette advertisement）"
+ name_en: "Xie Zhiguang Meili cigarette advertisement"
+ type: work
++primary_domain: world-design-history
++secondary_domains: []
++primary_dimension: D
++secondary_dimensions: []
++primary_theme: D.1
++secondary_themes: []
++role_in_theme: key_work
++topic_memberships:
++  - topic: topics/brands-trademarks-and-mass-consumption.md
++    role: key_work
++    primary: true
++hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 跨切面关系与未决项见该批次 rationale。"
+ sub_type: "graphic"
+ tags:
+ - "logo / symbol / brand / "
+@@ -16,15 +28,14 @@
+       chunk_id: null
+     source_file_status: needs_precise_source_file
+ created: '2026-11-11'
+-updated: '2026-11-11'
++updated: '2026-11-13'
+ confidence: medium
+ consensus: tentative
+ source_count: 1
+ last_verified: '2026-11-11'
+ review_due: '2027-11-11'
+-version: 1
++version: 2
+ evidence_status: source_backed
+-primary_domain: world-design-history
+ ---
+ 
+ ## 描述

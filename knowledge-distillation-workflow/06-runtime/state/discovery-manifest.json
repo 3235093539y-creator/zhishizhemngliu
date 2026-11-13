@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.1",
+  "generator": "05-scripts/build_discovery_index.py",
+  "parameters": [],
+  "baseline_input_fingerprint": "sha256:b7c50d0159ab1a2c68f11a9c4c627ab3b4ca494dfa77bb5ba671b14f8e1482c1",
+  "input_state": {
+    "03-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88",
+    "04-processing/2020-margolin-whd1-frontmatter/candidate-ledger.jsonl": "sha256:7a8b6d4b3e61e8e61b94f91331720e5af66dbb8d86a19ee0576a8a0a45b1aad1",
+    "04-processing/2020-margolin-whd2-ch21-weimar/candidate-ledger.jsonl": "sha256:7d5d4bf0e6f475fcc9ee235366d40ec3e18a4f057179be79d9ad1929b9f16920",
+    "04-processing/2020-margolin-whd2-introduction/candidate-ledger.jsonl": "sha256:357207bd2bc2b1717daec15f43c789a2da066fc5806cc581557092013d3f1980"
+  },
+  "source_counts": {
+    "03-knowledge/quality/relation-candidates.yml": 0,
+    "04-processing/2020-margolin-whd1-frontmatter/candidate-ledger.jsonl": 72,
+    "04-processing/2020-margolin-whd2-ch21-weimar/candidate-ledger.jsonl": 58,
+    "04-processing/2020-margolin-whd2-introduction/candidate-ledger.jsonl": 20
+  },
+  "candidate_transition_source_counts": {},
+  "applied_candidate_transition_counts": {},
+  "candidate_counts": {
+    "total": 150,
+    "by_origin_type": {
+      "source": 150
+    },
+    "by_candidate_type": {
+      "hierarchy_change": 16,
+      "unit": 134
+    },
+    "by_state": {
+      "applied": 150
+    },
+    "by_lifecycle_class": {
+      "terminal": 150
+    }
+  },
+  "actionable_candidate_counts": {
+    "total": 0,
+    "by_origin_type": {},
+    "by_candidate_type": {},
+    "by_state": {}
+  },
+  "legacy_projection_normalizations": {},
+  "issues": [],
+  "output_hashes": {
+    "06-runtime/state/candidate-index.jsonl": "sha256:634095b0159ccf23a0eea3fd956e9f290886040afba3717109b15c6f218a757b"
+  }
+}

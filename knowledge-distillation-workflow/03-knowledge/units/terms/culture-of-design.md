@@ -1,0 +1,76 @@
+---
+title: 设计文化（culture of design）
+name_en: Culture of Design
+type: term
+sub_type: "concept"
+tags:
+- 设计理论
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
+  location: 总论（行 67-67）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-frontmatter
+    source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
+    chapter_id: general-introduction
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-10'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: B
+primary_theme: B.1
+role_in_theme: term_anchor
+topic_memberships:
+- topic: topics/design-definition-boundary.md
+  role: term_anchor
+relations:
+- target: persons/guy-julier.md
+  relation_type: introduced_by
+  note: 观点提出者
+  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+term_original: culture of design
+name_zh: 设计文化
+translation_status: source_established
+---
+
+## 描述
+
+尤利耶尔提出的观点：一种设计实践的思想，将研讨会、杂志、出版物、展览会、推动公共言论并影响设计师实践的政策等辅助性社会活动全部考虑进来；亦含设计学校史、城市/宗教/国家品牌化、职业实践、著作权观念与消费新形式。
+
+## 核心内容
+
+- **term_original**: culture of design
+- **name_zh**: 设计文化
+- **definition**: 将围绕设计的辅助性社会活动整体纳入的设计实践观念
+- **related_terms**: 设计实践
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: B
+- primary_theme: B.1
+- role_in_theme: term_anchor
+- topic_memberships: topics/design-definition-boundary.md（term_anchor）
+- scope_note: 详见 frontmatter hierarchy_scope_note
+
+## 相关知识元
+
+- [盖·尤利耶尔（Guy Julier）](../persons/guy-julier.md)（提出者：观点提出者）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-10
+- no-data: 本条目仅基于单一来源（《世界设计史》卷一前置部分），未执行外部权威核验
+- limits: consensus 保持 tentative；人物生卒、机构沿革等需待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。

@@ -1,0 +1,483 @@
+{
+  "schema_version": "hierarchy-assignment-final-state-v1",
+  "generated": "2026-11-13",
+  "stage": "after_frontmatter_and_body_sync",
+  "units": [
+    {
+      "unit": "03-knowledge/units/carriers/clay-tablet.md",
+      "sha256": "411E613BA4B827FC21E944F868CA9705B161AC8AED07AEFA1A71F2C10A3ABFE0"
+    },
+    {
+      "unit": "03-knowledge/units/carriers/oracle-bone-fragment.md",
+      "sha256": "DB672113097461D718E9A13E84252EE5215CB960862698B0924DF7B84400FC35"
+    },
+    {
+      "unit": "03-knowledge/units/carriers/papyrus-scroll.md",
+      "sha256": "ED58D6105424D0BF12BAD6EC5D9A8C87BDD8BE4D18269C2953FE1DEE846F9AA4"
+    },
+    {
+      "unit": "03-knowledge/units/devices/plow.md",
+      "sha256": "DF9C86B9190B31FBFCDEC35D17099C88EA1EA9783DF6EAB2FCBED88D107E85A3"
+    },
+    {
+      "unit": "03-knowledge/units/devices/potters-wheel.md",
+      "sha256": "D338A428A4F204B350A1451A490ED393F64C7CBAD922242E2C38A907A5AAE451"
+    },
+    {
+      "unit": "03-knowledge/units/devices/printing-press.md",
+      "sha256": "50DD6F428CAAB5C07A1C59150EFF428EB283991CD73A5F94D02F7BF0AD96BFB8"
+    },
+    {
+      "unit": "03-knowledge/units/devices/teotihuacan-clay-molds.md",
+      "sha256": "68DBCE1B64FB9D0921322CEA2BCC26D7B2949377041D57D43D16225B03FFAF8A"
+    },
+    {
+      "unit": "03-knowledge/units/events/may-fourth-movement.md",
+      "sha256": "F8246D9E8FD1C56535767B38DE91A6529647A1C9EDE324658233830D8A32D408"
+    },
+    {
+      "unit": "03-knowledge/units/events/meiji-restoration.md",
+      "sha256": "8DB0018C549374CCDE5D0F44D0B7F1E736FB1BEA48FD0D16620C44D18DE7D091"
+    },
+    {
+      "unit": "03-knowledge/units/events/treaty-of-versailles-signing.md",
+      "sha256": "15DA54FD1F4FB0FE4AAA65CD09718C4AE1FBA3D1C2F06A1C95BFB2B518A9A00C"
+    },
+    {
+      "unit": "03-knowledge/units/infrastructures/canadian-pacific-line.md",
+      "sha256": "9B9A6735635B58F25359723E0043F97946AE22900D2DC057E8AB838739A05AD8"
+    },
+    {
+      "unit": "03-knowledge/units/infrastructures/london-underground-lines.md",
+      "sha256": "DF49B6E49D0C5EE24607722901C78AEB4CAB708877038DF067A963BF1E828061"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/british-east-india-company.md",
+      "sha256": "0000E6E6B6E9C1B5575F1E89EB807B51D3E98518B6AD6A6F39292E4ECC27EB95"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/canadian-pacific-railway.md",
+      "sha256": "112B792D8703EEBDA2738D3FB3ECE871E45F5AC1C121142A07BE6D71113FB89A"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/dada-club.md",
+      "sha256": "F7CD2A4642933B6F03A3DDB52F5E67893801D373176CED4427DB6B694E91CF75"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/domus-nova.md",
+      "sha256": "91D9B72A35B3E19F2AC03A5B6C85E82E7CCB2490FFA29E426B672B1C01CDEE37"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/exhibition-organizing-committee.md",
+      "sha256": "758E3475F267230C99BAE1F307BB1623F52FAD182F26DE04B3CE2096CBA0A9F4"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/haw-par-brothers.md",
+      "sha256": "8180396504C14CEF1195BAF33F18BEF0B9F3F9344E2715B1DB2C5FC3DCA9CBDD"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/kuomintang.md",
+      "sha256": "81D12F26B03517D60FCB5D0B060128DF0A2837649F2F798EAA9D8AA9BAC3DC22"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/london-underground.md",
+      "sha256": "8950D79B99A30741E380674623D0BD4CF6770D60DF56A6B1FBCBE86B62435786"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/museum-of-modern-art.md",
+      "sha256": "41B0F55882C75B82FB2AD568A12EE3BC28B34DD6A422A30D4FEB3C60270D6299"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/nazi-party.md",
+      "sha256": "F26EE27C0DF61F4387A1D7173E8D16BCC303EEC07D6AD09830E7D8ECA46D669E"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/peoples-commissariat-of-enlightenment.md",
+      "sha256": "4A56A5362C622F859A3DF22699E440EB1A572F4E753B164689D43AA7CFDE504C"
+    },
+    {
+      "unit": "03-knowledge/units/institutions/vienna-secession.md",
+      "sha256": "66277001C199299B1C24B5780741962519003A7A88417061D85FE7F23D6F5793"
+    },
+    {
+      "unit": "03-knowledge/units/movements/bauhaus-style.md",
+      "sha256": "BA9FCFAAC9A77A600C1D7ADC08E56EDEA8ACFA110858720AC5322025A6DA565D"
+    },
+    {
+      "unit": "03-knowledge/units/movements/dada.md",
+      "sha256": "D081B812110D74DEB8BB1E20A785532D6BE8A8C7C033C4A5CED789F8313CA134"
+    },
+    {
+      "unit": "03-knowledge/units/movements/de-stijl.md",
+      "sha256": "607F11F12B2710513225ED4B2B2240D64B4B519A514976548DA0C84B58351D00"
+    },
+    {
+      "unit": "03-knowledge/units/movements/modernism.md",
+      "sha256": "CD64693F19AD0A51A7895782C217ABC117741485AA418AD7278B7167F0DA59ED"
+    },
+    {
+      "unit": "03-knowledge/units/periods/bronze-age.md",
+      "sha256": "05646AFFE0F625542AD2F16F1AF2537775163BDDCA0D9A3D68C08BF5D8D1BE16"
+    },
+    {
+      "unit": "03-knowledge/units/periods/industrial-revolution.md",
+      "sha256": "C1B06D5F2AB7F7942AC26E4C69530ED3841752ECABD2A50E5367BDC984AD10F1"
+    },
+    {
+      "unit": "03-knowledge/units/periods/interwar-period.md",
+      "sha256": "F4211E7B6646658B443D0461964B008A1C00851B1E5AA0BC7D845F1F361F7FB7"
+    },
+    {
+      "unit": "03-knowledge/units/periods/war-communism.md",
+      "sha256": "C6CE106F23413940DA35168F72716C636CBD50065DD61E98BF6D0D036957A5E2"
+    },
+    {
+      "unit": "03-knowledge/units/persons/king-minos.md",
+      "sha256": "85D3CD79638C144EF13E0603C091FD70B910EDD86D1E4019FE04B903E347EF5E"
+    },
+    {
+      "unit": "03-knowledge/units/places/austria.md",
+      "sha256": "2003C0562C7206276EEDE97C1ED3CC7ED83093FBADAC4809669D321C3993427B"
+    },
+    {
+      "unit": "03-knowledge/units/places/belgium.md",
+      "sha256": "E359FBFA17CA6274CB64BF678D1A3BFE9BE8DE241DCFC1B88FE32DC4EE69B5E9"
+    },
+    {
+      "unit": "03-knowledge/units/places/china.md",
+      "sha256": "F774A3BD944EBD35E622B3AACDAA8016E8D5475CF6000D51303476CA4525A7C4"
+    },
+    {
+      "unit": "03-knowledge/units/places/czechoslovakia.md",
+      "sha256": "CF4A8FB67391DDA26680D2BC8A4F8351B48D63C8A29AB264D941CBC86297EBF7"
+    },
+    {
+      "unit": "03-knowledge/units/places/denmark.md",
+      "sha256": "8A55EED2B9A92DB9C742CBBC793664B3C5BECD5915D5FEFC7F386FD7484C5DF6"
+    },
+    {
+      "unit": "03-knowledge/units/places/egypt.md",
+      "sha256": "E3DDD6B5F933A55A8E278595D1425F2C4AE5A786AD52404B72AFF15F388D615A"
+    },
+    {
+      "unit": "03-knowledge/units/places/france.md",
+      "sha256": "AB0826D03CBC657F0FA19C63EAAB0DD052DB48B0DBA76E1FC5E3EF85287EFE6C"
+    },
+    {
+      "unit": "03-knowledge/units/places/germany.md",
+      "sha256": "D9E9FA7659C5D968CD06EA58C36B4C4CFE336CEFA2F522DB7141A43B0AD77841"
+    },
+    {
+      "unit": "03-knowledge/units/places/india.md",
+      "sha256": "5BB4A59CA4328FDD11F9EAB7FF3C7137DFCF09FCAFF139DACF2A8CDB73E8F4D8"
+    },
+    {
+      "unit": "03-knowledge/units/places/japan.md",
+      "sha256": "FB9135529F6B10508394088CC5A1928D311697CB217CD769534307018B8A7620"
+    },
+    {
+      "unit": "03-knowledge/units/places/mesopotamia.md",
+      "sha256": "50F1006318FB3A7BA9857E3692C66244B7038A8A886DC0C2CD4C133B0772F239"
+    },
+    {
+      "unit": "03-knowledge/units/places/mexico.md",
+      "sha256": "A5ED3B7A0680D7C8B887376AD7FDD78AA001AD7368ED5AF80A808E62BCD6C266"
+    },
+    {
+      "unit": "03-knowledge/units/places/netherlands.md",
+      "sha256": "C93903242825E47914E8285C0E1B724686A720129C64B6F4C5D9BE243123A185"
+    },
+    {
+      "unit": "03-knowledge/units/places/new-zealand.md",
+      "sha256": "C1B95366127275C297F2EAB4389EC450A55A4608DC2DC9B8AD53B6CC7E6D31D3"
+    },
+    {
+      "unit": "03-knowledge/units/places/norway.md",
+      "sha256": "68A378B51BE22B869943729BB5A1D57337274926F1BAEE3927F59F6235209C6F"
+    },
+    {
+      "unit": "03-knowledge/units/places/poland.md",
+      "sha256": "73D732159C3A2EC82DAFD8A923F67189611E375B013D967009E8C83C5A6F4C0A"
+    },
+    {
+      "unit": "03-knowledge/units/places/united-kingdom.md",
+      "sha256": "7C84FF644D77F86CE0AB14C0DFA3CA1BC84DEE1DE918AFF3D6F98524BB1815CD"
+    },
+    {
+      "unit": "03-knowledge/units/places/united-states.md",
+      "sha256": "06CBB9E514F95C5DFC304349D69840181DA6DAEC1B6DF6CFE6B7C89C13E2C783"
+    },
+    {
+      "unit": "03-knowledge/units/polities/british-india.md",
+      "sha256": "FF4261C5B6B4EE65CD7E6D726C7FF9FE264CAC9BBDE319E62FD48CB5863AB3A7"
+    },
+    {
+      "unit": "03-knowledge/units/polities/empire-of-japan.md",
+      "sha256": "87EC11AEAD2E056A06AF0073251D349DEFE8748D47652FCEC89FAB3A2B7B185F"
+    },
+    {
+      "unit": "03-knowledge/units/polities/french-third-republic.md",
+      "sha256": "6ACED853364D12092B9B88F110A4745DC0FFA7F6EECBF068451869439071CC71"
+    },
+    {
+      "unit": "03-knowledge/units/polities/nationalist-government.md",
+      "sha256": "67DB292E19457BCE338D1B8C278E2F6571505DA8E5D6B51CB81FE22FC0D6F3D1"
+    },
+    {
+      "unit": "03-knowledge/units/polities/nazi-germany.md",
+      "sha256": "3FE31F2BE896E5605043792EA974710A539D7C68D6910586B6DD2D119D5637D2"
+    },
+    {
+      "unit": "03-knowledge/units/polities/qing-empire.md",
+      "sha256": "1F61B24DCF9A1EEE6E92165FF6F5FC7EE2C703FD5978BF13F6EC831D2169A854"
+    },
+    {
+      "unit": "03-knowledge/units/polities/republic-of-china.md",
+      "sha256": "32B4DE55AFB8FD1AD371531EA45073D7D7F444668EA6E675456722F4C4AFA091"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/bronze-piece-mold-casting.md",
+      "sha256": "034B5343A8B349FBE94AA7AF60D70590195DDE02BBD4F7B23ECA73A16F184B16"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/cuneiform-writing.md",
+      "sha256": "953FBAA93F37DE93B96F8CF14F06C62791B1D2B1AC8FB0991CE7524459E59B3E"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/exhibition-design.md",
+      "sha256": "B6A4B8DDF0A2697BABAC4A37C5A00EFD17265F94595E5A6C5D1A7F4EFDFB7A56"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/intaglio-printing.md",
+      "sha256": "FC435144710E05F80EB7AE2B0829B75E123BBFBD08730D2B73805383130AFD30"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/interior-design.md",
+      "sha256": "8EA73394D380F9EB7CB145DB578CCB18DD12A3900EC2AB172198BC7D1F94F8C3"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/iron-smelting.md",
+      "sha256": "995965E88FEAF147467DA343C825298C31121343DC762BCD153D7EE28886FAC3"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/letterpress-printing.md",
+      "sha256": "065417F36D7334525776885AAB5D4AE082903C084ABC9CDFD1422169BD901EAA"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/lithography.md",
+      "sha256": "37D6A1AA6F2051EA9E52DCD9BF2824B5EABBBCD1D109270E14D79BF860AF4D6C"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/packaging-design.md",
+      "sha256": "B9D3C1F251BC80BAA64F368FA7DE7C2865F01E31D1A886A6235540D9976CC8EC"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/photography.md",
+      "sha256": "B295D761DFBB0D63302586C445199BD96329A1B9B4D08ED4E32D48E91A605581"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/plowing.md",
+      "sha256": "F335E9251DFEAE07BC52A16463A74532D6E07ED461D46A9E3A8E9D163360BB01"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/printing.md",
+      "sha256": "0D5B45F0500EDE4F020FC053D90C6E4BA4B897471E5D7FF94933F1915088C8DA"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/screen-printing.md",
+      "sha256": "812FCC040188D113CD98F9FBD42129DBDD0F2CB4D2926751403A44716D6FB259"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/standardized-production.md",
+      "sha256": "FCCAE9D82F7B496A26D373D98E0947380F9FEE0255937CA4497E7D71DD5F6C10"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/type-design.md",
+      "sha256": "21913FB302F2D56CF3065A4A8C6526B29A57C129636CF8F4391845E1F68A1BDE"
+    },
+    {
+      "unit": "03-knowledge/units/procedures/wheel-throwing.md",
+      "sha256": "27F2679E811A192FEFC686EFD2D6BE649A0FB159141A74F3EF76A3069737FE54"
+    },
+    {
+      "unit": "03-knowledge/units/publications/book-of-the-dead.md",
+      "sha256": "DCEE312F0F4E0C25A7CD7A2698FFCA6C44654DAB816BCA2FC7389E923A3BE0D1"
+    },
+    {
+      "unit": "03-knowledge/units/publications/de-stijl-magazine.md",
+      "sha256": "30CF9904C79B1F46D0667A559039A8C5FA425FE98A807C903C7EA9305EC5E7EA"
+    },
+    {
+      "unit": "03-knowledge/units/publications/five-year-plan.md",
+      "sha256": "AA4A916A08680910E9B70A483CDA35BE21F96DA8AAD4FD79B454677B4C7FE8A8"
+    },
+    {
+      "unit": "03-knowledge/units/publications/grammar-of-ornament.md",
+      "sha256": "16AA9D5098F36DEB1645A0DD940133CA756C18EF9D4633A8BAEBD6EF4CDECA29"
+    },
+    {
+      "unit": "03-knowledge/units/publications/kaogongji.md",
+      "sha256": "B78B7E42E33DF3E587F813F229F1D0D90A9DADED3B4DAE217FFFE102C7AB6B93"
+    },
+    {
+      "unit": "03-knowledge/units/publications/new-youth.md",
+      "sha256": "D541532A7A85D7272192FC46D23E0971DABF9D65D8B264576089F4664DA3D7B7"
+    },
+    {
+      "unit": "03-knowledge/units/publications/treaty-of-nanking.md",
+      "sha256": "7FAC38F56C5201C2FC4F6DE807CF3029D597D4FC5829441B8FD1669DE1784026"
+    },
+    {
+      "unit": "03-knowledge/units/series/milan-triennale.md",
+      "sha256": "B257974B1544607BAA8F775177A509CE57965B039A34F3307CE24D7048D2F6C7"
+    },
+    {
+      "unit": "03-knowledge/units/series/salon-exhibition.md",
+      "sha256": "1508AA3453D000082000773EF94AFFB21021D133BE15750E7FC8149C7DFF2462"
+    },
+    {
+      "unit": "03-knowledge/units/series/worlds-fair.md",
+      "sha256": "F67D4FC4977185668371C0AB608F711244B5CB8CAB5D565F837B08C4827333F7"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/hammer-and-sickle.md",
+      "sha256": "223F75256076D16E97436D37BF1B3EC2424DEE233EE803FB737B2369011977D6"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/his-masters-voice-logo.md",
+      "sha256": "EAA7A58A945CA20F4865BF98C56CC4C636CCE062EDE0B62C67A667533C54FEF7"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/meili-cigarettes.md",
+      "sha256": "BDACBAB14AF4D7A75FA6780D178A188EC72D82B2FF20470EA34DDCFF640BEE98"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/swastika.md",
+      "sha256": "EE57F1FF0FD95990A9344B95AA204ACF402FE2A792EB055D60CDFCAB4C8192BD"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/tiger-balm-leaping-tiger-logo.md",
+      "sha256": "12F86C100AFBAB8103E61FE5C7BAF4EB3F146E7EB1DDABD78DD7E032E355C3BB"
+    },
+    {
+      "unit": "03-knowledge/units/symbols/tiger-balm.md",
+      "sha256": "4E7AE143A8EBDAD995628F911990DC29A1E8E608C68CA6992D5D921E6C96E5C3"
+    },
+    {
+      "unit": "03-knowledge/units/terms/automobile.md",
+      "sha256": "C0746A5C65A225262934407EC57A0D160119AA3D5F9A8773BC9E6AE8062B8D81"
+    },
+    {
+      "unit": "03-knowledge/units/terms/civilization-concept.md",
+      "sha256": "5F61CA6B86FA056BEA7618DD50DB0BFE4609963520A1157BB6C933E0A330EFFA"
+    },
+    {
+      "unit": "03-knowledge/units/terms/clay-mold.md",
+      "sha256": "EE271A93C0A114A63468AD8C30F408FDA906B88CF736ECBF55B5A7F0BEDC14C0"
+    },
+    {
+      "unit": "03-knowledge/units/terms/craftsman.md",
+      "sha256": "04B9F474C651BD6A61602A798A73A6D6CCB3C2FA92A801B2BADE0AF4EC1CD1AB"
+    },
+    {
+      "unit": "03-knowledge/units/terms/culture-concept.md",
+      "sha256": "A8C67BF2CA22BC6042E010474D89ACC8888273F96B98858B91E3A93B4E687E82"
+    },
+    {
+      "unit": "03-knowledge/units/terms/cuneiform.md",
+      "sha256": "9E222E647CA06C8DB3069A1E4070C6B6F7B72B6D7CD85B02CE36EEB93B4E3AAF"
+    },
+    {
+      "unit": "03-knowledge/units/terms/cylinder-seal.md",
+      "sha256": "CE61ED7B7CF68C98DD97D64D01D1F6C6E704C4CCA6A6EF28AE84476CAFE7550D"
+    },
+    {
+      "unit": "03-knowledge/units/terms/ding-vessel.md",
+      "sha256": "FECB3C56ECC4330DFFB3E965AD979BC2E2354F6C3C70991A28F666F688D427FF"
+    },
+    {
+      "unit": "03-knowledge/units/terms/grammar-of-ornament-principle.md",
+      "sha256": "3048D456C71A204C55DB49CA2564FA17EA875E568A589BD57C95921DCBD72FD7"
+    },
+    {
+      "unit": "03-knowledge/units/terms/homo-habilis.md",
+      "sha256": "7098F47B473D40D2EFB195B949A3342FAC807574912B47FD9BC8E5BE211B0816"
+    },
+    {
+      "unit": "03-knowledge/units/terms/homo-sapiens.md",
+      "sha256": "D6A1343015F1458C4F2D27902627275A5A86397C9B32A55D0AFD5F7273FA93C6"
+    },
+    {
+      "unit": "03-knowledge/units/terms/new-life-movement.md",
+      "sha256": "3858C6AFC130B2C242733E88A47147F19351F79E6DDF3D39AEDEB435FA842692"
+    },
+    {
+      "unit": "03-knowledge/units/terms/pharaoh.md",
+      "sha256": "86B3F65C649DCE1B03152E7690FF3693D1279FCB3680150209B0903F70EBC9B2"
+    },
+    {
+      "unit": "03-knowledge/units/terms/poster.md",
+      "sha256": "1CE43DEF76FB27065F38BB036F803AEF914CC97E6DF59663B02BAD4FC906325E"
+    },
+    {
+      "unit": "03-knowledge/units/terms/printing-technology.md",
+      "sha256": "530422502DB722F57F94A21777FE78C75E34C9916E2C7480CF8114158F9A8C07"
+    },
+    {
+      "unit": "03-knowledge/units/terms/qing-dynasty.md",
+      "sha256": "7075B932C53A2FBD1A9D8F6146C80FA66D43B483614AA0300E046D2722A6245D"
+    },
+    {
+      "unit": "03-knowledge/units/terms/qipao.md",
+      "sha256": "C8B85912E3FAF9FB8445BF6A5962B8999989BD13188CB8A116568DD35D51843C"
+    },
+    {
+      "unit": "03-knowledge/units/terms/standardization.md",
+      "sha256": "1DB35950E85AEAD5CE6A7172E10419890DD9A4551B59CB320C6F83381BE9B309"
+    },
+    {
+      "unit": "03-knowledge/units/terms/sumerians.md",
+      "sha256": "5A5BED125B03B2A1349A26CE7308A4AA61BA8EF49EA568A7BB38893F6C52166E"
+    },
+    {
+      "unit": "03-knowledge/units/terms/trireme.md",
+      "sha256": "FD47C99B3AA3BDE142D616F99D3C3BE7B065126674DA0CA35DAEC19FC4AA78BA"
+    },
+    {
+      "unit": "03-knowledge/units/works/bronze-square-ding.md",
+      "sha256": "19D1F7EF8A452223EBE1F367E5B65DDCCD9BD6C7C6CA41AD9C321B42BCB4611F"
+    },
+    {
+      "unit": "03-knowledge/units/works/crystal-palace.md",
+      "sha256": "8AF9EE003103F21A5B4972DC2DCB09127124A3527812A8396DBEBF6DE0B68A33"
+    },
+    {
+      "unit": "03-knowledge/units/works/first-argentine-silent-film.md",
+      "sha256": "300D530762EF7E9F640A0B1EFDC01715338F1AF185CE422844C96BFF948B6FD1"
+    },
+    {
+      "unit": "03-knowledge/units/works/ford-model-t.md",
+      "sha256": "6DE769C4EE77546D02A241B67EF780180182F3AA47E616687E16FEDDBBEC19F8"
+    },
+    {
+      "unit": "03-knowledge/units/works/jedermann-sein-eigner-fussball-cover.md",
+      "sha256": "8F9ED8CD221110868986AE29A66D5C5038B833BFEF0022B343976E057C350EB4"
+    },
+    {
+      "unit": "03-knowledge/units/works/new-york-crystal-palace.md",
+      "sha256": "C4F2C3F41B5A41A2B4B7061EBDAB1FED16D62D787242666B22F1CCDAC989BD04"
+    },
+    {
+      "unit": "03-knowledge/units/works/parthenon.md",
+      "sha256": "5913BA3DE566302C9A77E8B6017E9BFBCC8541C2B08C75E1A74ED20C950BCE51"
+    },
+    {
+      "unit": "03-knowledge/units/works/tiger-balm-hexagonal-tin.md",
+      "sha256": "94B8803227B8FF7AB39B93A67913D1FBB0E5B294752CBBE636E7B2B9B19E3445"
+    },
+    {
+      "unit": "03-knowledge/units/works/xie-zhiguang-meili-cigarette-ad.md",
+      "sha256": "1B4053672D8BE3352BB3C6A8597E297FE75EF53EDE4502E88D3B840CEF34C07F"
+    }
+  ]
+}

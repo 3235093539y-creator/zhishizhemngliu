@@ -1,0 +1,80 @@
+---
+title: 《平面设计史》（A History of Graphic Design）
+name_en: A History of Graphic Design
+type: publication
+sub_type: "textbook"
+tags:
+- 平面设计史
+- 教材
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
+  location: 总论（行 39-39）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-frontmatter
+    source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
+    chapter_id: general-introduction
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-10'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: A
+primary_theme: A.1
+role_in_theme: source_publication
+topic_memberships:
+- topic: topics/design-history-institutionalization.md
+  role: source_publication
+relations:
+- target: persons/philip-meggs.md
+  relation_type: authored_by
+  note: 作者
+  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: publications/introduction-to-design-and-culture.md
+  relation_type: overlaps_with
+  note: 总论同段列举的学科教材群
+  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+title_original: A History of Graphic Design
+language_original: en
+name_zh: 《平面设计史》
+---
+
+## 描述
+
+梅格斯著，平面设计历史教材中使用最广泛的课本；以洞穴艺术和最初语言符号系统为开端突破时间限制，综合考古学、艺术史、印刷史材料；但更关心形式变化而非社会经济影响。
+
+## 核心内容
+
+- **author**: Philip Meggs
+- **contribution_scope**: 平面设计史长时段叙述
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: A
+- primary_theme: A.1
+- role_in_theme: source_publication
+- topic_memberships: topics/design-history-institutionalization.md（source_publication）
+- scope_note: 详见 frontmatter hierarchy_scope_note
+
+## 相关知识元
+
+- [菲利普·梅格斯（Philip Meggs）](../persons/philip-meggs.md)（作者为：作者）
+- [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（交叠于：总论同段列举的学科教材群）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-10
+- no-data: 本条目仅基于单一来源（《世界设计史》卷一前置部分），未执行外部权威核验
+- limits: consensus 保持 tentative；人物生卒、机构沿革等需待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。

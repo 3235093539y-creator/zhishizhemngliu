@@ -1,0 +1,19 @@
+﻿candidate_id,name_zh,type,chapter,reason
+C016,某博览会国家馆,work,22、37,`work`（exhibition_design）
+C024,某期封面,work,21,`work`（periodical_issue）
+C048,无名“设计师们”,,,不建
+C060,博物馆建筑,work,28,`work`（architecture）
+C064,车站,work,23,`work`（infrastructure）
+C096,古埃及文明,,2,`civilization` 结构节点
+C098,仰韶文化,,2,`culture` 结构节点
+C103,美索不达米亚文明,,2,`civilization` 结构节点
+C114,国家馆,work,22、37,`work`（exhibition_design）
+C115,展陈,work,22、37,`work`（exhibition_design）
+C117,该片首映,event,30,`event`（premiere）
+C120,某车站,work,14、31,`work`（architecture/infrastructure）或 `place`
+C122,某展览展陈,work,22、37,`work`（exhibition_design）
+C149,德国人,term,term：18、25；work：21,回原文核对：族群 → term；若为海报标题 → work
+C150,大产汽车,institution,36,回原文核对：公司 → institution；车型 → work
+C151,萨克斯博石器,institution,26,回原文核对：工厂/机构 → institution；器物 → work
+C152,印度工业会议,event,event：16；institution：34,会议/届次 → event；常设组织 → institution
+C155,加拿大太平洋铁路,institution,14、31,公司 → institution；线路/车站 → work（infrastructure）；沿线 → place

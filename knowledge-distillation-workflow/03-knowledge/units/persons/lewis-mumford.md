@@ -1,0 +1,77 @@
+---
+title: 刘易斯·芒福德（Lewis Mumford）
+name_en: Lewis Mumford
+type: person
+sub_type: "theorist"
+tags:
+- 技术与文明
+- 世界视角
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
+  location: 个人附记（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-frontmatter
+    source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
+    chapter_id: personal-afterword
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-11'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: A
+primary_theme: A.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/margolin-global-design-history-project.md
+  role: supporting_source
+relations:
+- target: publications/technics-and-civilization.md
+  relation_type: author_of
+  note: 作者
+  evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Lewis Mumford
+language_original: en
+name_zh: 刘易斯·芒福德
+aliases:
+- "芒福德"
+translation_status: source_established
+---
+## 描述
+
+《技术与文明》（1934）作者；马格林自述该书是对其世界设计史计划激励最大的一部著作——以世界视角描写“工艺”，纠正了对 technics 课题的疏忽。
+
+## 核心内容
+
+- **occupation**: 技术史与文化批评家
+- **representative_works**: 《技术与文明》（1934）
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: A
+- primary_theme: A.1
+- role_in_theme: key_person
+- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）
+- scope_note: 详见 frontmatter hierarchy_scope_note
+
+## 相关知识元
+
+- [《技术与文明》（Technics and Civilization）](../publications/technics-and-civilization.md)（作者：作者）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-10
+- no-data: 本条目仅基于单一来源（《世界设计史》卷一前置部分），未执行外部权威核验
+- limits: consensus 保持 tentative；人物生卒、机构沿革等需待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。

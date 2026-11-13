@@ -1,0 +1,86 @@
+---
+title: "五四运动（May Fourth Movement）"
+name_en: "May Fourth Movement"
+type: event
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: E
+secondary_dimensions: []
+primary_theme: E.1
+secondary_themes: []
+role_in_theme: evidence_event
+topic_memberships:
+  - topic: topics/war-revolution-and-political-symbols.md
+    role: evidence_event
+    primary: true
+hierarchy_scope_note: "主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。"
+sub_type: "campaign"
+tags:
+- "event vs period / proces"
+- "边界例举"
+- "第35章"
+- "外部补足"
+sources:
+  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第35章。"
+    location: "第35章（分析文档 §15.1/§15.2；原文定位待补）"
+    evidence_ref:
+      doc_id: world-design-history-ch35
+      chapter_id: ch35
+      chunk_id: null
+    source_file_status: needs_precise_source_file
+created: '2026-11-11'
+updated: '2026-11-13'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-11'
+review_due: '2027-11-11'
+version: 2
+evidence_status: source_backed
+---
+
+## 描述
+
+五四运动是 1919 年 5 月 4 日爆发的学生抗议及其后 1917–1921 年的思想/社会改革运动；以反帝、反封建、科学与民主、白话文为核心，是近代中国思想与设计文化转型的关键事件。
+
+## 核心内容
+
+- **1919-05-04**：北京 13 所高校 3000 余名学生示威，反对巴黎和会决定把德国在山东的权益转交日本；焚烧交通总长住宅、袭击中国驻日公使；随后全国罢工、罢市、抵制日货两月余。
+- **结果**：政府免职三名亲日官员、内阁辞职、中国拒签对德和约。
+- **思想面**：1915 年《新青年》（陈独秀）推动新文化运动；胡适、陈独秀、李大钊、鲁迅、蔡元培；白话文取代文言；科学、民主、自由主义、实用主义、民族主义、无政府主义、社会主义。
+- **影响**：400 余种新刊物；传统伦理/家庭制度衰退；妇女解放；白话文学；国民党改组与中国共产党成立的推动。
+
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: E
+- primary_theme: E.1
+- topic_memberships: topics/war-revolution-and-political-symbols.md（evidence_event）
+- role_in_theme: evidence_event
+- scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。
+
+## 相关知识元
+
+- [国民党](../institutions/kuomintang.md)：五四后的思想与组织动员推动了国民党的改组。
+
+
+## 外部补足
+
+- Australian National University Library, "1919 May Fourth Movement" (Modern China Studies LibGuide), https://libguides.anu.edu.au/c.php?g=816744&p=6593602（2026-11-11 读取；确认事件经过、诉求、结果与参考书）。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level: 未评级
+- last_verified: 2026-11-11
+- limits: 原书依据为《世界设计史》中译本对应章节；外部补足基于机构官网/博物馆页/书目页阅读或检索摘要，未走 verify 两阶段，不提升 confidence / consensus / evidence_status。
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本，第35章。
+2. Australian National University Library. "1919 May Fourth Movement." Modern China Studies LibGuide. Accessed 2026-11-11. https://libguides.anu.edu.au/c.php?g=816744&p=6593602.
+3. Schwarcz, Vera. *The Chinese Enlightenment*. 1986.
+4. Chen, Pingyuan. *Touches of History*. Trans. Michel Hockx. 2011.
+

@@ -1,0 +1,626 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+  volume: 2
+  chapter_no: 34
+  chapter_zh: "第34章 亚洲：印度、缅甸及其他地区"
+  pkg_file: ch34-asia-india-burma.md
+  file_prefix: ch34
+  translation_issues:
+    - "行153：赛斯·沃尔昌德·海拉昌德生年作'1992—1953'为明显笔误，应为1882—1953（译文夹注已指出）。"
+    - "行41：'这位早期的工业化支持者与接触的经济历史学家'，'接触'疑为'杰出'之误排。"
+    - "行55：'约翰·洛克亚德·吉卜林（John Lockyard Kipling）'，通行拼写为 John Lockwood Kipling。"
+    - "行59：书名《The Basis for Artistic and Industrial Revivalin India》缺空格，应为 Revival in India。"
+    - "行55与行73：英属印度首都，正文先称加尔各答'从1776年开始'为首都，时间表述与他书（1772/1773）有出入（待核）。"
+    - "行107：《摩呵婆多罗》通行译名《摩诃婆罗多》，译文夹注仅注'黑天'未指出异译。"
+  debt:
+    - "拜德·维斯瓦纳坦、D.G.普拉丹、平冈、J.米斯特里等生卒不详，未建档。"
+    - "派萨基金玻璃工坊、杰工程工坊、孟加拉陶器工坊等企业未独立建档。"
+
+blocks:
+  - [13, "章题与简介：印度工业化之争与东南亚概况"]
+  - [36, "印度：手工业角色"]
+  - [52, "抵制英国货运动"]
+  - [70, "东方学专家和手工浪漫主义"]
+  - [90, "国外设计师和印度消费者"]
+  - [110, "甘地与印度土布的政治"]
+  - [134, "工业化：英国政策"]
+  - [158, "工业化：印度的回应"]
+  - [168, "版式、印刷以及广告"]
+  - [224, "广告：月份牌、跨国公司与铁路海报"]
+  - [241, "印度的电影海报"]
+  - [250, "缅甸：胡文虎与虎标万金油"]
+  - [266, "其他地区：香港制造与关蕙农"]
+  - [280, "文献综述"]
+  - [389, "专著书目"]
+  - [null, "摘录、论文与学位论文"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch34-b01]
+    summary: "简介概述20世纪初印度在英殖民统治下的工业化困境：甘地倡导自给自足的简朴生活，孟加拉'抵制英国货运动'（Swadeshi）扩大了对英国货的抵制并为'自治'（Swaraj）目标奠基；E.B.哈弗尔与库马拉斯瓦米的手工浪漫主义、查特顿的小公司主张均未提供经济方案。英国不鼓励东南亚工业化，香港是例外；中国月份牌经香港华人社区影响东南亚，缅甸企业家胡文虎以虎标万金油获利。"
+    uncertainty: ""
+  - id: su-2
+    blocks: [ch34-b02]
+    summary: "19世纪下半叶曼彻斯特廉价棉布与英国工厂削弱了印度本土手工业，但城乡手工艺人仍在农具（铁匠、木匠）、黄铜铜器厨具、家具等领域存续；城市作坊从接料加工转向面向市场，火车站带轮零售车成为多工种小作坊协作的典型产品；甘地概括了城市手工作坊发展的四个阶段；市场不足、技术与资金缺乏阻碍了小作坊成长为大工厂，经济由此与政治结合成为推动工业化的手段。"
+    uncertainty: ""
+  - id: su-3
+    blocks: [ch34-b03]
+    summary: "'抵制英国货运动'19世纪晚期已出现，1903年起广泛传播，1905年孟加拉分治后高涨；穆克吉1897年创刊《黎明》推广运动；自19世纪90年代人们以展览和国货商店推广国产货，加尔各答陶器工坊借进口机械与留日陶艺家获得成功，自行车与纺织项目多因资本技术不足而失败；1908年企业家转向服务业。运动未能实现经济复兴，但为20世纪20年代甘地领导的大规模抵制英货运动奠定了基础。"
+    uncertainty: ""
+  - id: su-4
+    blocks: [ch34-b04]
+    summary: "E.B.哈弗尔任马德拉斯与加尔各答艺术学校主管期间推动手工艺复兴与课程改革，1902年推广飞梭织布机并建中央纺织学院但收效有限，1912年出版《印度之艺术基础与工业复兴》激烈反对工厂体系；其反工业观点源自锡兰裔学者库马拉斯瓦米，后者1909年出版《印度工匠》（阿什比作序）、1911年出版《艺术与抵制英国货运动》，二人将印度手工艺浪漫化、神源化，忽视殖民经济现实，客观上纵容了帝国政策。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch34-b05]
+    summary: "英国奢侈品公司与室内装潢商自18世纪起服务印度王公市场，路易威登、爱马仕、哈罗兹等提供定制产品；焦特布尔乌美巴哈旺宫由波兰设计师诺尔布林作现代装饰风格室内；印多尔王公的马尼克花园由埃卡特·穆特修斯设计，汇聚鲁尔曼、艾琳·格雷、勒·柯布西耶等法德现代家具，穆特修斯还设计了火车车厢、狩猎篷车与流线型船屋；一战后中产阶级壮大，孟买出现装饰艺术住宅，1937年印度建筑学院举办'孟买梦想家居展览会'。"
+    uncertainty: ""
+  - id: su-6
+    blocks: [ch34-b06]
+    summary: "甘地1915年自南非返印，受拉斯金《给未来者言》影响确立简朴生活价值观，先后建'凤凰住宅'与托尔斯泰农场实践自治，1908年以系列文章提出'印度自治'；1921年说服印度国民大会党接受自治目标与抵制英货策略，推介木质手摇纺车'纱车'并每日纺纱，1925年成立全印度纺织者协会；土布与腰布、甘地帽成为'自由的制服'，设计学者巴拉拉姆指出甘地为身边事物赋予象征意义，土布纺织成为自立的民族符号而非经济独立的实现。"
+    uncertainty: ""
+  - id: su-7
+    blocks: [ch34-b07]
+    summary: "柯曾总督1905年建工商部但受益者仅限英国精英；政府在军械、铁路、公用设备上优先采购英货；工程师查特顿1888年来印，1898年在马德拉斯艺术学校开展铝制家用容器项目，1906年后主持马德拉斯工业部，扶持铝制品、铬鞣制革、塞伦纺织厂等企业，1910年莫利爵士关闭该部；查特顿1912年出版《印度工业进化》主张中小企业与'人与机器的明智结合'；1916年英国成立印度工业委员会，1918年报告建议政府积极推动工业化但未获执行；安斯蒂1929年《印度经济发展状态》批评殖民政策。"
+    uncertainty: ""
+  - id: su-8
+    blocks: [ch34-b08]
+    summary: "印度国民大会党1900年设工业委员会、1901年起办工业展览，1904年科学与工业教育促进协会资助学生海外学技；一战催生派萨基金玻璃工坊（1908）等中小企业并带动印度玻璃工业；杰工程工坊1935年创'乌莎'缝纫机，斯里·拉姆1938年接管；塔塔钢铁公司是唯一多向整合的印度大企业，1907年投产，选址詹谢普尔并办技术学院与学徒学校，马口铁公司等子公司成败不一；1935—36年孟买汽车工厂计划后，柏拉1942年建印度斯坦汽车、沃尔昌德1944年建总理汽车、1940年建印度斯坦飞机公司，沃尔昌德将工业化视为社会进步之路。"
+    uncertainty: ""
+  - id: su-9
+    blocks: [ch34-b09, ch34-b10]
+    summary: "20世纪初卡拉奇与加尔各答的平版印刷业兴盛，拉维·瓦尔马工作室的神话彩印图像持续畅销；印度多语言环境制约字体设计，1935年莱诺铸排机介绍给孟加拉人；查特吉1907年创办英文画报《现代评论》促进民族主义观点，《卡利安》《印度周报》等画报扩大识字与非识字读者群；广告将产品与宗教神话结合，1908年卡莉香烟月份牌暗含抵抗意象，伍德沃德肠痛水月份牌（杜兰代绘）、日光牌香皂、王公香烟（拉维·瓦尔马绘）皆循此路，柯达1931年手册与印度国家铁路海报则以异国风情招揽现代消费者与英国游客。"
+    uncertainty: ""
+  - id: su-10
+    blocks: [ch34-b11]
+    summary: "印度电影广告始于1896年，帕克1913年出品第一部印度电影《哈里什昌德拉国王》，其神话视觉风格源自拉维·瓦尔马；孟买成为电影工业中心，佩因特1924年的《卡利安的珍宝》是最早的电影海报之一；J.J.艺校现实主义风格提高了海报艺术水平，阿奇卡尔与莫拉克将摄影绘画合成拼贴；20世纪30年代艺术装饰风格经电影海报进入印度并形成混合图形形式，战后成为印度电影海报的主要风格。"
+    uncertainty: ""
+  - id: su-11
+    blocks: [ch34-b12]
+    summary: "缅甸华侨企业家胡文虎（1882—1954）以仰光中药铺起家，以虎标万金油建立营销与传媒王国：选择跃虎形象为商标，先自绘海报后聘关蕙农等商业艺术家，以中、英、缅、泰多语言针对不同文化群体投放广告，六角压花金属小罐与纸盒成为经典包装；虎标万金油成为亚洲第一个本土创始的区域性产品，其营销技巧超越了英美烟草等国外企业。"
+    uncertainty: ""
+  - id: su-12
+    blocks: [ch34-b13]
+    summary: "20世纪初香港制造文化发达，1906年弥敦总督策划首届香港艺术及手工艺展；1932年渥太华协定打开英联邦市场，1934年中国制造商协会成立并办工业产品展览会；上海公司1937年后迁入带来收音机等新产品；平面设计上，'月份牌王'关蕙农1915年创办亚洲石印局，巅峰期每4至5天出一款新月份牌，为广生行设计双姝商标海报；一战期间中药包装兴起，以创办者照片、商标与防伪保证书为设计手段，并以插图指导用药。"
+    uncertainty: ""
+  - id: su-13
+    blocks: [ch34-b14, ch34-b15, ch34-b16]
+    summary: "参考书目分文献综述、专著、摘录、论文与学位论文：印度工业化经济史（甘吉尔、雷、萨卡尔等）、甘地研究（布朗、巴拉拉姆、比恩）、哈弗尔与库马拉斯瓦米研究、贾弗《为王公而制》、平尼与杰恩的印刷文化与日历艺术研究、印度电影视觉文化；香港部分有《香港制造》图录、吴文正中药包装史、科克伦《中医：中国及东南亚的消费文化》。"
+    uncertainty: ""
+
+kus:
+  # ---- 既有 KU 合并 ----
+  - t: term
+    slug: tiger-balm
+    title: 虎标万金油（Tiger Balm）
+    en: Tiger Balm
+    src: [[12, 12], [244, 246]]
+    rel:
+      - [haw-par-brothers, associated_institution, "虎豹有限公司旗下核心产品"]
+      - [tiger-balm-leaping-tiger-logo, associated_work, "跃虎商标为广告核心"]
+    topics:
+      - [print-and-exhibition-culture, key_term]
+    dim: D
+    theme: D.1
+    role: key_term
+  - t: institution
+    slug: haw-par-brothers
+    title: 虎豹有限公司（Haw Par Brothers）
+    en: Haw Par Brothers
+    src: [[249, 249]]
+    rel:
+      - [tiger-balm, associated_work, "虎标万金油为其营销王国中心产品"]
+      - [aw-boon-haw, associated_person, "胡文虎创立的事业"]
+    topics:
+      - [print-and-exhibition-culture, key_institution]
+    dim: D
+    theme: D.1
+    role: key_institution
+  - t: work
+    slug: tiger-balm-leaping-tiger-logo
+    title: 虎标万金油跃虎商标（Tiger Balm leaping tiger logo）
+    en: Tiger Balm leaping tiger logo
+    src: [[244, 246], [248, 249]]
+    rel:
+      - [aw-boon-haw, created_by, "胡文虎选择并始终使用跃虎形象"]
+      - [tiger-balm, associated_work, "虎标万金油商标"]
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    dim: D
+    theme: D.1
+    role: evidence_work
+  - t: work
+    slug: tiger-balm-hexagonal-tin
+    title: 虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）
+    en: Tiger Balm hexagonal tin
+    src: [[246, 246], [248, 249]]
+    rel:
+      - [packaging-design, instantiates, "压花六角金属小罐与纸盒成为经典包装设计"]
+      - [tiger-balm, associated_work, "虎标万金油包装"]
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    dim: D
+    theme: D.1
+    role: evidence_work
+  - t: person
+    slug: john-ruskin
+    title: 约翰·拉斯金（John Ruskin）
+    en: John Ruskin
+    src: [[93, 93]]
+    rel:
+      - [mohandas-gandhi, influenced, "《给未来者言》改变了甘地的生活"]
+    topics:
+      - [design-under-political-economy, key_person]
+    dim: E
+    theme: E.1
+    role: key_person
+  - t: person
+    slug: william-morris
+    title: 威廉·莫里斯（William Morris）
+    en: William Morris
+    src: [[67, 67], [109, 109]]
+    rel:
+      - [arts-and-crafts-movement, member_of, "工艺美术运动核心人物"]
+      - [ananda-coomaraswamy, influenced, "库马拉斯瓦米呼应莫里斯抗拒机器的主张"]
+    topics:
+      - [industrial-production-and-craft, key_person]
+    dim: C
+    theme: C.1
+    role: key_person
+  - t: term
+    slug: arts-and-crafts-movement
+    title: 工艺美术运动（Arts and Crafts movement）
+    en: Arts and Crafts Movement
+    src: [[63, 63], [67, 67]]
+    rel:
+      - [john-ruskin, influenced_by, "拉斯金的批判为思想源头之一"]
+      - [ananda-coomaraswamy, associated_person, "库马拉斯瓦米与阿什比等成员的友谊"]
+    topics:
+      - [industrial-production-and-craft, historical_context]
+    dim: C
+    theme: C.1
+    role: historical_context
+  - t: term
+    slug: colonialism
+    title: 殖民主义（colonialism）
+    en: Colonialism
+    src: [[8, 10], [39, 39]]
+    rel:
+      - [swadeshi-movement, influenced, "殖民统治催生抵制英国货运动"]
+      - [british-india, associated_institution, "英属印度为其实施形态"]
+    topics:
+      - [design-under-political-economy, historical_context]
+    dim: E
+    theme: E.1
+    role: historical_context
+  - t: polity
+    slug: british-india
+    title: 英属印度（British India）
+    en: British India
+    src: [[8, 8], [73, 73]]
+    rel:
+      - [india, located_at, "殖民统治下的印度次大陆"]
+      - [united-kingdom, ruled_by, "英国殖民统治"]
+    topics:
+      - [design-under-political-economy, historical_context]
+    dim: E
+    theme: E.1
+    role: historical_context
+  - t: place
+    slug: india
+    title: 印度（India）
+    en: India
+    src: [[8, 8], [14, 14]]
+    rel:
+      - [british-india, ruled_by, "1900—1945年间为英属印度"]
+    topics:
+      - [design-under-political-economy, regional_overview]
+    dim: E
+    theme: E.1
+    role: regional_overview
+  - t: procedure
+    slug: lithography
+    title: 平版印刷（Lithography）
+    en: Lithography
+    src: [[163, 163], [171, 171]]
+    rel:
+      - [raja-ravi-varma, procedure_used_by, "拉维·瓦尔马以彩色平版印刷神话图像"]
+    topics:
+      - [print-and-exhibition-culture, key_procedure]
+    dim: D
+    theme: D.1
+    role: key_procedure
+  # ---- 本章新建 KU ----
+  - t: person
+    slug: mohandas-gandhi
+    title: 莫罕达斯·甘地（Mohandas Gandhi）
+    en: Mohandas Gandhi
+    sub: politician
+    desc: "1869—1948。印度独立运动领袖。早年在南非任律师并开展政治活动，受拉斯金《给未来者言》影响确立简朴生活价值观，1904年建'凤凰住宅'、1910年建托尔斯泰农场，1908年以系列文章提出'印度自治'理念。1915年返印，1921年说服印度国民大会党接受'自治'目标与抵制英货策略，以纱车纺纱作为非暴力抵抗的象征行动，1925年成立全印度纺织者协会。"
+    core:
+      - [dates, "1869—1948"]
+      - [works, "《印度自治》(1908)、凤凰住宅、托尔斯泰农场"]
+      - [ideas, "自治（Swaraj）、简朴生活、土布抵抗"]
+    tags: [印度独立, 土布, 非暴力抵抗]
+    src: [[8, 8], [51, 51], [91, 109]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+    rel:
+      - [john-ruskin, influenced_by, "《给未来者言》令甘地的生活发生巨大改变"]
+      - [khadi, popularized_by, "甘地使土布成为民族象征"]
+      - [charkha, popularized_by, "甘地推介木质手摇纺车为抵抗工具"]
+      - [swadeshi-movement, successor_of, "甘地在20世纪20年代召集规模更大的抵抗英国货运动"]
+    su: [su-1, su-6]
+  - t: event
+    slug: swadeshi-movement
+    title: 抵制英国货运动（Swadeshi Movement）
+    en: Swadeshi Movement
+    sub: campaign
+    desc: "19世纪晚期出现于印度、1903年起广泛传播的民族主义经济运动，1905年孟加拉分治后在孟加拉高涨。运动号召抵制英国货、倡导自主产销本土产品，通过《黎明》杂志、展览与国货商店推广；部分策略着眼新工业，部分着眼强化本土手工艺。1908年后企业家转向服务业，运动未能实现生产复兴，但为甘地后来的大规模抵抗运动奠基。"
+    core:
+      - [dates, "1903—1908（孟加拉高潮）"]
+      - [places, 孟加拉、加尔各答]
+    tags: [民族主义, 国货, 印度]
+    src: [[8, 8], [37, 51]]
+    dim: E
+    theme: E.1
+    role: evidence_event
+    topics:
+      - [design-under-political-economy, evidence_event]
+    rel:
+      - [british-india, occurred_at, "发生于英属印度孟加拉"]
+      - [mohandas-gandhi, predecessor_of, "为甘地20世纪20年代抵抗运动奠定基础"]
+      - [colonialism, derived_from, "对英国殖民经济统治的回应"]
+    su: [su-1, su-3]
+  - t: person
+    slug: e-b-havell
+    title: E.B.哈弗尔（E. B. Havell）
+    en: E. B. Havell
+    sub: educator
+    desc: "生卒年本章未给出（待核）。英国艺术管理者。1884—1891年任马德拉斯艺术学校主管，1896年任加尔各答艺术学校校长，推动课程改革、以印度艺术范本取代欧洲藏品；1902年在孟加拉推广飞梭织布机并成立中央纺织学院；1906年返英后仍撰文推广印度艺术，1912年出版《印度之艺术基础与工业复兴》，激烈反对工业化并颂扬乡村手工业。"
+    core:
+      - [dates, "本章未给出（待核）"]
+      - [works, "《印度之艺术基础与工业复兴》(1912)"]
+      - [posts, 马德拉斯/加尔各答艺术学校校长]
+    tags: [手工艺复兴, 艺术教育, 手工浪漫主义]
+    src: [[8, 8], [55, 61]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [ananda-coomaraswamy, influenced_by, "哈弗尔的反工业观点来自库马拉斯瓦米"]
+      - [arts-and-crafts-movement, influenced_by, "继承英国手工艺教育改革思想"]
+    su: [su-1, su-4]
+  - t: person
+    slug: ananda-coomaraswamy
+    title: 阿南达·库马拉斯瓦米（Ananda Kentish Coomaraswamy）
+    en: Ananda Kentish Coomaraswamy
+    sub: scholar
+    desc: "1877—1947。研究南亚艺术的锡兰籍英国学者，阿什比等工艺美术运动成员之友。1909年出版《印度工匠》（阿什比序），1911年出版《艺术与抵制英国货运动》；将印度手工艺浪漫化并宣称其源自印度之神维斯瓦卡玛的神圣技能，主张艺术学校以印度传统取代西方模式，但忽视殖民地经济现实与种姓制度的特权结构。"
+    core:
+      - [dates, "1877—1947"]
+      - [works, "《印度工匠》(1909)、《艺术与抵制英国货运动》(1911)"]
+    tags: [手工浪漫主义, 印度艺术, 民族主义]
+    src: [[8, 8], [63, 69]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [e-b-havell, influenced, "其反工业观点影响了哈弗尔"]
+      - [william-morris, influenced_by, "呼应莫里斯抗拒机器的主张"]
+      - [arts-and-crafts-movement, associated_person, "与阿什比等工艺美术运动成员的友谊"]
+    su: [su-1, su-4]
+  - t: person
+    slug: alfred-chatterton
+    title: 阿尔弗雷德·查特顿（Alfred Chatterton）
+    en: Alfred Chatterton
+    sub: engineer
+    desc: "1866—1958。英国工程师，1888年来印任教马德拉斯大学工程学院，是殖民者中少见的印度工业化推动者。1898年在马德拉斯艺术学校主持铝制家用容器设计生产项目；1906年后任马德拉斯省工业与技术调查部主管，扶持铝制品、铬鞣制革与塞伦纺织厂；1912年出版《印度工业进化》，主张以中小型企业实现'人与机器的明智结合'。"
+    core:
+      - [dates, "1866—1958"]
+      - [works, "《印度工业进化》(1912)"]
+      - [posts, 马德拉斯工业与技术调查部主管]
+    tags: [工业化, 中小企业, 铝制品]
+    src: [[8, 8], [119, 127]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [e-b-havell, influenced_by, "其手工技术乃工业化之基础的信仰源自哈弗尔与库马拉斯瓦米"]
+      - [swadeshi-movement, associated_person, "对抵制英国货运动持怀疑态度的英国规则支持者"]
+    su: [su-1, su-7]
+  - t: work
+    slug: manik-bagh
+    title: 马尼克花园（Manik Bagh）
+    en: Manik Bagh
+    sub: architecture
+    desc: "印多尔王公叶什旺特·饶·霍尔卡尔二世夫妇的宫殿住所，由德国建筑师埃卡特·穆特修斯设计，是以欧洲现代风格设计的印度宫殿代表：白墙配以窗上遮雨棚，室内汇聚鲁尔曼、萨格内特、杜乔-布尔乔亚、迪费等法德设计师家具，包括艾琳·格雷的甲板躺椅、勒·柯布西耶与贝里安的长躺椅、达·希瓦尔·布鲁恩斯的几何地毯。"
+    core:
+      - [dates, "1931年（门厅照片纪年）"]
+      - [places, 印多尔]
+    tags: [装饰艺术, 现代主义, 宫殿建筑]
+    src: [[79, 85]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [eckart-muthesius, created_by, "埃卡特·穆特修斯设计的宫殿"]
+      - [modernism, instantiates, "欧洲现代建筑风格在印度的移植"]
+    su: [su-5]
+  - t: person
+    slug: eckart-muthesius
+    title: 埃卡特·穆特修斯（Eckart Muthesius）
+    en: Eckart Muthesius
+    sub: architect
+    desc: "1904—1989。德国建筑师，德意志制造联盟创立者赫尔曼·穆特修斯之子。为印多尔王公设计马尼克花园宫殿及室内装饰，并设计了装备空调与滑门的火车车厢、兼具餐厅浴室卧室书房的狩猎篷车、以流线型元素设计的船屋等。"
+    core:
+      - [dates, "1904—1989"]
+      - [works, 马尼克花园、王公火车车厢、狩猎篷车、船屋]
+    tags: [现代主义建筑, 室内设计, 印度]
+    src: [[79, 87]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [manik-bagh, creator_of, "马尼克花园的建筑师"]
+      - [deutscher-werkbund, associated_institution, "其父为德意志制造联盟创立者穆特修斯"]
+    su: [su-5]
+  - t: term
+    slug: khadi
+    title: 印度土布（Khadi）
+    en: Khadi
+    sub: material
+    desc: "以木质手摇纺车手工纺制的印度棉布。甘地以之拒绝欧洲布料，1921年后印度国民大会党成员皆着土布服装，被尼赫鲁称为'自由的制服'；土布纺织未令印度经济独立，但成为自立的民族符号，动员了反英斗争。"
+    core:
+      - [makers, 乡村手工纺织者]
+      - [symbols, "民族自立、非暴力抵抗"]
+    tags: [土布, 甘地, 民族象征]
+    src: [[51, 51], [101, 107]]
+    dim: E
+    theme: E.1
+    role: key_term
+    topics:
+      - [design-under-political-economy, key_term]
+    rel:
+      - [mohandas-gandhi, popularized_by, "甘地以纺纱行动推广土布"]
+      - [charkha, associated_work, "以纱车手工纺制"]
+      - [swadeshi-movement, derived_from, "抵制英货运动的延续"]
+    su: [su-3, su-6]
+  - t: work
+    slug: charkha
+    title: 纱车（Charkha）
+    en: Charkha
+    sub: tool
+    desc: "甘地向公众介绍的木质手摇纺车，用于纺制土布。甘地每日在纺车边工作半小时，以非暴力方式抵抗英国生产制造，并以此为穷人提供经济资助的手段；纱车后来成为印度的民族象征。"
+    core:
+      - [materials, 木材]
+      - [uses, 手工纺棉]
+    tags: [纺车, 甘地, 民族象征]
+    src: [[101, 101]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [mohandas-gandhi, popularized_by, "甘地介绍并成为民族象征"]
+      - [khadi, associated_work, "用于纺制印度土布"]
+    su: [su-6]
+  - t: institution
+    slug: tata-iron-and-steel-company
+    title: 塔塔钢铁公司（Tata Iron and Steel Company, TISCO）
+    en: Tata Iron and Steel Company
+    sub: manufacturer
+    desc: "帕西实业家贾姆谢特吉·塔塔1899年开始规划、1907年投产的钢铁企业。资金来自印度家庭投资者，机器来自德国，最初专家团队为美国人；厂址詹谢普尔，1921年办詹谢普尔技术学院、1927年办学徒学校，使关键岗位皆由印度人担任；旗下发展出马口铁公司等子公司，是印度唯一多向整合的大企业，但未很好训练工业设计师。"
+    core:
+      - [founded, "1907年投产"]
+      - [places, 詹谢普尔]
+      - [subsidiaries, 马口铁公司、半岛机车公司、农业农具公司]
+    tags: [钢铁, 印度工业化, 塔塔]
+    src: [[147, 152]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [jamshedji-tata, created_by, "贾姆谢特吉·塔塔1899年规划创立"]
+      - [mass-production, instantiates, "印度大生产的标志性企业"]
+      - [british-india, located_at, "英属印度詹谢普尔"]
+    su: [su-8]
+  - t: person
+    slug: jamshedji-tata
+    title: 贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata）
+    en: Jamshetji Nusserwanji Tata
+    sub: entrepreneur
+    desc: "1839—1904。帕西实业家。1899年开始规划塔塔钢铁公司，未能从英国寻获资金，转而在印度家庭投资者与支持者处筹得全部运行资金；公司在其去世3年后的1907年投产。"
+    core:
+      - [dates, "1839—1904"]
+      - [works, 塔塔钢铁公司]
+    tags: [实业家, 帕西, 印度工业化]
+    src: [[147, 149]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [tata-iron-and-steel-company, creator_of, "塔塔钢铁公司创立者"]
+    su: [su-8]
+  - t: person
+    slug: raja-ravi-varma
+    title: 拉维·瓦尔马（Raja Ravi Varma）
+    en: Raja Ravi Varma
+    sub: artist
+    desc: "生卒年本章未给出（1906年去世）。也许是印度第一位通过商业美术盈利的画家，其彩色平版印刷的神话人物图像经拉维·瓦尔马工作室广泛流传；去世后画作仍盛行于广告业，19世纪众多公司采用其广告设计宗旨，1912年王公香烟月份牌绘迈索尔王公形象。"
+    core:
+      - [dates, "本章未给出（1906年去世）"]
+      - [works, 王公香烟月份牌(1912)]
+    tags: [平版印刷, 神话图像, 商业美术]
+    src: [[163, 163], [171, 171], [205, 216], [227, 231]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [lithography, uses_procedure, "以彩色平版印刷传播神话图像"]
+      - [dadasaheb-phalke, influenced, "帕克的电影视觉风格来自拉维·瓦尔马"]
+      - [kali-cigarette-calendar-poster, influenced, "1908年卡莉香烟月份牌沿袭其广告设计宗旨"]
+    su: [su-9, su-10]
+  - t: person
+    slug: dadasaheb-phalke
+    title: D.G.帕克（D. G. Phalke）
+    en: D. G. Phalke
+    sub: artist
+    desc: "生卒年本章未给出（待核）。印度电影之父。1913年出品并编导第一部印度电影《哈里什昌德拉国王》，其神话戏剧视觉风格源自1905年在拉维·瓦尔马工作室接触到的绘画；1917年创办印度电影公司。"
+    core:
+      - [dates, "本章未给出（待核）"]
+      - [works, "《哈里什昌德拉国王》(1913)"]
+    tags: [印度电影, 导演]
+    src: [[227, 227]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [raja-ravi-varma, influenced_by, "电影的神话视觉风格来自拉维·瓦尔马"]
+    su: [su-10]
+  - t: work
+    slug: kali-cigarette-calendar-poster
+    title: 卡莉香烟月份牌（Kali cigarettes calendar poster 1908）
+    en: Kali cigarettes calendar poster
+    sub: poster
+    desc: "1908年加尔各答艺术工作室为东印度卷烟厂制作的石印月份牌。画面描绘卡莉女神最具破坏性的一面，左下角绘有象征英国的小卧狮，右下角绘无头士兵形象，将灵性与政治结合，暗含反抗意味，并把东印度卷烟厂塑造成'抵制英国货运动'的代表企业。"
+    core:
+      - [dates, "1908"]
+      - [makers, 加尔各答艺术工作室]
+    tags: [月份牌, 石印, 民族主义]
+    src: [[173, 175], [189, 190]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [swadeshi-movement, has_subject, "图像暗含抵制英货的抵抗主题"]
+      - [raja-ravi-varma, influenced_by, "沿袭拉维·瓦尔马的广告设计宗旨"]
+      - [lithography, uses_procedure, "石印制作"]
+    su: [su-9]
+  - t: person
+    slug: m-v-dhurandhar
+    title: 莫哈德夫·维什瓦纳特·杜兰代（Mahadev Vishwanath Dhurandhar）
+    en: Mahadev Vishwanath Dhurandhar
+    sub: artist
+    desc: "1867—1944。印度画家与水彩艺术家。曾就读孟买J.J.艺校，后执教并任校长，以现实主义风格为南印度铁路等英国和印度公司创作大量广告；1932年绘制伍德沃德婴儿肠痛水月份牌，将黑天神偷黄油的故事与中产阶级家庭主妇形象结合；其学生多成为孟买电影工业的海报艺术家与广告册设计师。"
+    core:
+      - [dates, "1867—1944"]
+      - [works, 伍德沃德肠痛水月份牌(1932)]
+      - [posts, J.J.艺校校长]
+    tags: [广告画, 月份牌, 孟买]
+    src: [[194, 203]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [raja-ravi-varma, influenced_by, "延续19世纪以神话图像作广告的传统"]
+    su: [su-9, su-10]
+  - t: person
+    slug: aw-boon-haw
+    title: 胡文虎（Aw Boon Haw）
+    en: Aw Boon Haw
+    sub: entrepreneur
+    desc: "1882—1954。缅甸华侨企业家，与兄弟继承父亲在仰光的中药店铺。以虎标万金油为中心建立营销与传媒王国：自择跃虎商标，先自绘海报后聘关蕙农等知名商业艺术家，针对中、英、缅、泰不同语言文化群体裁切广告，使虎标万金油成为亚洲第一个本土创始的区域性产品。"
+    core:
+      - [dates, "1882—1954"]
+      - [works, 虎标万金油营销王国]
+      - [places, 仰光]
+    tags: [华侨企业家, 药品营销, 东南亚]
+    src: [[12, 12], [244, 246]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [haw-par-brothers, associated_institution, "虎豹有限公司"]
+      - [tiger-balm, associated_work, "其营销王国的中心产品"]
+      - [kwan-wai-nung, commissioned_by, "聘请关蕙农设计广告"]
+    su: [su-1, su-11]
+  - t: person
+    slug: kwan-wai-nung
+    title: 关蕙农（Kwan Wai Nung）
+    en: Kwan Wai Nung
+    sub: designer
+    desc: "1880—1956。香港商业艺术家，因绘制大量中国女性月份牌被称为'月份牌王'。1912年赴上海与高氏兄弟为《真相画报》工作，返港后任《南华早报》美术编辑，1915年创办亚洲石印局，后设新加坡、广州、上海分公司，巅峰期每4至5天生产一款新月份牌；1913年起为广生行设计双姝商标海报，并设计众多中药包装。"
+    core:
+      - [dates, "1880—1956"]
+      - [works, 亚洲石印局、广生行月份牌]
+    tags: [月份牌, 石印, 香港]
+    src: [[244, 246], [259, 263]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [aw-boon-haw, associated_person, "为胡文虎打造虎标万金油广告"]
+      - [shanghai, located_at, "1912年赴上海工作，后设上海分公司"]
+    su: [su-11, su-12]
+  - t: place
+    slug: hong-kong
+    title: 香港（Hong Kong）
+    en: Hong Kong
+    sub: treaty_port
+    desc: "英国统治下的中国南方港口城市。20世纪初制造文化发达，钟表、餐具、家具、皮具等由小型工厂生产并出口；1906年举办首届香港艺术及手工艺展；1932年渥太华协定后向英联邦出口；1934年中国制造商协会成立；1937年日本侵华后众多上海公司迁入；也是关蕙农月份牌与中药包装设计的中心。"
+    core:
+      - [events, "1906年首届香港艺术及手工艺展"]
+      - [industries, 家具、药品包装、平面设计]
+    tags: [香港, 出口制造, 月份牌]
+    src: [[10, 10], [253, 263]]
+    dim: D
+    theme: D.1
+    role: regional_overview
+    topics:
+      - [print-and-exhibition-culture, regional_overview]
+    rel:
+      - [united-kingdom, ruled_by, "英国统治期间延续创业历史"]
+      - [kwan-wai-nung, associated_person, "关蕙农事业的基地"]
+      - [chinese-manufacturers-association, host_of, "1934年中国制造商协会成立地"]
+    su: [su-1, su-12]
+  - t: institution
+    slug: chinese-manufacturers-association
+    title: 中国制造商协会（Chinese Manufacturers Association）
+    en: Chinese Manufacturers Association
+    sub: association
+    desc: "1934年在香港成立的制造商组织，是香港工业生产力上升的表现；成立不久即举办第一届工业产品展览会，1939年第二届展览时已广泛接受现代生产模式、风格和市场营销等新理念。"
+    core:
+      - [founded, "1934"]
+      - [places, 香港]
+    tags: [制造业, 展览, 香港]
+    src: [[255, 255]]
+    dim: D
+    theme: D.1
+    role: key_institution
+    topics:
+      - [print-and-exhibition-culture, key_institution]
+    rel:
+      - [hong-kong, located_at, "成立于香港"]
+      - [exhibition-design, uses_procedure, "举办工业产品展览会推广港产设计"]
+    su: [su-12]

@@ -1,0 +1,1520 @@
+[
+ {
+  "path": "carriers/book-of-kells.md",
+  "type": "carrier",
+  "title": "《凯尔经》（Book of Kells）",
+  "name_en": "Book of Kells"
+ },
+ {
+  "path": "carriers/clay-tablet.md",
+  "type": "carrier",
+  "title": "泥板文书（Clay tablet）",
+  "name_en": "Clay tablet"
+ },
+ {
+  "path": "carriers/oracle-bone-fragment.md",
+  "type": "carrier",
+  "title": "甲骨文片（Oracle bone fragment）",
+  "name_en": "Oracle bone fragment"
+ },
+ {
+  "path": "carriers/papyrus-scroll.md",
+  "type": "carrier",
+  "title": "莎草纸卷轴（Papyrus scroll）",
+  "name_en": "Papyrus scroll"
+ },
+ {
+  "path": "devices/plow.md",
+  "type": "device",
+  "title": "犁（Plow）",
+  "name_en": "Plow"
+ },
+ {
+  "path": "devices/potters-wheel.md",
+  "type": "device",
+  "title": "陶轮（Potter's wheel）",
+  "name_en": "Potter's wheel"
+ },
+ {
+  "path": "devices/printing-press.md",
+  "type": "device",
+  "title": "印刷机（Printing press）",
+  "name_en": "Printing press"
+ },
+ {
+  "path": "devices/teotihuacan-clay-molds.md",
+  "type": "device",
+  "title": "特奥蒂瓦坎陶土模具群（Teotihuacan clay molds）",
+  "name_en": "Teotihuacan clay molds"
+ },
+ {
+  "path": "events/1851-crystal-palace-exhibition.md",
+  "type": "event",
+  "title": "1851年水晶宫展览（Crystal Palace Exhibition 1851）",
+  "name_en": "Crystal Palace Exhibition 1851"
+ },
+ {
+  "path": "events/1917-russian-revolution.md",
+  "type": "event",
+  "title": "俄国革命（Russian Revolution 1917）",
+  "name_en": "Russian Revolution"
+ },
+ {
+  "path": "events/1929-great-depression.md",
+  "type": "event",
+  "title": "1929年经济大萧条（Great Depression 1929）",
+  "name_en": "Great Depression"
+ },
+ {
+  "path": "events/1936-spanish-civil-war.md",
+  "type": "event",
+  "title": "西班牙内战（Spanish Civil War 1936）",
+  "name_en": "Spanish Civil War"
+ },
+ {
+  "path": "events/1976-founding-of-design-history-society.md",
+  "type": "event",
+  "title": "1976年设计史学会成立（Founding of the Design History Society 1976）",
+  "name_en": "Founding of the Design History Society 1976"
+ },
+ {
+  "path": "events/1999-founding-of-icdhds.md",
+  "type": "event",
+  "title": "1999年国际设计史与设计研究委员会成立（Founding of ICDHDS 1999）",
+  "name_en": "Founding of ICDHDS 1999"
+ },
+ {
+  "path": "events/bauhaus-1923-exhibition.md",
+  "type": "event",
+  "title": "包豪斯1923年展览（Bauhaus Exhibition 1923）",
+  "name_en": "Bauhaus Exhibition 1923"
+ },
+ {
+  "path": "events/first-international-dada-fair-1920.md",
+  "type": "event",
+  "title": "第一国际达达展（First International Dada Fair 1920）",
+  "name_en": "First International Dada Fair"
+ },
+ {
+  "path": "events/first-world-war.md",
+  "type": "event",
+  "title": "第一次世界大战（First World War）",
+  "name_en": "First World War"
+ },
+ {
+  "path": "events/form-ohne-ornament-exhibition-1924.md",
+  "type": "event",
+  "title": "「无装饰的形式」展（Form ohne Ornament 1924）",
+  "name_en": "Form ohne Ornament"
+ },
+ {
+  "path": "events/may-fourth-movement.md",
+  "type": "event",
+  "title": "五四运动（May Fourth Movement）",
+  "name_en": "May Fourth Movement"
+ },
+ {
+  "path": "events/meiji-restoration.md",
+  "type": "event",
+  "title": "明治维新（Meiji Restoration）",
+  "name_en": "Meiji Restoration"
+ },
+ {
+  "path": "events/second-world-war.md",
+  "type": "event",
+  "title": "第二次世界大战（Second World War）",
+  "name_en": "Second World War"
+ },
+ {
+  "path": "events/treaty-of-versailles-signing.md",
+  "type": "event",
+  "title": "凡尔赛条约签署（Signing of the Treaty of Versailles）",
+  "name_en": "Signing of the Treaty of Versailles"
+ },
+ {
+  "path": "events/weissenhof-exhibition-1927.md",
+  "type": "event",
+  "title": "魏森霍夫国际建筑展（Weissenhof Exhibition 1927）",
+  "name_en": "Weissenhof Exhibition"
+ },
+ {
+  "path": "infrastructures/canadian-pacific-line.md",
+  "type": "infrastructure",
+  "title": "加拿大太平洋线（Canadian Pacific line）",
+  "name_en": "Canadian Pacific line"
+ },
+ {
+  "path": "infrastructures/london-underground-lines.md",
+  "type": "infrastructure",
+  "title": "伦敦地铁线路（London Underground lines）",
+  "name_en": "London Underground lines"
+ },
+ {
+  "path": "institutions/aeg.md",
+  "type": "institution",
+  "title": "德国通用电气公司（AEG）",
+  "name_en": "AEG (Allgemeine Elektricitäts-Gesellschaft)"
+ },
+ {
+  "path": "institutions/bard-graduate-center.md",
+  "type": "institution",
+  "title": "巴德研究中心（Bard Graduate Center）",
+  "name_en": "Bard Graduate Center"
+ },
+ {
+  "path": "institutions/bauhaus.md",
+  "type": "institution",
+  "title": "包豪斯（Bauhaus）",
+  "name_en": "Bauhaus"
+ },
+ {
+  "path": "institutions/british-east-india-company.md",
+  "type": "institution",
+  "title": "英国东印度公司（British East India Company）",
+  "name_en": "British East India Company"
+ },
+ {
+  "path": "institutions/burg-giebichenstein-halle.md",
+  "type": "institution",
+  "title": "哈雷艺术和设计学院（Burg Giebichenstein, Halle）",
+  "name_en": "Burg Giebichenstein"
+ },
+ {
+  "path": "institutions/canadian-pacific-railway.md",
+  "type": "institution",
+  "title": "加拿大太平洋铁路公司（Canadian Pacific Railway）",
+  "name_en": "Canadian Pacific Railway"
+ },
+ {
+  "path": "institutions/central-academy-of-arts-and-design.md",
+  "type": "institution",
+  "title": "中央工艺美术学院（Central Academy of Arts and Design）",
+  "name_en": "Central Academy of Arts and Design"
+ },
+ {
+  "path": "institutions/china-industrial-design-association.md",
+  "type": "institution",
+  "title": "中国工业设计协会（China Industrial Design Association）",
+  "name_en": "China Industrial Design Association"
+ },
+ {
+  "path": "institutions/dada-club.md",
+  "type": "institution",
+  "title": "达达俱乐部（Dada Club）",
+  "name_en": "Dada Club"
+ },
+ {
+  "path": "institutions/design-history-forum.md",
+  "type": "institution",
+  "title": "设计史论坛（Design History Forum）",
+  "name_en": "Design History Forum"
+ },
+ {
+  "path": "institutions/design-history-society.md",
+  "type": "institution",
+  "title": "设计史学会（Design History Society）",
+  "name_en": "Design History Society"
+ },
+ {
+  "path": "institutions/deutscher-werkbund.md",
+  "type": "institution",
+  "title": "德意志制造联盟（Deutscher Werkbund）",
+  "name_en": "Deutscher Werkbund"
+ },
+ {
+  "path": "institutions/exhibition-organizing-committee.md",
+  "type": "institution",
+  "title": "博览会组委会（Exhibition organizing committee）",
+  "name_en": "Exhibition organizing committee"
+ },
+ {
+  "path": "institutions/german-standards-committee.md",
+  "type": "institution",
+  "title": "德国标准委员会（German Standards Committee / DIN）",
+  "name_en": "German Standards Committee"
+ },
+ {
+  "path": "institutions/haw-par-brothers.md",
+  "type": "institution",
+  "title": "虎豹有限公司（Haw Par Brothers）",
+  "name_en": "Haw Par Brothers"
+ },
+ {
+  "path": "institutions/icdhds.md",
+  "type": "institution",
+  "title": "国际设计史与设计研究委员会（ICDHDS）",
+  "name_en": "International Committee for Design History and Design Studies"
+ },
+ {
+  "path": "institutions/jiangsu-phoenix-fine-arts-publishing.md",
+  "type": "institution",
+  "title": "江苏凤凰美术出版社（Jiangsu Phoenix Fine Arts Publishing House）",
+  "name_en": "Jiangsu Phoenix Fine Arts Publishing House"
+ },
+ {
+  "path": "institutions/kensington-museum.md",
+  "type": "institution",
+  "title": "肯辛顿博物馆（Kensington Museum）",
+  "name_en": "Kensington Museum"
+ },
+ {
+  "path": "institutions/kpm.md",
+  "type": "institution",
+  "title": "柏林皇家瓷厂（KPM）",
+  "name_en": "Königliche Porzellan-Manufaktur Berlin"
+ },
+ {
+  "path": "institutions/kuomintang.md",
+  "type": "institution",
+  "title": "国民党（Kuomintang）",
+  "name_en": "Kuomintang"
+ },
+ {
+  "path": "institutions/league-of-nations.md",
+  "type": "institution",
+  "title": "国际同盟（League of Nations）",
+  "name_en": "League of Nations"
+ },
+ {
+  "path": "institutions/london-underground.md",
+  "type": "institution",
+  "title": "伦敦地铁（London Underground）",
+  "name_en": "London Underground"
+ },
+ {
+  "path": "institutions/malik-verlag.md",
+  "type": "institution",
+  "title": "马利克出版社（Malik-Verlag）",
+  "name_en": "Malik-Verlag"
+ },
+ {
+  "path": "institutions/museum-of-modern-art.md",
+  "type": "institution",
+  "title": "现代艺术博物馆（Museum of Modern Art）",
+  "name_en": "Museum of Modern Art"
+ },
+ {
+  "path": "institutions/nazi-party.md",
+  "type": "institution",
+  "title": "纳粹党（Nazi Party）",
+  "name_en": "Nazi Party"
+ },
+ {
+  "path": "institutions/new-frankfurt-program.md",
+  "type": "institution",
+  "title": "新法兰克福计划（The New Frankfurt）",
+  "name_en": "The New Frankfurt"
+ },
+ {
+  "path": "institutions/peoples-commissariat-of-enlightenment.md",
+  "type": "institution",
+  "title": "人民教育委员会（People's Commissariat of Enlightenment）",
+  "name_en": "People's Commissariat of Enlightenment"
+ },
+ {
+  "path": "institutions/thonet.md",
+  "type": "institution",
+  "title": "托尼特公司（Thonet）",
+  "name_en": "Thonet"
+ },
+ {
+  "path": "institutions/ullstein-verlag.md",
+  "type": "institution",
+  "title": "乌尔斯坦因出版公司（Ullstein Verlag）",
+  "name_en": "Ullstein Verlag"
+ },
+ {
+  "path": "institutions/university-of-illinois-chicago.md",
+  "type": "institution",
+  "title": "芝加哥伊利诺伊大学（University of Illinois Chicago）",
+  "name_en": "University of Illinois Chicago"
+ },
+ {
+  "path": "institutions/vienna-secession.md",
+  "type": "institution",
+  "title": "维也纳分离派（Vienna Secession）",
+  "name_en": "Vienna Secession"
+ },
+ {
+  "path": "movements/art-nouveau.md",
+  "type": "movement",
+  "title": "新艺术运动（Art Nouveau）",
+  "name_en": "Art Nouveau"
+ },
+ {
+  "path": "movements/arts-and-crafts-movement.md",
+  "type": "movement",
+  "title": "工艺美术运动（Arts and Crafts movement）",
+  "name_en": "Arts and Crafts Movement"
+ },
+ {
+  "path": "movements/avant-garde.md",
+  "type": "movement",
+  "title": "先锋派（the avant-garde）",
+  "name_en": "The Avant-garde"
+ },
+ {
+  "path": "movements/bauhaus-style.md",
+  "type": "movement",
+  "title": "包豪斯风格（Bauhaus style）",
+  "name_en": "Bauhaus style"
+ },
+ {
+  "path": "movements/berlin-dada.md",
+  "type": "movement",
+  "title": "柏林达达（Berlin Dada）",
+  "name_en": "Berlin Dada"
+ },
+ {
+  "path": "movements/dada.md",
+  "type": "movement",
+  "title": "达达（Dada）",
+  "name_en": "Dada"
+ },
+ {
+  "path": "movements/de-stijl.md",
+  "type": "movement",
+  "title": "风格派（De Stijl）",
+  "name_en": "De Stijl"
+ },
+ {
+  "path": "movements/modernism.md",
+  "type": "movement",
+  "title": "现代主义（Modernism）",
+  "name_en": "Modernism"
+ },
+ {
+  "path": "movements/neue-sachlichkeit.md",
+  "type": "movement",
+  "title": "新写实主义（Neue Sachlichkeit）",
+  "name_en": "Neue Sachlichkeit"
+ },
+ {
+  "path": "movements/streamlined-design.md",
+  "type": "movement",
+  "title": "流线型设计（streamlining）",
+  "name_en": "Streamlining"
+ },
+ {
+  "path": "movements/world-history-movement.md",
+  "type": "movement",
+  "title": "世界史运动（world history movement）",
+  "name_en": "World History Movement"
+ },
+ {
+  "path": "periods/bronze-age.md",
+  "type": "period",
+  "title": "青铜时代（Bronze Age）",
+  "name_en": "Bronze Age"
+ },
+ {
+  "path": "periods/industrial-revolution.md",
+  "type": "period",
+  "title": "工业革命（Industrial Revolution）",
+  "name_en": "Industrial Revolution"
+ },
+ {
+  "path": "periods/interwar-period.md",
+  "type": "period",
+  "title": "两次世界大战间期（Interwar period）",
+  "name_en": "Interwar period"
+ },
+ {
+  "path": "periods/war-communism.md",
+  "type": "period",
+  "title": "战时共产主义（War communism）",
+  "name_en": "War communism"
+ },
+ {
+  "path": "persons/adolf-hitler.md",
+  "type": "person",
+  "title": "阿道夫·希特勒（Adolf Hitler）",
+  "name_en": "Adolf Hitler"
+ },
+ {
+  "path": "persons/benito-mussolini.md",
+  "type": "person",
+  "title": "贝尼托·墨索里尼（Benito Mussolini）",
+  "name_en": "Benito Mussolini"
+ },
+ {
+  "path": "persons/clive-dilnot.md",
+  "type": "person",
+  "title": "克莱夫·迪尔洛特（Clive Dilnot）",
+  "name_en": "Clive Dilnot"
+ },
+ {
+  "path": "persons/edmund-rumpler.md",
+  "type": "person",
+  "title": "爱德蒙·仑普勒（Edmund Rumpler）",
+  "name_en": "Edmund Rumpler"
+ },
+ {
+  "path": "persons/el-lissitzky.md",
+  "type": "person",
+  "title": "埃尔·李西茨基（El Lissitzky）",
+  "name_en": "El Lissitzky"
+ },
+ {
+  "path": "persons/ernst-may.md",
+  "type": "person",
+  "title": "恩斯特·梅（Ernst May）",
+  "name_en": "Ernst May"
+ },
+ {
+  "path": "persons/fernand-braudel.md",
+  "type": "person",
+  "title": "费尔南·布罗代尔（Fernand Braudel）",
+  "name_en": "Fernand Braudel"
+ },
+ {
+  "path": "persons/francisco-franco.md",
+  "type": "person",
+  "title": "弗朗西斯科·弗朗哥（Francisco Franco）",
+  "name_en": "Francisco Franco"
+ },
+ {
+  "path": "persons/grete-schutte-lihotzky.md",
+  "type": "person",
+  "title": "玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky）",
+  "name_en": "Grete Schütte-Lihotzky"
+ },
+ {
+  "path": "persons/guy-julier.md",
+  "type": "person",
+  "title": "盖·尤利耶尔（Guy Julier）",
+  "name_en": "Guy Julier"
+ },
+ {
+  "path": "persons/hannah-hoch.md",
+  "type": "person",
+  "title": "汉娜·霍克（Hannah Höch）",
+  "name_en": "Hannah Höch"
+ },
+ {
+  "path": "persons/hannes-meyer.md",
+  "type": "person",
+  "title": "汉斯·迈耶（Hannes Meyer）",
+  "name_en": "Hannes Meyer"
+ },
+ {
+  "path": "persons/henry-cole.md",
+  "type": "person",
+  "title": "亨利·科尔（Henry Cole）",
+  "name_en": "Henry Cole"
+ },
+ {
+  "path": "persons/herbert-bayer.md",
+  "type": "person",
+  "title": "赫伯特·拜耳（Herbert Bayer）",
+  "name_en": "Herbert Bayer"
+ },
+ {
+  "path": "persons/jan-tschichold.md",
+  "type": "person",
+  "title": "扬·奇肖尔德（Jan Tschichold）",
+  "name_en": "Jan Tschichold"
+ },
+ {
+  "path": "persons/johannes-itten.md",
+  "type": "person",
+  "title": "约翰内斯·伊顿（Johannes Itten）",
+  "name_en": "Johannes Itten"
+ },
+ {
+  "path": "persons/john-heartfield.md",
+  "type": "person",
+  "title": "约翰·哈特菲尔德（John Heartfield）",
+  "name_en": "John Heartfield"
+ },
+ {
+  "path": "persons/john-heskett.md",
+  "type": "person",
+  "title": "约翰·赫斯克特（John Heskett）",
+  "name_en": "John Heskett"
+ },
+ {
+  "path": "persons/john-ruskin.md",
+  "type": "person",
+  "title": "约翰·拉斯金（John Ruskin）",
+  "name_en": "John Ruskin"
+ },
+ {
+  "path": "persons/king-minos.md",
+  "type": "person",
+  "title": "弥诺斯王（King Minos）",
+  "name_en": "King Minos"
+ },
+ {
+  "path": "persons/klaus-krippendorff.md",
+  "type": "person",
+  "title": "克劳斯·克里彭多夫（Klaus Krippendorff）",
+  "name_en": "Klaus Krippendorff"
+ },
+ {
+  "path": "persons/kurt-schwitters.md",
+  "type": "person",
+  "title": "库尔特·施维特斯（Kurt Schwitters）",
+  "name_en": "Kurt Schwitters"
+ },
+ {
+  "path": "persons/laszlo-moholy-nagy.md",
+  "type": "person",
+  "title": "拉兹洛·莫霍利-纳吉（László Moholy-Nagy）",
+  "name_en": "László Moholy-Nagy"
+ },
+ {
+  "path": "persons/lewis-mumford.md",
+  "type": "person",
+  "title": "刘易斯·芒福德（Lewis Mumford）",
+  "name_en": "Lewis Mumford"
+ },
+ {
+  "path": "persons/li-yanzu.md",
+  "type": "person",
+  "title": "李砚祖（Li Yanzu）",
+  "name_en": "Li Yanzu"
+ },
+ {
+  "path": "persons/marcel-breuer.md",
+  "type": "person",
+  "title": "马塞尔·布劳耶（Marcel Breuer）",
+  "name_en": "Marcel Breuer"
+ },
+ {
+  "path": "persons/marianne-brandt.md",
+  "type": "person",
+  "title": "玛瑞安·布兰德（Marianne Brandt）",
+  "name_en": "Marianne Brandt"
+ },
+ {
+  "path": "persons/mies-van-der-rohe.md",
+  "type": "person",
+  "title": "密斯·凡·德·罗（Mies van der Rohe）",
+  "name_en": "Mies van der Rohe"
+ },
+ {
+  "path": "persons/nikolaus-pevsner.md",
+  "type": "person",
+  "title": "尼古拉斯·佩夫斯纳（Nikolaus Pevsner）",
+  "name_en": "Nikolaus Pevsner"
+ },
+ {
+  "path": "persons/paul-renner.md",
+  "type": "person",
+  "title": "保罗·伦纳（Paul Renner）",
+  "name_en": "Paul Renner"
+ },
+ {
+  "path": "persons/penny-sparke.md",
+  "type": "person",
+  "title": "潘尼·斯帕克（Penny Sparke）",
+  "name_en": "Penny Sparke"
+ },
+ {
+  "path": "persons/peter-behrens.md",
+  "type": "person",
+  "title": "彼得·贝伦斯（Peter Behrens）",
+  "name_en": "Peter Behrens"
+ },
+ {
+  "path": "persons/philip-meggs.md",
+  "type": "person",
+  "title": "菲利普·梅格斯（Philip Meggs）",
+  "name_en": "Philip Meggs"
+ },
+ {
+  "path": "persons/siegfried-giedion.md",
+  "type": "person",
+  "title": "齐格弗里德·吉迪恩（Siegfried Giedion）",
+  "name_en": "Siegfried Giedion"
+ },
+ {
+  "path": "persons/victor-margolin.md",
+  "type": "person",
+  "title": "维克多·马格林（Victor Margolin）",
+  "name_en": "Victor Margolin"
+ },
+ {
+  "path": "persons/vladimir-lenin.md",
+  "type": "person",
+  "title": "弗拉基米尔·列宁（Vladimir Lenin）",
+  "name_en": "Vladimir Lenin"
+ },
+ {
+  "path": "persons/walter-gropius.md",
+  "type": "person",
+  "title": "沃尔特·格罗皮乌斯（Walter Gropius）",
+  "name_en": "Walter Gropius"
+ },
+ {
+  "path": "persons/wang-shuliang.md",
+  "type": "person",
+  "title": "王树良（Wang Shuliang）",
+  "name_en": "Wang Shuliang"
+ },
+ {
+  "path": "persons/wassily-kandinsky.md",
+  "type": "person",
+  "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+  "name_en": "Wassily Kandinsky"
+ },
+ {
+  "path": "persons/william-morris.md",
+  "type": "person",
+  "title": "威廉·莫里斯（William Morris）",
+  "name_en": "William Morris"
+ },
+ {
+  "path": "persons/woodrow-wilson.md",
+  "type": "person",
+  "title": "伍德罗·威尔逊（Woodrow Wilson）",
+  "name_en": "Woodrow Wilson"
+ },
+ {
+  "path": "places/austria.md",
+  "type": "place",
+  "title": "奥地利（Austria）",
+  "name_en": "Austria"
+ },
+ {
+  "path": "places/barcelona.md",
+  "type": "place",
+  "title": "巴塞罗那（Barcelona）",
+  "name_en": "Barcelona"
+ },
+ {
+  "path": "places/belgium.md",
+  "type": "place",
+  "title": "比利时（Belgium）",
+  "name_en": "Belgium"
+ },
+ {
+  "path": "places/berlin.md",
+  "type": "place",
+  "title": "柏林（Berlin）",
+  "name_en": "Berlin"
+ },
+ {
+  "path": "places/chicago.md",
+  "type": "place",
+  "title": "芝加哥（Chicago）",
+  "name_en": "Chicago"
+ },
+ {
+  "path": "places/china.md",
+  "type": "place",
+  "title": "中国（China）",
+  "name_en": "China"
+ },
+ {
+  "path": "places/czechoslovakia.md",
+  "type": "place",
+  "title": "捷克斯洛伐克（Czechoslovakia）",
+  "name_en": "Czechoslovakia"
+ },
+ {
+  "path": "places/denmark.md",
+  "type": "place",
+  "title": "丹麦（Denmark）",
+  "name_en": "Denmark"
+ },
+ {
+  "path": "places/dessau.md",
+  "type": "place",
+  "title": "德绍（Dessau）",
+  "name_en": "Dessau"
+ },
+ {
+  "path": "places/egypt.md",
+  "type": "place",
+  "title": "埃及（Egypt）",
+  "name_en": "Egypt"
+ },
+ {
+  "path": "places/france.md",
+  "type": "place",
+  "title": "法国（France）",
+  "name_en": "France"
+ },
+ {
+  "path": "places/frankfurt-am-main.md",
+  "type": "place",
+  "title": "法兰克福（Frankfurt am Main）",
+  "name_en": "Frankfurt am Main"
+ },
+ {
+  "path": "places/germany.md",
+  "type": "place",
+  "title": "德国（Germany）",
+  "name_en": "Germany"
+ },
+ {
+  "path": "places/india.md",
+  "type": "place",
+  "title": "印度（India）",
+  "name_en": "India"
+ },
+ {
+  "path": "places/japan.md",
+  "type": "place",
+  "title": "日本（Japan）",
+  "name_en": "Japan"
+ },
+ {
+  "path": "places/mesopotamia.md",
+  "type": "place",
+  "title": "美索不达米亚（Mesopotamia）",
+  "name_en": "Mesopotamia"
+ },
+ {
+  "path": "places/mexico.md",
+  "type": "place",
+  "title": "墨西哥（Mexico）",
+  "name_en": "Mexico"
+ },
+ {
+  "path": "places/netherlands.md",
+  "type": "place",
+  "title": "荷兰（Netherlands）",
+  "name_en": "Netherlands"
+ },
+ {
+  "path": "places/new-zealand.md",
+  "type": "place",
+  "title": "新西兰（New Zealand）",
+  "name_en": "New Zealand"
+ },
+ {
+  "path": "places/norway.md",
+  "type": "place",
+  "title": "挪威（Norway）",
+  "name_en": "Norway"
+ },
+ {
+  "path": "places/poland.md",
+  "type": "place",
+  "title": "波兰（Poland）",
+  "name_en": "Poland"
+ },
+ {
+  "path": "places/shanghai.md",
+  "type": "place",
+  "title": "上海（Shanghai）",
+  "name_en": "Shanghai"
+ },
+ {
+  "path": "places/united-kingdom.md",
+  "type": "place",
+  "title": "英国（United Kingdom）",
+  "name_en": "United Kingdom"
+ },
+ {
+  "path": "places/united-states.md",
+  "type": "place",
+  "title": "美国（United States）",
+  "name_en": "United States"
+ },
+ {
+  "path": "places/weimar.md",
+  "type": "place",
+  "title": "魏玛（Weimar）",
+  "name_en": "Weimar"
+ },
+ {
+  "path": "polities/british-india.md",
+  "type": "polity",
+  "title": "英属印度（British India）",
+  "name_en": "British India"
+ },
+ {
+  "path": "polities/empire-of-japan.md",
+  "type": "polity",
+  "title": "日本帝国（Empire of Japan）",
+  "name_en": "Empire of Japan"
+ },
+ {
+  "path": "polities/french-third-republic.md",
+  "type": "polity",
+  "title": "法兰西第三共和国（French Third Republic）",
+  "name_en": "French Third Republic"
+ },
+ {
+  "path": "polities/nationalist-government.md",
+  "type": "polity",
+  "title": "南京国民政府（Nationalist Government）",
+  "name_en": "Nationalist Government"
+ },
+ {
+  "path": "polities/nazi-germany.md",
+  "type": "polity",
+  "title": "纳粹德国（Nazi Germany）",
+  "name_en": "Nazi Germany"
+ },
+ {
+  "path": "polities/ottoman-empire.md",
+  "type": "polity",
+  "title": "奥斯曼帝国（Ottoman Empire）",
+  "name_en": "Ottoman Empire"
+ },
+ {
+  "path": "polities/qing-empire.md",
+  "type": "polity",
+  "title": "清帝国（Qing Empire）",
+  "name_en": "Qing Empire"
+ },
+ {
+  "path": "polities/republic-of-china.md",
+  "type": "polity",
+  "title": "中华民国（Republic of China）",
+  "name_en": "Republic of China"
+ },
+ {
+  "path": "polities/soviet-union.md",
+  "type": "polity",
+  "title": "苏联（Soviet Union）",
+  "name_en": "Soviet Union"
+ },
+ {
+  "path": "polities/weimar-republic.md",
+  "type": "polity",
+  "title": "魏玛共和国（Weimar Republic）",
+  "name_en": "Weimar Republic"
+ },
+ {
+  "path": "procedures/bronze-piece-mold-casting.md",
+  "type": "procedure",
+  "title": "青铜范铸（Bronze piece-mold casting）",
+  "name_en": "Bronze piece-mold casting"
+ },
+ {
+  "path": "procedures/cuneiform-writing.md",
+  "type": "procedure",
+  "title": "楔形文字书写（Cuneiform writing）",
+  "name_en": "Cuneiform writing"
+ },
+ {
+  "path": "procedures/exhibition-design.md",
+  "type": "procedure",
+  "title": "展览设计（Exhibition design）",
+  "name_en": "Exhibition design"
+ },
+ {
+  "path": "procedures/intaglio-printing.md",
+  "type": "procedure",
+  "title": "凹版印刷（Intaglio printing）",
+  "name_en": "Intaglio printing"
+ },
+ {
+  "path": "procedures/interior-design.md",
+  "type": "procedure",
+  "title": "室内设计（Interior design）",
+  "name_en": "Interior design"
+ },
+ {
+  "path": "procedures/iron-smelting.md",
+  "type": "procedure",
+  "title": "冶铁（Iron smelting）",
+  "name_en": "Iron smelting"
+ },
+ {
+  "path": "procedures/letterpress-printing.md",
+  "type": "procedure",
+  "title": "凸版印刷（Letterpress printing）",
+  "name_en": "Letterpress printing"
+ },
+ {
+  "path": "procedures/lithography.md",
+  "type": "procedure",
+  "title": "平版印刷（Lithography）",
+  "name_en": "Lithography"
+ },
+ {
+  "path": "procedures/packaging-design.md",
+  "type": "procedure",
+  "title": "包装设计（Packaging design）",
+  "name_en": "Packaging design"
+ },
+ {
+  "path": "procedures/photography.md",
+  "type": "procedure",
+  "title": "摄影（Photography）",
+  "name_en": "Photography"
+ },
+ {
+  "path": "procedures/plowing.md",
+  "type": "procedure",
+  "title": "犁耕（Plowing）",
+  "name_en": "Plowing"
+ },
+ {
+  "path": "procedures/printing.md",
+  "type": "procedure",
+  "title": "印刷（Printing）",
+  "name_en": "Printing"
+ },
+ {
+  "path": "procedures/screen-printing.md",
+  "type": "procedure",
+  "title": "丝网印刷（Screen printing）",
+  "name_en": "Screen printing"
+ },
+ {
+  "path": "procedures/standardized-production.md",
+  "type": "procedure",
+  "title": "标准化生产（Standardized production）",
+  "name_en": "Standardized production"
+ },
+ {
+  "path": "procedures/type-design.md",
+  "type": "procedure",
+  "title": "字体设计（Type design）",
+  "name_en": "Type design"
+ },
+ {
+  "path": "procedures/wheel-throwing.md",
+  "type": "procedure",
+  "title": "陶轮制陶（Wheel throwing）",
+  "name_en": "Wheel throwing"
+ },
+ {
+  "path": "publications/a-history-of-graphic-design.md",
+  "type": "publication",
+  "title": "《平面设计史》（A History of Graphic Design）",
+  "name_en": "A History of Graphic Design"
+ },
+ {
+  "path": "publications/arbeiter-illustrierte-zeitung.md",
+  "type": "publication",
+  "title": "《工人画报》（Arbeiter Illustrierte Zeitung）",
+  "name_en": "Arbeiter Illustrierte Zeitung"
+ },
+ {
+  "path": "publications/bauhaus-manifest-1919.md",
+  "type": "publication",
+  "title": "包豪斯宣言（Bauhaus Manifesto 1919）",
+  "name_en": "Bauhaus Manifesto"
+ },
+ {
+  "path": "publications/berliner-illustrierte-zeitung.md",
+  "type": "publication",
+  "title": "《柏林画报》（Berliner Illustrirte Zeitung）",
+  "name_en": "Berliner Illustrirte Zeitung"
+ },
+ {
+  "path": "publications/book-of-the-dead.md",
+  "type": "publication",
+  "title": "《死亡之书》（Book of the Dead）",
+  "name_en": "Book of the Dead"
+ },
+ {
+  "path": "publications/civilization-and-capitalism.md",
+  "type": "publication",
+  "title": "《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th-18th Centuries）",
+  "name_en": "Civilization and Capitalism, 15th-18th Centuries"
+ },
+ {
+  "path": "publications/dawes-plan-1924.md",
+  "type": "publication",
+  "title": "道威斯计划（Dawes Plan 1924）",
+  "name_en": "Dawes Plan"
+ },
+ {
+  "path": "publications/de-stijl-magazine.md",
+  "type": "publication",
+  "title": "《风格》（De Stijl magazine）",
+  "name_en": "De Stijl magazine"
+ },
+ {
+  "path": "publications/design-discourse.md",
+  "type": "publication",
+  "title": "《设计论述》（Design Discourse）",
+  "name_en": "Design Discourse"
+ },
+ {
+  "path": "publications/design-issues.md",
+  "type": "publication",
+  "title": "《设计问题》（Design Issues）",
+  "name_en": "Design Issues"
+ },
+ {
+  "path": "publications/die-neue-typographie.md",
+  "type": "publication",
+  "title": "《新版式》（Die Neue Typographie 1928）",
+  "name_en": "Die Neue Typographie"
+ },
+ {
+  "path": "publications/five-year-plan.md",
+  "type": "publication",
+  "title": "五年计划（Five-Year Plan）",
+  "name_en": "Five-Year Plan"
+ },
+ {
+  "path": "publications/gebrauchsgraphik.md",
+  "type": "publication",
+  "title": "《国际广告艺术》（Gebrauchsgraphik）",
+  "name_en": "Gebrauchsgraphik / International Advertising Art"
+ },
+ {
+  "path": "publications/global-design-history.md",
+  "type": "publication",
+  "title": "《全球设计史》（Global Design History）",
+  "name_en": "Global Design History"
+ },
+ {
+  "path": "publications/grammar-of-ornament.md",
+  "type": "publication",
+  "title": "《装饰法则》（The Grammar of Ornament）",
+  "name_en": "The Grammar of Ornament"
+ },
+ {
+  "path": "publications/history-of-design-1400-2000.md",
+  "type": "publication",
+  "title": "《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）",
+  "name_en": "History of Design: Decorative Arts and Material Culture 1400-2000"
+ },
+ {
+  "path": "publications/industrial-design.md",
+  "type": "publication",
+  "title": "《工业设计》（Industrial Design）",
+  "name_en": "Industrial Design"
+ },
+ {
+  "path": "publications/introduction-to-design-and-culture.md",
+  "type": "publication",
+  "title": "《20世纪的设计与文化导论》（Introduction to Design and Culture in the 20th Century）",
+  "name_en": "Introduction to Design and Culture in the 20th Century"
+ },
+ {
+  "path": "publications/journal-of-design-history.md",
+  "type": "publication",
+  "title": "《设计史学报》（Journal of Design History）",
+  "name_en": "Journal of Design History"
+ },
+ {
+  "path": "publications/kaogongji.md",
+  "type": "publication",
+  "title": "《考工记》（Kaogongji）",
+  "name_en": "Kaogongji"
+ },
+ {
+  "path": "publications/mechanization-takes-command.md",
+  "type": "publication",
+  "title": "《机械至上》（Mechanization Takes Command）",
+  "name_en": "Mechanization Takes Command"
+ },
+ {
+  "path": "publications/merz-magazine.md",
+  "type": "publication",
+  "title": "《墨茨》杂志（Merz）",
+  "name_en": "Merz"
+ },
+ {
+  "path": "publications/new-youth.md",
+  "type": "publication",
+  "title": "《新青年》（New Youth）",
+  "name_en": "New Youth"
+ },
+ {
+  "path": "publications/pioneers-of-the-modern-movement.md",
+  "type": "publication",
+  "title": "《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）",
+  "name_en": "Pioneers of the Modern Movement from William Morris to Walter Gropius"
+ },
+ {
+  "path": "publications/technics-and-civilization.md",
+  "type": "publication",
+  "title": "《技术与文明》（Technics and Civilization）",
+  "name_en": "Technics and Civilization"
+ },
+ {
+  "path": "publications/the-culture-of-design.md",
+  "type": "publication",
+  "title": "《设计文化》（The Culture of Design）",
+  "name_en": "The Culture of Design"
+ },
+ {
+  "path": "publications/the-semantic-turn.md",
+  "type": "publication",
+  "title": "《语义转折》（The Semantic Turn）",
+  "name_en": "The Semantic Turn"
+ },
+ {
+  "path": "publications/the-state-of-design-history.md",
+  "type": "publication",
+  "title": "《设计史状态》（The State of Design History）",
+  "name_en": "The State of Design History"
+ },
+ {
+  "path": "publications/treaty-of-nanking.md",
+  "type": "publication",
+  "title": "《南京条约》（Treaty of Nanking）",
+  "name_en": "Treaty of Nanking"
+ },
+ {
+  "path": "publications/world-history-of-design.md",
+  "type": "publication",
+  "title": "《世界设计史》（World History of Design）",
+  "name_en": "World History of Design"
+ },
+ {
+  "path": "series/japanese-expansionism-1931-1941.md",
+  "type": "series",
+  "title": "日本扩张主义与太平洋战争（Japanese Expansionism 1931-1941）",
+  "name_en": "Japanese Expansionism"
+ },
+ {
+  "path": "series/milan-triennale.md",
+  "type": "series",
+  "title": "米兰三年展（Milan Triennale）",
+  "name_en": "Milan Triennale"
+ },
+ {
+  "path": "series/salon-exhibition.md",
+  "type": "series",
+  "title": "沙龙展（Salon exhibition）",
+  "name_en": "Salon exhibition"
+ },
+ {
+  "path": "series/worlds-fair.md",
+  "type": "series",
+  "title": "世界博览会（World's fair）",
+  "name_en": "World's fair"
+ },
+ {
+  "path": "symbols/domus-nova.md",
+  "type": "symbol",
+  "title": "多姆斯·诺娃（Domus Nova）",
+  "name_en": "Domus Nova"
+ },
+ {
+  "path": "symbols/hammer-and-sickle.md",
+  "type": "symbol",
+  "title": "锤子与镰刀标志（Hammer and sickle）",
+  "name_en": "Hammer and sickle"
+ },
+ {
+  "path": "symbols/his-masters-voice-logo.md",
+  "type": "symbol",
+  "title": "《主人的声音》商标画（His Master's Voice trademark）",
+  "name_en": "His Master's Voice trademark"
+ },
+ {
+  "path": "symbols/meili-cigarettes.md",
+  "type": "symbol",
+  "title": "美丽牌香烟（Meili cigarettes）",
+  "name_en": "Meili cigarettes"
+ },
+ {
+  "path": "symbols/swastika.md",
+  "type": "symbol",
+  "title": "卐字（Swastika）",
+  "name_en": "Swastika"
+ },
+ {
+  "path": "symbols/tiger-balm-leaping-tiger-logo.md",
+  "type": "symbol",
+  "title": "虎标万金油跃虎商标（Tiger Balm leaping tiger logo）",
+  "name_en": "Tiger Balm leaping tiger logo"
+ },
+ {
+  "path": "symbols/tiger-balm.md",
+  "type": "symbol",
+  "title": "虎标万金油（Tiger Balm）",
+  "name_en": "Tiger Balm"
+ },
+ {
+  "path": "terms/automobile.md",
+  "type": "term",
+  "title": "汽车（Automobile）",
+  "name_en": "Automobile"
+ },
+ {
+  "path": "terms/civilization-concept.md",
+  "type": "term",
+  "title": "文明（Civilization）",
+  "name_en": "Civilization"
+ },
+ {
+  "path": "terms/clay-mold.md",
+  "type": "term",
+  "title": "陶土模具（Clay mold）",
+  "name_en": "Clay mold"
+ },
+ {
+  "path": "terms/colonialism.md",
+  "type": "term",
+  "title": "殖民主义（colonialism）",
+  "name_en": "Colonialism"
+ },
+ {
+  "path": "terms/craftsman.md",
+  "type": "term",
+  "title": "工匠（Craftsman）",
+  "name_en": "Craftsman"
+ },
+ {
+  "path": "terms/culture-concept.md",
+  "type": "term",
+  "title": "文化（Culture）",
+  "name_en": "Culture"
+ },
+ {
+  "path": "terms/culture-of-design.md",
+  "type": "term",
+  "title": "设计文化（culture of design）",
+  "name_en": "Culture of Design"
+ },
+ {
+  "path": "terms/cuneiform.md",
+  "type": "term",
+  "title": "楔形文字（Cuneiform）",
+  "name_en": "Cuneiform"
+ },
+ {
+  "path": "terms/cylinder-seal.md",
+  "type": "term",
+  "title": "圆柱印章（Cylinder seal）",
+  "name_en": "Cylinder seal"
+ },
+ {
+  "path": "terms/ding-vessel.md",
+  "type": "term",
+  "title": "鼎（Ding）",
+  "name_en": "Ding"
+ },
+ {
+  "path": "terms/german-modern-design.md",
+  "type": "term",
+  "title": "德国现代设计范本（German modern design exemplar）",
+  "name_en": "German Modern Design"
+ },
+ {
+  "path": "terms/grammar-of-ornament-principle.md",
+  "type": "term",
+  "title": "装饰规则（Grammar of ornament）",
+  "name_en": "Grammar of ornament"
+ },
+ {
+  "path": "terms/homo-habilis.md",
+  "type": "term",
+  "title": "能人（Homo habilis）",
+  "name_en": "Homo habilis"
+ },
+ {
+  "path": "terms/homo-sapiens.md",
+  "type": "term",
+  "title": "智人（Homo sapiens）",
+  "name_en": "Homo sapiens"
+ },
+ {
+  "path": "terms/lowercase-design.md",
+  "type": "term",
+  "title": "小写d的设计（lowercase design）",
+  "name_en": "Lowercase Design"
+ },
+ {
+  "path": "terms/machine-aesthetics.md",
+  "type": "term",
+  "title": "机器美学（machine aesthetic）",
+  "name_en": "Machine Aesthetic"
+ },
+ {
+  "path": "terms/mass-production.md",
+  "type": "term",
+  "title": "批量生产（mass production）",
+  "name_en": "Mass Production"
+ },
+ {
+  "path": "terms/modernity.md",
+  "type": "term",
+  "title": "现代性（modernity）",
+  "name_en": "Modernity"
+ },
+ {
+  "path": "terms/new-life-movement.md",
+  "type": "term",
+  "title": "新生活运动（New Life Movement）",
+  "name_en": "New Life Movement"
+ },
+ {
+  "path": "terms/new-typography.md",
+  "type": "term",
+  "title": "新版式（Die Neue Typographie）",
+  "name_en": "New Typography"
+ },
+ {
+  "path": "terms/pharaoh.md",
+  "type": "term",
+  "title": "法老（Pharaoh）",
+  "name_en": "Pharaoh"
+ },
+ {
+  "path": "terms/photomontage.md",
+  "type": "term",
+  "title": "蒙太奇（photomontage）",
+  "name_en": "Photomontage"
+ },
+ {
+  "path": "terms/poster.md",
+  "type": "term",
+  "title": "海报（Poster）",
+  "name_en": "Poster"
+ },
+ {
+  "path": "terms/printing-technology.md",
+  "type": "term",
+  "title": "印刷术（Printing technology）",
+  "name_en": "Printing technology"
+ },
+ {
+  "path": "terms/proto-design.md",
+  "type": "term",
+  "title": "准设计（proto-design）",
+  "name_en": "Proto-design"
+ },
+ {
+  "path": "terms/qing-dynasty.md",
+  "type": "term",
+  "title": "清王朝（Qing dynasty）",
+  "name_en": "Qing dynasty"
+ },
+ {
+  "path": "terms/qipao.md",
+  "type": "term",
+  "title": "旗袍（Qipao）",
+  "name_en": "Qipao"
+ },
+ {
+  "path": "terms/rationalization.md",
+  "type": "term",
+  "title": "合理化（Rationalization）",
+  "name_en": "Rationalization"
+ },
+ {
+  "path": "terms/standardization.md",
+  "type": "term",
+  "title": "标准化（Standardization）",
+  "name_en": "Standardization"
+ },
+ {
+  "path": "terms/sumerians.md",
+  "type": "term",
+  "title": "苏美尔人（Sumerians）",
+  "name_en": "Sumerians"
+ },
+ {
+  "path": "terms/trireme.md",
+  "type": "term",
+  "title": "三排桨座战船（Trireme）",
+  "name_en": "Trireme"
+ },
+ {
+  "path": "works/barcelona-pavilion.md",
+  "type": "work",
+  "title": "巴塞罗那德国馆（Barcelona Pavilion）",
+  "name_en": "Barcelona Pavilion"
+ },
+ {
+  "path": "works/bauhaus-dessau-building.md",
+  "type": "work",
+  "title": "德绍包豪斯校舍（Bauhaus Dessau Building）",
+  "name_en": "Bauhaus Dessau Building"
+ },
+ {
+  "path": "works/bronze-square-ding.md",
+  "type": "work",
+  "title": "青铜方鼎（Bronze square ding）",
+  "name_en": "Bronze square ding"
+ },
+ {
+  "path": "works/cesca-chair.md",
+  "type": "work",
+  "title": "西斯卡椅（Cesca Chair）",
+  "name_en": "Cesca Chair"
+ },
+ {
+  "path": "works/crystal-palace.md",
+  "type": "work",
+  "title": "水晶宫（Crystal Palace）",
+  "name_en": "Crystal Palace"
+ },
+ {
+  "path": "works/fagus-factory.md",
+  "type": "work",
+  "title": "法格斯鞋楦厂（Fagus Factory）",
+  "name_en": "Fagus Factory"
+ },
+ {
+  "path": "works/first-argentine-silent-film.md",
+  "type": "work",
+  "title": "阿根廷第一部无声电影（First Argentine silent film）",
+  "name_en": "First Argentine silent film"
+ },
+ {
+  "path": "works/ford-model-t.md",
+  "type": "work",
+  "title": "福特 T 型车（Ford Model T）",
+  "name_en": "Ford Model T"
+ },
+ {
+  "path": "works/frankfurt-kitchen.md",
+  "type": "work",
+  "title": "法兰克福厨房（Frankfurt Kitchen）",
+  "name_en": "Frankfurt Kitchen"
+ },
+ {
+  "path": "works/futura-typeface.md",
+  "type": "work",
+  "title": "未来体（Futura）",
+  "name_en": "Futura"
+ },
+ {
+  "path": "works/haus-am-horn.md",
+  "type": "work",
+  "title": "霍恩街住宅（Haus am Horn）",
+  "name_en": "Haus am Horn"
+ },
+ {
+  "path": "works/jedermann-sein-eigner-fussball-cover.md",
+  "type": "work",
+  "title": "《人人足球》封面（Jedermann sein eigner Fussball cover）",
+  "name_en": "Jedermann sein eigner Fussball cover"
+ },
+ {
+  "path": "works/kandem-lamp.md",
+  "type": "work",
+  "title": "康登床头灯（Kandem Lamp）",
+  "name_en": "Kandem Bedside Lamp"
+ },
+ {
+  "path": "works/new-york-crystal-palace.md",
+  "type": "work",
+  "title": "纽约水晶宫（New York Crystal Palace）",
+  "name_en": "New York Crystal Palace"
+ },
+ {
+  "path": "works/parthenon.md",
+  "type": "work",
+  "title": "帕特农神庙（Parthenon）",
+  "name_en": "Parthenon"
+ },
+ {
+  "path": "works/tiger-balm-hexagonal-tin.md",
+  "type": "work",
+  "title": "虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）",
+  "name_en": "Tiger Balm hexagonal tin"
+ },
+ {
+  "path": "works/wassily-chair.md",
+  "type": "work",
+  "title": "瓦西里椅（Wassily Chair）",
+  "name_en": "Wassily Chair"
+ },
+ {
+  "path": "works/xie-zhiguang-meili-cigarette-ad.md",
+  "type": "work",
+  "title": "谢之光“美丽牌香烟”广告（Xie Zhiguang Meili cigarette advertisement）",
+  "name_en": "Xie Zhiguang Meili cigarette advertisement"
+ }
+]

@@ -1,0 +1,672 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+  volume: 2
+  chapter_no: 27
+  chapter_zh: "第27章 意大利、德国、苏联和葡萄牙"
+  pkg_file: ch27-italy-germany-ussr-portugal.md
+  file_prefix: ch27
+  translation_issues:
+    - "El Lissitzky 全章译作「李茨斯基」（第54、513行等），与本库登记译名「李西茨基」不一，且写作「EI.」「EL·」等形式。"
+    - "图27.08图注作「供电的卡萨」别墅，正文作「电屋」（Casa Elettrica），同物异译。"
+    - "第139行「路易杰·冯特纳（Luigi Fontana, 1827—1908）」生卒年明显有误，1827年生者不可能在1933年参与工作室合并。"
+    - "第164行「他接受了他的哥哥，科莫市长市长的委托」衍文「市长市长」。"
+    - "第227行「第一款采用合成树脂——胶制作外壳」疑为「胶木（Bakelite）」之误译。"
+    - "第264行称菲亚特1500于1934年推出并受克莱斯勒气流影响，该车型实际1935年发布，纪年待核。"
+    - "第353行称内比奥罗铸字厂1930年发布自有「未来」体（Futura）并称之「简约」体，与鲍尔铸字厂伦纳Futura的关系表述含混。"
+    - "第419行「路德维希和梅尔设计了『国家』体」将铸字厂 Ludwig & Mayer 误作人名。"
+    - "第473行称兴登堡号「在1937年的首航中……起火」，与同段前文「1936年，1000多名乘客乘坐兴登堡号穿越大西洋」矛盾；1937年系莱克赫斯特坠毁事故，非首航。"
+    - "第575行ZIS工厂更名所纪念的管理者译作「伊娃·阿列克谢·利卡查瓦」，应为伊万·利哈乔夫（Ivan Likhachev）。"
+    - "第579行「福格森拖拉机」应为福特森（Fordson）拖拉机，福格森（Ferguson）系另一品牌。"
+    - "第599行「迪奥戈·德·马塞（Diogo de Macedo, 1889—195）」卒年截断（应为1959）。"
+    - "第608—612行 Almada Negreiros 译名两见不一（尼格瑞艾罗斯／尼格瑞若斯），生卒重复标注。"
+    - "第645行「1933年，在执导过葡萄牙第一部有声电影《里斯本之歌》的建筑师考提尼力·特尔莫的协助下」系于1940年葡萄牙世博会语境，纪年疑误（《里斯本之歌》为1933年影片）。"
+    - "第658行文献条目「意大利，186C—1980年」应为1860—1980。"
+  debt:
+    - "未来主义阵营的德佩罗、巴拉、莫那、普兰波利尼、丢勒格若夫与「马佐蒂之家」航空陶瓷未建 KU。"
+    - "「七人组」（Gruppo 7）、理性主义运动、法西斯主义（fascism）术语、法西斯公寓、《多姆斯》《Casabella》《坎普画报》期刊与博格瑞工作室未建 KU。"
+    - "工业产品：摩卡壶（Moka Express）、「弗诺拉」收音机、巴利拉收音机、菲亚特500「米老鼠」、KdF轿车、国民收音机VE301、兴登堡飞艇未建 KU。"
+    - "苏联部分：克卡西斯夫妇、皮纽斯、达姆斯基灯具、莫斯科地铁、ZIS 101、高尔基汽车厂、图波列夫「马克西姆·高尔基」宣传飞机、ISOSTAT 未建 KU。"
+    - "葡萄牙部分：卡德维拉与ETP广告公司、克罗多尔夫、罗恰、《桑德曼·唐》商标形象、SNI国家宣传秘书处未建 KU。"
+
+blocks:
+  - [1, "章题与简介：四个独裁政权的设计处境总论"]
+  - [16, "意大利法西斯主义：夺权、符号系统与宣传机构"]
+  - [52, "1932年「法西斯革命展」及其后续政治展览"]
+  - [62, "未来主义：第二未来主义、德佩罗与航空陶瓷、未来主义平面设计"]
+  - [113, "「20世纪艺术运动」与手工艺论战：伦巴第展、马瑞高尼与ISIA、ENAPI"]
+  - [123, "蒙扎三年展、吉奥·庞蒂与理查德-吉诺里、「迷宫」协会与冯特纳·爱德"]
+  - [145, "「七人组」与理性主义的登场"]
+  - [159, "「电屋」、法西斯公寓、佩西科与尼佐里的展示设计"]
+  - [176, "第五至第七届三年展：理性主义的制度化与大批量生产议题"]
+  - [202, "法西斯政权下的工业：社团主义、IRI与自给自足"]
+  - [210, "意大利消费产品：家电、摩卡壶与收音机"]
+  - [232, "奥利维蒂设计项目"]
+  - [253, "意大利交通工具：菲亚特、阿尔法·罗密欧、流线型火车、飞机与远洋邮轮"]
+  - [296, "意大利商业平面设计：海报传统与广告代理"]
+  - [337, "意大利版式和书籍设计：贝蒂瑞、内比奥罗铸字厂与芒德斯提格"]
+  - [357, "意大利现代主义平面设计：Casabella、《坎普画报》与博格瑞工作室"]
+  - [384, "德国：纳粹夺权、戈培尔宣传机器与视觉识别"]
+  - [402, "德国：纳粹平面设计、字体与展览（拜耶与展览三部曲）"]
+  - [452, "德国：工业机器——克虏伯、高速公路、大众汽车、兴登堡飞艇、国民收音机、家具与制服"]
+  - [495, "苏联：五年计划、农业集体化与社会主义现实主义"]
+  - [509, "苏联：对外展览宣传（李茨斯基与Pressa展）与五年计划海报"]
+  - [534, "苏联：出版——《建设中的苏联》与伊索体系"]
+  - [562, "苏联：消费商品、莫斯科地铁、汽车、拖拉机、火车与宣传飞机"]
+  - [593, "葡萄牙：第一共和国的广告业与杂志插图"]
+  - [619, "葡萄牙：新国家体制、费罗与1940年葡萄牙世界博览会"]
+  - [null, "参考文献与文献综述"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch27-b01]
+    summary: "总论1922—1940年四个欧洲独裁政权下的设计：墨索里尼1922年任意大利总理，对设计如何服务国家并无明确观念，但公共建筑与宣传品呈强势纪念风格，现代主义仍繁荣；希特勒上台后迫害魏玛现代主义设计师，纳粹以古典主义与民间形式建构「国家」风格，但魏玛时代为工薪阶层提供体面住宅与功能家具的目标仍以变形方式延续；斯大林20年代末掌权后关闭莫斯科高等艺术暨技术学院，以社会主义现实主义统一各艺术门类；萨拉查1926年起建立「新国家」，以秘书处和大型宣传展览塑造国家权力。"
+    uncertainty: ""
+  - id: su-2
+    blocks: [ch27-b02, ch27-b03]
+    summary: "墨索里尼以前记者身份经营宣传：《意大利人民》报及画报周刊汇聚沙文斯基、德佩罗、普兰波利尼、西罗尼、莫那等现代设计师；1926年以罗马束棒为党徽，以罗马式敬礼、法西斯历等复兴罗马帝国符号。宣传机构1933年设副部级、1937年合并为「流行文化部」。卡泽瓦若1932年起为公共工程部设计出版物与展览，《公共工程1922—1932》以三维罗马数字与未来主义式版式著称。1932年罗马「法西斯革命展」由阿尔菲里主持，特拉尼设计1922年厅，以螺旋桨、照片蒙太奇与数百石膏手臂构成「大集会」墙，西罗尼作「法斯克画廊」，里贝拉与德尔·瑞兹设计束棒立面；展览成功后衍生1934航空展、1937奥古斯都展、1942种族展，先锋派技巧被用于政治宣传。"
+    uncertainty: ""
+  - id: su-3
+    blocks: [ch27-b04]
+    summary: "「第二未来主义」在法西斯时期延续：马里内蒂1919年入法西斯中央委员会但被排斥于权力之外；巴拉与德佩罗1915年《世界的未来主义重建》宣言开启手工制作装饰物路线，德佩罗在罗韦雷托办「艺术之家」，为堪培利设计广告，1927年螺钉装订《德佩罗未来主义》并为蒙扎双年展建「字体建筑」展厅；奥比索拉在马佐蒂陶瓷厂创「航空陶瓷」，1938年与马里内蒂发表《未来主义陶瓷宣言》；丢勒格若夫创「炮弹海报」，帕拉蒂尼与帕纳吉影响罗德钦科并最早在意大利使用蒙太奇；莫那与瑞卡斯（卡斯塔格尼迪）转向达达、超现实主义与新版式，为《意大利之翼》设计封面；普兰波利尼成为政权展览设计主力。未来主义的机器风格深刻塑造了法西斯视觉修辞，但两者关系错综复杂。"
+    uncertainty: ""
+  - id: su-4
+    blocks: [ch27-b05, ch27-b06]
+    summary: "1919年米兰伦巴第装饰艺术博览会暴露意大利应用艺术落后；马瑞高尼推动1921年蒙扎ISIA学校（潘塞拉称之为意大利的包豪斯）与1923年蒙扎国际装饰艺术展；法西斯政府以ENAPI和OND扶持小手工艺。「20世纪艺术运动」（1922年起，受萨尔法季推动）寻求保留意大利尤其新古典传统的现代风格：庞蒂1923—1930年任理查德-吉诺里艺术总监创作近千款陶瓷（1925年巴黎博览会获金奖），1926年与蓝旗亚创「多姆斯·诺娃」家具品牌，1927年参与「迷宫」协会，30年代初助建冯特纳·爱德（1933年「发光体」落地灯为意大利第一件真正大批量生产的现代产品），1928年创办《多姆斯》杂志；安德洛维特茨在意大利陶瓷协会发展洛可可式装饰。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch27-b07, ch27-b08, ch27-b09]
+    summary: "1927年第三届蒙扎双年展上「七人组」（菲吉尼、波里尼、特拉尼、里贝拉、弗列特、拉科、拉瓦）展出理性主义建筑方案，推崇勒·柯布西耶、风格派与俄国先锋派；1930年双年展更名三年展并纳入「工业」，1933年「电屋」（菲吉尼、波里尼等，含泰勒制厨房与法兰克福厨房元素）宣示工业时代新建筑。特拉尼1932—1936年建科莫「法西斯公寓」（拉迪斯壁画中程式化墨索里尼肖像）；佩西科与尼佐里1934年设计航空展金质奖章大厅与派克笔店，以理性网格对抗情感式宣传。1933年第五届（迁米兰穆齐奥艺术宫）、1936年第六届（帕加诺与佩西科组织，理性主义巅峰，佩西科开幕时去世）、1940年第七届三年展（帕加诺「国际系列产品博览会」，呼应穆特修斯1914年标准化主张）构成理性主义制度化轨迹；但政府大项目归皮亚森蒂尼等纪念古典派，理性主义者多停留于原型阶段（潘塞拉称「原型设计」期），穆齐与皮纳的S5钢管椅、勃通尼座椅、阿比尼「单人公寓」与「魏立艾洛」书架为少数实物成果。"
+    uncertainty: ""
+  - id: su-6
+    blocks: [ch27-b10, ch27-b11]
+    summary: "法西斯政权以社团主义组织经济，1933年成立工业重建委员会（IRI）接管工业融资，偏重工业而抑制消费品公司；1935年入侵埃塞俄比亚后遭国联制裁，1936年宣布「自给自足」，铝材在家具与工业产品中推广（庞蒂为蒙特卡蒂尼设计铝制办公楼与家具，1939年罗马办自给自足金属展）。消费端：SCAEM仿伊莱克斯产吸尘器，耐奇缝纫机1934年BDA量产成功；1933年比亚乐堤推出铝质摩卡壶（多面体造型暗合装饰艺术）；收音机作为宣传媒体受政权补贴推动（1937年巴利拉收音机），1938年产量超百万台；1939年卡恰·多米尼奥尼与卡斯蒂格利奥尼兄弟设计的胶木壳「弗诺拉」收音机被视为意大利第一件真正的工业设计产品。"
+    uncertainty: ""
+  - id: su-7
+    blocks: [ch27-b12, ch27-b13]
+    summary: "奥利维蒂公司在阿德里亚诺·奥利维蒂（1929年任总经理）领导下成为整合建筑、产品与广告的设计典范：赴美考察后推行理性化生产（打字机工时从12小时降至4小时），1931年设开发与公共关系部，聘菲吉尼与波里尼扩建伊夫雷亚工厂并建设理想工厂镇；1932年马涅利设计MP1便携打字机（外壳首次与机械分离），1935年「工作室42号」由沙文斯基、菲吉尼、波里尼合作；沙文斯基设计海报与新标志，1936年去美后斯尼斯戈利与平托里接掌广告；尼佐里1940年设计「大全」计算器。交通领域：菲亚特灵格托工厂对标福特，1932年508「巴利拉」为首款低价车，1934年1500引入流线型，1936年吉奥科萨设计菲亚特500「米老鼠」；兰吉雅阿普里利亚（平尼法拉利车身）、阿尔法·罗密欧（亚诺P2、6C系列）、古奇摩托各有所成；1934—1939年菲亚特流线型火车与布雷达ETR200（帕加诺、庞蒂内饰）；卡普罗尼与萨沃亚-马尔凯蒂S-55（1933年巴尔博率24架编队飞越大西洋抵芝加哥）成为政权标志；1932年「雷克斯」号与「萨沃亚伯爵」号邮轮（普利策·法纳利设计后者室内）标志造船现代化。"
+    uncertainty: ""
+  - id: su-8
+    blocks: [ch27-b14, ch27-b15, ch27-b16]
+    summary: "意大利商业海报由卡皮耶罗（单一形象+实体色背景）、杜多维奇、毛赞主导，经马戈工作室（1916）与ACME-戴尔蒙提（1922，首家广告代理）等运营；塞波（波查提）在巴黎发展几何构成，塞涅卡为比托尼-佩鲁吉娜创造商标式形象，布卡赛尔战时沦为法西斯首席宣传画家并绘制种族主义图像。书籍版式由贝蒂瑞（《图形文艺复兴》、书籍学院、与内比奥罗合作「帕格尼尼」等字体）代表传统路线；芒德斯提格1927年迁博多尼工作室至维罗纳，以博多尼体排印邓南遮全集。现代主义平面1930年由佩西科重塑的Casabella开端（跨栏布局、无衬线正文），1933年三件大事——伦纳在第五届三年展策划德国平面设计展、《坎普画报》（罗西与德莱迪）创刊、博格瑞工作室成立（聘流亡包豪斯人沙文斯基，走瑞士新版式路线）——确立运动，1940年第七届三年展平面设计特展标志其与政权的默认妥协。"
+    uncertainty: ""
+  - id: su-9
+    blocks: [ch27-b17, ch27-b18, ch27-b19]
+    summary: "希特勒1919年入德国工人党，狱中著《我的奋斗》阐述宣传术；纳粹以卐字旗、制服、仪式构建视觉识别，1933年设戈培尔领导的大众启蒙和宣传部，对卐字与鹰徽的使用作手册化规范。党报《人民观察报》《先锋报》与《观察家画报》走攻击性路线；摩吉尼尔（史怀哲）的木刻风海报与霍尔维恩等魏玛商业画家为政权服务；纳粹有选择地复兴哥特字体（坦嫩博格、国家体等）同时沿用现代字体。拜耶1933—1938年在多兰德工作室设计《新线条》杂志与「德国人民—德国工作」等展览三部曲，以照片拼贴承载帝国叙事；1937年「永恒的犹太人」等妖魔化展览以侵入式氛围作宣传。工业方面：克虏伯非法重整军备；高速公路兼具旅游与军事功能；希特勒委托保时捷研制国民车（1938年沃尔夫堡建厂，KdF轿车以每周5马克储蓄计划营销，开战后转军产）；兴登堡飞艇（布罗豪斯·德·格鲁特铝制内饰）1937年焚毁；科斯汀的VE301国民收音机以标准件低价普及宣传部广播；家具在「工作之美」办公室（诺瑟夫）与图斯特指导下呈简朴木质路线；雨果·波士为党卫军等供应制服并使用强征劳工。"
+    uncertainty: ""
+  - id: su-10
+    blocks: [ch27-b20, ch27-b21, ch27-b22, ch27-b23]
+    summary: "斯大林1928年启动第一个五年计划：农业集体化（1933年大饥荒）、重工业优先，1932年解散独立艺术团体，1934年社会主义现实主义定为官方美学，30年代末大清洗波及工程师与设计师。对外宣传以李茨斯基的展览设计为核心：1928年科隆Pressa展苏联馆（红星、悬浮球体、照片壁画）树立国家展览新标准，另有1929制造联盟电影图片展、1930德累斯顿卫生展与莱比锡皮草展；ISOGIZ统筹海报，克卡西斯的照片拼贴（矿工、拖拉机）、库拉吉娜与皮纽斯1933年《集体农场的妇女有力量》将斯大林形象与劳动女性并置，掩盖集体化暴力。《建设中的苏联》（1930—1941，多语种凹版印刷）由特洛申夫妇、李茨斯基（1937宪法特刊「史诗的叙述」）、罗德钦科与斯捷潘诺娃（1933白海运河号等）轮流设计；纽拉特与阿恩茨受邀在莫斯科建ISOSTAT培训伊索体系统计图形。物质生产端：达姆斯基的现代灯具为少数受过训练的设计师作品；1935年莫斯科地铁通车（纪念古典站台与斯藤博格现代车厢内饰并存）；斯大林工厂ZIS 101（1936，仿帕卡德流线型）与福特援建的高尔基厂GAZ-A/AA（1929年协议）为汽车业主干；哈尔科夫厂产拖拉机替代进口福特森；力比将斯基的FD机车与1937年「红箭」流线型列车、1938年2-3-2V子弹头机车令人联想起罗维为宾夕法尼亚铁路的设计；图波列夫「马克西姆·高尔基」号（1934）为装有印刷间与广播站的八引擎宣传飞机，坠毁后技术转用于后续机型。"
+    uncertainty: ""
+  - id: su-11
+    blocks: [ch27-b24, ch27-b25]
+    summary: "葡萄牙第一共和国（1910—1926）时期，卡德维拉1914年创办首家广告公司ETP（波尔图，服务红酒业），马塞多等绘制受法国时装画影响的海报；英国桑德曼公司的「桑德曼·唐」剪影（马斯沃特-布朗1928）成为最著名的波尔图酒广告形象；努内斯、阿尔马达·尼格瑞若斯、苏亚雷斯、巴拉达斯、斯图尔特·卡瓦海斯等第一代现代主义画家活跃于《Orpheu》《同期》《ABC》等杂志插图与封面。1932年萨拉查掌权建「新国家」，1933年设国家宣传秘书处（后更名SNI），由文化现代主义者费罗主持近20年：他网罗第一共和国现代主义者与流亡瑞士设计师克罗多尔夫（1937巴黎展葡萄牙馆海报），以科林为榜样推动现代海报，出版《葡萄牙流行艺术图像》（1937），并操办1934波尔图殖民展、1936国家革命展、1937世界扩张大会乃至1940年「葡萄牙世界博览会」——后者以纪念性建筑与历史叙事将殖民帝国过去与「新国家」缝合为无缝连续体，其灵感部分来自1932年罗马法西斯革命展；艺术家们在费罗给予的受限自由下为政权创造了现代视觉文化。"
+    uncertainty: ""
+  - id: su-12
+    blocks: [ch27-b26]
+    summary: "章末文献综述与分类书目：通论（卡普兰《设计的现代性》、海勒《铁腕》、罗兹《宣传》）；意大利（潘塞拉的三年展史与工业设计史、法拉斯卡-赞波尼《法西斯视角》、斯奇纳普论1932年革命展、德佩罗与未来主义文献、尼佐里与博格瑞工作室专刊）；德国（赫斯克特《第三帝国的现代主义和复古主义》、奈丁格论国家社会主义下的包豪斯、艾斯琳德国平面设计）；苏联（拉文瑞提文《俄国设计》、邦内尔《权力的符号》、《建设集体》目录、李茨斯基与罗德钦科全集）；葡萄牙（艾克西埃奥里《新国家体制展》、巴博萨等论ETP的《设计问题》论文）。"
+    uncertainty: ""
+
+kus:
+  - t: person
+    slug: benito-mussolini
+    title: 贝尼托·墨索里尼（Benito Mussolini）
+    en: Benito Mussolini
+    src: [[8, 8], [20, 34], [64, 64]]
+    rel:
+      - [mostra-della-rivoluzione-fascista-1932, associated_person, "以大型展览强化法西斯理念，1932年革命展纪念其执政十年"]
+      - [futurism, associated_work, "资助1919年战后首届未来主义展，对马里内蒂保持容忍"]
+    topics:
+      - [design-under-political-economy, key_person]
+    dim: E
+    theme: E.1
+    role: key_person
+  - t: person
+    slug: adolf-hitler
+    title: 阿道夫·希特勒（Adolf Hitler）
+    en: Adolf Hitler
+    src: [[386, 395], [462, 464]]
+    rel:
+      - [nazi-germany, associated_institution, "1933年起任元首"]
+      - [nazi-party, member_of, "1919年加入德国工人党，后成为纳粹党领袖"]
+    topics:
+      - [design-under-political-economy, key_person]
+    dim: E
+    theme: E.1
+    role: key_person
+  - t: polity
+    slug: nazi-germany
+    title: 纳粹德国（Nazi Germany）
+    en: Nazi Germany
+    src: [[10, 10], [393, 400], [454, 493]]
+    rel:
+      - [bauhaus, influenced, "上台后迫害魏玛现代主义设计师，迫使其离境"]
+      - [mass-production, associated_work, "以大众汽车国民车计划追求福特式大批量生产"]
+    topics:
+      - [design-under-political-economy, historical_context]
+    dim: E
+    theme: E.1
+    role: historical_context
+  - t: polity
+    slug: soviet-union
+    title: 苏联（Soviet Union）
+    en: Soviet Union
+    src: [[12, 12], [499, 508]]
+    rel:
+      - [socialist-realism, associated_work, "1934年将社会主义现实主义定为官方美学"]
+      - [joseph-stalin, associated_person, "斯大林1928年起为无可争议的领导者"]
+    topics:
+      - [design-under-political-economy, historical_context]
+    dim: E
+    theme: E.1
+    role: historical_context
+  - t: person
+    slug: el-lissitzky
+    title: 埃尔·李西茨基（El Lissitzky）
+    en: El Lissitzky
+    src: [[54, 54], [513, 522], [550, 554]]
+    rel:
+      - [ussr-in-construction, associated_work, "1932年起设计多期，1937年宪法特刊创「史诗的叙述」风格"]
+      - [soviet-union, associated_institution, "以展览设计担任「国家设计师」"]
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    dim: D
+    theme: D.1
+    role: key_person
+  - t: institution
+    slug: bauhaus
+    title: 包豪斯（Bauhaus）
+    en: Bauhaus
+    src: [[93, 93], [300, 300], [361, 361], [374, 376], [445, 445]]
+    rel:
+      - [herbert-bayer, associated_person, "拜耶1928年离开包豪斯后在多兰德工作室继续现代设计"]
+      - [nazi-germany, influenced_by, "包豪斯出身设计师在纳粹德国以妥协方式继续工作"]
+    topics:
+      - [design-definition-boundary, associated_institution]
+    dim: B
+    theme: B.1
+    role: associated_institution
+  - t: term
+    slug: mass-production
+    title: 批量生产（mass production）
+    en: mass production
+    src: [[196, 196], [206, 206], [255, 264]]
+    rel:
+      - [milan-triennale, associated_work, "1940年第七届三年展以「国际系列产品博览会」推广大批量制造"]
+      - [fiat, associated_institution, "菲亚特以福特式大批量生产改变意大利汽车制造"]
+    topics:
+      - [industrial-production-and-craft, key_term]
+    dim: C
+    theme: C.1
+    role: key_term
+  - t: term
+    slug: streamlined-design
+    title: 流线型设计（streamlining）
+    en: streamlining
+    src: [[264, 264], [279, 279], [589, 589]]
+    rel:
+      - [fiat, associated_institution, "1934年菲亚特1500受克莱斯勒气流影响引入流线型"]
+      - [mass-production, overlaps_with, "流线型外观与美苏大批量制造结合"]
+    topics:
+      - [industrial-production-and-craft, key_term]
+    dim: C
+    theme: C.1
+    role: key_term
+  - t: term
+    slug: new-typography
+    title: 新版式（Die Neue Typographie）
+    en: New Typography
+    src: [[103, 107], [300, 300], [361, 361]]
+    rel:
+      - [bauhaus, derived_from, "经包豪斯与瑞士路线传入意大利现代平面设计"]
+    topics:
+      - [print-and-exhibition-culture, key_term]
+    dim: D
+    theme: D.1
+    role: key_term
+  - t: term
+    slug: milan-triennale
+    title: 米兰三年展（Milan Triennale）
+    en: Milan Triennale
+    src: [[123, 123], [151, 155], [175, 181], [196, 196]]
+    rel:
+      - [gio-ponti, associated_person, "庞蒂长期担任三年展管理者"]
+      - [edoardo-persico, associated_person, "佩西科组织1936年第六届三年展"]
+      - [deutscher-werkbund, associated_institution, "制造联盟在三年展组织德国展区"]
+    topics:
+      - [print-and-exhibition-culture, key_term]
+      - [design-definition-boundary, key_term]
+    dim: D
+    theme: D.1
+    role: key_event
+  - t: institution
+    slug: deutscher-werkbund
+    title: 德意志制造联盟（Deutscher Werkbund）
+    en: Deutscher Werkbund
+    src: [[162, 162], [196, 196]]
+    rel:
+      - [milan-triennale, associated_institution, "1930年三年展德国展区展示德国艺术与工业融合成就"]
+    topics:
+      - [industrial-production-and-craft, associated_institution]
+    dim: C
+    theme: C.1
+    role: associated_institution
+  - t: person
+    slug: herbert-bayer
+    title: 赫伯特·拜耳（Herbert Bayer）
+    en: Herbert Bayer
+    src: [[421, 421], [441, 448]]
+    rel:
+      - [bauhaus, associated_institution, "1928年离开包豪斯"]
+      - [nazi-germany, associated_institution, "1933—1938年为纳粹贸易工业展览设计三部曲，1938年赴美"]
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    dim: D
+    theme: D.1
+    role: key_person
+  - t: term
+    slug: futurism
+    title: 未来主义（Futurism）
+    en: Futurism
+    sub: design_movement
+    native: false
+    desc: "1909年由马里内蒂发起的意大利先锋派运动。战后的「第二未来主义」延续其对速度、机器与飞行的迷恋：巴拉与德佩罗1915年《世界的未来主义重建》宣言开启装饰物与广告实践，衍生航空绘画（1929）、航空陶瓷（奥比索拉，1938年《未来主义陶瓷宣言》）等分支。其版式与广告实验深刻影响意大利商业平面与法西斯宣传视觉，但多数装饰物仍为手工制作，对商品设计影响有限；未来主义者与法西斯政权的关系错综复杂。"
+    core:
+      - [founded, "1909"]
+      - [figures, "马里内蒂、巴拉、德佩罗、普兰波利尼、莫那"]
+      - [branches, "航空绘画、航空陶瓷、字体建筑"]
+    tags: [先锋派, 意大利, 法西斯时期]
+    src: [[64, 68], [86, 86], [91, 111]]
+    dim: B
+    theme: B.1
+    role: key_term
+    topics:
+      - [design-definition-boundary, key_term]
+      - [print-and-exhibition-culture, key_term]
+    rel:
+      - [filippo-tommaso-marinetti, associated_person, "创始人与精神领袖"]
+      - [benito-mussolini, associated_person, "与法西斯政权关系错综复杂"]
+      - [new-typography, overlaps_with, "后期莫那等人转向新版式"]
+    su: [su-3]
+  - t: term
+    slug: novecento-movement
+    title: 「20世纪艺术运动」（Novecento）
+    en: Novecento
+    sub: design_movement
+    native: false
+    desc: "1922年起由画家、雕塑家和作家组成、受墨索里尼情妇萨尔法季推动的意大利运动，寻求保留意大利传统（尤其新古典主义）元素的现代风格。其设计实践以庞蒂为理查德-吉诺里陶瓷公司创作的产品、「多姆斯·诺娃」家具、「迷宫」协会与冯特纳·爱德灯具为代表，服务米兰中产阶级趣味，1927年第三届蒙扎双年展为其胜利时刻。"
+    core:
+      - [founded, "1922"]
+      - [patron, "玛格丽塔·萨尔法季"]
+      - [figures, "庞蒂、西罗尼、穆齐奥"]
+    tags: [意大利, 新古典主义, 装饰艺术]
+    src: [[123, 125], [137, 143]]
+    dim: B
+    theme: B.1
+    role: key_term
+    topics:
+      - [design-definition-boundary, key_term]
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [gio-ponti, associated_person, "庞蒂为该运动设计领域的中心人物"]
+      - [futurism, overlaps_with, "与理性主义、未来主义在三年展上竞争"]
+    su: [su-4]
+  - t: person
+    slug: gio-ponti
+    title: 吉奥·庞蒂（Gio Ponti）
+    en: Gio Ponti
+    sub: architect
+    native: false
+    desc: "意大利建筑师、设计师（1891—1979），米兰理工出身。1923—1930年任理查德-吉诺里陶瓷公司艺术总监，创作近千款新古典灵感的陶瓷（1925年巴黎博览会金奖）；1926年与蓝旗亚共创「多姆斯·诺娃」家具品牌；1927年参与「迷宫」协会；1928年创办《多姆斯》杂志；30年代助建冯特纳·爱德，为蒙特卡蒂尼设计铝制办公家具，长期担任米兰三年展管理者。"
+    core:
+      - [dates, "1891—1979"]
+      - [works, "理查德-吉诺里陶瓷、《多姆斯》杂志、冯特纳·爱德灯具"]
+      - [affiliation, "「20世纪艺术运动」中心人物"]
+    tags: [意大利, 陶瓷, 家具, 杂志]
+    src: [[123, 131], [139, 143], [208, 208]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [novecento-movement, associated_work, "「20世纪艺术运动」设计的中心人物"]
+      - [milan-triennale, associated_institution, "长期担任三年展管理者"]
+      - [mass-production, associated_work, "以模具生产与有限批量推动意大利设计师与工厂的早期密切合作"]
+    su: [su-4, su-5]
+  - t: person
+    slug: giuseppe-terragni
+    title: 朱赛普·特拉尼（Giuseppe Terragni）
+    en: Giuseppe Terragni
+    sub: architect
+    native: false
+    desc: "意大利理性主义建筑师（1904—1943），「七人组」成员。1932年罗马「法西斯革命展」中设计1922年厅与「大集会」螺旋桨石膏手臂墙，以夸张的舞台化手法歌颂法西斯夺权；同年起在科莫设计「法西斯公寓」（1936年完工），以几何比例与正负空间的网格立面成为理性主义代表作，会议室配拉迪斯的抽象壁画与程式化墨索里尼肖像。"
+    core:
+      - [dates, "1904—1943"]
+      - [works, "法西斯革命展1922年厅、科莫法西斯公寓"]
+    tags: [理性主义, 意大利, 法西斯建筑]
+    src: [[54, 58], [145, 145], [164, 164]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [mostra-della-rivoluzione-fascista-1932, associated_work, "设计革命展1922年厅"]
+      - [el-lissitzky, influenced_by, "展厅手法受1928年科隆Pressa展李茨斯基苏联馆影响"]
+    su: [su-2, su-5]
+  - t: person
+    slug: filippo-tommaso-marinetti
+    title: 菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）
+    en: Filippo Tommaso Marinetti
+    sub: artist
+    native: false
+    desc: "意大利诗人、未来主义奠基者（生卒本章未给出，1876—1944待核）。1919年加入法西斯中央委员会并竞选国会，但被墨索里尼排斥于权力之外。1919年出版《自由的未来主义的诗》，1929年发起「飞行绘画」展，1938年与奥比索拉合著《未来主义陶瓷宣言》；其1914年诗集Zang Tumb Tumb开创自由版式传统。"
+    core:
+      - [works, "Zang Tumb Tumb(1914)、《自由的未来主义的诗》(1919)、《未来主义陶瓷宣言》(1938)"]
+    tags: [未来主义, 意大利, 版式]
+    src: [[64, 66], [86, 86], [359, 359]]
+    dim: B
+    theme: B.1
+    role: key_person
+    topics:
+      - [design-definition-boundary, key_person]
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [futurism, creator_of, "未来主义运动奠基者"]
+      - [benito-mussolini, associated_person, "战前与墨索里尼来往甚密，战后被容忍但远离权力"]
+    su: [su-3]
+  - t: person
+    slug: edoardo-persico
+    title: 厄多纳多·佩西科（Edoardo Persico）
+    en: Edoardo Persico
+    sub: critic
+    native: false
+    desc: "意大利批评家、编辑、设计师（1900—1936），反法西斯主义者。曾在蒙扎ISIA执教；1930年起将Casabella改造为意大利第一本按新版式与包豪斯理性主义设计的杂志，开创跨栏整体布局；1934年与尼佐里设计航空展金质奖章大厅与派克笔店，以理性网格对抗情感式宣传；1936年与帕加诺组织第六届三年展，使理性主义贯穿展览规划，开幕时去世。"
+    core:
+      - [dates, "1900—1936"]
+      - [works, "Casabella改版、第六届三年展、派克笔店"]
+    tags: [理性主义, 平面设计, 意大利]
+    src: [[119, 119], [162, 168], [181, 194], [361, 363]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+      - [design-definition-boundary, key_person]
+    rel:
+      - [new-typography, associated_work, "以新版式原则改造Casabella"]
+      - [milan-triennale, associated_institution, "组织1936年第六届三年展"]
+      - [deutscher-werkbund, influenced_by, "称制造联盟德国展区「教育我们理性主义是道德体系与社会秩序」"]
+    su: [su-5, su-8]
+  - t: person
+    slug: adriano-olivetti
+    title: 阿德里亚诺·奥利维蒂（Adriano Olivetti）
+    en: Adriano Olivetti
+    sub: entrepreneur
+    native: false
+    desc: "奥利维蒂公司创始人之子（1901—1960），1929年任总经理。赴美考察后推行理性化生产，将打字机制造时间从12小时降至4小时；1931年组建开发与公共关系部，汇聚艺术家、设计师与诗人；委托菲吉尼与波里尼扩建伊夫雷亚工厂并规划工人福利设施，聘用沙文斯基、斯尼斯戈利、平托里经营广告，将公司建成现代企业设计策略的实验室，助力工业设计职业的建立。"
+    core:
+      - [dates, "1901—1960"]
+      - [role, "奥利维蒂总经理(1929起)"]
+      - [methods, "生产理性化、企业整体设计"]
+    tags: [意大利, 企业管理, 工业设计]
+    src: [[234, 251]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+      - [design-under-political-economy, key_person]
+    rel:
+      - [olivetti, associated_institution, "1929年起任奥利维蒂总经理"]
+      - [peter-behrens, influenced_by, "以贝伦斯AEG设计总监实践为先例并超越之"]
+      - [mass-production, associated_work, "以美国理性化方法重组打字机生产"]
+    su: [su-7]
+  - t: institution
+    slug: olivetti
+    title: 奥利维蒂公司（Olivetti）
+    en: Olivetti
+    sub: company
+    native: false
+    desc: "意大利办公机器制造商，1908年创立。战间期在阿德里亚诺·奥利维蒂领导下成为将建筑、产品设计与广告整合为统一设计项目的典范：1932年MP1便携打字机首次将外壳与机械分离，1935年「工作室42号」由沙文斯基与菲吉尼、波里尼合作，1940年尼佐里设计「大全」计算器；伊夫雷亚工厂镇与广告海报体系共同构成企业视觉文化。"
+    core:
+      - [founded, "1908"]
+      - [works, "MP1(1932)、工作室42号(1935)、大全计算器(1940)"]
+    tags: [意大利, 打字机, 企业设计]
+    src: [[234, 251], [313, 313]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [adriano-olivetti, associated_person, "阿德里亚诺1929年起主导设计转型"]
+      - [bauhaus, influenced_by, "吸纳包豪斯出身的沙文斯基设计海报与标志"]
+    su: [su-7]
+  - t: institution
+    slug: fiat
+    title: 菲亚特公司（Fiat）
+    en: Fiat
+    sub: manufacturer
+    native: false
+    desc: "意大利汽车与交通工具制造商。20年代初建成带屋顶测试跑道的灵格托工厂，对标福特大批量生产（1912年已仿T型车开发「菲亚特零号」）；创始人阿涅利支持墨索里尼，法西斯时期获政府大量扶助。1932年推首款低价车508「巴利拉」（1937年销11.3万辆），1934年1500引入克莱斯勒气流式流线型，1936年吉奥科萨设计的菲亚特500「米老鼠」为世界最小汽车之一；1934—1939年还生产流线型火车系列。"
+    core:
+      - [works, "灵格托工厂、508巴利拉(1932)、菲亚特500(1936)"]
+      - [influence, "福特大批量生产与美国流线型"]
+    tags: [意大利, 汽车, 批量生产]
+    src: [[255, 264], [279, 279]]
+    dim: C
+    theme: C.1
+    role: key_institution
+    topics:
+      - [industrial-production-and-craft, key_institution]
+    rel:
+      - [ford-model-t, influenced_by, "1912年起学习福特T型车与美国大批量制造"]
+      - [streamlined-design, associated_work, "1934年菲亚特1500与流线型火车"]
+      - [benito-mussolini, associated_person, "法西斯时期获政权扶助"]
+    su: [su-7]
+  - t: event
+    slug: mostra-della-rivoluzione-fascista-1932
+    title: 法西斯革命展（Mostra della Rivoluzione Fascista 1932）
+    en: Exhibition of the Fascist Revolution 1932
+    sub: exhibition
+    native: false
+    desc: "1932年在罗马举办、纪念法西斯执政十年的大型宣传展览，主管兼首席设计师为迪诺·阿尔菲里。特拉尼设计1922年厅（螺旋桨叶片覆集会照片、数百石膏手臂的「大集会」墙），西罗尼作「法斯克画廊」，里贝拉与瓦伦特设计「烈士纪念堂」，里贝拉与德尔·瑞兹设计四束棒立面。展览不限定单一风格，使现代主义建筑师与传统艺术家共事，为后续政治展览（1934航空展、1937奥古斯都展、1942种族展）奠定规模与风格，并影响1940年葡萄牙世界博览会。"
+    core:
+      - [date, "1932"]
+      - [place, "罗马"]
+      - [designers, "阿尔菲里、特拉尼、西罗尼、里贝拉"]
+    tags: [展览, 法西斯宣传, 意大利]
+    src: [[52, 60], [109, 109], [643, 643]]
+    dim: E
+    theme: E.1
+    role: key_event
+    topics:
+      - [design-under-political-economy, key_event]
+      - [print-and-exhibition-culture, key_event]
+    rel:
+      - [benito-mussolini, associated_person, "纪念墨索里尼执政十年"]
+      - [giuseppe-terragni, associated_person, "特拉尼设计1922年厅"]
+      - [portuguese-world-exhibition-1940, influenced, "为1940年葡萄牙世博会提供灵感"]
+    su: [su-2]
+  - t: term
+    slug: socialist-realism
+    title: 社会主义现实主义（Socialist Realism）
+    en: Socialist Realism
+    sub: ideology
+    native: false
+    desc: "斯大林时期苏联官方美学，1934年作协会议确定为文学与一切艺术的官方风格，以英雄主义叙事歌颂国家与领袖。在平面设计中未完全取代先锋派手法——李茨斯基、罗德钦科、斯捷潘诺娃30年代仍在《建设中的苏联》使用构成主义式布局，但书籍设计整体趋向结构严谨而不表露来源，海报中斯大林形象逐渐占据中心。"
+    core:
+      - [established, "1934年作协会议"]
+      - [function, "歌颂国家与领袖的官方美学"]
+    tags: [苏联, 官方美学, 斯大林时期]
+    src: [[12, 12], [505, 505], [536, 554]]
+    dim: E
+    theme: E.1
+    role: key_term
+    topics:
+      - [design-under-political-economy, key_term]
+    rel:
+      - [soviet-union, associated_institution, "斯大林政权定为官方美学"]
+      - [joseph-stalin, associated_person, "服务于斯大林个人崇拜"]
+      - [ussr-in-construction, associated_work, "《建设中的苏联》为其平面载体"]
+    su: [su-10]
+  - t: person
+    slug: joseph-stalin
+    title: 约瑟夫·斯大林（Joseph Stalin）
+    en: Joseph Stalin
+    sub: politician
+    native: false
+    desc: "苏联领导人。列宁1924年去世后经权力斗争，1928年成为党内最有权势人物。以「一国社会主义」为信条推行五年计划：农业集体化导致1933年大饥荒，重工业优先；1932年解散独立艺术团体，1934年定社会主义现实主义为官方美学；30年代末发动大清洗，迫害工程师、艺术家与管理者；其个人崇拜要求各艺术门类将其描绘为国家救星。"
+    core:
+      - [role, "苏联共产党总书记"]
+      - [policies, "五年计划、农业集体化、社会主义现实主义"]
+    tags: [苏联, 五年计划, 个人崇拜]
+    src: [[499, 507], [527, 529]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+    rel:
+      - [soviet-union, associated_institution, "1928年起为苏联实际最高领导人"]
+      - [vladimir-lenin, successor_of, "1924年列宁去世后接掌权力"]
+      - [socialist-realism, associated_work, "1934年定为官方美学并制造个人崇拜"]
+    su: [su-10]
+  - t: person
+    slug: alexander-rodchenko
+    title: 亚历山大·罗德钦科（Alexander Rodchenko）
+    en: Alexander Rodchenko
+    sub: artist
+    native: false
+    desc: "苏联构成主义摄影家、设计师。其书籍封面曾受意大利未来主义者帕拉蒂尼与帕纳吉影响。1933年起与妻子斯捷潘诺娃为《建设中的苏联》设计多期（白海运河号、苏联伞兵号等），以自制照片与拼贴构建英雄叙事，须协调形式美学与编辑的宣传要求；其结构严格的跨栏版式延续20年代构成主义方法。"
+    core:
+      - [works, "《建设中的苏联》白海运河号(1933)等"]
+      - [collaborator, "瓦尔瓦拉·斯捷潘诺娃（妻子）"]
+    tags: [构成主义, 苏联, 摄影蒙太奇]
+    src: [[95, 101], [536, 536], [552, 554]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [ussr-in-construction, associated_work, "1933年起设计多期杂志"]
+      - [socialist-realism, associated_work, "在官方美学框架内保留构成主义版式"]
+      - [el-lissitzky, overlaps_with, "同为苏联国家平面设计主力"]
+    su: [su-10]
+  - t: publication
+    slug: ussr-in-construction
+    title: 《建设中的苏联》（USSR in Construction）
+    en: USSR in Construction
+    sub: periodical
+    native: false
+    desc: "苏联插图月刊（1930—1941），以俄、英、德、法、西多语种凹版印刷发行，旨在「用图像展现苏联全景」。无固定艺术总监，各期分派特洛申与戴尼卡、李茨斯基（1932年第聂伯河大坝号、1937年宪法特刊）、罗德钦科与斯捷潘诺娃（1933年白海运河号）等设计，运用模切、插页、照片拼贴与伊索体系统计图表，对内塑造新生活图景，对外宣传工业强国形象。"
+    core:
+      - [dates, "1930—1941"]
+      - [languages, "俄、英、德、法、西"]
+      - [designers, "特洛申夫妇、李茨斯基、罗德钦科与斯捷潘诺娃"]
+    tags: [苏联, 宣传期刊, 摄影蒙太奇]
+    src: [[538, 554], [560, 560]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+      - [design-under-political-economy, evidence_work]
+    rel:
+      - [soviet-union, publisher_of, "苏联政府对外宣传刊物"]
+      - [el-lissitzky, associated_person, "设计1932年第聂伯河大坝号与1937年宪法特刊"]
+      - [alexander-rodchenko, associated_person, "设计1933年白海运河号等"]
+    su: [su-10]
+  - t: person
+    slug: antonio-de-oliveira-salazar
+    title: 安东尼奥·德·奥利维拉·萨拉查（António de Oliveira Salazar）
+    en: António de Oliveira Salazar
+    sub: politician
+    native: false
+    desc: "葡萄牙独裁者。经济学家出身，1928年任军政府财政部长，1932年任首相并铁腕统治至1968年。1930年将殖民地纳入其经济系统，1933年新宪法确立「新国家」体制（Estado Novo）；以审查与镇压维持稳定，同时培育青年团体、推行教育改革并大办庆典展览，宣传稳定富饶的帝国形象。"
+    core:
+      - [role, "葡萄牙总理(1932—1968)"]
+      - [regime, "新国家（Estado Novo）"]
+    tags: [葡萄牙, 新国家, 独裁]
+    src: [[14, 14], [621, 625]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+    rel:
+      - [estado-novo, creator_of, "1933年宪法确立新国家体制"]
+      - [antonio-ferro, associated_person, "任命费罗主持国家宣传秘书处"]
+    su: [su-11]
+  - t: polity
+    slug: estado-novo
+    title: 葡萄牙「新国家」（Estado Novo）
+    en: Estado Novo
+    sub: regime
+    native: false
+    desc: "萨拉查1933年新宪法确立的葡萄牙威权政体（延续至1968年）。以审查、镇压与帝国意识形态为特征，将殖民地纳入更大的葡萄牙帝国版图；通过1933年设立的国家宣传秘书处（1944年更名SNI）及1934—1940年系列国家展览塑造「上帝、国家和家庭」的统一国家形象。"
+    core:
+      - [established, "1933"]
+      - [leader, "萨拉查"]
+    tags: [葡萄牙, 威权政体, 帝国宣传]
+    src: [[14, 14], [621, 625]]
+    dim: E
+    theme: E.1
+    role: historical_context
+    topics:
+      - [design-under-political-economy, historical_context]
+    rel:
+      - [antonio-de-oliveira-salazar, associated_person, "萨拉查1932—1968年掌权"]
+      - [portuguese-world-exhibition-1940, host_of, "1940年世博为新国家宣传工程的高潮"]
+    su: [su-11]
+  - t: person
+    slug: antonio-ferro
+    title: 安东尼奥·费罗（António Ferro）
+    en: António Ferro
+    sub: critic
+    native: false
+    desc: "葡萄牙文化批评家、作家（1895—1956）。1933年被萨拉查任命为国家宣传秘书处主管，1944年该机构更名SNI后续任。身为文化现代主义者与国家主义者，崇拜墨索里尼，学习意大利法西斯以大型展览宣传国家意志；网罗第一共和国现代主义艺术家与流亡瑞士设计师克罗多尔夫组成宣传团队，以科林为榜样推动现代海报，出版《葡萄牙流行艺术图像》（1937），并主导1934—1940年系列国家展览。"
+    core:
+      - [dates, "1895—1956"]
+      - [role, "国家宣传秘书处/SNI主管(1933起)"]
+    tags: [葡萄牙, 宣传, 现代主义]
+    src: [[625, 641]]
+    dim: E
+    theme: E.1
+    role: key_person
+    topics:
+      - [design-under-political-economy, key_person]
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [antonio-de-oliveira-salazar, associated_person, "受萨拉查任命主管宣传"]
+      - [mostra-della-rivoluzione-fascista-1932, influenced_by, "借鉴意大利法西斯展览模式"]
+      - [portuguese-world-exhibition-1940, host_of, "主导1940年葡萄牙世界博览会"]
+    su: [su-11]
+  - t: event
+    slug: portuguese-world-exhibition-1940
+    title: 1940年葡萄牙世界博览会（Portuguese World Exhibition 1940）
+    en: Portuguese World Exhibition 1940
+    sub: exhibition
+    native: false
+    desc: "1940年在里斯本举办的大型国家展览，纪念1140年葡萄牙建国与1640年脱离西班牙的「双重百年」。由费罗的宣传秘书处操办，考提内利·特尔莫参与建筑设计，入口四柱饰骑士浮雕；各展位以壁画、浮雕、图表与出版物将殖民帝国历史与「新国家」当下缝合为无缝连续体，其历史叙事策略受1932年罗马法西斯革命展启发，为萨拉查政权系列展览的最高潮。"
+    core:
+      - [date, "1940"]
+      - [place, "里斯本"]
+      - [organizer, "国家宣传秘书处（费罗）"]
+    tags: [展览, 葡萄牙, 帝国宣传]
+    src: [[641, 650]]
+    dim: E
+    theme: E.1
+    role: key_event
+    topics:
+      - [design-under-political-economy, key_event]
+      - [print-and-exhibition-culture, key_event]
+    rel:
+      - [mostra-della-rivoluzione-fascista-1932, influenced_by, "以罗马法西斯革命展为灵感来源"]
+      - [antonio-ferro, associated_person, "费罗团队策划执行"]
+      - [estado-novo, associated_institution, "新国家体制宣传工程的高潮"]
+    su: [su-11]

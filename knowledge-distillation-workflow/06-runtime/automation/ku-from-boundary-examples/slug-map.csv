@@ -1,0 +1,124 @@
+﻿candidate_id,name_zh,name_en,slug,type,chapter
+C001,鼎,Ding (ritual vessel type),ding-vessel,term,2
+C002,青铜方鼎,Bronze square ding,bronze-square-ding,work,2
+C003,汽车,Automobile,automobile,term,17、28
+C004,福特 T 型车,Ford Model T,ford-model-t,work,17、28
+C005,海报,Poster,poster,term,9、21、35
+C006,《人人足球》封面,Jedermann sein eigner Fussball cover,jedermann-sein-eigner-fussball-cover,work,21
+C008,圆柱印章,Cylinder seal,cylinder-seal,term,2
+C009,三排桨座战船,Trireme,trireme,term,2
+C010,旗袍,Qipao,qipao,term,35
+C011,水晶宫,Crystal Palace,crystal-palace,work,9
+C013,帕特农神庙,Parthenon,parthenon,work,3
+C014,纽约水晶宫,New York Crystal Palace,new-york-crystal-palace,work,13
+C015,1927 年魏森霍夫住宅展,Weissenhof Estate Exhibition 1927,weissenhof-estate-exhibition-1927,event,21
+C017,《死亡之书》,Book of the Dead,book-of-the-dead,publication,2
+C018,莎草纸卷轴,Papyrus scroll,papyrus-scroll,work,2
+C019,泥板文书,Clay tablet,clay-tablet,work,2
+C020,甲骨文片,Oracle bone fragment,oracle-bone-fragment,work,2
+C021,《南京条约》,Treaty of Nanking,treaty-of-nanking,publication,35
+C022,凡尔赛条约签署,Signing of the Treaty of Versailles,treaty-of-versailles-signing,event,21、35
+C025,陶轮,Potter's wheel,potters-wheel,work,2
+C026,陶轮制陶,Wheel throwing,wheel-throwing,procedure,2
+C027,犁,Plow,plow,work,2
+C028,犁耕,Plowing,plowing,procedure,2
+C029,印刷机,Printing press,printing-press,work,8、23
+C030,印刷,Printing,printing,procedure,8、23
+C031,陶土模具,Clay mold,clay-mold,term,5
+C032,特奥蒂瓦坎陶土模具群,Teotihuacan clay molds,teotihuacan-clay-molds,work,5
+C033,青铜范铸,Bronze piece-mold casting,bronze-piece-mold-casting,procedure,2
+C034,楔形文字,Cuneiform,cuneiform,term,2
+C035,楔形文字书写,Cuneiform writing,cuneiform-writing,procedure,2
+C036,标准化,Standardization,standardization,term,17、21
+C037,标准化生产,Standardized production,standardized-production,procedure,17、21、procedure：4、11、17、23、24、27、37；term：31
+C040,印刷术,Printing technology,printing-technology,term,8
+C041,冶铁,Iron smelting,iron-smelting,procedure,2
+C042,苏美尔人,Sumerians,sumerians,term,2
+C043,法老,Pharaoh,pharaoh,term,2
+C044,工匠,Craftsman,craftsman,term,2
+C045,能人,Homo habilis,homo-habilis,term,1
+C046,智人,Homo sapiens,homo-sapiens,term,1
+C047,弥诺斯王,King Minos,king-minos,person,2
+C049,中国,China,china,place,2、35
+C050,清帝国,Qing Empire,qing-empire,polity,35
+C051,中华民国,Republic of China,republic-of-china,polity,35
+C052,印度,India,india,place,34
+C053,英属印度,British India,british-india,polity,34
+C054,法国,France,france,place,22、place：多章；polity：19、32、37
+C055,法兰西第三共和国,French Third Republic,french-third-republic,polity,22
+C056,日本,Japan,japan,place,36、place：多章；polity：32
+C057,日本帝国,Empire of Japan,empire-of-japan,polity,36
+C058,埃及,Egypt,egypt,place,2、32
+C059,现代艺术博物馆,Museum of Modern Art,museum-of-modern-art,institution,28
+C062,伦敦地铁,London Underground,london-underground,institution,23
+C063,伦敦地铁线路,London Underground lines,london-underground-lines,work,23
+C066,国民党,Kuomintang,kuomintang,institution,35
+C067,纳粹党,Nazi Party,nazi-party,institution,21、37
+C068,纳粹德国,Nazi Germany,nazi-germany,polity,21、37
+C069,南京国民政府,Nationalist Government,nationalist-government,polity,35
+C070,人民教育委员会,People's Commissariat of Enlightenment,peoples-commissariat-of-enlightenment,institution,20
+C071,英国东印度公司,British East India Company,british-east-india-company,institution,16、34
+C073,两次世界大战间期,Interwar period,interwar-period,term,25
+C074,工业革命,Industrial Revolution,industrial-revolution,term,8
+C075,五四运动,May Fourth Movement,may-fourth-movement,event,35
+C076,新生活运动,New Life Movement,new-life-movement,term,35
+C077,世界博览会,World's fair,worlds-fair,term,9、多章
+C078,1851 年万国工业博览会,Great Exhibition 1851,great-exhibition-1851,event,9
+C079,大萧条,Great Depression,great-depression,event,28
+C081,明治维新,Meiji Restoration,meiji-restoration,event,15
+C082,包豪斯风格,Bauhaus style,bauhaus-style,term,21
+C083,1923 年包豪斯展,Bauhaus Exhibition 1923,bauhaus-exhibition-1923,event,21
+C084,风格派,De Stijl,de-stijl,term,24
+C085,《风格》,De Stijl magazine,de-stijl-magazine,publication,24
+C086,维也纳分离派,Vienna Secession,vienna-secession,institution,12、institution：12、18；term：17、27
+C087,达达,Dada,dada,term,21
+C088,达达俱乐部,Dada Club,dada-club,institution,21
+C091,《考工记》,Kaogongji,kaogongji,publication,2
+C092,《装饰法则》,The Grammar of Ornament,grammar-of-ornament,publication,9
+C093,装饰规则,Grammar of ornament (principle),grammar-of-ornament-principle,term,9
+C094,《新青年》,New Youth,new-youth,publication,21、35
+C095,文明,Civilization (concept),civilization-concept,term,2
+C097,文化,Culture (concept),culture-concept,term,2
+C099,现代主义,Modernism,modernism,term,17、24
+C100,青铜时代,Bronze Age,bronze-age,term,2
+C101,清王朝,Qing dynasty,qing-dynasty,term,35
+C102,美索不达米亚,Mesopotamia,mesopotamia,place,2
+C104,锤子与镰刀标志,Hammer and sickle,hammer-and-sickle,work,20
+C105,卐字,Swastika,swastika,term,27
+C106,虎标万金油,Tiger Balm,tiger-balm,term,34
+C107,虎标万金油跃虎商标,Tiger Balm leaping tiger logo,tiger-balm-leaping-tiger-logo,work,34
+C108,虎标万金油六角金属罐及纸盒,Tiger Balm hexagonal tin,tiger-balm-hexagonal-tin,work,34
+C109,虎豹有限公司,Haw Par Brothers,haw-par-brothers,institution,34
+C110,《主人的声音》商标画,His Master's Voice trademark,his-masters-voice-logo,work,13
+C111,美丽牌香烟,Meili cigarettes,meili-cigarettes,term,35
+C112,谢之光“美丽牌香烟”广告,Xie Zhiguang Meili cigarette advertisement,xie-zhiguang-meili-cigarette-ad,work,35
+C113,博览会组委会,Exhibition organizing committee,exhibition-organizing-committee,institution,9
+C116,阿根廷第一部无声电影,First Argentine silent film,first-argentine-silent-film,work,30
+C118,加拿大太平洋铁路公司,Canadian Pacific Railway,canadian-pacific-railway,institution,14、31
+C119,加拿大太平洋线,Canadian Pacific line,canadian-pacific-line,work,14、31
+C123,德国,Germany,germany,place,place：多章；polity：19、32、37
+C124,美国,United States,united-states,place,place：多章；polity：19、29、32、37
+C126,英国,United Kingdom,united-kingdom,place,place：多章；polity：10、19、32、37
+C127,丹麦,Denmark,denmark,place,多为 place；polity：32 或 37
+C128,挪威,Norway,norway,place,多为 place；polity：32 或 37
+C129,奥地利,Austria,austria,place,多为 place；polity：32 或 37
+C130,比利时,Belgium,belgium,place,多为 place；polity：32 或 37
+C131,荷兰,Netherlands,netherlands,place,多为 place；polity：32 或 37
+C132,墨西哥,Mexico,mexico,place,多为 place；polity：37
+C133,波兰,Poland,poland,place,多为 place；polity：37
+C134,新西兰,New Zealand,new-zealand,place,多为 place；polity：37
+C135,捷克斯洛伐克,Czechoslovakia,czechoslovakia,place,多为 place；polity：37
+C136,字体设计,Type design,type-design,procedure,procedure：17、21、22、23、26、27、28；term：23、27
+C137,室内设计,Interior design,interior-design,procedure,procedure：22、23；term：23、29
+C138,展览设计,Exhibition design,exhibition-design,procedure,procedure：21、22、23、25、26、27、28、37；term：20、27
+C139,包装设计,Packaging design,packaging-design,procedure,procedure：17；term：17
+C141,摄影,Photography,photography,procedure,procedure：21；term：11
+C142,平版印刷,Lithography,lithography,procedure,多章
+C143,凸版印刷,Letterpress printing,letterpress-printing,procedure,多章
+C144,凹版印刷,Intaglio printing,intaglio-printing,procedure,多章
+C145,丝网印刷,Screen printing,screen-printing,procedure,多章
+C146,多姆斯·诺娃,Domus Nova,domus-nova,institution,27
+C147,五年计划,Five-Year Plan,five-year-plan,publication,publication：37；term：20、27、32
+C148,战时共产主义,War communism,war-communism,term,20
+C153,米兰三年展,Milan Triennale,milan-triennale,term,多章
+C154,沙龙展,Salon exhibition,salon-exhibition,term,多章

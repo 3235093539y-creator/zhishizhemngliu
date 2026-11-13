@@ -1,0 +1,95 @@
+---
+title: 约翰·赫斯克特（John Heskett）
+name_en: John Heskett
+type: person
+sub_type: "scholar"
+tags:
+- 设计史教材
+- 武器与设计
+- "外部补足"
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
+  location: 总论（行 31-31）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-frontmatter
+    source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
+    chapter_id: general-introduction
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
+  location: 总论（行 65-65）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-frontmatter
+    source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
+    chapter_id: general-introduction
+    chunk_id: null
+created: '2026-11-10'
+updated: '2026-11-11'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-10'
+review_due: '2027-11-10'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: A
+primary_theme: A.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/design-history-institutionalization.md
+  role: key_person
+relations:
+- target: publications/industrial-design.md
+  relation_type: author_of
+  note: 作者
+  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: John Heskett
+language_original: en
+name_zh: 约翰·赫斯克特
+aliases:
+- "约翰·海斯科特"
+translation_status: source_established
+---
+## 描述
+
+约翰·赫斯克特（John Heskett，1937–2014）是英国设计史家与设计教育者；曾任伊利诺伊理工学院设计学院教授（1989–2004）、香港理工大学设计学院讲座教授（2004–11），以《Industrial Design》《Toothpicks and Logos》等著作影响设计史与设计政策。
+
+## 核心内容
+
+- **生平**：1937-05-16 生于 Coventry，2014-02-25 卒于 Hove；伦敦政治经济学院（经济、政治、历史）；先后任教 Lanchester Polytechnic、Sheffield City Polytechnic、Ravensbourne College；1989–2004 任 IIT Institute of Design 教授；2004–11 任香港理工大学设计学院讲座教授，2011–12 代理院长。
+- **代表著作**：*Industrial Design*（1980）；*German Design 1870–1918*（1987）；*Philips: A Study in Corporate Design*（1989）；*Toothpicks and Logos*（2002）；*Design: A Very Short Introduction*（2005）；*A John Heskett Reader*（Dilnot 编，2016）。
+- **研究重点**：设计作为经济价值、设计政策、日常生活中的设计。
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: A
+- primary_theme: A.1
+- role_in_theme: key_person
+- topic_memberships: topics/design-history-institutionalization.md（key_person）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [克莱夫·迪尔洛特](clive-dilnot.md)：Heskett 文选的编者。
+- [工业设计](../publications/industrial-design.md)：Heskett 的代表著作之一。
+
+## 外部补足
+
+- Design Indaba, "John Heskett" profile, https://www.designindaba.com/profiles/john-heskett（2026-11-11 读取；确认生卒、任职、著作与设计政策研究）。
+- Library of Congress, authority record n80055777, https://id.loc.gov/authorities/names/n80055777.html（检索摘要；确认规范名与生卒）。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level: 未评级
+- last_verified: 2026-11-11
+- limits: 原书依据为《世界设计史》中译本对应章节；外部补足基于机构官网/博物馆页/书目页阅读或检索摘要，未走 verify 两阶段，不提升 confidence / consensus / evidence_status。
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，总论。
+2. Design Indaba. "John Heskett." Accessed 2026-11-11. https://www.designindaba.com/profiles/john-heskett.
+3. Heskett, John. *Industrial Design*. 1980.
+4. Heskett, John. *Toothpicks and Logos: Design in Everyday Life*. 2002.

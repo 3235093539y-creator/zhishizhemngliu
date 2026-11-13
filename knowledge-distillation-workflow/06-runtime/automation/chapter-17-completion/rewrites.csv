@@ -1,0 +1,367 @@
+﻿chapter,line,kind,old,new,context
+第01章-史前时代.md,198,judge,term（period）,period,| 石器时代、旧石器时代、中石器时代、新石器时代、青铜时代、铁器时代 | 分期 → term（period） |
+第01章-史前时代.md,250,judge,term（period）,period,| 绳文 | culture + period | 绳文文化 → culture；绳文时代 → term（period） | 文化 vs 分期 |
+第01章-史前时代.md,252,judge,term（period）,period,| 石器 / 石器时代 | term | 石器 → term（tool_type）；石器时代 → term（period） | 器物类型 vs 分期 |
+第01章-史前时代.md,254,judge,term（period）,period,| 青铜、铁 | period（青铜时代/铁器时代） | 材料 → term（material）；时代 → term（period） | 材料与分期分离 |
+第02章-早期文明.md,194,prose,装置 → work,装置 → device,| 陶轮 | work + procedure | 装置 → work；“陶轮制陶” → procedure | 两个不同实体 |
+第02章-早期文明.md,205,prose,时期 → term,时期 → period,3. **朝代归 term**：夏商周秦作为朝代/时期 → term（dynasty），不建 event，不建 polity；若原文明确指王朝国家的领土与政府，另建 polity 并用 relation 关联。
+第03章-古典时期和早期拜占庭.md,177,judge,work（machine）,device,| 特西比乌斯气泵 | 第一台气泵 | 机械装置 | ·希腊手工艺品及发明 | work（machine）；原文未载图号；与《气体力学》论著分离 |
+第03章-古典时期和早期拜占庭.md,178,judge,work（machine）,device,| 希罗螺旋压榨机 | — | 机械装置 | ·希腊手工艺品及发明（见《力学》） | work（machine）；原文未载图号；压榨橄榄油/葡萄 |
+第03章-古典时期和早期拜占庭.md,179,judge,work（machine）,device,| 菲隆水磨 | — | 机械装置 | ·拜占庭（见菲隆《气体力学》） | work（machine）；原文未载图号；原文称“首次出现”于该书 |
+第03章-古典时期和早期拜占庭.md,181,judge,work（manuscript）,carrier,| 维吉尔梵蒂冈抄本 | 维吉尔梵蒂冈抄本 | 抄本 | 图 3.07 | work（manuscript）；约 400 年；简写大写字体样本 |
+第03章-古典时期和早期拜占庭.md,182,judge,work（logo）,symbol,| 拜占庭市徽 | 星星和新月标志、星月符号 | 标志 | ·拜占庭 | work（logo）；原文未载图号；与萨珊硬币星月符号有源流关系 |
+第03章-古典时期和早期拜占庭.md,260,judge,term（period）,period,| 古典时期 | Classical period | period | 章题；·希腊手工艺品及发明 | term（period） |
+第03章-古典时期和早期拜占庭.md,261,judge,term（period）,period,| 古风时期 | Archaic period | period | ·希腊手工艺品及发明 | term（period） |
+第03章-古典时期和早期拜占庭.md,262,judge,term（period）,period,| 罗马铁器时代 | Roman Iron Age | period | 同节 | term（period）；斯堪的纳维亚、德国北部、荷兰 |
+第03章-古典时期和早期拜占庭.md,263,judge,term（period）,period,| 日耳曼铁器时代 | Germanic Iron Age | period | 同节 | term（period）；与“民族大迁徙时期”并称 |
+第03章-古典时期和早期拜占庭.md,264,judge,term（period）,period,| 欧洲民族大迁徙时期 | 民族大迁徙时期 | period | 同节 | term（period）；约至 800 年 |
+第03章-古典时期和早期拜占庭.md,265,judge,term（period）,period,| 中世纪（早期/中期/后期） | 中世纪早期、中世纪中期、中世纪后期 | period | 同节 | term（period）；早期至约 1000，中期 1000—1300，后期 1300—1453 |
+第03章-古典时期和早期拜占庭.md,303,prose,装置 → work,装置 → device,水磨、气泵、汽转球（装置 → work）；玻璃（材料 → term）；“玻璃制造”作为技术名若不作工序展开，归 term/technology（本章展开为吹制与雕刻两道工序，故分建）。
+第03章-古典时期和早期拜占庭.md,387,judge,work（machine）,device,| 汽转球 | work + term + event | work（machine） | 装置；“早期蒸汽机”是 claim，不建 term/event |
+第03章-古典时期和早期拜占庭.md,415,judge,work（manuscript）,carrier,| 10 | 图 3.07 维吉尔抄本 | work（manuscript） | 书籍实物；《维吉尔》文本不建 publication |
+第03章-古典时期和早期拜占庭.md,420,judge,work（logo）,symbol,| 15 | 拜占庭市徽 | work（logo） | 城市标志，具指称；与萨珊硬币星月符号有源流关系 |
+第03章-古典时期和早期拜占庭.md,518,judge,work（machine）,device,| 汽转球 | machine | work（machine）；希罗设计；1 世纪；早期蒸汽机雏形之说属 claim |
+第04章-中世纪欧洲和伊斯兰世界.md,135,judge,work（manuscript）,carrier,**边界**：书 → publication；具体一页/一幅插图 → work（image）；用 `carrier_of` 关联。维拉尔绘画集以图版为主，暂按 publication（other）处理，若按实物建则归 work（manuscript），待定。
+第04章-中世纪欧洲和伊斯兰世界.md,223,judge,term（period）,period,| 时期 | 中世纪、中世纪晚期、伊斯兰黄金时代、教堂建筑黄金时代、拜占庭时期、文艺复兴 | term（period）或结构节点 |
+第04章-中世纪欧洲和伊斯兰世界.md,235,judge,term（style）,movement,| 伊斯兰 | 宗教 + 文明 + 地域 + 艺术 | 伊斯兰教 → term（religion）；伊斯兰文明 → civilization；伊斯兰世界 → place/region；伊斯兰艺术 → term（style） | 一名四指，须分建 |
+第04章-中世纪欧洲和伊斯兰世界.md,236,judge,term（period）,period,| 大教堂 | work + term + event | 类型名 → term；巴黎圣母院等具体建筑 → work；“教堂的十字军东征” → term（period） | 类型、个体、时期三分 |
+第04章-中世纪欧洲和伊斯兰世界.md,237,judge,term（period）,period,| 哥特式 | style + period | term（style）；作为时代分期另建 term（period） | 已在 glossary 登记 |
+第04章-中世纪欧洲和伊斯兰世界.md,237,judge,term（style）,movement,| 哥特式 | style + period | term（style）；作为时代分期另建 term（period） | 已在 glossary 登记 |
+第04章-中世纪欧洲和伊斯兰世界.md,252,judge,term（period）,period,| 拜占庭 | place + polity + period | 拜占庭帝国 → polity；拜占庭时期 → term（period）；君士坦丁堡 → place | 不建“拜占庭”place |
+第04章-中世纪欧洲和伊斯兰世界.md,252,prose,时期 → term,时期 → period,| 拜占庭 | place + polity + period | 拜占庭帝国 → polity；拜占庭时期 → term（period）；君士坦丁堡 → place | 不建“拜占庭”place |
+第04章-中世纪欧洲和伊斯兰世界.md,254,judge,term（period）,period,| 十字军东征 | event + period | 十字军东征 → event；“教堂的十字军东征” → term（period） | 同名不同指 |
+第05章-亚洲-非洲和美洲.md,154,judge,work（machine）,device,| 王祯旋转排版板 | 旋转台字盘、旋转排版板 | 图 5.05；中国·印刷和书法 | work（machine） |
+第05章-亚洲-非洲和美洲.md,162,judge,work（tool）,device,"| 特奥蒂瓦坎陶土模具群 | 15,000 多个陶土模具 | 拉丁美洲·特奥蒂瓦坎 | work（tool）；具体模具群，非类型名 |"
+第05章-亚洲-非洲和美洲.md,163,judge,work（tool）,device,| 定窑筒形窑具 | 阶梯式叠置的筒形窑具 | 中国·宋朝装饰艺术 | work（tool） |
+第05章-亚洲-非洲和美洲.md,165,judge,work（tool）,device,| 曲辕犁 | 唐朝的曲辕犁、铁犁 | 中国·宋朝发明 | work（tool） |
+第05章-亚洲-非洲和美洲.md,166,judge,work（tool）,device,| 秧马 | — | 中国·宋朝发明 | work（tool） |
+第05章-亚洲-非洲和美洲.md,167,judge,work（machine）,device,| 翻水车 | 木制翻水车 | 中国·宋朝发明 | work（machine） |
+第05章-亚洲-非洲和美洲.md,168,judge,work（tool）,device,| 胸带马具 | 防止马匹窒息的胸带马具 | 中国·早期系列生产和发明 | work（tool） |
+第05章-亚洲-非洲和美洲.md,169,judge,work（machine）,device,| 水车/垂直水轮机 | 装有水平和垂直水轮机的水车 | 中国·早期系列生产和发明 | work（machine） |
+第05章-亚洲-非洲和美洲.md,171,judge,work（ship）,device,| 宋代明轮快船 | 由明轮驱动的快船 | 中国·1161 年宋金战役 | work（ship） |
+第05章-亚洲-非洲和美洲.md,511,judge,term（period）,period,| 公元前 800—公元 1200 | period | 结构节点/term（period） | 本章总时段 |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,43,judge,term(style),movement,| 安德烈·查尔斯·布勒 | André-Charles Boulle，1642—1732 | 细木工匠、镶嵌师 | person；布勒风格→term(style)；图6.04→work |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,460,judge,term(period),period,- 文艺复兴：风格／运动义→term(style)；时代分期义→term(period)；不建 event、不建 culture。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,460,judge,term(style),movement,- 文艺复兴：风格／运动义→term(style)；时代分期义→term(period)；不建 event、不建 culture。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,461,judge,term(style),movement,- 巴洛克、洛可可：term(style)；本章讲法国宫廷家具与奥斯曼后期仿制，不建 event。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,463,judge,term(style),movement,- 奥斯曼风格：term(style)；与“奥斯曼式宫廷礼仪”（concept）分开。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,548,judge,term(period),period,| 工业革命、中世纪、复辟时期、奥斯曼帝国鼎盛期 | 时期 → term(period) |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,548,prose,时期 → term,时期 → period,| 工业革命、中世纪、复辟时期、奥斯曼帝国鼎盛期 | 时期 → term(period) |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,549,judge,term(movement),movement,| 宗教改革 | 有纲领、有起止的长期运动 → term(movement)；1517 张贴论纲才是 event |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,580,judge,term(period),period,| 时期 | 中世纪、中世纪晚期、文艺复兴时期、复辟时期、17 世纪、18 世纪 | term(period) |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,595,judge,term(period),period,| 文艺复兴 | 风格 + 时期 + event + culture | 风格／运动→term(style)；时期→term(period) | 同一名词两义，分别命名，不建 event／culture |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,595,judge,term(style),movement,| 文艺复兴 | 风格 + 时期 + event + culture | 风格／运动→term(style)；时期→term(period) | 同一名词两义，分别命名，不建 event／culture |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,596,judge,term(style),movement,| 巴洛克／洛可可 | event／culture | term(style) | 风格名不是事件 |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,597,judge,term(style),movement,| 奥斯曼 | person + polity + dynasty + style | 奥斯曼一世→person；奥斯曼帝国→polity；奥斯曼王朝→term(dynasty)；奥斯曼风格→term(style) | 四种指称，四类记录 |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,618,judge,work(machine),device,| 印刷机 | work + term | 谷登堡那一台→work(machine)；类型→term | 装置与类型分离 |
+第06章-欧洲文艺复兴与奥斯曼帝国.md,635,judge,work(ship),device,7. **船舶**：船型（卡拉维尔、克拉克、快速平底船、地中海轻帆船）→ `term(vessel_type)`；图6.03、图6.16 是船型图像，按 `work(image)` 建并在判定注明“图注年代为 19 世纪”；只有原文给出具体船名时才建 `work(ship)`。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,636,judge,work(weapon),device,8. **武器**：类型（亚塔安弯刀、图菲克、毛瑟枪、加农炮）→ `term(weapon)`；具体那一件（图6.15 弯刀、大土耳其射石炮）→ `work(weapon)`。
+第06章-欧洲文艺复兴与奥斯曼帝国.md,641,judge,term(movement),movement,13. **宗教改革**：整场运动 → term(movement)／topic；1517 年张贴《九十五条论纲》→ event。不把运动本体当 event。
+第07章-文化的交汇.md,76,judge,term（style）,movement,| 安妮女王、威廉-玛丽 | 仅作风格名（eponym），原文未以其为行动者讨论 → term（style） |
+第07章-文化的交汇.md,205,judge,work（logo）,symbol,"**term vs procedure**：活字印刷是 term（技术名），排字、铸字、装订是 procedure；木刻雕版印刷既是 term（技术名）又是 procedure（可执行工序），本章按""技术名 → term、工序 → procedure""分列，不合并。青花是 term（风格/器类），图 7.16 那一件是 work。家纹是 term（纹章类型）"
+第07章-文化的交汇.md,341,judge,term（period）,period,| 镰仓/室町/德川 | period + polity | term（period）+ polity（幕府） | 时代名与军政府分离 |
+第07章-文化的交汇.md,363,judge,term（period）,period,"1. **幕府入 polity**：镰仓、室町、德川幕府是有领土、有存续期、有军事统治机构的政权实体，按 polity 建；`sub_type: shogunate` 待登记。相应的""镰仓时代/室町时代/江户时代""仍归 term（period），不合并。"
+第08章-欧洲与美国的工业革命.md,348,judge,term（style）,movement,| 粗黑体、埃及体、无衬线字体、托斯卡纳体 | 字体类别，归 term（style）；索恩、费金斯的具体字体才归 work |
+第08章-欧洲与美国的工业革命.md,548,judge,term（period）,period,| 工业革命、工业化 | 时期/长期过程，归 term（period）/topic |
+第08章-欧洲与美国的工业革命.md,596,judge,term（period）,period,| 工业革命 | 1750/1760—1830 的时期分期，归 term（period）；不是单次发生 |
+第08章-欧洲与美国的工业革命.md,600,judge,term（period）,period,| 博览会时代、铁路时代 | 时期概念，归 term（period）或 topic |
+第08章-欧洲与美国的工业革命.md,637,judge,term（design_movement）,movement,| 设计改革运动 | 运动 | term（design_movement）；其组织与事件另建 |
+第08章-欧洲与美国的工业革命.md,667,judge,work（machine）,device,| 珍妮纺纱机 | work / term | work（machine）；纺纱机类型归 term | 具体机器 vs 类型 |
+第08章-欧洲与美国的工业革命.md,690,judge,term（style）,movement,| 粗黑体 / 埃及体 / 无衬线字体 | term / work | 类别归 term（style）；索恩/费金斯具体字体归 work | 类别与具体设计分离 |
+第08章-欧洲与美国的工业革命.md,714,judge,term(period),period,- 判定：**只建 `term(period)` 一条**，标准名“工业革命”，别名“Industrial Revolution、工业革命时期”；`period_active` 记“1750/1760—约 1830（原文两说并存）”。
+第08章-欧洲与美国的工业革命.md,760,judge,term（style）,movement,- 字体类别/风格 → term（style）：古体字、过渡形态字体、粗黑体、埃及体、无衬线字体、托斯卡纳体。
+第09章-博览会时代-英国.md,364,prose,装置 → work,装置 → device,**不能算 procedure**：标准化、机械化、后膛装填（技术名 → term）；印刷机、蒸汽机（装置 → work）；设计学校、造船厂（组织 → institution）；海报、字体（产物 → work/term）。
+第09章-博览会时代-英国.md,421,judge,term（period）,period,| 时期 | 博览会时代、维多利亚时代、19 世纪、1830—1900 | term（period） |
+第09章-博览会时代-英国.md,438,prose,系列 → term,系列 → series,| 1851 年万国工业博览会 | event + term + work | 那一届 → event；系列 → term（世界博览会）；场馆 → work（水晶宫） | “届/系列/场馆”三分 |
+第09章-博览会时代-英国.md,440,prose,品牌 → term,品牌 → symbol,| 世界博览会 | term + event | 系列品牌 → term；1851 年那一届 → event | 品牌与单次举办分离 |
+第09章-博览会时代-英国.md,441,judge,term（period）,period,| 博览会时代 | term + event | 时期 → term（period） | 无单一节点 |
+第09章-博览会时代-英国.md,441,prose,时期 → term,时期 → period,| 博览会时代 | term + event | 时期 → term（period） | 无单一节点 |
+第09章-博览会时代-英国.md,517,prose,装置 → work,装置 → device,6. 技术名 → term；可执行工序 → procedure；装置 → work。
+第10章-手工艺理想与艺术运动.md,16,judge,term（design_movement）,movement,- **“私印运动”不判 institution**：无章程、无成员名册，仅有刊物、印刷厂与共同主张 → 判 **term（design_movement）**。
+第10章-手工艺理想与艺术运动.md,517,judge,work（machine）,device,| 阿尔宾印刷机、织机 | 装置 → work（machine） |
+第10章-手工艺理想与艺术运动.md,517,prose,装置 → work,装置 → device,| 阿尔宾印刷机、织机 | 装置 → work（machine） |
+第10章-手工艺理想与艺术运动.md,548,prose,运动/风格 → term,运动/风格 → movement,| 工艺美术运动、手工艺复兴、私印运动、唯美主义 | 运动/风格 → term |
+第10章-手工艺理想与艺术运动.md,550,judge,term（period）,period,| 维多利亚时代、19 世纪 60—70 年代、“紫色的十年” | 时期 → term（period） |
+第10章-手工艺理想与艺术运动.md,550,prose,时期 → term,时期 → period,| 维多利亚时代、19 世纪 60—70 年代、“紫色的十年” | 时期 → term（period） |
+第10章-手工艺理想与艺术运动.md,598,prose,运动/风格 → term,运动/风格 → movement,| 艺术运动 | term + 展览 | 唯美主义取向的运动/风格 → term；具体展览另建 | 原文“艺术运动”非组织 |
+第10章-手工艺理想与艺术运动.md,609,prose,系列 → term,系列 → series,| 萨塞克斯椅 | term + work | 椅型/系列 → term；图 10.04 目录页所示具体产品 → work（`product_line` 亦可） | 类型与个体分离 |
+第11章-博览会时代-英国之外的欧洲.md,15,judge,term(period),period,- 各国博览会“那一届” → `event(exhibition)`；“世界博览会 / 国家展览 / 工业博览会”系列 → `term`；“博览会时代” → `term(period)`。
+第11章-博览会时代-英国之外的欧洲.md,702,prose,装置 → work,装置 → device,**不能算 procedure**：石印机、弯曲木机器、发电机、变压器（装置 → work）；印刷术、标准化（知识体系 → term）；“工业化了”“机械化”（过程描述 → topic/claim）。
+第11章-博览会时代-英国之外的欧洲.md,793,prose,系列 → term,系列 → series,**不能算 event**：博览会时代、19 世纪、美好年代、创建期（时期 → term）；工业化、城市化、批量化、大众传播成长、消费文化（长期过程 → topic/claim）；青年风格、新艺术运动、工艺美术运动（风格/运动 → term）；世界博览会、国家展览（系列 → term）；奥匈帝国、意大利王国（政体 → polity）。
+第11章-博览会时代-英国之外的欧洲.md,793,prose,时期 → term,时期 → period,**不能算 event**：博览会时代、19 世纪、美好年代、创建期（时期 → term）；工业化、城市化、批量化、大众传播成长、消费文化（长期过程 → topic/claim）；青年风格、新艺术运动、工艺美术运动（风格/运动 → term）；世界博览会、国家展览（系列 → term）；奥匈帝国、意大利王国（政体 → polity）。
+第11章-博览会时代-英国之外的欧洲.md,827,judge,term（period）,period,| 时期 | 博览会时代、美好年代、创建期、19 世纪、巴伐利亚统治 | term（period） |
+第11章-博览会时代-英国之外的欧洲.md,855,prose,系列 → term,系列 → series,| 世界博览会 | term + event | 系列 → term；1855/1867/1878/1889 各届 → 四条 event | 品牌与单次分离 |
+第11章-博览会时代-英国之外的欧洲.md,923,judge,work(vehicle),device,| 19 | “总裁”汽车 | 1898 年中欧第一辆汽车 → `work(vehicle)`；“中欧第一辆”为 claim，不入 work 判定 | 已有规则，本章确认 |
+第11章-博览会时代-英国之外的欧洲.md,932,judge,term(style),movement,| 28 | 不莱梅的巴洛克 | 地域性风格名 → `term(style)`；不建 movement | 已有规则，本章确认 |
+第11章-博览会时代-英国之外的欧洲.md,950,prose,装置 → work,装置 → device,7. 装置 → work；可执行工序 → procedure；技术名 → term。
+第12章-新艺术和装饰的冲动.md,12,judge,term(design_movement),movement,1. **“新艺术”一名三面**：运动 → `term(design_movement)`；风格 → `term(style)`；宾的店铺“新艺术之家” → `institution`。三者分列，不合并。
+第12章-新艺术和装饰的冲动.md,12,judge,term(style),movement,1. **“新艺术”一名三面**：运动 → `term(design_movement)`；风格 → `term(style)`；宾的店铺“新艺术之家” → `institution`。三者分列，不合并。
+第12章-新艺术和装饰的冲动.md,16,judge,term(style),movement,5. **字体三层**：具体字体家族 → `work(typeface)`；字体类别/风格 → `term(style)`；字体样本册/字体书 → `publication`。
+第12章-新艺术和装饰的冲动.md,857,judge,term(period),period,| 博览会时代、1900 年前后 | 时期/泛称，归 term(period) 或 topic |
+第12章-新艺术和装饰的冲动.md,898,judge,term(period),period,| 博览会时代 | 1900 巴黎、1902 都灵等系列博览会 | term(period)/topic | 时期泛称，不建 event |
+第12章-新艺术和装饰的冲动.md,909,prose,运动/风格 → term,运动/风格 → movement,| 新艺术 | 运动 + 风格 + 商店 | 运动/风格 → term；宾的店 → institution | 一名三面，分列三条 |
+第12章-新艺术和装饰的冲动.md,912,judge,term(school_of_thought),movement,| 南锡学派 | 机构 + 学派 | 组织义 → institution；学派义 → term(school_of_thought) | 加莱 1901 年组织命名，同时是师承/地域标签 |
+第12章-新艺术和装饰的冲动.md,917,judge,term(style),movement,| 装饰艺术 | decorative arts 门类 + 1925 后 Art Deco | 本章 → term(concept，门类)；Art Deco → term(style) | 同名不同指，必须分列 |
+第12章-新艺术和装饰的冲动.md,918,judge,term(style),movement,| 格拉斯哥风格 | 风格 + 四人团体 | 风格 → term(style)；团体 → term(group) | 怀特命名的绰号，非机构 |
+第12章-新艺术和装饰的冲动.md,925,judge,work(logo),symbol,| 大都会体 / 大都会标志 | 字体 + 标志 | 字体 → work(typeface)；标志 → work(logo) | 两个不同设计物 |
+第12章-新艺术和装饰的冲动.md,925,prose,标志 → work,标志 → symbol,| 大都会体 / 大都会标志 | 字体 + 标志 | 字体 → work(typeface)；标志 → work(logo) | 两个不同设计物 |
+第12章-新艺术和装饰的冲动.md,947,judge,term(design_movement),movement,1. **“新艺术”一名三面**：运动 → `term(design_movement)`；风格 → `term(style)`；宾的店铺 → `institution`。三者在正文中交替出现，必须按句子指称判定。
+第12章-新艺术和装饰的冲动.md,947,judge,term(style),movement,1. **“新艺术”一名三面**：运动 → `term(design_movement)`；风格 → `term(style)`；宾的店铺 → `institution`。三者在正文中交替出现，必须按句子指称判定。
+第12章-新艺术和装饰的冲动.md,962,judge,term(school_of_thought),movement,| 1 | 学派 vs 机构 | 南锡学派、维也纳分离派、葛德乐 | 允许同一实体建 `institution` 与 `term(school_of_thought)` 两条，relation 互指；回写通用规则 §7.1 |
+第13章-美国.md,6,prose,装置→work,装置→device,> 本章结论：有实体的类 9 类均有；person 171 条、institution 112 条、place 55 条、work 52 条、publication 61 条、term 58 条、procedure 24 条、event 21 条、polity 4 条（另列结构节点/topic 候选，见第十节）。**重点判定**：美国作 place、美利坚合
+第13章-美国.md,582,judge,work（machine）,device,**procedure vs work**：环形锯是 work（装置），“水能驱动环形锯锯木”是 procedure；印刷机是 work（machine），“平版印刷/整行铸排”是 procedure；缝纫机是 work，“缝纫机操作/成衣生产”是 procedure。
+第13章-美国.md,653,prose,系列 → term,系列 → series,| 费城百年博览会 | event + work + term | 那一届 → event；妇女馆等场馆 → work；“世界博览会”系列 → term | 事件/场馆/系列三分 |
+第13章-美国.md,709,prose,品牌 → term,品牌 → symbol,4. **博览会四分为常规**：那一届 → event；场馆建筑 → work（architecture）；系列品牌 → term；展陈/表演 → work（exhibition_design）。本章 1876 费城、1893 芝加哥均按此处理；妇女馆同时作 work（建筑）与 term（展览类型），不合并。
+第14章-加拿大-澳大利亚和新西兰.md,502,judge,term（movement_style）,movement,- **工艺美术运动/新艺术运动**：风格与运动 → term（movement_style），跨章复用；与《工艺美术》期刊（publication）、墨尔本 1893 年组织（无专名）分离。
+第14章-加拿大-澳大利亚和新西兰.md,544,judge,work（machine）,device,**不能算 procedure**：印刷机、铸排机、制冷机、奶油分离机、剪毛机、水车 → work（machine）；“印刷术”“平版印刷”“网版技术”作为知识体系 → term（technology）。
+第14章-加拿大-澳大利亚和新西兰.md,601,judge,term（period）,period,**不能算 event**：殖民主义、工业化、机械化、城市化、商业化（长期过程 → topic/claim）；加拿大自治领、澳大利亚联邦、新西兰殖民地（政体 → polity）；工艺美术运动、新艺术运动（运动 → term）；加拿大国家博览会、地区农业博览会、潘趣系列（展览系列 → term）；“殖民地时期”“自治领时期”原文未作为分期名使用，不建 term
+第14章-加拿大-澳大利亚和新西兰.md,601,prose,系列 → term,系列 → series,**不能算 event**：殖民主义、工业化、机械化、城市化、商业化（长期过程 → topic/claim）；加拿大自治领、澳大利亚联邦、新西兰殖民地（政体 → polity）；工艺美术运动、新艺术运动（运动 → term）；加拿大国家博览会、地区农业博览会、潘趣系列（展览系列 → term）；“殖民地时期”“自治领时期”原文未作为分期名使用，不建 term
+第14章-加拿大-澳大利亚和新西兰.md,652,judge,work（infrastructure）,infrastructure,| 加拿大太平洋铁路公司 | institution + work | 公司 → institution（company）；铁路线 → work（infrastructure） | 组织与建成物分离 |
+第14章-加拿大-澳大利亚和新西兰.md,661,prose,系列 → term,系列 → series,| 《墨尔本潘趣》 | publication + term | 刊物 → publication；“潘趣”系列 → term（exhibition/periodical series） | 单刊与系列分离 |
+第14章-加拿大-澳大利亚和新西兰.md,665,prose,系列 → term,系列 → series,| 加拿大国家博览会 | term + event | 年度系列 → term；具体某届 → event | 系列与单届分离 |
+第14章-加拿大-澳大利亚和新西兰.md,675,judge,work（ship）,device,| 瓦卡奥拉 | term + work | 船型 → term；图 14.15 那艘 → work（ship） | 类型与个体分离 |
+第14章-加拿大-澳大利亚和新西兰.md,677,judge,work（vehicle）,device,| 弗菲水车 | work + term | 具体产品 → work（vehicle）；类型 → term | 同上 |
+第14章-加拿大-澳大利亚和新西兰.md,678,judge,term（brand）,symbol,| 比利茶 | term + work | 品牌 → term（brand）；彩图 51 广告 → work（poster）；比利壶 → work/term | 品牌、广告、器物三分 |
+第14章-加拿大-澳大利亚和新西兰.md,678,prose,品牌 → term,品牌 → symbol,| 比利茶 | term + work | 品牌 → term（brand）；彩图 51 广告 → work（poster）；比利壶 → work/term | 品牌、广告、器物三分 |
+第14章-加拿大-澳大利亚和新西兰.md,679,judge,work（logo）,symbol,| 澳大利亚国徽 | work + term | 具体徽章 → work（logo）；袋鼠/鸸鹋图像母题 → term | 具体标志与母题分离 |
+第14章-加拿大-澳大利亚和新西兰.md,694,judge,term（period）,period,10. **自治与联邦成立**：1867 年加拿大联邦成立、1901 年澳大利亚联邦成立 → event（founding）；加拿大自治领、澳大利亚联邦 → polity；不把“联邦成立”当 term（period）。
+第15章-其他地区的初步工业化.md,385,judge,work（machine）,device,**不能算 procedure**：印刷机、平版印刷机、蒸汽机、缝纫机、织机、电报机 → work（machine）；“平版印刷”“照相平版”“铸字”作为技术名 → term（technology）；设计教育制度、课程体系 → term / institution。
+第15章-其他地区的初步工业化.md,451,prose,系列 → term,系列 → series,**不能算 event**：工业化、现代化、城市化、西化、殖民主义、商业化、技术引进（长期过程 → topic/claim）；江户时代、明治时代、殖民时代（时期 → term）；清朝、恺加王朝（朝代 → term）；德川幕府、明治日本、清帝国、奥斯曼帝国（政权 → polity）；浮世绘、日本主义、东方主义（风格／类型 → term）；世界博览会、国家博览会
+第15章-其他地区的初步工业化.md,451,prose,时期 → term,时期 → period,**不能算 event**：工业化、现代化、城市化、西化、殖民主义、商业化、技术引进（长期过程 → topic/claim）；江户时代、明治时代、殖民时代（时期 → term）；清朝、恺加王朝（朝代 → term）；德川幕府、明治日本、清帝国、奥斯曼帝国（政权 → polity）；浮世绘、日本主义、东方主义（风格／类型 → term）；世界博览会、国家博览会
+第15章-其他地区的初步工业化.md,506,judge,term（period）,period,| 德川幕府 | polity + institution + period | polity（regime）；江户时代 → term（period） | 政权整体与时期分离 |
+第15章-其他地区的初步工业化.md,510,judge,term（period）,period,| 明治维新 | event + term | event；明治时代 → term（period） | 单次变革与时代分期分离 |
+第15章-其他地区的初步工业化.md,524,judge,work（vehicle）,device,| 人力车 | term + work | 车类型 → term；图 15.05 → work（vehicle） | 同上 |
+第15章-其他地区的初步工业化.md,526,judge,term（brand）,symbol,| 雪茄商标 | term + work | 商标类型 → term；彩图 53 → work；品牌名 → term（brand） | 类型、具体图样、品牌三分 |
+第15章-其他地区的初步工业化.md,528,judge,term（brand）,symbol,| H.阿普曼 | institution + term | 公司 → institution；“阿普曼”品牌 → term（brand） | 组织与品牌分离 |
+第15章-其他地区的初步工业化.md,528,prose,品牌 → term,品牌 → symbol,| H.阿普曼 | institution + term | 公司 → institution；“阿普曼”品牌 → term（brand） | 组织与品牌分离 |
+第15章-其他地区的初步工业化.md,532,judge,work（ship）,device,| 江南制造局 | institution + work | 机构 → institution；1868 年蒸汽船 → work（ship） | 组织与产品分离 |
+第15章-其他地区的初步工业化.md,533,judge,work（infrastructure）,infrastructure,| 施耐德公司 | institution + work | 公司 → institution；智利铁路 → work（infrastructure） | 组织与建成物分离 |
+第15章-其他地区的初步工业化.md,536,judge,term（style）,movement,| 日本主义 | term + place | term（style）；日本 → place | 风格名与地名分离 |
+第15章-其他地区的初步工业化.md,538,judge,term（style）,movement,| 中国风格 | term + place | term（style）；中国 → place；具体外销瓷 → work | 三者分离 |
+第15章-其他地区的初步工业化.md,556,judge,term（style）,movement,15. **“日本风”与“日本主义”**：原文“在法国则被称为日本风”，即 Japonisme；标准名“日本主义”，别名“日本风”，归 term（style），不建 event／culture；“东方主义”同理。
+第15章-其他地区的初步工业化.md,557,judge,term（style）,movement,16. **“中国风格”**：原文只作“对中国风格进行商业调整”，未出现“中国风（chinoiserie）”专名；按 term（style）收录并注明原文表述，不擅自补英文名。
+第16章-亚非地区及前工业化国家.md,343,judge,work（machine）,device,**不能算 procedure**：铁路、蒸汽机车、金属活字、平版印刷术作为知识体系 → term（technology）；印刷机、织机、陶轮等装置 → work（machine）；“工业艺术”“手工艺”作为行业/知识门类 → term。
+第16章-亚非地区及前工业化国家.md,343,prose,装置 → work,装置 → device,**不能算 procedure**：铁路、蒸汽机车、金属活字、平版印刷术作为知识体系 → term（technology）；印刷机、织机、陶轮等装置 → work（machine）；“工业艺术”“手工艺”作为行业/知识门类 → term。
+第16章-亚非地区及前工业化国家.md,451,prose,品牌 → term,品牌 → symbol,| 皮尔斯肥皂 | term + institution + work | 品牌 → term；公司 → institution；广告 → work | 品牌、公司、广告三分 |
+第16章-亚非地区及前工业化国家.md,452,prose,品牌 → term,品牌 → symbol,| 普兰巧克力 | term + institution + work | 品牌 → term；公司 → institution；交易卡广告 → work | 同上 |
+第16章-亚非地区及前工业化国家.md,465,judge,term（style）,movement,| 新艺术运动 | term + event | term（style）；1900 巴黎博览会、河内博览会 → event | 风格与博览会分离 |
+第17章-欧美现代设计.md,862,prose,装置 → work,装置 → device,| 自动文字切割器、铸排机、收银机 | 装置 → work |
+第17章-欧美现代设计.md,926,judge,term（period）,period,| 1900—1917 年、20 世纪初期、19 世纪 80 年代 | 时期 → term（period） |
+第17章-欧美现代设计.md,926,prose,时期 → term,时期 → period,| 1900—1917 年、20 世纪初期、19 世纪 80 年代 | 时期 → term（period） |
+第17章-欧美现代设计.md,931,prose,时期 → term,时期 → period,| 巴黎世界博览会作为“博览会时代” | 系列/时期 → term；1900 年那一届才是 event |
+第17章-欧美现代设计.md,963,judge,term（period）,period,| 时期 | 1900—1917 年、20 世纪初期、19 世纪 80 年代、一战前 | term（period） |
+第17章-欧美现代设计.md,971,judge,work（machine）,device,| 装置/设备 | 自动文字切割器、铸排机、收银机、自动贩卖机、时间记录仪、听写机 | work（machine） |
+第17章-欧美现代设计.md,987,prose,品牌 → term,品牌 → symbol,| 本茨/奔驰 | person + brand + work | 卡尔·本茨 → person；奔驰品牌 → term；三轮机动车 → work | 人名、品牌、车型分离 |
+第17章-欧美现代设计.md,988,judge,work（logo）,symbol,| 米其林 | person + institution + work + publication | 兄弟 → person；公司 → institution；橡胶人 → work（logo）；指南 → publication | 四名四实体 |
+第18章-先锋派的艺术与文学.md,12,judge,term(design_movement),movement,1. **“先锋派”是总概念，不是事件、不是文化**：`term(design_movement)`，其下各国变体（表现主义、立体主义、未来主义、旋涡主义、达达主义等）各自建 `term(design_movement)`，不建 event/culture。
+第18章-先锋派的艺术与文学.md,12,judge,term(design_movement),movement,1. **“先锋派”是总概念，不是事件、不是文化**：`term(design_movement)`，其下各国变体（表现主义、立体主义、未来主义、旋涡主义、达达主义等）各自建 `term(design_movement)`，不建 event/culture。
+第18章-先锋派的艺术与文学.md,213,judge,term(design_movement),movement,| 达达、达达主义、达达运动 | 运动名，归 `term(design_movement)`；本章无“达达俱乐部”专名 |
+第18章-先锋派的艺术与文学.md,675,judge,term(period),period,| 工业革命 | 简介“19 世纪后期工业革命” | term(period) | 跨章复用；本章只作背景 |
+第18章-先锋派的艺术与文学.md,692,judge,term(style),movement,| 立体主义 | 运动 + 阶段 + 理论书 | 运动 → term；分析/综合阶段 → term(style)；《立体主义画家》→ publication | 同名不同层面 |
+第18章-先锋派的艺术与文学.md,703,judge,work(logo),symbol,| 马里内蒂 | 人 + 运动 + 宣言 + 文具 | 人 → person；运动 → term；宣言 → publication；文具 → work(logo) | 人与物、文本分离 |
+第18章-先锋派的艺术与文学.md,730,judge,term(design_movement),movement,1. **“先锋派”是总概念**：`term(design_movement)`，统摄表现主义、立体主义、未来主义、旋涡主义、达达主义等；不建 event、不建 culture。各国变体各自建 term，并用 `related_terms` 指向先锋派。
+第18章-先锋派的艺术与文学.md,731,judge,term(style),movement,2. **运动名与节点分离**：运动本体 → term；成立/创刊/首次发表/首次展览 → event；纲领文本 → publication；运动的形式惯例 → term(style)。同一名词可在三四个类型中分列，不合并。
+第18章-先锋派的艺术与文学.md,747,judge,term(design_movement),movement,| 1 | 先锋派单列 | 全章 | 在通用规则 §7 增“avant-garde → term(design_movement)，统摄各国先锋派运动；不建 event/culture” |
+第19章-第一次世界大战.md,382,judge,term（period）,period,| 时代短语 | 停战时期 | term（period）待考；本章仅作时间状语 |
+第19章-第一次世界大战.md,418,prose,装置→work,装置→device,| 25 | 射击电动协调装置 | work + procedure | 装置→work；同步射击方法→procedure | 装置与方法分离 |
+第20章-苏联.md,13,judge,term（design_movement）,movement,3. **本章重点判定**：俄罗斯帝国 / 俄国临时政府 / RSFSR / USSR → polity；俄国、苏俄、苏联作为地理区域 → place；“布尔什维克”“共产党”作为组织 → institution（party），其执政国家 → polity；“红军” → institution（armed_forces），白军 → term（无统一指挥的军事
+第20章-苏联.md,625,judge,work（machine）,device,| 幻灯机、印刷机、摄影机 | 装置 → work（machine） |
+第20章-苏联.md,625,prose,装置 → work,装置 → device,| 幻灯机、印刷机、摄影机 | 装置 → work（machine） |
+第20章-苏联.md,686,judge,term（period）,period,| 战时共产主义、新经济政策（作为时期） | 时期 → “不属于 17 类”/term（period）；实施节点另建 event（新经济政策、战时共产主义均已建） |
+第20章-苏联.md,688,prose,运动/风格 → term,运动/风格 → movement,| 至上主义、构成主义、生产艺术 | 运动/风格 → term |
+第20章-苏联.md,722,judge,term（period）,period,| 时期 | 战时共产主义（1918—1921）、新经济政策时期（1921—1928）、第一个五年计划时期、20 世纪 20 年代 | term（period）或 topic |
+第20章-苏联.md,745,judge,work（ship）,device,| 红军/红星 | institution + work | 军队 → institution；红星标志 → work（logo）；红星号船 → work（ship） | 组织与符号、舰船分离 |
+第20章-苏联.md,745,judge,work（logo）,symbol,| 红军/红星 | institution + work | 军队 → institution；红星标志 → work（logo）；红星号船 → work（ship） | 组织与符号、舰船分离 |
+第20章-苏联.md,745,prose,标志 → work,标志 → symbol,| 红军/红星 | institution + work | 军队 → institution；红星标志 → work（logo）；红星号船 → work（ship） | 组织与符号、舰船分离 |
+第20章-苏联.md,746,judge,work（logo）,symbol,| 锤子与镰刀 | work + term | 具体标志 → work（logo）；符号概念 → term | 概念与实物分离 |
+第20章-苏联.md,746,prose,标志 → work,标志 → symbol,| 锤子与镰刀 | work + term | 具体标志 → work（logo）；符号概念 → term | 概念与实物分离 |
+第20章-苏联.md,747,judge,work（ship）,device,| 红星 | work + term + work | 红军象征标志 → work；红星号船 → work（ship）；“红军星”糖果 → work（packaging） | 同名三物，分别建条 |
+第20章-苏联.md,747,prose,标志 → work,标志 → symbol,| 红星 | work + term + work | 红军象征标志 → work；红星号船 → work（ship）；“红军星”糖果 → work（packaging） | 同名三物，分别建条 |
+第21章-魏玛德国.md,597,judge,work（machine）,device,| 胶印机、冲压机、相机 | 装置 → work（machine） |
+第21章-魏玛德国.md,597,prose,装置 → work,装置 → device,| 胶印机、冲压机、相机 | 装置 → work（machine） |
+第21章-魏玛德国.md,643,judge,term（period）,period,| 魏玛时期、20 世纪 20 年代 | 时期 → term（period） |
+第21章-魏玛德国.md,643,prose,时期 → term,时期 → period,| 魏玛时期、20 世纪 20 年代 | 时期 → term（period） |
+第21章-魏玛德国.md,678,judge,term（period）,period,| 时期 | 魏玛时期、20 世纪 20 年代、魏玛文化的 14 年 | term（period） |
+第21章-魏玛德国.md,696,judge,term（style）,movement,| 包豪斯 | institution + term + event | 学校 → institution；风格 → term（style）；1923 展 → event | 一名三面，必须拆三条 |
+第21章-魏玛德国.md,718,judge,work（vehicle）,device,| 树蛙 | work + institution 产品 | 车型 → work（vehicle）；欧宝公司 → institution | 产品与厂商分离 |
+第22章-法国.md,421,prose,品牌 → term,品牌 → symbol,| 大西洋航线 | 航线作为服务/品牌 → term；不建 place |
+第22章-法国.md,774,prose,装置 → work,装置 → device,| 喷笔、铸字机、风洞 | 装置 → work（machine/tool） |
+第22章-法国.md,831,judge,term（period）,period,| 两次世界大战之间、战后时期 | 时期 → term（period） |
+第22章-法国.md,831,prose,时期 → term,时期 → period,| 两次世界大战之间、战后时期 | 时期 → term（period） |
+第22章-法国.md,884,judge,term（style）,movement,| 装饰艺术 | event + term + term | 1925 年博览会 → event；Art Deco 风格 → term（style）；装饰艺术门类 → term（concept） | 一名三面，必须拆三条 |
+第22章-法国.md,886,judge,term（movement_style）,movement,| 法国风格派 | term + institution | 原文节标题所指巴黎接受的风格派分支 → term（movement_style） | 无组织、无章程 |
+第22章-法国.md,896,judge,work（ship）,device,| 诺曼底号 | work + work | 船舶 → work（ship）；主沙龙/晚宴厅/等候厅 → work（interior），`part_of` 船舶 | 整体与局部不合并 |
+第22章-法国.md,908,judge,work（logo）,symbol,| 米其林 | institution + work + furniture | 公司 → institution；米其林人 → work（logo）；“米其林宝宝”座椅 → work（furniture） | 公司、商标、产品三分 |
+第22章-法国.md,933,judge,term（style）,movement,| 2 | “装饰艺术”三义 | 1925 年博览会 → event；Art Deco 风格 → term（style）；装饰艺术门类 → term（concept） | 已有规则，本章确认并补“门类义” |
+第23章-英国.md,733,prose,装置 → work,装置 → device,| 印刷机、铸字机、喷枪 | 装置 → work（machine/tool） |
+第23章-英国.md,799,judge,term（period）,period,| 两次世界大战期间、20 世纪 20—30 年代 | 时期 → term（period） |
+第23章-英国.md,799,prose,时期 → term,时期 → period,| 两次世界大战期间、20 世纪 20—30 年代 | 时期 → term（period） |
+第23章-英国.md,833,judge,term（period）,period,| 时期 | 两次世界大战期间、20 世纪 20—30 年代、战后、19 世纪 | term（period） |
+第23章-英国.md,841,judge,term（brand）,symbol,| 品牌 | 红犀牛、壳牌、吉尼斯、保卫尔、Bestlite、辛普森·皮卡迪利 | term（brand）；公司 → institution |
+第23章-英国.md,868,judge,term（brand）,symbol,| 红犀牛 | term（brand）+ institution + work | 品牌 → term；Ecko 公司 → institution；AD-65 → work | 品牌、公司、产品三分 |
+第23章-英国.md,868,prose,品牌 → term,品牌 → symbol,| 红犀牛 | term（brand）+ institution + work | 品牌 → term；Ecko 公司 → institution；AD-65 → work | 品牌、公司、产品三分 |
+第23章-英国.md,876,prose,品牌 → term,品牌 → symbol,| 壳牌 | institution + work + term | 公司 → institution；海报 → work；品牌 → term | 公司、广告、品牌分离 |
+第23章-英国.md,916,prose,系列 → term,系列 → series,| 8 | 展览四分 | 单届 → event；系列 → term；场馆 → institution；展陈设计 → work | 已有规则，本章确认 |
+第24章-西欧与南欧.md,1029,judge,term（design_movement）,movement,| 风格派、7艺术 | 运动 → term（design_movement），不因同名期刊而建 institution |
+第24章-西欧与南欧.md,1065,prose,装置 → work,装置 → device,| 陶轮、机器、印刷机 | 装置 → work |
+第24章-西欧与南欧.md,1135,judge,term（period）,period,| 两次世界大战期间、20 世纪 20—30 年代、第二共和国时期、佛朗哥时期 | 时期 → term（period） |
+第24章-西欧与南欧.md,1135,prose,时期 → term,时期 → period,| 两次世界大战期间、20 世纪 20—30 年代、第二共和国时期、佛朗哥时期 | 时期 → term（period） |
+第24章-西欧与南欧.md,1136,prose,运动/风格 → term,运动/风格 → movement,| 风格派、7艺术、新版面、装饰艺术 | 运动/风格 → term |
+第24章-西欧与南欧.md,1173,judge,term（period）,period,| 西班牙第二共和国“时期” | 时期 → term（period）；政权 → polity |
+第24章-西欧与南欧.md,1173,prose,时期 → term,时期 → period,| 西班牙第二共和国“时期” | 时期 → term（period）；政权 → polity |
+第24章-西欧与南欧.md,1181,judge,term（period）,period,| 时期 | 两次世界大战期间、20 世纪 20—30 年代、第二共和国时期、佛朗哥时期、战后 | term（period） |
+第24章-西欧与南欧.md,1199,judge,term（design_movement）,movement,| 风格派 | term + publication + institution | 运动 → term（design_movement）；《风格》→ publication；团体无正式章程，不另建 institution | 一名多面，运动与机关刊分离 |
+第24章-西欧与南欧.md,1202,judge,term（style）,movement,| 《曲折》/Wendingen | publication + term | 期刊 → publication；曲折风格 → term（style） | 刊物与风格分离 |
+第24章-西欧与南欧.md,1203,judge,term（school_of_thought）,movement,| 阿姆斯特丹学派 | term + institution | 学派 → term（school_of_thought）；建筑师群体无章程 | 不建 institution |
+第24章-西欧与南欧.md,1207,judge,term（style）,movement,| 装饰艺术 | term + event + work | 风格 → term（style）；1925 博览会 → event；装饰艺术大楼 → work | 三名三实体 |
+第24章-西欧与南欧.md,1209,judge,term（design_movement）,movement,| 西班牙现代主义 | term | 加泰罗尼亚 Modernisme → term（design_movement）；与“现代主义”总类分条 | 同名不同指 |
+第24章-西欧与南欧.md,1227,judge,work（aircraft）,device,| 福克 | institution + work | 公司 → institution；三翼机/F-7/7B → work（aircraft） | 厂商与产品分离 |
+第24章-西欧与南欧.md,1269,judge,work（aircraft）,device,| 17 | 普鲁士、德国“福克三翼飞机” | 具体型号 → work（aircraft）；“三翼飞机”类型名 → term | 否 |
+第25章-中欧和东欧.md,490,judge,term（school_of_thought）,movement,| 克拉科夫学校、克拉科夫学派 | 原文称“志趣相投的艺术家所组成的松散体系”，无章程与成员名册 → term（school_of_thought） |
+第25章-中欧和东欧.md,491,judge,term（movement_style）,movement,| 维也纳分离派 | 艺术运动 → term（movement_style），不是组织 |
+第25章-中欧和东欧.md,1003,prose,装置 → work,装置 → device,| 陶轮、织机、印刷机 | 装置 → work（本章未单列具体机器） |
+第25章-中欧和东欧.md,1071,judge,term（period）,period,| 两次世界大战间期、分割时期、双君主制 | 时期 → term（period） |
+第25章-中欧和东欧.md,1071,prose,时期 → term,时期 → period,| 两次世界大战间期、分割时期、双君主制 | 时期 → term（period） |
+第25章-中欧和东欧.md,1120,judge,term（period）,period,| 时期 | 两次世界大战间期、分割时期、双君主制、20 世纪 20—30 年代 | term（period） |
+第25章-中欧和东欧.md,1145,judge,term（period）,period,| 奥匈帝国 | polity + period | 政权 → polity；双君主制 → term（period） | 政权与时期分离 |
+第25章-中欧和东欧.md,1160,judge,term（school_of_thought）,movement,| 克拉科夫学校 | term + institution | 松散体系 → term（school_of_thought）；克拉科夫工作坊/应用艺术学会/华沙美术学院 → institution | 原文明确“松散体系” |
+第25章-中欧和东欧.md,1239,judge,term（school_of_thought）,movement,5. “克拉科夫学校”归 term（school_of_thought），组织载体另列 institution。
+第26章-斯堪的纳维亚.md,605,judge,work（machine）,device,| 陶轮、织机、压机 | 装置 → work（machine），本章未单列 |
+第26章-斯堪的纳维亚.md,605,prose,装置 → work,装置 → device,| 陶轮、织机、压机 | 装置 → work（machine），本章未单列 |
+第26章-斯堪的纳维亚.md,652,judge,term（period）,period,| 两次世界大战期间、20 世纪 20/30 年代 | 时期 → term（period） |
+第26章-斯堪的纳维亚.md,652,prose,时期 → term,时期 → period,| 两次世界大战期间、20 世纪 20/30 年代 | 时期 → term（period） |
+第26章-斯堪的纳维亚.md,728,judge,work（logo）,symbol,| 宾斯保尔 | person + work | 人 → person；嘉士伯标志 → work（logo） | 人与作品分离 |
+第26章-斯堪的纳维亚.md,728,prose,标志 → work,标志 → symbol,| 宾斯保尔 | person + work | 人 → person；嘉士伯标志 → work（logo） | 人与作品分离 |
+第26章-斯堪的纳维亚.md,763,judge,term（style）,movement,| 19 | “瑞典恩典” | 尚德 1933 年提出的批评术语 → term（style），不建 event | 否 |
+第27章-意大利-德国-苏联和葡萄牙.md,339,judge,term（brand）,symbol,| 多姆斯·诺娃 | Domus Nova | brand | —— 品牌 → term（brand）；不建 institution |
+第27章-意大利-德国-苏联和葡萄牙.md,339,prose,品牌 → term,品牌 → symbol,| 多姆斯·诺娃 | Domus Nova | brand | —— 品牌 → term（brand）；不建 institution |
+第27章-意大利-德国-苏联和葡萄牙.md,460,prose,运动/风格 → term,运动/风格 → movement,| 未来主义、第二未来主义、飞机未来主义、自由风格、鲜花样式 | 运动/风格 → term |
+第27章-意大利-德国-苏联和葡萄牙.md,463,prose,系列 → term,系列 → series,| 法西斯革命展、三年展、葡萄牙世界博览会 | 单次展览 → event；系列 → term |
+第27章-意大利-德国-苏联和葡萄牙.md,814,prose,载体 → work,载体 → carrier,| “Quaderni”作为笔记本实物 | 载体 → work；文本系列才是 publication |
+第27章-意大利-德国-苏联和葡萄牙.md,916,judge,work（logo）,symbol,| 卐字党旗、束棒党徽 | 具体标志 → work（logo） |
+第27章-意大利-德国-苏联和葡萄牙.md,916,prose,标志 → work,标志 → symbol,| 卐字党旗、束棒党徽 | 具体标志 → work（logo） |
+第27章-意大利-德国-苏联和葡萄牙.md,957,judge,work（machine）,device,| 印刷机、风道、织布机 | 装置 → work（machine） |
+第27章-意大利-德国-苏联和葡萄牙.md,957,prose,装置 → work,装置 → device,| 印刷机、风道、织布机 | 装置 → work（machine） |
+第27章-意大利-德国-苏联和葡萄牙.md,1035,judge,term（period）,period,| 大清洗（作为恐怖氛围的长期状态） | 无精确起止，宜 term（period）；仅“1930 年代末—1941”作节点时可建 event |
+第27章-意大利-德国-苏联和葡萄牙.md,1036,prose,时期 → term,时期 → period,| 魏玛时期、20 世纪 30 年代 | 时期 → term |
+第27章-意大利-德国-苏联和葡萄牙.md,1038,prose,系列 → term,系列 → series,| 三年展（作为系列） | 系列 → term/event series；各届才是 event |
+第27章-意大利-德国-苏联和葡萄牙.md,1077,judge,term（period）,period,| 时期 | 魏玛时期、20 世纪 30 年代、原型设计期、大清洗（长期状态） | term（period） |
+第27章-意大利-德国-苏联和葡萄牙.md,1084,judge,work（logo）,symbol,| 象征符号 | 法西斯束棒、卐字、纳粹党旗、锤子与镰刀式徽记 | term（symbol）＋具体应用 work（logo） |
+第27章-意大利-德国-苏联和葡萄牙.md,1102,judge,work（vehicle）,device,| 巴利拉 | institution + work + work + 人名 | 青年组织 → institution；巴利拉收音机 → work（appliance）；菲亚特 508“巴利拉” → work（vehicle）；另为 18 世纪热那亚青年之名，作命名来源 | 一名三实，逐条建；不建“巴利拉”泛条 |
+第27章-意大利-德国-苏联和葡萄牙.md,1103,judge,work（logo）,symbol,| 法西斯束棒 | term + work | 符号概念 → term（symbol）；1926 年党徽 → work（logo） | 概念与具体标志分离 |
+第27章-意大利-德国-苏联和葡萄牙.md,1105,judge,term（movement_style）,movement,| 20 世纪艺术运动 | term + institution | 风格/运动 → term（movement_style）；有成员的团体 → institution | 同一名称两建模，须注 relation |
+第27章-意大利-德国-苏联和葡萄牙.md,1114,judge,work（vehicle）,device,| 大众汽车 | institution + work | 公司 → institution；KdF 轿车 → work（vehicle） | 厂商与车型分离 |
+第27章-意大利-德国-苏联和葡萄牙.md,1115,judge,work（aircraft）,device,| 兴登堡号 | work + work | 飞艇 → work（aircraft）；内舱 → work（interior） | 两个 work，不合并 |
+第27章-意大利-德国-苏联和葡萄牙.md,1125,judge,term（brand）,symbol,| 多姆斯·诺娃 | term + work | 品牌 → term（brand）；具体家具 → work（furniture） | 品牌与产品分离 |
+第27章-意大利-德国-苏联和葡萄牙.md,1125,prose,品牌 → term,品牌 → symbol,| 多姆斯·诺娃 | term + work | 品牌 → term（brand）；具体家具 → work（furniture） | 品牌与产品分离 |
+第27章-意大利-德国-苏联和葡萄牙.md,1130,judge,term（period）,period,| 大清洗 | event + term | 有起止的清洗 → event；恐怖氛围长期状态 → term（period） | 两种指称分列 |
+第27章-意大利-德国-苏联和葡萄牙.md,1173,judge,term（period）,period,| 29 | 大清洗 | 原文无精确起止，暂作 event（campaign）+ 备注，或降为 term（period） | 待定 |
+第28章-美国.md,789,judge,term（style）,movement,| 流线型 | term + procedure + technology | 风格 → term（style）；流线化造型 → procedure；空气动力学 → term（technology） | 一名三面，原文分别讨论 |
+第28章-美国.md,790,judge,term（movement_style）,movement,| 现代主义 | term + event + culture | term（movement_style）；“现代主义（modernistic）”贬义用法另作 term（concept） | 风格名不建 event/culture |
+第28章-美国.md,791,judge,term（style）,movement,| 国际风格 | term + event | term（style）；1932 年“国际主义风格展” → event | 风格与展览分离 |
+第28章-美国.md,792,judge,term（style）,movement,| 装饰艺术 | term + event | term（style）；1925 年巴黎博览会 → event | 风格与博览会分离 |
+第28章-美国.md,795,prose,系列 → term,系列 → series,| 纽约世界博览会 | event + work + term | 那一届 → event；三角塔和球体等 → work；“世界博览会”系列 → term | 事件/场馆/系列三分 |
+第28章-美国.md,809,judge,term（style）,movement,"| 拉塞尔·赖特 | person + work + term | 设计师 → person；“美国现代家具”系列 → work；""美国现代风格"" → term（style） | 人、产品线、风格三分 |"
+第28章-美国.md,864,judge,term（style）,movement,4. **国际风格/国际主义风格**：原文“国际主义风格（International Style）”与“国际风格”混用，按同一 term（style）合并，别名收全；1932 年“国际主义风格展”另建 event。
+第29章-拉丁美洲-古巴-墨西哥和巴西.md,627,judge,term（style）,movement,| 装饰艺术风格 | term（style） |
+第29章-拉丁美洲-古巴-墨西哥和巴西.md,950,judge,term（period）,period,| 波费里奥时代、新国家体制（作为时期） | term（period）/ polity |
+第29章-拉丁美洲-古巴-墨西哥和巴西.md,997,judge,term（period）,period,| 政权体制名 | Estado Novo | polity（regime）；作时期义时另建 term（period） |
+第29章-拉丁美洲-古巴-墨西哥和巴西.md,1011,judge,term（style）,movement,| 7 | 装饰艺术 | term + event | 风格→term（style）；1925 年博览会→event | 同名两义 |
+第30章-拉丁美洲-智利-阿根廷.md,725,judge,term（movement_style）,movement,- **地域主义 / 土著主义**：原文明确讨论“地域主义及其反对意见”“土著设计研究”“土著遗产”，是风格/思想主张 → term（movement_style），不建 culture，也不建 institution；其载体（菲加里课程、区域艺术展）另作 procedure / event。
+第30章-拉丁美洲-智利-阿根廷.md,726,judge,term（movement_style）,movement,- **普兰西莫**：乌拉圭现代艺术运动，源于塞尚的平面化技法 → term（movement_style），不建 institution；美术圈是机构，两者分离。
+第30章-拉丁美洲-智利-阿根廷.md,728,judge,term（style）,movement,- **装饰艺术**：风格 → term（style），与 1925 年巴黎博览会（event）、智利 1930 年代广告（work）分离；跨章复用。
+第30章-拉丁美洲-智利-阿根廷.md,730,judge,work（vehicle）,device,- **colectivo**：车型/交通方式 → term（vehicle_type）；1928 年那批以雪佛兰底盘改装的车辆 → work（vehicle）。
+第30章-拉丁美洲-智利-阿根廷.md,731,judge,work（machine）,device,- **term vs procedure**：照相凸版印刷术、平版印刷、丝网印刷作为技术名 → term（technology）；具体制版、印刷动作 → procedure；“印刷机”“莱诺铸排机” → work（machine）。
+第30章-拉丁美洲-智利-阿根廷.md,756,judge,work（machine）,device,**不能算 procedure**：印刷机、莱诺铸排机 → work（machine）；“印刷术”“标准化”“科学管理”作为知识体系 → term；广告公司、印刷所 → institution。
+第30章-拉丁美洲-智利-阿根廷.md,868,judge,work（logo）,symbol,| 品牌 | 提斯福瑞倪、克洛赞、洛斯·安第斯、弗里斯克拉、北美印第安人、季里奥、阿尔帕戈塔斯、力士、拜耳、壳牌、红旗香烟、蒙得维的亚、维多利亚、拉巴斯、唐佩佩、圣拉斐尔·奎因、巴可葡萄酒 | term（brand，待登记）；其图形商标 → work（logo） |
+第30章-拉丁美洲-智利-阿根廷.md,896,judge,term（style）,movement,| 装饰艺术学校 | institution + term（装饰艺术风格） | 1907 年学校 → institution；风格 → term（style） | 机构与风格分离 |
+第30章-拉丁美洲-智利-阿根廷.md,916,judge,work（vehicle）,device,| 何塞·曼努埃尔·巴尔梅斯达机车 | person（巴尔梅斯达） | work（vehicle） | 机车以总统命名，不是人 |
+第30章-拉丁美洲-智利-阿根廷.md,923,judge,work（logo）,symbol,| 商标 | work + term | 具体商标图形 → work（logo）；商标制度/类型 → term | 同上 |
+第30章-拉丁美洲-智利-阿根廷.md,940,judge,work（machine）,device,| 莱诺铸排机 | procedure + work | work（machine） | 装置不是方法 |
+第30章-拉丁美洲-智利-阿根廷.md,953,judge,term（movement_style）,movement,9. **普兰西莫、极端主义 → term（movement_style）**：前者是乌拉圭现代艺术运动，后者是西班牙文学运动在乌拉圭的回响；均不建 institution，也不建 event。
+第30章-拉丁美洲-智利-阿根廷.md,958,judge,work（logo）,symbol,14. **海报/广告/商标三层**：具体海报与广告 → work（poster / graphic）；海报、明信片、商标作为媒介/类型 → term（graphic_genre）；品牌名 → term（brand，待登记）；图形商标 → work（logo）。
+第30章-拉丁美洲-智利-阿根廷.md,961,judge,work（machine）,device,17. **技术/工艺/装置三分**：照相凸版印刷术、平版印刷、丝网印刷、麻胶版画作为技术名 → term（technology）；制版与印刷动作 → procedure；印刷机、莱诺铸排机 → work（machine）。装配线、科学管理、标准化按跨章既有判定（procedure / term）。
+第31章-英联邦国家.md,1022,judge,work（machine）,device,| 印刷机、铸排机、制版机 | work（machine） |
+第31章-英联邦国家.md,1086,prose,运动/风格 → term,运动/风格 → movement,| 现代主义、装饰艺术、工艺美术运动、新艺术 | 运动/风格 → term |
+第31章-英联邦国家.md,1088,judge,term（period）,period,| “两次世界大战期间”“联邦时期” | 分期短语 → term（period） |
+第31章-英联邦国家.md,1144,judge,work（infrastructure）,infrastructure,| 加拿大太平洋铁路公司 | institution + work | 公司 → institution；铁路线 → work（infrastructure） | 组织与建成物分离 |
+第31章-英联邦国家.md,1164,judge,term（brand）,symbol,| 鹬鸵 | term + publication + work | 鸟/图形母题 → term；《鹬鸵》杂志 → publication；鹬鸵鞋油 → term（brand）/ work（packaging） | 一词四指，分别建 |
+第31章-英联邦国家.md,1165,judge,term（brand）,symbol,| 提基 | term + work | 波利尼西亚木雕母题 → term；提基培根海报 → work；提基品牌 → term（brand） | 母题、品牌、海报三分 |
+第31章-英联邦国家.md,1165,prose,品牌 → term,品牌 → symbol,| 提基 | term + work | 波利尼西亚木雕母题 → term；提基培根海报 → work；提基品牌 → term（brand） | 母题、品牌、海报三分 |
+第31章-英联邦国家.md,1176,prose,系列 → term,系列 → series,| 加拿大国家展览 | event + term | 1879 年创立 → event；年度系列 → term | 单次创立与系列分离 |
+第31章-英联邦国家.md,1191,judge,term（style）,movement,| 8 | 装饰艺术的多种写法 | “装饰艺术”“Art Deco”“艺术装饰风格”“art moderne”“moderne”“现代装饰艺术”合并为一条 term（style），别名全收；与“瑞典现代”“使命风格”分列 | 适用 §17，无需回写 |
+第32章-近东及中东地区.md,334,prose,系列 → term,系列 → series,| 犹太复国主义大会 | 系列 → term（conference_series）；单届 → event，不建 institution |
+第32章-近东及中东地区.md,827,judge,term（period）,period,| 坦志麦特、托管时期、两次世界大战期间、20 世纪 30 年代 | term（period），不是单次事件 |
+第32章-近东及中东地区.md,884,judge,term（period）,period,| 时代/时期短语 | 坦志麦特、托管时期、两次世界大战期间、20 世纪 30 年代、礼萨王国时期 | term（period），不建 event |
+第32章-近东及中东地区.md,924,prose,系列 → term,系列 → series,| 28 | 犹太复国主义大会 | term + event | 系列 → term（conference_series）；第 5、7 届 → event | 系列与单届分离 |
+第32章-近东及中东地区.md,937,judge,term（period）,period,| 41 | 坦志麦特 | event + period | term（period） | 长期改革期，无单一节点 |
+第33章-非洲.md,211,judge,work（logo）,symbol,| 比登（Bibendum） | 商标形象 → work（logo），不建 person |
+第33章-非洲.md,637,judge,work（manuscript）,carrier,| 古埃塞俄比亚圣经实物 | 载体 → work（manuscript） |
+第33章-非洲.md,637,prose,载体 → work,载体 → carrier,| 古埃塞俄比亚圣经实物 | 载体 → work（manuscript） |
+第33章-非洲.md,638,prose,载体 → work,载体 → carrier,| 恩乔亚手稿 | 物质载体 → work；其文本内容可另建 publication |
+第33章-非洲.md,871,prose,装置 → work,装置 → device,| 鼓风炉、风箱、压油机、缝纫机 | 装置 → work（machine/tool） |
+第33章-非洲.md,872,prose,装置 → work,装置 → device,| 陶轮 | 装置 → work；本章祖鲁明确“不用陶轮” |
+第33章-非洲.md,926,judge,term（period）,period,| 殖民统治时期、两次世界大战期间 | 时期 → term（period） |
+第33章-非洲.md,926,prose,时期 → term,时期 → period,| 殖民统治时期、两次世界大战期间 | 时期 → term（period） |
+第33章-非洲.md,928,judge,term（period）,period,| 1929 年后的“大萧条”作为时代 | 时期义 → term（period）；1929 年股灾/危机本身才是 event |
+第33章-非洲.md,1024,judge,work（logo）,symbol,| 拟人象征 | 约翰牛、比登、罗马斜倚雕像 | 约翰牛 → term/claim；比登 → work（logo）；雕像 → work（image） |
+第33章-非洲.md,1075,prose,装置 → work,装置 → device,| 鼓风炉／风箱 | work + procedure | 装置 → work；冶铁流程 → procedure | 装置与方法分离 |
+第33章-非洲.md,1108,judge,work（manuscript）,carrier,| 20 | 图 33.07 古埃塞俄比亚圣经 | 文本 → publication（religious_text）；实物 → work（manuscript） | 否 |
+第33章-非洲.md,1118,prose,运动/风格 → term,运动/风格 → movement,5. 设计运动/风格 → term（movement_style/style），不建 event/culture（装饰艺术、现代主义、未来主义、新艺术、理性主义）。
+第33章-非洲.md,1121,prose,装置 → work,装置 → device,8. 方法 → procedure；装置 → work（压油机／棕榈油压榨）。
+第33章-非洲.md,1122,prose,载体 → work,载体 → carrier,9. 文本 → publication；载体 → work（圣经文本／图 33.07 写本）。
+第34章-亚洲-印度-缅甸及其他地区.md,80,judge,term（brand）,symbol,| 胜家（Singer） | 品牌/公司，不是个人 → term（brand） |
+第34章-亚洲-印度-缅甸及其他地区.md,318,judge,work（logo）,symbol,- **品牌 vs 商标**：虎标万金油、乌莎、鸭背等 → term（brand）；跃虎图形、广生行双姝 → work（logo）。
+第34章-亚洲-印度-缅甸及其他地区.md,318,judge,term（brand）,symbol,- **品牌 vs 商标**：虎标万金油、乌莎、鸭背等 → term（brand）；跃虎图形、广生行双姝 → work（logo）。
+第34章-亚洲-印度-缅甸及其他地区.md,335,judge,work（machine）,device,**不能算 procedure**：飞梭织布机、纱车 → work（machine）；“石印”“印刷术”作为知识体系 → term（technology）；“工业化” → topic/claim。
+第34章-亚洲-印度-缅甸及其他地区.md,394,judge,work（logo）,symbol,| 品牌/商标 | 虎标万金油、乌莎、鸭背、胜家、日光牌、卡莉香烟、王公香烟 | term（brand）；图形商标 → work（logo） |
+第34章-亚洲-印度-缅甸及其他地区.md,394,judge,term（brand）,symbol,| 品牌/商标 | 虎标万金油、乌莎、鸭背、胜家、日光牌、卡莉香烟、王公香烟 | term（brand）；图形商标 → work（logo） |
+第34章-亚洲-印度-缅甸及其他地区.md,420,judge,work（machine）,device,| 纱车 | work + procedure | 装置 → work（machine）；纺纱 → procedure | 装置与方法分离 |
+第34章-亚洲-印度-缅甸及其他地区.md,420,prose,装置 → work,装置 → device,| 纱车 | work + procedure | 装置 → work（machine）；纺纱 → procedure | 装置与方法分离 |
+第34章-亚洲-印度-缅甸及其他地区.md,421,prose,品牌 → term,品牌 → symbol,| 虎标万金油 | term + work + institution | 品牌 → term；商标/包装 → work；虎豹有限公司 → institution | 品牌、图形、企业分离 |
+第34章-亚洲-印度-缅甸及其他地区.md,427,judge,term（style）,movement,| 现代装饰风格 | term（style） | 装饰艺术的在地别名，不另立 | 同义异称 |
+第34章-亚洲-印度-缅甸及其他地区.md,429,prose,品牌 → term,品牌 → symbol,| 胜家 | term + institution | 品牌 → term；公司本体本章未展开，不建 institution | 只在产品语境出现 |
+第34章-亚洲-印度-缅甸及其他地区.md,442,judge,term（style）,movement,6. **印度-撒拉逊风格**：原文“印度撒拉逊人”是对风格的指称（“模仿印度本土伊斯兰形式和图案的艺术风格”），归 term（style），别名收原文写法；与“印度哥特式”并列，不合并。
+第34章-亚洲-印度-缅甸及其他地区.md,454,judge,work（logo）,symbol,18. **虎标万金油四层**：品牌 → term；跃虎图形 → work（logo）；六角罐与纸盒 → work（packaging）；虎豹有限公司 → institution。图34.09 同时呈现后三者，建三条互链记录。
+第34章-亚洲-印度-缅甸及其他地区.md,454,prose,品牌 → term,品牌 → symbol,18. **虎标万金油四层**：品牌 → term；跃虎图形 → work（logo）；六角罐与纸盒 → work（packaging）；虎豹有限公司 → institution。图34.09 同时呈现后三者，建三条互链记录。
+第34章-亚洲-印度-缅甸及其他地区.md,456,judge,work（machine）,device,20. **“甘地纺织印度土布”照片**：图34.03 是可指认图像 → work（image），摄影者玛格丽特·博克-怀特建 person；照片中的纱车 → work（machine）；纺纱动作 → procedure。四层不合并。
+第35章-亚洲-中国和暹罗.md,324,judge,term（style）,movement,- **装饰艺术**：风格 → term（style），与 1925 年巴黎博览会（event）分离；跨章复用。
+第35章-亚洲-中国和暹罗.md,325,judge,term（style）,movement,- **海派/上海风格**：原文明确“这种杂交组合的形式被称作‘上海风格’，或称‘海派’”，是风格名 → term（style），不建 place、不建 culture。
+第35章-亚洲-中国和暹罗.md,341,judge,work（machine）,device,**不能算 procedure**：石印机、印刷机、织机 → work（machine）；“印刷术”“标准化”作为知识体系 → term（technology）。
+第35章-亚洲-中国和暹罗.md,405,judge,work（logo）,symbol,| 品牌 | 美丽牌香烟、金丹/仁丹/人丹、龙虎、山嘎啤酒、胜家、罗利 | term（brand，待登记）；商标图形 → work（logo） |
+第35章-亚洲-中国和暹罗.md,418,judge,term（style）,movement,| 上海 | place + term（海派） | 城市 → place；海派 → term（style） | “上海风格”是风格名，不是地名 |
+第35章-亚洲-中国和暹罗.md,429,judge,term（brand）,symbol,| 南洋兄弟烟草公司 | institution + 品牌 | 公司 → institution；其产品品牌 → term（brand） | 组织与品牌分离 |
+第35章-亚洲-中国和暹罗.md,429,prose,品牌 → term,品牌 → symbol,| 南洋兄弟烟草公司 | institution + 品牌 | 公司 → institution；其产品品牌 → term（brand） | 组织与品牌分离 |
+第35章-亚洲-中国和暹罗.md,436,judge,term（style）,movement,| 装饰艺术 | term（style）+ event | 风格 → term；1925 年博览会 → event | 风格与博览会同名不同指 |
+第35章-亚洲-中国和暹罗.md,437,judge,term（style）,movement,| 海派 | term + place | term（style） | 不是“上海”这一地点 |
+第35章-亚洲-中国和暹罗.md,443,judge,work（vehicle）,device,| 人力车 | term + work | 车型 → term；图 35.01 那辆 → work（vehicle） | 类型与个体分离 |
+第35章-亚洲-中国和暹罗.md,444,judge,work（ship）,device,| 舢舨/平底帆船 | term + work | 船型 → term；图 35.02 → work（ship） | 同上 |
+第35章-亚洲-中国和暹罗.md,458,judge,term（style）,movement,7. **海派/上海风格**：明确是风格名 → term（style）；与装饰艺术是“混合/地方化”关系，不是同一条；与上海（place）分离。
+第35章-亚洲-中国和暹罗.md,470,prose,系列 → term,系列 → series,19. **展览系列 vs 单届**：暹罗 1913 年起“年度艺术与手工艺展览会”是系列 → term（concept）；有专名的单届（图灵、莱比锡、旧金山、1925 暹罗王国展览会）→ event。
+第36章-亚洲-日本.md,342,prose,系列 → term,系列 → series,| 帝国博览会、诺滕（Noten） | 展览系列 → term（concept）；单届才建 event |
+第36章-亚洲-日本.md,595,judge,term（design_movement）,movement,- **民艺（mingei）**：概念 → term（concept）；民艺运动 → term（design_movement）；日本民艺馆 → institution（museum）；民间艺术工会 → institution（association）；新兴民间艺术是民艺运动内部的商品化阶段，作 term（design_movement）并注明与民艺运动的关
+第36章-亚洲-日本.md,595,judge,term（design_movement）,movement,- **民艺（mingei）**：概念 → term（concept）；民艺运动 → term（design_movement）；日本民艺馆 → institution（museum）；民间艺术工会 → institution（association）；新兴民间艺术是民艺运动内部的商品化阶段，作 term（design_movement）并注明与民艺运动的关
+第36章-亚洲-日本.md,599,judge,term（period）,period,- **天皇**：角色 → term（role）；明治天皇、裕仁天皇 → person。**明治/大正/昭和**作时代 → term（period），与同名天皇分列。
+第36章-亚洲-日本.md,631,judge,work（machine）,device,**不能算 procedure**：印刷机、打字机、排字机、织机、陶轮 → work（machine）；“印刷术”“工业合理化”作为知识体系 → term（technology）；“标准化”作为原则 → term（principle）。
+第36章-亚洲-日本.md,697,prose,系列 → term,系列 → series,**不能算 event**：明治时代、大正时代、昭和时代（period）；工业化、现代化、西化、殖民主义、军国主义（长期过程 → topic/claim）；民艺运动、新摄影、无产阶级美术运动（运动本体 → term）；帝国博览会、诺滕（系列 → term）；装饰艺术（风格 → term）；**二二六事件（1936）原文未载，本章不建，待补**。
+第36章-亚洲-日本.md,720,judge,work（logo）,symbol,| 品牌 | 夏普、资生堂、花王、麒麟、并木、丰田、尼桑、五十铃、达特之子 | term（brand，待登记）；其标志图形 → work（logo） |
+第36章-亚洲-日本.md,734,judge,term（period）,period,| 明治 / 大正 / 昭和 | period + person | 时代 → term（period）；明治天皇、裕仁天皇 → person | 年号与天皇名同形 |
+第36章-亚洲-日本.md,740,judge,term（design_movement）,movement,| 民艺 | term + institution + movement | 概念 → term（concept）；民艺运动 → term（design_movement）；日本民艺馆 → institution | 三名不同指 |
+第36章-亚洲-日本.md,741,judge,term（design_movement）,movement,| 新兴民间艺术 | movement + 商品类别 | term（design_movement）；具体商品 → work | 不是独立组织 |
+第36章-亚洲-日本.md,749,judge,work（logo）,symbol,| 资生堂 | institution + work（标志）+ publication | 公司 → institution；标志 → work（logo）；《资生堂月刊》→ publication | 三种指称 |
+第36章-亚洲-日本.md,749,prose,标志 → work,标志 → symbol,| 资生堂 | institution + work（标志）+ publication | 公司 → institution；标志 → work（logo）；《资生堂月刊》→ publication | 三种指称 |
+第36章-亚洲-日本.md,752,judge,term（brand）,symbol,| 夏普 | brand + institution | 品牌 → term（brand）；夏普公司 → institution | 品牌与公司分离 |
+第36章-亚洲-日本.md,752,prose,品牌 → term,品牌 → symbol,| 夏普 | brand + institution | 品牌 → term（brand）；夏普公司 → institution | 品牌与公司分离 |
+第36章-亚洲-日本.md,753,judge,work（vehicle）,device,| 太平洋 C51 | term（车型）+ work | 车型 → term（vehicle_type）；具体机车 → work（vehicle） | 类型与个体分离 |
+第36章-亚洲-日本.md,756,judge,term（style）,movement,| 无相 | institution + style | 团体 → institution（artist_group）；其风格描述作 term（style） | 组织与风格分离 |
+第36章-亚洲-日本.md,757,judge,term（style）,movement,| 包豪斯 | institution + term（style）+ work | 学校 → institution；包豪斯风格 → term；图 36.01 → work | 跨章同名多指 |
+第36章-亚洲-日本.md,759,prose,系列 → term,系列 → series,| 帝国博览会 | term（系列）+ event（单届） | 系列 → term；1928 年上野那届 → event | 系列与单届分离 |
+第36章-亚洲-日本.md,760,prose,系列 → term,系列 → series,| 诺滕 | term（系列）+ event（创办） | 系列 → term；1913 年创办 → event | 同上 |
+第36章-亚洲-日本.md,777,judge,term（design_movement）,movement,12. **新摄影**：作为摄影运动/风格 → term（design_movement）；蒙太奇照片 → procedure；具体照片/海报 → work。德国新摄影（Neue Sachlichkeit 脉络）与日本“新摄影”是影响关系，不合并。
+第36章-亚洲-日本.md,777,prose,运动/风格 → term,运动/风格 → movement,12. **新摄影**：作为摄影运动/风格 → term（design_movement）；蒙太奇照片 → procedure；具体照片/海报 → work。德国新摄影（Neue Sachlichkeit 脉络）与日本“新摄影”是影响关系，不合并。
+第36章-亚洲-日本.md,778,judge,term（movement）,movement,13. **“无相”与“马沃”**：均为有成员、有宣言/刊物、有时段的美术团体 → institution（artist_group），不是 term（movement）。其风格描述归 term（style），不另立风格名 KU。
+第36章-亚洲-日本.md,778,judge,term（style）,movement,13. **“无相”与“马沃”**：均为有成员、有宣言/刊物、有时段的美术团体 → institution（artist_group），不是 term（movement）。其风格描述归 term（style），不另立风格名 KU。
+第37章-二战时期.md,1316,judge,term（period）,period,| 第二次世界大战时期、战后时期、战争中期 | term（period） |
+第37章-二战时期.md,1376,judge,term（period）,period,| 时代/分期 | 二战时期、战前、战后、战争中期、20 世纪 30 年代、40 年代初期 | term（period）或时间状语；本章不逐条建 |
+第37章-二战时期.md,1383,prose,标志 → work,标志 → symbol,| 建筑/纪念物/场所 | 埃菲尔铁塔、洛克菲勒中心、国会图书馆（麦克利什任职地）、包豪斯（仅履历背景） | 埃菲尔铁塔本体不建，其上的 V 标志 → work（image）；洛克菲勒中心 → place（建筑群）；国会图书馆仅履历背景、不建；包豪斯不重复建 |
+第37章-二战时期.md,1435,judge,term（design_movement）,movement,| 42 | 民艺 | term + institution + movement | 概念 → term；协会 → institution；民艺运动 → term（design_movement） | 三种指称 |

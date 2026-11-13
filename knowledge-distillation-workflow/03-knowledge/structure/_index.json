@@ -1,0 +1,133 @@
+{
+  "generated": "2026-11-13",
+  "counts": {
+    "domains": 1,
+    "dimensions": 5,
+    "themes": 5,
+    "civilizations": 0,
+    "cultures": 0,
+    "topics": 13
+  },
+  "nodes": [
+    {
+      "slug": "world-design-history",
+      "path": "structure/domains/world-design-history.md",
+      "node_type": "domains"
+    },
+    {
+      "slug": "a-historiography-of-design",
+      "path": "structure/dimensions/a-historiography-of-design.md",
+      "node_type": "dimensions"
+    },
+    {
+      "slug": "b-design-ontology-and-theory",
+      "path": "structure/dimensions/b-design-ontology-and-theory.md",
+      "node_type": "dimensions"
+    },
+    {
+      "slug": "c-design-practice-and-social-production",
+      "path": "structure/dimensions/c-design-practice-and-social-production.md",
+      "node_type": "dimensions"
+    },
+    {
+      "slug": "d-dissemination-exhibitions-and-consumption",
+      "path": "structure/dimensions/d-dissemination-exhibitions-and-consumption.md",
+      "node_type": "dimensions"
+    },
+    {
+      "slug": "e-design-polity-and-economy",
+      "path": "structure/dimensions/e-design-polity-and-economy.md",
+      "node_type": "dimensions"
+    },
+    {
+      "slug": "a1-writing-global-design-history",
+      "path": "structure/themes/a1-writing-global-design-history.md",
+      "node_type": "themes"
+    },
+    {
+      "slug": "b1-design-boundary-and-ontology",
+      "path": "structure/themes/b1-design-boundary-and-ontology.md",
+      "node_type": "themes"
+    },
+    {
+      "slug": "c1-industrial-production-and-design-practice",
+      "path": "structure/themes/c1-industrial-production-and-design-practice.md",
+      "node_type": "themes"
+    },
+    {
+      "slug": "d1-print-exhibition-and-design-culture",
+      "path": "structure/themes/d1-print-exhibition-and-design-culture.md",
+      "node_type": "themes"
+    },
+    {
+      "slug": "e1-design-under-political-economy",
+      "path": "structure/themes/e1-design-under-political-economy.md",
+      "node_type": "themes"
+    },
+    {
+      "slug": "brands-trademarks-and-mass-consumption",
+      "path": "structure/topics/brands-trademarks-and-mass-consumption.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "chinese-reception-of-global-design-history",
+      "path": "structure/topics/chinese-reception-of-global-design-history.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "design-definition-boundary",
+      "path": "structure/topics/design-definition-boundary.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "design-history-institutionalization",
+      "path": "structure/topics/design-history-institutionalization.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "design-under-political-economy",
+      "path": "structure/topics/design-under-political-economy.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "empires-colonies-and-nation-states",
+      "path": "structure/topics/empires-colonies-and-nation-states.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "humanity-civilization-and-culture",
+      "path": "structure/topics/humanity-civilization-and-culture.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "industrial-production-and-craft",
+      "path": "structure/topics/industrial-production-and-craft.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "margolin-global-design-history-project",
+      "path": "structure/topics/margolin-global-design-history-project.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "materials-tools-and-techniques",
+      "path": "structure/topics/materials-tools-and-techniques.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "print-and-exhibition-culture",
+      "path": "structure/topics/print-and-exhibition-culture.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "production-organization-and-standardization",
+      "path": "structure/topics/production-organization-and-standardization.md",
+      "node_type": "topics"
+    },
+    {
+      "slug": "war-revolution-and-political-symbols",
+      "path": "structure/topics/war-revolution-and-political-symbols.md",
+      "node_type": "topics"
+    }
+  ]
+}

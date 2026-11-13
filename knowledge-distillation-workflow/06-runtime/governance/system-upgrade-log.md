@@ -1,0 +1,91 @@
+# 系统升级记录
+
+## 工作流复刻初始化
+
+- 原工作流按字节复刻，来源及哈希见 workflow-copy-manifest.json。
+- 新增空数据目录与复用说明，不复制源项目知识和历史验收结果。
+- 未执行新领域语义适配，未初始化 Git，未启用或验证客户端 Hook。
+- 复制与回归验证结果见交付文件夹的 validation-report.json。
+- 新项目正式运行后在本文件追加其自身升级记录。
+
+## v5.4.0 新增 `polity` 第 9 类（2026-11-04）
+
+- **变更**：Knowledge Unit 从 8 类扩展为 9 类，新增 `polity` 政治实体/政治主体。
+- **边界**：政权归 `polity`；领土、首都、城市、区域归 `place`；组织机构归 `institution`；王朝/时期归 `term`；文明/文化走 structure node；单一事件归 `event`。
+- **依据**：中国、古埃及、新巴比伦王国、波斯帝国、吕底亚王国、苏美尔城邦等政治实体在《世界设计史》中反复作为分析单位，现有类型无法同时承载领土、政权与存续期。
+- **迁移**：当前 `03-knowledge/units/` 为空，无历史 KU 迁移；临时 `place.sub_type: political_entity` 遇到时迁移为 `polity`。
+- **同步**：`01-domain/taxonomy-registry.md`、`taxonomy.md`、`knowledge-unit-field-contract.md`、`body-template.md`、`type-verification.md`、`apply-gates.md`、审计脚本、图谱脚本与测试已按 9 类同步。
+- **验证**：见本次执行的 `audit_repo.py --summary`、`audit_rule_drift.py`、`pytest` 结果；Git 全量 closure 因当前副本未初始化 Git 暂不执行。
+
+## v5.5.0 扩展为七级层级（2026-11-04）
+
+- **变更**：层级从五级扩展为 `domain -> dimension -> theme -> civilization -> culture -> topic -> KU`；新增 `civilization`、`culture` 两类 structure node。
+- **边界**：文明是“制度—城市—文字—国家”综合体；文化是“共同物质遗存组合”的考古学单位。文明可包含文化，文化不能自动升级为文明。
+- **存储**：新增 `03-knowledge/structure/civilizations/`、`03-knowledge/structure/cultures/`；`hierarchy_version` 升级为 v8.0.0。
+- **关系**：主干归属用 `parent_theme` / `parent_civilization` / `parent_culture`；`part_of`、`located_at`、`overlaps_with` 只表达跨切面关系。
+- **本轮范围**：只建类型、目录、脚本、验证与治理规则，不创建古埃及文明、仰韶文化等具体节点。
+- **同步**：`hierarchy-field.md`、`taxonomy-registry.md`、`AGENTS.md`、`README.md`、`taxonomy.md`、`build-hierarchy/SKILL.md`、`type-verification.md`、`relation-governance.md`、审计/图谱/关系脚本与测试已按七级同步。
+
+## v5.6.0 九类 KU 类型体系补全（2026-11-11）
+
+- **变更**：`01-domain/taxonomy-registry.md` 从 v4.0 升至 v5.0；9 类 KU 每类补全定义、收/不收边界、canonical `sub_type` 词表（合计 213 个值）、legacy alias 与 12 组跨类型边界总表。
+- **兼容**：canonical 用英文 snake_case；旧中文 `sub_type` 不改现有 KU，读取时按 registry 别名映射；下次编辑该 KU 时再归一。
+- **废弃 sub_type**：`event.movement` → `term.design_movement`；`place.design_institution/museum/school` → `institution`；`place.political_entity` → `polity`。
+- **同步**：`.agents/skills/01-intake/ingest/references/taxonomy.md` 的 9 条 `sub_type` 行、`01-domain/index.md` 的 registry 描述、`06-runtime/governance/taxonomy-migration-map.json`（新增 1 条 `add_subtype_vocabulary`，total_entries=4）。
+- **范围**：不重判、不改写 257 个现有 KU；不处理来源、层级、关系缺口。
+- **验证**：`audit_repo.py --summary` 的 `total_units` 仍为 257，`type_coverage` 9/9；registry 与 taxonomy.md 的 9 条 canonical 词表逐行一致；JSON 合法。
+
+## v6.0 新增 17 个边界提升 type（2026-11-11）
+
+- **变更**：经用户确认，把 `00-分析/00-十七类知识元细分通用规则.md` §15.1 的 17 组已裁决边界提升为 17 个顶层 KU type；类型总数 9 → 26。
+- **新类型**：`type_name`、`architecture`、`carrier`、`device`、`knowledge_system`、`social_group`、`political_entity`、`organization`、`regime`、`period`、`movement`、`genre`、`assertion`、`civilization_entity`、`symbol`、`series`、`infrastructure`。
+- **目录**：`03-knowledge/units/` 新增 17 个类型目录（含 `.gitkeep`），与 9 个基础目录合计 26 个。
+- **同步**：`taxonomy-registry.md` v6.0、`AGENTS.md`、`workflow-overrides.md`、`naming-conventions.md`、`taxonomy.md`、`knowledge-unit-field-contract.md`、`body-template.md`、`05-scripts/audit_repo.py`、`taxonomy-migration-map.json`。
+- **范围**：本轮只加类型、目录与规则；现有 257 个 KU 不迁移，仍用原 9 类。17 类与旧类存在语义重叠，后续按 `promoted_from` 逐类迁移。
+- **验证**：`03-knowledge/units/` 26 个目录；audit 可运行，`total_units` 仍为 257；migration map `total_entries=5`；JSON 合法。
+
+## v7.0 收缩为 17 类（2026-11-11）
+
+- **变更**：v6.0 的 26 类收缩为 17 类（9 基础 + 8 边界提升）。保留语义独立的 `carrier`、`device`、`period`、`movement`、`genre`、`symbol`、`series`、`infrastructure`。
+- **降级**：`type_name`、`architecture`、`knowledge_system`、`social_group`、`political_entity`、`organization`、`regime`、`assertion`、`civilization_entity` 降回 `sub_type`/旧 type/结构节点，不再作为 KU `type`。
+- **目录**：删除 9 个降级类型目录；`03-knowledge/units/` 保留 17 个类型目录（含 `.gitkeep`）。
+- **同步**：`taxonomy-registry.md` v7.0、`AGENTS.md`、`README.md`、`pyproject.toml`、`workflow-overrides.md`、`naming-conventions.md`、`taxonomy.md`、`knowledge-unit-field-contract.md`、`body-template.md`、`05-scripts/audit_repo.py`、`taxonomy-migration-map.json`。
+- **范围**：本轮只改类型体系；现有 257 个 KU 不迁移，仍用原 9 类。
+- **验证**：17 个类型目录；audit `total_units=257`、`type_coverage=9/17`；migration map `total_entries=6`；JSON 合法。
+
+## v7.1 257 个 KU 迁移到 17 类（2026-11-11）
+
+- **变更**：253 个 KU 全部按 v7.0 17 类重新分类；37 个换 type，125 个仅归一 `sub_type`，91 个保持不变。
+- **新类型接收**：movement 11、symbol 6、carrier 4、device 4、period 4、series 4、infrastructure 2；`genre` 暂空（无体裁级 KU）。
+- **重复合并**：4 组重复事件归档到 `06-runtime/archive/ku-duplicates/`；保留条目的 `aliases` 已并入被归档标题。
+- **关系**：所有 `relations.target` 与 `## 相关知识元` 链接按旧路径→新路径改写；relation index 重建为 529 条，broken target 0。
+- **同步**：`translation-index.yml`、`knowledge-graph-data.json`、`06-runtime/automation/index.md`、`06-ui-preview/index/index.md`、`current-health.json`、`governance-backlog.md` 已重建。
+- **验证**：`total_units=253`、`type_coverage=16/17`、`required_field_missing=0`、`unknown_type_dirs` 无、`audit_rule_drift=0`；`pytest` 仅余 4 个与本次无关的既有失败。
+- **台账**：`06-runtime/automation/ku-migration-17/ledger.csv` 与 `summary.md`。
+
+## v7.2 KU 字段规范 v2.1 落地（2026-11-11）
+
+- **变更**：字段语义规范收敛到 `01-rules/02-fields.md` v2.1，并新增机读镜像 `01-rules/02-fields.schema.yml`；`.agents/.../knowledge-unit-field-contract.md` 升至 v2.1，只保留脚本硬校验的 12 个机械必填字段。
+- **统一字段**：`language_original`、`name_zh`、`translation_status`；新增正式字段 `uncertainty_note`。
+- **弃用字段**：`name_original_language`、`title_original_language`、`title_zh`、`term_zh`、`academic_translation_status`，253 个 KU 已机械替换。
+- **脚本**：`audit_repo.py` 增加弃用字段、日期格式、`source_count` 等式、枚举与条件必填校验；`pre_commit_check.py` 增加字段契约门禁。
+- **范围**：只改字段名、字段值与规范/脚本；不补层级与正文语义内容。
+- **验证**：弃用字段 0、`required_field_missing=0`、`source_count` 不符 0；`pytest` 通过；`audit_rule_drift=0`。
+
+## v7.3 层级挂载 Batch H1（2026-11-13）
+
+- **变更**：119 个缺层级字段的 KU 全部补全，`complete_assignments` 从 134 升至 253，`units_missing_any_assignment=0`。
+- **新结构**：新增 6 个 Topic（B.1 人类文明概念、C.1 材料工具技术、C.1 生产组织标准化、D.1 品牌商标消费、E.1 帝国殖民民族国家、E.1 战争革命政治符号）；Topic 总数 7→13。
+- **角色**：受控词表 15→17，新增 `key_work`、`key_publication`；`DEFAULT_ROLE_BY_TYPE` 覆盖 17 类。
+- **工具**：新增 `_hierarchy_schema.py`、`apply_hierarchy_assignments.py`（非 Git 直接写回）、`build_structure_index.py`、`sync_hierarchy_body.py`；`apply_topic_memberships.py` 与 `hierarchy_stress_test.py` 改为共享常量。
+- **范围**：只补主/次挂载与正文层级区块；不改证据、置信度、共识、关系与类型。
+- **验证**：253/253 完整挂载；`hierarchy_structure_issues=0`；字段契约错误 0；`audit_content_quality` 0；`pre_commit_check` 0；新增测试 6 passed。
+- **台账**：`06-runtime/checkpoints/hierarchy-batch-01/`；报告 `04-processing/reports/hierarchy-batch-01.md`。
+
+## v7.4 低置信度挂载复核（2026-11-13）
+
+- **Domus Nova**：依据第 27 章原文与品牌归类规则，从 `institution(other)` 改判为 `symbol(brand)`；文件移至 `units/symbols/`，主挂载改 D.1 品牌与大众消费、次挂载 C.1 手工艺理想与工业生产；正文按来源重写，补真实 `doc_id`/`source_file`。
+- **King Minos**：类型与 B.1 挂载保留；按 legendary 规则将 `confidence` 降为 `low`，补 `uncertainty_note` 与“非可确认历史个体”的 scope note。
+- **同步**：`units/_index.json`（institution 31、symbol 7）、`existing-ku-registry.json`、`translation-index.yml`（151 条）、health/backlog/graph/导航/manifest。
+- **验证**：253 个 KU；type/目录不匹配 0；字段契约错误 0；完整层级 253/253；`audit_content_quality` 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/hierarchy-review-2026-11-13.md`。

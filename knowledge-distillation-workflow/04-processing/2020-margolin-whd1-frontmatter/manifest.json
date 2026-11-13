@@ -1,0 +1,143 @@
+{
+  "doc_id": "2020-margolin-whd1-frontmatter",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-10",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-frontmatter/toc.md",
+      "sha256": "sha256:3b7530dcc16a31d7879e76f0e7919cf5f040601db859043749be097e4d82898b"
+    },
+    {
+      "path": "02-sources/2020-margolin-whd1-frontmatter/preface.md",
+      "sha256": "sha256:4158e68df51869cfe18f6dcfd171087201965d00ca4956165c35edf8ea45eb5f"
+    },
+    {
+      "path": "02-sources/2020-margolin-whd1-frontmatter/general-introduction.md",
+      "sha256": "sha256:0e2be7fbcaef80731ddc9364abebf83223673bfc3687bf58dcd10803ccdfb3b9"
+    },
+    {
+      "path": "02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md",
+      "sha256": "sha256:5754be4c6012fd2c157c7e12ddd85ec066141d3b98c6d1be6bb31d9d7b7881d7"
+    },
+    {
+      "path": "02-sources/2020-margolin-whd1-frontmatter/translator-afterword.md",
+      "sha256": "sha256:4158d20b15119f49f1ee753f7834031472131b6b05b0c6dd1274159bf1333786"
+    }
+  ],
+  "input_fingerprint": "sha256:2210118f592725b3ac16699b88267025b3b9a7699d0270e6223f2c96f597b59f",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-frontmatter/toc.md",
+      "02-sources/2020-margolin-whd1-frontmatter/preface.md",
+      "02-sources/2020-margolin-whd1-frontmatter/general-introduction.md",
+      "02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md",
+      "02-sources/2020-margolin-whd1-frontmatter/translator-afterword.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 79,
+    "source_blocks_reviewed": 79,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 5,
+    "scope_assets_reviewed": 5,
+    "scope_lines_total": 284,
+    "scope_lines_reviewed": 284
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent",
+    "reviewed_at": "2026-11-10",
+    "source_version": "sha256:2210118f592725b3ac16699b88267025b3b9a7699d0270e6223f2c96f597b59f",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent 对五份来源全文逐段复读；发现为 OCR 噪声（toc 表格、序号错位）与个别专名译法不确定，均已在 KU/语义单元记录，未构成知识遗漏。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/victor-margolin.md",
+      "persons/li-yanzu.md",
+      "persons/wang-shuliang.md",
+      "persons/nikolaus-pevsner.md",
+      "persons/siegfried-giedion.md",
+      "persons/penny-sparke.md",
+      "persons/john-heskett.md",
+      "persons/philip-meggs.md",
+      "persons/fernand-braudel.md",
+      "persons/klaus-krippendorff.md",
+      "persons/guy-julier.md",
+      "persons/lewis-mumford.md",
+      "persons/clive-dilnot.md",
+      "persons/henry-cole.md",
+      "persons/william-morris.md",
+      "persons/john-ruskin.md",
+      "publications/world-history-of-design.md",
+      "publications/pioneers-of-the-modern-movement.md",
+      "publications/mechanization-takes-command.md",
+      "publications/civilization-and-capitalism.md",
+      "publications/the-semantic-turn.md",
+      "publications/a-history-of-graphic-design.md",
+      "publications/global-design-history.md",
+      "publications/the-culture-of-design.md",
+      "publications/technics-and-civilization.md",
+      "publications/design-issues.md",
+      "publications/journal-of-design-history.md",
+      "publications/the-state-of-design-history.md",
+      "publications/design-discourse.md",
+      "publications/history-of-design-1400-2000.md",
+      "publications/introduction-to-design-and-culture.md",
+      "publications/industrial-design.md",
+      "institutions/design-history-society.md",
+      "institutions/design-history-forum.md",
+      "institutions/icdhds.md",
+      "institutions/bard-graduate-center.md",
+      "institutions/university-of-illinois-chicago.md",
+      "institutions/china-industrial-design-association.md",
+      "institutions/central-academy-of-arts-and-design.md",
+      "institutions/jiangsu-phoenix-fine-arts-publishing.md",
+      "institutions/kensington-museum.md",
+      "events/1851-crystal-palace-exhibition.md",
+      "events/1976-founding-of-design-history-society.md",
+      "events/1999-founding-of-icdhds.md",
+      "terms/lowercase-design.md",
+      "terms/proto-design.md",
+      "terms/culture-of-design.md",
+      "terms/world-history-movement.md",
+      "terms/arts-and-crafts-movement.md",
+      "terms/art-nouveau.md",
+      "terms/avant-garde.md",
+      "works/book-of-kells.md",
+      "places/chicago.md",
+      "places/barcelona.md",
+      "polities/ottoman-empire.md",
+      "polities/soviet-union.md"
+    ],
+    "structure_written": [
+      "domains/world-design-history.md",
+      "dimensions/a-historiography-of-design.md",
+      "dimensions/b-design-ontology-and-theory.md",
+      "dimensions/c-design-practice-and-social-production.md",
+      "dimensions/d-dissemination-exhibitions-and-consumption.md",
+      "dimensions/e-design-polity-and-economy.md",
+      "themes/a1-writing-global-design-history.md",
+      "themes/b1-design-boundary-and-ontology.md",
+      "themes/d1-print-exhibition-and-design-culture.md",
+      "themes/e1-design-under-political-economy.md",
+      "topics/margolin-global-design-history-project.md",
+      "topics/design-history-institutionalization.md",
+      "topics/design-definition-boundary.md",
+      "topics/print-and-exhibition-culture.md",
+      "topics/design-under-political-economy.md",
+      "topics/chinese-reception-of-global-design-history.md"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:40f4e530866d651d6af4138222bc442ec83d8425ca9e929fa56282490c0d5089",
+    "semantic-units.jsonl": "sha256:e7c1a6e1e2ee55bafb38e89c78e5e29248993fb13b40c92b790cc779eccbf359",
+    "candidate-ledger.jsonl": "sha256:d29021358d8a744fc1585c981c151720c9e9a173d37bbc5b43680738ec4cd14f",
+    "summary.md": "sha256:d7317ff79dde31c9288db314f510c49e7e3f2f117fe59d5e5dda9c58edc07520"
+  }
+}

@@ -1,0 +1,654 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+  volume: 1
+  chapter_no: 5
+  chapter_zh: "第5章 亚洲、非洲和美洲"
+  pkg_file: ch05-asia-africa-americas.md
+  file_prefix: ch05
+  translation_issues:
+    - "第159行“1632年伊斯兰教的创始人穆罕默德去世后”：1632 应为 632，显系排校之误。"
+    - "第27行“早期工厂式的生产制度从公元前206年秦朝时期获得成功并存续至公元220年”：前206年秦已亡、汉代始建，朝代与纪年矛盾，应为“汉朝”。"
+    - "第140行“一枚大概是4世纪阿育王统治时期发行的硬币”：阿育王在位为公元前269—前232年，同句纪年自相矛盾。"
+    - "第140行“摩揭陀（Maura）王朝”：应为孔雀王朝（Maurya），括注拼写疑误。"
+    - "第102行“孝谦（Shotuku）天皇”：764年敕造百万塔陀罗尼者为称德天皇（孝谦天皇重祚），罗马字 Shotuku 拼写疑误（当作 Shōtoku）。"
+    - "第63行《武经总要》括注“最重要军事技术的集合”为意译，非书名原义；《论艺术和自然界的秘密以及论魔法的荒诞的信》（罗吉尔·培根）译名生硬。"
+    - "第35行“亚当·卢卡斯”（Adam Lucas）未附原文名；同句水车“进口自地中海地区”一说仅一家之言，宜存疑。"
+  debt:
+    - "“早期工厂式生产制度从公元前206年存续至公元220年”的朝代归属待核原文。"
+    - "“婆罗米文可追溯到公元前7世纪或8世纪”与“阿育王（前269—前232）用其颁布法令”之间的年代链待核。"
+
+blocks:
+  - [1, "章题与时段（公元前800—公元1200）"]
+  - [5, "简介：罗马陨落后的非欧世界"]
+  - [15, "中国：节题"]
+  - [17, "早期系列生产和发明：秦汉模块化生产、漆器、造船与发明"]
+  - [37, "宋朝的政治经济、市场与纸币"]
+  - [53, "宋代陶瓷、钢铁与火药武器"]
+  - [69, "印刷和书法：造纸与雕版印刷"]
+  - [81, "书法与活字印刷：张旭、怀素、毕昇、王祯、黄庭坚"]
+  - [94, "日本：中国影响、工艺与幕府兴起"]
+  - [112, "日本：写作和书法"]
+  - [122, "印度：种姓、王朝、工匠与贸易"]
+  - [140, "印度文字系统：婆罗米文、佉卢文、笈多文"]
+  - [147, "非洲：诺克文化、伊博乌科渥青铜与本土文字"]
+  - [159, "伊斯兰传播与北非诸王朝"]
+  - [169, "西非与中部非洲诸帝国：加纳、台克鲁尔、加涅姆"]
+  - [175, "非洲南部班图人"]
+  - [177, "拉丁美洲：萨巴特克与特奥蒂瓦坎"]
+  - [189, "莫希与玛雅文化"]
+  - [201, "北美洲：林地时期与北极多塞特/图勒文化"]
+  - [null, "参考文献"]
+
+semantic_units:
+  - id: su-1
+    blocks: [ch05-b01, ch05-b02]
+    summary: "公元前800—公元1200年间，罗马陨落后欧洲衰退，而中国、日本、印度、非洲与美洲各社会沿自身道路发展：中国早在公元前2世纪即尝试组装线生产并发明活字印刷，日本依赖中国技术，印度受种姓制度制约但以优质钢刃出口闻名，非洲形成铁器与青铜生产中心，拉丁美洲出现萨巴特克、特奥蒂瓦坎与莫切等精致文化，北美部落半游牧并在北极发展出适应性发明；此后这些地区相继遭遇欧洲殖民扩张。"
+    uncertainty: ""
+  - id: su-2
+    blocks: [ch05-b03, ch05-b04]
+    summary: "秦始皇（前221年统一中国）陵兵马俑由官窑陶工以陶瓷模块组合生产，每俑约七大部分、湿黏土粘接、手工添加细节，小队工人在监工下以有限部件创造性组合出不同姿态；这种模块化思维可追溯至公元前3000年的模块化陶罐。秦汉之际（前206—220）工厂式生产制度在朝廷控制的漆器工厂中延续，分工明确（漆匠、轮金工、画家、抛光工），青铜器组合模具铸造亦有类似分工。商代已有白陶，唐代产白瓷，10世纪瓷器薄如现代餐具，14世纪青花首创于景德镇并成为中国对欧最大出口商品。中国舢板以方形船尾、平底船体与可内转帆适应顶风航行；胸带马具在汉代广泛应用，8世纪才传入欧洲；公元前1世纪中国已用垂直水轮机驱动杵锤舂谷并为冶铁风箱供力。"
+    uncertainty: "“公元前206年秦朝时期”朝代归属疑误（见 translation_issues）。"
+  - id: su-3
+    blocks: [ch05-b05, ch05-b06]
+    summary: "宋（960—1279）分北宋（都汴梁/开封）与南宋（1127年南迁临安/杭州），1279年亡于忽必烈。宋朝支持商业扩张，出现股份公司、行会与全国性市场，发行世界最早纸币；汴梁、临安人口逾百万。陶瓷业兴盛：龙泉窑青瓷、定窑白瓷（发明阶梯式筒形窑具提高装烧量）、越窑、建窑、耀州窑、钧窑、磁州窑、青白窑并起，顶级瓷供皇家，磁州窑与青白瓷为民用。宋代钢铁产量巨大，被部分史家视为早期工业革命，广泛用于犁刀、锤、针、船钉与悬索桥链条。火药配方最早记录于1044年《武经总要》，领先罗吉尔·培根1250年的记载；宋代设火器制造厂，产火长矛、火箭、火焰喷射器、炸弹、信号弹、手榴弹与青铜大炮；1161年宋海军以明轮快船装备火药弹射器对金作战。"
+    uncertainty: ""
+  - id: su-4
+    blocks: [ch05-b07, ch05-b08]
+    summary: "蔡伦（50—121）于105年改进造纸，以天然纤维捣浆、筛取、晾干成纸，黏合为卷轴。约770年雕版（凸版）印刷已发达，868年唐刊《金刚经》为现存最早雕版印刷书籍。书法仍为尊崇艺术：张旭以草书著称，怀素以狂草闻名。沈括（1031—1095）《梦溪笔谈》（1088）记载毕昇（990—1051）约1045年发明胶泥活字印刷，领先古腾堡；毕昇原为雕版工，因雕版费时且一次性而创活字。元代王祯（1290—1333）约1298年改刻木活字并设计旋转字盘，按官方韵书建两张检索表，亦试锡活字因吸墨差而放弃。黄庭坚（1045—1105）《廉颇蔺相如列传》（1095）卷轴近60英尺、约1200字，其文字被解读为影射北宋党争而致贬谪。"
+    uncertainty: ""
+  - id: su-5
+    blocks: [ch05-b09, ch05-b10]
+    summary: "7世纪初日本大量吸收中国科技文化：汉代在朝鲜北部设郡成为传入基地，铁器、织工、铁匠与汉字、儒家思想于4世纪传入。奈良时代（710—784）模仿中国中央集权，794年建平安京（京都），平安朝廷形成高雅审美文化。8世纪雕版佛经由唐寺传入，764年称德天皇敕造百万塔陀罗尼分置全国寺庙。工艺技巧由朝廷工匠严密保守，日本刀受唐、西伯利亚与阿伊努贸易技术影响，微弯刀锋利于对抗骑兵。平安后期武士阶层兴起，源赖朝于镰仓建幕府，延续至1868年明治维新。9世纪日本在简化汉字基础上创平假名与片假名；平假名源于草书、初流行于女性，称“女手”。平安女性文学兴盛：紫式部《源氏物语》、清少纳言《枕草子》初为手绘卷子，17世纪才雕版印刷。小野道风（894—966）受王羲之影响创日本书风，与藤原佐理、藤原行成并称“三迹”。"
+    uncertainty: "“孝谦（Shotuku）天皇”人名罗马字疑误（见 translation_issues）。"
+  - id: su-6
+    blocks: [ch05-b11, ch05-b12]
+    summary: "印度为亚洲第二大区域但生产与印刷文化发展缓慢，种姓制度限制职业流动；笈多王朝（320—500）艺术文学繁荣。棉花尤其薄纱（罗马人称“编织的风”）是最引人注目的早期产品。中世纪起点约7—8世纪：昌德拉王朝在克久拉霍建80余印度教与耆那教寺庙；罗湿陀罗拘陀、瞿折罗-普腊蒂哈腊与波罗三王朝争霸北方；约1206年德里苏丹国建立，开启印度-穆斯林文化融合；南方朱罗王朝以雕刻人像寺庙闻名并扩及斯里兰卡。约13世纪纺车引入加速纺纱；玻璃器转向制药瓶等实用物；镀锡用于铜器内衬。罗湿陀罗拘陀王朝白棉布出口波斯、土耳其、阿拉伯与埃及，工匠在行会经营并获皇家特权。印度早在公元200年即掌握优质钢（大马士革钢）技术并广泛出口。朱罗王朝工匠自称维什瓦卡玛，分金匠、铜匠、铁匠、木匠、石匠五群，寺庙为工艺活动中心。文字方面：婆罗米文源于阿拉姆语，阿育王（前269—前232）用以颁布石柱法令；佉卢文约前250年出现；笈多文（4—6世纪）衍生出天城文，7世纪起用于书写梵文。"
+    uncertainty: "“4世纪阿育王硬币”“摩揭陀（Maura）”疑误（见 translation_issues）。"
+  - id: su-7
+    blocks: [ch05-b13, ch05-b14, ch05-b15]
+    summary: "罗马衰落后穆斯林商人取代希腊罗马商人经营非洲东北海岸。西非诺克文化（前1000—公元500）留下最早铁器证据，也是撒哈拉以南最早陶俑生产者；9世纪伊博乌科渥青铜铸造兴盛，率先在西非使用铜合金，产盆、碗、刀、剑与随葬品。非洲语言多守口述传统，例外有柏柏尔语与提非纳文、麦罗埃文、吉兹文。7世纪起伊斯兰教迅速传播：641年穆斯林征服埃及，倭马亚王朝（661年起）将伊斯兰教引入北非，670年左右建凯鲁万大清真寺；10世纪北非大部皈依，伊斯兰教沿撒哈拉商路传入西非。973年法蒂玛王朝崛起，埃及成为亚麻布与棉布供应国并铸金币。11世纪穆拉比特王朝击败加纳帝国；加纳（索宁克人建，都昆比撒勒）以黄金贸易致富、城市双城区规划，1230年为台克鲁尔所灭，1235年马里帝国兴起。加涅姆王国11世纪引入伊斯兰教、14世纪末衰败。南部班图人继承铁器时代技术南迁，公元500年将铁器文化带入夸祖鲁-纳塔尔，约1050年建早期炼铁炉。支撑诸经济体的是贸易而非制造业；伊斯兰教传播提升了当地识字率。"
+    uncertainty: "“1632年穆罕默德去世”应为632年（见 translation_issues）。"
+  - id: su-8
+    blocks: [ch05-b16, ch05-b17]
+    summary: "前哥伦布时期美洲形成复杂文化。萨巴特克文化以阿尔班山仪式中心为枢纽（前500—前200年最早繁荣），陶工制动物与拟人瓮棺，有中美洲最早文字系统之一（未破译）。特奥蒂瓦坎（约600年达顶峰，人口或达20万）有150余个陶器作坊，一作坊出土15000余件制碗陶土模具，容器饰鸟类动物图案并着红棕与绿色，广泛用于交易换取绿咬鹃羽毛等奢侈品。莫希文化（约200—700）以模具批量生产，改进马镫壶嘴并制人头形器皿。玛雅文化（鼎盛期前250—公元900）有复杂历法与中美洲最先进象形文字，记录员与花瓶画家多属统治阶层，多色花瓶描绘历史与神话场景。"
+    uncertainty: ""
+  - id: su-9
+    blocks: [ch05-b18]
+    summary: "北美“林地时期”（前1000—公元1000）出现农业定居点与贸易网络，但多部落仍半游牧，工具发展缓慢，晚期弓箭取代长矛。北极多塞特文化（前500—公元1500）后被图勒原始因纽特人取代；图勒人约1000年兴于阿拉斯加沿海、13世纪抵格陵兰，以冰屋、鱼叉、皂石海豹油灯（库立克）与犬拉雪橇适应严酷气候。"
+    uncertainty: ""
+  - id: su-10
+    blocks: [ch05-b19]
+    summary: "文献综述与参考书目：雷德侯《一万件中国艺术品》为中国模块化生产叙述的来源，另有杭间/郭秋惠《中国工艺》、哈比布《中世纪印度科技》、布莉尔《非洲皇家艺术》、米勒《中美洲艺术》、萨利纳斯·弗洛里斯《前哥伦布时期的墨西哥科技与设计》等按地区列出的研究文献。"
+    uncertainty: ""
+
+kus:
+  # ===== 合并登记表既有 KU =====
+  - t: term
+    slug: mass-production
+    title: 批量生产（mass production）
+    en: Mass Production
+    src: [[9, 9], [19, 27], [181, 189]]
+    rel:
+      - [modular-production, exemplified_by, "中国模块化生产是批量生产技术的早期思考与探索"]
+      - [qin-terracotta-army, exemplified_by, "兵马俑以有限模块组合实现大规模陶俑生产"]
+    topics:
+      - [industrial-production-and-craft, key_term]
+    dim: C
+    theme: C.1
+    role: key_term
+  - t: work
+    slug: teotihuacan-clay-molds
+    title: 特奥蒂瓦坎陶土模具群（Teotihuacan clay molds）
+    en: Teotihuacan clay molds
+    src: [[181, 187]]
+    rel:
+      - [modular-production, instantiates, "一作坊出土15000余件制碗模具，为模具化批量生产的考古实证"]
+      - [moche-stirrup-vessel, overlaps_with, "莫希文化同样使用陶瓷模具批量生产"]
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    dim: C
+    theme: C.1
+    role: evidence_work
+  - t: procedure
+    slug: bronze-piece-mold-casting
+    title: 青铜范铸（Bronze piece-mold casting）
+    en: Bronze piece-mold casting
+    src: [[27, 27]]
+    rel:
+      - [modular-production, overlaps_with, "青铜器组合模具铸造中亦有分工明确的模块化思维"]
+    topics:
+      - [industrial-production-and-craft, key_procedure]
+    dim: C
+    theme: C.1
+    role: key_procedure
+  - t: place
+    slug: china
+    title: 中国（China）
+    en: China
+    src: [[9, 9], [19, 35], [41, 67], [71, 90]]
+    rel:
+      - [jingdezhen, contains, "景德镇为青花瓷首创地"]
+      - [qin-terracotta-army, associated_work, "秦始皇陵兵马俑出土地"]
+      - [japan, influenced, "7世纪初日本大量吸收中国科技与文化"]
+    topics:
+      - [industrial-production-and-craft, regional_overview]
+    dim: C
+    theme: C.1
+    role: regional_overview
+  - t: place
+    slug: japan
+    title: 日本（Japan）
+    en: Japan
+    src: [[96, 106], [114, 120]]
+    rel:
+      - [china, influenced_by, "铁器、汉字、儒学与雕版印刷均自中国传入"]
+      - [tale-of-genji, associated_work, "平安时代宫廷文学《源氏物语》"]
+    topics:
+      - [industrial-production-and-craft, regional_overview]
+    dim: C
+    theme: C.1
+    role: regional_overview
+  - t: place
+    slug: india
+    title: 印度（India）
+    en: India
+    src: [[124, 140]]
+    rel:
+      - [damascus-steel, source_of, "印度早在公元200年即产优质钢并远销海外"]
+      - [brahmi-script, associated_work, "婆罗米文为印度第一个文字系统"]
+    topics:
+      - [industrial-production-and-craft, regional_overview]
+    dim: C
+    theme: C.1
+    role: regional_overview
+  - t: term
+    slug: colonialism
+    title: 殖民主义（colonialism）
+    en: Colonialism
+    src: [[7, 7], [13, 13], [157, 157]]
+    rel:
+      - [india, influenced, "本章各非欧地区随后相继遭遇欧洲殖民扩张"]
+    topics:
+      - [design-under-political-economy, historical_context]
+    dim: E
+    theme: E.1
+    role: historical_context
+  # ===== 本章新建 KU =====
+  - t: work
+    slug: qin-terracotta-army
+    title: 秦始皇陵兵马俑（Qin Terracotta Army）
+    en: Terracotta Army of Qin Shi Huang
+    native: true
+    sub: ceramic
+    desc: "秦始皇（前221年统一中国）帝陵中数千个真人大小的陶俑军队，由官窑陶工以陶瓷模块组合生产：每俑约七大部分分别塑造、湿黏土粘接，再手工添加细节；小队工人在监工管理下以有限部件组合出不同姿势。"
+    core:
+      - [dates, "公元前3世纪晚期"]
+      - [location, 陕西西安]
+      - [technique, 模块组合、手工修饰]
+    tags: [陶俑, 模块化, 官窑]
+    src: [[19, 25]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [modular-production, instantiates, "陶瓷模块组合与团队组织是模块化生产的早期典型"]
+      - [mass-production, instantiates, "短期内大规模制造“军队”，管理技术近似工厂"]
+      - [china, located_at, "出土于西安秦始皇陵"]
+    su: [su-2]
+  - t: procedure
+    slug: modular-production
+    title: 模块化生产（Modular production）
+    en: Modular production
+    native: false
+    sub: production_system
+    desc: "以有限种类的标准化模块组合出多样化产品的生产方式。本章称其证据早至公元前3000年的中国模块化陶罐，并体现于秦陵兵马俑与汉代青铜器组合模具铸造；马格林此节叙述本于雷德侯的研究。"
+    core:
+      - [earliest_evidence, "公元前3000年模块化陶罐"]
+      - [cases, 兵马俑、青铜组合模具]
+    tags: [模块化, 批量生产, 中国工艺]
+    src: [[19, 27]]
+    dim: C
+    theme: C.1
+    role: key_procedure
+    topics:
+      - [industrial-production-and-craft, key_procedure]
+    rel:
+      - [mass-production, predecessor_of, "中国模块化生产是批量生产概念的先声"]
+      - [qin-terracotta-army, exemplified_by, "兵马俑为其最著名实例"]
+      - [teotihuacan-clay-molds, overlaps_with, "特奥蒂瓦坎陶器模具属同类思维"]
+    su: [su-2, su-8]
+  - t: term
+    slug: blue-and-white-porcelain
+    title: 青花瓷（Blue-and-white porcelain）
+    en: Blue-and-white porcelain
+    native: true
+    sub: vessel_type
+    desc: "14世纪首先出现于景德镇的瓷器品种：以蓝色氧化钴料绘制纹饰、再施釉烧成，为欧洲长期追求的著名产品，一度成为中国出口欧洲最大规模的商品。"
+    core:
+      - [dates, "14世纪首创"]
+      - [place, 景德镇]
+    tags: [瓷器, 外销瓷, 钴蓝]
+    src: [[29, 31]]
+    dim: C
+    theme: C.1
+    role: key_term
+    topics:
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [jingdezhen, located_at, "14世纪青花技术首先出现在景德镇"]
+      - [china, part_of, "中国陶瓷出口的代表品种"]
+    su: [su-2]
+  - t: place
+    slug: jingdezhen
+    title: 景德镇（Jingdezhen）
+    en: Jingdezhen
+    native: true
+    sub: city
+    desc: "中国瓷都。本章记载14世纪青花绘制-施釉-烧成技术首先出现在此地，青花瓷其后成为中国对欧最大宗出口商品。"
+    core:
+      - [significance, 青花瓷首创地]
+    tags: [瓷都, 陶瓷生产]
+    src: [[29, 29]]
+    dim: C
+    theme: C.1
+    role: regional_overview
+    topics:
+      - [industrial-production-and-craft, regional_overview]
+    rel:
+      - [china, located_at, "中国陶瓷业中心"]
+      - [blue-and-white-porcelain, associated_work, "青花瓷首创地"]
+    su: [su-2]
+  - t: term
+    slug: junk-ship
+    title: 中式帆船（舢板，Junk）
+    en: Junk (Chinese sailing ship)
+    native: true
+    sub: ship_type
+    desc: "中国船舶设计，方形船尾、平底船体，帆可向内转向以适应顶风航行；沃灵顿·史密斯认为其特别适合狂风暴雨海区。明代军事指挥官曾指挥多达400艘船的舰队。"
+    core:
+      - [features, 方形船尾、平底、可转向帆]
+      - [use, 贸易与战争]
+    tags: [造船, 航海]
+    src: [[33, 33]]
+    dim: C
+    theme: C.1
+    role: key_term
+    topics:
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [trireme, overlaps_with, "与地中海（腓尼基）船舶设计形成对照"]
+      - [china, associated_work, "中国本土船型"]
+    su: [su-2]
+  - t: term
+    slug: gunpowder
+    title: 火药（Gunpowder）
+    en: Gunpowder
+    native: false
+    sub: material
+    desc: "宋代最具突破性武器发明的基础。配方最早记录于1044年《武经总要》，领先罗吉尔·培根1250年的记载；宋代设大型火器制造厂，产火长矛、火箭、火焰喷射器、炸弹、信号弹、早期手榴弹与青铜大炮。"
+    core:
+      - [first_record, "1044年《武经总要》"]
+      - [applications, 火器、炸弹、火箭]
+    tags: [火药, 武器, 宋代发明]
+    src: [[63, 65]]
+    dim: C
+    theme: C.1
+    role: key_term
+    topics:
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [wujing-zongyao, subject_of, "火药配方最早记录于该书"]
+      - [china, associated_work, "宋代火器制造的基础材料"]
+    su: [su-3]
+  - t: publication
+    slug: wujing-zongyao
+    title: 《武经总要》（Wujing Zongyao）
+    en: Wujing Zongyao (Collection of the Most Important Military Techniques)
+    native: true
+    sub: technical_manual
+    desc: "1044年出版的宋代军事技术专著，最早记录火药配方，涵盖海军战舰、火攻船、喷火器、发射机等武器类型，插图丰富，亦是雕版印刷代表作。"
+    core:
+      - [dates, "1044年出版"]
+      - [content, 火药配方与各类火器]
+    tags: [军事技术, 雕版印刷, 宋代]
+    src: [[63, 63]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [gunpowder, has_subject, "最早记录火药配方的文献"]
+      - [woodblock-printing, uses_procedure, "雕版印刷的代表作"]
+    su: [su-3]
+  - t: person
+    slug: cai-lun
+    title: 蔡伦（Cai Lun）
+    en: Cai Lun
+    native: true
+    sub: inventor
+    desc: "汉和帝时期官员（50—121年），105年改进造纸术：将天然纤维浸泡捣碎成浆、以筛取浆、淋水晾干成纸，纸张黏合为书写卷轴。"
+    core:
+      - [dates, "50—121年"]
+      - [invention, 造纸术（105年）]
+    tags: [造纸, 汉代]
+    src: [[71, 71]]
+    dim: C
+    theme: C.1
+    role: key_person
+    topics:
+      - [industrial-production-and-craft, key_person]
+    rel:
+      - [papermaking, creator_of, "105年改进并推广造纸术"]
+    su: [su-4]
+  - t: procedure
+    slug: papermaking
+    title: 造纸术（Papermaking）
+    en: Papermaking
+    native: true
+    sub: craft
+    desc: "汉代主要创新：天然纤维浸泡捣浆、稀释后以筛提取、淋水晾干成纸。书写的卷轴由纸张黏合而成，类似埃及纸莎草卷轴。"
+    core:
+      - [dates, "105年（蔡伦改进）"]
+      - [process, 浸泡-捣浆-筛取-晾干]
+    tags: [造纸, 汉代发明]
+    src: [[71, 71]]
+    dim: C
+    theme: C.1
+    role: key_procedure
+    topics:
+      - [industrial-production-and-craft, key_procedure]
+    rel:
+      - [cai-lun, created_by, "蔡伦105年改进"]
+      - [printing, predecessor_of, "纸为印刷术的物质前提"]
+    su: [su-4]
+  - t: procedure
+    slug: woodblock-printing
+    title: 雕版印刷（Woodblock printing）
+    en: Woodblock printing
+    native: true
+    sub: printing
+    desc: "约公元770年在中国已非常发达：书画家以毛笔墨书于宣纸，转雕于木板，上墨印刷，类似欧洲数世纪后的木版印刷。8世纪经中国寺庙传入日本，764年用于百万塔陀罗尼。"
+    core:
+      - [dates, "约770年已发达"]
+      - [representative, 868年《金刚经》]
+    tags: [印刷, 雕版, 唐代]
+    src: [[73, 79], [102, 102]]
+    dim: D
+    theme: D.1
+    role: key_procedure
+    topics:
+      - [print-and-exhibition-culture, key_procedure]
+    rel:
+      - [printing, part_of, "印刷术的雕版阶段"]
+      - [diamond-sutra, procedure_used_by, "《金刚经》为现存最早雕版印刷书籍"]
+      - [japan, influenced, "8世纪经唐寺传入日本"]
+    su: [su-4, su-5]
+  - t: publication
+    slug: diamond-sutra
+    title: 《金刚经》（Diamond Sutra）
+    en: Diamond Sutra
+    native: true
+    sub: religious_text
+    desc: "佛教文本，868年唐代刊本为现存最古老的有纪年雕版印刷书籍，早期手卷形式。"
+    core:
+      - [dates, "868年刊印"]
+      - [significance, 现存最早纪年印刷书籍]
+    tags: [佛经, 雕版印刷, 唐代]
+    src: [[73, 73]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [woodblock-printing, uses_procedure, "以雕版印刷刊行"]
+      - [china, located_at, "中国唐代刊本"]
+    su: [su-4]
+  - t: person
+    slug: bi-sheng
+    title: 毕昇（Bi Sheng）
+    en: Bi Sheng
+    native: true
+    sub: inventor
+    desc: "北宋雕版工（990—1051年），约1045年发明胶泥活字印刷：刻字烧成陶字，按文编排、字模可重复使用；因痛感雕版费时且仅能用一次而创此法。其事见沈括《梦溪笔谈》。"
+    core:
+      - [dates, "990—1051年"]
+      - [invention, 胶泥活字（约1045年）]
+    tags: [活字印刷, 北宋]
+    src: [[83, 85]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [movable-type-printing, creator_of, "约1045年发明胶泥活字，领先古腾堡"]
+      - [dream-pool-essays, subject_of, "其发明见载于《梦溪笔谈》"]
+    su: [su-4]
+  - t: procedure
+    slug: movable-type-printing
+    title: 活字印刷术（Movable type printing）
+    en: Movable type printing
+    native: true
+    sub: printing
+    desc: "毕昇约1045年发明的胶泥活字技术，被公认为第一个活字印刷系统，早早领先于欧洲古腾堡。元代王祯约1298年改以木活字并设计旋转字盘储字，试锡活字因吸墨性差作罢。"
+    core:
+      - [invented, "约1045年（毕昇）"]
+      - [improved, "约1298年（王祯木活字与转轮字盘）"]
+    tags: [活字, 印刷术, 宋元]
+    src: [[83, 88]]
+    dim: D
+    theme: D.1
+    role: key_procedure
+    topics:
+      - [print-and-exhibition-culture, key_procedure]
+    rel:
+      - [bi-sheng, created_by, "毕昇发明胶泥活字"]
+      - [wang-zhen, influenced_by, "王祯改进为木活字并创旋转字盘"]
+      - [woodblock-printing, successor_of, "活字在雕版基础上发展而来"]
+      - [printing, part_of, "印刷术的活字阶段"]
+    su: [su-4]
+  - t: person
+    slug: shen-kuo
+    title: 沈括（Shen Kuo）
+    en: Shen Kuo
+    native: true
+    sub: scholar
+    desc: "宋代科学家与官员（1031—1095年），1088年《梦溪笔谈》记载毕昇活字印刷术，是该发明存世最早的文献记录。"
+    core:
+      - [dates, "1031—1095年"]
+      - [works, 《梦溪笔谈》]
+    tags: [北宋, 科学史]
+    src: [[83, 83]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [dream-pool-essays, author_of, "1088年撰《梦溪笔谈》"]
+    su: [su-4]
+  - t: publication
+    slug: dream-pool-essays
+    title: 《梦溪笔谈》（Dream Pool Essays）
+    en: Dream Pool Essays (Mengxi Bitan)
+    native: true
+    sub: monograph
+    desc: "沈括1088年成书的笔记体著作，其中记载毕昇约1045年发明胶泥活字印刷术，为该发明存世最早文献。"
+    core:
+      - [dates, "1088年"]
+      - [significance, 活字印刷最早记录]
+    tags: [笔记, 科技史, 北宋]
+    src: [[83, 83]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [shen-kuo, authored_by, "沈括撰"]
+      - [movable-type-printing, has_subject, "记载毕昇活字印刷术"]
+    su: [su-4]
+  - t: person
+    slug: wang-zhen
+    title: 王祯（Wang Zhen）
+    en: Wang Zhen
+    native: true
+    sub: inventor
+    desc: "元代官员（1290—1333年），约1298年改刻木活字并设计固定排字框架；创旋转字盘储字，按官方韵书建押韵类型表与常用字表以编号检索；曾试锡活字，因吸墨性差终止。"
+    core:
+      - [dates, "1290—1333年"]
+      - [invention, 木活字与旋转字盘]
+    tags: [活字印刷, 元代]
+    src: [[87, 88]]
+    dim: D
+    theme: D.1
+    role: key_person
+    topics:
+      - [print-and-exhibition-culture, key_person]
+    rel:
+      - [movable-type-printing, influenced, "改进为木活字并发明旋转字盘储字系统"]
+    su: [su-4]
+  - t: publication
+    slug: tale-of-genji
+    title: 《源氏物语》（The Tale of Genji）
+    en: The Tale of Genji
+    native: true
+    sub: monograph
+    desc: "平安时代紫式部长篇小说，与清少纳言《枕草子》同为平安女性文学代表；初为手绘插图卷子，早期流通副本亦手抄，17世纪才以雕版批量印刷。"
+    core:
+      - [author, 紫式部]
+      - [period, 平安时代]
+    tags: [日本文学, 平安时代, 绘卷]
+    src: [[118, 118]]
+    dim: D
+    theme: D.1
+    role: evidence_work
+    topics:
+      - [print-and-exhibition-culture, evidence_work]
+    rel:
+      - [japan, located_at, "平安时代宫廷文学"]
+      - [woodblock-printing, procedure_used_by, "17世纪始以雕版批量印刷"]
+    su: [su-5]
+  - t: term
+    slug: damascus-steel
+    title: 大马士革钢（Damascus steel）
+    en: Damascus steel
+    native: false
+    sub: material
+    desc: "优质钢材。印度早在公元200年即发展出生产技术，与欧洲、中国和阿拉伯世界广泛贸易；印度工匠以之成为匕首与钢刃剑专家，产品远销海外。"
+    core:
+      - [dates, "公元200年已生产"]
+      - [trade, 远销欧洲、中国、阿拉伯]
+    tags: [冶金, 钢铁, 印度]
+    src: [[9, 9], [134, 134]]
+    dim: C
+    theme: C.1
+    role: key_term
+    topics:
+      - [industrial-production-and-craft, key_term]
+    rel:
+      - [india, located_at, "印度工匠生产并出口"]
+    su: [su-6]
+  - t: term
+    slug: brahmi-script
+    title: 婆罗米文（Brahmi script）
+    en: Brahmi script
+    native: false
+    sub: script
+    desc: "印度第一个文字系统，由阿拉姆语派生，可追溯至公元前7或8世纪，由闪米特商人传给印度商人；阿育王（前269—前232）用以颁布石柱法令。其后衍生笈多文与天城文。"
+    core:
+      - [dates, "前7或8世纪起"]
+      - [derived, 笈多文、天城文]
+    tags: [文字系统, 印度]
+    src: [[140, 142]]
+    dim: D
+    theme: D.1
+    role: key_term
+    topics:
+      - [print-and-exhibition-culture, key_term]
+    rel:
+      - [india, located_at, "印度最早文字系统"]
+    su: [su-6]
+  - t: work
+    slug: igbo-ukwu-bronze-vessel
+    title: 伊博乌科渥青铜器皿（Igbo-Ukwu bronze vessel）
+    en: Igbo-Ukwu bronze vessel
+    native: false
+    sub: metalwork
+    desc: "尼日利亚东部伊博乌科渥遗址9世纪脱蜡铸造青铜器皿（图5.08）。当地铁匠率先在西非使用铜及其合金，产盆、碗、刀、剑及统治者随葬品。"
+    core:
+      - [dates, "9世纪"]
+      - [technique, 脱蜡铸造]
+    tags: [青铜, 西非, 脱蜡法]
+    src: [[151, 154]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [nigeria, located_at, "出土于尼日利亚伊博乌科渥"]
+    su: [su-7]
+  - t: place
+    slug: nigeria
+    title: 尼日利亚（Nigeria）
+    en: Nigeria
+    native: false
+    sub: country
+    desc: "西非国家。其东南部伊博乌科渥遗址出土9世纪青铜、黄铜与铁制工艺品，证明当地率先在西非使用铜合金；诺克文化（前1000—公元500）亦在其境内。"
+    core:
+      - [sites, 伊博乌科渥、诺克]
+    tags: [西非, 青铜铸造]
+    src: [[149, 151]]
+    dim: C
+    theme: C.1
+    role: regional_overview
+    topics:
+      - [industrial-production-and-craft, regional_overview]
+    rel:
+      - [igbo-ukwu-bronze-vessel, associated_work, "伊博乌科渥青铜器出土地"]
+    su: [su-7]
+  - t: term
+    slug: maya-script
+    title: 玛雅象形文字（Maya hieroglyphic script）
+    en: Maya hieroglyphic script
+    native: false
+    sub: script
+    desc: "中美洲最先进的文字系统，由代表玛雅语言的象形符号组成，常见于彩绘花瓶、插图书籍、石碑与壁画；记录员与花瓶画家多为统治阶层成员。"
+    core:
+      - [period, "鼎盛期前250—公元900"]
+      - [carriers, 花瓶、书籍、石碑、壁画]
+    tags: [文字系统, 玛雅, 中美洲]
+    src: [[191, 191]]
+    dim: D
+    theme: D.1
+    role: key_term
+    topics:
+      - [print-and-exhibition-culture, key_term]
+    rel:
+      - [mexico, located_at, "墨西哥南部与中美洲玛雅文化"]
+    su: [su-8]
+  - t: work
+    slug: moche-stirrup-vessel
+    title: 莫希马镫壶嘴肖像容器（Moche stirrup-spout portrait vessel）
+    en: Moche stirrup-spout portrait vessel
+    native: false
+    sub: vessel
+    desc: "秘鲁北海岸莫希文化（约200—700）陶工以模具批量生产的容器：马镫壶嘴呈圆弧与直线管结合，附于模仿人、动物、建筑形状的器身；另有人头形肖像器皿（图5.10）。"
+    core:
+      - [dates, "约200—700年"]
+      - [technique, 模具批量生产]
+    tags: [陶器, 莫希文化, 秘鲁]
+    src: [[189, 189], [193, 195]]
+    dim: C
+    theme: C.1
+    role: evidence_work
+    topics:
+      - [industrial-production-and-craft, evidence_work]
+    rel:
+      - [teotihuacan-clay-molds, overlaps_with, "与特奥蒂瓦坎同为陶瓷模具批量生产"]
+    su: [su-8]

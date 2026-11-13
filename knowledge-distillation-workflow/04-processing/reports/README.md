@@ -1,0 +1,20 @@
+# 04-processing/reports · 来源处理与审阅报告
+
+存放来源处理报告、复读记录、审阅结论与批次摘要。
+
+- 报告是过程记录，不是知识权威源。
+- 语义审阅结论与证据表分开保存；报告不能替代 `03-knowledge/evidence/`。
+- 本目录已收入全书十七类分类报告与字段规范 v2.1 迁移报告；其他来源处理报告待补。
+
+
+## 报告清单
+
+| 文件 | 性质 | 状态 |
+|---|---|---|
+| `03-全书十七类知识元细分.md` | 《世界设计史》37 章候选分类清单（17 类） | 候选分类，不是 KU、不是 claim、不是 verified |
+| `field-contract-v2.1-migration.md` | KU 字段规范 v2.1 迁移报告 | 机械迁移完成；剩余内容债务见报告 |
+| `field-migration-v2.1.json` | 迁移变更集（110 文件 / 178 处） | 脚本生成，可复现 |
+| `hierarchy-batch-01.md` | 119 个 KU 层级挂载批次报告 | 253/253 完整；低置信度 2 条待复核 |
+| `hierarchy-review-2026-11-13.md` | Domus Nova 与 King Minos 复核 | Domus Nova 改判 symbol；King Minos 降为 low |
+
+> 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。
