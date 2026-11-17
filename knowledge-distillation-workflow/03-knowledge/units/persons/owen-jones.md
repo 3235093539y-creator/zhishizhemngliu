@@ -7,6 +7,9 @@ tags:
 - 装饰理论
 - 彩色印刷
 - 设计教育
+- 第16章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
   location: 第9章 博览会时代：英国（行 99-107）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 55-55）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -30,6 +40,8 @@ primary_theme: B.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-definition-boundary.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
 - target: publications/grammar-of-ornament.md
@@ -71,9 +83,8 @@ translation_status: source_established
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-definition-boundary.md（key_person）
+- topic_memberships: topics/design-definition-boundary.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [《装饰法则》（The Grammar of Ornament）](../publications/grammar-of-ornament.md)（作者：1856年出版《装饰法则》）
@@ -91,3 +102,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。

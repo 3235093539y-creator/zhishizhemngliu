@@ -10,6 +10,11 @@ tags:
 - 私人印刷
 - 字体设计
 - 书籍艺术
+- 第12章
+- institution
+- Kelmscott Press、凯尔姆斯哥特印刷厂、凯尔姆斯特印刷厂
+- 第13章
+- Kelmscott Press、凯姆斯科特印刷所、凯姆斯科特
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
   location: 第4章 中世纪欧洲和伊斯兰世界（行 119-119）
@@ -25,14 +30,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 81-81）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 219-219）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -40,6 +59,8 @@ primary_theme: D.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_institution
+- topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations:
 - target: persons/william-morris.md
@@ -84,7 +105,7 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_institution
-- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -105,3 +126,5 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。

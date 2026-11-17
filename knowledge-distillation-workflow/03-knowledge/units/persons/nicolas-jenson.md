@@ -6,6 +6,9 @@ sub_type: designer
 tags:
 - 字体设计
 - 威尼斯
+- 第13章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
   location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 318-318）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
     chapter_id: ch06-renaissance-ottoman
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 770-770）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -36,6 +46,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: procedures/type-design.md
@@ -68,9 +80,8 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [字体设计（Type design）](../procedures/type-design.md)（使用方法：以排版原则设计罗马字模，突破手抄传统）
@@ -86,3 +97,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。

@@ -1,0 +1,47 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2020-margolin-whd1-ch11-exhibition-era-europe",
+      "records": 142,
+      "new": 142,
+      "merged": 0,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch12-art-nouveau",
+      "records": 284,
+      "new": 281,
+      "merged": 3,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch13-america",
+      "records": 507,
+      "new": 493,
+      "merged": 14,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch14-canada-australia-nz",
+      "records": 452,
+      "new": 443,
+      "merged": 9,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch15-early-industrialization",
+      "records": 307,
+      "new": 306,
+      "merged": 1,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch16-asia-africa-preindustrial",
+      "records": 245,
+      "new": 236,
+      "merged": 9,
+      "dangling": []
+    }
+  ]
+}

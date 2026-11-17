@@ -7,6 +7,9 @@ tags:
 - 印度独立
 - 土布
 - 非暴力抵抗
+- 第16章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
   location: 第34章 亚洲：印度、缅甸及其他地区（行 8-8）
@@ -29,14 +32,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
     chapter_id: ch34-asia-india-burma
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 101-101）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -44,6 +54,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: persons/john-ruskin.md
@@ -85,9 +97,8 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [约翰·拉斯金（John Ruskin）](../persons/john-ruskin.md)（受影响于：《给未来者言》令甘地的生活发生巨大改变）
@@ -105,3 +116,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。

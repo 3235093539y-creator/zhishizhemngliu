@@ -7,6 +7,10 @@ tags:
 - 书籍插图
 - 玩具书
 - 设计教育
+- 第13章
+- person
+- other
+- 第14章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 162-164）
@@ -29,14 +33,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 219-219）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 96-96）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +62,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: persons/william-morris.md
@@ -80,9 +100,8 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [威廉·莫里斯（William Morris）](../persons/william-morris.md)（相关人物：1883年加入莫里斯的社会主义者联盟）
@@ -99,3 +118,5 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。

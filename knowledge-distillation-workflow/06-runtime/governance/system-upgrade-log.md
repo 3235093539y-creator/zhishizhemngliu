@@ -128,3 +128,12 @@
 - **外部证据**：Wikipedia EN 120 目标，47 条 strong apply；最终 101 个 KU 为 `partially_verified`/L1。
 - **验证**：处理包 valid；字段错误 0；层级 1035/1035；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
 - **报告**：`04-processing/reports/distill-batch-03.md`。
+
+## v7.9 知识蒸馏 Batch D4：ch11–ch16（2026-11-17）
+
+- **范围**：6 章、2,669 条报告候选、6 个 compact-v4 包；1,890 新建、47 合并、652 暂缓。
+- **工具**：`build_chapter_from_report.py` 增加重音转写、`name_en` 去重、泛称/长列表过滤、标题规范化。
+- **写回**：KU 总数 1035→2925；关系 4016→7152；孤立单元 43→374。
+- **外部证据**：Wikipedia EN 120 目标，22 条 strong apply；最终 104 个 KU 为 `partially_verified`/L1。
+- **验证**：6/6 处理包 valid；字段错误 0；层级 2925/2925；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计仅 14 条英语优先标题债务。
+- **报告**：`04-processing/reports/distill-batch-04.md`。

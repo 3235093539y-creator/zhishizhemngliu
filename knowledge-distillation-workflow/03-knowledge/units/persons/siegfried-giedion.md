@@ -6,6 +6,9 @@ sub_type: scholar
 tags:
 - 设计史早期叙述
 - 外部补足
+- 第13章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 29-29）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 354-354）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -101,3 +111,4 @@ translation_status: source_established
 3. Giedion, Sigfried. *Space, Time and Architecture*. Cambridge, MA: Harvard University Press, 1941.
 4. Giedion, Sigfried. *Mechanization Takes Command*. New York: Oxford University Press, 1948.
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。

@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/print-and-exhibition-culture.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。
 sub_type: railway_company
 tags:
@@ -22,6 +24,8 @@ tags:
 - 边界例举
 - 第14章
 - 第31章
+- institution
+- Canadian Pacific Railway、CPR
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第14章。
   location: 第14章（分析文档 §15.1/§15.2；原文定位待补）
@@ -44,14 +48,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
     chapter_id: ch31-commonwealth
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 25-25）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: places/canada.md
@@ -82,7 +93,7 @@ relations:
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/empires-colonies-and-nation-states.md（key_institution）；topics/print-and-exhibition-culture.md（key_institution）
+- topic_memberships: topics/empires-colonies-and-nation-states.md（key_institution）；topics/print-and-exhibition-culture.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 C.1（生产组织、标准化与工业化）为次要分析轴。
 ## 相关知识元
 
@@ -101,3 +112,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第14章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第31章。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。

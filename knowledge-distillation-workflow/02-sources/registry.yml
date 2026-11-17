@@ -160,3 +160,51 @@ sources:
   independence_group: book_2020-margolin-whd2
   status: ingested
   added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
+  doc_id: 2020-margolin-whd1-ch11-exhibition-era-europe
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲。
+  sha256: 454ef6e6529fbaebccd24d9bec300380fad6399430c66495999f8497e3bf0c4a
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+  doc_id: 2020-margolin-whd1-ch12-art-nouveau
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动。
+  sha256: 79a601ded25add31573f7a3f20267b37657a16c5062831995e5f7807a66e41b6
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+  doc_id: 2020-margolin-whd1-ch13-america
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国。
+  sha256: 64d266ee2db71e1d63c8bf541ca4a8eb16657709227eec7b157820984e0daa52
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+  doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰。
+  sha256: 9fe50d1aed7273f16c49414d1ec037dd594b541d55faf40e31bcbfdc7cdec3cc
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+  doc_id: 2020-margolin-whd1-ch15-early-industrialization
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化。
+  sha256: 7031e3d58c2624ecb5bae99ac4b9d2c2e46a1838bcfac89e77a89d61ae872c6f
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+  doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家。
+  sha256: 429cf63578b9df8ff7d33e1852980d6ec7aeca25ab381b5086b4ad9c296ab2ce
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'

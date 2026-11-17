@@ -1,0 +1,9341 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch15-early-industrialization
+  volume: 1
+  chapter_no: 15
+  chapter_zh: 第15章 其他各个地区的初步工业化（1750—1900）
+  pkg_file: ch15-early-industrialization.md
+  file_prefix: ch15
+  acceptance_note: 由分类报告主表 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 5
+  - '![](images/732c02289fbe6b6062a5eee9a5bf1'
+- - 23
+  - '## ·简介'
+- - 31
+  - '## 平面艺术'
+- - 211
+  - '## 墨西哥'
+- - 237
+  - '## 巴西'
+- - 257
+  - '## 阿根廷'
+- - 263
+  - '## 古巴'
+- - 301
+  - '## · 德川时代晚期和明治时代早期的日本'
+- - 319
+  - '## 版画和书籍'
+- - 343
+  - '## 羽饰、招牌、招贴'
+- - 345
+  - '## · 中国'
+- - 373
+  - '## 中国工业化之初'
+- - 390
+  - '## 印刷、出版、广告'
+- - 402
+  - '## 广告'
+- - 412
+  - '## ·香港地区'
+- - 443
+  - '## ·奥斯曼土耳其帝国和阿拉伯世界'
+- - 511
+  - '## 印刷、期刊和书法'
+- - 517
+  - '## ·波斯'
+- - 519
+  - '## · 参考文献'
+- - 531
+  - '## 文献综述'
+- - 533
+  - '## 著作'
+- - 547
+  - '## 拉丁美洲'
+- - 562
+  - '## 日本'
+- - null
+  - '## 中国'
+semantic_units:
+- id: su-1
+  blocks:
+  - ch15-b01
+  - ch15-b02
+  summary: 自动压缩：![](images/732c02289fbe6b6062a5eee9a5bf1；## ·简介。![](images/732c02289fbe6b6062a5eee9a5bf114151c8e6d542dce753dfd04f0c1658a776.jpg) 第 15 章 其他各个地区的初步工业化 (1750—1900)
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - ch15-b03
+  - ch15-b04
+  summary: 自动压缩：## 平面艺术；## 墨西哥。## 平面艺术 天主教会早在16世纪就在拉丁美洲建立了印刷所，其他宣扬教义的印刷机构也做了同样的事情。尽管在殖民时代终结之前，印刷在巴西一直是受到打压和贬低的（见第7章）。印刷商原本注重宗教文本，但到了18世纪，一种世俗文学得以形成，这在一定程度上是由政治动荡引发的。在法国和美国
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - ch15-b05
+  - ch15-b06
+  summary: 自动压缩：## 巴西；## 阿根廷。## 巴西 1807年，为躲避拿破仑·波拿巴对葡萄牙的侵略，国王若昂六世逃到里约热内卢。他随身带去几台印刷机。在他的指令下，印刷业在巴西得以正式发展。若昂一到里约，就建立起一座皇家印刷所。印刷所在1808年出版了第一份巴西报纸，即《里约热内卢公报》（Gazeta de Rio d
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - ch15-b07
+  - ch15-b08
+  summary: 自动压缩：## 古巴；## · 德川时代晚期和明治时代早期的日本。## 古巴 古巴直到1902年才获得主权，它经历了漫长的西班牙统治和短暂的美国统治。在西班牙占领时期，蔗糖一直是主要的出口商品，而雪茄是古巴最成功的工业产品。雪茄商标设计登峰造极。在古巴，这些平版印刷商标使用了11种色彩，而每一种都需要准备单独的一块巴伐利亚石灰石。商标被贴在雪松
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - ch15-b09
+  - ch15-b10
+  summary: 自动压缩：## 版画和书籍；## 羽饰、招牌、招贴。## 版画和书籍 在江户时代，木版画是记录日常生活的主要视觉手段。画家们描绘着那个时代的艺伎、演员和山川风貌，这些人包括：铃木春信（Suzuki Harunobu，约1725—1770年）、安藤广重（Utagawa Hiroshige, 1797—1858年）、喜多川歌麿（Kit
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - ch15-b11
+  - ch15-b12
+  summary: '自动压缩：## · 中国；## 中国工业化之初。## · 中国 ## 中国工业化之初'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-7
+  blocks:
+  - ch15-b13
+  - ch15-b14
+  summary: 自动压缩：## 印刷、出版、广告；## 广告。## 印刷、出版、广告 19世纪，识字人口的增加和大规模印刷的扩展使得城市文化能够向乡村地区蔓延。如前所述，中国人在11世纪发明了活字印刷，朝鲜人在1230年左右铸造了第一枚金属字块。而第一台使用汉语铸字的印刷机则是由一位来自英格兰的新教传教士于1814年启动的，但是清廷直到40
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-8
+  blocks:
+  - ch15-b15
+  - ch15-b16
+  summary: 自动压缩：## ·香港地区；## ·奥斯曼土耳其帝国和阿拉伯世界。## ·香港地区 在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地。在香港移交英国时，珠江三角洲是外销陶瓷设计中心。中国工匠已经对生产满足各种异域口味的瓷器十分在行，他们甚至复制西方陶瓷，或对中国风格进行商业调整，以供给欧洲市场。1846年，香港三分之一的中国产
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-9
+  blocks:
+  - ch15-b17
+  - ch15-b18
+  summary: 自动压缩：## 印刷、期刊和书法；## ·波斯。## 印刷、期刊和书法 1798年，拿破仑入侵埃及，他从刚刚征服的意大利的Congregatio de Propaganda Fide随军带去了几台印刷机，连同阿拉伯文、希腊文和法文字体。他也带去了一群饱学之士，包括历史学家、地理学家、工程师、语言学家、植物学家以及其他一些人。他
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-10
+  blocks:
+  - ch15-b19
+  - ch15-b20
+  summary: '自动压缩：## · 参考文献；## 文献综述。## · 参考文献 ## 文献综述'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-11
+  blocks:
+  - ch15-b21
+  - ch15-b22
+  summary: '自动压缩：## 著作；## 拉丁美洲。## 著作 ## 拉丁美洲'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-12
+  blocks:
+  - ch15-b23
+  - ch15-b24
+  summary: '自动压缩：## 日本；## 中国。## 日本 Levy, Dana, Lea Sneider, and Frank B. Gibney. Kanban: The Art of the Japanese Shop Sign. San Francisco: Chronicle Books, 1991.'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: ignacio-cumplido
+  title: 伊格纳西奥·甘布里多（Ignacio Cumplido）
+  en: Ignacio Cumplido
+  sub: other
+  desc: 墨西哥印刷商、出版商、编辑；1832 年在墨西哥城开业
+  core:
+  - - 原文别名
+    - Ignacio Cumplido，1811—1887
+  - - 报告判定
+    - person（printer, publisher）；墨西哥节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 29
+    - 29
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: diaz-de-leony-white
+  title: 迪亚斯·德·莱昂内·怀特（Díaz de Leóny White）
+  en: Díaz de Leóny White
+  sub: other
+  desc: 墨西哥印刷商、编辑、出版者；1869 年《文艺复兴》扉页
+  core:
+  - - 原文别名
+    - Díaz de Leóny White
+  - - 报告判定
+    - person（printer）；原文姓名连写，待考
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 38
+    - 38
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: vicente-garcia-torres
+  title: 维森特·加西亚·托里斯（Vicente García Torres）
+  en: Vicente García Torres
+  sub: other
+  desc: 墨西哥印刷商；《共和监督者》创办人
+  core:
+  - - 原文别名
+    - Vicente García Torres，1811—1894
+  - - 报告判定
+    - person（publisher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 40
+    - 40
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jose-mariano-lara
+  title: 何塞·马里亚诺·劳拉（José Mariano Lara）
+  en: José Mariano Lara
+  sub: other
+  desc: 墨西哥印刷商、编辑；文本与插图平衡被称典范
+  core:
+  - - 原文别名
+    - José Mariano Lara，生卒年不详
+  - - 报告判定
+    - person（printer）；原文以“她”指称，疑误，待考
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 40
+    - 40
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jose-guadalupe-posada
+  title: 何塞·瓜达卢普·波萨达（José Guadalupe Posada）
+  en: José Guadalupe Posada
+  sub: other
+  desc: 墨西哥插图画家、版画家；骷髅形象 calavera
+  core:
+  - - 原文别名
+    - José Guadalupe Posada，1852—1913
+  - - 报告判定
+    - person（illustrator, engraver）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 42
+    - 42
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: antonio-vanegas-arroyo
+  title: 安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo）
+  en: Antonio Vanegas Arroyo
+  sub: other
+  desc: 墨西哥印刷企业主、大众读物出版者
+  core:
+  - - 原文别名
+    - Antonio Vanegas Arroyo，1850—1917
+  - - 报告判定
+    - person（publisher, printer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 44
+    - 44
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: manuel-manilla
+  title: 曼努埃尔·马尼拉（Manuel Manilla）
+  en: Manuel Manilla
+  sub: other
+  desc: 墨西哥著名刻工；锌版雕刻技术传授者
+  core:
+  - - 原文别名
+    - Manuel Manilla，约 1830—1895
+  - - 报告判定
+    - person（engraver）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: constancio-suarez
+  title: 康斯坦西奥·苏亚雷斯（Constancio Suárez）
+  en: Constancio Suárez
+  sub: other
+  desc: 墨西哥诗人；与波萨达、马尼拉合作
+  core:
+  - - 原文别名
+    - Constancio Suárez
+  - - 报告判定
+    - person（poet）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 44
+    - 44
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: julio-ruelas
+  title: 胡里奥·鲁拉斯（Julio Ruelas）
+  en: Julio Ruelas
+  sub: other
+  desc: 墨西哥插图画家；《现代评论》首席插画家
+  core:
+  - - 原文别名
+    - Julio Ruelas，1870—1907
+  - - 报告判定
+    - person（illustrator）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: porfirio-diaz
+  title: 波费里奥·迪亚斯（Porfirio Díaz）
+  en: Porfirio Díaz
+  sub: other
+  desc: 墨西哥总统；宽幅报纸讽刺对象
+  core:
+  - - 原文别名
+    - Porfirio Díaz
+  - - 报告判定
+    - person（politician）；仅作图像主题提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: emiliano-zapata
+  title: 艾米里亚诺·萨帕塔（Emiliano Zapata）
+  en: Emiliano Zapata
+  sub: other
+  desc: 墨西哥革命者；1910 年后波萨达常描绘
+  core:
+  - - 原文别名
+    - Emiliano Zapata
+  - - 报告判定
+    - person（revolutionary）；仅作图像主题提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: max-klinger
+  title: 马克斯·克林格尔（Max Klinger）
+  en: Max Klinger
+  sub: other
+  desc: 德国象征主义画家；鲁拉斯所受影响
+  core:
+  - - 原文别名
+    - Max Klinger
+  - - 报告判定
+    - person（artist）；仅作影响提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: franz-von-stuck
+  title: 法兰兹·冯·斯托克（Franz von Stuck）
+  en: Franz von Stuck
+  sub: other
+  desc: 德国画家；鲁拉斯所受影响
+  core:
+  - - 原文别名
+    - Franz von Stuck
+  - - 报告判定
+    - person（artist）；仅作影响提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: arnold-bocklin
+  title: 阿诺德·博科林（Arnold Böcklin）
+  en: Arnold Böcklin
+  sub: other
+  desc: 德国浪漫主义画家；鲁拉斯所受影响
+  core:
+  - - 原文别名
+    - Arnold Böcklin
+  - - 报告判定
+    - person（artist）；仅作影响提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: joao-vi
+  title: 若昂六世（João VI）
+  en: João VI
+  sub: other
+  desc: 葡萄牙国王；1807 年迁里约，建皇家印刷所
+  core:
+  - - 原文别名
+    - João VI
+  - - 报告判定
+    - person（monarch）；巴西节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 214
+    - 214
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: francisco-de-paula-brito
+  title: 弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito）
+  en: Francisco de Paula Brito
+  sub: other
+  desc: 巴西最早出版商与设计师之一；里约印刷工坊
+  core:
+  - - 原文别名
+    - Francisco de Paula Brito，1809—1861
+  - - 报告判定
+    - person（publisher, designer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 228
+    - 228
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: henrique-fleuiss
+  title: 恩里克·弗洛伊斯（Henrique Fleuiss）
+  en: Henrique Fleuiss
+  sub: other
+  desc: 德国出生；巴西出版商、平面艺术家、美术指导
+  core:
+  - - 原文别名
+    - Henrique Fleuiss，1824—1882
+  - - 报告判定
+    - person（publisher, graphic artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: carlos-linde
+  title: 卡洛斯·林德（Carlos Linde）
+  en: Carlos Linde
+  sub: other
+  desc: 艺术家；与弗洛伊斯兄弟合建平版印刷所
+  core:
+  - - 原文别名
+    - Carlos Linde
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: manuel-araujo-porto-alegre
+  title: 曼努埃尔·阿罗约·波尔图-阿莱格里（Manuel Araújo Porto-Alegre）
+  en: Manuel Araújo Porto-Alegre
+  sub: other
+  desc: 巴西诗人、画家；《走马灯》编辑
+  core:
+  - - 原文别名
+    - Manuel Araújo Porto-Alegre，1806—1879
+  - - 报告判定
+    - person（poet, painter）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: rafael-mendes-de-carvalho
+  title: 拉斐尔·曼德斯·德·卡瓦略（Rafael Mendes de Carvalho）
+  en: Rafael Mendes de Carvalho
+  sub: other
+  desc: 巴西石版画家、漫画家
+  core:
+  - - 原文别名
+    - Rafael Mendes de Carvalho，1817—1870
+  - - 报告判定
+    - person（lithographer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: angelo-agostini
+  title: 安吉洛·阿格斯蒂尼（Ángelo Agostini）
+  en: Ángelo Agostini
+  sub: other
+  desc: 意大利出生；巴西漫画家、记者、编辑
+  core:
+  - - 原文别名
+    - Ángelo Agostini，1843—1910
+  - - 报告判定
+    - person（cartoonist, editor）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: friedrich-heinrich-carls
+  title: 弗里德里希·海因里希·卡尔（Friedrich Heinrich Carls）
+  en: Friedrich Heinrich Carls
+  sub: other
+  desc: 德国人；累西腓平版印刷公司创办者
+  core:
+  - - 原文别名
+    - Friedrich Heinrich Carls，1808—1894
+  - - 报告判定
+    - person（lithographer, entrepreneur）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 234
+    - 234
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: manuel-malagrida
+  title: 曼努埃尔·马格瑞特（Manuel Malagrida）
+  en: Manuel Malagrida
+  sub: other
+  desc: 西班牙移民；阿根廷“巴黎”牌香烟招贴大赛组织者
+  core:
+  - - 原文别名
+    - Manuel Malagrida，1864—1946
+  - - 报告判定
+    - person（entrepreneur）；阿根廷节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: leopoldo-metlicovitz
+  title: 莱奥波尔多·麦提尔科维奇（Leopoldo Metlicovitz）
+  en: Leopoldo Metlicovitz
+  sub: other
+  desc: 意大利设计师；国际招贴大赛获奖者
+  core:
+  - - 原文别名
+    - Leopoldo Metlicovitz
+  - - 报告判定
+    - person（designer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: raymond-casas
+  title: 雷蒙德·卡萨斯（Raymond Casas）
+  en: Raymond Casas
+  sub: other
+  desc: 西班牙设计师；国际招贴大赛获奖者
+  core:
+  - - 原文别名
+    - Raymond Casas
+  - - 报告判定
+    - person（designer）；通译拉蒙·卡萨斯，原文作 Raymond
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: pio-collivadino
+  title: 佩奥·科利瓦迪诺（Pio Collivadino）
+  en: Pio Collivadino
+  sub: other
+  desc: 阿根廷现代主义画家、招贴设计者；大赛第四名
+  core:
+  - - 原文别名
+    - Pio Collivadino，1869—1945
+  - - 报告判定
+    - person（painter, poster designer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: hector-guimard
+  title: 赫克多·吉玛德（Hector Guimard）
+  en: Hector Guimard
+  sub: other
+  desc: 法国设计师；巴黎地铁字体影响阿根廷招贴
+  core:
+  - - 原文别名
+    - Hector Guimard
+  - - 报告判定
+    - person（designer）；仅作影响提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jose-s-alvarez
+  title: 何塞·S.阿尔瓦雷茨（José S. Alvarez）
+  en: José S. Alvarez
+  sub: other
+  desc: 阿根廷《面孔和面具》编辑
+  core:
+  - - 原文别名
+    - José S. Alvarez，1858—1903；别名 Fray Mocho
+  - - 报告判定
+    - person（editor）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 256
+    - 256
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: manuel-mayol
+  title: 曼努埃尔·马约尔（Manuel Mayol）
+  en: Manuel Mayol
+  sub: other
+  desc: 阿根廷画家；《面孔和面具》封面与讽刺画
+  core:
+  - - 原文别名
+    - Manuel Mayol，1865—1929
+  - - 报告判定
+    - person（painter）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 256
+    - 256
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jose-maria-cao
+  title: 何塞·玛丽亚·曹（José María Cao）
+  en: José María Cao
+  sub: other
+  desc: 阿根廷漫画家；《国家》日报美术指导
+  core:
+  - - 原文别名
+    - José María Cao，1862—1918
+  - - 报告判定
+    - person（cartoonist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 256
+    - 256
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ramon-allones
+  title: 雷蒙·阿隆尼（Ramon Allones）
+  en: Ramon Allones
+  sub: other
+  desc: 西班牙移民；1837 年创立雪茄品牌
+  core:
+  - - 原文别名
+    - Ramon Allones，生卒年不详
+  - - 报告判定
+    - person（entrepreneur）；古巴节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 260
+    - 260
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: matthew-perry
+  title: 马修·佩里（Matthew Perry）
+  en: Matthew Perry
+  sub: other
+  desc: 美国海军司令准将；1853 年率舰队入江户湾
+  core:
+  - - 原文别名
+    - Matthew Perry
+  - - 报告判定
+    - person（military officer）；日本节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 266
+    - 266
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-033
+  title: 明治天皇（ch15-person-033）
+  en: ch15-person-033
+  sub: other
+  desc: 日本天皇；1867 年复位
+  core:
+  - - 原文别名
+    - 原文“明治天皇”“明治统治者们”
+  - - 报告判定
+    - person（monarch）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 270
+    - 270
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: fukuzawa-yukichi
+  title: 福泽谕吉（Fukuzawa Yukichi）
+  en: Fukuzawa Yukichi
+  sub: other
+  desc: 日本启蒙思想家、西方文化权威；《西洋事情》作者
+  core:
+  - - 原文别名
+    - Fukuzawa Yukichi，1835—1901
+  - - 报告判定
+    - person（theorist, author）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 270
+    - 270
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: richard-francis-trevithick
+  title: 理查德·弗朗西斯·特里维西克（Richard Francis Trevithick）
+  en: Richard Francis Trevithick
+  sub: other
+  desc: 英国工程师；1893 年指导日本制造机车
+  core:
+  - - 原文别名
+    - Richard Francis Trevithick，1845—1913
+  - - 报告判定
+    - person（engineer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 272
+    - 272
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jonathan-goble
+  title: 乔纳森·戈布尔（Jonathan Goble）
+  en: Jonathan Goble
+  sub: other
+  desc: 美国浸礼会传教士；人力车发明权传说人物
+  core:
+  - - 原文别名
+    - Jonathan Goble，生卒年不详
+  - - 报告判定
+    - person（missionary）；historicity 存疑
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 284
+    - 284
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: izumi-yosuke
+  title: 和泉要助（Izumi Yosuke）
+  en: Izumi Yosuke
+  sub: other
+  desc: 东京人；人力车发明者之一说
+  core:
+  - - 原文别名
+    - Izumi Yosuke，1829—1900
+  - - 报告判定
+    - person（inventor）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 284
+    - 284
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: suzuki-tokujiro
+  title: 铃木笃次郎（Suzuki Tokujiro）
+  en: Suzuki Tokujiro
+  sub: other
+  desc: 人力车发明者之一说
+  core:
+  - - 原文别名
+    - Suzuki Tokujiro，1827—1881
+  - - 报告判定
+    - person（inventor）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 284
+    - 284
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: takayama-kosuke
+  title: 高山幸助（Takayama Kosuke）
+  en: Takayama Kosuke
+  sub: other
+  desc: 人力车发明者之一说
+  core:
+  - - 原文别名
+    - Takayama Kosuke，生卒年不详
+  - - 报告判定
+    - person（inventor）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 284
+    - 284
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: notomi-kaijiro
+  title: 纳富介次郎（Notomi Kaijiro）
+  en: Notomi Kaijiro
+  sub: other
+  desc: 日本第一代设计教育家；金沢工业学校创立者
+  core:
+  - - 原文别名
+    - Notomi Kaijiro，1844—1918
+  - - 报告判定
+    - person（educator）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 294
+    - 294
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: siegfried-bing
+  title: 齐格弗里德·平（Siegfried Bing）
+  en: Siegfried Bing
+  sub: other
+  desc: 法国日本装饰艺术经销商、新艺术运动倡导者、《艺术日本》出版人
+  core:
+  - - 原文别名
+    - Siegfried Bing
+  - - 报告判定
+    - person（dealer, publisher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 298
+    - 298
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: christopher-dresser
+  title: 克里斯托弗·德莱赛（Christopher Dresser）
+  en: Christopher Dresser
+  sub: other
+  desc: 英国设计师；明治期访日
+  core:
+  - - 原文别名
+    - Christopher Dresser
+  - - 报告判定
+    - person（designer）；仅作访日提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 298
+    - 298
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: suzuki-harunobu
+  title: 铃木春信（Suzuki Harunobu）
+  en: Suzuki Harunobu
+  sub: other
+  desc: 江户浮世绘画家
+  core:
+  - - 原文别名
+    - Suzuki Harunobu，约 1725—1770
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 304
+    - 304
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: utagawa-hiroshige
+  title: 安藤广重（Utagawa Hiroshige）
+  en: Utagawa Hiroshige
+  sub: other
+  desc: 江户浮世绘画家
+  core:
+  - - 原文别名
+    - Utagawa Hiroshige，1797—1858
+  - - 报告判定
+    - person（artist）；原文作安藤广重
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 304
+    - 304
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: kitagawa-utamaro
+  title: 喜多川歌麿（Kitagawa Utamaro）
+  en: Kitagawa Utamaro
+  sub: other
+  desc: 江户浮世绘画家
+  core:
+  - - 原文别名
+    - Kitagawa Utamaro，约 1753—1806
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 304
+    - 304
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: katsushika-hokusai
+  title: 葛饰北斋（Katsushika Hokusai）
+  en: Katsushika Hokusai
+  sub: other
+  desc: 江户浮世绘画家
+  core:
+  - - 原文别名
+    - Katsushika Hokusai，1760—1849
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 304
+    - 304
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: hashimoto-sadahide
+  title: 桥本桢彦（Hashimoto Sadahide）
+  en: Hashimoto Sadahide
+  sub: other
+  desc: 江户末期木版画家；横滨鸟瞰全景
+  core:
+  - - 原文别名
+    - Hashimoto Sadahide，1807—1878
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 310
+    - 310
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: utagawa-yoshikazu
+  title: 歌川芳虎（Utagawa Yoshikazu）
+  en: Utagawa Yoshikazu
+  sub: other
+  desc: 横滨地区木版画家；《西人制衣图》
+  core:
+  - - 原文别名
+    - Utagawa Yoshikazu，生卒年不详
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 312
+    - 312
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: chiossone
+  title: 基奥索内（Chiossone）
+  en: Chiossone
+  sub: other
+  desc: 意大利印刷商；1877 年蚀刻铜版印 1 日元钞票
+  core:
+  - - 原文别名
+    - Chiossone
+  - - 报告判定
+    - person（printer, engraver）；全名原文未载
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 340
+    - 340
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-050
+  title: 冯桂芬（ch15-person-050）
+  en: ch15-person-050
+  sub: other
+  desc: 中国官僚、洋务运动首位领袖；“师夷长技以制夷”
+  core:
+  - - 原文别名
+    - 1809—1874
+  - - 报告判定
+    - person（official, reformer）；中国节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 358
+    - 358
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-051
+  title: 曾国藩（ch15-person-051）
+  en: ch15-person-051
+  sub: other
+  desc: 中国官员；江南制造局创办者之一
+  core:
+  - - 原文别名
+    - 1811—1872
+  - - 报告判定
+    - person（official）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 360
+    - 360
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-052
+  title: 李鸿章（ch15-person-052）
+  en: ch15-person-052
+  sub: other
+  desc: 中国官员；协助曾国藩，提携招商局
+  core:
+  - - 原文别名
+    - 1823—1901
+  - - 报告判定
+    - person（official）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 360
+    - 360
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-053
+  title: 康有为（ch15-person-053）
+  en: ch15-person-053
+  sub: other
+  desc: 中国维新运动领袖；民族自强研究会创立者
+  core:
+  - - 原文别名
+    - 1858—1927
+  - - 报告判定
+    - person（reformer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 368
+    - 368
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: frederick-major
+  title: 弗雷德里克·梅杰（Frederick Major）
+  en: Frederick Major
+  sub: other
+  desc: 英国出版人；《申报》《寰瀛画报》创办者之一
+  core:
+  - - 原文别名
+    - Frederick Major，生卒年不详
+  - - 报告判定
+    - person（publisher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 378
+    - 378
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ernest-major
+  title: 欧内斯特·梅杰（Ernest Major）
+  en: Ernest Major
+  sub: other
+  desc: 英国出版人；与兄共创《申报》
+  core:
+  - - 原文别名
+    - Ernest Major，1841—1908
+  - - 报告判定
+    - person（publisher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 378
+    - 378
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-057
+  title: 吴友如（ch15-person-057）
+  en: ch15-person-057
+  sub: other
+  desc: 中国画家；《点石斋画报》首席画家，《飞影阁画报》创办者
+  core:
+  - - 原文别名
+    - 生年不详—1893
+  - - 报告判定
+    - person（painter, illustrator）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 385
+    - 385
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-058
+  title: 周慕桥（ch15-person-058）
+  en: ch15-person-058
+  sub: other
+  desc: 中国画家；协助吴友如，后为上海月份牌名家
+  core:
+  - - 原文别名
+    - 1868—1922
+  - - 报告判定
+    - person（painter）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 389
+    - 389
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: matthew-nathan
+  title: 马修·弥敦（Matthew Nathan）
+  en: Matthew Nathan
+  sub: other
+  desc: 英国殖民总督；1906 年香港第一届工业艺术展组织者
+  core:
+  - - 原文别名
+    - Matthew Nathan
+  - - 报告判定
+    - person（official）；香港节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 407
+    - 407
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch15-person-060
+  title: 关伟农（ch15-person-060）
+  en: ch15-person-060
+  sub: other
+  desc: 香港月份牌画家；香港第一幅五色石版画；《南华早报》美术指导
+  core:
+  - - 原文别名
+    - 1880—卒年不详
+  - - 报告判定
+    - person（poster artist）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 409
+    - 409
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: muhammad-ali-pasha
+  title: 穆罕默德·阿里帕夏（Muhammad Ali Pasha）
+  en: Muhammad Ali Pasha
+  sub: other
+  desc: 埃及统治者；1805 夺权，改革教育、军事、印刷
+  core:
+  - - 原文别名
+    - Muhammad Ali Pasha，1769—1849
+  - - 报告判定
+    - person（ruler）；奥斯曼节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 417
+    - 417
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: abdulhamid-ii
+  title: 阿卜杜拉哈米德二世（Abdulhamid II）
+  en: Abdulhamid II
+  sub: other
+  desc: 奥斯曼苏丹；1880 年代加速铁路，禁私人电报
+  core:
+  - - 原文别名
+    - Abdulhamid II
+  - - 报告判定
+    - person（sultan）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 421
+    - 421
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: samuel-morse
+  title: 塞缪尔·莫尔斯（Samuel Morse）
+  en: Samuel Morse
+  sub: other
+  desc: 美国人；电报发明者
+  core:
+  - - 原文别名
+    - Samuel Morse
+  - - 报告判定
+    - person（inventor）；仅作技术来源提及
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 423
+    - 423
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: hippolyte-gautier
+  title: 希波吕忒·戈蒂埃（Hippolyte Gautier）
+  en: Hippolyte Gautier
+  sub: other
+  desc: 法国评论家；评 1867 年巴黎世博会奥斯曼展品
+  core:
+  - - 原文别名
+    - Hippolyte Gautier
+  - - 报告判定
+    - person（critic）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 438
+    - 438
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ahmad-zaki
+  title: 艾哈迈德·扎基（Ahmad Zaki）
+  en: Ahmad Zaki
+  sub: other
+  desc: 埃及知识分子；哀叹埃及工商业展览缺失
+  core:
+  - - 原文别名
+    - Ahmad Zaki
+  - - 报告判定
+    - person（intellectual）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 440
+    - 440
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: nicolas-musabiki
+  title: 尼古拉斯·穆萨卡比（Nicolas Musabiki）
+  en: Nicolas Musabiki
+  sub: other
+  desc: 布拉奇印刷所经理；曾率团赴意大利学印刷
+  core:
+  - - 原文别名
+    - Nicolas Musabiki，生卒年不详
+  - - 报告判定
+    - person（printer, official）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 453
+    - 453
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: uthman-noral-din
+  title: 奥斯曼·诺罗·丁（Uthman Noral-Din）
+  en: Uthman Noral-Din
+  sub: other
+  desc: 布拉奇印刷所第一任总监
+  core:
+  - - 原文别名
+    - Uthman Noral-Din，生卒年不详
+  - - 报告判定
+    - person（official）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 453
+    - 453
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: rifa-a-bey-rafi-al-tahtawi
+  title: 里法阿·塔赫塔维（Rifa'a Bey Rafi' al-Tahtawi）
+  en: Rifa'a Bey Rafi' al-Tahtawi
+  sub: other
+  desc: 埃及翻译学校创立者、校长；督导 2,000 余部翻译
+  core:
+  - - 原文别名
+    - Rifa'a Bey Rafi' al-Tahtawi，1801—1873
+  - - 报告判定
+    - person（educator, translator）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 455
+    - 455
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: yaqub-sanu
+  title: 雅库布·萨努（Yaqub Sanu）
+  en: Yaqub Sanu
+  sub: other
+  desc: 埃及剧作家、民族主义记者；Abou Naddara 编辑
+  core:
+  - - 原文别名
+    - Yaqub Sanu，1839—1912；别名 Abou Naddara、James Sanua
+  - - 报告判定
+    - person（journalist, playwright）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 455
+    - 455
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: marc-aurel
+  title: 马克·奥里尔（Marc Aurel）
+  en: Marc Aurel
+  sub: other
+  desc: 拿破仑御用印刷商；掌管《埃及十年》《埃及邮报》
+  core:
+  - - 原文别名
+    - Marc Aurel，生卒年不详
+  - - 报告判定
+    - person（printer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 451
+    - 451
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: kadiaskar-mustafa-izzet-effendi
+  title: 卡迪阿斯卡·穆斯塔法·伊泽特·埃芬迪（Kadiaskar Mustafa Izzet Effendi）
+  en: Kadiaskar Mustafa Izzet Effendi
+  sub: other
+  desc: 奥斯曼书法大师
+  core:
+  - - 原文别名
+    - Kadiaskar Mustafa Izzet Effendi，1801—1876
+  - - 报告判定
+    - person（calligrapher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 510
+    - 510
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: mehmed
+  title: 迈赫迈德·谢菲克·贝伊（Mehmed）
+  en: Mehmed
+  sub: other
+  desc: 奥斯曼书法大师
+  core:
+  - - 原文别名
+    - Mehmed Şefik Bey，1819—1880
+  - - 报告判定
+    - person（calligrapher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 510
+    - 510
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: sami-efendi
+  title: 萨米·埃芬迪（Sami Efendi）
+  en: Sami Efendi
+  sub: other
+  desc: 奥斯曼书法大师
+  core:
+  - - 原文别名
+    - Sami Efendi，1837—1914
+  - - 报告判定
+    - person（calligrapher）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 510
+    - 510
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: naser-al-din-shah
+  title: 纳歇尔-丁国王（Naser al-Din Shah）
+  en: Naser al-Din Shah
+  sub: other
+  desc: 波斯恺加王朝国王；推行现代化
+  core:
+  - - 原文别名
+    - 原文“纳歇尔-丁国王”；Naser al-Din Shah
+  - - 报告判定
+    - person（monarch）；波斯节
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 514
+    - 514
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: amir-kabir
+  title: 阿米尔·卡比尔（Amir Kabir）
+  en: Amir Kabir
+  sub: other
+  desc: 波斯首相；创办 Dar-al Fonoun 与工艺技术学校
+  core:
+  - - 原文别名
+    - Amir Kabir
+  - - 报告判定
+    - person（politician, reformer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 514
+    - 514
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: sani-al-molk
+  title: 萨尼-奥尔-莫尔克（Sani-al-Molk）
+  en: Sani-al-Molk
+  sub: other
+  desc: 波斯宫廷画家；1847 年游学欧洲，引入平版印刷
+  core:
+  - - 原文别名
+    - Sani-al-Molk，1814—1866
+  - - 报告判定
+    - person（painter, lithographer）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - person
+  - other
+  src:
+  - - 522
+    - 522
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: schneider
+  title: 施耐德公司（Schneider）
+  en: Schneider
+  sub: Schneider；原文“法国的施耐德公司”
+  desc: company；1890 年与智利政府签铁路合同，谋取硝酸盐
+  core:
+  - - 原文别名
+    - Schneider；原文“法国的施耐德公司”
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Schneider；原文“法国的施耐德公司”
+  src:
+  - - 12
+    - 12
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: impressao
+  title: 巴西国家印刷局（Impressão）
+  en: Impressão
+  sub: Impressão／Tipografia Nacional；原文译“国家铸造厂”
+  desc: printing_press；德·保拉·布里托曾为学徒；原文译名待考
+  core:
+  - - 原文别名
+    - Impressão／Tipografia Nacional；原文译“国家铸造厂”
+  - - 报告判定
+    - printing_press
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Impressão／Tipografia Nacional；原文译“国家铸造厂”
+  src:
+  - - 228
+    - 228
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-083
+  title: 哈瓦那平版印刷公司（ch15-institution-083）
+  en: ch15-institution-083
+  sub: 原文“哈瓦那平版印刷公司”，正式名原文未载
+  desc: company；古巴雪茄商标印制者之一
+  core:
+  - - 原文别名
+    - 原文“哈瓦那平版印刷公司”，正式名原文未载
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“哈瓦那平版印刷公司”，正式名原文未载
+  src:
+  - - 260
+    - 260
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-085
+  title: 贝内加斯·阿罗约印刷所（ch15-institution-085）
+  en: ch15-institution-085
+  sub: 原文“安东尼奥·贝内加斯·阿罗约的印刷企业”
+  desc: printing_press；大众宽幅报纸、廉价书籍、情书指南
+  core:
+  - - 原文别名
+    - 原文“安东尼奥·贝内加斯·阿罗约的印刷企业”
+  - - 报告判定
+    - printing_press
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“安东尼奥·贝内加斯·阿罗约的印刷企业”
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: oriental-carpet-company
+  title: 东方织毯公司（Oriental Carpet Company）
+  en: Oriental Carpet Company
+  sub: Oriental Carpet Company
+  desc: company；1897 年伊兹密尔商人合创；纺纱、印染、结边外包
+  core:
+  - - 原文别名
+    - Oriental Carpet Company
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Oriental Carpet Company
+  src:
+  - - 436
+    - 436
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: singer
+  title: 辛格公司（Singer）
+  en: Singer
+  sub: Singer；原文“美国辛格公司”
+  desc: company；缝纫机分期付款销往奥斯曼；跨章复用（第 14 章）
+  core:
+  - - 原文别名
+    - Singer；原文“美国辛格公司”
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Singer；原文“美国辛格公司”
+  src:
+  - - 429
+    - 429
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-088
+  title: 帝国工程学院（ch15-institution-088）
+  en: ch15-institution-088
+  sub: 原文“帝国工程学院”
+  desc: university；1876 年前后设立；引入西方技术，附设美术学校
+  core:
+  - - 原文别名
+    - 原文“帝国工程学院”
+  - - 报告判定
+    - university
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“帝国工程学院”
+  src:
+  - - 290
+    - 290
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-089
+  title: 神户美术学校（ch15-institution-089）
+  en: ch15-institution-089
+  sub: 原文“神户美术学校”
+  desc: design_school；1876 年公共工程部建立，属帝国工程学院
+  core:
+  - - 原文别名
+    - 原文“神户美术学校”
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“神户美术学校”
+  src:
+  - - 290
+    - 290
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-090
+  title: 帝国工程学院美术学校（ch15-institution-090）
+  en: ch15-institution-090
+  sub: 原文“帝国工程学院美术学校”
+  desc: design_school；1877 年国家博览会出品绘画、雕塑、制图
+  core:
+  - - 原文别名
+    - 原文“帝国工程学院美术学校”
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“帝国工程学院美术学校”
+  src:
+  - - 290
+    - 290
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-091
+  title: 金沢工业学校（ch15-institution-091）
+  en: ch15-institution-091
+  sub: 原文“金沢工业学校”
+  desc: design_school；1887 年纳富介次郎建立；绘画、美术工艺、普通工艺三部
+  core:
+  - - 原文别名
+    - 原文“金沢工业学校”
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“金沢工业学校”
+  src:
+  - - 294
+    - 294
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-092
+  title: 香川县工艺学校（ch15-institution-092）
+  en: ch15-institution-092
+  sub: 原文“香川县工艺学校”
+  desc: design_school；1898 年建立；木工课用机器教授
+  core:
+  - - 原文别名
+    - 原文“香川县工艺学校”
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“香川县工艺学校”
+  src:
+  - - 296
+    - 296
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-093
+  title: 公共工程部（ch15-institution-093）
+  en: ch15-institution-093
+  sub: 原文“公共工程部”
+  desc: government_body；1876 年建神户美术学校
+  core:
+  - - 原文别名
+    - 原文“公共工程部”
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“公共工程部”
+  src:
+  - - 290
+    - 290
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-094
+  title: 三菱百货商场（ch15-institution-094）
+  en: ch15-institution-094
+  sub: 原文“三菱这样的大百货商场”“三菱百货商场”
+  desc: department_store；江户时代为大型干货商场；平版招贴主要推动者
+  core:
+  - - 原文别名
+    - 原文“三菱这样的大百货商场”“三菱百货商场”
+  - - 报告判定
+    - department_store
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“三菱这样的大百货商场”“三菱百货商场”
+  src:
+  - - 332
+    - 332
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: krupp
+  title: 克虏伯（Krupp）
+  en: Krupp
+  sub: Krupp
+  desc: company；同上；跨章复用（第 19 章）
+  core:
+  - - 原文别名
+    - Krupp
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Krupp
+  src:
+  - - 300
+    - 300
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-097
+  title: 江南制造局（ch15-institution-097）
+  en: ch15-institution-097
+  sub: 原文“江南制造局”
+  desc: manufacturer；1864—1865 年曾国藩、李鸿章建；武器、译书、造船
+  core:
+  - - 原文别名
+    - 原文“江南制造局”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“江南制造局”
+  src:
+  - - 360
+    - 360
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-098
+  title: 上海制造局（ch15-institution-098）
+  en: ch15-institution-098
+  sub: 原文“上海制造局”
+  desc: manufacturer；洋务运动军工项目之一
+  core:
+  - - 原文别名
+    - 原文“上海制造局”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“上海制造局”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-099
+  title: 宁波制造局（ch15-institution-099）
+  en: ch15-institution-099
+  sub: 原文“宁波制造局”
+  desc: manufacturer；同上
+  core:
+  - - 原文别名
+    - 原文“宁波制造局”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“宁波制造局”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-100
+  title: 天津机械厂（ch15-institution-100）
+  en: ch15-institution-100
+  sub: 原文“天津机械厂”
+  desc: manufacturer；同上
+  core:
+  - - 原文别名
+    - 原文“天津机械厂”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“天津机械厂”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-101
+  title: 福州船政学堂（ch15-institution-101）
+  en: ch15-institution-101
+  sub: 原文“福州船政学堂”
+  desc: school；学习西方科技与语言的中心
+  core:
+  - - 原文别名
+    - 原文“福州船政学堂”
+  - - 报告判定
+    - school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“福州船政学堂”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-102
+  title: 上海棉纺厂（ch15-institution-102）
+  en: ch15-institution-102
+  sub: 原文“上海棉纺厂”
+  desc: manufacturer；1870 年代早期官督商办企业
+  core:
+  - - 原文别名
+    - 原文“上海棉纺厂”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“上海棉纺厂”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-103
+  title: 招商局轮船股份有限公司（ch15-institution-103）
+  en: ch15-institution-103
+  sub: 原文“招商局轮船股份有限公司”
+  desc: company；李鸿章提携；航运
+  core:
+  - - 原文别名
+    - 原文“招商局轮船股份有限公司”
+  - - 报告判定
+    - company
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“招商局轮船股份有限公司”
+  src:
+  - - 362
+    - 362
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-104
+  title: 上海市机械织造局（ch15-institution-104）
+  en: ch15-institution-104
+  sub: 原文“上海市机械织造局”
+  desc: manufacturer；1890 年开工，三年后毁于火灾
+  core:
+  - - 原文别名
+    - 原文“上海市机械织造局”
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“上海市机械织造局”
+  src:
+  - - 350
+    - 350
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-105
+  title: 贸易局／农工商部（ch15-institution-105）
+  en: ch15-institution-105
+  sub: 1903 年“贸易局”，1906 年更名“农工商部”
+  desc: government_body；同一机构前后两名，别名并列
+  core:
+  - - 原文别名
+    - 1903 年“贸易局”，1906 年更名“农工商部”
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 1903 年“贸易局”，1906 年更名“农工商部”
+  src:
+  - - 372
+    - 372
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-106
+  title: 民族自强研究会（ch15-institution-106）
+  en: ch15-institution-106
+  sub: 原文“民族自强研究会”
+  desc: association；康有为创立，激励民办企业
+  core:
+  - - 原文别名
+    - 原文“民族自强研究会”
+  - - 报告判定
+    - association
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“民族自强研究会”
+  src:
+  - - 368
+    - 368
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-107
+  title: 点石斋（ch15-institution-107）
+  en: ch15-institution-107
+  sub: 原文“点石斋”
+  desc: publisher；梅杰兄弟收购的书籍公司；《点石斋画报》出版者
+  core:
+  - - 原文别名
+    - 原文“点石斋”
+  - - 报告判定
+    - publisher
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“点石斋”
+  src:
+  - - 380
+    - 380
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-108
+  title: 中华厂商联合会（ch15-institution-108）
+  en: ch15-institution-108
+  sub: 原文“中华厂商联合会”
+  desc: association；1934 年成立；工业产品年展
+  core:
+  - - 原文别名
+    - 原文“中华厂商联合会”
+  - - 报告判定
+    - association
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“中华厂商联合会”
+  src:
+  - - 407
+    - 407
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: bulaq-press
+  title: 布拉奇印刷所（Bulaq Press）
+  en: Bulaq Press
+  sub: Bulaq Press；原文“布拉奇印刷所”
+  desc: printing_press；1820 年穆罕默德·阿里创立；1822—1842 出 243 种书
+  core:
+  - - 原文别名
+    - Bulaq Press；原文“布拉奇印刷所”
+  - - 报告判定
+    - printing_press
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Bulaq Press；原文“布拉奇印刷所”
+  src:
+  - - 453
+    - 453
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: institut-d-egypte
+  title: 埃及学院（Institut d'Égypte）
+  en: Institut d'Égypte
+  sub: 原文“埃及学院”；Institut d'Égypte
+  desc: research_body；1798 年随拿破仑远征设立；《描述埃及》研究基地
+  core:
+  - - 原文别名
+    - 原文“埃及学院”；Institut d'Égypte
+  - - 报告判定
+    - research_body
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“埃及学院”；Institut d'Égypte
+  src:
+  - - 446
+    - 446
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch15-institution-112
+  title: 翻译学校（ch15-institution-112）
+  en: ch15-institution-112
+  sub: 原文“一所翻译学校”
+  desc: school；1836 年塔赫塔维创立并任校长
+  core:
+  - - 原文别名
+    - 原文“一所翻译学校”
+  - - 报告判定
+    - school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“一所翻译学校”
+  src:
+  - - 455
+    - 455
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: dar-al-fonoun
+  title: Dar-al Fonoun
+  en: Dar-al Fonoun
+  sub: 原文“Dar-al Fonoun”
+  desc: university；波斯第一所现代化大学，阿米尔·卡比尔建
+  core:
+  - - 原文别名
+    - 原文“Dar-al Fonoun”
+  - - 报告判定
+    - university
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - 原文“Dar-al Fonoun”
+  src:
+  - - 514
+    - 514
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: majma-e-dar-al-sanayeh
+  title: 工艺技术学校（Majma'-e Dar-al-Sanayeh）
+  en: Majma'-e Dar-al-Sanayeh
+  sub: Majma'-e Dar-al-Sanayeh
+  desc: school；阿米尔·卡比尔设；教授传统与现代工艺技术
+  core:
+  - - 原文别名
+    - Majma'-e Dar-al-Sanayeh
+  - - 报告判定
+    - school
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - institution
+  - Majma'-e Dar-al-Sanayeh
+  src:
+  - - 514
+    - 514
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-116
+  title: 墨西哥（ch15-place-116）
+  en: ch15-place-116
+  sub: other
+  desc: 国家；章节标题“墨西哥”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-117
+  title: 巴西（ch15-place-117）
+  en: ch15-place-117
+  sub: other
+  desc: 国家；章节标题“巴西”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-118
+  title: 阿根廷（ch15-place-118）
+  en: ch15-place-118
+  sub: other
+  desc: 国家；章节标题“阿根廷”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-119
+  title: 古巴（ch15-place-119）
+  en: ch15-place-119
+  sub: other
+  desc: 国家；章节标题“古巴”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-120
+  title: 波多黎各（ch15-place-120）
+  en: ch15-place-120
+  sub: other
+  desc: 地区/岛屿；“除了古巴和波多黎各之外”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-121
+  title: 智利（ch15-place-121）
+  en: ch15-place-121
+  sub: other
+  desc: 国家；施耐德公司 1890 年铁路合同
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 12
+    - 12
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-122
+  title: 哥伦比亚（ch15-place-122）
+  en: ch15-place-122
+  sub: other
+  desc: 国家；“如在哥伦比亚，制造业在国民经济中仅占很小的比重”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-123
+  title: 美国（ch15-place-123）
+  en: ch15-place-123
+  sub: other
+  desc: 国家；拉美主要外部势力；跨章复用（第 13、28 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-124
+  title: 英国（ch15-place-124）
+  en: ch15-place-124
+  sub: other
+  desc: 国家；拉美投资、字体与印刷机来源；跨章复用（第 9、10、23 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 14
+    - 14
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-125
+  title: 法国（ch15-place-125）
+  en: ch15-place-125
+  sub: other
+  desc: 国家；施耐德公司、巴洛克洛可可书籍模板；跨章复用（第 22 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 12
+    - 12
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-126
+  title: 德国（ch15-place-126）
+  en: ch15-place-126
+  sub: other
+  desc: 国家；铁路、印刷、设计影响；跨章复用（第 21、24、25、27 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 14
+    - 14
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-127
+  title: 意大利（ch15-place-127）
+  en: ch15-place-127
+  sub: other
+  desc: 国家；拿破仑所征服；穆萨卡比学印刷地；麦提尔科维奇
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 232
+    - 232
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-128
+  title: 西班牙（ch15-place-128）
+  en: ch15-place-128
+  sub: other
+  desc: 国家；拉美殖民宗主国；卡萨斯
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-129
+  title: 葡萄牙（ch15-place-129）
+  en: ch15-place-129
+  sub: other
+  desc: 国家；巴西殖民宗主国；若昂六世
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-130
+  title: 荷兰（ch15-place-130）
+  en: ch15-place-130
+  sub: other
+  desc: 国家；江户时代与日本接触；雪茄条带使用者
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 262
+    - 262
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-131
+  title: 俄国（ch15-place-131）
+  en: ch15-place-131
+  sub: other
+  desc: 国家；在中国建铁路；日俄战争
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 318
+    - 318
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-132
+  title: 比利时（ch15-place-132）
+  en: ch15-place-132
+  sub: other
+  desc: 国家；在中国建铁路
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 366
+    - 366
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-133
+  title: 朝鲜（ch15-place-133）
+  en: ch15-place-133
+  sub: other
+  desc: 国家；“朝鲜人在 1230 年左右铸造了第一枚金属字块”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 376
+    - 376
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-134
+  title: 日本（ch15-place-134）
+  en: ch15-place-134
+  sub: other
+  desc: 国家；章节标题；跨章复用（第 36 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-135
+  title: 中国（ch15-place-135）
+  en: ch15-place-135
+  sub: other
+  desc: 国家；章节标题；跨章复用（第 2、35 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-136
+  title: 波斯（ch15-place-136）
+  en: ch15-place-136
+  sub: other
+  desc: 国家/区域；章节标题“波斯”；别名 伊朗（报纸名中出现）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 506
+    - 506
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-137
+  title: 土耳其（ch15-place-137）
+  en: ch15-place-137
+  sub: other
+  desc: 国家/区域；“奥斯曼土耳其帝国”；安纳托利亚
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 413
+    - 413
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-138
+  title: 埃及（ch15-place-138）
+  en: ch15-place-138
+  sub: other
+  desc: 国家/区域；拿破仑远征、穆罕默德·阿里、布拉奇印刷所；跨章复用（第 2、32 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 417
+    - 417
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-139
+  title: 阿拉伯世界（ch15-place-139）
+  en: ch15-place-139
+  sub: other
+  desc: 大区域；章节小标题“奥斯曼土耳其帝国和阿拉伯世界”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 413
+    - 413
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-140
+  title: 拉丁美洲（ch15-place-140）
+  en: ch15-place-140
+  sub: other
+  desc: 大区域；全章论述单位
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-141
+  title: 南美洲（ch15-place-141）
+  en: ch15-place-141
+  sub: other
+  desc: 大区域；“南美大陆”“南美洲迅速的城市化”；别名 南美大陆
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 16
+    - 16
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-142
+  title: 欧洲（ch15-place-142）
+  en: ch15-place-142
+  sub: other
+  desc: 大区域；投资、技术、艺术来源
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-143
+  title: 亚洲（ch15-place-143）
+  en: ch15-place-143
+  sub: other
+  desc: 大区域；人力车“广泛使用于整个亚洲”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 284
+    - 284
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-145
+  title: 珠江三角洲（ch15-place-145）
+  en: ch15-place-145
+  sub: other
+  desc: 区域；香港移交英国时为“外销陶瓷设计中心”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 405
+    - 405
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-146
+  title: 满洲（ch15-place-146）
+  en: ch15-place-146
+  sub: other
+  desc: 区域；“中国北部和东北（满洲）”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 366
+    - 366
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-147
+  title: 江户湾（ch15-place-147）
+  en: ch15-place-147
+  sub: other
+  desc: 海湾；1853 年佩里舰队驶入
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 266
+    - 266
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-148
+  title: 墨西哥城（ch15-place-148）
+  en: ch15-place-148
+  sub: other
+  desc: 城市；甘布里多 1832 年开业；《现代评论》
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 36
+    - 36
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-149
+  title: 瓜达拉哈拉（ch15-place-149）
+  en: ch15-place-149
+  sub: other
+  desc: 城市；甘布里多出身地
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 36
+    - 36
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-150
+  title: 里约热内卢（ch15-place-150）
+  en: ch15-place-150
+  sub: other
+  desc: 城市；皇家印刷所、《图画周刊》、阿格斯蒂尼
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-151
+  title: 累西腓（ch15-place-151）
+  en: ch15-place-151
+  sub: other
+  desc: 城市；巴西北部印刷与商业艺术中心；1834 年第一个平版印刷所
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 234
+    - 234
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-152
+  title: 圣保罗（ch15-place-152）
+  en: ch15-place-152
+  sub: other
+  desc: 城市；阿格斯蒂尼早期投稿处
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 232
+    - 232
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-153
+  title: 布宜诺斯艾利斯（ch15-place-153）
+  en: ch15-place-153
+  sub: other
+  desc: 城市；阿根廷首都；报纸与《面孔和面具》
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 240
+    - 240
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-154
+  title: 哈瓦那（ch15-place-154）
+  en: ch15-place-154
+  sub: other
+  desc: 城市；雪茄业与平版印刷
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 260
+    - 260
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-155
+  title: 伦敦（ch15-place-155）
+  en: ch15-place-155
+  sub: other
+  desc: 城市；1862 年世博会；雪茄运往“伦敦的总监们”；跨章复用（第 9 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 230
+    - 230
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-156
+  title: 巴黎（ch15-place-156）
+  en: ch15-place-156
+  sub: other
+  desc: 城市；1867、1889、1900 年世博会；跨章复用（第 22 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 242
+    - 242
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-157
+  title: 芝加哥（ch15-place-157）
+  en: ch15-place-157
+  sub: other
+  desc: 城市；1893 年世界哥伦比亚博览会
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 440
+    - 440
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-158
+  title: 维也纳（ch15-place-158）
+  en: ch15-place-158
+  sub: other
+  desc: 城市；1873 年世博会；96 卷报告
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 288
+    - 288
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-159
+  title: 卡尔斯鲁厄（ch15-place-159）
+  en: ch15-place-159
+  sub: other
+  desc: 城市；鲁拉斯在卡尔斯鲁厄大学学习
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 46
+    - 46
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-160
+  title: 江户（ch15-place-160）
+  en: ch15-place-160
+  sub: other
+  desc: 城市；江户时代、江户湾；今东京
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 266
+    - 266
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-161
+  title: 东京（ch15-place-161）
+  en: ch15-place-161
+  sub: other
+  desc: 城市；人力车发明者籍贯；1872 年铁路起点
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 272
+    - 272
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-162
+  title: 横滨（ch15-place-162）
+  en: ch15-place-162
+  sub: other
+  desc: 城市；开港；1860—1861 年 800 幅版画；铁路终点
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 272
+    - 272
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-163
+  title: 神户（ch15-place-163）
+  en: ch15-place-163
+  sub: other
+  desc: 城市；神户美术学校
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 290
+    - 290
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-164
+  title: 金沢（ch15-place-164）
+  en: ch15-place-164
+  sub: other
+  desc: 城市；金沢工业学校
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 294
+    - 294
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-165
+  title: 香川（ch15-place-165）
+  en: ch15-place-165
+  sub: other
+  desc: 地区；香川县工艺学校
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 296
+    - 296
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-166
+  title: 伊斯坦布尔（ch15-place-166）
+  en: ch15-place-166
+  sub: other
+  desc: 城市；奥斯曼印刷、展览、电报；旧称原文未载
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 419
+    - 419
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-167
+  title: 伊兹密尔（ch15-place-167）
+  en: ch15-place-167
+  sub: other
+  desc: 城市；1835 年毡帽厂；1897 年东方织毯公司
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 419
+    - 419
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-168
+  title: 多玛巴切（ch15-place-168）
+  en: ch15-place-168
+  sub: other
+  desc: 街区；“现在是伊斯坦布尔的一部分”；枪炮工厂
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 419
+    - 419
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-169
+  title: 开罗（ch15-place-169）
+  en: ch15-place-169
+  sub: other
+  desc: 城市；1889 年巴黎建“开罗街道”原型；埃及印刷
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 440
+    - 440
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-170
+  title: 孟菲斯（ch15-place-170）
+  en: ch15-place-170
+  sub: other
+  desc: 城市/遗址；图 15.10 狮身人面像与孟菲斯金字塔
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 446
+    - 446
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-171
+  title: 上海（ch15-place-171）
+  en: ch15-place-171
+  sub: other
+  desc: 城市；通商口岸、印刷业中心、《申报》；跨章复用（第 35 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 350
+    - 350
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-172
+  title: 宁波（ch15-place-172）
+  en: ch15-place-172
+  sub: other
+  desc: 城市；五口通商口岸之一；宁波制造局
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-173
+  title: 福州（ch15-place-173）
+  en: ch15-place-173
+  sub: other
+  desc: 城市；五口通商口岸之一；福州船政学堂
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-174
+  title: 厦门（ch15-place-174）
+  en: ch15-place-174
+  sub: other
+  desc: 城市；五口通商口岸之一
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-175
+  title: 广州（ch15-place-175）
+  en: ch15-place-175
+  sub: other
+  desc: 城市；五口通商口岸之一；鸦片贸易
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-176
+  title: 天津（ch15-place-176）
+  en: ch15-place-176
+  sub: other
+  desc: 城市；天津机械厂
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 362
+    - 362
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-177
+  title: 南京（ch15-place-177）
+  en: ch15-place-177
+  sub: other
+  desc: 城市；1910 年南洋劝业会
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-178
+  title: 香港（ch15-place-178）
+  en: ch15-place-178
+  sub: other
+  desc: 地区/岛屿；章节小标题“香港地区”；别名 港岛；1842 年成为英国殖民地
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch15-place-179
+  title: 德黑兰（ch15-place-179）
+  en: ch15-place-179
+  sub: other
+  desc: 城市；商贸市场；波斯现代化
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - place
+  - other
+  src:
+  - - 514
+    - 514
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch15-work-186
+  title: 番付（ch15-work-186）
+  en: ch15-work-186
+  sub: poster
+  desc: 图 15.06，1815 年；信息量大的歌舞伎／相扑告示
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - poster
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - work
+  - poster
+  src:
+  - - 337
+    - 337
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch15-work-187
+  title: 看板（ch15-work-187）
+  en: ch15-work-187
+  sub: graphic
+  desc: 彩图 54；“羽饰、招牌、招贴”节；木质招牌，家纹图样
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - graphic
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - work
+  - graphic
+  src:
+  - - 324
+    - 324
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch15-work-193
+  title: 《西人制衣图》（ch15-work-193）
+  en: ch15-work-193
+  sub: image
+  desc: “版画和书籍”节；歌川芳虎；缝纫机、蒸汽熨斗、西方服饰
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - image
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - work
+  - image
+  src:
+  - - 312
+    - 312
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-204
+  title: 《墨西哥专辑》（ch15-publication-204）
+  en: ch15-publication-204
+  sub: other（专辑／字体样本，sub_type 待定）
+  desc: El Album Mexicano，1849 年，甘布里多编；图 15.01 为其扉页
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - other（专辑／字体样本，sub_type 待定）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - other（专辑／字体样本，sub_type 待定）
+  src:
+  - - 29
+    - 29
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-205
+  title: 《文艺复兴》（ch15-publication-205）
+  en: ch15-publication-205
+  sub: periodical
+  desc: El Renacimiento，1869 年；迪亚斯·德·莱昂内·怀特编
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 38
+    - 38
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-206
+  title: 《共和监督者》（ch15-publication-206）
+  en: ch15-publication-206
+  sub: newspaper
+  desc: El Monitor Republicano；加西亚·托里斯创办的激进刊物
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 40
+    - 40
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-207
+  title: 《丢失的分币》（ch15-publication-207）
+  en: ch15-publication-207
+  sub: newspaper
+  desc: El Centavo Perdido；阿罗约出版的大众报纸
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 44
+    - 44
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-208
+  title: 《街公报》（ch15-publication-208）
+  en: ch15-publication-208
+  sub: newspaper
+  desc: la Gaceta Callejera；时事宽幅报纸
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 44
+    - 44
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-209
+  title: 《新闻快报》（ch15-publication-209）
+  en: ch15-publication-209
+  sub: newspaper
+  desc: El Boletín；同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 44
+    - 44
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-210
+  title: 《现代评论》（ch15-publication-210）
+  en: ch15-publication-210
+  sub: periodical
+  desc: Revista Moderna，1898—1911 年墨西哥城；鲁拉斯首席插图
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 46
+    - 46
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-211
+  title: 《里约热内卢公报》（ch15-publication-211）
+  en: ch15-publication-211
+  sub: newspaper
+  desc: Gazeta de Rio de Janeiro，1808 年，巴西第一份报纸
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 214
+    - 214
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-212
+  title: 《图画周刊》（ch15-publication-212）
+  en: ch15-publication-212
+  sub: periodical
+  desc: Semana Ilustrada，1860 年创刊；图 15.03
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 224
+    - 224
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-213
+  title: 《走马灯》（ch15-publication-213）
+  en: ch15-publication-213
+  sub: periodical
+  desc: A Laterna Mágica，1844 年；巴西带插图杂志早期典范
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-214
+  title: 《巴西画刊》（ch15-publication-214）
+  en: ch15-publication-214
+  sub: periodical
+  desc: Ilustracão Brasileira，1876—1878 年
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-215
+  title: 《新图画周刊》（ch15-publication-215）
+  en: ch15-publication-215
+  sub: periodical
+  desc: Nova Semana Ilustrada，1881 年，弗洛伊斯创办
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-216
+  title: 《图画评论》（ch15-publication-216）
+  en: ch15-publication-216
+  sub: periodical
+  desc: Revista Ilustrada，1876 年，阿格斯蒂尼创办，发行 20 年
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: diabo-coxo
+  title: Diabo Coxo
+  en: Diabo Coxo
+  sub: periodical
+  desc: 阿格斯蒂尼早期投稿的圣保罗杂志
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: cabriao
+  title: Cabrião
+  en: Cabrião
+  sub: periodical
+  desc: 同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-219
+  title: 《丑角》（ch15-publication-219）
+  en: ch15-publication-219
+  sub: periodical
+  desc: Arlequim；阿格斯蒂尼合作刊物
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: o-figaro
+  title: O Figaro
+  en: O Figaro
+  sub: periodical
+  desc: 同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: o-mosquito
+  title: O Mosquito
+  en: O Mosquito
+  sub: periodical
+  desc: 同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-222
+  title: 《里约生活》（ch15-publication-222）
+  en: ch15-publication-222
+  sub: periodical
+  desc: Vida Fluminense；As Aventuras de Nhô Quim 首发处
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: as-aventuras-de-nho-quim
+  title: As Aventuras de Nhô Quim
+  en: As Aventuras de Nhô Quim
+  sub: other（连环画，sub_type 待回写）
+  desc: “同名连环画的早期版本”；城乡文化差别与政治评论
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - other（连环画，sub_type 待回写）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - other（连环画，sub_type 待回写）
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: as-aventuras-de-ze-caipora
+  title: As Aventuras de Zê Caipora
+  en: As Aventuras de Zê Caipora
+  sub: other（连环画，sub_type 待回写）
+  desc: 《图画评论》上的系列绘画
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - other（连环画，sub_type 待回写）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - other（连环画，sub_type 待回写）
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-225
+  title: 《商务电讯报》（ch15-publication-225）
+  en: ch15-publication-225
+  sub: newspaper
+  desc: El Telégrafo Mercantil，1801 年；阿根廷报纸起点
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 252
+    - 252
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-226
+  title: 《民族报》（ch15-publication-226）
+  en: ch15-publication-226
+  sub: newspaper
+  desc: La Nación，布宜诺斯艾利斯主要报纸；原文另称《国家》日报，是否同一份待考
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 252
+    - 252
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-227
+  title: 《新闻报》（ch15-publication-227）
+  en: ch15-publication-227
+  sub: newspaper
+  desc: La Prensa，同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 252
+    - 252
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-228
+  title: 《每周公告》（ch15-publication-228）
+  en: ch15-publication-228
+  sub: periodical
+  desc: El Diario de Anuncios；布宜诺斯艾利斯第一份带插图期刊
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 252
+    - 252
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-229
+  title: 《时尚》（ch15-publication-229）
+  en: ch15-publication-229
+  sub: periodical
+  desc: La Moda，1837 年，时尚杂志
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 252
+    - 252
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-230
+  title: 《面孔和面具》（ch15-publication-230）
+  en: ch15-publication-230
+  sub: periodical
+  desc: Caras y Caretas，1898 年创刊；图 15.04 为 1905 年封面
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 246
+    - 246
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-231
+  title: 《炸弹》（ch15-publication-231）
+  en: ch15-publication-231
+  sub: periodical
+  desc: La Bomba；曹指导的讽刺杂志，“血腥漫画”
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 256
+    - 256
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-232
+  title: 《艺术日本》（ch15-publication-232）
+  en: ch15-publication-232
+  sub: periodical
+  desc: Le Japon Artistique；齐格弗里德·平出版
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 298
+    - 298
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-233
+  title: 《西洋事情》（ch15-publication-233）
+  en: ch15-publication-233
+  sub: monograph
+  desc: Seiyojijo，1866 年，福泽谕吉；销量巨大
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - monograph
+  src:
+  - - 316
+    - 316
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-234
+  title: 《西洋衣食住》（ch15-publication-234）
+  en: ch15-publication-234
+  sub: monograph
+  desc: Seiyoshokuju，1867 年；西方衣食住与家具图样
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - monograph
+  src:
+  - - 316
+    - 316
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-235
+  title: 《弗兰克·莱斯利新闻画报》（ch15-publication-235）
+  en: ch15-publication-235
+  sub: periodical
+  desc: Frank Leslie's Illustrated Newspaper；《西人制衣图》图像来源
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 312
+    - 312
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-236
+  title: 《太阳》（ch15-publication-236）
+  en: ch15-publication-236
+  sub: periodical
+  desc: Taiyo，1895 年创刊；横断面木版印刷，后转照相平版
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 342
+    - 342
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-237
+  title: 《伦敦新闻画报》（ch15-publication-237）
+  en: ch15-publication-237
+  sub: periodical
+  desc: Illustrated London News；《图画周刊》《寰瀛画报》模仿对象；跨章复用（第 14 章）
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-238
+  title: 《申报》（ch15-publication-238）
+  en: ch15-publication-238
+  sub: newspaper
+  desc: 原文又作《上海新闻》，1872 年梅杰兄弟创；1873 年首则插图广告
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 378
+    - 378
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-239
+  title: 《寰瀛画报》（ch15-publication-239）
+  en: ch15-publication-239
+  sub: periodical
+  desc: 1877 年，中国第一份画刊，不定期，每期 8—10 张平版图
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 378
+    - 378
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-240
+  title: 《点石斋画报》（ch15-publication-240）
+  en: ch15-publication-240
+  sub: periodical
+  desc: 1884—1898 年，中国第一家旬刊画报，每月三期；图 15.07
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 380
+    - 380
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-241
+  title: 《飞影阁画报》（ch15-publication-241）
+  en: ch15-publication-241
+  sub: periodical
+  desc: 1890 年吴友如创办，与《点石斋画报》竞争
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 389
+    - 389
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-242
+  title: 《南华早报》（ch15-publication-242）
+  en: ch15-publication-242
+  sub: newspaper
+  desc: South China Morning Post；关伟农 1911—1915 年任美术指导
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 409
+    - 409
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-243
+  title: 《政府公报》（ch15-publication-243）
+  en: ch15-publication-243
+  sub: newspaper
+  desc: al'Waqai al-Misriyyah，1828 年，第一份阿拉伯语报纸
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 455
+    - 455
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-244
+  title: 《埃及十年》（ch15-publication-244）
+  en: ch15-publication-244
+  sub: periodical
+  desc: La Decade Égyptienne；文学期刊，每十天出版
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 451
+    - 451
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-245
+  title: 《埃及邮报》（ch15-publication-245）
+  en: ch15-publication-245
+  sub: newspaper
+  desc: Courrier de l'Égypte；政治期刊，每十天为占领军出版
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 451
+    - 451
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-246
+  title: 《描述埃及》（ch15-publication-246）
+  en: ch15-publication-246
+  sub: monograph（多卷本）
+  desc: Description de l'Égypte，1809 年起出版 20 年，共 20 卷；图 15.10
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph（多卷本）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - monograph（多卷本）
+  src:
+  - - 446
+    - 446
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: abou-naddara
+  title: Abou Naddara
+  en: Abou Naddara
+  sub: periodical
+  desc: 'Abou Naddara: Organe de la Jeunesse d''Egypte，1877 年；图 15.11（原文图注缺失）'
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 455
+    - 455
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-248
+  title: 《女子公报》（ch15-publication-248）
+  en: ch15-publication-248
+  sub: periodical
+  desc: Hanimlara Mahsus Gazette；廉价妇女画报
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - periodical
+  src:
+  - - 508
+    - 508
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-249
+  title: 《伊朗伟大运动》（ch15-publication-249）
+  en: ch15-publication-249
+  sub: newspaper
+  desc: Doulat-e Elliyeh-e Iran；萨尼-奥尔-莫尔克出版，每期至少一幅平版图
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 522
+    - 522
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-250
+  title: 《南京条约》（ch15-publication-250）
+  en: ch15-publication-250
+  sub: treaty
+  desc: 1842 年；香港割让、五口通商；跨章复用（第 35 章）
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - treaty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - treaty
+  src:
+  - - 352
+    - 352
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-251
+  title: 《马关条约》（ch15-publication-251）
+  en: ch15-publication-251
+  sub: treaty
+  desc: 1895 年；外国工厂在通商口岸合法化
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - treaty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - treaty
+  src:
+  - - 370
+    - 370
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch15-publication-253
+  title: 读卖瓦版（ch15-publication-253）
+  en: ch15-publication-253
+  sub: newspaper
+  desc: 原文“读卖瓦版实为其前身”；明治初期现代报刊的前身
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - publication
+  - newspaper
+  src:
+  - - 306
+    - 306
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch15-term-254
+  title: 清真寺、住宅、浴室（ch15-term-254）
+  en: ch15-term-254
+  sub: building_type
+  desc: 建筑类型；building_type
+  core:
+  - - 原文别名
+    - 建筑类型
+  - - 报告判定
+    - building_type
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - term
+  - building_type
+  src:
+  - - 438
+    - 438
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch15-term-255
+  title: 世界博览会（跨章复用）、国家博览会、工业艺术展（ch15-term-255）
+  en: ch15-term-255
+  sub: exhibition_type
+  desc: 展览类型；exhibition_type
+  core:
+  - - 原文别名
+    - 展览类型
+  - - 报告判定
+    - exhibition_type
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - term
+  - exhibition_type
+  src:
+  - - 290
+    - 290
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch15-term-256
+  title: 清朝（跨章复用）、恺加王朝（ch15-term-256）
+  en: ch15-term-256
+  sub: period / dynasty
+  desc: 时期／朝代；period / dynasty
+  core:
+  - - 原文别名
+    - 时期／朝代
+  - - 报告判定
+    - period / dynasty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - term
+  - period / dynasty
+  src:
+  - - 514
+    - 514
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: calavera
+  title: 骷髅（calavera）、科里多（corrido）、美人画
+  en: calavera
+  sub: motif / genre
+  desc: 图像母题／文体；motif / genre
+  core:
+  - - 原文别名
+    - 图像母题／文体
+  - - 报告判定
+    - motif / genre
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - term
+  - motif / genre
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: obraje
+  title: 奥夫拉赫（obraje）、手工工坊、血汗工厂
+  en: obraje
+  sub: enterprise_type（待回写）
+  desc: 企业类型；enterprise_type（待回写）
+  core:
+  - - 原文别名
+    - 企业类型
+  - - 报告判定
+    - enterprise_type（待回写）
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - term
+  - enterprise_type（待回写）
+  src:
+  - - 20
+    - 20
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-259
+  title: 石版印刷（ch15-procedure-259）
+  en: ch15-procedure-259
+  sub: craft
+  desc: 石版直接作画、制版、印刷；拉美、日本、中国、波斯均用；跨章复用（石印，第 35 章）
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 332
+    - 332
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-261
+  title: 锌版蚀刻（ch15-procedure-261）
+  en: ch15-procedure-261
+  sub: craft
+  desc: 耐酸蜡笔在锌版上作画，酸腐蚀其余部分；波萨达、马尼拉
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 42
+    - 42
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-264
+  title: 照相平版印刷（ch15-procedure-264）
+  en: ch15-procedure-264
+  sub: craft
+  desc: 梅杰兄弟以照相平版印中文书籍；《点石斋画报》
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 342
+    - 342
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-267
+  title: 横断面木版印刷（ch15-procedure-267）
+  en: ch15-procedure-267
+  sub: craft
+  desc: 80 年代后期至 1910 年用于书籍插图与大众杂志；《太阳》
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 340
+    - 340
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-269
+  title: 广告、标签与包装设计（ch15-procedure-269）
+  en: ch15-procedure-269
+  sub: craft
+  desc: 通商口岸洋广告本地化；画家设计包装、标签、广告
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 328
+    - 328
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-278
+  title: 造船（ch15-procedure-278）
+  en: ch15-procedure-278
+  sub: craft
+  desc: 香港船具厂、造船厂；日本船厂；奥斯曼蒸汽船替代帆船
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 300
+    - 300
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-279
+  title: 制绳（ch15-procedure-279）
+  en: ch15-procedure-279
+  sub: craft
+  desc: 香港早期注册工厂之一
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 405
+    - 405
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-280
+  title: 银器加工（ch15-procedure-280）
+  en: ch15-procedure-280
+  sub: craft
+  desc: 香港 1846 年后扩展业务
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 405
+    - 405
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-281
+  title: 制锁（ch15-procedure-281）
+  en: ch15-procedure-281
+  sub: craft
+  desc: 同上
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 405
+    - 405
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-284
+  title: 漆艺（ch15-procedure-284）
+  en: ch15-procedure-284
+  sub: craft
+  desc: 日本漆器；人力车彩漆图样
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 286
+    - 286
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-286
+  title: 织毯（ch15-procedure-286）
+  en: ch15-procedure-286
+  sub: craft
+  desc: 纺纱、印染、结边后交作坊编织；安纳托利亚，女工低薪
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 436
+    - 436
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch15-procedure-290
+  title: 铁路建设（ch15-procedure-290）
+  en: ch15-procedure-290
+  sub: craft
+  desc: 拉美、中国、奥斯曼、日本；外国政府与公司资助
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - procedure
+  - other
+  src:
+  - - 421
+    - 421
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-309
+  title: 明治天皇复位（ch15-event-309）
+  en: ch15-event-309
+  sub: other
+  desc: 1867 年；原文“1867 年，明治天皇复位”
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 270
+    - 270
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-310
+  title: 明治维新（ch15-event-310）
+  en: ch15-event-310
+  sub: other
+  desc: 1868 年起；原文“始于 1868 年的明治时代”“1868 年后明治维新期间”
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 328
+    - 328
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-324
+  title: 日俄战争（ch15-event-324）
+  en: ch15-event-324
+  sub: other
+  desc: 1904—1905 年；日本获决定性胜利
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 300
+    - 300
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-326
+  title: 鸦片战争（ch15-event-326）
+  en: ch15-event-326
+  sub: other
+  desc: 1840—1842 年；英国商人输入鸦片引发
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 352
+    - 352
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-327
+  title: 《南京条约》签订（ch15-event-327）
+  en: ch15-event-327
+  sub: other
+  desc: 1842 年；香港成为英国殖民地；五口通商
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 393
+    - 393
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-328
+  title: 洋务运动（ch15-event-328）
+  en: ch15-event-328
+  sub: other
+  desc: 1861—1895 年；冯桂芬、曾国藩、李鸿章；师夷长技
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 358
+    - 358
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-334
+  title: 南京南洋劝业会（ch15-event-334）
+  en: ch15-event-334
+  sub: other
+  desc: 1910 年；中国首届世博会型展会，14 国参展
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 372
+    - 372
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-335
+  title: 清亡（ch15-event-335）
+  en: ch15-event-335
+  sub: other
+  desc: 1911 年；“1911 年清亡”
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 354
+    - 354
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-340
+  title: 香港第一届工业艺术展（ch15-event-340）
+  en: ch15-event-340
+  sub: other
+  desc: 1906 年；殖民总督马修·弥敦组织
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 407
+    - 407
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-342
+  title: 拿破仑入侵埃及（ch15-event-342）
+  en: ch15-event-342
+  sub: other
+  desc: 1798 年；随军带去印刷机与学者
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 446
+    - 446
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-343
+  title: 穆罕默德·阿里夺取政权（ch15-event-343）
+  en: ch15-event-343
+  sub: other
+  desc: 1805 年；宣布脱离奥斯曼帝国正式独立
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 417
+    - 417
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-347
+  title: 克里米亚战争结束（ch15-event-347）
+  en: ch15-event-347
+  sub: other
+  desc: 1856 年；奥斯曼开始野心勃勃的铁路建设
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 421
+    - 421
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-354
+  title: 芝加哥世界哥伦比亚博览会（ch15-event-354）
+  en: ch15-event-354
+  sub: other
+  desc: 1893 年；阿拉伯专区复制东方景观
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 440
+    - 440
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch15-event-355
+  title: 巴黎世界博览会（ch15-event-355）
+  en: ch15-event-355
+  sub: other
+  desc: 1900 年；同上
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - event
+  - other
+  src:
+  - - 438
+    - 438
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-360
+  title: 清帝国（ch15-polity-360）
+  en: ch15-polity-360
+  sub: empire
+  desc: 1664—1911 年（原文；通常作 1644 年起，待考）；首都原文未载；中国
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - empire
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - empire
+  src:
+  - - 360
+    - 360
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-361
+  title: 中华民国（ch15-polity-361）
+  en: ch15-polity-361
+  sub: republic
+  desc: 1911 年清亡后；1912 年孙中山就任；首都原文未载；中国
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - republic
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - republic
+  src:
+  - - 372
+    - 372
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-364
+  title: 奥斯曼帝国（ch15-polity-364）
+  en: ch15-polity-364
+  sub: empire
+  desc: 原文未载（本章讨论 1750—1900）；首都原文未载；土耳其、阿拉伯世界；跨章复用（第 6、32 章）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - empire
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - empire
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-371
+  title: 文化／观念（ch15-polity-371）
+  en: ch15-polity-371
+  sub: 消费文化、消费群落、中产阶级、城乡文化差别、东方主义心态
+  desc: term（concept）或 claim；不建 culture 节点
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 消费文化、消费群落、中产阶级、城乡文化差别、东方主义心态
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - 消费文化、消费群落、中产阶级、城乡文化差别、东方主义心态
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-372
+  title: 工厂／企业类型（ch15-polity-372）
+  en: ch15-polity-372
+  sub: 奥夫拉赫、手工工坊、小作坊、血汗工厂、手工工场
+  desc: term（enterprise_type，待回写）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 奥夫拉赫、手工工坊、小作坊、血汗工厂、手工工场
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - 奥夫拉赫、手工工坊、小作坊、血汗工厂、手工工场
+  src:
+  - - 16
+    - 16
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-374
+  title: 品牌（ch15-polity-374）
+  en: ch15-polity-374
+  sub: 巴黎牌香烟、宾虚、罗密欧与朱丽叶、阿隆尼、阿普曼
+  desc: term（brand，待回写）；其图形商标 → work（logo／graphic）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 巴黎牌香烟、宾虚、罗密欧与朱丽叶、阿隆尼、阿普曼
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - 巴黎牌香烟、宾虚、罗密欧与朱丽叶、阿隆尼、阿普曼
+  src:
+  - - 242
+    - 242
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-375
+  title: 图像／印刷品类型（ch15-polity-375）
+  en: ch15-polity-375
+  sub: 商标、标签、包装、海报、画报插图、漫画、月份牌、番付、引札、瓦版画
+  desc: term（print_genre）；具体那一幅 → work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 商标、标签、包装、海报、画报插图、漫画、月份牌、番付、引札、瓦版画
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - 商标、标签、包装、海报、画报插图、漫画、月份牌、番付、引札、瓦版画
+  src:
+  - - 26
+    - 26
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-380
+  title: 名称（ch15-polity-380）
+  en: ch15-polity-380
+  sub: 容易误判为
+  desc: 正确归属；理由
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 容易误判为
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - 容易误判为
+  src:
+  - - 262
+    - 262
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-381
+  title: 墨西哥（ch15-polity-381）
+  en: ch15-polity-381
+  sub: place + polity
+  desc: place；政权 → 墨西哥共和国（polity）；地名与政权分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-382
+  title: 巴西（ch15-polity-382）
+  en: ch15-polity-382
+  sub: place + polity
+  desc: place；政权 → 巴西帝国（polity）；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-383
+  title: 阿根廷（ch15-polity-383）
+  en: ch15-polity-383
+  sub: place + polity
+  desc: place；政权 → 阿根廷共和国（polity）；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 22
+    - 22
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-384
+  title: 古巴（ch15-polity-384）
+  en: ch15-polity-384
+  sub: place + polity
+  desc: place；政权 → 古巴共和国（polity，1902）；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 10
+    - 10
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-385
+  title: 日本（ch15-polity-385）
+  en: ch15-polity-385
+  sub: place + polity + period
+  desc: place；政权 → 德川幕府／明治日本；时期 → 江户时代／明治时代；地理、政权、时期三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + period
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity + period
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-386
+  title: 中国（ch15-polity-386）
+  en: ch15-polity-386
+  sub: place + polity + dynasty
+  desc: place；政权 → 清帝国／中华民国；朝代 → 清朝；地理、政权、朝代三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + dynasty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity + dynasty
+  src:
+  - - 8
+    - 8
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-387
+  title: 波斯（ch15-polity-387）
+  en: ch15-polity-387
+  sub: place + polity + dynasty
+  desc: place；政权 → 波斯恺加王朝；朝代 → 恺加王朝；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + dynasty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity + dynasty
+  src:
+  - - 506
+    - 506
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-388
+  title: 土耳其（ch15-polity-388）
+  en: ch15-polity-388
+  sub: place + polity
+  desc: place；政权 → 奥斯曼帝国；“奥斯曼土耳其帝国”作政体
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 413
+    - 413
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-389
+  title: 埃及（ch15-polity-389）
+  en: ch15-polity-389
+  sub: place + polity + institution
+  desc: place；政权 → 埃及（穆罕默德·阿里）／英占埃及；机构 → 埃及学院；三指称分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + institution
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity + institution
+  src:
+  - - 417
+    - 417
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-390
+  title: 香港（ch15-polity-390）
+  en: ch15-polity-390
+  sub: place + polity
+  desc: 地区／港岛 → place；英属香港 → polity（colonial_territory）；1842 年前后身份不同
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - place + polity
+  src:
+  - - 352
+    - 352
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-393
+  title: 清帝国（ch15-polity-393）
+  en: ch15-polity-393
+  sub: polity + dynasty
+  desc: polity；清朝 → term（dynasty）；王朝国家与朝代名分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - polity + dynasty
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - polity + dynasty
+  src:
+  - - 360
+    - 360
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-394
+  title: 洋务运动（ch15-polity-394）
+  en: ch15-polity-394
+  sub: event + term
+  desc: event（campaign，1861—1895）；作为思潮泛称时才作 term；原文有起止、领袖、阶段
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - event + term
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - event + term
+  src:
+  - - 358
+    - 358
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-395
+  title: 明治维新（ch15-polity-395）
+  en: ch15-polity-395
+  sub: event + term
+  desc: event；明治时代 → period；单次变革与时代分期分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - event + term
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - event + term
+  src:
+  - - 328
+    - 328
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-396
+  title: 甘布里多（ch15-polity-396）
+  en: ch15-polity-396
+  sub: person + institution
+  desc: 人 → person；其印刷所原文无专名，不建 institution；人与工坊分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - person + institution
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - person + institution
+  src:
+  - - 29
+    - 29
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-397
+  title: 贝内加斯·阿罗约（ch15-polity-397）
+  en: ch15-polity-397
+  sub: person + institution
+  desc: 人 → person；贝内加斯·阿罗约印刷所 → institution；人与企业分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - person + institution
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - person + institution
+  src:
+  - - 44
+    - 44
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-398
+  title: 波萨达（ch15-polity-398）
+  en: ch15-polity-398
+  sub: person + work
+  desc: 人 → person；图 15.02、彩图 52 → work；人与作品分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - person + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - person + work
+  src:
+  - - 42
+    - 42
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-399
+  title: 《图画周刊》（ch15-polity-399）
+  en: ch15-polity-399
+  sub: publication + work
+  desc: 刊物 → publication；图 15.03 封面 → work；刊物与单期封面分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - publication + work
+  src:
+  - - 224
+    - 224
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-400
+  title: 《面孔和面具》（ch15-polity-400）
+  en: ch15-polity-400
+  sub: publication + work
+  desc: 刊物 → publication；图 15.04 封面 → work；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - publication + work
+  src:
+  - - 246
+    - 246
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-401
+  title: 《点石斋画报》（ch15-polity-401）
+  en: ch15-polity-401
+  sub: publication + work
+  desc: 刊物 → publication；图 15.07 封面 → work；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - publication + work
+  src:
+  - - 380
+    - 380
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-402
+  title: 《墨西哥专辑》（ch15-polity-402）
+  en: ch15-polity-402
+  sub: publication + work
+  desc: 文集 → publication；图 15.01 扉页 → work；文本与扉页分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - publication + work
+  src:
+  - - 29
+    - 29
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-403
+  title: 《描述埃及》（ch15-polity-403）
+  en: ch15-polity-403
+  sub: publication + work
+  desc: 20 卷书 → publication；图 15.10 图版 → work（image）；文本与图版分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - publication + work
+  src:
+  - - 446
+    - 446
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-404
+  title: 浮世绘（ch15-polity-404）
+  en: ch15-polity-404
+  sub: term + work
+  desc: 类型 → term；具体版画 → work；类型与个体分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 304
+    - 304
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-405
+  title: 番付（ch15-polity-405）
+  en: ch15-polity-405
+  sub: term + work
+  desc: 海报类型 → term；图 15.06 → work（poster）；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 330
+    - 330
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-406
+  title: 看板（ch15-polity-406）
+  en: ch15-polity-406
+  sub: term + work
+  desc: 招牌类型 → term；彩图 54 → work（graphic）；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 324
+    - 324
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-407
+  title: 家纹（ch15-polity-407）
+  en: ch15-polity-407
+  sub: term + work
+  desc: 身份标志／母题 → term；具体图样 → work；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 322
+    - 322
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-408
+  title: 月份牌（ch15-polity-408）
+  en: ch15-polity-408
+  sub: term + work
+  desc: 广告媒介类型 → term；图 15.08、1888 年《申报》海报 → work；类型与具体作品分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 389
+    - 389
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-409
+  title: 人力车（ch15-polity-409）
+  en: ch15-polity-409
+  sub: term + work
+  desc: 车类型 → term；图 15.05 → device；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 282
+    - 282
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-410
+  title: 纳尔吉尔（ch15-polity-410）
+  en: ch15-polity-410
+  sub: term + work
+  desc: 器物类型 → term；图 15.09 是使用场景照片 → work（image）；器物与图像分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 427
+    - 427
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-411
+  title: 雪茄商标（ch15-polity-411）
+  en: ch15-polity-411
+  sub: term + work
+  desc: 商标类型 → term；彩图 53 → work；品牌名 → symbol；类型、具体图样、品牌三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + work
+  src:
+  - - 260
+    - 260
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-413
+  title: H.阿普曼（ch15-polity-413）
+  en: ch15-polity-413
+  sub: institution + term
+  desc: 公司 → institution；“阿普曼”品牌 → symbol（brand）；组织与品牌分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + term
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + term
+  src:
+  - - 260
+    - 260
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-414
+  title: 辛格公司（ch15-polity-414）
+  en: ch15-polity-414
+  sub: institution + term
+  desc: 公司 → institution；缝纫机 → term（machine_type）；组织与产品类型分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + term
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + term
+  src:
+  - - 429
+    - 429
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-415
+  title: 三菱百货商场（ch15-polity-415）
+  en: ch15-polity-415
+  sub: institution + term
+  desc: 具体商场 → institution（department_store）；“百货商场”类型 → term；机构与类型分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + term
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + term
+  src:
+  - - 332
+    - 332
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-416
+  title: 帝国工程学院（ch15-polity-416）
+  en: ch15-polity-416
+  sub: institution + place
+  desc: 学校 → institution；校址原文未载；机构与地点分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + place
+  src:
+  - - 290
+    - 290
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-417
+  title: 江南制造局（ch15-polity-417）
+  en: ch15-polity-417
+  sub: institution + work
+  desc: 机构 → institution；1868 年蒸汽船 → device；组织与产品分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + work
+  src:
+  - - 360
+    - 360
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-418
+  title: 施耐德公司（ch15-polity-418）
+  en: ch15-polity-418
+  sub: institution + work
+  desc: 公司 → institution；智利铁路 → infrastructure；组织与建成物分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + work
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + work
+  src:
+  - - 12
+    - 12
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-419
+  title: 东方织毯公司（ch15-polity-419）
+  en: ch15-polity-419
+  sub: institution + procedure
+  desc: 公司 → institution；织毯工序 → procedure；组织与流程分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + procedure
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + procedure
+  src:
+  - - 436
+    - 436
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-420
+  title: 布拉奇印刷所（ch15-polity-420）
+  en: ch15-polity-420
+  sub: institution + publication
+  desc: 印刷所 → institution；其出版物 → publication；机构与刊物分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + publication
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - institution + publication
+  src:
+  - - 453
+    - 453
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-422
+  title: 东方主义（ch15-polity-422）
+  en: ch15-polity-422
+  sub: term + place
+  desc: term（concept）；阿拉伯世界 → place；观念与地域分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + place
+  src:
+  - - 438
+    - 438
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch15-polity-423
+  title: 中国风格（ch15-polity-423）
+  en: ch15-polity-423
+  sub: term + place
+  desc: movement；中国 → place；具体外销瓷 → work；三者分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + place
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - polity
+  - term + place
+  src:
+  - - 405
+    - 405
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch15-device-424
+  title: 人力车（ch15-device-424）
+  en: ch15-device-424
+  sub: vehicle
+  desc: 图 15.05，日本，约 1890 年；三面围闭座位、彩漆图样
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - device
+  - vehicle
+  src:
+  - - 282
+    - 282
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: period
+  slug: ch15-period-427
+  title: 江户时代（ch15-period-427）
+  en: ch15-period-427
+  sub: era
+  desc: term 组表：时期／朝代
+  core:
+  - - 类型
+    - period
+  - - 报告判定
+    - era
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - period
+  - era
+  src:
+  - - 266
+    - 266
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: period
+  slug: ch15-period-428
+  title: 明治时代（ch15-period-428）
+  en: ch15-period-428
+  sub: era
+  desc: term 组表：时期／朝代
+  core:
+  - - 类型
+    - period
+  - - 报告判定
+    - era
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - period
+  - era
+  src:
+  - - 264
+    - 264
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: period
+  slug: ch15-period-429
+  title: 德川时代（ch15-period-429）
+  en: ch15-period-429
+  sub: era
+  desc: term 组表：时期／朝代
+  core:
+  - - 类型
+    - period
+  - - 报告判定
+    - era
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - period
+  - era
+  src:
+  - - 264
+    - 264
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: period
+  slug: ch15-period-430
+  title: 殖民时代（ch15-period-430）
+  en: ch15-period-430
+  sub: era
+  desc: term 组表：时期／朝代
+  core:
+  - - 类型
+    - period
+  - - 报告判定
+    - era
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - period
+  - era
+  src:
+  - - 20
+    - 20
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch15-movement-436
+  title: 学院派（ch15-movement-436）
+  en: ch15-movement-436
+  sub: style
+  desc: term 组表：风格／运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - movement
+  - style
+  src:
+  - - 234
+    - 234
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch15-movement-438
+  title: 象征主义（ch15-movement-438）
+  en: ch15-movement-438
+  sub: style
+  desc: term 组表：风格／运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - movement
+  - style
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch15-movement-440
+  title: 东方主义（ch15-movement-440）
+  en: ch15-movement-440
+  sub: style
+  desc: term 组表：风格／运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第15章 其他各个地区的初步工业化（1750—1900）
+  tags:
+  - 第15章
+  - movement
+  - style
+  src:
+  - - 438
+    - 438
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文

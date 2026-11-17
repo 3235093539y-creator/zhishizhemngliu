@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -22,7 +23,7 @@ import yaml
 BASE = Path(__file__).resolve().parents[1]
 REPORT = BASE / "04-processing" / "reports" / "03-全书十七类知识元细分.md"
 TYPE_SECTION_RE = re.compile(r"^### [一二三四五六七八九十]+、([a-z_]+)（", re.MULTILINE)
-LATIN_RE = re.compile(r"[A-Za-z][A-Za-z'’.\- ]{1,}")
+LATIN_RE = re.compile(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’.\- ]{1,}")
 CHAPTER_ZH = {
     8: "第8章 欧洲与美国的工业革命",
 }
@@ -52,6 +53,8 @@ def english(text: str) -> str:
 
 
 def slugify(text: str) -> str:
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
     text = re.sub(r"[^A-Za-z0-9]+", "-", text.lower()).strip("-")
     return text or ""
 
@@ -68,11 +71,23 @@ def existing_index() -> tuple[set[str], dict[str, str]]:
         match = re.search(r"^title:\s*(.+)$", text, re.MULTILINE)
         if match:
             titles.setdefault(norm(match.group(1)), path.stem)
+        name_en = re.search(r"^name_en:\s*(.+)$", text, re.MULTILINE)
+        if name_en:
+            titles.setdefault(norm(name_en.group(1)), path.stem)
         aliases = re.search(r"^aliases:\s*(.+)$", text, re.MULTILINE)
         if aliases:
             for alias in re.findall(r'"([^"]+)"', aliases.group(1)):
                 titles.setdefault(norm(alias), path.stem)
     return slugs, titles
+
+
+def chapter_title(chapter_no: int) -> str:
+    match = re.search(rf"^## 第 {chapter_no} 章\s*(.+)$", REPORT.read_text(encoding="utf-8"), re.MULTILINE)
+    return f"第{chapter_no}章 {match.group(1).strip()}" if match else f"第{chapter_no}章"
+
+
+def chapter_volume(chapter_no: int) -> int:
+    return 1 if chapter_no <= 19 else 2
 
 
 def parse_chapter(chapter_no: int) -> list[dict]:
@@ -170,6 +185,16 @@ def parse_chapter(chapter_no: int) -> list[dict]:
             standard = standard.strip('"').strip()
             if not standard:
                 continue
+            bad_markers = (
+                "泛称", "待回写", "建议", "本章出现", "作为建筑", "作为系列",
+                "（term）", "（institution）", "（person）", "。",
+            )
+            if any(marker in standard for marker in bad_markers):
+                continue
+            if len(standard) > 120 or standard.count("、") >= 3:
+                continue
+            if type_name in {"person", "institution", "polity"} and "、" in standard:
+                continue
             rows.append({
                 "type": type_name,
                 "standard": standard,
@@ -264,6 +289,18 @@ def build_blocks(source: list[str]) -> list[list]:
     return blocks
 
 
+def clean_title(title: str, en: str) -> str:
+    title = title.strip()
+    has_chinese = re.search(r"[一-鿿]", title) is not None
+    if not has_chinese:
+        return title
+    # 去掉不含拉丁字母的中文括注
+    title = re.sub(r"（[^A-Za-zÀ-ÿ]*）\s*$", "", title).strip()
+    if en and en not in title:
+        return f"{title}（{en}）"
+    return title
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chapter", type=int)
@@ -310,7 +347,9 @@ def main() -> int:
             en = f"ch{args.chapter:02d}-{type_name}-{index:03d}"
         slug = slugify(en) or f"ch{args.chapter:02d}-{type_name}-{index:03d}"
         if slug in used_slugs:
-            if norm(title) in existing_titles:
+            if norm(en) in existing_titles:
+                slug = existing_titles[norm(en)]
+            elif norm(title) in existing_titles:
                 slug = existing_titles[norm(title)]
             else:
                 suffix = 2
@@ -324,13 +363,12 @@ def main() -> int:
             debt.append({"unit": slug, "title": title, "type": type_name, "reason": "name_not_found_in_source"})
             continue
         dim, theme, topic, role = hierarchy(type_name, row["identity"], row["subtype"])
-        if "（" not in title and en and not en.startswith(f"ch{args.chapter:02d}-"):
-            title = f"{title}（{en}）"
+        title = clean_title(title, en)
         desc = clean(row["identity"]) or clean(row["judgment"]) or title
         core = [
             ["原文别名", alias] if alias else ["类型", type_name],
             ["报告判定", clean(row["judgment"]) or type_name],
-            ["章节", CHAPTER_ZH.get(args.chapter, f"第{args.chapter}章")],
+            ["章节", chapter_title(args.chapter)],
         ]
         su_id = next((su["id"] for su in sus if line >= min(
             block_ranges[int(su["blocks"][0].split("-b")[1]) - 1][0], block_ranges[int(su["blocks"][-1].split("-b")[1]) - 1][0]
@@ -362,9 +400,9 @@ def main() -> int:
     data = {
         "meta": {
             "doc_id": args.doc_id,
-            "volume": 1,
+            "volume": chapter_volume(args.chapter),
             "chapter_no": args.chapter,
-            "chapter_zh": CHAPTER_ZH.get(args.chapter, f"第{args.chapter}章"),
+            "chapter_zh": chapter_title(args.chapter),
             "pkg_file": args.pkg_file,
             "file_prefix": f"ch{args.chapter:02d}",
             "acceptance_note": "由分类报告主表 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。",

@@ -1,0 +1,7481 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+  volume: 1
+  chapter_no: 16
+  chapter_zh: 第16章 亚非地区及前工业化国家（1750—1900）
+  pkg_file: ch16-asia-africa-preindustrial.md
+  file_prefix: ch16
+  acceptance_note: 由分类报告主表 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 4
+  - '![](images/e10debd854090c1fe9d42f395050d'
+- - 16
+  - '## · 简介'
+- - 56
+  - '## ·印度'
+- - 81
+  - '## 印度的设计教育'
+- - 94
+  - '## 会展'
+- - 108
+  - '## 对工业化的兴趣'
+- - 155
+  - '## 出版和广告'
+- - 176
+  - '## · 非洲'
+- - 184
+  - '## 南非'
+- - 200
+  - '## 殖民地图形'
+- - 202
+  - '## ·越南和荷属东印度群岛'
+- - 210
+  - '## 越南'
+- - 223
+  - '## 荷属东印度群岛'
+- - 245
+  - '## ·暹罗'
+- - 247
+  - '## · 参考文献'
+- - 255
+  - '## 文献综述'
+- - 257
+  - '## 著作'
+- - 277
+  - '## 综合'
+- - 301
+  - '## 印度'
+- - 309
+  - '## 非洲'
+- - 313
+  - '## 荷属东印度群岛'
+- - 317
+  - '## 暹罗'
+- - 323
+  - '## 著作章节'
+- - null
+  - '## 网络资料'
+semantic_units:
+- id: su-1
+  blocks:
+  - ch16-b01
+  - ch16-b02
+  summary: '自动压缩：![](images/e10debd854090c1fe9d42f395050d；## · 简介。![](images/e10debd854090c1fe9d42f395050d8e20c3ddf795d146eb2f0f177293dfe0565.jpg) # 第 16 章 亚非地区及前工业化国家 (1750—1900)'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - ch16-b03
+  - ch16-b04
+  summary: 自动压缩：## ·印度；## 印度的设计教育。## ·印度 在 1851 年英国伦敦水晶宫博览会上，亨利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。英国自认为是一个幅员辽阔大帝国的先驱，这一理念通过约瑟夫·帕克斯顿（Joseph Paxton）在水晶宫建筑的设计中将殖民成果居中展示而得到强化
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - ch16-b05
+  - ch16-b06
+  summary: 自动压缩：## 会展；## 对工业化的兴趣。## 会展 为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间。展览负责人是英国人托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年），他是一名兴趣爱好远不止医药培训的医生。与吉卜林和伯德伍
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - ch16-b07
+  - ch16-b08
+  summary: 自动压缩：## 出版和广告；## · 非洲。## 出版和广告 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。19世纪初期，除个别外，印度印刷业的业主都是英国人。18世纪晚期，英国人也是印度报刊的主要缔造者。譬如《孟加拉公报》（Bengal Gazette），就被一些人认为是印度的第一份报刊。这个时期的其
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - ch16-b09
+  - ch16-b10
+  summary: 自动压缩：## 南非；## 殖民地图形。## 南非 荷兰殖民者早在1657年就居住在南非，之后很长时间，欧洲其他国家才对移民至非洲大陆展现出兴趣。荷兰人开始渐渐向内陆迁移，使用烟草和其他便宜的商品与当地部落交换牲畜。他们被称作“跋涉的波尔人”（trekboers），他们从当地人手里掠夺土地，屠杀当地人并强迫一些当地人成
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - ch16-b11
+  - ch16-b12
+  summary: '自动压缩：## ·越南和荷属东印度群岛；## 越南。## ·越南和荷属东印度群岛 ## 越南'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-7
+  blocks:
+  - ch16-b13
+  - ch16-b14
+  summary: 自动压缩：## 荷属东印度群岛；## ·暹罗。## 荷属东印度群岛 1815年，荷兰在拿破仑战争后重获荷属东印度群岛的控制权，荷兰政府恢复了与该地区的长期交往，这段历史可追溯至17世纪早期，当时荷兰东印度公司获得了该地区的特许执照并试图建立对该地区经贸的商业垄断。几个世纪以来，东印度公司与多个贸易伙伴合作，但是直到19世纪，
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-8
+  blocks:
+  - ch16-b15
+  - ch16-b16
+  summary: '自动压缩：## · 参考文献；## 文献综述。## · 参考文献 ## 文献综述'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-9
+  blocks:
+  - ch16-b17
+  - ch16-b18
+  summary: '自动压缩：## 著作；## 综合。## 著作 ## 综合'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-10
+  blocks:
+  - ch16-b19
+  - ch16-b20
+  summary: '自动压缩：## 印度；## 非洲。## 印度 Chandra, Bipan. The Rise and Growth of Economic Nationalism in India: Economic Policies of Indian National Leadership, 1880—1905. New '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-11
+  blocks:
+  - ch16-b21
+  - ch16-b22
+  summary: '自动压缩：## 荷属东印度群岛；## 暹罗。## 荷属东印度群岛 Bloembergen, Marieke. Colonial Spectacles: The Netherlands and the Dutch East Indies at the World Exhibitions, 1990—1931. Transla'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-12
+  blocks:
+  - ch16-b23
+  - ch16-b24
+  summary: '自动压缩：## 著作章节；## 网络资料。## 著作章节 Levell, Nicky, “Reproducing India; International Exhibitions and Victorian Tourism,” in Michael Hitchcock and Ken Teague, Souvenirs:'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: henry-cole
+  title: 亨利·科尔（Henry Cole）
+  en: Henry Cole
+  sub: other
+  desc: 英国官员、博览会组织者、设计改革者
+  core:
+  - - 原文别名
+    - Henry Cole
+  - - 报告判定
+    - person（official）；跨章复用（第 9、10 章）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 19
+    - 19
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: joseph-paxton
+  title: 约瑟夫·帕克斯顿（Joseph Paxton）
+  en: Joseph Paxton
+  sub: other
+  desc: 英国建筑师、水晶宫设计者
+  core:
+  - - 原文别名
+    - Joseph Paxton
+  - - 报告判定
+    - person（architect）；跨章复用（第 9 章）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: john-forbes-royale
+  title: 约翰·福布斯·罗耶尔（John Forbes Royale）
+  en: John Forbes Royale
+  sub: other
+  desc: 东印度公司雇佣的植物学家，协调各国际展览印度展区
+  core:
+  - - 原文别名
+    - John Forbes Royale，1799—1858
+  - - 报告判定
+    - person（official）；原文拼写 Royale，通行拼写 Royle，异写留别名
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: queen-victoria
+  title: 维多利亚女王（Queen Victoria）
+  en: Queen Victoria
+  sub: other
+  desc: 英国君主；印度厚礼受赠者、奥斯本庄园主人
+  core:
+  - - 原文别名
+    - Queen Victoria
+  - - 报告判定
+    - person（monarch）；仅作受赠者/委托者提及，不展开
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: lord-dalhousie
+  title: 达尔豪西勋爵（Lord Dalhousie）
+  en: Lord Dalhousie
+  sub: other
+  desc: 印度总督（1848—1856）
+  core:
+  - - 原文别名
+    - Lord Dalhousie
+  - - 报告判定
+    - person（official）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 33
+    - 33
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: robert-stephenson
+  title: 罗伯特·斯蒂芬孙（Robert Stephenson）
+  en: Robert Stephenson
+  sub: other
+  desc: 英国铁路工程师
+  core:
+  - - 原文别名
+    - Robert Stephenson
+  - - 报告判定
+    - person（engineer）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 33
+    - 33
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: isambard-kingdom-brunel
+  title: 艾萨姆博·垦丁·布鲁诺（Isambard Kingdom Brunel）
+  en: Isambard Kingdom Brunel
+  sub: other
+  desc: 英国铁路工程师；东孟加拉铁路公司顾问
+  core:
+  - - 原文别名
+    - Isambard Kingdom Brunel、布鲁诺
+  - - 报告判定
+    - person（engineer）；通行译名“布鲁内尔”，原文作“布鲁诺”，异写留别名
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 33
+    - 33
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: owen-jones
+  title: 欧文·琼斯（Owen Jones）
+  en: Owen Jones
+  sub: other
+  desc: 英国建筑师、装饰理论家、南肯辛顿圈
+  core:
+  - - 原文别名
+    - Owen Jones
+  - - 报告判定
+    - person（architect, theorist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 55
+    - 55
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: matthew-digby-wyatt
+  title: 马修·迪格比·怀特（Matthew Digby Wyatt）
+  en: Matthew Digby Wyatt
+  sub: other
+  desc: 英国建筑师、设计改革者
+  core:
+  - - 原文别名
+    - Matthew Digby Wyatt
+  - - 报告判定
+    - person（architect）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 55
+    - 55
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: henry-dyce
+  title: 亨利·戴斯（Henry Dyce）
+  en: Henry Dyce
+  sub: other
+  desc: 英国设计教育者；原文未载生卒年
+  core:
+  - - 原文别名
+    - Henry Dyce
+  - - 报告判定
+    - person（educator）；姓名待考（疑与 William Dyce 混写），置信度低
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: richard-redgrave
+  title: 理查德·德雷夫斯（Richard Redgrave）
+  en: Richard Redgrave
+  sub: other
+  desc: 英国设计教育者、制图教学大纲作者
+  core:
+  - - 原文别名
+    - Richard Redgrave、理查德·瑞德戈瑞
+  - - 报告判定
+    - person（educator）；原文两处译名不同，合并
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: frederick-corbyn
+  title: 佛德瑞克·柯本（Frederick Corbyn）
+  en: Frederick Corbyn
+  sub: other
+  desc: 加尔各答力学研究所和艺术学校创办人
+  core:
+  - - 原文别名
+    - Frederick Corbyn，生卒年不详
+  - - 报告判定
+    - person（educator）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: alexander-hunter
+  title: 亚历山大·亨特（Alexander Hunter）
+  en: Alexander Hunter
+  sub: other
+  desc: 马德拉斯艺术学校、工业学校创办人
+  core:
+  - - 原文别名
+    - Alexander Hunter，1816—卒年不详
+  - - 报告判定
+    - person（educator, physician）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jamshedji-jijibhai
+  title: 贾舍吉·吉吉拜（Jamshedji Jijibhai）
+  en: Jamshedji Jijibhai
+  sub: other
+  desc: 印度实业家、吉吉先生艺术与工业学校资助创办人
+  core:
+  - - 原文别名
+    - Jamshedji Jijibhai，1798—1859
+  - - 报告判定
+    - person（entrepreneur, philanthropist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: rudyard-kipling
+  title: 卢亚德·吉卜林（Rudyard Kipling）
+  en: Rudyard Kipling
+  sub: other
+  desc: 英国作家；“白人的负担”作者
+  core:
+  - - 原文别名
+    - Rudyard Kipling
+  - - 报告判定
+    - person（writer）；仅作引语提及
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 65
+    - 65
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: john-lockwood-kipling
+  title: 约翰·洛克伍德·吉卜林（John Lockwood Kipling）
+  en: John Lockwood Kipling
+  sub: other
+  desc: 设计师、建模师、拉合尔梅奥艺术学院校长、刊物创办人
+  core:
+  - - 原文别名
+    - John Lockwood Kipling，1837—1911
+  - - 报告判定
+    - person（designer, educator）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 65
+    - 65
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: bhai-ram-singh
+  title: 拜·朗姆·孙（Bhai Ram Singh）
+  en: Bhai Ram Singh
+  sub: other
+  desc: 木雕匠人、建筑师、梅奥艺术学院校长（1903—1913）
+  core:
+  - - 原文别名
+    - Bhai Ram Singh、1858—1916
+  - - 报告判定
+    - person（craftsman, architect, educator）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: george-birdwood
+  title: 乔治·伯德伍德（George Birdwood）
+  en: George Birdwood
+  sub: other
+  desc: 英国官员、印度工业制造博物馆馆长、理论家
+  core:
+  - - 原文别名
+    - George Birdwood，1832—1917
+  - - 报告判定
+    - person（official, theorist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 74
+    - 74
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jamshedji-n-tata
+  title: 贾师德·N.塔塔（Jamshedji N. Tata）
+  en: Jamshedji N. Tata
+  sub: other
+  desc: 印度实业家、那格浦尔帝国磨坊经营者
+  core:
+  - - 原文别名
+    - Jamshedji N. Tata，1839—1904
+  - - 报告判定
+    - person（entrepreneur）；通行译名“贾姆谢特吉·塔塔”
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: john-ruskin
+  title: 约翰·拉斯金（John Ruskin）
+  en: John Ruskin
+  sub: other
+  desc: 英国艺术批评家
+  core:
+  - - 原文别名
+    - John Ruskin
+  - - 报告判定
+    - person（critic）；跨章复用（第 10 章）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 23
+    - 23
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: william-morris
+  title: 威廉·莫里斯（William Morris）
+  en: William Morris
+  sub: other
+  desc: 英国设计师、工艺美术运动代表人物
+  core:
+  - - 原文别名
+    - William Morris
+  - - 报告判定
+    - person（designer）；跨章复用（第 10 章）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: maharaja-sawai-madho-singh-ii
+  title: 沙哇依·玛德侯·辛格王公二世（Maharaja Sawai Madho Singh II）
+  en: Maharaja Sawai Madho Singh II
+  sub: other
+  desc: 斋浦尔土邦统治者
+  core:
+  - - 原文别名
+    - Maharaja Sawai Madho Singh II，1880—1922
+  - - 报告判定
+    - person（king）；括号年代为在位期，生卒年原文未载
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: thomas-holbein-hendley
+  title: 托马斯·霍尔本·亨得利（Thomas Holbein Hendley）
+  en: Thomas Holbein Hendley
+  sub: other
+  desc: 医生、斋浦尔展览负责人、博物馆创办者
+  core:
+  - - 原文别名
+    - Thomas Holbein Hendley，1847—1917
+  - - 报告判定
+    - person（official, physician）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: j-b-keith
+  title: J.B.基思（J.B. Keith）
+  en: J.B. Keith
+  sub: other
+  desc: 中心纪念馆馆长，瓜廖尔大门项目推动者
+  core:
+  - - 原文别名
+    - J.B. Keith，生卒年不详
+  - - 报告判定
+    - person（official）；“中心纪念馆”正式馆名原文未载，待考
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: justice-mahadev-govind-ranade
+  title: 加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade）
+  en: Justice Mahadev Govind Ranade
+  sub: other
+  desc: 印度改革者、印度国民大会党创立者之一、斯瓦黛西提出者
+  core:
+  - - 原文别名
+    - Justice Mahadev Govind Ranade，1842—1901
+  - - 报告判定
+    - person（reformer, politician）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 101
+    - 101
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: g-v-joshi
+  title: G.V.乔什（G.V. Joshi）
+  en: G.V. Joshi
+  sub: other
+  desc: 印度经济学家、英国经济剥削批评者
+  core:
+  - - 原文别名
+    - G.V. Joshi，1851—1911
+  - - 报告判定
+    - person（economist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 101
+    - 101
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: mohandas-gandhi
+  title: 穆罕默德·甘地（Mohandas Gandhi）
+  en: Mohandas Gandhi
+  sub: other
+  desc: 印度民族运动领袖
+  core:
+  - - 原文别名
+    - Mohandas Gandhi
+  - - 报告判定
+    - person（politician）；仅作 20 世纪 20 年代纺纱类比提及
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: pramathanath-bose
+  title: 帕拉马森纳·博斯（Pramathanath Bose）
+  en: Pramathanath Bose
+  sub: other
+  desc: 孟加拉地质学家、工业化倡议者
+  core:
+  - - 原文别名
+    - Pramathanath Bose，1855—1935
+  - - 报告判定
+    - person（scientist, publicist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: dadabhai-naroji
+  title: 达达拜·那鲁吉（Dadabhai Naroji）
+  en: Dadabhai Naroji
+  sub: other
+  desc: 印度国民大会党创始人、经济理论家
+  core:
+  - - 原文别名
+    - Dadabhai Naroji，1825—1917
+  - - 报告判定
+    - person（politician, theorist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 105
+    - 105
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: charles-wilkins
+  title: 查理斯·威尔肯（Charles Wilkins）
+  en: Charles Wilkins
+  sub: other
+  desc: 东印度公司雇员、印刷商、孟加拉语/梵语铅字铸刻者
+  core:
+  - - 原文别名
+    - Charles Wilkins，1749—1836
+  - - 报告判定
+    - person（printer, typographer）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: panchanan-karmakar
+  title: 潘产南·卡玛卡（Panchanan Karmakar）
+  en: Panchanan Karmakar
+  sub: other
+  desc: 印度锻造工、铸字工
+  core:
+  - - 原文别名
+    - Panchanan Karmakar，约1730—1804
+  - - 报告判定
+    - person（craftsman）；生年原文作“约 1730”
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: william-carey
+  title: 威廉·克里（William Carey）
+  en: William Carey
+  sub: other
+  desc: 英国浸礼会传教士、赛兰普·米申出版社创办人
+  core:
+  - - 原文别名
+    - William Carey，1761—1834
+  - - 报告判定
+    - person（missionary, printer）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: manahar
+  title: 马纳哈（Manahar）
+  en: Manahar
+  sub: other
+  desc: 卡玛卡女婿、铸刻厂继承者
+  core:
+  - - 原文别名
+    - Manahar，生卒年不详
+  - - 报告判定
+    - person（craftsman）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 117
+    - 117
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: kashinash-mistry
+  title: 克斯纳什·米斯特里（Kashinash Mistry）
+  en: Kashinash Mistry
+  sub: other
+  desc: 孟加拉雕刻师、书籍插图铜版画作者
+  core:
+  - - 原文别名
+    - Kashinash Mistry，生卒年不详
+  - - 报告判定
+    - person（engraver）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 119
+    - 119
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: annada-prasad-bagchi
+  title: 安纳达·普拉萨·巴吉（Annada Prasad Bagchi）
+  en: Annada Prasad Bagchi
+  sub: other
+  desc: 加尔各答艺术学校教授、加尔各答艺术工作室创办人
+  core:
+  - - 原文别名
+    - Annada Prasad Bagchi，1849—1905
+  - - 报告判定
+    - person（artist, educator）；原文又作“巴各吉”，合并
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: raja-ravi-varma
+  title: 拉亚·拉维·瓦尔玛（Raja Ravi Varma）
+  en: Raja Ravi Varma
+  sub: other
+  desc: 印度画家、Ravi Varma 出版社创办人
+  core:
+  - - 原文别名
+    - Raja Ravi Varma，1848—1906
+  - - 报告判定
+    - person（artist, entrepreneur）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 144
+    - 144
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: john-everett-millais
+  title: 约翰·埃弗里特·米莱斯（John Everett Millais）
+  en: John Everett Millais
+  sub: other
+  desc: 英国画家；其肖像被皮尔斯肥皂购作广告
+  core:
+  - - 原文别名
+    - John Everett Millais
+  - - 报告判定
+    - person（artist）；仅作被购作品作者提及
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: richard-jordan-gatling
+  title: 理查德·乔丹·加特林（Richard Jordan Gatling）
+  en: Richard Jordan Gatling
+  sub: other
+  desc: 美国发明家、加特林机枪专利人
+  core:
+  - - 原文别名
+    - Richard Jordan Gatling，1818—1903
+  - - 报告判定
+    - person（inventor）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 160
+    - 160
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: hiram-maxim
+  title: 海勒姆·马克沁（Hiram Maxim）
+  en: Hiram Maxim
+  sub: other
+  desc: 美国发明家、马克沁机枪发明者
+  core:
+  - - 原文别名
+    - Hiram Maxim，1840—1916
+  - - 报告判定
+    - person（inventor）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 160
+    - 160
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: henry-morton-stanley
+  title: 亨利·莫顿·斯坦利（Henry Morton Stanley）
+  en: Henry Morton Stanley
+  sub: other
+  desc: 非洲探险家
+  core:
+  - - 原文别名
+    - Henry Morton Stanley
+  - - 报告判定
+    - person（explorer）；仅图 16.09 图注提及
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 165
+    - 165
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: cecil-rhodes
+  title: 塞西尔·罗兹（Cecil Rhodes）
+  en: Cecil Rhodes
+  sub: other
+  desc: 英国企业家、戴比尔斯联合矿业公司联合创始人
+  core:
+  - - 原文别名
+    - Cecil Rhodes，1853—1902
+  - - 报告判定
+    - person（entrepreneur）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 183
+    - 183
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: paul-doumer
+  title: 保罗·杜梅（Paul Doumer）
+  en: Paul Doumer
+  sub: other
+  desc: 印度支那总督（1897—1902）
+  core:
+  - - 原文别名
+    - Paul Doumer，1837—1932
+  - - 报告判定
+    - person（official, colonial governor）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 207
+    - 207
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: napoleon-iii
+  title: 拿破仑三世（Napoleon III）
+  en: Napoleon III
+  sub: other
+  desc: 法国皇帝；下令大举入侵越南
+  core:
+  - - 原文别名
+    - Napoleon III
+  - - 报告判定
+    - person（emperor）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 205
+    - 205
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: clementine-helene-dufau
+  title: 克莱芒蒂娜·埃莱娜·杜芙（Clémentine-Hélène Dufau）
+  en: Clémentine-Hélène Dufau
+  sub: other
+  desc: 法国画家、海报艺术家
+  core:
+  - - 原文别名
+    - Clémentine-Hélène Dufau，1869—1937
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: albert-pieter-hahn-sr
+  title: 艾伯特·彼特·哈恩（Albert Pieter Hahn Sr）
+  en: Albert Pieter Hahn Sr
+  sub: other
+  desc: 荷兰海报设计师
+  core:
+  - - 原文别名
+    - Albert Pieter Hahn Sr.，1877—1918
+  - - 报告判定
+    - person（designer）；原文称“公爵”，身份待考
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 219
+    - 219
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jules-cheret
+  title: 朱尔斯·谢雷特（Jules Chéret）
+  en: Jules Chéret
+  sub: other
+  desc: 法国海报艺术家
+  core:
+  - - 原文别名
+    - Jules Chéret
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 199
+    - 199
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: james-low
+  title: 詹姆士·娄（James Low）
+  en: James Low
+  sub: other
+  desc: 英国人、《泰式语法》发行者
+  core:
+  - - 原文别名
+    - James Low
+  - - 报告判定
+    - person（scholar, official）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: dr-dan-beach-bradley
+  title: 丹·比奇·布莱德利（Dr. Dan Beach Bradley）
+  en: Dr. Dan Beach Bradley
+  sub: other
+  desc: 美国公理会传教士、暹罗印刷出版业开创者
+  core:
+  - - 原文别名
+    - Dr. Dan Beach Bradley，1804—1873
+  - - 报告判定
+    - person（missionary, printer）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: king-mongkut
+  title: 蒙固王（King Mongkut）
+  en: King Mongkut
+  sub: other
+  desc: 暹罗国王（1851—1868）
+  core:
+  - - 原文别名
+    - King Mongkut、拉玛四世
+  - - 报告判定
+    - person（king）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: king-chulalongkorn
+  title: 朱拉隆功（King Chulalongkorn）
+  en: King Chulalongkorn
+  sub: other
+  desc: 暹罗国王（1868—1910）
+  core:
+  - - 原文别名
+    - King Chulalongkorn、朱拉隆功国王
+  - - 报告判定
+    - person（king）；跨章复用（第 35 章）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: term-6
+  title: 印度中产阶级（term）
+  en: term
+  sub: other
+  desc: 印度中产阶级（term）
+  core:
+  - - 原文别名
+    - 社会阶层 → term（social_class）
+  - - 报告判定
+    - person
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - person
+  - other
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: east-india-company
+  title: 英国东印度公司（East India Company）
+  en: East India Company
+  sub: East India Company、东印度公司
+  desc: company；institution；1765 侵占孟加拉、1858 解散；与荷兰东印度公司分列
+  core:
+  - - 原文别名
+    - East India Company、东印度公司
+  - - 报告判定
+    - company
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - East India Company、东印度公司
+  src:
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: dutch-east-india-company
+  title: 荷兰东印度公司（Dutch East India Company）
+  en: Dutch East India Company
+  sub: Dutch East India Company、VOC（原文未用缩写）
+  desc: company；institution；17 世纪获特许执照；与英国东印度公司分列
+  core:
+  - - 原文别名
+    - Dutch East India Company、VOC（原文未用缩写）
+  - - 报告判定
+    - company
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Dutch East India Company、VOC（原文未用缩写）
+  src:
+  - - 213
+    - 213
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: east-bengal-railway
+  title: 东孟加拉铁路公司（East Bengal Railway）
+  en: East Bengal Railway
+  sub: East Bengal Railway
+  desc: company（railway_company 待回写）；institution；1857 成立，布鲁诺任顾问
+  core:
+  - - 原文别名
+    - East Bengal Railway
+  - - 报告判定
+    - company（railway_company 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - East Bengal Railway
+  src:
+  - - 33
+    - 33
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: de-beers-consolidated-mines-ltd
+  title: 戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd）
+  en: De Beers Consolidated Mines Ltd
+  sub: De Beers Consolidated Mines Ltd.
+  desc: company（mining_company 待回写）；institution；1891 年产量占世界 90%
+  core:
+  - - 原文别名
+    - De Beers Consolidated Mines Ltd.
+  - - 报告判定
+    - company（mining_company 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - De Beers Consolidated Mines Ltd.
+  src:
+  - - 183
+    - 183
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: empress-mills
+  title: 帝国磨坊（Empress Mills）
+  en: Empress Mills
+  sub: Empress Mills
+  desc: manufacturer；institution；塔塔在那格浦尔经营，与兰开夏郡竞争
+  core:
+  - - 原文别名
+    - Empress Mills
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Empress Mills
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: pears-soap
+  title: 皮尔斯肥皂公司（Pears' Soap）
+  en: Pears' Soap
+  sub: Pears' Soap
+  desc: company；institution；广告主；与“皮尔斯肥皂”品牌（term）分列
+  core:
+  - - 原文别名
+    - Pears' Soap
+  - - 报告判定
+    - company
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Pears' Soap
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: chocolat-poulain
+  title: 普兰巧克力公司（Chocolat Poulain）
+  en: Chocolat Poulain
+  sub: Chocolat Poulain
+  desc: company；institution；法国，图 16.12 广告主
+  core:
+  - - 原文别名
+    - Chocolat Poulain
+  - - 报告判定
+    - company
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Chocolat Poulain
+  src:
+  - - 234
+    - 234
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: serampore-mission-press
+  title: 赛兰普·米申出版社（Serampore Mission Press）
+  en: Serampore Mission Press
+  sub: Serampore Mission Press
+  desc: publisher（printing_press 待回写）；institution；1800 克里创办；铸刻厂为其内设，不单列
+  core:
+  - - 原文别名
+    - Serampore Mission Press
+  - - 报告判定
+    - publisher（printing_press 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Serampore Mission Press
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: baptist-mission-press
+  title: 加尔各答浸会出版社（Baptist Mission Press）
+  en: Baptist Mission Press
+  sub: Baptist Mission Press, Calcutta
+  desc: publisher；institution；1828《泰式语法》印制地；原文未载正式英文名，待考
+  core:
+  - - 原文别名
+    - Baptist Mission Press, Calcutta
+  - - 报告判定
+    - publisher
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Baptist Mission Press, Calcutta
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: calcutta-school-book-society
+  title: 加尔各答学校图书协会（Calcutta School Book Society）
+  en: Calcutta School Book Society
+  sub: Calcutta School Book Society
+  desc: association / publisher；institution；1817 委托米斯特里制铜版画
+  core:
+  - - 原文别名
+    - Calcutta School Book Society
+  - - 报告判定
+    - association / publisher
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Calcutta School Book Society
+  src:
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ravi-varma-press
+  title: Ravi Varma 出版社（Ravi Varma Press）
+  en: Ravi Varma Press
+  sub: Ravi Varma Press、打印工作室
+  desc: publisher（printing_press 待回写）；institution；1894 瓦尔玛在孟买创办
+  core:
+  - - 原文别名
+    - Ravi Varma Press、打印工作室
+  - - 报告判定
+    - publisher（printing_press 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Ravi Varma Press、打印工作室
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: calcutta-mechanics-institution-and-school-of-arts
+  title: 加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）
+  en: Calcutta Mechanics' Institution and School of Arts
+  sub: Calcutta Mechanics' Institution and School of Arts
+  desc: design_school；institution；1839 柯本创办
+  core:
+  - - 原文别名
+    - Calcutta Mechanics' Institution and School of Arts
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Calcutta Mechanics' Institution and School of Arts
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: sir-j-j-school-of-art-and-industry
+  title: 吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）
+  en: Sir J. J. School of Art and Industry
+  sub: Sir J. J. School of Art and Industry
+  desc: design_school；institution；1857 吉吉拜资助创办；1873 校名删去“工业”
+  core:
+  - - 原文别名
+    - Sir J. J. School of Art and Industry
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Sir J. J. School of Art and Industry
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: mayo-school-of-arts-in-lahore
+  title: 拉合尔梅奥艺术学院（Mayo School of Arts in Lahore）
+  en: Mayo School of Arts in Lahore
+  sub: Mayo School of Arts in Lahore
+  desc: design_school；institution；1880 吉卜林加入
+  core:
+  - - 原文别名
+    - Mayo School of Arts in Lahore
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Mayo School of Arts in Lahore
+  src:
+  - - 65
+    - 65
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: jaipur-school-of-art
+  title: 斋浦尔艺术学校（Jaipur School of Art）
+  en: Jaipur School of Art
+  sub: Jaipur School of Art
+  desc: design_school；institution；1866 创办
+  core:
+  - - 原文别名
+    - Jaipur School of Art
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Jaipur School of Art
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: calcutta-school-of-art
+  title: 加尔各答艺术学校（Calcutta School of Art）
+  en: Calcutta School of Art
+  sub: Calcutta School of Art、加尔各答艺术学院
+  desc: design_school；institution；书籍插图与广告教育中心
+  core:
+  - - 原文别名
+    - Calcutta School of Art、加尔各答艺术学院
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Calcutta School of Art、加尔各答艺术学院
+  src:
+  - - 123
+    - 123
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: calcutta-art-studio
+  title: 加尔各答艺术工作室（Calcutta Art Studio）
+  en: Calcutta Art Studio
+  sub: Calcutta Art Studio
+  desc: workshop_studio；institution；1878 巴吉与弟子创办，量产神话主题平版画
+  core:
+  - - 原文别名
+    - Calcutta Art Studio
+  - - 报告判定
+    - workshop_studio
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Calcutta Art Studio
+  src:
+  - - 142
+    - 142
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: indian-industrial-manufactures-museum
+  title: 印度工业制造博物馆（Indian Industrial Manufactures Museum）
+  en: Indian Industrial Manufactures Museum
+  sub: Indian Industrial Manufactures Museum（孟买）
+  desc: museum；institution；1857 建，伯德伍德任馆长
+  core:
+  - - 原文别名
+    - Indian Industrial Manufactures Museum（孟买）
+  - - 报告判定
+    - museum
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Indian Industrial Manufactures Museum（孟买）
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: south-kensington-museum
+  title: 南肯辛顿博物馆（South Kensington Museum）
+  en: South Kensington Museum
+  sub: South Kensington Museum
+  desc: museum；institution；伯德伍德协助设计印度展区；与“南肯辛顿哲学教育法”（term）分列
+  core:
+  - - 原文别名
+    - South Kensington Museum
+  - - 报告判定
+    - museum
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - South Kensington Museum
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: indian-national-congress
+  title: 印度国民大会党（Indian National Congress）
+  en: Indian National Congress
+  sub: Indian National Congress、INC、国会
+  desc: political_party；institution；1885 成立；其执政/政治形态不建 polity
+  core:
+  - - 原文别名
+    - Indian National Congress、INC、国会
+  - - 报告判定
+    - political_party
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Indian National Congress、INC、国会
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: indian-industrial-association
+  title: 印度工业协会（Indian Industrial Association）
+  en: Indian Industrial Association
+  sub: Indian Industrial Association
+  desc: association；institution；1891 工业会议后成立
+  core:
+  - - 原文别名
+    - Indian Industrial Association
+  - - 报告判定
+    - association
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Indian Industrial Association
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: deshi-tirjat
+  title: 德希提拉（Deshi Tirjat）
+  en: Deshi Tirjat
+  sub: Deshi Tirjat
+  desc: association；institution；1881 创立；译名待考
+  core:
+  - - 原文别名
+    - Deshi Tirjat
+  - - 报告判定
+    - association
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - Deshi Tirjat
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: abcfm
+  title: 美国公理会差会（ABCFM）
+  en: ABCFM
+  sub: ABCFM、American Board of Commissioners for Foreign Missions
+  desc: association（missionary_society 待回写）；institution；1835 派布莱德利携暹罗字体回暹罗
+  core:
+  - - 原文别名
+    - ABCFM、American Board of Commissioners for Foreign Missions
+  - - 报告判定
+    - association（missionary_society 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - ABCFM、American Board of Commissioners for Foreign Missions
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: part-2
+  title: 赛兰普铸刻厂（part）
+  en: part
+  sub: 赛兰普·米申出版社内设工场 → `part_of`，不单列
+  desc: 赛兰普铸刻厂（part）
+  core:
+  - - 原文别名
+    - 赛兰普·米申出版社内设工场 → `part_of`，不单列
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - 赛兰普·米申出版社内设工场 → `part_of`，不单列
+  src:
+  - - 117
+    - 117
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch16-institution-087
+  title: 中心纪念馆（ch16-institution-087）
+  en: ch16-institution-087
+  sub: 正式馆名原文未载 → 待考，暂不建
+  desc: 中心纪念馆（ch16-institution-087）
+  core:
+  - - 原文别名
+    - 正式馆名原文未载 → 待考，暂不建
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - 正式馆名原文未载 → 待考，暂不建
+  src:
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: place
+  title: 女神游乐厅（place）
+  en: place
+  sub: 演出场所 → place（venue），不是机构
+  desc: 女神游乐厅（place）
+  core:
+  - - 原文别名
+    - 演出场所 → place（venue），不是机构
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - 演出场所 → place（venue），不是机构
+  src:
+  - - 199
+    - 199
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: work
+  title: 奥斯本庄园（work）
+  en: work
+  sub: 建筑/室内 → work，不是机构
+  desc: 奥斯本庄园（work）
+  core:
+  - - 原文别名
+    - 建筑/室内 → work，不是机构
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - institution
+  - 建筑/室内 → work，不是机构
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-090
+  title: 亚洲（ch16-place-090）
+  en: ch16-place-090
+  sub: other
+  desc: 大区域；“在亚洲，英国控制了缅甸……”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-091
+  title: 非洲（ch16-place-091）
+  en: ch16-place-091
+  sub: other
+  desc: 大区域；“·非洲”节；“非洲次大陆”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-092
+  title: 欧洲（ch16-place-092）
+  en: ch16-place-092
+  sub: other
+  desc: 大区域；“欧洲主要列强”“欧洲管理者”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-093
+  title: 美洲（ch16-place-093）
+  en: ch16-place-093
+  sub: other
+  desc: 大区域；“英国在亚洲、非洲、美洲和澳洲占有的资源”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-094
+  title: 澳洲（ch16-place-094）
+  en: ch16-place-094
+  sub: other
+  desc: 大区域；同上；原文作“澳洲”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 19
+    - 19
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-095
+  title: 印度（ch16-place-095）
+  en: ch16-place-095
+  sub: other
+  desc: 国家/区域；“·印度”节；跨章复用（第 2、5 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-096
+  title: 孟加拉（ch16-place-096）
+  en: ch16-place-096
+  sub: other
+  desc: 地区；“实现对孟加拉国的侵占”“孟加拉成为……出版中心”；1765 年原文用现代国名“孟加拉国”，实指孟加拉地区，异写入别名
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 25
+    - 25
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-097
+  title: 南非（ch16-place-097）
+  en: ch16-place-097
+  sub: other
+  desc: 国家/区域；“·南非”节；跨章复用（第 5 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 177
+    - 177
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-098
+  title: 越南（ch16-place-098）
+  en: ch16-place-098
+  sub: other
+  desc: 国家；“·越南”节；“法国占领了越南、老挝和柬埔寨”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-099
+  title: 老挝（ch16-place-099）
+  en: ch16-place-099
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-100
+  title: 柬埔寨（ch16-place-100）
+  en: ch16-place-100
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-101
+  title: 暹罗（ch16-place-101）
+  en: ch16-place-101
+  sub: other
+  desc: 国家；“·暹罗”节；“1939 年，暹罗才成为泰国”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 224
+    - 224
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-102
+  title: 缅甸（ch16-place-102）
+  en: ch16-place-102
+  sub: other
+  desc: 国家；“英国控制了缅甸、新加坡和马来西亚的部分领土”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-103
+  title: 新加坡（ch16-place-103）
+  en: ch16-place-103
+  sub: other
+  desc: 国家/城市；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-104
+  title: 马来西亚（ch16-place-104）
+  en: ch16-place-104
+  sub: other
+  desc: 国家；同上；原文作“马来西亚的部分领土”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-105
+  title: 菲律宾（ch16-place-105）
+  en: ch16-place-105
+  sub: other
+  desc: 国家；“美国……接管了菲律宾”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-106
+  title: 尼日利亚（ch16-place-106）
+  en: ch16-place-106
+  sub: other
+  desc: 国家；“如尼日利亚，对制陶工和铁匠……”；跨章复用（第 5 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 175
+    - 175
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-107
+  title: 津巴布韦（ch16-place-107）
+  en: ch16-place-107
+  sub: other
+  desc: 国家；“19 世纪 30 年代津巴布韦的 Marawe 居民”；跨章复用（第 5 章）
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 171
+    - 171
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-108
+  title: 苏丹（ch16-place-108）
+  en: ch16-place-108
+  sub: other
+  desc: 国家；“1898 年英国军队占领苏丹的战役”“苏丹居民”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 162
+    - 162
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-109
+  title: 埃塞俄比亚（ch16-place-109）
+  en: ch16-place-109
+  sub: other
+  desc: 国家；“埃塞俄比亚和利比亚是例外……仍保持独立”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 158
+    - 158
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-110
+  title: 利比亚（ch16-place-110）
+  en: ch16-place-110
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 158
+    - 158
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-111
+  title: 英国（ch16-place-111）
+  en: ch16-place-111
+  sub: other
+  desc: 国家；“英国、德国和法国的经济实力最为强劲”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-112
+  title: 法国（ch16-place-112）
+  en: ch16-place-112
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-113
+  title: 荷兰（ch16-place-113）
+  en: ch16-place-113
+  sub: other
+  desc: 国家；“荷兰对东印度群岛的强占”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-114
+  title: 德国（ch16-place-114）
+  en: ch16-place-114
+  sub: other
+  desc: 国家；“英国，同法国、比利时、德国……”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-115
+  title: 比利时（ch16-place-115）
+  en: ch16-place-115
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 158
+    - 158
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-116
+  title: 美国（ch16-place-116）
+  en: ch16-place-116
+  sub: other
+  desc: 国家；“美国因其发明和生产的急速发展”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-117
+  title: 西班牙（ch16-place-117）
+  en: ch16-place-117
+  sub: other
+  desc: 国家；“西班牙和葡萄牙早期在拉丁美洲建立殖民地”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-118
+  title: 葡萄牙（ch16-place-118）
+  en: ch16-place-118
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-119
+  title: 中国（ch16-place-119）
+  en: ch16-place-119
+  sub: other
+  desc: 国家；“暹罗的统治者与中国建立了贸易关系”；跨章复用
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-120
+  title: 日本（ch16-place-120）
+  en: ch16-place-120
+  sub: other
+  desc: 国家；河内博览会“与中国和日本的展品进行比较”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-121
+  title: 阿尔及利亚（ch16-place-121）
+  en: ch16-place-121
+  sub: other
+  desc: 国家；河内博览会比较对象
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-122
+  title: 马达加斯加（ch16-place-122）
+  en: ch16-place-122
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-123
+  title: 突尼斯（ch16-place-123）
+  en: ch16-place-123
+  sub: other
+  desc: 国家；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-124
+  title: 加尔各答（ch16-place-124）
+  en: ch16-place-124
+  sub: other
+  desc: 城市；“加尔各答成为视觉艺术中心”“加尔各答艺术学校”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 61
+    - 61
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-125
+  title: 孟买（ch16-place-125）
+  en: ch16-place-125
+  sub: other
+  desc: 城市；“孟买的吉吉先生艺术与工业学校”“印度工业制造博物馆”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-126
+  title: 马德拉斯（ch16-place-126）
+  en: ch16-place-126
+  sub: other
+  desc: 城市；“在马德拉斯，亚历山大·亨特博士……”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 61
+    - 61
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-127
+  title: 浦那（ch16-place-127）
+  en: ch16-place-127
+  sub: other
+  desc: 城市；“在浦那城做了一系列有关经济的演说”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 101
+    - 101
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-128
+  title: 那格浦尔（ch16-place-128）
+  en: ch16-place-128
+  sub: other
+  desc: 城市；“那格浦尔艺术、制造和生产作品展”“那格浦尔经营的帝国磨坊”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 61
+    - 61
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-129
+  title: 拉合尔（ch16-place-129）
+  en: ch16-place-129
+  sub: other
+  desc: 城市；“拉合尔梅奥艺术学院”“拉合尔博物馆”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 65
+    - 65
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-130
+  title: 斋浦尔（ch16-place-130）
+  en: ch16-place-130
+  sub: other
+  desc: 城市；“斋浦尔是一个没有直接由英国统治的相对独立国家”；政权面另见 polity 斋浦尔土邦
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 80
+    - 80
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-131
+  title: 德里（ch16-place-131）
+  en: ch16-place-131
+  sub: other
+  desc: 城市；“库尔加是德里附近的一个镇”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 80
+    - 80
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-132
+  title: 库尔加（ch16-place-132）
+  en: ch16-place-132
+  sub: other
+  desc: 城镇；“库尔加是德里附近的一个镇……印度陶瓷工业的中心”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 80
+    - 80
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-133
+  title: 瓜廖尔（ch16-place-133）
+  en: ch16-place-133
+  sub: other
+  desc: 城市；“瓜廖尔大门石刻”“瓜廖尔的王公”；政权面另见 polity 瓜廖尔土邦
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 86
+    - 86
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-135
+  title: 巴罗达（ch16-place-135）
+  en: ch16-place-135
+  sub: other
+  desc: 城市；“孟买、巴罗达、印度中央铁路公司”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-136
+  title: 开普敦（ch16-place-136）
+  en: ch16-place-136
+  sub: other
+  desc: 城市；“英国占领了南非最南端的开普敦殖民地”；政权面另见 polity 开普殖民地
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 179
+    - 179
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-137
+  title: 曼谷（ch16-place-137）
+  en: ch16-place-137
+  sub: other
+  desc: 城市；“暹罗首都曼谷由一个小村庄发展成……”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 228
+    - 228
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-138
+  title: 河内（ch16-place-138）
+  en: ch16-place-138
+  sub: other
+  desc: 城市；“河内博览会”“即将返法的杜梅”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-139
+  title: 岘港（ch16-place-139）
+  en: ch16-place-139
+  sub: other
+  desc: 城市；“法国海军在 1847 年对越南岘港开火”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 205
+    - 205
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-140
+  title: 南定（ch16-place-140）
+  en: ch16-place-140
+  sub: other
+  desc: 城市；“最大的法国工厂……建在南定市”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 207
+    - 207
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-141
+  title: 三宝垄（ch16-place-141）
+  en: ch16-place-141
+  sub: other
+  desc: 城市；“1914 年于爪哇岛三宝垄市举办的殖民地博览会”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 219
+    - 219
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-142
+  title: 伦敦（ch16-place-142）
+  en: ch16-place-142
+  sub: other
+  desc: 城市；“英国伦敦水晶宫”“《印度艺术与工业周刊》于 1886 年在伦敦出版”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 13
+    - 13
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-143
+  title: 巴黎（ch16-place-143）
+  en: ch16-place-143
+  sub: other
+  desc: 城市；“1900 年巴黎博览会”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-144
+  title: 伯明翰（ch16-place-144）
+  en: ch16-place-144
+  sub: other
+  desc: 城市；“一场 1879 年伯明翰举办的……讲座”“伯明翰和曼彻斯特生产工艺”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 74
+    - 74
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-145
+  title: 曼彻斯特（ch16-place-145）
+  en: ch16-place-145
+  sub: other
+  desc: 城市；同上
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 74
+    - 74
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-146
+  title: 斯坦福德郡（ch16-place-146）
+  en: ch16-place-146
+  sub: other
+  desc: 郡；“吉卜林在斯坦福德郡的陶器工业中心……”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 65
+    - 65
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-147
+  title: 兰开夏郡（ch16-place-147）
+  en: ch16-place-147
+  sub: other
+  desc: 郡/地区；“与英国兰开夏郡直接竞争印度巨大的纺织品市场”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 76
+    - 76
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-148
+  title: 怀特岛（ch16-place-148）
+  en: ch16-place-148
+  sub: other
+  desc: 岛屿；“维多利亚女王在怀特岛居住地”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 67
+    - 67
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-149
+  title: 印度次大陆（ch16-place-149）
+  en: ch16-place-149
+  sub: other
+  desc: 大区域；“建立了对印度次大陆的完全统治”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 31
+    - 31
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-150
+  title: 印度支那（ch16-place-150）
+  en: ch16-place-150
+  sub: other
+  desc: 大区域/半岛；“将它们纳入印度支那联邦”“印度支那总督”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 205
+    - 205
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-151
+  title: 东印度群岛（ch16-place-151）
+  en: ch16-place-151
+  sub: other
+  desc: 群岛；“荷兰在拿破仑战争后重获荷属东印度群岛的控制权”；政权面另见 polity 荷属东印度
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-152
+  title: 爪哇（ch16-place-152）
+  en: ch16-place-152
+  sub: other
+  desc: 岛屿；“尤其在爪哇岛”“爪哇的文化”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 215
+    - 215
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch16-place-153
+  title: 苏门答腊（ch16-place-153）
+  en: ch16-place-153
+  sub: other
+  desc: 岛屿；“爪哇岛和苏门答腊岛的公路和铁路建设”
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - place
+  - other
+  src:
+  - - 215
+    - 215
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-154
+  title: 约瑟夫·纳什《博览会印度会场》（ch16-work-154）
+  en: ch16-work-154
+  sub: image
+  desc: 图 16.01，“约瑟夫·纳什，博览会印度会场，1854 年”；图注作 1854，正文事件为 1851，见第十二节
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - image
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - image
+  src:
+  - - 19
+    - 19
+  dim: D
+  theme: D.1
+  role: key_work
+  topics:
+  - - print-and-exhibition-culture
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-157
+  title: 双层三等车厢（ch16-work-157）
+  en: ch16-work-157
+  sub: vehicle（railway_car 待回写）
+  desc: 图 16.02，“孟买、巴罗达、印度中央铁路公司，双层三等车厢，插图，约 1860 年”；正文作 1863 年建成，见第十二节
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - vehicle（railway_car 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - vehicle（railway_car 待回写）
+  src:
+  - - 52
+    - 52
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-158
+  title: 奥斯本庄园官方接待处（ch16-work-158）
+  en: ch16-work-158
+  sub: interior
+  desc: 图 16.03，“拜·朗姆·孙，奥斯本庄园官方接待处，1890—1891 年”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - interior
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - interior
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-159
+  title: 《在地毯织机工作的印度织工》（ch16-work-159）
+  en: ch16-work-159
+  sub: image
+  desc: 图 16.04，“殖民文化与印度文明展会，伦敦，1886 年 7 月”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - image
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - image
+  src:
+  - - 89
+    - 89
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-160
+  title: 《德里速写集》封面/插图（ch16-work-160）
+  en: ch16-work-160
+  sub: periodical_issue
+  desc: 图 16.05，“德里速写集, 1850—1854 年”；刊物本体见第五节
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - periodical_issue
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - periodical_issue
+  src:
+  - - 52
+    - 52
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: basantak-2
+  title: Basantak 插图
+  en: Basantak
+  sub: periodical_issue
+  desc: 图 16.06，“Basantak, 插图, 1874 年”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - periodical_issue
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - periodical_issue
+  src:
+  - - 125
+    - 125
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-162
+  title: 《沙坤塔拉的诞生》（ch16-work-162）
+  en: ch16-work-162
+  sub: image
+  desc: 图 16.07，“拉亚·拉维·瓦尔玛，《沙坤塔拉的诞生》，绘画，约 1900 年”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - image
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - image
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-164
+  title: 《斯坦利与马克沁机枪》（ch16-work-164）
+  en: ch16-work-164
+  sub: image
+  desc: 图 16.09，“亨利·莫顿·斯坦利与马克沁机枪，非洲，1887 年”；照片，`photograph` 待登记
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - image
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - image
+  src:
+  - - 165
+    - 165
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-172
+  title: 瓜廖尔大门石刻（ch16-work-172）
+  en: ch16-work-172
+  sub: architecture（monument）
+  desc: 正文“展会的标志是瓜廖尔大门石刻，人们把它从印度装船运到展会”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - architecture（monument）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - architecture（monument）
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-175
+  title: 婆罗浮屠（ch16-work-175）
+  en: ch16-work-175
+  sub: architecture
+  desc: 正文“从爪哇岛的婆罗浮屠寺庙精美的建筑和雕刻中也能看出设计的痕迹”
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - architecture
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - architecture
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-176
+  title: 暹罗第一版纸币（ch16-work-176）
+  en: ch16-work-176
+  sub: graphic（banknote 待回写）
+  desc: 正文“他还下令印刷暹罗第一版纸币”；发行年原文未载
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - graphic（banknote 待回写）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - graphic（banknote 待回写）
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-177
+  title: 邦布拉鞋油海报（ch16-work-177）
+  en: ch16-work-177
+  sub: poster
+  desc: 正文“邦布拉鞋油海报展现了一个黑人仆人正在为靴子上油”；无图号，设计者原文未载
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - poster
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - poster
+  src:
+  - - 199
+    - 199
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch16-work-178
+  title: 迪地昂汽车画报（ch16-work-178）
+  en: ch16-work-178
+  sub: poster
+  desc: 正文“另一则迪地昂汽车画报则描绘了驾驶汽车的法国女人”；无图号
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - poster
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - work
+  - poster
+  src:
+  - - 199
+    - 199
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-179
+  title: 《孟加拉公报》（ch16-publication-179）
+  en: ch16-publication-179
+  sub: newspaper
+  desc: Bengal Gazette，“被一些人认为是印度的第一份报刊”；创刊年原文未载
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-180
+  title: 《加尔各答公报》（ch16-publication-180）
+  en: ch16-publication-180
+  sub: newspaper
+  desc: Calcutta Gazette，“这个时期的其他报刊”
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-181
+  title: 《马德拉斯快递》（ch16-publication-181）
+  en: ch16-publication-181
+  sub: newspaper
+  desc: Madras Courier，同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-182
+  title: 《孟买报道》（ch16-publication-182）
+  en: ch16-publication-182
+  sub: newspaper
+  desc: Bombay Herald，同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-183
+  title: 《孟加拉语语法》（ch16-publication-183）
+  en: ch16-publication-183
+  sub: monograph
+  desc: A Grammar of the Bengali Language，哈尔海德，1778 年；含孟加拉活字排印文本
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - monograph
+  src:
+  - - 113
+    - 113
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-184
+  title: 《梵语语法》（ch16-publication-184）
+  en: ch16-publication-184
+  sub: monograph
+  desc: A Grammar of the Sanskrit Language，威尔肯，1786 年；梵文字母表后毁于火灾
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - monograph
+  src:
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-186
+  title: 《马太福音》（ch16-publication-186）
+  en: ch16-publication-186
+  sub: religious_text
+  desc: Book of Matthew，凯里译，赛兰普·米申出版社印
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - religious_text
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - religious_text
+  src:
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-187
+  title: 《德里速写集》（ch16-publication-187）
+  en: ch16-publication-187
+  sub: periodical
+  desc: Delhi Sketchbook，1850—1854；图 16.05 为其封面/插图
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - periodical
+  src:
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-188
+  title: 《印度潘趣》（ch16-publication-188）
+  en: ch16-publication-188
+  sub: periodical
+  desc: Indian Punch，模仿英国木偶戏的幽默杂志
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - periodical
+  src:
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-189
+  title: 《印度喧闹》（ch16-publication-189）
+  en: ch16-publication-189
+  sub: periodical
+  desc: The Indian Charivari，同上
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - periodical
+  src:
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: basantak-2
+  title: Basantak
+  en: Basantak
+  sub: periodical
+  desc: 印度反讽殖民论调的“木偶戏”刊物；图 16.06 为 1874 年插图
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - periodical
+  src:
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-191
+  title: 《印度艺术与工业周刊》（ch16-publication-191）
+  en: ch16-publication-191
+  sub: journal
+  desc: Journal of Indian Art and Industry，1886 年伦敦出版，吉卜林创刊兼编辑
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - journal
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - journal
+  src:
+  - - 69
+    - 69
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-192
+  title: 《印度的工业艺术》（ch16-publication-192）
+  en: ch16-publication-192
+  sub: monograph
+  desc: The Industrial Arts of India，伯德伍德，1880 年；木雕工艺装帧
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - monograph
+  src:
+  - - 74
+    - 74
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-193
+  title: 《适合英国制造业需要的印度原材料》（ch16-publication-193）
+  en: ch16-publication-193
+  sub: monograph
+  desc: The Raw Products of India Suited to the Manufacturing Wants of Great Britain，亨特，1859 年
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - monograph
+  src:
+  - - 61
+    - 61
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-194
+  title: 《伦敦时报》（ch16-publication-194）
+  en: ch16-publication-194
+  sub: newspaper
+  desc: London Times，对 1886 年展会的评价引文
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-195
+  title: 《伦敦新闻画报》（ch16-publication-195）
+  en: ch16-publication-195
+  sub: periodical
+  desc: Illustrated London News，1887 年皮尔斯肥皂广告刊载处；图 16.10
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - periodical
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - periodical
+  src:
+  - - 187
+    - 187
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-196
+  title: 《摩诃婆罗多》（ch16-publication-196）
+  en: ch16-publication-196
+  sub: religious_text
+  desc: Mahabharata，印度史诗；《沙坤塔拉的诞生》人物来源
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - religious_text
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - religious_text
+  src:
+  - - 144
+    - 144
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-198
+  title: 《泰式语法》（ch16-publication-198）
+  en: ch16-publication-198
+  sub: monograph
+  desc: A Grammar of the Thai，詹姆士·娄，1828 年；第一本以暹罗字母表出版的书，加尔各答浸会出版社印
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - monograph
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - monograph
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-199
+  title: 《曼谷记录者》（ch16-publication-199）
+  en: ch16-publication-199
+  sub: newspaper
+  desc: Bangkok Recorder，1844 年创办，1845 年开始刊登广告
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 230
+    - 230
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch16-publication-200
+  title: 《皇家公报》（ch16-publication-200）
+  en: ch16-publication-200
+  sub: newspaper
+  desc: Royal Gazette，1858 年蒙固王在大皇宫皇室出版社开始出版
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - newspaper
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - publication
+  - newspaper
+  src:
+  - - 232
+    - 232
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: swadeshi
+  title: 斯瓦黛西（swadeshi）、抵制英货运动、手工艺复兴
+  en: swadeshi
+  sub: concept / campaign / concept（待登记）
+  desc: 民族运动；concept / campaign / concept（待登记）
+  core:
+  - - 原文别名
+    - 民族运动
+  - - 报告判定
+    - concept / campaign / concept（待登记）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - concept / campaign / concept（待登记）
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-203
+  title: 东方幻想艺术、殖民地主题公园（ch16-term-203）
+  en: ch16-term-203
+  sub: concept / style
+  desc: 殖民话语；concept / style
+  core:
+  - - 原文别名
+    - 殖民话语
+  - - 报告判定
+    - concept / style
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - concept / style
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-204
+  title: 种姓、工匠种姓、印度中产阶级（ch16-term-204）
+  en: ch16-term-204
+  sub: caste（待登记）/ social_class（待登记）
+  desc: 社会结构；caste（待登记）/ social_class（待登记）
+  core:
+  - - 原文别名
+    - 社会结构
+  - - 报告判定
+    - caste（待登记）/ social_class（待登记）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - caste（待登记）/ social_class（待登记）
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-205
+  title: 印度传统图案（ch16-term-205）
+  en: ch16-term-205
+  sub: style
+  desc: 风格；style
+  core:
+  - - 原文别名
+    - 风格
+  - - 报告判定
+    - style
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - style
+  src:
+  - - 67
+    - 67
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-206
+  title: 土邦（独立公国）、殖民地（ch16-term-206）
+  en: ch16-term-206
+  sub: polity_type（待登记）
+  desc: 政体类型；polity_type（待登记）
+  core:
+  - - 原文别名
+    - 政体类型
+  - - 报告判定
+    - polity_type（待登记）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - polity_type（待登记）
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-207
+  title: 本土村庄、种植园（ch16-term-207）
+  en: ch16-term-207
+  sub: settlement_type / economic_unit
+  desc: 聚落/经济单位；settlement_type / economic_unit
+  core:
+  - - 原文别名
+    - 聚落/经济单位
+  - - 报告判定
+    - settlement_type / economic_unit
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - settlement_type / economic_unit
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch16-term-208
+  title: 殖民地博览会（ch16-term-208）
+  en: ch16-term-208
+  sub: exhibition_type
+  desc: 展览类型；exhibition_type
+  core:
+  - - 原文别名
+    - 展览类型
+  - - 报告判定
+    - exhibition_type
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - term
+  - exhibition_type
+  src:
+  - - 219
+    - 219
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-210
+  title: 火车头制造（ch16-procedure-210）
+  en: ch16-procedure-210
+  sub: craft
+  desc: 印度本土铁路车间逐步具备制造火车头能力（1865—1941 年产 700 台）
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-213
+  title: 木雕（ch16-procedure-213）
+  en: ch16-procedure-213
+  sub: craft
+  desc: 吉卜林设木工工作室；孙的木雕天花板
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: koft-gari
+  title: 柯夫塔加莉（koft gari）
+  en: koft gari
+  sub: craft
+  desc: 在钢铁上镶金，装饰刀剑、盾牌、匕首
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-217
+  title: 刺绣（ch16-procedure-217）
+  en: ch16-procedure-217
+  sub: craft
+  desc: 斋浦尔学校课程
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-218
+  title: 钟表制造（ch16-procedure-218）
+  en: ch16-procedure-218
+  sub: craft
+  desc: 斋浦尔学校课程
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-222
+  title: 制陶（ch16-procedure-222）
+  en: ch16-procedure-222
+  sub: craft
+  desc: 非洲女性主要负责制陶；尼日利亚陶器供周边城镇
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-223
+  title: 篮子编织（ch16-procedure-223）
+  en: ch16-procedure-223
+  sub: craft
+  desc: 非洲男女皆可
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-224
+  title: 打铁/冶铁（ch16-procedure-224）
+  en: ch16-procedure-224
+  sub: craft
+  desc: 非洲铁匠为男性活计；生产锄头、斧子、刀具
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-225
+  title: 雕木（ch16-procedure-225）
+  en: ch16-procedure-225
+  sub: craft
+  desc: 非洲雕木工为男性活计；借鉴欧洲椅款而自加装饰
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-228
+  title: 铜版画/金属雕刻（ch16-procedure-228）
+  en: ch16-procedure-228
+  sub: craft
+  desc: 米斯特里为科学课本制铜版画；孟加拉雕刻师刻版制图
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-229
+  title: 木版印刷（ch16-procedure-229）
+  en: ch16-procedure-229
+  sub: craft
+  desc: 暹罗封面、插图、1907 年漫画均用木版印刷
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-231
+  title: 油画式石版画（ch16-procedure-231）
+  en: ch16-procedure-231
+  sub: craft
+  desc: 用油画颜色进行平版印刷以模仿绘画，瓦尔玛复制自己的油画
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-232
+  title: 农耕（ch16-procedure-232）
+  en: ch16-procedure-232
+  sub: craft
+  desc: 津巴布韦 Marawe 居民“有效的农耕技术”，余粮出售
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch16-procedure-233
+  title: 钻石/黄金开采（ch16-procedure-233）
+  en: ch16-procedure-233
+  sub: craft
+  desc: 1870 年后开采浪潮；黑人被作低薪劳动力
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - procedure
+  - other
+  src:
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-243
+  title: 那格浦尔艺术、制造和生产作品展（ch16-event-243）
+  en: ch16-event-243
+  sub: other
+  desc: 1865 年；Nagpore Exhibition of Arts, Manufactures, and Produce
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-244
+  title: 斋浦尔展览（ch16-event-244）
+  en: ch16-event-244
+  sub: other
+  desc: 1883 年；持续两个月，展品约 7,000 件，亨得利负责
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-245
+  title: 殖民文化与印度文明展会（ch16-event-245）
+  en: ch16-event-245
+  sub: other
+  desc: 1886 年；伦敦，550 万参观者；原文又作“东方殖民地及印度会展”，同指合并
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-249
+  title: 印度独立（ch16-event-249）
+  en: ch16-event-249
+  sub: other
+  desc: 1947 年；仅作回指（“1947 年印度独立运动”），不在本章时间框架内
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-250
+  title: 美西战争（ch16-event-250）
+  en: ch16-event-250
+  sub: other
+  desc: 1898 年；美国战胜西班牙，接管菲律宾
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch16-event-260
+  title: 河内博览会（ch16-event-260）
+  en: ch16-event-260
+  sub: other
+  desc: 1902 年 11 月；首次在非工业化国家举办的博览会
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - event
+  - other
+  src:
+  - - 209
+    - 209
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-265
+  title: 英属印度（ch16-polity-265）
+  en: ch16-polity-265
+  sub: colonial_territory
+  desc: 1858 年东印度公司解散后由英国政府直接统治；1859 年确立对次大陆完全统治；终止年原文未载；领土：印度次大陆（含直接统治区与通过土邦的间接统治）；首都原文未载；跨章复用（第 34 章）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - colonial_territory
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - colonial_territory
+  src:
+  - - 99
+    - 99
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-269
+  title: 南非联邦（ch16-polity-269）
+  en: ch16-polity-269
+  sub: dominion / federation
+  desc: 1910 年建立；终止年原文未载；领土：南非；首都原文未载
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - dominion / federation
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - dominion / federation
+  src:
+  - - 181
+    - 181
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-271
+  title: 荷属东印度（ch16-polity-271）
+  en: ch16-polity-271
+  sub: colonial_territory
+  desc: 1815 年荷兰重获；终止年原文未载；领土：东印度群岛（爪哇、苏门答腊等）；首都原文未载；跨章复用（第 35 章）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - colonial_territory
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - colonial_territory
+  src:
+  - - 201
+    - 201
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-276
+  title: 文明（ch16-polity-276）
+  en: ch16-polity-276
+  sub: 印度文明（仅出现在展会名“殖民文化与印度文明展会”中）
+  desc: civilization 结构节点；本章不单独建，随展会名保留
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 印度文明（仅出现在展会名“殖民文化与印度文明展会”中）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 印度文明（仅出现在展会名“殖民文化与印度文明展会”中）
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-277
+  title: 文化（ch16-polity-277）
+  en: ch16-polity-277
+  sub: 爪哇文化（“爪哇的文化充满着精神传统”）
+  desc: culture 结构节点（regional）；与爪哇 place 分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 爪哇文化（“爪哇的文化充满着精神传统”）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 爪哇文化（“爪哇的文化充满着精神传统”）
+  src:
+  - - 43
+    - 43
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-281
+  title: 角色/职业（ch16-polity-281）
+  en: ch16-polity-281
+  sub: 殖民总督、传教士、织工、制陶工、木雕工、冶金工、漂染工、手工匠人、企业家、股票经纪人
+  desc: term（role / profession）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 殖民总督、传教士、织工、制陶工、木雕工、冶金工、漂染工、手工匠人、企业家、股票经纪人
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 殖民总督、传教士、织工、制陶工、木雕工、冶金工、漂染工、手工匠人、企业家、股票经纪人
+  src:
+  - - 162
+    - 162
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-283
+  title: 品牌/商品（ch16-polity-283）
+  en: ch16-polity-283
+  sub: 皮尔斯肥皂、梅林牌婴儿食品、普兰巧克力、邦布拉鞋油、迪地昂汽车、戴恩枪
+  desc: term（brand / product_type）；其商标与广告图形 → work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 皮尔斯肥皂、梅林牌婴儿食品、普兰巧克力、邦布拉鞋油、迪地昂汽车、戴恩枪
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 皮尔斯肥皂、梅林牌婴儿食品、普兰巧克力、邦布拉鞋油、迪地昂汽车、戴恩枪
+  src:
+  - - 23
+    - 23
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-285
+  title: 宗教（ch16-polity-285）
+  en: ch16-polity-285
+  sub: 佛教、印度教、伊斯兰教、基督教
+  desc: term（religion）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 佛教、印度教、伊斯兰教、基督教
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 佛教、印度教、伊斯兰教、基督教
+  src:
+  - - 99
+    - 99
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-288
+  title: 待考人物/机构（ch16-polity-288）
+  en: ch16-polity-288
+  sub: 柯里尔与艾夫斯、中心纪念馆、亨利·戴斯
+  desc: 暂不建，标“待考”
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 柯里尔与艾夫斯、中心纪念馆、亨利·戴斯
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 柯里尔与艾夫斯、中心纪念馆、亨利·戴斯
+  src:
+  - - 59
+    - 59
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-289
+  title: 名称（ch16-polity-289）
+  en: ch16-polity-289
+  sub: 容易误判为
+  desc: 正确归属；理由
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 容易误判为
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - 容易误判为
+  src:
+  - - 63
+    - 63
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-290
+  title: 印度（ch16-polity-290）
+  en: ch16-polity-290
+  sub: place + polity + civilization + term
+  desc: place（地理）；政权 → 英属印度（polity）；文明不单独建；印度人 → term；同词四种指称，原文均出现
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + civilization + term
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity + civilization + term
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-291
+  title: 孟加拉（ch16-polity-291）
+  en: ch16-polity-291
+  sub: place + term + event
+  desc: 地区 → place；孟加拉语 → term；1765 侵占 → event；地名、语言、事件三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + term + event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + term + event
+  src:
+  - - 25
+    - 25
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-292
+  title: 南非（ch16-polity-292）
+  en: ch16-polity-292
+  sub: place + polity
+  desc: place（地理）；开普殖民地、南非联邦 → polity；地理与政权分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity
+  src:
+  - - 177
+    - 177
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-293
+  title: 开普敦（ch16-polity-293）
+  en: ch16-polity-293
+  sub: place + polity
+  desc: 城市 → place；开普殖民地 → polity；“开普敦殖民地”是政区名，不是城市
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity
+  src:
+  - - 179
+    - 179
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-294
+  title: 越南（ch16-polity-294）
+  en: ch16-polity-294
+  sub: place + polity
+  desc: place（地理）；法属印度支那 → polity；国家与殖民地分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-295
+  title: 暹罗（ch16-polity-295）
+  en: ch16-polity-295
+  sub: place + polity
+  desc: place（地理/国家）；暹罗王国 → polity；1939 泰国为别名；国家与政体分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity
+  src:
+  - - 224
+    - 224
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-296
+  title: 荷属东印度（ch16-polity-296）
+  en: ch16-polity-296
+  sub: polity + place + institution
+  desc: polity；东印度群岛 → place；荷兰东印度公司 → institution；政权、地理、公司三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - polity + place + institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - polity + place + institution
+  src:
+  - - 201
+    - 201
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-297
+  title: 东印度公司（ch16-polity-297）
+  en: ch16-polity-297
+  sub: institution ×2
+  desc: 英国东印度公司、荷兰东印度公司各一条 institution（company）；同名不同实体，绝不合并
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution ×2
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - institution ×2
+  src:
+  - - 23
+    - 23
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-298
+  title: 斋浦尔（ch16-polity-298）
+  en: ch16-polity-298
+  sub: place + polity + event + institution
+  desc: 城市 → place；斋浦尔土邦 → polity；斋浦尔展览 → event；斋浦尔艺术学校/博物馆 → institution；一名五面
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + event + institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity + event + institution
+  src:
+  - - 80
+    - 80
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-299
+  title: 瓜廖尔（ch16-polity-299）
+  en: ch16-polity-299
+  sub: place + polity + work
+  desc: 城市 → place；瓜廖尔土邦 → polity；瓜廖尔大门石刻 → work；地名、政权、建筑三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + polity + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + polity + work
+  src:
+  - - 86
+    - 86
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-300
+  title: 祖鲁（ch16-polity-300）
+  en: ch16-polity-300
+  sub: term + polity
+  desc: 祖鲁人/祖鲁战士剧团 → term（ethnic_group）；祖鲁王国不建；原文未出现祖鲁王国
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + polity
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + polity
+  src:
+  - - 199
+    - 199
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-301
+  title: 英属印度政府（ch16-polity-301）
+  en: ch16-polity-301
+  sub: polity + institution
+  desc: polity（英属印度）；“政府作为政权整体”→ polity，不建同名 institution
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - polity + institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - polity + institution
+  src:
+  - - 99
+    - 99
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-303
+  title: 殖民政府（ch16-polity-303）
+  en: ch16-polity-303
+  sub: term + polity + institution
+  desc: term（colonial_government 泛称）；泛称不建组织
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + polity + institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + polity + institution
+  src:
+  - - 167
+    - 167
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-304
+  title: 马克沁机枪（ch16-polity-304）
+  en: ch16-polity-304
+  sub: term + work
+  desc: 型号/类型 → term；图 16.09 那支 → work；类型与个体分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + work
+  src:
+  - - 160
+    - 160
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-305
+  title: 加特林机枪（ch16-polity-305）
+  en: ch16-polity-305
+  sub: term + work
+  desc: 型号 → term；1862 年专利那件 → work；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + work
+  src:
+  - - 160
+    - 160
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-306
+  title: 戴恩枪（ch16-polity-306）
+  en: ch16-polity-306
+  sub: work + term
+  desc: term（weapon_type）；原文是类型名，无具体件
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - work + term
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - work + term
+  src:
+  - - 175
+    - 175
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-307
+  title: 皮尔斯肥皂（ch16-polity-307）
+  en: ch16-polity-307
+  sub: term + institution + work
+  desc: 品牌 → symbol；公司 → institution；广告 → work；品牌、公司、广告三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + institution + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + institution + work
+  src:
+  - - 144
+    - 144
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-308
+  title: 普兰巧克力（ch16-polity-308）
+  en: ch16-polity-308
+  sub: term + institution + work
+  desc: 品牌 → symbol；公司 → institution；交易卡广告 → work；同上
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + institution + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + institution + work
+  src:
+  - - 234
+    - 234
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-309
+  title: 铁路（ch16-polity-309）
+  en: ch16-polity-309
+  sub: term + institution + procedure
+  desc: 技术体系 → term；铁路公司 → institution；修建 → procedure；技术、组织、工艺三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + institution + procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + institution + procedure
+  src:
+  - - 33
+    - 33
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-310
+  title: 世界博览会（ch16-polity-310）
+  en: ch16-polity-310
+  sub: term + event + work
+  desc: 系列/制度 → term；1851 那届 → event；水晶宫 → work；系列、单届、场馆分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + event + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + event + work
+  src:
+  - - 13
+    - 13
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-311
+  title: 殖民文化与印度文明展会（ch16-polity-311）
+  en: ch16-polity-311
+  sub: event + work
+  desc: event；印度展区 → work（exhibition_design）；展会与展陈分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - event + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - event + work
+  src:
+  - - 86
+    - 86
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-312
+  title: 河内博览会 / 三宝垄殖民地博览会（ch16-polity-312）
+  en: ch16-polity-312
+  sub: event + work
+  desc: event；海报 → work（poster）；展会与海报分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - event + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - event + work
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-313
+  title: 《德里速写集》（ch16-polity-313）
+  en: ch16-polity-313
+  sub: publication + work
+  desc: 刊物 → publication；封面/插图 → work（periodical_issue）；文本与图像分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - publication + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - publication + work
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-314
+  title: 《沙坤塔拉的诞生》（ch16-polity-314）
+  en: ch16-polity-314
+  sub: work + work
+  desc: 绘画 → work（image）；海报版 → work（poster）；同一母题两个设计物，分别建
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - work + work
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - work + work
+  src:
+  - - 144
+    - 144
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-315
+  title: 赛兰普·米申出版社（ch16-polity-315）
+  en: ch16-polity-315
+  sub: institution + publication + institution（内设）
+  desc: 出版社 → institution；出版物 → publication；铸刻厂 → `part_of`；组织、文本、内设工场三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution + publication + institution（内设）
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - institution + publication + institution（内设）
+  src:
+  - - 115
+    - 115
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-316
+  title: 奥斯本庄园（ch16-polity-316）
+  en: ch16-polity-316
+  sub: work + place
+  desc: 建筑/室内 → work；怀特岛 → place；建筑不是地点
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - work + place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - work + place
+  src:
+  - - 67
+    - 67
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-317
+  title: 婆罗浮屠（ch16-polity-317）
+  en: ch16-polity-317
+  sub: work + place
+  desc: work（architecture）；作为建筑与雕刻证据讨论
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - work + place
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - work + place
+  src:
+  - - 217
+    - 217
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-318
+  title: 大皇宫（ch16-polity-318）
+  en: ch16-polity-318
+  sub: place + institution
+  desc: place（建筑群/地点）；皇室出版社为内设，不单列；原文只作地点
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place + institution
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - place + institution
+  src:
+  - - 232
+    - 232
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-319
+  title: 斯瓦黛西（ch16-polity-319）
+  en: ch16-polity-319
+  sub: term + event
+  desc: term（concept）；抵制英货运动 → term（campaign）；1903 可能性不建 event；概念、运动、节点三分
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + event
+  src:
+  - - 101
+    - 101
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-320
+  title: 耕作制度（ch16-polity-320）
+  en: ch16-polity-320
+  sub: term + procedure
+  desc: term（policy）；种植园耕作 → procedure；制度与耕作分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + procedure
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + procedure
+  src:
+  - - 215
+    - 215
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch16-polity-321
+  title: 新艺术运动（ch16-polity-321）
+  en: ch16-polity-321
+  sub: term + event
+  desc: movement；1900 巴黎博览会、河内博览会 → event；风格与博览会分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - term + event
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - polity
+  - term + event
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch16-device-323
+  title: 加特林机枪（ch16-device-323）
+  en: ch16-device-323
+  sub: weapon
+  desc: 正文“最初的加特林机枪在转动支架上安装了 6 支枪管，后期的机枪则由 10 支枪管组成”；1862 年获专利
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - weapon
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - device
+  - weapon
+  src:
+  - - 160
+    - 160
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch16-device-324
+  title: 马克沁机枪（ch16-device-324）
+  en: ch16-device-324
+  sub: weapon
+  desc: 正文“马克沁机枪依靠每一发子弹的反冲力……每分钟发射 500 发子弹”；图 16.09 为其实物照片
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - weapon
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - device
+  - weapon
+  src:
+  - - 160
+    - 160
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: mongrel-forms
+  title: 混合形式（mongrel forms）
+  en: mongrel forms
+  sub: style
+  desc: term 组表：殖民话语
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第16章 亚非地区及前工业化国家（1750—1900）
+  tags:
+  - 第16章
+  - movement
+  - style
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文

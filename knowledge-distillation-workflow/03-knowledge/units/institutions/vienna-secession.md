@@ -1,6 +1,6 @@
 ---
-title: "维也纳分离派（Vienna Secession）"
-name_en: "Vienna Secession"
+title: 维也纳分离派（Vienna Secession）
+name_en: Vienna Secession
 type: institution
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,53 +10,64 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: key_institution
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: key_institution
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。"
-sub_type: "artist_group"
+- topic: topics/print-and-exhibition-culture.md
+  role: key_institution
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
+sub_type: artist_group
 tags:
-- "movement / style / schoo"
-- "边界例举"
-- "第12章"
-- "第18章"
+- movement / style / schoo
+- 边界例举
+- 第12章
+- 第18章
+- institution
+- Vienna Secession、Secession、分离派
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第12章。"
-    location: "第12章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch12
-      chapter_id: ch12
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第18章。"
-    location: "第18章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch18
-      chapter_id: ch18
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第17章。"
-    location: "第17章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch17
-      chapter_id: ch17
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第27章。"
-    location: "第27章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch27
-      chapter_id: ch27
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第12章。
+  location: 第12章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch12
+    chapter_id: ch12
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第18章。
+  location: 第18章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch18
+    chapter_id: ch18
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
+  location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch17
+    chapter_id: ch17
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
+  location: 第27章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch27
+    chapter_id: ch27
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 254-254）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
 ---
 
@@ -77,10 +88,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）
 - role_in_theme: key_institution
+- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - 待补（目标 KU 与 relation 确认后再补）
@@ -98,3 +108,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第18章。
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
