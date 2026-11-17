@@ -33,7 +33,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-17
 review_due: '2027-11-11'
-version: 5
+version: 6
 evidence_status: partially_verified
 disambiguation: procedure / term
 relations:

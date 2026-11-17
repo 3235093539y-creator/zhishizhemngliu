@@ -6,6 +6,9 @@ sub_type: critic
 tags:
 - 工业文化批判
 - 外部补足
+- 第8章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 69-69）
@@ -63,14 +66,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
     chapter_id: ch34-asia-india-burma
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 502-502）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 9
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -80,6 +90,8 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_person
 - topic: topics/design-definition-boundary.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
 - target: persons/a-w-n-pugin.md
@@ -144,7 +156,7 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-definition-boundary.md（key_person）
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-definition-boundary.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -183,3 +195,4 @@ translation_status: source_established
 5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
 7. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
 8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+9. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。

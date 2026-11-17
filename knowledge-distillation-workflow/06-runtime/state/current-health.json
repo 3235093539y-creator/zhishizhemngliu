@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-17T20:56:54",
+  "timestamp": "2026-11-17T21:25:08",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 672,
+    "total_units": 1035,
     "type_coverage": "16/17",
     "base_type_coverage": "16/17",
     "structure_node_coverage": "4/6",
@@ -30,30 +30,30 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 672,
-    "complete_assignments": 672,
+    "total_units": 1035,
+    "complete_assignments": 1035,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "672/672",
-      "primary_dimension": "672/672",
-      "primary_theme": "672/672",
-      "topic_memberships": "672/672"
+      "primary_domain": "1035/1035",
+      "primary_dimension": "1035/1035",
+      "primary_theme": "1035/1035",
+      "topic_memberships": "1035/1035"
     }
   },
   "counts_by_type": {
-    "persons": 207,
-    "institutions": 95,
-    "places": 47,
+    "persons": 308,
+    "institutions": 127,
+    "places": 111,
     "polities": 15,
-    "works": 63,
-    "publications": 65,
-    "terms": 95,
-    "procedures": 23,
-    "events": 26,
+    "works": 82,
+    "publications": 84,
+    "terms": 180,
+    "procedures": 39,
+    "events": 29,
     "carriers": 4,
-    "devices": 4,
-    "periods": 4,
-    "movements": 11,
+    "devices": 18,
+    "periods": 5,
+    "movements": 20,
     "genres": 0,
     "symbols": 7,
     "series": 4,
@@ -195,6 +195,262 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/ch08-place-136.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-137.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-138.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-139.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-140.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-141.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-142.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-143.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-144.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-145.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-146.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-147.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-148.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-149.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-150.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-151.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-152.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-153.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-154.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-155.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-156.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-157.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-158.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-159.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-160.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-161.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-162.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-163.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-164.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-165.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-166.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-167.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-168.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-169.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-170.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-171.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-172.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-173.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-174.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-175.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-176.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-177.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-178.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-179.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-180.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-181.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-182.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-183.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-184.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-185.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-186.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-187.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-188.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-189.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-190.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-191.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-193.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-194.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-195.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-196.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-197.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-198.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-199.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch08-place-200.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/chile.md",
         "field": "modern_name"
       },
@@ -268,40 +524,40 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 22
+    "warning_count": 86
   },
   "type_body_coverage": {
     "person": {
-      "total": 207,
+      "total": 308,
       "coverage": {
-        "birth_death": "1/207",
-        "nationality": "1/207",
-        "occupation": "36/207",
-        "contribution_scope": "25/207",
-        "representative_works": "4/207",
-        "associated_institutions": "0/207"
+        "birth_death": "1/308",
+        "nationality": "1/308",
+        "occupation": "36/308",
+        "contribution_scope": "25/308",
+        "representative_works": "4/308",
+        "associated_institutions": "0/308"
       }
     },
     "institution": {
-      "total": 95,
+      "total": 127,
       "coverage": {
-        "official_name": "0/95",
-        "institution_type": "20/95",
-        "location": "4/95",
-        "active_period": "4/95",
-        "parent_institution": "0/95",
-        "collections": "1/95"
+        "official_name": "0/127",
+        "institution_type": "20/127",
+        "location": "4/127",
+        "active_period": "4/127",
+        "parent_institution": "0/127",
+        "collections": "1/127"
       }
     },
     "place": {
-      "total": 47,
+      "total": 111,
       "coverage": {
-        "modern_name": "7/47",
-        "historical_names": "0/47",
-        "coordinates": "0/47",
-        "spatial_scope": "7/47",
-        "administrative_context": "0/47",
-        "related_events": "0/47"
+        "modern_name": "7/111",
+        "historical_names": "0/111",
+        "coordinates": "0/111",
+        "spatial_scope": "7/111",
+        "administrative_context": "0/111",
+        "related_events": "0/111"
       }
     },
     "polity": {
@@ -322,66 +578,66 @@
       }
     },
     "work": {
-      "total": 63,
+      "total": 82,
       "coverage": {
-        "title_original": "0/63",
-        "creator": "11/63",
-        "year": "0/63",
-        "medium": "0/63",
-        "format": "0/63",
-        "collection": "0/63",
-        "image_assets": "0/63",
-        "visual_features": "0/63"
+        "title_original": "0/82",
+        "creator": "11/82",
+        "year": "0/82",
+        "medium": "0/82",
+        "format": "0/82",
+        "collection": "0/82",
+        "image_assets": "0/82",
+        "visual_features": "0/82"
       }
     },
     "publication": {
-      "total": 65,
+      "total": 84,
       "coverage": {
-        "title_original": "1/65",
-        "author": "25/65",
-        "publication_year": "6/65",
-        "publisher": "10/65",
-        "doi": "0/65",
-        "isbn": "0/65",
-        "worldcat": "0/65",
-        "archive_url": "0/65",
-        "edition": "0/65"
+        "title_original": "1/84",
+        "author": "25/84",
+        "publication_year": "6/84",
+        "publisher": "10/84",
+        "doi": "0/84",
+        "isbn": "0/84",
+        "worldcat": "0/84",
+        "archive_url": "0/84",
+        "edition": "0/84"
       }
     },
     "term": {
-      "total": 95,
+      "total": 180,
       "coverage": {
-        "term_original": "11/95",
-        "name_zh": "11/95",
-        "definition": "12/95",
-        "scope_note": "1/95",
-        "broader_terms": "0/95",
-        "narrower_terms": "0/95",
-        "related_terms": "2/95"
+        "term_original": "11/180",
+        "name_zh": "11/180",
+        "definition": "12/180",
+        "scope_note": "1/180",
+        "broader_terms": "0/180",
+        "narrower_terms": "0/180",
+        "related_terms": "2/180"
       }
     },
     "procedure": {
-      "total": 23,
+      "total": 39,
       "coverage": {
-        "action_name": "0/23",
-        "steps": "0/23",
-        "inputs": "0/23",
-        "outputs": "0/23",
-        "constraints": "0/23",
-        "example_works": "0/23",
-        "historical_context": "0/23"
+        "action_name": "0/39",
+        "steps": "0/39",
+        "inputs": "0/39",
+        "outputs": "0/39",
+        "constraints": "0/39",
+        "example_works": "0/39",
+        "historical_context": "0/39"
       }
     },
     "event": {
-      "total": 26,
+      "total": 29,
       "coverage": {
-        "date": "15/26",
-        "location": "8/26",
-        "participants": "1/26",
-        "cause": "1/26",
-        "result": "11/26",
-        "associated_works": "0/26",
-        "source_basis": "0/26"
+        "date": "15/29",
+        "location": "8/29",
+        "participants": "1/29",
+        "cause": "1/29",
+        "result": "11/29",
+        "associated_works": "0/29",
+        "source_basis": "0/29"
       }
     },
     "carrier": {
@@ -395,33 +651,33 @@
       }
     },
     "device": {
-      "total": 4,
+      "total": 18,
       "coverage": {
-        "device_type": "0/4",
-        "inventor": "0/4",
-        "year": "0/4",
-        "power_source": "0/4",
-        "related_works": "0/4"
+        "device_type": "0/18",
+        "inventor": "0/18",
+        "year": "0/18",
+        "power_source": "0/18",
+        "related_works": "0/18"
       }
     },
     "period": {
-      "total": 4,
+      "total": 5,
       "coverage": {
-        "period_type": "0/4",
-        "start_year": "0/4",
-        "end_year": "0/4",
-        "region": "0/4",
-        "related_events": "0/4"
+        "period_type": "0/5",
+        "start_year": "0/5",
+        "end_year": "0/5",
+        "region": "0/5",
+        "related_events": "0/5"
       }
     },
     "movement": {
-      "total": 11,
+      "total": 20,
       "coverage": {
-        "movement_type": "0/11",
-        "period_active": "0/11",
-        "key_persons": "0/11",
-        "key_works": "0/11",
-        "key_publications": "0/11"
+        "movement_type": "0/20",
+        "period_active": "0/20",
+        "key_persons": "0/20",
+        "key_works": "0/20",
+        "key_publications": "0/20"
       }
     },
     "symbol": {
@@ -468,20 +724,282 @@
   "obsidian_syntax": [],
   "local_file_issues": [],
   "markdown_link_issues": [],
-  "duplicate_basenames": {},
+  "duplicate_basenames": {
+    "ch08-person": [
+      "persons/ch08-person-067.md",
+      "persons/ch08-person-068.md"
+    ],
+    "ch08-institution": [
+      "institutions/ch08-institution-109.md",
+      "institutions/ch08-institution-112.md",
+      "institutions/ch08-institution-113.md",
+      "institutions/ch08-institution-114.md",
+      "institutions/ch08-institution-115.md",
+      "institutions/ch08-institution-116.md",
+      "institutions/ch08-institution-117.md",
+      "institutions/ch08-institution-118.md",
+      "institutions/ch08-institution-119.md",
+      "institutions/ch08-institution-126.md",
+      "institutions/ch08-institution-127.md",
+      "institutions/ch08-institution-132.md",
+      "institutions/ch08-institution-133.md",
+      "institutions/ch08-institution-134.md",
+      "institutions/ch08-institution-135.md"
+    ],
+    "ch08-place": [
+      "places/ch08-place-136.md",
+      "places/ch08-place-137.md",
+      "places/ch08-place-138.md",
+      "places/ch08-place-139.md",
+      "places/ch08-place-140.md",
+      "places/ch08-place-141.md",
+      "places/ch08-place-142.md",
+      "places/ch08-place-143.md",
+      "places/ch08-place-144.md",
+      "places/ch08-place-145.md",
+      "places/ch08-place-146.md",
+      "places/ch08-place-147.md",
+      "places/ch08-place-148.md",
+      "places/ch08-place-149.md",
+      "places/ch08-place-150.md",
+      "places/ch08-place-151.md",
+      "places/ch08-place-152.md",
+      "places/ch08-place-153.md",
+      "places/ch08-place-154.md",
+      "places/ch08-place-155.md",
+      "places/ch08-place-156.md",
+      "places/ch08-place-157.md",
+      "places/ch08-place-158.md",
+      "places/ch08-place-159.md",
+      "places/ch08-place-160.md",
+      "places/ch08-place-161.md",
+      "places/ch08-place-162.md",
+      "places/ch08-place-163.md",
+      "places/ch08-place-164.md",
+      "places/ch08-place-165.md",
+      "places/ch08-place-166.md",
+      "places/ch08-place-167.md",
+      "places/ch08-place-168.md",
+      "places/ch08-place-169.md",
+      "places/ch08-place-170.md",
+      "places/ch08-place-171.md",
+      "places/ch08-place-172.md",
+      "places/ch08-place-173.md",
+      "places/ch08-place-174.md",
+      "places/ch08-place-175.md",
+      "places/ch08-place-176.md",
+      "places/ch08-place-177.md",
+      "places/ch08-place-178.md",
+      "places/ch08-place-179.md",
+      "places/ch08-place-180.md",
+      "places/ch08-place-181.md",
+      "places/ch08-place-182.md",
+      "places/ch08-place-183.md",
+      "places/ch08-place-184.md",
+      "places/ch08-place-185.md",
+      "places/ch08-place-186.md",
+      "places/ch08-place-187.md",
+      "places/ch08-place-188.md",
+      "places/ch08-place-189.md",
+      "places/ch08-place-190.md",
+      "places/ch08-place-191.md",
+      "places/ch08-place-193.md",
+      "places/ch08-place-194.md",
+      "places/ch08-place-195.md",
+      "places/ch08-place-196.md",
+      "places/ch08-place-197.md",
+      "places/ch08-place-198.md",
+      "places/ch08-place-199.md",
+      "places/ch08-place-200.md"
+    ],
+    "ch08-work": [
+      "works/ch08-work-202.md",
+      "works/ch08-work-203.md",
+      "works/ch08-work-204.md",
+      "works/ch08-work-205.md",
+      "works/ch08-work-206.md",
+      "works/ch08-work-207.md",
+      "works/ch08-work-208.md",
+      "works/ch08-work-209.md",
+      "works/ch08-work-211.md",
+      "works/ch08-work-214.md",
+      "works/ch08-work-215.md",
+      "works/ch08-work-230.md",
+      "works/ch08-work-231.md",
+      "works/ch08-work-233.md",
+      "works/ch08-work-236.md",
+      "works/ch08-work-237.md",
+      "works/ch08-work-238.md",
+      "works/ch08-work-242.md",
+      "works/ch08-work-243.md"
+    ],
+    "ch08-publication": [
+      "publications/ch08-publication-244.md",
+      "publications/ch08-publication-245.md",
+      "publications/ch08-publication-246.md",
+      "publications/ch08-publication-247.md",
+      "publications/ch08-publication-248.md",
+      "publications/ch08-publication-253.md",
+      "publications/ch08-publication-254.md",
+      "publications/ch08-publication-255.md",
+      "publications/ch08-publication-256.md",
+      "publications/ch08-publication-257.md",
+      "publications/ch08-publication-263.md",
+      "publications/ch08-publication-264.md",
+      "publications/ch08-publication-265.md",
+      "publications/ch08-publication-269.md",
+      "publications/ch08-publication-270.md",
+      "publications/ch08-publication-271.md",
+      "publications/ch08-publication-272.md",
+      "publications/ch08-publication-273.md",
+      "publications/ch08-publication-274.md"
+    ],
+    "ch08-term": [
+      "terms/ch08-term-277.md",
+      "terms/ch08-term-278.md",
+      "terms/ch08-term-279.md",
+      "terms/ch08-term-280.md",
+      "terms/ch08-term-281.md",
+      "terms/ch08-term-282.md",
+      "terms/ch08-term-283.md",
+      "terms/ch08-term-284.md",
+      "terms/ch08-term-285.md",
+      "terms/ch08-term-286.md",
+      "terms/ch08-term-287.md",
+      "terms/ch08-term-288.md",
+      "terms/ch08-term-289.md",
+      "terms/ch08-term-290.md",
+      "terms/ch08-term-291.md",
+      "terms/ch08-term-292.md",
+      "terms/ch08-term-293.md",
+      "terms/ch08-term-294.md",
+      "terms/ch08-term-295.md",
+      "terms/ch08-term-296.md",
+      "terms/ch08-term-297.md",
+      "terms/ch08-term-298.md",
+      "terms/ch08-term-299.md",
+      "terms/ch08-term-300.md",
+      "terms/ch08-term-301.md",
+      "terms/ch08-term-302.md",
+      "terms/ch08-term-303.md",
+      "terms/ch08-term-304.md",
+      "terms/ch08-term-305.md",
+      "terms/ch08-term-306.md",
+      "terms/ch08-term-307.md",
+      "terms/ch08-term-308.md",
+      "terms/ch08-term-309.md",
+      "terms/ch08-term-310.md",
+      "terms/ch08-term-311.md",
+      "terms/ch08-term-312.md",
+      "terms/ch08-term-313.md",
+      "terms/ch08-term-314.md",
+      "terms/ch08-term-315.md",
+      "terms/ch08-term-316.md",
+      "terms/ch08-term-317.md",
+      "terms/ch08-term-318.md",
+      "terms/ch08-term-320.md",
+      "terms/ch08-term-321.md",
+      "terms/ch08-term-322.md",
+      "terms/ch08-term-323.md",
+      "terms/ch08-term-324.md",
+      "terms/ch08-term-325.md",
+      "terms/ch08-term-326.md",
+      "terms/ch08-term-327.md",
+      "terms/ch08-term-328.md",
+      "terms/ch08-term-329.md",
+      "terms/ch08-term-330.md",
+      "terms/ch08-term-331.md",
+      "terms/ch08-term-332.md",
+      "terms/ch08-term-333.md",
+      "terms/ch08-term-334.md",
+      "terms/ch08-term-335.md",
+      "terms/ch08-term-336.md",
+      "terms/ch08-term-337.md",
+      "terms/ch08-term-338.md",
+      "terms/ch08-term-339.md",
+      "terms/ch08-term-340.md",
+      "terms/ch08-term-341.md",
+      "terms/ch08-term-342.md",
+      "terms/ch08-term-343.md",
+      "terms/ch08-term-344.md",
+      "terms/ch08-term-345.md",
+      "terms/ch08-term-346.md",
+      "terms/ch08-term-347.md",
+      "terms/ch08-term-348.md",
+      "terms/ch08-term-349.md",
+      "terms/ch08-term-350.md",
+      "terms/ch08-term-351.md",
+      "terms/ch08-term-352.md",
+      "terms/ch08-term-353.md",
+      "terms/ch08-term-357.md",
+      "terms/ch08-term-358.md",
+      "terms/ch08-term-359.md",
+      "terms/ch08-term-360.md",
+      "terms/ch08-term-361.md"
+    ],
+    "ch08-procedure": [
+      "procedures/ch08-procedure-365.md",
+      "procedures/ch08-procedure-367.md",
+      "procedures/ch08-procedure-368.md",
+      "procedures/ch08-procedure-369.md",
+      "procedures/ch08-procedure-372.md",
+      "procedures/ch08-procedure-374.md",
+      "procedures/ch08-procedure-376.md",
+      "procedures/ch08-procedure-378.md",
+      "procedures/ch08-procedure-379.md",
+      "procedures/ch08-procedure-381.md",
+      "procedures/ch08-procedure-382.md",
+      "procedures/ch08-procedure-383.md",
+      "procedures/ch08-procedure-385.md",
+      "procedures/ch08-procedure-386.md",
+      "procedures/ch08-procedure-389.md",
+      "procedures/ch08-procedure-390.md"
+    ],
+    "ch08-event": [
+      "events/ch08-event-406.md",
+      "events/ch08-event-416.md",
+      "events/ch08-event-429.md"
+    ],
+    "ch08-device": [
+      "devices/ch08-device-434.md",
+      "devices/ch08-device-435.md",
+      "devices/ch08-device-437.md",
+      "devices/ch08-device-438.md",
+      "devices/ch08-device-439.md",
+      "devices/ch08-device-440.md",
+      "devices/ch08-device-441.md",
+      "devices/ch08-device-442.md",
+      "devices/ch08-device-446.md",
+      "devices/ch08-device-449.md",
+      "devices/ch08-device-452.md",
+      "devices/ch08-device-455.md",
+      "devices/ch08-device-456.md",
+      "devices/ch08-device-457.md"
+    ],
+    "ch08-movement": [
+      "movements/ch08-movement-461.md",
+      "movements/ch08-movement-462.md",
+      "movements/ch08-movement-463.md",
+      "movements/ch08-movement-464.md",
+      "movements/ch08-movement-465.md",
+      "movements/ch08-movement-466.md",
+      "movements/ch08-movement-467.md",
+      "movements/ch08-movement-468.md",
+      "movements/ch08-movement-469.md"
+    ]
+  },
   "disambiguation": {
-    "duplicate_basenames": 0,
+    "duplicate_basenames": 10,
     "duplicates_with_disambiguation": 0,
-    "duplicates_without_disambiguation": 0
+    "duplicates_without_disambiguation": 242
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 0,
+    "duplicate_basename_groups": 10,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
   "dataflow_issues": [
-    "2020-margolin-whd1-ch08-industrial-revolution: missing processing directory",
     "2020-margolin-whd1-ch11-exhibition-era-europe: missing processing directory",
     "2020-margolin-whd1-ch12-art-nouveau: missing processing directory",
     "2020-margolin-whd1-ch13-america: missing processing directory",
@@ -512,9 +1030,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 670,
+    "sources_with_evidence_ref": 1033,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 568,
+    "evidence_ref_resolvable": 931,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -552,7 +1070,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 23,
+    "total_chapters": 24,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -562,7 +1080,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 23,
+    "total_chapters": 24,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -571,11 +1089,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 23,
+    "total_packages": 24,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 23,
+    "accepted_with_findings": 24,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -634,6 +1152,14 @@
         "source_version": "sha256:cc2e54844f723b7cfd4665cc8df033ae936d2abcf47e0c563f0c7e07e7dd977b",
         "omission_count": 0,
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch08-industrial-revolution",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:22fa3d11ff3c1a140246c7f90c667edeee5c71090a2b37b47b086f34ba26ec2b",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2020-margolin-whd1-ch09-exhibition-era-britain",
@@ -778,54 +1304,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 207,
+      "total": 308,
       "coverage": {
-        "name_original": "207/207",
-        "language_original": "206/207",
-        "name_zh": "207/207",
-        "translation_status": "206/207"
+        "name_original": "308/308",
+        "language_original": "307/308",
+        "name_zh": "308/308",
+        "translation_status": "307/308"
       }
     },
     "institutions": {
-      "total": 95,
+      "total": 127,
       "coverage": {
-        "name_original": "84/95",
-        "language_original": "84/95",
-        "name_zh": "84/95",
-        "translation_status": "84/95"
+        "name_original": "116/127",
+        "language_original": "116/127",
+        "name_zh": "116/127",
+        "translation_status": "116/127"
       }
     },
     "works": {
-      "total": 63,
+      "total": 82,
       "coverage": {
-        "title_original": "54/63",
-        "language_original": "54/63",
-        "name_zh": "54/63"
+        "title_original": "73/82",
+        "language_original": "73/82",
+        "name_zh": "73/82"
       }
     },
     "publications": {
-      "total": 65,
+      "total": 84,
       "coverage": {
-        "title_original": "57/65",
-        "language_original": "57/65",
-        "name_zh": "57/65"
+        "title_original": "76/84",
+        "language_original": "76/84",
+        "name_zh": "76/84"
       }
     },
     "terms": {
-      "total": 95,
+      "total": 180,
       "coverage": {
-        "term_original": "75/95",
-        "language_original": "0/95",
-        "name_zh": "75/95",
-        "translation_status": "75/95"
+        "term_original": "160/180",
+        "language_original": "0/180",
+        "name_zh": "160/180",
+        "translation_status": "160/180"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 525,
-    "indexed": 525,
-    "declared_total": 525,
+    "expected": 781,
+    "indexed": 781,
+    "declared_total": 781,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -833,9 +1359,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 3364,
+    "relation_index_total": 4016,
     "explicit_relation_count": 1344,
-    "inferred_relation_count": 2020,
+    "inferred_relation_count": 2672,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -875,8 +1401,8 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 65,
-    "disambiguation": 15,
+    "total": 50,
+    "disambiguation": 0,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
@@ -894,32 +1420,52 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 672,
+    "total_units": 1035,
     "source_count_distribution": {
       "multi_source": 290,
-      "single_source": 380,
+      "single_source": 743,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 666
+      "medium": 1029
     },
     "consensus_distribution": {
-      "tentative": 672
+      "tentative": 1035
     },
     "evidence_status_distribution": {
-      "partially_verified": 95,
-      "source_backed": 572,
+      "partially_verified": 101,
+      "source_backed": 929,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 5,
+      "count": 43,
       "sample": [
         "persons/king-minos.md",
+        "publications/ch08-publication-244.md",
+        "publications/ch08-publication-245.md",
+        "publications/ch08-publication-246.md",
+        "publications/ch08-publication-247.md",
+        "publications/ch08-publication-248.md",
+        "publications/ch08-publication-253.md",
+        "publications/ch08-publication-254.md",
+        "publications/ch08-publication-255.md",
+        "publications/ch08-publication-256.md",
+        "publications/ch08-publication-257.md",
+        "publications/ch08-publication-263.md",
+        "publications/ch08-publication-264.md",
+        "publications/ch08-publication-265.md",
+        "publications/ch08-publication-269.md",
+        "publications/ch08-publication-270.md",
+        "publications/ch08-publication-271.md",
+        "publications/ch08-publication-272.md",
+        "publications/ch08-publication-273.md",
+        "publications/ch08-publication-274.md",
         "publications/five-year-plan.md",
-        "works/first-argentine-silent-film.md",
-        "works/jedermann-sein-eigner-fussball-cover.md",
-        "works/new-york-crystal-palace.md"
+        "works/ch08-work-202.md",
+        "works/ch08-work-203.md",
+        "works/ch08-work-204.md",
+        "works/ch08-work-205.md"
       ]
     },
     "candidate_debt": {
@@ -945,8 +1491,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 380,
-      "tentative_units": 672,
+      "single_source_units": 743,
+      "tentative_units": 1035,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -969,7 +1515,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 672,
+    "total_files": 1035,
     "total_findings": 0
   }
 }

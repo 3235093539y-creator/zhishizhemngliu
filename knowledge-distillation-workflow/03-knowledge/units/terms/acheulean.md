@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: C

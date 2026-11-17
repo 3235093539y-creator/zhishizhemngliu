@@ -43,7 +43,9 @@ CITATIONS = {
 
 TYPE_DIR = {"person": "persons", "institution": "institutions", "place": "places", "polity": "polities",
             "work": "works", "publication": "publications", "term": "terms", "procedure": "procedures",
-            "event": "events"}
+            "event": "events", "carrier": "carriers", "device": "devices", "period": "periods",
+            "movement": "movements", "genre": "genres", "symbol": "symbols", "series": "series",
+            "infrastructure": "infrastructures"}
 
 # Controlled relation vocabulary (mirror of .agents/skills/01-intake/ingest/references/relation-types.yml)
 CONTROLLED_RELATIONS = {

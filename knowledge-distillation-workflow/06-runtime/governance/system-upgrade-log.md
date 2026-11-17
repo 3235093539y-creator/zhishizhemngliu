@@ -118,3 +118,13 @@
 - **修复**：ch30/ch32 source-map 末块补至文件末尾；Gorell 报告标题补英文。
 - **验证**：11/11 处理包 valid；字段错误 0；层级 672/672；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
 - **报告**：`04-processing/reports/distill-batch-02b.md`。
+
+## v7.8 知识蒸馏 Batch D3：ch08 全候选（2026-11-17）
+
+- **来源**：`文献仓库` 第 8 章原文（与 `02-sources` 同字节，798 行）+ 分类报告主表 469 条。
+- **建卡**：365 条（363 新建、2 合并），104 条因原文未逐名命中暂缓；KU 总数 672→1035。
+- **工具**：新增 `05-scripts/build_chapter_from_report.py`（报告主表→章节 YAML）；`build_chapters_batch.py` 的 TYPE_DIR 扩到 17 类。
+- **关系**：3364→4016；孤立单元 5→43（全候选策略的已知代价）。
+- **外部证据**：Wikipedia EN 120 目标，47 条 strong apply；最终 101 个 KU 为 `partially_verified`/L1。
+- **验证**：处理包 valid；字段错误 0；层级 1035/1035；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
+- **报告**：`04-processing/reports/distill-batch-03.md`。

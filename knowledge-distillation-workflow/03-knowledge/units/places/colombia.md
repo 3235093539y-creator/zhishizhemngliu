@@ -16,14 +16,14 @@ sources:
     chapter_id: ch30-latin-america-chile-argentina
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: 2026-11-17
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: '2026-11-17'
+last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 1
-evidence_status: source_backed
+version: 2
+evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
 primary_theme: E.1
@@ -44,6 +44,7 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 modern_name: Colombia
 name_zh: 哥伦比亚
 translation_status: source_established
+verification_level: L1
 ---
 
 ## 描述
@@ -71,10 +72,15 @@ translation_status: source_established
 
 ## 验证状态
 
-- evidence_status: source_backed
-- last_verified: 2026-11-17
-- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第30章 拉丁美洲：智利、阿根廷），未执行外部权威核验
-- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Colombia
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
 
 ## 参考文献
 
