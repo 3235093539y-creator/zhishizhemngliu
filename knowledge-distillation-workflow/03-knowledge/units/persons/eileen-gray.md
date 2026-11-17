@@ -7,6 +7,9 @@ tags:
 - 漆艺
 - 钢管家具
 - 灵活家具
+- 第36章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
   location: 第22章 法国（行 46-53）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
     chapter_id: ch22-france
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 33-33）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -75,7 +85,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/industrial-production-and-craft.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [现代艺术家联盟（Union des Artistes Modernes）](../institutions/union-des-artistes-modernes.md)（成员：1929年创始成员之一）
@@ -92,3 +101,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。

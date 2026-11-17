@@ -7,6 +7,10 @@ tags:
 - 构成主义
 - 苏联
 - 摄影蒙太奇
+- 第36章
+- person
+- other
+- 第37章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 95-101）
@@ -29,14 +33,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 232-232）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 272-272）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +62,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: publications/ussr-in-construction.md
@@ -80,9 +100,8 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [《建设中的苏联》（USSR in Construction）](../publications/ussr-in-construction.md)（相关作品：1933年起设计多期杂志）
@@ -99,3 +118,5 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。

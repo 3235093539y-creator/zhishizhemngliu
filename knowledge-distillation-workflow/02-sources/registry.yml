@@ -208,3 +208,75 @@ sources:
   independence_group: book_2020_margolin_whd1
   status: ingested
   added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+  doc_id: 2020-margolin-whd1-ch18-avant-garde
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学。
+  sha256: 7f1db8c2730740a65bba90e111488f6c1bd482872e1555df17b1d7c782639694
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+  doc_id: 2020-margolin-whd1-ch19-world-war-one
+  citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战。
+  sha256: e8a13fedf96d418c6e08a6e687b7ad50fb4704db9453be97a80fc5215345f109
+  language: zh
+  independence_group: book_2020_margolin_whd1
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
+  doc_id: 2020-margolin-whd2-ch20-soviet-union
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第20章 苏联。
+  sha256: 68ee86ef3eddf1099d2ab1b8a0d2e6e0792362260ae1bed79d1dd79056ce03fa
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+  doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第25章 中欧和东欧。
+  sha256: 0acb23b216f25a1be9114a447dee4c2129beda9baa590730875da8c50669e0a8
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+  doc_id: 2020-margolin-whd2-ch28-america
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第28章 美国。
+  sha256: b4eece6bdb1e164a918f34483f016330685cd8bab83d551807b90ba720afd439
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+  doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第29章 拉丁美洲：古巴、墨西哥和巴西。
+  sha256: c9f370f08d176138ffc6da17217011c5628ff04d2ef8b012ee16aa4aece3a88d
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch33-africa/ch33-africa.md
+  doc_id: 2020-margolin-whd2-ch33-africa
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第33章 非洲。
+  sha256: 684d0662fbcaa4a3345a76068a6e6f7c10c1758eb30958c3fa9366d6e3a68119
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+  doc_id: 2020-margolin-whd2-ch36-asia-japan
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第36章 亚洲：日本。
+  sha256: 4be01d02297a24f0192f0b3bfedb2b04f1945571ba220607d7ebfae63272f9b1
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'
+- path: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+  doc_id: 2020-margolin-whd2-ch37-world-war-two
+  citation: 维克多·马格林：《世界设计史》第二卷，中译本，江苏凤凰美术出版社，第37章 二战时期。
+  sha256: 94c8a5c5fa53e1067778b619f95435f3c0f73adb0a5ca76774ab818d81ff7590
+  language: zh
+  independence_group: book_2020_margolin_whd2
+  status: ingested
+  added_date: '2026-11-17'

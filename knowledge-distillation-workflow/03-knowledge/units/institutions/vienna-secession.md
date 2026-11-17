@@ -24,6 +24,7 @@ tags:
 - 第18章
 - institution
 - Vienna Secession、Secession、分离派
+- Vienna Secession
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第12章。
   location: 第12章（分析文档 §15.1/§15.2；原文定位待补）
@@ -60,14 +61,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 44-44）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 ---
 
@@ -109,3 +117,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
 5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。

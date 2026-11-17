@@ -7,6 +7,9 @@ tags:
 - 英国家具
 - 乡村工艺
 - 收音机盒
+- 第37章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
   location: 第23章 英国（行 21-29）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
     chapter_id: ch23-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 234-234）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -65,7 +75,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/industrial-production-and-craft.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [设计与产业协会（Design and Industries Association）](../institutions/design-and-industries-association.md)（成员：以展览与出版物推动英国设计水平）
@@ -81,3 +90,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。

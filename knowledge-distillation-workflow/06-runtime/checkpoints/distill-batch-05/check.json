@@ -1,0 +1,68 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2020-margolin-whd1-ch18-avant-garde",
+      "records": 115,
+      "new": 112,
+      "merged": 3,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch19-world-war-one",
+      "records": 190,
+      "new": 186,
+      "merged": 4,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch20-soviet-union",
+      "records": 145,
+      "new": 144,
+      "merged": 1,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch25-central-eastern-europe",
+      "records": 310,
+      "new": 310,
+      "merged": 0,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch28-america",
+      "records": 620,
+      "new": 591,
+      "merged": 29,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil",
+      "records": 329,
+      "new": 328,
+      "merged": 1,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch33-africa",
+      "records": 72,
+      "new": 72,
+      "merged": 0,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch36-asia-japan",
+      "records": 523,
+      "new": 508,
+      "merged": 15,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch37-world-war-two",
+      "records": 1060,
+      "new": 1036,
+      "merged": 24,
+      "dangling": []
+    }
+  ]
+}

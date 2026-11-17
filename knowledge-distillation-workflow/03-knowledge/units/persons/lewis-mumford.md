@@ -6,6 +6,9 @@ sub_type: theorist
 tags:
 - 技术与文明
 - 世界视角
+- 第28章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 7-7）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch01-prehistory/ch01-prehistory.md
     chapter_id: ch01-prehistory
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 131-131）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -89,3 +99,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。

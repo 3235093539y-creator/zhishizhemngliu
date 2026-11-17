@@ -1,0 +1,5768 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch19-world-war-one
+  volume: 1
+  chapter_no: 19
+  chapter_zh: 第19章 第一次世界大战（1914—1918）
+  pkg_file: ch19-world-war-one.md
+  file_prefix: ch19
+  acceptance_note: 由分类报告主表 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 4
+  - 第 19 章 第一次世界大战
+- - 12
+  - '## · 简介'
+- - 22
+  - '## ·武器与火炮'
+- - 26
+  - '## ·海上战争'
+- - 60
+  - '## · 空中战争'
+- - 91
+  - '## ·宣传'
+- - 93
+  - '## · 参考文献'
+- - 99
+  - '## 文献综述'
+- - 118
+  - '## 著作'
+- - 122
+  - '## 论文'
+- - null
+  - '## 网络资料'
+semantic_units:
+- id: su-1
+  blocks:
+  - ch19-b01
+  - ch19-b02
+  summary: 自动压缩：第 19 章 第一次世界大战；## · 简介。第 19 章 第一次世界大战 (1914—1918)
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - ch19-b03
+  - ch19-b04
+  summary: 自动压缩：## ·武器与火炮；## ·海上战争。## ·武器与火炮 1896年，维克斯父子公司收购了一家公司，该公司生产制造了19世纪广泛使用的马克沁机枪。这种枪机通过减轻重量、引入由高强度金属合金制成的组件来改进设计。1912年，英国军队采用维氏枪为标准机枪，并在整个战争中使用。它后来成为英国和法国军用飞机的一个标准武器，尤
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - ch19-b05
+  - ch19-b06
+  summary: 自动压缩：## · 空中战争；## ·宣传。## · 空中战争 第一次世界大战期间飞机设计取得了质的飞越。虽然军事战略家最初认为飞机最重要的是观察功能。直到战争结束，它们已经成为高度发达的攻击工具。从结构上看，他们变化并不大，就像莱特兄弟双翼飞机最初的原型一样，在木质框架上用帆布盖住。早期的军用飞机是双座型的，可带一个飞行
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - ch19-b07
+  - ch19-b08
+  summary: '自动压缩：## · 参考文献；## 文献综述。## · 参考文献 ## 文献综述'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - ch19-b09
+  - ch19-b10
+  summary: '自动压缩：## 著作；## 论文。## 著作 Batty, Peter. The House of Krupp: The Steel Dynasty that Armed the Nazis. With a new afterword by the author. New York: Cooper Square '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - ch19-b11
+  summary: 自动压缩：## 网络资料。## 网络资料 "Designing for Victory 1914—1945," online exhibition, http://www.washcomuseum.org/ (accessed October 10, 2014).
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: ch19-person-001
+  title: 斐迪南大公
+  en: ch19-person-001
+  sub: other
+  desc: 奥匈帝国王位继承人
+  core:
+  - - 原文别名
+    - 奥匈帝国的王位继承人斐迪南大公（原文未载英文）
+  - - 报告判定
+    - person；仅作为被刺杀对象出现
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: erich-maria-remarque
+  title: 埃里希·玛丽亚·雷马克（Erich Maria Remarque）
+  en: Erich Maria Remarque
+  sub: other
+  desc: 德国作家，《西线无战事》作者
+  core:
+  - - 原文别名
+    - Erich Maria Remarque
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 11
+    - 11
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: geoffrey-de-havilland
+  title: 杰弗里·德·哈维兰（Geoffrey De Havilland）
+  en: Geoffrey De Havilland
+  sub: other
+  desc: 英国飞机设计师
+  core:
+  - - 原文别名
+    - Geoffrey De Havilland，1882—1965
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: louis-charles-breguet
+  title: 路易-夏尔·布雷盖（Louis-Charles Breguet）
+  en: Louis-Charles Breguet
+  sub: other
+  desc: 法国飞机设计师、航空企业家
+  core:
+  - - 原文别名
+    - Louis-Charles Breguet、路易斯-夏尔乐·布雷盖，1880—1955
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 31
+    - 31
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: anthony-fokker
+  title: 安东尼·福克（Anthony Fokker）
+  en: Anthony Fokker
+  sub: other
+  desc: 荷兰飞机设计师，在德国设厂
+  core:
+  - - 原文别名
+    - Anthony Fokker，1896—1939
+  - - 报告判定
+    - person；新增；生卒年从原文，存疑待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: hugo-junkers
+  title: 雨果·容克斯（Hugo Junkers）
+  en: Hugo Junkers
+  sub: other
+  desc: 德国飞机设计师、工厂创办人
+  core:
+  - - 原文别名
+    - Hugo Junkers（原文未载生卒年）
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: franz-schneider
+  title: 弗朗茨·施耐德（Franz Schneider）
+  en: Franz Schneider
+  sub: other
+  desc: 瑞士工程师，协调装置专利人
+  core:
+  - - 原文别名
+    - Franz Schneider，生卒年不详
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: raymond-saulnier
+  title: 雷蒙德·索尼耶（Raymond Saulnier）
+  en: Raymond Saulnier
+  sub: other
+  desc: 法国飞机设计师
+  core:
+  - - 原文别名
+    - Raymond Saulnier，1881—1964
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: count-ferdinand-von-zeppelin
+  title: 斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin）
+  en: Count Ferdinand von Zeppelin
+  sub: other
+  desc: 德国飞艇开发者
+  core:
+  - - 原文别名
+    - Count Ferdinand von Zeppelin、1838—1917
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: barnes-neville-wallis
+  title: 巴恩斯·沃利斯（Barnes Neville Wallis）
+  en: Barnes Neville Wallis
+  sub: other
+  desc: 英国飞艇设计师
+  core:
+  - - 原文别名
+    - Barnes Neville Wallis，1887—1979
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: h-b-pratt
+  title: H.B.普拉特（H.B. Pratt）
+  en: H.B. Pratt
+  sub: other
+  desc: 英国飞艇设计师
+  core:
+  - - 原文别名
+    - H.B. Pratt，生卒年不详
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: charles-f-g-masterman
+  title: 查尔斯 F.G. 马斯特曼（Charles F.G. Masterman）
+  en: Charles F.G. Masterman
+  sub: other
+  desc: 英国记者、政治家，战时宣传部负责人
+  core:
+  - - 原文别名
+    - Charles F.G. Masterman，1873—1927
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: h-g-wells
+  title: 赫伯特·乔治·威尔斯（H.G. Wells）
+  en: H.G. Wells
+  sub: other
+  desc: 英国作家
+  core:
+  - - 原文别名
+    - H.G. Wells，1866—1946
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: arthur-conan-doyle
+  title: 阿瑟·柯南道尔（Arthur Conan Doyle）
+  en: Arthur Conan Doyle
+  sub: other
+  desc: 英国小说家
+  core:
+  - - 原文别名
+    - Arthur Conan Doyle、1859—1930
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: louis-raemakers
+  title: 路易斯·雷马克斯（Louis Raemakers）
+  en: Louis Raemakers
+  sub: other
+  desc: 荷兰画家、漫画家
+  core:
+  - - 原文别名
+    - Louis Raemakers，1869—1956
+  - - 报告判定
+    - person；新增；与“雷马克”非同一人
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: lord-beaverbrook
+  title: 比弗布鲁克勋爵（Lord Beaverbrook）
+  en: Lord Beaverbrook
+  sub: other
+  desc: 加拿大报业大亨，英国信息部负责人
+  core:
+  - - 原文别名
+    - Lord Beaverbrook，1879—1954
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: lord-northcliffe
+  title: 洛德·诺斯克利夫（Lord Northcliffe）
+  en: Lord Northcliffe
+  sub: other
+  desc: 英国报业大亨，《伦敦时报》业主
+  core:
+  - - 原文别名
+    - Lord Northcliffe，1865—1922
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: alfred-leete
+  title: 艾尔弗雷德·利特（Alfred Leete）
+  en: Alfred Leete
+  sub: other
+  desc: 英国海报设计师
+  core:
+  - - 原文别名
+    - Alfred Leete，1882—1933
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: lord-kitchener
+  title: 基奇纳勋爵（Lord Kitchener）
+  en: Lord Kitchener
+  sub: other
+  desc: 英国战争部长，被海报使用形象
+  core:
+  - - 原文别名
+    - Lord Kitchener（原文未载生卒年）
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: e-v-kealy
+  title: E.V.凯利（E.V. Kealy）
+  en: E.V. Kealy
+  sub: other
+  desc: 海报设计师
+  core:
+  - - 原文别名
+    - E.V. Kealy，生卒年不详
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: savile-lumley
+  title: 萨维尔·卢姆利（Savile Lumley）
+  en: Savile Lumley
+  sub: other
+  desc: 英国插画家
+  core:
+  - - 原文别名
+    - Savile Lumley，1876—1960
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: frank-brangwyn
+  title: 弗兰克·布兰格温（Frank Brangwyn）
+  en: Frank Brangwyn
+  sub: other
+  desc: 英国画家、版画家
+  core:
+  - - 原文别名
+    - Frank Brangwyn，1867—1956
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: george-creel
+  title: 乔治·克瑞尔（George Creel）
+  en: George Creel
+  sub: other
+  desc: 美国记者，公共信息委员会主席
+  core:
+  - - 原文别名
+    - George Creel，1876—1953
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: charles-dana-gibson
+  title: 查尔斯·丹吉布森（Charles Dana Gibson）
+  en: Charles Dana Gibson
+  sub: other
+  desc: 美国艺术家，插画家协会主席
+  core:
+  - - 原文别名
+    - 查尔斯·丹吉布森（原文未载英文，通行名 Charles Dana Gibson）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: howard-chandler-christy
+  title: 霍华德·钱德勒·克里斯蒂（Howard Chandler Christy）
+  en: Howard Chandler Christy
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Howard Chandler Christy（原文未载生卒年）
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: james-montgomery-flagg
+  title: 詹姆斯·蒙哥马利·弗拉格（James Montgomery Flagg）
+  en: James Montgomery Flagg
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - James Montgomery Flagg（原文未载生卒年）
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: joseph-c-leyendecker
+  title: 约瑟夫·里因德克（Joseph C. Leyendecker）
+  en: Joseph C. Leyendecker
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Joseph C. Leyendecker，1874—1951
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: louis-fancher
+  title: 路易·费彻（Louis Fancher）
+  en: Louis Fancher
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Louis Fancher，1844—1944
+  - - 报告判定
+    - person；新增；生卒年从原文，存疑待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: robert-wildhack
+  title: 罗伯特·怀尔德克（Robert Wildhack）
+  en: Robert Wildhack
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Robert Wildhack，1881—1940
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: fred-cooper
+  title: 弗雷德·库珀（Fred Cooper）
+  en: Fred Cooper
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Fred Cooper，1883—1961
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: henry-raleigh
+  title: 亨利·罗利（Henry Raleigh）
+  en: Henry Raleigh
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - Henry Raleigh、1880—1944
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: john-warren-norton
+  title: 约翰·沃伦·诺顿（John Warren Norton）
+  en: John Warren Norton
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - John Warren Norton，1876—1934
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: h-r-hopps
+  title: 哈利·R.霍普斯（H. R. Hopps）
+  en: H. R. Hopps
+  sub: other
+  desc: 美国插画家
+  core:
+  - - 原文别名
+    - H. R. Hopps，1869—1937
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: joseph-pennell
+  title: 约瑟夫·彭内尔（Joseph Pennell）
+  en: Joseph Pennell
+  sub: other
+  desc: 美国艺术家
+  core:
+  - - 原文别名
+    - Joseph Pennell，1857—1926
+  - - 报告判定
+    - person；新增；正文仅列名，未描述具体作品
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-035
+  title: 卢西恩·伯恩哈德
+  en: ch19-person-035
+  sub: other
+  desc: 德国海报设计师
+  core:
+  - - 原文别名
+    - 卢西恩·伯恩哈德（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-036
+  title: 汉斯·鲁迪·尔特
+  en: ch19-person-036
+  sub: other
+  desc: 德国海报设计师
+  core:
+  - - 原文别名
+    - 汉斯·鲁迪·尔特（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-037
+  title: 朱利叶斯·给普开斯
+  en: ch19-person-037
+  sub: other
+  desc: 德国海报设计师
+  core:
+  - - 原文别名
+    - 朱利叶斯·给普开斯（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-038
+  title: 路易斯·奥本海姆
+  en: ch19-person-038
+  sub: other
+  desc: 德国海报设计师
+  core:
+  - - 原文别名
+    - 路易斯·奥本海姆（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-039
+  title: 路德维希·霍尔维恩
+  en: ch19-person-039
+  sub: other
+  desc: 德国海报设计师
+  core:
+  - - 原文别名
+    - 路德维希·霍尔维恩（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: jules-jean-louis-forain
+  title: 朱尔斯·让·路易·福兰（Jules Jean-Louis Forain）
+  en: Jules Jean-Louis Forain
+  sub: other
+  desc: 法国艺术家
+  core:
+  - - 原文别名
+    - Jules Jean-Louis Forain，1852—1931
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: abel-faivre
+  title: 亚伯·费夫雷（Abel Faivre）
+  en: Abel Faivre
+  sub: other
+  desc: 法国艺术家
+  core:
+  - - 原文别名
+    - Abel Faivre，1867—1945
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-042
+  title: 马尔切洛·达多维奇
+  en: ch19-person-042
+  sub: other
+  desc: 意大利海报设计师
+  core:
+  - - 原文别名
+    - 马尔切洛·达多维奇（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-043
+  title: 阿希尔·莫萨恩
+  en: ch19-person-043
+  sub: other
+  desc: 意大利海报设计师
+  core:
+  - - 原文别名
+    - 阿希尔·莫萨恩（原文未载英文）
+  - - 报告判定
+    - person；新增；英文名待考
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: mihaly-biro
+  title: 米哈利·比罗（Mihaly Biró）
+  en: Mihaly Biró
+  sub: other
+  desc: 匈牙利海报设计师
+  core:
+  - - 原文别名
+    - Mihaly Biró，1886—1948
+  - - 报告判定
+    - person；新增
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: person
+  title: 莱特兄弟（person）
+  en: person
+  sub: other
+  desc: 莱特兄弟（person）
+  core:
+  - - 原文别名
+    - 仅作为“双翼机结构原型”的比较对象；两人合称，按群体处理，不建单条 person
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-047
+  title: 鲁登道夫
+  en: ch19-person-047
+  sub: other
+  desc: 鲁登道夫
+  core:
+  - - 原文别名
+    - 仅出现在“鲁登道夫残疾人基金”名称中，正文未讨论其人
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 81
+    - 81
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: ch19-person-048
+  title: 马克沁
+  en: ch19-person-048
+  sub: other
+  desc: 马克沁
+  core:
+  - - 原文别名
+    - 仅出现在“马克沁机枪”名称中，正文未以其为行动者
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: term
+  title: 塞尔维亚民族主义者（term）
+  en: term
+  sub: other
+  desc: 塞尔维亚民族主义者（term）
+  core:
+  - - 原文别名
+    - term（ethnic_group / role），不建 person
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: term-6
+  title: 山姆大叔（term）
+  en: term
+  sub: other
+  desc: 山姆大叔（term）
+  core:
+  - - 原文别名
+    - term（image_type）
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: person
+  slug: term-6
+  title: 克里斯蒂女孩（term）
+  en: term
+  sub: other
+  desc: 克里斯蒂女孩（term）
+  core:
+  - - 原文别名
+    - term（image_type）
+  - - 报告判定
+    - person
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: krupp
+  title: 克虏伯（Krupp）
+  en: Krupp
+  sub: Krupp、克虏伯公司
+  desc: company；复用（glossary，第 19 章）；军工企业
+  core:
+  - - 原文别名
+    - Krupp、克虏伯公司
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Krupp、克虏伯公司
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: vickers
+  title: 维克斯父子公司（Vickers）
+  en: Vickers
+  sub: Vickers、维克斯公司、维氏
+  desc: company；复用（glossary，第 19 章）；1896 年收购马克沁机枪厂
+  core:
+  - - 原文别名
+    - Vickers、维克斯公司、维氏
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Vickers、维克斯公司、维氏
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: schneider-et-cie
+  title: 施耐德公司（Schneider et Cie）
+  en: Schneider et Cie
+  sub: Schneider et Cie、法国军火制造商施耐德公司
+  desc: company；新增；与“弗朗茨·施耐德”无隶属关系
+  core:
+  - - 原文别名
+    - Schneider et Cie、法国军火制造商施耐德公司
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Schneider et Cie、法国军火制造商施耐德公司
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-057
+  title: 福克公司
+  en: ch19-institution-057
+  sub: 福克公司
+  desc: company；新增；设于德国
+  core:
+  - - 原文别名
+    - 福克公司
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 福克公司
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: compagnie-des-messageries-aeriennes
+  title: 航空运输公司（Compagnie des Messageries Aeriennes）
+  en: Compagnie des Messageries Aeriennes
+  sub: Compagnie des Messageries Aeriennes
+  desc: company；新增；布雷盖战后创立
+  core:
+  - - 原文别名
+    - Compagnie des Messageries Aeriennes
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Compagnie des Messageries Aeriennes
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: air-france
+  title: 法国航空公司（Air France）
+  en: Air France
+  sub: Air France
+  desc: company；新增；由航空运输公司演变而来，原文未载年代
+  core:
+  - - 原文别名
+    - Air France
+  - - 报告判定
+    - company
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Air France
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-061
+  title: 英国陆军航空队
+  en: ch19-institution-061
+  sub: 英国陆军航空队（原文未载英文）
+  desc: armed_forces；新增；BE2 为其标准军用飞机
+  core:
+  - - 原文别名
+    - 英国陆军航空队（原文未载英文）
+  - - 报告判定
+    - armed_forces
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 英国陆军航空队（原文未载英文）
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-062
+  title: 德国最高指挥部
+  en: ch19-institution-062
+  sub: 德国最高指挥部（原文未载英文）
+  desc: armed_forces；新增；决定飞艇、飞机作战使用
+  core:
+  - - 原文别名
+    - 德国最高指挥部（原文未载英文）
+  - - 报告判定
+    - armed_forces
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 德国最高指挥部（原文未载英文）
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-063
+  title: 协约国
+  en: ch19-institution-063
+  sub: 协约国（原文未载英文）
+  desc: international_body / alliance；新增；sub_type `alliance` 待登记
+  core:
+  - - 原文别名
+    - 协约国（原文未载英文）
+  - - 报告判定
+    - international_body / alliance
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 协约国（原文未载英文）
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-064
+  title: 同盟国
+  en: ch19-institution-064
+  sub: 同盟国（原文未载英文）
+  desc: international_body / alliance；新增；sub_type `alliance` 待登记
+  core:
+  - - 原文别名
+    - 同盟国（原文未载英文）
+  - - 报告判定
+    - international_body / alliance
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 同盟国（原文未载英文）
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-065
+  title: 宣传圣会
+  en: ch19-institution-065
+  sub: 宣传圣会（原文未载英文）
+  desc: religious_order；新增；1622 年成立的天主教会办事处
+  core:
+  - - 原文别名
+    - 宣传圣会（原文未载英文）
+  - - 报告判定
+    - religious_order
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 宣传圣会（原文未载英文）
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-066
+  title: 战时新闻办公室
+  en: ch19-institution-066
+  sub: 战时办公室、战时新闻办公室
+  desc: government_body；新增；德国宣传发布机构，正式名称待考
+  core:
+  - - 原文别名
+    - 战时办公室、战时新闻办公室
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 战时办公室、战时新闻办公室
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-067
+  title: 英国战时宣传部
+  en: ch19-institution-067
+  sub: 战时宣传部
+  desc: government_body；新增；马斯特曼主持
+  core:
+  - - 原文别名
+    - 战时宣传部
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 战时宣传部
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-068
+  title: 英国信息科
+  en: ch19-institution-068
+  sub: 信息科
+  desc: government_body；新增；1917 年初成立
+  core:
+  - - 原文别名
+    - 信息科
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 信息科
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-069
+  title: 英国政府信息部
+  en: ch19-institution-069
+  sub: 信息部、国家级的政府信息部
+  desc: government_body；新增；由信息科升级，比弗布鲁克负责
+  core:
+  - - 原文别名
+    - 信息部、国家级的政府信息部
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 信息部、国家级的政府信息部
+  src:
+  - - 67
+    - 67
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: committee-on-public-information
+  title: 公共信息委员会（Committee on Public Information）
+  en: Committee on Public Information
+  sub: Committee on Public Information
+  desc: government_body；新增；美国，1917 年成立，克瑞尔领导
+  core:
+  - - 原文别名
+    - Committee on Public Information
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Committee on Public Information
+  src:
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: division-of-pictorial-publicity
+  title: 绘画宣传部（Division of Pictorial Publicity）
+  en: Division of Pictorial Publicity
+  sub: Division of Pictorial Publicity
+  desc: government_body；新增；公共信息委员会下属，吉布森领导
+  core:
+  - - 原文别名
+    - Division of Pictorial Publicity
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Division of Pictorial Publicity
+  src:
+  - - 71
+    - 71
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-072
+  title: 插画家协会
+  en: ch19-institution-072
+  sub: 插画家协会（原文未载英文）
+  desc: association；新增；1901 年成立，吉布森任主席
+  core:
+  - - 原文别名
+    - 插画家协会（原文未载英文）
+  - - 报告判定
+    - association
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 插画家协会（原文未载英文）
+  src:
+  - - 71
+    - 71
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: parliamentary-recruiting-committee
+  title: 招募委员会（Parliamentary Recruiting Committee）
+  en: Parliamentary Recruiting Committee
+  sub: Parliamentary Recruiting Committee
+  desc: government_body；新增；英国征兵海报委托方
+  core:
+  - - 原文别名
+    - Parliamentary Recruiting Committee
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - Parliamentary Recruiting Committee
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-074
+  title: 海报之友协会
+  en: ch19-institution-074
+  sub: 海报之友协会（原文未载英文）
+  desc: association；新增；德国，战前推广“适当的海报派”
+  core:
+  - - 原文别名
+    - 海报之友协会（原文未载英文）
+  - - 报告判定
+    - association
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 海报之友协会（原文未载英文）
+  src:
+  - - 79
+    - 79
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-076
+  title: 打印店
+  en: ch19-institution-076
+  sub: 类型名，无专名
+  desc: 打印店
+  core:
+  - - 原文别名
+    - 类型名，无专名
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 类型名，无专名
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch19-institution-077
+  title: 天主教会
+  en: ch19-institution-077
+  sub: 泛称；“宣传圣会”才是具体机构
+  desc: 天主教会
+  core:
+  - - 原文别名
+    - 泛称；“宣传圣会”才是具体机构
+  - - 报告判定
+    - institution
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - institution
+  - 泛称；“宣传圣会”才是具体机构
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-078
+  title: 欧洲
+  en: ch19-place-078
+  sub: other
+  desc: 欧洲；大区域
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-079
+  title: 亚洲
+  en: ch19-place-079
+  sub: other
+  desc: 亚洲；大区域
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-080
+  title: 非洲
+  en: ch19-place-080
+  sub: other
+  desc: 非洲；大区域
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-081
+  title: 塞尔维亚
+  en: ch19-place-081
+  sub: other
+  desc: 塞尔维亚；国家/区域
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-082
+  title: 萨拉热窝
+  en: ch19-place-082
+  sub: other
+  desc: 萨拉热窝（原文未载英文）；城市
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-083
+  title: 巴黎
+  en: ch19-place-083
+  sub: other
+  desc: 巴黎；城市
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 17
+    - 17
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-084
+  title: 德绍
+  en: ch19-place-084
+  sub: other
+  desc: 德绍；城市
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 49
+    - 49
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-085
+  title: 巴波姆
+  en: ch19-place-085
+  sub: other
+  desc: 巴波姆（原文未载英文）；城市
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 34
+    - 34
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-086
+  title: 索姆河
+  en: ch19-place-086
+  sub: other
+  desc: 索姆河；河流
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 31
+    - 31
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-087
+  title: 英吉利海峡
+  en: ch19-place-087
+  sub: other
+  desc: 英吉利海峡；海峡
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 25
+    - 25
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-088
+  title: 大西洋
+  en: ch19-place-088
+  sub: other
+  desc: 大西洋；海洋
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 25
+    - 25
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-089
+  title: 荷兰
+  en: ch19-place-089
+  sub: other
+  desc: 荷兰；国家
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 43
+    - 43
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch19-place-090
+  title: 瑞士
+  en: ch19-place-090
+  sub: other
+  desc: 瑞士；国家
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - place
+  - other
+  src:
+  - - 49
+    - 49
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-091
+  title: 长马克斯
+  en: ch19-work-091
+  sub: Long Max
+  desc: weapon
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - Long Max
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - Long Max
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-092
+  title: 小威利
+  en: ch19-work-092
+  sub: Little Willie
+  desc: weapon
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - Little Willie
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - Little Willie
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-093
+  title: 索普维斯骆驼
+  en: ch19-work-093
+  sub: Sopwith Camel
+  desc: aircraft
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - Sopwith Camel
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - Sopwith Camel
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-094
+  title: 宝玑 14
+  en: ch19-work-094
+  sub: Breguet 14
+  desc: aircraft
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - Breguet 14
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - Breguet 14
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-097
+  title: 容克斯 J1
+  en: ch19-work-097
+  sub: Junkers J1
+  desc: aircraft
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - Junkers J1
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - Junkers J1
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-110
+  title: 马克沁机枪
+  en: ch19-work-110
+  sub: term（枪族）；其具体型号另建 work
+  desc: term（枪族）；其具体型号另建 work
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - term（枪族）；其具体型号另建 work
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - term（枪族）；其具体型号另建 work
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-111
+  title: 战壕、铁丝网
+  en: ch19-work-111
+  sub: term 或场景描述，不作 work
+  desc: term 或场景描述，不作 work
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - term 或场景描述，不作 work
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - term 或场景描述，不作 work
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-112
+  title: 圆形支撑框架
+  en: ch19-work-112
+  sub: 马克 V 的部件，不单独建 work
+  desc: 马克 V 的部件，不单独建 work
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - 马克 V 的部件，不单独建 work
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - 马克 V 的部件，不单独建 work
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-113
+  title: 旋转炮塔
+  en: ch19-work-113
+  sub: 坦克部件，不单独建 work
+  desc: 坦克部件，不单独建 work
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - 坦克部件，不单独建 work
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - 坦克部件，不单独建 work
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-114
+  title: 热气球、旋翼机、水上飞机
+  en: ch19-work-114
+  sub: term（类型），原文未给具体型号
+  desc: term（类型），原文未给具体型号
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - term（类型），原文未给具体型号
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - term（类型），原文未给具体型号
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-115
+  title: 宣传小册子、邮票、信件
+  en: ch19-work-115
+  sub: 类型名/载体，本章未给具体件
+  desc: 类型名/载体，本章未给具体件
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - 类型名/载体，本章未给具体件
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - 类型名/载体，本章未给具体件
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: work
+  slug: ch19-work-116
+  title: 山姆大叔、克里斯蒂女孩
+  en: ch19-work-116
+  sub: term（图像类型），不是具体作品
+  desc: term（图像类型），不是具体作品
+  core:
+  - - 类型
+    - work
+  - - 报告判定
+    - term（图像类型），不是具体作品
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - work
+  - term（图像类型），不是具体作品
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch19-publication-117
+  title: 《西线无战事》
+  en: ch19-publication-117
+  sub: All Quiet on the Western Front
+  desc: monograph（小说）
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - All Quiet on the Western Front
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - publication
+  - All Quiet on the Western Front
+  src:
+  - - 11
+    - 11
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: publication
+  slug: ch19-publication-118
+  title: 《伦敦时报》
+  en: ch19-publication-118
+  sub: 伦敦时报（原文未载英文）
+  desc: newspaper
+  core:
+  - - 类型
+    - publication
+  - - 报告判定
+    - 伦敦时报（原文未载英文）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - publication
+  - 伦敦时报（原文未载英文）
+  src:
+  - - 67
+    - 67
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-123
+  title: 堑壕战
+  en: ch19-term-123
+  sub: 堑壕战、战壕
+  desc: 战争形态；堑壕战、战壕
+  core:
+  - - 原文别名
+    - 战争形态
+  - - 报告判定
+    - 堑壕战、战壕
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 堑壕战、战壕
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-125
+  title: 宣传
+  en: ch19-term-125
+  sub: Propaganda、“公共信息”传播
+  desc: 战争形态；Propaganda、“公共信息”传播
+  core:
+  - - 原文别名
+    - 战争形态
+  - - 报告判定
+    - Propaganda、“公共信息”传播
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - Propaganda、“公共信息”传播
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-126
+  title: 公共信息
+  en: ch19-term-126
+  sub: 公共信息
+  desc: 战争形态；公共信息
+  core:
+  - - 原文别名
+    - 战争形态
+  - - 报告判定
+    - 公共信息
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 公共信息
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-127
+  title: 机枪
+  en: ch19-term-127
+  sub: 机枪、机关枪
+  desc: 武器类型；机枪、机关枪
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 机枪、机关枪
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 机枪、机关枪
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-128
+  title: 坦克
+  en: ch19-term-128
+  sub: 坦克、机动装甲车辆
+  desc: 武器类型；坦克、机动装甲车辆
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 坦克、机动装甲车辆
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 坦克、机动装甲车辆
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-129
+  title: 潜艇
+  en: ch19-term-129
+  sub: 潜艇、U 型潜水艇、U 型潜艇
+  desc: 武器类型；潜艇、U 型潜水艇、U 型潜艇
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 潜艇、U 型潜水艇、U 型潜艇
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 潜艇、U 型潜水艇、U 型潜艇
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-130
+  title: 鱼雷
+  en: ch19-term-130
+  sub: 鱼雷、水下鱼雷
+  desc: 武器类型；鱼雷、水下鱼雷
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 鱼雷、水下鱼雷
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 鱼雷、水下鱼雷
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-131
+  title: 深水炸弹
+  en: ch19-term-131
+  sub: 深水炸弹
+  desc: 武器类型；深水炸弹
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 深水炸弹
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 深水炸弹
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-132
+  title: 地雷
+  en: ch19-term-132
+  sub: 地雷
+  desc: 武器类型；地雷
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 地雷
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 地雷
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-133
+  title: 重型火炮
+  en: ch19-term-133
+  sub: 重型火炮、大炮
+  desc: 武器类型；重型火炮、大炮
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 重型火炮、大炮
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 重型火炮、大炮
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-134
+  title: 榴弹炮
+  en: ch19-term-134
+  sub: 榴弹炮
+  desc: 武器类型；榴弹炮
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 榴弹炮
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 榴弹炮
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-135
+  title: 高射炮
+  en: ch19-term-135
+  sub: 高射炮
+  desc: 武器类型；高射炮
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 高射炮
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 高射炮
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-136
+  title: 装甲车辆
+  en: ch19-term-136
+  sub: 机动装甲车辆
+  desc: 武器类型；机动装甲车辆
+  core:
+  - - 原文别名
+    - 武器类型
+  - - 报告判定
+    - 机动装甲车辆
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 机动装甲车辆
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-137
+  title: 飞机
+  en: ch19-term-137
+  sub: 飞机、军用飞机
+  desc: 航空器类型；飞机、军用飞机
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 飞机、军用飞机
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 飞机、军用飞机
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-138
+  title: 双翼飞机
+  en: ch19-term-138
+  sub: 双翼飞机、双翼机
+  desc: 航空器类型；双翼飞机、双翼机
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 双翼飞机、双翼机
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 双翼飞机、双翼机
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-139
+  title: 单翼机
+  en: ch19-term-139
+  sub: 单翼机、Eindecker
+  desc: 航空器类型；单翼机、Eindecker
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 单翼机、Eindecker
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 单翼机、Eindecker
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-140
+  title: 飞艇
+  en: ch19-term-140
+  sub: 飞艇、飞船
+  desc: 航空器类型；飞艇、飞船
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 飞艇、飞船
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 飞艇、飞船
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-141
+  title: 旋翼机
+  en: ch19-term-141
+  sub: 旋翼机、直升机的前身
+  desc: 航空器类型；旋翼机、直升机的前身
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 旋翼机、直升机的前身
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 旋翼机、直升机的前身
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-142
+  title: 水上飞机
+  en: ch19-term-142
+  sub: 水上飞机
+  desc: 航空器类型；水上飞机
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 水上飞机
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 水上飞机
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-143
+  title: 气球
+  en: ch19-term-143
+  sub: 空中气球、热气球
+  desc: 航空器类型；空中气球、热气球
+  core:
+  - - 原文别名
+    - 航空器类型
+  - - 报告判定
+    - 空中气球、热气球
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 空中气球、热气球
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-144
+  title: 硬铝
+  en: ch19-term-144
+  sub: 硬铝
+  desc: 材料/技术；硬铝
+  core:
+  - - 原文别名
+    - 材料/技术
+  - - 报告判定
+    - 硬铝
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 硬铝
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-145
+  title: 铝合金
+  en: ch19-term-145
+  sub: 铝合金
+  desc: 材料/技术；铝合金
+  core:
+  - - 原文别名
+    - 材料/技术
+  - - 报告判定
+    - 铝合金
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 铝合金
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-146
+  title: 高强度金属合金
+  en: ch19-term-146
+  sub: 高强度金属合金
+  desc: 材料/技术；高强度金属合金
+  core:
+  - - 原文别名
+    - 材料/技术
+  - - 报告判定
+    - 高强度金属合金
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 高强度金属合金
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-147
+  title: 内燃机
+  en: ch19-term-147
+  sub: 内燃机
+  desc: 材料/技术；内燃机
+  core:
+  - - 原文别名
+    - 材料/技术
+  - - 报告判定
+    - 内燃机
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 内燃机
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-148
+  title: 德国黑字母
+  en: ch19-term-148
+  sub: 德国黑字母、德国黑色字母
+  desc: 文字/字体；德国黑字母、德国黑色字母
+  core:
+  - - 原文别名
+    - 文字/字体
+  - - 报告判定
+    - 德国黑字母、德国黑色字母
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 德国黑字母、德国黑色字母
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-149
+  title: 哥特字母
+  en: ch19-term-149
+  sub: 哥特字母、浓密的哥特字母
+  desc: 文字/字体；哥特字母、浓密的哥特字母
+  core:
+  - - 原文别名
+    - 文字/字体
+  - - 报告判定
+    - 哥特字母、浓密的哥特字母
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 哥特字母、浓密的哥特字母
+  src:
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-150
+  title: 罗马字母
+  en: ch19-term-150
+  sub: 罗马字母
+  desc: 文字/字体；罗马字母
+  core:
+  - - 原文别名
+    - 文字/字体
+  - - 报告判定
+    - 罗马字母
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 罗马字母
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-151
+  title: 适当的海报派
+  en: ch19-term-151
+  sub: “适当的海报派”运动
+  desc: 艺术运动；“适当的海报派”运动
+  core:
+  - - 原文别名
+    - 艺术运动
+  - - 报告判定
+    - “适当的海报派”运动
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - “适当的海报派”运动
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-152
+  title: 海报
+  en: ch19-term-152
+  sub: 海报
+  desc: 图像类型；海报
+  core:
+  - - 原文别名
+    - 图像类型
+  - - 报告判定
+    - 海报
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 海报
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-153
+  title: 征兵海报
+  en: ch19-term-153
+  sub: 征兵海报、招募海报
+  desc: 图像类型；征兵海报、招募海报
+  core:
+  - - 原文别名
+    - 图像类型
+  - - 报告判定
+    - 征兵海报、招募海报
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 征兵海报、招募海报
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-154
+  title: 山姆大叔
+  en: ch19-term-154
+  sub: 山姆大叔、Uncle Sam
+  desc: 图像类型；山姆大叔、Uncle Sam
+  core:
+  - - 原文别名
+    - 图像类型
+  - - 报告判定
+    - 山姆大叔、Uncle Sam
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 山姆大叔、Uncle Sam
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-155
+  title: 克里斯蒂女孩
+  en: ch19-term-155
+  sub: 克里斯蒂女孩
+  desc: 图像类型；克里斯蒂女孩
+  core:
+  - - 原文别名
+    - 图像类型
+  - - 报告判定
+    - 克里斯蒂女孩
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 克里斯蒂女孩
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-156
+  title: 民族主义
+  en: ch19-term-156
+  sub: 民族主义、塞尔维亚民族主义者
+  desc: 其他；民族主义、塞尔维亚民族主义者
+  core:
+  - - 原文别名
+    - 其他
+  - - 报告判定
+    - 民族主义、塞尔维亚民族主义者
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 民族主义、塞尔维亚民族主义者
+  src:
+  - - 7
+    - 7
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch19-term-157
+  title: 战争债券
+  en: ch19-term-157
+  sub: 战争债券、战争贷款、基金
+  desc: 其他；战争债券、战争贷款、基金
+  core:
+  - - 原文别名
+    - 其他
+  - - 报告判定
+    - 战争债券、战争贷款、基金
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - 战争债券、战争贷款、基金
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: work
+  title: work
+  en: work
+  sub: concept
+  desc: 马克 I、福克 E1、卢西塔尼亚号
+  core:
+  - - 原文别名
+    - 马克 I、福克 E1、卢西塔尼亚号
+  - - 报告判定
+    - term
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - other
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: institution
+  title: institution
+  en: institution
+  sub: concept
+  desc: 克虏伯、维克斯、福克公司
+  core:
+  - - 原文别名
+    - 克虏伯、维克斯、福克公司
+  - - 报告判定
+    - term
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - other
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: event
+  title: event
+  en: event
+  sub: concept
+  desc: 第一次世界大战、索姆河战役
+  core:
+  - - 原文别名
+    - 第一次世界大战、索姆河战役
+  - - 报告判定
+    - term
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - other
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: topic
+  title: topic（持续过程），不建 term
+  en: topic
+  sub: concept
+  desc: “宣传攻势”
+  core:
+  - - 原文别名
+    - “宣传攻势”
+  - - 报告判定
+    - term
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - term
+  - other
+  src:
+  - - 65
+    - 65
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch19-procedure-164
+  title: 飞机制造
+  en: ch19-procedure-164
+  sub: craft
+  desc: 设计并建造飞机
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - procedure
+  - other
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch19-procedure-167
+  title: 高速印刷
+  en: ch19-procedure-167
+  sub: craft
+  desc: 高速印刷
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - procedure
+  - other
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch19-procedure-172
+  title: 堑壕战
+  en: ch19-procedure-172
+  sub: craft
+  desc: term（concept）；若强调作战流程可另建 procedure，本章不建
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - procedure
+  - other
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch19-procedure-174
+  title: 宣传
+  en: ch19-procedure-174
+  sub: craft
+  desc: term；具体“宣传攻势”为 topic
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - procedure
+  - other
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch19-procedure-175
+  title: 坦克、机枪、深水炸弹
+  en: ch19-procedure-175
+  sub: craft
+  desc: work / term（装置或类型）
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - procedure
+  - other
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-176
+  title: 第一次世界大战
+  en: ch19-event-176
+  sub: other
+  desc: 一战、大战；war
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-177
+  title: 萨拉热窝刺杀
+  en: ch19-event-177
+  sub: other
+  desc: 塞尔维亚民族主义者刺杀斐迪南大公；other（assassination）
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-178
+  title: 普法战争
+  en: ch19-event-178
+  sub: other
+  desc: 1870—1871 年普法战争；war
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-179
+  title: 索姆河战役
+  en: ch19-event-179
+  sub: other
+  desc: 索姆河战役；battle
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-190
+  title: 四大帝国的崩溃
+  en: ch19-event-190
+  sub: other
+  desc: topic（长期过程/后果），原文无单一起点
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-193
+  title: 堑壕战、机械化战争
+  en: ch19-event-193
+  sub: other
+  desc: term（概念）
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch19-event-194
+  title: 坦克的研发、飞艇的研发
+  en: ch19-event-194
+  sub: other
+  desc: procedure/term，不是单次事件
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - event
+  - other
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-196
+  title: 奥匈帝国
+  en: ch19-polity-196
+  sub: 奥匈帝国（原文未载英文）
+  desc: empire；新增；斐迪南大公所属
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 奥匈帝国（原文未载英文）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 奥匈帝国（原文未载英文）
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-197
+  title: 奥斯曼帝国
+  en: ch19-polity-197
+  sub: Ottoman Empire
+  desc: empire；复用（glossary，第 6、32 章）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - Ottoman Empire
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - Ottoman Empire
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-198
+  title: 法国
+  en: ch19-polity-198
+  sub: 法国（原文未载政体名）
+  desc: nation_state / republic；新增 polity；与 place 法国分离，领土互链
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 法国（原文未载政体名）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 法国（原文未载政体名）
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-202
+  title: 美国
+  en: ch19-polity-202
+  sub: 美国（原文未载政体名）
+  desc: republic；新增；与 glossary 的 place 美国分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 美国（原文未载政体名）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 美国（原文未载政体名）
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-203
+  title: 英国
+  en: ch19-polity-203
+  sub: 英国（原文未载政体名）
+  desc: nation_state；新增；与 glossary 的 place 英国分离
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 英国（原文未载政体名）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 英国（原文未载政体名）
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-206
+  title: 罗马尼亚
+  en: ch19-polity-206
+  sub: 罗马尼亚
+  desc: kingdom；新增；原文仅列名
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 罗马尼亚
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 罗马尼亚
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-207
+  title: 希腊
+  en: ch19-polity-207
+  sub: 希腊
+  desc: kingdom；新增；原文仅列名
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 希腊
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 希腊
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-208
+  title: 比利时
+  en: ch19-polity-208
+  sub: 比利时
+  desc: nation_state；新增；兼地理义（德军过境），`territory` 指向同区域
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 比利时
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 比利时
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-211
+  title: 塞尔维亚
+  en: ch19-polity-211
+  sub: place（本章无政权行为）
+  desc: place（本章无政权行为）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - place（本章无政权行为）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - place（本章无政权行为）
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-212
+  title: 天主教会
+  en: ch19-polity-212
+  sub: institution（宣传圣会）
+  desc: institution（宣传圣会）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - institution（宣传圣会）
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - institution（宣传圣会）
+  src:
+  - - 63
+    - 63
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-232
+  title: '10'
+  en: ch19-polity-232
+  sub: 齐柏林
+  desc: person + work；斐迪南·冯·齐柏林→person；齐柏林飞艇→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 齐柏林
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 齐柏林
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-233
+  title: '11'
+  en: ch19-polity-233
+  sub: 布雷盖
+  desc: person + work + institution；布雷盖→person；宝玑 14→work；航空公司→institution
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 布雷盖
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 布雷盖
+  src:
+  - - 17
+    - 17
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-234
+  title: '12'
+  en: ch19-polity-234
+  sub: 施耐德
+  desc: person + institution + work；弗朗茨·施耐德→person；施耐德公司→institution；焦施耐德→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 施耐德
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 施耐德
+  src:
+  - - 15
+    - 15
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-235
+  title: '13'
+  en: ch19-polity-235
+  sub: 克里斯蒂
+  desc: person + term；霍华德·钱德勒·克里斯蒂→person；“克里斯蒂女孩”→term
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 克里斯蒂
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 克里斯蒂
+  src:
+  - - 59
+    - 59
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-236
+  title: '14'
+  en: ch19-polity-236
+  sub: 山姆大叔
+  desc: person + work；term（image_type）；弗拉格海报→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 山姆大叔
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 山姆大叔
+  src:
+  - - 3
+    - 3
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-237
+  title: '15'
+  en: ch19-polity-237
+  sub: 索姆河
+  desc: place + event；河→place；索姆河战役→event
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 索姆河
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 索姆河
+  src:
+  - - 25
+    - 25
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-238
+  title: '16'
+  en: ch19-polity-238
+  sub: 萨拉热窝
+  desc: place + event；城市→place；刺杀→event
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 萨拉热窝
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 萨拉热窝
+  src:
+  - - 15
+    - 15
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-239
+  title: '17'
+  en: ch19-polity-239
+  sub: 坦克
+  desc: term + work；类型→term；马克 I/A/V、惠比特、焦施耐德→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 坦克
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 坦克
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-240
+  title: '18'
+  en: ch19-polity-240
+  sub: 机枪
+  desc: term + work；类型→term；维克斯机枪、机枪 08→work；马克沁机枪→term（枪族）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 机枪
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 机枪
+  src:
+  - - 3
+    - 3
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-241
+  title: '19'
+  en: ch19-polity-241
+  sub: 潜艇
+  desc: term + work；U 型潜艇→term；UA 潜艇→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 潜艇
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 潜艇
+  src:
+  - - 1
+    - 1
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-242
+  title: '20'
+  en: ch19-polity-242
+  sub: 飞艇
+  desc: term + work；类型→term；齐柏林飞艇、R80→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 飞艇
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 飞艇
+  src:
+  - - 71
+    - 71
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-243
+  title: '21'
+  en: ch19-polity-243
+  sub: 海报
+  desc: term + work；类型→term；11 件具体海报→work
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 海报
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 海报
+  src:
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-244
+  title: '22'
+  en: ch19-polity-244
+  sub: 宣传 / 公共信息
+  desc: term + institution + topic；概念→term；公共信息委员会→institution；宣传攻势→topic
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 宣传 / 公共信息
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 宣传 / 公共信息
+  src:
+  - - 63
+    - 63
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-245
+  title: '23'
+  en: ch19-polity-245
+  sub: 战时宣传部 / 信息科 / 信息部
+  desc: 三名一机构；三条 institution，用 `predecessor_of` 关联
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 战时宣传部 / 信息科 / 信息部
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 战时宣传部 / 信息科 / 信息部
+  src:
+  - - 55
+    - 55
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-246
+  title: '24'
+  en: ch19-polity-246
+  sub: 雷马克 / 雷马克斯
+  desc: 同一人；埃里希·玛丽亚·雷马克（作家）vs 路易斯·雷马克斯（画家）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 雷马克 / 雷马克斯
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 雷马克 / 雷马克斯
+  src:
+  - - 55
+    - 55
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-247
+  title: '25'
+  en: ch19-polity-247
+  sub: 射击电动协调装置
+  desc: work + procedure；装置→device；同步射击方法→procedure
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 射击电动协调装置
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 射击电动协调装置
+  src:
+  - - 33
+    - 33
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-248
+  title: '26'
+  en: ch19-polity-248
+  sub: 德国黑字母 / 哥特字母
+  desc: 同一术语；两条 term，互链
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 德国黑字母 / 哥特字母
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 德国黑字母 / 哥特字母
+  src:
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-259
+  title: '10'
+  en: ch19-polity-259
+  sub: 原文疑误
+  desc: “十年战争结束后”疑为“这场战争结束后”之误；“美国选择生产和建造近 5000 台”中“台”指飞机；标“待考”，不改原文
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 原文疑误
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 原文疑误
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-260
+  title: '11'
+  en: ch19-polity-260
+  sub: 生卒年存疑
+  desc: 安东尼·福克原文作 1896—1939、路易·费彻作 1844—1944，与通行生卒年不符；按原文录入并标“待考”，不擅改；记录
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - 生卒年存疑
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - 生卒年存疑
+  src:
+  - - 17
+    - 17
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch19-polity-261
+  title: '12'
+  en: ch19-polity-261
+  sub: “四大帝国”表述
+  desc: 原文将德国、俄罗斯、匈牙利、奥斯曼并称四大帝国，与“奥匈帝国”叙述不一致；匈牙利条目标“待考”；记录
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - “四大帝国”表述
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - polity
+  - “四大帝国”表述
+  src:
+  - - 15
+    - 15
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: dh
+  title: DH4
+  en: DH
+  sub: aircraft
+  desc: 复用（glossary）；美国造近 5000 架
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - aircraft
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - aircraft
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch19-device-264
+  title: 福克 E1
+  en: ch19-device-264
+  sub: aircraft
+  desc: 复用（glossary）；首装协调装置的单翼机
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - aircraft
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - aircraft
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch19-device-265
+  title: 贝尔莎大炮
+  en: ch19-device-265
+  sub: weapon
+  desc: “武器与火炮”节
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - weapon
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - weapon
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch19-device-272
+  title: 卢西塔尼亚号
+  en: ch19-device-272
+  sub: vehicle
+  desc: “海上战争”节
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - vehicle
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ua
+  title: UA 潜艇
+  en: UA
+  sub: vehicle
+  desc: “海上战争”节
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - vehicle
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: be
+  title: BE2 型飞机
+  en: BE
+  sub: vehicle
+  desc: “空中战争”节
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - vehicle
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch19-device-275
+  title: 齐柏林飞艇
+  en: ch19-device-275
+  sub: vehicle
+  desc: 图 19.04；飞行中，1908
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - vehicle
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch19-device-277
+  title: 射击电动协调装置
+  en: ch19-device-277
+  sub: machine
+  desc: “空中战争”节
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - machine
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - device
+  - machine
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch19-movement-278
+  title: 未来主义
+  en: ch19-movement-278
+  sub: design_movement
+  desc: term 组表：艺术运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - design_movement
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - movement
+  - design_movement
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch19-movement-279
+  title: 立体主义
+  en: ch19-movement-279
+  sub: style
+  desc: 新增
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - movement
+  - style
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch19-movement-280
+  title: 先锋运动
+  en: ch19-movement-280
+  sub: style
+  desc: 新增；作为集合概念
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第19章 第一次世界大战（1914—1918）
+  tags:
+  - 第19章
+  - movement
+  - style
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文

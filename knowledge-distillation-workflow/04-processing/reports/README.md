@@ -21,5 +21,6 @@
 | `distill-batch-02b.md` | 剩余 11 章知识蒸馏批次 | 330 候选，225 新 KU，45 条 L1 外部证据 |
 | `distill-batch-03.md` | ch08 工业革命全候选批次 | 365 建卡（363 新），104 条暂缓，47 条 L1 外部证据 |
 | `distill-batch-04.md` | ch11–ch16 全候选批次 | 1890 新 KU，652 条暂缓，22 条 L1 外部证据 |
+| `distill-batch-05.md` | 剩余 9 章全候选批次 | 3245 新 KU，1301 条暂缓，Wikipedia 超时 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

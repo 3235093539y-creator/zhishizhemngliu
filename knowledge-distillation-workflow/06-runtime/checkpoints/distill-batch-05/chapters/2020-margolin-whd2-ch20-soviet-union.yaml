@@ -1,0 +1,4438 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch20-soviet-union
+  volume: 2
+  chapter_no: 20
+  chapter_zh: 第20章 苏联（1905—1928） 十七类知识元细分
+  pkg_file: ch20-soviet-union.md
+  file_prefix: ch20
+  acceptance_note: 由分类报告主表 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 4
+  - '![](images/e59239f03d21eedf321a44701bac4'
+- - 20
+  - '## · 1905 年革命'
+- - 79
+  - '## ·十月革命与内战'
+- - 96
+  - '## · 维特伯斯克艺术学院'
+- - 126
+  - '## · 艺术部、人民教育委员会'
+- - 136
+  - '## ·1921—1928年新经济政策(NEP)'
+- - 166
+  - '## ·莫斯科高等艺术暨技术学院'
+- - 190
+  - '## ·服装、家具和陶瓷'
+- - 215
+  - '## ·电影、戏剧和展览'
+- - 227
+  - '## · 交通运输'
+- - 267
+  - '## ·广告和包装'
+- - 321
+  - '## ·书籍和杂志'
+- - 323
+  - '## · 参考文献'
+- - 337
+  - '## 文献综述'
+- - null
+  - '## 著作'
+semantic_units:
+- id: su-1
+  blocks:
+  - ch20-b01
+  - ch20-b02
+  summary: 自动压缩：![](images/e59239f03d21eedf321a44701bac4；## · 1905 年革命。![](images/e59239f03d21eedf321a44701bac4925c3db9cbe83ecc1a63f9017d6828d41f1.jpg) 第20章 苏联(1905—1928)
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - ch20-b03
+  - ch20-b04
+  summary: 自动压缩：## ·十月革命与内战；## · 维特伯斯克艺术学院。## ·十月革命与内战 1905年的示威抗议运动后，尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安，导致他最终于1917年2月退位。10月，临时政府垮台了，随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政权。直到1921
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - ch20-b05
+  - ch20-b06
+  summary: 自动压缩：## · 艺术部、人民教育委员会；## ·1921—1928年新经济政策(NEP)。## · 艺术部、人民教育委员会 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部。该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。它的分部之一负责设计了1200多张革命纪念日海报和组织了近20
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - ch20-b07
+  - ch20-b08
+  summary: 自动压缩：## ·莫斯科高等艺术暨技术学院；## ·服装、家具和陶瓷。## ·莫斯科高等艺术暨技术学院 1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - ch20-b09
+  - ch20-b10
+  summary: 自动压缩：## ·电影、戏剧和展览；## · 交通运输。## ·电影、戏剧和展览 列宁很清楚电影可以作为一种政治宣传工具。在内战期间，电影在火车、轮船和公共广场上放映，这是政治教育活动必不可少的一部分。吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。他在1
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - ch20-b11
+  - ch20-b12
+  summary: 自动压缩：## ·广告和包装；## ·书籍和杂志。## ·广告和包装 在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。因此俄国本土的商业美术和排版印刷技术无法同国外的水准相比较。布尔什维克掌权之后很快便聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-7
+  blocks:
+  - ch20-b13
+  - ch20-b14
+  summary: '自动压缩：## · 参考文献；## 文献综述。## · 参考文献 ## 文献综述'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-8
+  blocks:
+  - ch20-b15
+  summary: '自动压缩：## 著作。## 著作 Anikst, Mikhail, ed. Soviet Commercial Design of the Twenties. Introduction and Texts by Elena Chernevich. New York: Abbeville Press, '
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: institution
+  slug: bolsheviks
+  title: 布尔什维克（Bolsheviks）
+  en: Bolsheviks
+  sub: Bolsheviks、布尔什维克人
+  desc: political_party；institution；派别/政党；执政国家归 polity（RSFSR/USSR），不建“布尔什维克政权”
+  core:
+  - - 原文别名
+    - Bolsheviks、布尔什维克人
+  - - 报告判定
+    - political_party
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Bolsheviks、布尔什维克人
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: central-committee
+  title: 共产党（Central Committee）
+  en: Central Committee
+  sub: 共产党、共产党组织、布尔什维克党、Central Committee 所属政党
+  desc: political_party；institution；原文通称“共产党”，全称原文未载；与第 35 章中国共产党同名异实
+  core:
+  - - 原文别名
+    - 共产党、共产党组织、布尔什维克党、Central Committee 所属政党
+  - - 报告判定
+    - political_party
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - 共产党、共产党组织、布尔什维克党、Central Committee 所属政党
+  src:
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: central-committee-of-the-communist-party
+  title: 共产党中央委员会（Central Committee of the Communist Party）
+  en: Central Committee of the Communist Party
+  sub: Central Committee of the Communist Party
+  desc: party_body；institution；sub_type 待登记
+  core:
+  - - 原文别名
+    - Central Committee of the Communist Party
+  - - 报告判定
+    - party_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Central Committee of the Communist Party
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: red-army
+  title: 红军（Red Army）
+  en: Red Army
+  sub: Red Army、布尔什维克红军
+  desc: armed_forces；institution；与“红星”标志（work）分离
+  core:
+  - - 原文别名
+    - Red Army、布尔什维克红军
+  - - 报告判定
+    - armed_forces
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Red Army、布尔什维克红军
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: people-s-commissariat-of-enlightenment
+  title: 人民教育委员会（People's Commissariat of Enlightenment）
+  en: People's Commissariat of Enlightenment
+  sub: People's Commissariat of Enlightenment、Narkompros、教育部
+  desc: government_body；institution；跨章复用（glossary）
+  core:
+  - - 原文别名
+    - People's Commissariat of Enlightenment、Narkompros、教育部
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - People's Commissariat of Enlightenment、Narkompros、教育部
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: vsnkh
+  title: 国民经济最高委员会（VSNKh）
+  en: VSNKh
+  sub: VSNKh、Vesenkha
+  desc: government_body；institution；跨章复用（glossary）
+  core:
+  - - 原文别名
+    - VSNKh、Vesenkha
+  - - 报告判定
+    - government_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - VSNKh、Vesenkha
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: izo
+  title: 艺术部（IZO）
+  en: IZO
+  sub: IZO、人民教育委员会艺术部
+  desc: government_agency；institution；人民教育委员会下属部门
+  core:
+  - - 原文别名
+    - IZO、人民教育委员会艺术部
+  - - 报告判定
+    - government_agency
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - IZO、人民教育委员会艺术部
+  src:
+  - - 66
+    - 66
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: glavpolitprosvet
+  title: 公众政治教育中央委员会（Glavpolitprosvet）
+  en: Glavpolitprosvet
+  sub: Glavpolitprosvet
+  desc: government_agency；institution；人民教育委员会设立
+  core:
+  - - 原文别名
+    - Glavpolitprosvet
+  - - 报告判定
+    - government_agency
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Glavpolitprosvet
+  src:
+  - - 76
+    - 76
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: third-international
+  title: 第三国际（Third International）
+  en: Third International
+  sub: 共产国际、Third International
+  desc: international_body；institution；与《第三国际纪念塔》（work）分离
+  core:
+  - - 原文别名
+    - 共产国际、Third International
+  - - 报告判定
+    - international_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - 共产国际、Third International
+  src:
+  - - 117
+    - 117
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: world-of-art
+  title: 艺术世界（World of Art）
+  en: World of Art
+  sub: World of Art
+  desc: artist_group；institution；跨章复用（glossary 主章 20）
+  core:
+  - - 原文别名
+    - World of Art
+  - - 报告判定
+    - artist_group
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - World of Art
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: vitebsk-art-institute
+  title: 维特伯斯克艺术学院（Vitebsk Art Institute）
+  en: Vitebsk Art Institute
+  sub: The Vitebsk Art Institute
+  desc: design_school；institution；与马列维奇小组、UNOVIS 分离
+  core:
+  - - 原文别名
+    - The Vitebsk Art Institute
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - The Vitebsk Art Institute
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: unovis
+  title: 新艺术拥护者（UNOVIS）
+  en: UNOVIS
+  sub: 新艺术拥护者小组、UNOVIS（原文未给缩写）
+  desc: artist_group；institution；马列维奇组建，有宣言
+  core:
+  - - 原文别名
+    - 新艺术拥护者小组、UNOVIS（原文未给缩写）
+  - - 报告判定
+    - artist_group
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - 新艺术拥护者小组、UNOVIS（原文未给缩写）
+  src:
+  - - 88
+    - 88
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: inkhuk
+  title: 艺术文化学院（INKhUK）
+  en: INKhUK
+  sub: INKhUK
+  desc: research_body；institution；构成主义第一小组暂并入，不单列
+  core:
+  - - 原文别名
+    - INKhUK
+  - - 报告判定
+    - research_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - INKhUK
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: sinskul-ptarkh
+  title: 雕塑与建筑的结合体（Sinskul'ptarkh）
+  en: Sinskul'ptarkh
+  sub: Sinskul'ptarkh
+  desc: artist_group；institution；1919-05 成立
+  core:
+  - - 原文别名
+    - Sinskul'ptarkh
+  - - 报告判定
+    - artist_group
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Sinskul'ptarkh
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: vkhutemas
+  title: 莫斯科高等艺术暨技术学院（Vkhutemas）
+  en: Vkhutemas
+  sub: Vkhutemas、高等艺术工艺学院、Vkhutein、莫斯科高等艺术暨技术学院
+  desc: design_school；institution；1930 年关闭；与其前身 SVOMAS、后继各学院分层
+  core:
+  - - 原文别名
+    - Vkhutemas、高等艺术工艺学院、Vkhutein、莫斯科高等艺术暨技术学院
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Vkhutemas、高等艺术工艺学院、Vkhutein、莫斯科高等艺术暨技术学院
+  src:
+  - - 137
+    - 137
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: svomas
+  title: 第一和第二自由艺术工作室（SVOMAS）
+  en: SVOMAS
+  sub: SVOMAS
+  desc: design_school；institution；1918 年由两校合并而成，Vkhutemas 前身
+  core:
+  - - 原文别名
+    - SVOMAS
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - SVOMAS
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: moscow-school-of-painting
+  title: 莫斯科绘画雕塑建筑学院（Moscow School of Painting）
+  en: Moscow School of Painting
+  sub: Moscow School of Painting, Sculpture, and Architecture
+  desc: design_school；institution；SVOMAS 前身之一
+  core:
+  - - 原文别名
+    - Moscow School of Painting, Sculpture, and Architecture
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Moscow School of Painting, Sculpture, and Architecture
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: stroganov-school-of-applied-art
+  title: 斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）
+  en: Stroganov School of Applied Art
+  sub: Stroganov School of Applied Art、旧斯特罗加诺夫应用艺术学院
+  desc: design_school；institution；SVOMAS 前身之一
+  core:
+  - - 原文别名
+    - Stroganov School of Applied Art、旧斯特罗加诺夫应用艺术学院
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Stroganov School of Applied Art、旧斯特罗加诺夫应用艺术学院
+  src:
+  - - 139
+    - 139
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: rabfak
+  title: 拉比费克（Rabfak）
+  en: Rabfak
+  sub: Rabfak
+  desc: design_school；institution；Vkhutemas 校内工人教员组织，可并入母校
+  core:
+  - - 原文别名
+    - Rabfak
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Rabfak
+  src:
+  - - 141
+    - 141
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: rosta
+  title: 罗斯塔通讯社（ROSTA）
+  en: ROSTA
+  sub: ROSTA
+  desc: media_outlet；institution；罗斯塔之窗、罗斯塔工作室为其下属
+  core:
+  - - 原文别名
+    - ROSTA
+  - - 报告判定
+    - media_outlet
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - ROSTA
+  src:
+  - - 50
+    - 50
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: lomonosov-factory
+  title: 罗蒙诺索夫瓷器厂（Lomonosov Factory）
+  en: Lomonosov Factory
+  sub: Lomonosov Factory、皇家瓷器工厂、Imperial Porcelain Factory、罗蒙诺索夫瓷器厂
+  desc: manufacturer；institution；前身皇家瓷器厂，一名两阶段
+  core:
+  - - 原文别名
+    - Lomonosov Factory、皇家瓷器工厂、Imperial Porcelain Factory、罗蒙诺索夫瓷器厂
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Lomonosov Factory、皇家瓷器工厂、Imperial Porcelain Factory、罗蒙诺索夫瓷器厂
+  src:
+  - - 183
+    - 183
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: gosizdat
+  title: 戈斯达特出版社（Gosizdat）
+  en: Gosizdat
+  sub: Gosizdat、国营出版社
+  desc: publisher；institution；1919 年建立
+  core:
+  - - 原文别名
+    - Gosizdat、国营出版社
+  - - 报告判定
+    - publisher
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Gosizdat、国营出版社
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: detgiz
+  title: 德特吉茨（Detgiz）
+  en: Detgiz
+  sub: Detgiz、州立出版社儿童出版部
+  desc: publisher；institution；1925 年设立
+  core:
+  - - 原文别名
+    - Detgiz、州立出版社儿童出版部
+  - - 报告判定
+    - publisher
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Detgiz、州立出版社儿童出版部
+  src:
+  - - 318
+    - 318
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch20-institution-024
+  title: 莫斯科国立第一纺织品印花厂
+  en: ch20-institution-024
+  sub: —
+  desc: manufacturer；institution；斯捷潘诺娃与波波娃设计车间所在
+  core:
+  - - 原文别名
+    - —
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - —
+  src:
+  - - 169
+    - 169
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: workshop-on-contemporary-dress
+  title: 当代服装作坊（Workshop on Contemporary Dress）
+  en: Workshop on Contemporary Dress
+  sub: Workshop on Contemporary Dress
+  desc: workshop_studio；institution；1918 年拉玛诺娃成立
+  core:
+  - - 原文别名
+    - Workshop on Contemporary Dress
+  - - 报告判定
+    - workshop_studio
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Workshop on Contemporary Dress
+  src:
+  - - 175
+    - 175
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: mosdrev
+  title: 莫斯克雷夫（Mosdrev）
+  en: Mosdrev
+  sub: Mosdrev、莫斯科木材国营机构
+  desc: company；institution；生产工人俱乐部家具
+  core:
+  - - 原文别名
+    - Mosdrev、莫斯科木材国营机构
+  - - 报告判定
+    - company
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Mosdrev、莫斯科木材国营机构
+  src:
+  - - 179
+    - 179
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: ch20-institution-027
+  title: 广告建造者
+  en: ch20-institution-027
+  sub: 广告代理机构、广告的建造者
+  desc: design_firm；institution；1923 年马雅科夫斯基与罗德琴科创办，原文未给正式名
+  core:
+  - - 原文别名
+    - 广告代理机构、广告的建造者
+  - - 报告判定
+    - design_firm
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - 广告代理机构、广告的建造者
+  src:
+  - - 236
+    - 236
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: rezinotrest
+  title: 雷兹诺切斯特（Rezinotrest）
+  en: Rezinotrest
+  sub: Rezinotrest
+  desc: company；institution；国营轻工业企业
+  core:
+  - - 原文别名
+    - Rezinotrest
+  - - 报告判定
+    - company
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Rezinotrest
+  src:
+  - - 236
+    - 236
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: gum
+  title: 古姆百货公司（GUM）
+  en: GUM
+  sub: GUM、古姆
+  desc: department_store；institution
+  core:
+  - - 原文别名
+    - GUM、古姆
+  - - 报告判定
+    - department_store
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - GUM、古姆
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: mosselprom
+  title: 莫塞普罗姆（Mosselprom）
+  en: Mosselprom
+  sub: Mosselprom
+  desc: company；institution；国营农产品分销机构
+  core:
+  - - 原文别名
+    - Mosselprom
+  - - 报告判定
+    - company
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Mosselprom
+  src:
+  - - 236
+    - 236
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: dobrolet
+  title: 多波勒特（Dobrolet）
+  en: Dobrolet
+  sub: Dobrolet
+  desc: company；institution；促进航天制造业投资的机构
+  core:
+  - - 原文别名
+    - Dobrolet
+  - - 报告判定
+    - company
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Dobrolet
+  src:
+  - - 236
+    - 236
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: goskino
+  title: 戈斯基诺影业（Goskino）
+  en: Goskino
+  sub: Goskino、索基诺、Sovkino
+  desc: company；institution；1922 年建立，1926 年更名索基诺
+  core:
+  - - 原文别名
+    - Goskino、索基诺、Sovkino
+  - - 报告判定
+    - company
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Goskino、索基诺、Sovkino
+  src:
+  - - 255
+    - 255
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: reklam
+  title: 雷克拉姆电影（Reklam）
+  en: Reklam
+  sub: Reklam
+  desc: design_department；institution；索基诺下属海报部门
+  core:
+  - - 原文别名
+    - Reklam
+  - - 报告判定
+    - design_department
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Reklam
+  src:
+  - - 259
+    - 259
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: kamerny-theater
+  title: 卡莫尼剧院（Kamerny Theater）
+  en: Kamerny Theater
+  sub: Kamerny Theater
+  desc: other（theater）；institution；sub_type 待登记
+  core:
+  - - 原文别名
+    - Kamerny Theater
+  - - 报告判定
+    - other（theater）
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Kamerny Theater
+  src:
+  - - 210
+    - 210
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: kultur-lige
+  title: 库尔托·里格（Kultur Lige）
+  en: Kultur Lige
+  sub: Kultur Lige
+  desc: publisher；institution；现代犹太文化出版机构
+  core:
+  - - 原文别名
+    - Kultur Lige
+  - - 报告判定
+    - publisher
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Kultur Lige
+  src:
+  - - 314
+    - 314
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: central-aero-hydrodynamic-institute
+  title: 中央航空水动力研究院（Central Aero-Hydrodynamic Institute）
+  en: Central Aero-Hydrodynamic Institute
+  sub: Central Aero-Hydrodynamic Institute
+  desc: research_body；institution；图波列夫任飞机设计局局长
+  core:
+  - - 原文别名
+    - Central Aero-Hydrodynamic Institute
+  - - 报告判定
+    - research_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Central Aero-Hydrodynamic Institute
+  src:
+  - - 220
+    - 220
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: aircraft-design-bureau
+  title: 飞机设计局（Aircraft Design Bureau）
+  en: Aircraft Design Bureau
+  sub: Aircraft Design Bureau
+  desc: design_department；institution；中央航空水动力研究院下属
+  core:
+  - - 原文别名
+    - Aircraft Design Bureau
+  - - 报告判定
+    - design_department
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Aircraft Design Bureau
+  src:
+  - - 220
+    - 220
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: putilov-factory
+  title: 普提洛夫工厂（Putilov Factory）
+  en: Putilov Factory
+  sub: Putilov Factory
+  desc: manufacturer；institution；火车头与军事设备生产商
+  core:
+  - - 原文别名
+    - Putilov Factory
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Putilov Factory
+  src:
+  - - 218
+    - 218
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: russian-baltic-railroad-car-factory
+  title: 波罗的海铁路车辆厂（Russian Baltic Railroad Car Factory）
+  en: Russian Baltic Railroad Car Factory
+  sub: Russian Baltic Railroad Car Factory
+  desc: manufacturer；institution；设飞机子公司
+  core:
+  - - 原文别名
+    - Russian Baltic Railroad Car Factory
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Russian Baltic Railroad Car Factory
+  src:
+  - - 218
+    - 218
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: amo
+  title: 阿莫工厂（AMO）
+  en: AMO
+  sub: AMO
+  desc: manufacturer；institution；1916 年成立
+  core:
+  - - 原文别名
+    - AMO
+  - - 报告判定
+    - manufacturer
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - AMO
+  src:
+  - - 224
+    - 224
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: moscow-graphics-institute
+  title: 莫斯科图形学院（Moscow Graphics Institute）
+  en: Moscow Graphics Institute
+  sub: Moscow Graphics Institute
+  desc: design_school；institution；1930 年由 Vkhutemas 系科独立而成
+  core:
+  - - 原文别名
+    - Moscow Graphics Institute
+  - - 报告判定
+    - design_school
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - Moscow Graphics Institute
+  src:
+  - - 165
+    - 165
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: institution
+  slug: league-of-nations
+  title: 国际联盟（League of Nations）
+  en: League of Nations
+  sub: League of Nations
+  desc: international_body；institution；戴尼海报批评对象
+  core:
+  - - 原文别名
+    - League of Nations
+  - - 报告判定
+    - international_body
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - institution
+  - League of Nations
+  src:
+  - - 48
+    - 48
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-043
+  title: 俄国
+  en: ch20-place-043
+  sub: other
+  desc: 国家/区域；全章“俄国工人”“沙俄政府”；与俄罗斯帝国 polity 分离
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 7
+    - 7
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-044
+  title: 苏俄
+  en: ch20-place-044
+  sub: other
+  desc: 国家、区域；“苏俄设计师们”；指 RSFSR 领土，政体见 polity
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 236
+    - 236
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-045
+  title: 苏联
+  en: ch20-place-045
+  sub: other
+  desc: 国家/区域；“全苏联”“苏联设计师”；与 USSR polity 分离
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 3
+    - 3
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-046
+  title: 圣彼得堡
+  en: ch20-place-046
+  sub: other
+  desc: 城市；原文作“彼得格勒”（革命前后）与“列宁格勒”（前身为彼得格勒）；一名两阶段，别名合并
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-047
+  title: 莫斯科
+  en: ch20-place-047
+  sub: other
+  desc: 城市；罗斯塔之窗、Vkhutemas、莫塞普罗姆总部
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-048
+  title: 维特伯斯克
+  en: ch20-place-048
+  sub: other
+  desc: 城市；维特伯斯克艺术学院
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 80
+    - 80
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-049
+  title: 斯摩棱斯克
+  en: ch20-place-049
+  sub: other
+  desc: 城市；罗斯塔通讯社办事处
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 88
+    - 88
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-050
+  title: 柏林
+  en: ch20-place-050
+  sub: other
+  desc: 城市；《两个正方形的故事》出版地、普罗恩房间、利西茨基旅居
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 93
+    - 93
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-051
+  title: 达姆施塔特
+  en: ch20-place-051
+  sub: other
+  desc: 城市；利西茨基战前研究建筑
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 86
+    - 86
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-052
+  title: 巴黎
+  en: ch20-place-052
+  sub: other
+  desc: 城市；1925 年装饰艺术博览会、法国展馆对比
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 151
+    - 151
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-053
+  title: 美国
+  en: ch20-place-053
+  sub: other
+  desc: 国家；西科斯基移民、山姆大叔形象
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 48
+    - 48
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-054
+  title: 英国
+  en: ch20-place-054
+  sub: other
+  desc: 国家；利特招募海报、戴尼海报中的英国
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 46
+    - 46
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-055
+  title: 法国
+  en: ch20-place-055
+  sub: other
+  desc: 国家；《黄油盘子》、法国大革命漫画传统、法国展馆
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-056
+  title: 德国
+  en: ch20-place-056
+  sub: other
+  desc: 国家；《傻大哥》、德意志制造同盟、德国印刷机
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-057
+  title: 拉脱维亚
+  en: ch20-place-057
+  sub: other
+  desc: 国家/区域；艾普斯特为拉脱维亚人
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 41
+    - 41
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-058
+  title: 栅栏区
+  en: ch20-place-058
+  sub: other
+  desc: 大区域；Pale of Settlement，犹太人聚居区
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 82
+    - 82
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-059
+  title: 阿布拉姆采沃
+  en: ch20-place-059
+  sub: other
+  desc: 聚落/庄园；马蒙托夫庄园、工艺美术运动中心
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 181
+    - 181
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-060
+  title: 塔拉什基诺
+  en: ch20-place-060
+  sub: other
+  desc: 聚落/庄园；特舍妮娃公主庄园、工艺美术运动中心
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 181
+    - 181
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-061
+  title: 北极地区
+  en: ch20-place-061
+  sub: other
+  desc: 大区域；破冰船航行区域
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 226
+    - 226
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-062
+  title: 北冰洋
+  en: ch20-place-062
+  sub: other
+  desc: 海洋/区域；20 世纪 20—30 年代探险
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 226
+    - 226
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-063
+  title: 克里姆林宫
+  en: ch20-place-063
+  sub: other
+  desc: 遗址/建筑群；维斯宁兄弟以红布装饰；作为地点与建成物
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 60
+    - 60
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: place
+  slug: ch20-place-064
+  title: 冬宫
+  en: ch20-place-064
+  sub: other
+  desc: 遗址/建筑群；攻占冬宫事件发生地
+  core:
+  - - 类型
+    - place
+  - - 报告判定
+    - place
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - place
+  - other
+  src:
+  - - 60
+    - 60
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-065
+  title: 生产艺术
+  en: ch20-term-065
+  sub: design_movement；亦作 ideology
+  desc: 风格/运动；design_movement；亦作 ideology
+  core:
+  - - 原文别名
+    - 风格/运动
+  - - 报告判定
+    - design_movement；亦作 ideology
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - design_movement；亦作 ideology
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-066
+  title: 先锋派
+  en: ch20-term-066
+  sub: concept
+  desc: 风格/运动；concept
+  core:
+  - - 原文别名
+    - 风格/运动
+  - - 报告判定
+    - concept
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept
+  src:
+  - - 74
+    - 74
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-067
+  title: 构成主义美学
+  en: ch20-term-067
+  sub: concept
+  desc: 风格/运动；concept
+  core:
+  - - 原文别名
+    - 风格/运动
+  - - 报告判定
+    - concept
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-068
+  title: 夹板
+  en: ch20-term-068
+  sub: poster_type；民间木版画/单面大报，lubok
+  desc: 图像/印刷类型；poster_type；民间木版画/单面大报，lubok
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - poster_type；民间木版画/单面大报，lubok
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - poster_type；民间木版画/单面大报，lubok
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-069
+  title: 政治漫画/讽刺画
+  en: ch20-term-069
+  sub: graphic_genre
+  desc: 图像/印刷类型；graphic_genre
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - graphic_genre
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - graphic_genre
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-070
+  title: 圣像画
+  en: ch20-term-070
+  sub: image_genre
+  desc: 图像/印刷类型；image_genre
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - image_genre
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - image_genre
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-071
+  title: 宣传海报
+  en: ch20-term-071
+  sub: poster_type
+  desc: 图像/印刷类型；poster_type
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - poster_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - poster_type
+  src:
+  - - 251
+    - 251
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-072
+  title: 电影海报
+  en: ch20-term-072
+  sub: poster_type
+  desc: 图像/印刷类型；poster_type
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - poster_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - poster_type
+  src:
+  - - 259
+    - 259
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-073
+  title: 宣传瓷器
+  en: ch20-term-073
+  sub: ceramic_type；agit-porcelain
+  desc: 图像/印刷类型；ceramic_type；agit-porcelain
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - ceramic_type；agit-porcelain
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - ceramic_type；agit-porcelain
+  src:
+  - - 66
+    - 66
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-074
+  title: 宣传列车/鼓动列车
+  en: ch20-term-074
+  sub: vehicle_type
+  desc: 图像/印刷类型；vehicle_type
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - vehicle_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - vehicle_type
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-075
+  title: 宣传船
+  en: ch20-term-075
+  sub: vehicle_type
+  desc: 图像/印刷类型；vehicle_type
+  core:
+  - - 原文别名
+    - 图像/印刷类型
+  - - 报告判定
+    - vehicle_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - vehicle_type
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-076
+  title: 工作服/生产服装
+  en: ch20-term-076
+  sub: garment_type
+  desc: 服装/纺织；garment_type
+  core:
+  - - 原文别名
+    - 服装/纺织
+  - - 报告判定
+    - garment_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - garment_type
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-077
+  title: 休闲服/运动服装
+  en: ch20-term-077
+  sub: garment_type
+  desc: 服装/纺织；garment_type
+  core:
+  - - 原文别名
+    - 服装/纺织
+  - - 报告判定
+    - garment_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - garment_type
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-078
+  title: 几何织物
+  en: ch20-term-078
+  sub: textile_type
+  desc: 服装/纺织；textile_type
+  core:
+  - - 原文别名
+    - 服装/纺织
+  - - 报告判定
+    - textile_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - textile_type
+  src:
+  - - 171
+    - 171
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-079
+  title: 苏维埃
+  en: ch20-term-079
+  sub: concept
+  desc: 政治/制度；concept
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - concept
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-080
+  title: 共产主义
+  en: ch20-term-080
+  sub: ideology
+  desc: 政治/制度；ideology
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - ideology
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - ideology
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-081
+  title: 社会主义
+  en: ch20-term-081
+  sub: ideology
+  desc: 政治/制度；ideology
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - ideology
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - ideology
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-082
+  title: 工农联盟
+  en: ch20-term-082
+  sub: concept
+  desc: 政治/制度；concept
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - concept
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-083
+  title: 计划经济
+  en: ch20-term-083
+  sub: economic_system
+  desc: 政治/制度；economic_system
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - economic_system
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - economic_system
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-084
+  title: 国有化
+  en: ch20-term-084
+  sub: policy
+  desc: 政治/制度；policy
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - policy
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - policy
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-085
+  title: 新经济政策
+  en: ch20-term-085
+  sub: policy；实施面见 event
+  desc: 政治/制度；policy；实施面见 event
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - policy；实施面见 event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - policy；实施面见 event
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-086
+  title: 战时共产主义
+  en: ch20-term-086
+  sub: policy；时期面见“不属于 17 类”
+  desc: 政治/制度；policy；时期面见“不属于 17 类”
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - policy；时期面见“不属于 17 类”
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - policy；时期面见“不属于 17 类”
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-087
+  title: 五年计划
+  en: ch20-term-087
+  sub: policy
+  desc: 政治/制度；policy
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - policy
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - policy
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-088
+  title: 耐普曼
+  en: ch20-term-088
+  sub: social_class
+  desc: 政治/制度；social_class
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - social_class
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - social_class
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-089
+  title: 格拉奇
+  en: ch20-term-089
+  sub: concept；行政机构类型
+  desc: 政治/制度；concept；行政机构类型
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - concept；行政机构类型
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept；行政机构类型
+  src:
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-090
+  title: 托拉斯
+  en: ch20-term-090
+  sub: concept；行政机构类型
+  desc: 政治/制度；concept；行政机构类型
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - concept；行政机构类型
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept；行政机构类型
+  src:
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-091
+  title: 白军
+  en: ch20-term-091
+  sub: group；无专名的军事集团标签
+  desc: 政治/制度；group；无专名的军事集团标签
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - group；无专名的军事集团标签
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - group；无专名的军事集团标签
+  src:
+  - - 58
+    - 58
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-092
+  title: 鼓动宣传
+  en: ch20-term-092
+  sub: concept；agitprop
+  desc: 政治/制度；concept；agitprop
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - concept；agitprop
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept；agitprop
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-093
+  title: 政治教育
+  en: ch20-term-093
+  sub: policy
+  desc: 政治/制度；policy
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - policy
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - policy
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-094
+  title: 扫盲
+  en: ch20-term-094
+  sub: campaign
+  desc: 政治/制度；campaign
+  core:
+  - - 原文别名
+    - 政治/制度
+  - - 报告判定
+    - campaign
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - campaign
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-095
+  title: 工业设计
+  en: ch20-term-095
+  sub: profession
+  desc: 生产/职业；profession
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - profession
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - profession
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-096
+  title: 平面设计
+  en: ch20-term-096
+  sub: profession
+  desc: 生产/职业；profession
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - profession
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - profession
+  src:
+  - - 330
+    - 330
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-097
+  title: 展览设计
+  en: ch20-term-097
+  sub: profession
+  desc: 生产/职业；profession
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - profession
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - profession
+  src:
+  - - 212
+    - 212
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-098
+  title: 舞台设计
+  en: ch20-term-098
+  sub: profession
+  desc: 生产/职业；profession
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - profession
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - profession
+  src:
+  - - 58
+    - 58
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-099
+  title: 艺术家—制造商
+  en: ch20-term-099
+  sub: role
+  desc: 生产/职业；role
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - role
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - role
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-100
+  title: 广告的建造者
+  en: ch20-term-100
+  sub: role；自称
+  desc: 生产/职业；role；自称
+  core:
+  - - 原文别名
+    - 生产/职业
+  - - 报告判定
+    - role；自称
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - role；自称
+  src:
+  - - 236
+    - 236
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-101
+  title: 工人俱乐部
+  en: ch20-term-101
+  sub: building_type
+  desc: 空间类型；building_type
+  core:
+  - - 原文别名
+    - 空间类型
+  - - 报告判定
+    - building_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - building_type
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-102
+  title: 生物力学
+  en: ch20-term-102
+  sub: technology；表演技巧
+  desc: 技术/方法名；technology；表演技巧
+  core:
+  - - 原文别名
+    - 技术/方法名
+  - - 报告判定
+    - technology；表演技巧
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - technology；表演技巧
+  src:
+  - - 198
+    - 198
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-103
+  title: 蒙太奇
+  en: ch20-term-103
+  sub: technology；跨章复用（第 21 章归 procedure）
+  desc: 技术/方法名；technology；跨章复用（第 21 章归 procedure）
+  core:
+  - - 原文别名
+    - 技术/方法名
+  - - 报告判定
+    - technology；跨章复用（第 21 章归 procedure）
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - technology；跨章复用（第 21 章归 procedure）
+  src:
+  - - 257
+    - 257
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-104
+  title: 平版印刷术
+  en: ch20-term-104
+  sub: technology；彩色平版印刷的具体操作见 procedure
+  desc: 技术/方法名；technology；彩色平版印刷的具体操作见 procedure
+  core:
+  - - 原文别名
+    - 技术/方法名
+  - - 报告判定
+    - technology；彩色平版印刷的具体操作见 procedure
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - technology；彩色平版印刷的具体操作见 procedure
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-105
+  title: 亚麻油毡版画
+  en: ch20-term-105
+  sub: technology；版种名，刻印操作见 procedure
+  desc: 技术/方法名；technology；版种名，刻印操作见 procedure
+  core:
+  - - 原文别名
+    - 技术/方法名
+  - - 报告判定
+    - technology；版种名，刻印操作见 procedure
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - technology；版种名，刻印操作见 procedure
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-106
+  title: 电气化
+  en: ch20-term-106
+  sub: technology
+  desc: 技术/方法名；technology
+  core:
+  - - 原文别名
+    - 技术/方法名
+  - - 报告判定
+    - technology
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - technology
+  src:
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-107
+  title: 破冰船
+  en: ch20-term-107
+  sub: ship_type
+  desc: 交通类型；ship_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - ship_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - ship_type
+  src:
+  - - 226
+    - 226
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-108
+  title: 直升机
+  en: ch20-term-108
+  sub: aircraft_type
+  desc: 交通类型；aircraft_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - aircraft_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - aircraft_type
+  src:
+  - - 218
+    - 218
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-109
+  title: 单翼飞机
+  en: ch20-term-109
+  sub: aircraft_type
+  desc: 交通类型；aircraft_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - aircraft_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - aircraft_type
+  src:
+  - - 222
+    - 222
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-110
+  title: 客机
+  en: ch20-term-110
+  sub: aircraft_type
+  desc: 交通类型；aircraft_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - aircraft_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - aircraft_type
+  src:
+  - - 222
+    - 222
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-111
+  title: 卡车
+  en: ch20-term-111
+  sub: vehicle_type
+  desc: 交通类型；vehicle_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - vehicle_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - vehicle_type
+  src:
+  - - 208
+    - 208
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-112
+  title: 拖拉机
+  en: ch20-term-112
+  sub: vehicle_type
+  desc: 交通类型；vehicle_type
+  core:
+  - - 原文别名
+    - 交通类型
+  - - 报告判定
+    - vehicle_type
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - vehicle_type
+  src:
+  - - 224
+    - 224
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: proun
+  title: Proun
+  en: Proun
+  sub: concept；“新艺术项目”
+  desc: 概念；concept；“新艺术项目”
+  core:
+  - - 原文别名
+    - 概念
+  - - 报告判定
+    - concept；“新艺术项目”
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept；“新艺术项目”
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: term
+  slug: ch20-term-114
+  title: “同步”的书
+  en: ch20-term-114
+  sub: concept
+  desc: 概念；concept
+  core:
+  - - 原文别名
+    - 概念
+  - - 报告判定
+    - concept
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - term
+  - concept
+  src:
+  - - 95
+    - 95
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch20-procedure-117
+  title: 彩色平版印刷
+  en: ch20-procedure-117
+  sub: craft
+  desc: 石版分色套印；艾普斯特、莫尔、电影海报主要复制途径
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - procedure
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: procedure
+  slug: ch20-procedure-118
+  title: 亚麻油毡版印
+  en: ch20-procedure-118
+  sub: craft
+  desc: 刻版、上墨、手印；罗斯塔之窗与儿童书籍
+  core:
+  - - 类型
+    - procedure
+  - - 报告判定
+    - procedure
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - procedure
+  - other
+  src:
+  - - 58
+    - 58
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-135
+  title: 1905 年革命
+  en: ch20-event-135
+  sub: other
+  desc: 1905—1907；反沙皇运动；原文以 1907 年讽刺期刊被禁为尾声
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-136
+  title: 血腥周日
+  en: ch20-event-136
+  sub: other
+  desc: 1905-01；游行至沙皇住所遭扫射
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-138
+  title: 十月革命
+  en: ch20-event-138
+  sub: other
+  desc: 1917-10；临时政府垮台，布尔什维克掌权；跨章复用（glossary）
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-139
+  title: 攻占冬宫
+  en: ch20-event-139
+  sub: other
+  desc: 1917；后被反复重演；原文与“迫使沙皇退位”并提
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 60
+    - 60
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-141
+  title: 战时共产主义
+  en: ch20-event-141
+  sub: other
+  desc: 1918—1921；内战时期经济政策；原文以“时期”称之，事件义取政策实施段
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-142
+  title: 第一次世界大战
+  en: ch20-event-142
+  sub: other
+  desc: 1914—1918；仅作背景：招募海报先例、帝国空军轰炸机；跨章复用（glossary）
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-145
+  title: 纪念碑宣传计划
+  en: ch20-event-145
+  sub: other
+  desc: 1918-04；列宁发起，拆沙皇纪念碑换革命英雄雕像
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 29
+    - 29
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: rsfsr
+  title: RSFSR 第一部宪法公布
+  en: RSFSR
+  sub: other
+  desc: 1918-07；公布锤子与镰刀图案
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: svomas-2
+  title: SVOMAS 成立
+  en: SVOMAS
+  sub: other
+  desc: 1918；两所艺术学校合并
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-151
+  title: 第一届全俄艺术与生产会议
+  en: ch20-event-151
+  sub: other
+  desc: 1919；艺术部组织
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-153
+  title: 美术、雕塑与建筑的结合体成立
+  en: ch20-event-153
+  sub: other
+  desc: 1919；Zhivskul'ptarkh，罗德琴科等加入后更名
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: vkhutemas-2
+  title: Vkhutemas 建立法令
+  en: Vkhutemas
+  sub: other
+  desc: 1920-11-29；列宁签署
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-161
+  title: 新经济政策开始
+  en: ch20-event-161
+  sub: other
+  desc: 1921；允许资本主义小幅度回归；实施面
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 212
+    - 212
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-164
+  title: 全联盟农业展览会
+  en: ch20-event-164
+  sub: other
+  desc: 1923；埃克斯特领导展馆装饰
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 212
+    - 212
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-170
+  title: 《左派艺术》停办
+  en: ch20-event-170
+  sub: other
+  desc: 1925；改出《新左派艺术》
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 296
+    - 296
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-173
+  title: 全联盟印刷展览
+  en: ch20-event-173
+  sub: other
+  desc: 1927；利西茨基设计
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 214
+    - 214
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ch20-event-174
+  title: 第一个五年计划启动
+  en: ch20-event-174
+  sub: other
+  desc: 1928；政治气候转变，前卫时期结束
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 131
+    - 131
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: vkhutemas-3
+  title: Vkhutemas 关闭
+  en: Vkhutemas
+  sub: other
+  desc: 1930；系科改为独立学院或并入他校
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: event
+  slug: ant
+  title: ANT-1 完工
+  en: ANT
+  sub: other
+  desc: 1923；单座木质金属混合结构
+  core:
+  - - 类型
+    - event
+  - - 报告判定
+    - event
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - event
+  - other
+  src:
+  - - 222
+    - 222
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch20-polity-184
+  title: 俄罗斯苏维埃联邦社会主义共和国
+  en: ch20-polity-184
+  sub: republic
+  desc: 1918—原文未载（加入 USSR 前）；简称 RSFSR；1918 年第一部宪法；跨章复用（glossary）；原文英文误作 “Russian Soviet Federal Socialist Republic”
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - republic
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - polity
+  - republic
+  src:
+  - - 27
+    - 27
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: polity
+  slug: ch20-polity-185
+  title: 苏维埃社会主义共和国联盟
+  en: ch20-polity-185
+  sub: federation
+  desc: 成立年原文未载—1991（原文未载终点）；简称 USSR；1924 年第一部宪法；跨章复用（glossary）
+  core:
+  - - 类型
+    - polity
+  - - 报告判定
+    - federation
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - polity
+  - federation
+  src:
+  - - 27
+    - 27
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: device
+  slug: ch20-device-189
+  title: 双叶旋翼直升机
+  en: ch20-device-189
+  sub: vehicle
+  desc: 西科斯基，1909，第一架试验性
+  core:
+  - - 类型
+    - device
+  - - 报告判定
+    - vehicle
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - device
+  - vehicle
+  src:
+  - - 218
+    - 218
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-194
+  title: 构成主义
+  en: ch20-movement-194
+  sub: design_movement
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - design_movement
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - design_movement
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-195
+  title: 至上主义
+  en: ch20-movement-195
+  sub: design_movement
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - design_movement
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - design_movement
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-196
+  title: 俄国未来主义
+  en: ch20-movement-196
+  sub: style
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - style
+  src:
+  - - 82
+    - 82
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-197
+  title: 立体派
+  en: ch20-movement-197
+  sub: style
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - style
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-198
+  title: 现实主义
+  en: ch20-movement-198
+  sub: style
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - style
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-199
+  title: 资产阶级现实主义
+  en: ch20-movement-199
+  sub: style
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - style
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文
+- t: movement
+  slug: ch20-movement-200
+  title: 超图风格
+  en: ch20-movement-200
+  sub: style
+  desc: term 组表：风格/运动
+  core:
+  - - 类型
+    - movement
+  - - 报告判定
+    - style
+  - - 章节
+    - 第20章 苏联（1905—1928） 十七类知识元细分
+  tags:
+  - 第20章
+  - movement
+  - style
+  src:
+  - - 242
+    - 242
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告主表，desc 未逐句回核原文

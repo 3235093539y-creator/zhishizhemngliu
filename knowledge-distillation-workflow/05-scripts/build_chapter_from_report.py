@@ -296,7 +296,7 @@ def clean_title(title: str, en: str) -> str:
         return title
     # 去掉不含拉丁字母的中文括注
     title = re.sub(r"（[^A-Za-zÀ-ÿ]*）\s*$", "", title).strip()
-    if en and en not in title:
+    if en and not re.match(r"^ch\d{2}-", en) and en not in title:
         return f"{title}（{en}）"
     return title
 

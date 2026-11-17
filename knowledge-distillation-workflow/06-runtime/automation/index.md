@@ -7,11 +7,11 @@
 
 - Batch directories: `7`
 - Files: `67`
-- Size: `2569162` bytes
+- Size: `3061065` bytes
 
 ## Retention Signals
 
-- Large files (>= 524288 bytes): `0`
+- Large files (>= 524288 bytes): `1`
 - Exact duplicate groups: `0`
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-17T21:48:33",
+  "timestamp": "2026-11-17T21:58:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 2925,
+    "total_units": 6167,
     "type_coverage": "16/17",
     "base_type_coverage": "16/17",
     "structure_node_coverage": "4/6",
@@ -30,30 +30,30 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 2925,
-    "complete_assignments": 2925,
+    "total_units": 6167,
+    "complete_assignments": 6167,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "2925/2925",
-      "primary_dimension": "2925/2925",
-      "primary_theme": "2925/2925",
-      "topic_memberships": "2925/2925"
+      "primary_domain": "6167/6167",
+      "primary_dimension": "6167/6167",
+      "primary_theme": "6167/6167",
+      "topic_memberships": "6167/6167"
     }
   },
   "counts_by_type": {
-    "persons": 674,
-    "institutions": 449,
-    "places": 418,
-    "polities": 269,
-    "works": 171,
-    "publications": 326,
-    "terms": 278,
-    "procedures": 112,
-    "events": 82,
+    "persons": 1469,
+    "institutions": 969,
+    "places": 764,
+    "polities": 576,
+    "works": 330,
+    "publications": 731,
+    "terms": 599,
+    "procedures": 198,
+    "events": 214,
     "carriers": 4,
-    "devices": 51,
-    "periods": 13,
-    "movements": 65,
+    "devices": 135,
+    "periods": 20,
+    "movements": 145,
     "genres": 0,
     "symbols": 7,
     "series": 4,
@@ -1679,6 +1679,1390 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/ch18-place-017.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-018.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-019.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-020.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-021.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-022.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-023.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-024.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-025.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-026.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-027.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-028.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-029.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-030.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-031.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-032.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-033.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-034.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-035.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-036.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-037.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-038.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-039.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-040.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-041.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-042.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-043.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-044.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-045.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-046.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-047.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-048.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-049.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-050.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch18-place-051.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-078.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-079.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-080.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-081.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-082.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-083.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-084.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-085.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-086.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-087.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-088.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-089.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch19-place-090.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-043.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-044.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-045.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-046.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-047.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-048.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-049.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-050.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-051.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-052.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-053.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-054.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-055.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-056.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-057.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-058.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-059.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-060.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-061.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-062.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-063.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch20-place-064.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-001.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-002.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-003.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-004.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-005.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-006.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-007.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-008.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-009.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-010.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-011.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-012.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-013.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-014.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-015.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-016.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-017.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-018.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-019.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-020.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-021.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-022.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-023.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-024.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-025.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-026.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-027.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-028.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-029.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-030.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-031.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-032.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-033.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-034.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-035.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-036.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-037.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-038.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-039.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-040.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-041.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-042.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-043.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-044.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-045.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-046.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-047.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-048.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-049.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-050.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-051.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-052.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-053.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-054.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-055.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-056.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-057.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-058.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-059.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-060.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-061.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-063.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-064.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-065.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-067.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-068.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-069.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-070.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-071.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-072.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-073.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-074.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-075.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-076.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-077.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-078.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-079.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-080.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch25-place-081.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-410.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-411.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-412.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-413.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-414.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-415.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-416.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-417.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-418.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-419.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-420.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-421.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-422.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-423.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-424.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-425.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-426.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-427.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-428.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-429.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-430.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-431.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-435.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-436.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-437.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-438.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-439.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-440.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-441.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-442.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-444.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-445.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-446.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch28-place-447.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-006.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-007.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-008.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-009.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-010.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-011.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-012.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-013.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-014.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-015.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-016.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-017.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-018.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-019.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-020.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-021.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-022.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-023.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-024.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-025.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-026.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-027.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-028.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-029.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-030.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-031.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-032.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-033.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-034.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-035.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-036.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-037.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-038.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-039.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-040.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-041.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-042.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-043.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-044.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-045.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-046.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-047.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-048.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-049.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch29-place-055.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-312.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-313.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-314.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-315.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-316.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-317.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-318.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-319.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-320.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-321.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-322.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-323.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-324.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-325.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-326.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-327.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-328.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-329.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-330.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-331.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-332.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-333.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-334.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-335.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-336.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-337.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-338.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-339.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-340.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-341.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-342.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-343.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-344.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-345.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-346.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-347.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-348.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-349.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-350.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-351.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-352.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-353.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-354.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-355.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-356.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-357.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-358.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-359.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-360.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-361.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-362.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-363.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-364.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch36-place-365.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-610.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-611.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-612.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-613.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-614.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-615.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-616.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-617.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-618.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-619.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-620.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-621.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-622.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-623.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-624.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-625.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-626.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-627.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-628.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-629.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-630.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-631.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-632.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-633.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-634.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-635.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-636.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-637.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-638.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-639.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-640.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-641.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-642.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-643.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-644.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-645.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-646.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-647.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-648.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-649.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-650.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-651.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-652.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-653.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-654.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-656.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-657.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-658.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-659.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-660.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-661.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-662.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-663.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-664.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-665.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-666.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-667.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-668.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-669.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-670.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-671.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-672.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-673.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ch37-place-674.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/chile.md",
         "field": "modern_name"
       },
@@ -1752,120 +3136,120 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 393
+    "warning_count": 739
   },
   "type_body_coverage": {
     "person": {
-      "total": 674,
+      "total": 1469,
       "coverage": {
-        "birth_death": "1/674",
-        "nationality": "1/674",
-        "occupation": "36/674",
-        "contribution_scope": "25/674",
-        "representative_works": "4/674",
-        "associated_institutions": "0/674"
+        "birth_death": "1/1469",
+        "nationality": "1/1469",
+        "occupation": "36/1469",
+        "contribution_scope": "25/1469",
+        "representative_works": "4/1469",
+        "associated_institutions": "0/1469"
       }
     },
     "institution": {
-      "total": 449,
+      "total": 969,
       "coverage": {
-        "official_name": "0/449",
-        "institution_type": "20/449",
-        "location": "4/449",
-        "active_period": "4/449",
-        "parent_institution": "0/449",
-        "collections": "1/449"
+        "official_name": "0/969",
+        "institution_type": "20/969",
+        "location": "4/969",
+        "active_period": "4/969",
+        "parent_institution": "0/969",
+        "collections": "1/969"
       }
     },
     "place": {
-      "total": 418,
+      "total": 764,
       "coverage": {
-        "modern_name": "7/418",
-        "historical_names": "0/418",
-        "coordinates": "0/418",
-        "spatial_scope": "7/418",
-        "administrative_context": "0/418",
-        "related_events": "0/418"
+        "modern_name": "7/764",
+        "historical_names": "0/764",
+        "coordinates": "0/764",
+        "spatial_scope": "7/764",
+        "administrative_context": "0/764",
+        "related_events": "0/764"
       }
     },
     "polity": {
-      "total": 269,
+      "total": 576,
       "coverage": {
-        "polity_type": "2/269",
-        "period_active": "2/269",
-        "capital": "1/269",
-        "territory": "1/269",
-        "government_form": "1/269",
-        "sovereignty": "0/269",
-        "ruling_house": "0/269",
-        "predecessor": "0/269",
-        "successor": "0/269",
-        "related_peoples": "0/269",
-        "related_places": "0/269",
-        "related_events": "0/269"
+        "polity_type": "2/576",
+        "period_active": "2/576",
+        "capital": "1/576",
+        "territory": "1/576",
+        "government_form": "1/576",
+        "sovereignty": "0/576",
+        "ruling_house": "0/576",
+        "predecessor": "0/576",
+        "successor": "0/576",
+        "related_peoples": "0/576",
+        "related_places": "0/576",
+        "related_events": "0/576"
       }
     },
     "work": {
-      "total": 171,
+      "total": 330,
       "coverage": {
-        "title_original": "0/171",
-        "creator": "11/171",
-        "year": "0/171",
-        "medium": "0/171",
-        "format": "0/171",
-        "collection": "0/171",
-        "image_assets": "0/171",
-        "visual_features": "0/171"
+        "title_original": "0/330",
+        "creator": "11/330",
+        "year": "0/330",
+        "medium": "0/330",
+        "format": "0/330",
+        "collection": "0/330",
+        "image_assets": "0/330",
+        "visual_features": "0/330"
       }
     },
     "publication": {
-      "total": 326,
+      "total": 731,
       "coverage": {
-        "title_original": "1/326",
-        "author": "25/326",
-        "publication_year": "6/326",
-        "publisher": "10/326",
-        "doi": "0/326",
-        "isbn": "0/326",
-        "worldcat": "0/326",
-        "archive_url": "0/326",
-        "edition": "0/326"
+        "title_original": "1/731",
+        "author": "25/731",
+        "publication_year": "6/731",
+        "publisher": "10/731",
+        "doi": "0/731",
+        "isbn": "0/731",
+        "worldcat": "0/731",
+        "archive_url": "0/731",
+        "edition": "0/731"
       }
     },
     "term": {
-      "total": 278,
+      "total": 599,
       "coverage": {
-        "term_original": "11/278",
-        "name_zh": "11/278",
-        "definition": "12/278",
-        "scope_note": "1/278",
-        "broader_terms": "0/278",
-        "narrower_terms": "0/278",
-        "related_terms": "2/278"
+        "term_original": "11/599",
+        "name_zh": "11/599",
+        "definition": "12/599",
+        "scope_note": "1/599",
+        "broader_terms": "0/599",
+        "narrower_terms": "0/599",
+        "related_terms": "2/599"
       }
     },
     "procedure": {
-      "total": 112,
+      "total": 198,
       "coverage": {
-        "action_name": "0/112",
-        "steps": "0/112",
-        "inputs": "0/112",
-        "outputs": "0/112",
-        "constraints": "0/112",
-        "example_works": "0/112",
-        "historical_context": "0/112"
+        "action_name": "0/198",
+        "steps": "0/198",
+        "inputs": "0/198",
+        "outputs": "0/198",
+        "constraints": "0/198",
+        "example_works": "0/198",
+        "historical_context": "0/198"
       }
     },
     "event": {
-      "total": 82,
+      "total": 214,
       "coverage": {
-        "date": "15/82",
-        "location": "8/82",
-        "participants": "1/82",
-        "cause": "1/82",
-        "result": "11/82",
-        "associated_works": "0/82",
-        "source_basis": "0/82"
+        "date": "15/214",
+        "location": "8/214",
+        "participants": "1/214",
+        "cause": "1/214",
+        "result": "11/214",
+        "associated_works": "0/214",
+        "source_basis": "0/214"
       }
     },
     "carrier": {
@@ -1879,33 +3263,33 @@
       }
     },
     "device": {
-      "total": 51,
+      "total": 135,
       "coverage": {
-        "device_type": "0/51",
-        "inventor": "0/51",
-        "year": "0/51",
-        "power_source": "0/51",
-        "related_works": "0/51"
+        "device_type": "0/135",
+        "inventor": "0/135",
+        "year": "0/135",
+        "power_source": "0/135",
+        "related_works": "0/135"
       }
     },
     "period": {
-      "total": 13,
+      "total": 20,
       "coverage": {
-        "period_type": "0/13",
-        "start_year": "0/13",
-        "end_year": "0/13",
-        "region": "0/13",
-        "related_events": "0/13"
+        "period_type": "0/20",
+        "start_year": "0/20",
+        "end_year": "0/20",
+        "region": "0/20",
+        "related_events": "0/20"
       }
     },
     "movement": {
-      "total": 65,
+      "total": 145,
       "coverage": {
-        "movement_type": "0/65",
-        "period_active": "0/65",
-        "key_persons": "0/65",
-        "key_works": "0/65",
-        "key_publications": "0/65"
+        "movement_type": "0/145",
+        "period_active": "0/145",
+        "key_persons": "0/145",
+        "key_works": "0/145",
+        "key_publications": "0/145"
       }
     },
     "symbol": {
@@ -1966,6 +3350,102 @@
       "persons/ch15-person-057.md",
       "persons/ch15-person-058.md",
       "persons/ch15-person-060.md"
+    ],
+    "ch19-person": [
+      "persons/ch19-person-001.md",
+      "persons/ch19-person-035.md",
+      "persons/ch19-person-036.md",
+      "persons/ch19-person-037.md",
+      "persons/ch19-person-038.md",
+      "persons/ch19-person-039.md",
+      "persons/ch19-person-042.md",
+      "persons/ch19-person-043.md",
+      "persons/ch19-person-047.md",
+      "persons/ch19-person-048.md"
+    ],
+    "ch28-person": [
+      "persons/ch28-person-048.md",
+      "persons/ch28-person-217.md"
+    ],
+    "ch36-person": [
+      "persons/ch36-person-012.md",
+      "persons/ch36-person-017.md",
+      "persons/ch36-person-018.md",
+      "persons/ch36-person-019.md",
+      "persons/ch36-person-020.md",
+      "persons/ch36-person-021.md",
+      "persons/ch36-person-025.md",
+      "persons/ch36-person-031.md",
+      "persons/ch36-person-038.md",
+      "persons/ch36-person-040.md",
+      "persons/ch36-person-044.md",
+      "persons/ch36-person-045.md",
+      "persons/ch36-person-046.md",
+      "persons/ch36-person-050.md",
+      "persons/ch36-person-051.md",
+      "persons/ch36-person-052.md",
+      "persons/ch36-person-053.md",
+      "persons/ch36-person-056.md",
+      "persons/ch36-person-057.md",
+      "persons/ch36-person-067.md",
+      "persons/ch36-person-068.md",
+      "persons/ch36-person-070.md",
+      "persons/ch36-person-072.md",
+      "persons/ch36-person-073.md",
+      "persons/ch36-person-078.md",
+      "persons/ch36-person-079.md",
+      "persons/ch36-person-080.md",
+      "persons/ch36-person-083.md",
+      "persons/ch36-person-089.md",
+      "persons/ch36-person-090.md",
+      "persons/ch36-person-091.md",
+      "persons/ch36-person-092.md",
+      "persons/ch36-person-093.md",
+      "persons/ch36-person-099.md",
+      "persons/ch36-person-100.md",
+      "persons/ch36-person-102.md",
+      "persons/ch36-person-103.md",
+      "persons/ch36-person-104.md",
+      "persons/ch36-person-105.md",
+      "persons/ch36-person-109.md",
+      "persons/ch36-person-110.md",
+      "persons/ch36-person-111.md",
+      "persons/ch36-person-112.md",
+      "persons/ch36-person-113.md",
+      "persons/ch36-person-114.md",
+      "persons/ch36-person-115.md",
+      "persons/ch36-person-116.md",
+      "persons/ch36-person-119.md",
+      "persons/ch36-person-120.md",
+      "persons/ch36-person-121.md",
+      "persons/ch36-person-122.md",
+      "persons/ch36-person-123.md",
+      "persons/ch36-person-125.md",
+      "persons/ch36-person-126.md",
+      "persons/ch36-person-127.md",
+      "persons/ch36-person-128.md",
+      "persons/ch36-person-129.md",
+      "persons/ch36-person-130.md",
+      "persons/ch36-person-131.md",
+      "persons/ch36-person-132.md",
+      "persons/ch36-person-133.md",
+      "persons/ch36-person-134.md",
+      "persons/ch36-person-135.md",
+      "persons/ch36-person-149.md",
+      "persons/ch36-person-150.md",
+      "persons/ch36-person-152.md",
+      "persons/ch36-person-162.md",
+      "persons/ch36-person-164.md",
+      "persons/ch36-person-169.md",
+      "persons/ch36-person-177.md"
+    ],
+    "ch37-person": [
+      "persons/ch37-person-231.md",
+      "persons/ch37-person-232.md",
+      "persons/ch37-person-234.md",
+      "persons/ch37-person-235.md",
+      "persons/ch37-person-348.md",
+      "persons/ch37-person-350.md"
     ],
     "ch08-institution": [
       "institutions/ch08-institution-109.md",
@@ -2116,6 +3596,202 @@
       "institutions/ch15-institution-107.md",
       "institutions/ch15-institution-108.md",
       "institutions/ch15-institution-112.md"
+    ],
+    "ch19-institution": [
+      "institutions/ch19-institution-057.md",
+      "institutions/ch19-institution-061.md",
+      "institutions/ch19-institution-062.md",
+      "institutions/ch19-institution-063.md",
+      "institutions/ch19-institution-064.md",
+      "institutions/ch19-institution-065.md",
+      "institutions/ch19-institution-066.md",
+      "institutions/ch19-institution-067.md",
+      "institutions/ch19-institution-068.md",
+      "institutions/ch19-institution-069.md",
+      "institutions/ch19-institution-072.md",
+      "institutions/ch19-institution-074.md",
+      "institutions/ch19-institution-076.md",
+      "institutions/ch19-institution-077.md"
+    ],
+    "ch20-institution": [
+      "institutions/ch20-institution-024.md",
+      "institutions/ch20-institution-027.md"
+    ],
+    "ch36-institution": [
+      "institutions/ch36-institution-179.md",
+      "institutions/ch36-institution-181.md",
+      "institutions/ch36-institution-183.md",
+      "institutions/ch36-institution-184.md",
+      "institutions/ch36-institution-185.md",
+      "institutions/ch36-institution-186.md",
+      "institutions/ch36-institution-188.md",
+      "institutions/ch36-institution-189.md",
+      "institutions/ch36-institution-190.md",
+      "institutions/ch36-institution-193.md",
+      "institutions/ch36-institution-196.md",
+      "institutions/ch36-institution-199.md",
+      "institutions/ch36-institution-201.md",
+      "institutions/ch36-institution-203.md",
+      "institutions/ch36-institution-204.md",
+      "institutions/ch36-institution-205.md",
+      "institutions/ch36-institution-207.md",
+      "institutions/ch36-institution-208.md",
+      "institutions/ch36-institution-209.md",
+      "institutions/ch36-institution-215.md",
+      "institutions/ch36-institution-216.md",
+      "institutions/ch36-institution-217.md",
+      "institutions/ch36-institution-218.md",
+      "institutions/ch36-institution-219.md",
+      "institutions/ch36-institution-220.md",
+      "institutions/ch36-institution-221.md",
+      "institutions/ch36-institution-222.md",
+      "institutions/ch36-institution-223.md",
+      "institutions/ch36-institution-224.md",
+      "institutions/ch36-institution-226.md",
+      "institutions/ch36-institution-227.md",
+      "institutions/ch36-institution-228.md",
+      "institutions/ch36-institution-237.md",
+      "institutions/ch36-institution-243.md",
+      "institutions/ch36-institution-245.md",
+      "institutions/ch36-institution-251.md",
+      "institutions/ch36-institution-252.md",
+      "institutions/ch36-institution-253.md",
+      "institutions/ch36-institution-255.md",
+      "institutions/ch36-institution-262.md",
+      "institutions/ch36-institution-269.md",
+      "institutions/ch36-institution-270.md",
+      "institutions/ch36-institution-271.md",
+      "institutions/ch36-institution-274.md",
+      "institutions/ch36-institution-275.md",
+      "institutions/ch36-institution-276.md",
+      "institutions/ch36-institution-277.md",
+      "institutions/ch36-institution-278.md",
+      "institutions/ch36-institution-282.md",
+      "institutions/ch36-institution-283.md",
+      "institutions/ch36-institution-284.md",
+      "institutions/ch36-institution-286.md",
+      "institutions/ch36-institution-294.md",
+      "institutions/ch36-institution-295.md",
+      "institutions/ch36-institution-296.md",
+      "institutions/ch36-institution-297.md",
+      "institutions/ch36-institution-298.md",
+      "institutions/ch36-institution-299.md",
+      "institutions/ch36-institution-300.md",
+      "institutions/ch36-institution-301.md",
+      "institutions/ch36-institution-302.md",
+      "institutions/ch36-institution-303.md",
+      "institutions/ch36-institution-304.md",
+      "institutions/ch36-institution-305.md",
+      "institutions/ch36-institution-306.md",
+      "institutions/ch36-institution-311.md"
+    ],
+    "ch37-institution": [
+      "institutions/ch37-institution-357.md",
+      "institutions/ch37-institution-363.md",
+      "institutions/ch37-institution-370.md",
+      "institutions/ch37-institution-371.md",
+      "institutions/ch37-institution-373.md",
+      "institutions/ch37-institution-374.md",
+      "institutions/ch37-institution-375.md",
+      "institutions/ch37-institution-376.md",
+      "institutions/ch37-institution-377.md",
+      "institutions/ch37-institution-380.md",
+      "institutions/ch37-institution-382.md",
+      "institutions/ch37-institution-386.md",
+      "institutions/ch37-institution-388.md",
+      "institutions/ch37-institution-389.md",
+      "institutions/ch37-institution-390.md",
+      "institutions/ch37-institution-398.md",
+      "institutions/ch37-institution-405.md",
+      "institutions/ch37-institution-407.md",
+      "institutions/ch37-institution-408.md",
+      "institutions/ch37-institution-409.md",
+      "institutions/ch37-institution-410.md",
+      "institutions/ch37-institution-411.md",
+      "institutions/ch37-institution-412.md",
+      "institutions/ch37-institution-414.md",
+      "institutions/ch37-institution-416.md",
+      "institutions/ch37-institution-417.md",
+      "institutions/ch37-institution-422.md",
+      "institutions/ch37-institution-423.md",
+      "institutions/ch37-institution-425.md",
+      "institutions/ch37-institution-428.md",
+      "institutions/ch37-institution-430.md",
+      "institutions/ch37-institution-435.md",
+      "institutions/ch37-institution-437.md",
+      "institutions/ch37-institution-441.md",
+      "institutions/ch37-institution-442.md",
+      "institutions/ch37-institution-443.md",
+      "institutions/ch37-institution-444.md",
+      "institutions/ch37-institution-447.md",
+      "institutions/ch37-institution-451.md",
+      "institutions/ch37-institution-453.md",
+      "institutions/ch37-institution-460.md",
+      "institutions/ch37-institution-462.md",
+      "institutions/ch37-institution-464.md",
+      "institutions/ch37-institution-465.md",
+      "institutions/ch37-institution-466.md",
+      "institutions/ch37-institution-468.md",
+      "institutions/ch37-institution-469.md",
+      "institutions/ch37-institution-470.md",
+      "institutions/ch37-institution-472.md",
+      "institutions/ch37-institution-475.md",
+      "institutions/ch37-institution-476.md",
+      "institutions/ch37-institution-479.md",
+      "institutions/ch37-institution-481.md",
+      "institutions/ch37-institution-482.md",
+      "institutions/ch37-institution-488.md",
+      "institutions/ch37-institution-490.md",
+      "institutions/ch37-institution-492.md",
+      "institutions/ch37-institution-497.md",
+      "institutions/ch37-institution-500.md",
+      "institutions/ch37-institution-501.md",
+      "institutions/ch37-institution-502.md",
+      "institutions/ch37-institution-503.md",
+      "institutions/ch37-institution-504.md",
+      "institutions/ch37-institution-507.md",
+      "institutions/ch37-institution-509.md",
+      "institutions/ch37-institution-510.md",
+      "institutions/ch37-institution-511.md",
+      "institutions/ch37-institution-513.md",
+      "institutions/ch37-institution-515.md",
+      "institutions/ch37-institution-516.md",
+      "institutions/ch37-institution-517.md",
+      "institutions/ch37-institution-519.md",
+      "institutions/ch37-institution-520.md",
+      "institutions/ch37-institution-523.md",
+      "institutions/ch37-institution-524.md",
+      "institutions/ch37-institution-525.md",
+      "institutions/ch37-institution-526.md",
+      "institutions/ch37-institution-529.md",
+      "institutions/ch37-institution-531.md",
+      "institutions/ch37-institution-532.md",
+      "institutions/ch37-institution-533.md",
+      "institutions/ch37-institution-534.md",
+      "institutions/ch37-institution-535.md",
+      "institutions/ch37-institution-536.md",
+      "institutions/ch37-institution-537.md",
+      "institutions/ch37-institution-538.md",
+      "institutions/ch37-institution-539.md",
+      "institutions/ch37-institution-541.md",
+      "institutions/ch37-institution-543.md",
+      "institutions/ch37-institution-544.md",
+      "institutions/ch37-institution-570.md",
+      "institutions/ch37-institution-574.md",
+      "institutions/ch37-institution-575.md",
+      "institutions/ch37-institution-576.md",
+      "institutions/ch37-institution-579.md",
+      "institutions/ch37-institution-580.md",
+      "institutions/ch37-institution-581.md",
+      "institutions/ch37-institution-582.md",
+      "institutions/ch37-institution-594.md",
+      "institutions/ch37-institution-598.md",
+      "institutions/ch37-institution-601.md",
+      "institutions/ch37-institution-602.md",
+      "institutions/ch37-institution-603.md",
+      "institutions/ch37-institution-604.md",
+      "institutions/ch37-institution-606.md",
+      "institutions/ch37-institution-609.md"
     ],
     "ch08-place": [
       "places/ch08-place-136.md",
@@ -2500,6 +4176,368 @@
       "places/ch16-place-152.md",
       "places/ch16-place-153.md"
     ],
+    "ch18-place": [
+      "places/ch18-place-017.md",
+      "places/ch18-place-018.md",
+      "places/ch18-place-019.md",
+      "places/ch18-place-020.md",
+      "places/ch18-place-021.md",
+      "places/ch18-place-022.md",
+      "places/ch18-place-023.md",
+      "places/ch18-place-024.md",
+      "places/ch18-place-025.md",
+      "places/ch18-place-026.md",
+      "places/ch18-place-027.md",
+      "places/ch18-place-028.md",
+      "places/ch18-place-029.md",
+      "places/ch18-place-030.md",
+      "places/ch18-place-031.md",
+      "places/ch18-place-032.md",
+      "places/ch18-place-033.md",
+      "places/ch18-place-034.md",
+      "places/ch18-place-035.md",
+      "places/ch18-place-036.md",
+      "places/ch18-place-037.md",
+      "places/ch18-place-038.md",
+      "places/ch18-place-039.md",
+      "places/ch18-place-040.md",
+      "places/ch18-place-041.md",
+      "places/ch18-place-042.md",
+      "places/ch18-place-043.md",
+      "places/ch18-place-044.md",
+      "places/ch18-place-045.md",
+      "places/ch18-place-046.md",
+      "places/ch18-place-047.md",
+      "places/ch18-place-048.md",
+      "places/ch18-place-049.md",
+      "places/ch18-place-050.md",
+      "places/ch18-place-051.md"
+    ],
+    "ch19-place": [
+      "places/ch19-place-078.md",
+      "places/ch19-place-079.md",
+      "places/ch19-place-080.md",
+      "places/ch19-place-081.md",
+      "places/ch19-place-082.md",
+      "places/ch19-place-083.md",
+      "places/ch19-place-084.md",
+      "places/ch19-place-085.md",
+      "places/ch19-place-086.md",
+      "places/ch19-place-087.md",
+      "places/ch19-place-088.md",
+      "places/ch19-place-089.md",
+      "places/ch19-place-090.md"
+    ],
+    "ch20-place": [
+      "places/ch20-place-043.md",
+      "places/ch20-place-044.md",
+      "places/ch20-place-045.md",
+      "places/ch20-place-046.md",
+      "places/ch20-place-047.md",
+      "places/ch20-place-048.md",
+      "places/ch20-place-049.md",
+      "places/ch20-place-050.md",
+      "places/ch20-place-051.md",
+      "places/ch20-place-052.md",
+      "places/ch20-place-053.md",
+      "places/ch20-place-054.md",
+      "places/ch20-place-055.md",
+      "places/ch20-place-056.md",
+      "places/ch20-place-057.md",
+      "places/ch20-place-058.md",
+      "places/ch20-place-059.md",
+      "places/ch20-place-060.md",
+      "places/ch20-place-061.md",
+      "places/ch20-place-062.md",
+      "places/ch20-place-063.md",
+      "places/ch20-place-064.md"
+    ],
+    "ch25-place": [
+      "places/ch25-place-001.md",
+      "places/ch25-place-002.md",
+      "places/ch25-place-003.md",
+      "places/ch25-place-004.md",
+      "places/ch25-place-005.md",
+      "places/ch25-place-006.md",
+      "places/ch25-place-007.md",
+      "places/ch25-place-008.md",
+      "places/ch25-place-009.md",
+      "places/ch25-place-010.md",
+      "places/ch25-place-011.md",
+      "places/ch25-place-012.md",
+      "places/ch25-place-013.md",
+      "places/ch25-place-014.md",
+      "places/ch25-place-015.md",
+      "places/ch25-place-016.md",
+      "places/ch25-place-017.md",
+      "places/ch25-place-018.md",
+      "places/ch25-place-019.md",
+      "places/ch25-place-020.md",
+      "places/ch25-place-021.md",
+      "places/ch25-place-022.md",
+      "places/ch25-place-023.md",
+      "places/ch25-place-024.md",
+      "places/ch25-place-025.md",
+      "places/ch25-place-026.md",
+      "places/ch25-place-027.md",
+      "places/ch25-place-028.md",
+      "places/ch25-place-029.md",
+      "places/ch25-place-030.md",
+      "places/ch25-place-031.md",
+      "places/ch25-place-032.md",
+      "places/ch25-place-033.md",
+      "places/ch25-place-034.md",
+      "places/ch25-place-035.md",
+      "places/ch25-place-036.md",
+      "places/ch25-place-037.md",
+      "places/ch25-place-038.md",
+      "places/ch25-place-039.md",
+      "places/ch25-place-040.md",
+      "places/ch25-place-041.md",
+      "places/ch25-place-042.md",
+      "places/ch25-place-043.md",
+      "places/ch25-place-044.md",
+      "places/ch25-place-045.md",
+      "places/ch25-place-046.md",
+      "places/ch25-place-047.md",
+      "places/ch25-place-048.md",
+      "places/ch25-place-049.md",
+      "places/ch25-place-050.md",
+      "places/ch25-place-051.md",
+      "places/ch25-place-052.md",
+      "places/ch25-place-053.md",
+      "places/ch25-place-054.md",
+      "places/ch25-place-055.md",
+      "places/ch25-place-056.md",
+      "places/ch25-place-057.md",
+      "places/ch25-place-058.md",
+      "places/ch25-place-059.md",
+      "places/ch25-place-060.md",
+      "places/ch25-place-061.md",
+      "places/ch25-place-063.md",
+      "places/ch25-place-064.md",
+      "places/ch25-place-065.md",
+      "places/ch25-place-067.md",
+      "places/ch25-place-068.md",
+      "places/ch25-place-069.md",
+      "places/ch25-place-070.md",
+      "places/ch25-place-071.md",
+      "places/ch25-place-072.md",
+      "places/ch25-place-073.md",
+      "places/ch25-place-074.md",
+      "places/ch25-place-075.md",
+      "places/ch25-place-076.md",
+      "places/ch25-place-077.md",
+      "places/ch25-place-078.md",
+      "places/ch25-place-079.md",
+      "places/ch25-place-080.md",
+      "places/ch25-place-081.md"
+    ],
+    "ch28-place": [
+      "places/ch28-place-410.md",
+      "places/ch28-place-411.md",
+      "places/ch28-place-412.md",
+      "places/ch28-place-413.md",
+      "places/ch28-place-414.md",
+      "places/ch28-place-415.md",
+      "places/ch28-place-416.md",
+      "places/ch28-place-417.md",
+      "places/ch28-place-418.md",
+      "places/ch28-place-419.md",
+      "places/ch28-place-420.md",
+      "places/ch28-place-421.md",
+      "places/ch28-place-422.md",
+      "places/ch28-place-423.md",
+      "places/ch28-place-424.md",
+      "places/ch28-place-425.md",
+      "places/ch28-place-426.md",
+      "places/ch28-place-427.md",
+      "places/ch28-place-428.md",
+      "places/ch28-place-429.md",
+      "places/ch28-place-430.md",
+      "places/ch28-place-431.md",
+      "places/ch28-place-435.md",
+      "places/ch28-place-436.md",
+      "places/ch28-place-437.md",
+      "places/ch28-place-438.md",
+      "places/ch28-place-439.md",
+      "places/ch28-place-440.md",
+      "places/ch28-place-441.md",
+      "places/ch28-place-442.md",
+      "places/ch28-place-444.md",
+      "places/ch28-place-445.md",
+      "places/ch28-place-446.md",
+      "places/ch28-place-447.md"
+    ],
+    "ch29-place": [
+      "places/ch29-place-006.md",
+      "places/ch29-place-007.md",
+      "places/ch29-place-008.md",
+      "places/ch29-place-009.md",
+      "places/ch29-place-010.md",
+      "places/ch29-place-011.md",
+      "places/ch29-place-012.md",
+      "places/ch29-place-013.md",
+      "places/ch29-place-014.md",
+      "places/ch29-place-015.md",
+      "places/ch29-place-016.md",
+      "places/ch29-place-017.md",
+      "places/ch29-place-018.md",
+      "places/ch29-place-019.md",
+      "places/ch29-place-020.md",
+      "places/ch29-place-021.md",
+      "places/ch29-place-022.md",
+      "places/ch29-place-023.md",
+      "places/ch29-place-024.md",
+      "places/ch29-place-025.md",
+      "places/ch29-place-026.md",
+      "places/ch29-place-027.md",
+      "places/ch29-place-028.md",
+      "places/ch29-place-029.md",
+      "places/ch29-place-030.md",
+      "places/ch29-place-031.md",
+      "places/ch29-place-032.md",
+      "places/ch29-place-033.md",
+      "places/ch29-place-034.md",
+      "places/ch29-place-035.md",
+      "places/ch29-place-036.md",
+      "places/ch29-place-037.md",
+      "places/ch29-place-038.md",
+      "places/ch29-place-039.md",
+      "places/ch29-place-040.md",
+      "places/ch29-place-041.md",
+      "places/ch29-place-042.md",
+      "places/ch29-place-043.md",
+      "places/ch29-place-044.md",
+      "places/ch29-place-045.md",
+      "places/ch29-place-046.md",
+      "places/ch29-place-047.md",
+      "places/ch29-place-048.md",
+      "places/ch29-place-049.md",
+      "places/ch29-place-055.md"
+    ],
+    "ch36-place": [
+      "places/ch36-place-312.md",
+      "places/ch36-place-313.md",
+      "places/ch36-place-314.md",
+      "places/ch36-place-315.md",
+      "places/ch36-place-316.md",
+      "places/ch36-place-317.md",
+      "places/ch36-place-318.md",
+      "places/ch36-place-319.md",
+      "places/ch36-place-320.md",
+      "places/ch36-place-321.md",
+      "places/ch36-place-322.md",
+      "places/ch36-place-323.md",
+      "places/ch36-place-324.md",
+      "places/ch36-place-325.md",
+      "places/ch36-place-326.md",
+      "places/ch36-place-327.md",
+      "places/ch36-place-328.md",
+      "places/ch36-place-329.md",
+      "places/ch36-place-330.md",
+      "places/ch36-place-331.md",
+      "places/ch36-place-332.md",
+      "places/ch36-place-333.md",
+      "places/ch36-place-334.md",
+      "places/ch36-place-335.md",
+      "places/ch36-place-336.md",
+      "places/ch36-place-337.md",
+      "places/ch36-place-338.md",
+      "places/ch36-place-339.md",
+      "places/ch36-place-340.md",
+      "places/ch36-place-341.md",
+      "places/ch36-place-342.md",
+      "places/ch36-place-343.md",
+      "places/ch36-place-344.md",
+      "places/ch36-place-345.md",
+      "places/ch36-place-346.md",
+      "places/ch36-place-347.md",
+      "places/ch36-place-348.md",
+      "places/ch36-place-349.md",
+      "places/ch36-place-350.md",
+      "places/ch36-place-351.md",
+      "places/ch36-place-352.md",
+      "places/ch36-place-353.md",
+      "places/ch36-place-354.md",
+      "places/ch36-place-355.md",
+      "places/ch36-place-356.md",
+      "places/ch36-place-357.md",
+      "places/ch36-place-358.md",
+      "places/ch36-place-359.md",
+      "places/ch36-place-360.md",
+      "places/ch36-place-361.md",
+      "places/ch36-place-362.md",
+      "places/ch36-place-363.md",
+      "places/ch36-place-364.md",
+      "places/ch36-place-365.md"
+    ],
+    "ch37-place": [
+      "places/ch37-place-610.md",
+      "places/ch37-place-611.md",
+      "places/ch37-place-612.md",
+      "places/ch37-place-613.md",
+      "places/ch37-place-614.md",
+      "places/ch37-place-615.md",
+      "places/ch37-place-616.md",
+      "places/ch37-place-617.md",
+      "places/ch37-place-618.md",
+      "places/ch37-place-619.md",
+      "places/ch37-place-620.md",
+      "places/ch37-place-621.md",
+      "places/ch37-place-622.md",
+      "places/ch37-place-623.md",
+      "places/ch37-place-624.md",
+      "places/ch37-place-625.md",
+      "places/ch37-place-626.md",
+      "places/ch37-place-627.md",
+      "places/ch37-place-628.md",
+      "places/ch37-place-629.md",
+      "places/ch37-place-630.md",
+      "places/ch37-place-631.md",
+      "places/ch37-place-632.md",
+      "places/ch37-place-633.md",
+      "places/ch37-place-634.md",
+      "places/ch37-place-635.md",
+      "places/ch37-place-636.md",
+      "places/ch37-place-637.md",
+      "places/ch37-place-638.md",
+      "places/ch37-place-639.md",
+      "places/ch37-place-640.md",
+      "places/ch37-place-641.md",
+      "places/ch37-place-642.md",
+      "places/ch37-place-643.md",
+      "places/ch37-place-644.md",
+      "places/ch37-place-645.md",
+      "places/ch37-place-646.md",
+      "places/ch37-place-647.md",
+      "places/ch37-place-648.md",
+      "places/ch37-place-649.md",
+      "places/ch37-place-650.md",
+      "places/ch37-place-651.md",
+      "places/ch37-place-652.md",
+      "places/ch37-place-653.md",
+      "places/ch37-place-654.md",
+      "places/ch37-place-656.md",
+      "places/ch37-place-657.md",
+      "places/ch37-place-658.md",
+      "places/ch37-place-659.md",
+      "places/ch37-place-660.md",
+      "places/ch37-place-661.md",
+      "places/ch37-place-662.md",
+      "places/ch37-place-663.md",
+      "places/ch37-place-664.md",
+      "places/ch37-place-665.md",
+      "places/ch37-place-666.md",
+      "places/ch37-place-667.md",
+      "places/ch37-place-668.md",
+      "places/ch37-place-669.md",
+      "places/ch37-place-670.md",
+      "places/ch37-place-671.md",
+      "places/ch37-place-672.md",
+      "places/ch37-place-673.md",
+      "places/ch37-place-674.md"
+    ],
     "ch11-polity": [
       "polities/ch11-polity-162.md",
       "polities/ch11-polity-163.md",
@@ -2765,6 +4803,328 @@
       "polities/ch16-polity-320.md",
       "polities/ch16-polity-321.md"
     ],
+    "ch18-polity": [
+      "polities/ch18-polity-181.md",
+      "polities/ch18-polity-186.md",
+      "polities/ch18-polity-189.md",
+      "polities/ch18-polity-191.md",
+      "polities/ch18-polity-192.md",
+      "polities/ch18-polity-193.md",
+      "polities/ch18-polity-194.md",
+      "polities/ch18-polity-195.md",
+      "polities/ch18-polity-196.md",
+      "polities/ch18-polity-199.md",
+      "polities/ch18-polity-200.md",
+      "polities/ch18-polity-202.md",
+      "polities/ch18-polity-203.md",
+      "polities/ch18-polity-204.md",
+      "polities/ch18-polity-205.md",
+      "polities/ch18-polity-206.md",
+      "polities/ch18-polity-207.md",
+      "polities/ch18-polity-209.md",
+      "polities/ch18-polity-210.md",
+      "polities/ch18-polity-211.md",
+      "polities/ch18-polity-212.md",
+      "polities/ch18-polity-214.md",
+      "polities/ch18-polity-215.md",
+      "polities/ch18-polity-216.md",
+      "polities/ch18-polity-217.md",
+      "polities/ch18-polity-218.md",
+      "polities/ch18-polity-219.md",
+      "polities/ch18-polity-220.md",
+      "polities/ch18-polity-221.md",
+      "polities/ch18-polity-222.md",
+      "polities/ch18-polity-223.md",
+      "polities/ch18-polity-224.md",
+      "polities/ch18-polity-225.md",
+      "polities/ch18-polity-226.md",
+      "polities/ch18-polity-227.md",
+      "polities/ch18-polity-228.md",
+      "polities/ch18-polity-229.md",
+      "polities/ch18-polity-230.md",
+      "polities/ch18-polity-231.md",
+      "polities/ch18-polity-232.md",
+      "polities/ch18-polity-233.md",
+      "polities/ch18-polity-234.md"
+    ],
+    "ch19-polity": [
+      "polities/ch19-polity-196.md",
+      "polities/ch19-polity-197.md",
+      "polities/ch19-polity-198.md",
+      "polities/ch19-polity-202.md",
+      "polities/ch19-polity-203.md",
+      "polities/ch19-polity-206.md",
+      "polities/ch19-polity-207.md",
+      "polities/ch19-polity-208.md",
+      "polities/ch19-polity-211.md",
+      "polities/ch19-polity-212.md",
+      "polities/ch19-polity-232.md",
+      "polities/ch19-polity-233.md",
+      "polities/ch19-polity-234.md",
+      "polities/ch19-polity-235.md",
+      "polities/ch19-polity-236.md",
+      "polities/ch19-polity-237.md",
+      "polities/ch19-polity-238.md",
+      "polities/ch19-polity-239.md",
+      "polities/ch19-polity-240.md",
+      "polities/ch19-polity-241.md",
+      "polities/ch19-polity-242.md",
+      "polities/ch19-polity-243.md",
+      "polities/ch19-polity-244.md",
+      "polities/ch19-polity-245.md",
+      "polities/ch19-polity-246.md",
+      "polities/ch19-polity-247.md",
+      "polities/ch19-polity-248.md",
+      "polities/ch19-polity-259.md",
+      "polities/ch19-polity-260.md",
+      "polities/ch19-polity-261.md"
+    ],
+    "ch20-polity": [
+      "polities/ch20-polity-184.md",
+      "polities/ch20-polity-185.md"
+    ],
+    "ch25-polity": [
+      "polities/ch25-polity-437.md",
+      "polities/ch25-polity-438.md",
+      "polities/ch25-polity-440.md",
+      "polities/ch25-polity-443.md",
+      "polities/ch25-polity-444.md",
+      "polities/ch25-polity-445.md",
+      "polities/ch25-polity-446.md"
+    ],
+    "ch28-polity": [
+      "polities/ch28-polity-653.md",
+      "polities/ch28-polity-658.md",
+      "polities/ch28-polity-659.md",
+      "polities/ch28-polity-662.md",
+      "polities/ch28-polity-663.md",
+      "polities/ch28-polity-664.md",
+      "polities/ch28-polity-666.md",
+      "polities/ch28-polity-667.md",
+      "polities/ch28-polity-668.md",
+      "polities/ch28-polity-669.md",
+      "polities/ch28-polity-670.md",
+      "polities/ch28-polity-672.md",
+      "polities/ch28-polity-673.md",
+      "polities/ch28-polity-674.md",
+      "polities/ch28-polity-675.md",
+      "polities/ch28-polity-676.md",
+      "polities/ch28-polity-677.md",
+      "polities/ch28-polity-678.md",
+      "polities/ch28-polity-679.md",
+      "polities/ch28-polity-680.md",
+      "polities/ch28-polity-681.md",
+      "polities/ch28-polity-682.md",
+      "polities/ch28-polity-683.md",
+      "polities/ch28-polity-684.md",
+      "polities/ch28-polity-685.md",
+      "polities/ch28-polity-686.md",
+      "polities/ch28-polity-687.md",
+      "polities/ch28-polity-688.md",
+      "polities/ch28-polity-689.md",
+      "polities/ch28-polity-690.md",
+      "polities/ch28-polity-691.md",
+      "polities/ch28-polity-692.md",
+      "polities/ch28-polity-693.md",
+      "polities/ch28-polity-694.md",
+      "polities/ch28-polity-695.md",
+      "polities/ch28-polity-696.md",
+      "polities/ch28-polity-697.md",
+      "polities/ch28-polity-698.md",
+      "polities/ch28-polity-699.md",
+      "polities/ch28-polity-700.md",
+      "polities/ch28-polity-701.md",
+      "polities/ch28-polity-702.md",
+      "polities/ch28-polity-703.md",
+      "polities/ch28-polity-704.md",
+      "polities/ch28-polity-705.md",
+      "polities/ch28-polity-706.md",
+      "polities/ch28-polity-707.md",
+      "polities/ch28-polity-708.md",
+      "polities/ch28-polity-709.md",
+      "polities/ch28-polity-710.md",
+      "polities/ch28-polity-711.md",
+      "polities/ch28-polity-712.md",
+      "polities/ch28-polity-713.md",
+      "polities/ch28-polity-714.md",
+      "polities/ch28-polity-715.md",
+      "polities/ch28-polity-718.md",
+      "polities/ch28-polity-719.md",
+      "polities/ch28-polity-721.md",
+      "polities/ch28-polity-722.md",
+      "polities/ch28-polity-723.md",
+      "polities/ch28-polity-724.md",
+      "polities/ch28-polity-725.md",
+      "polities/ch28-polity-726.md",
+      "polities/ch28-polity-727.md",
+      "polities/ch28-polity-728.md",
+      "polities/ch28-polity-729.md",
+      "polities/ch28-polity-730.md",
+      "polities/ch28-polity-731.md"
+    ],
+    "ch29-polity": [
+      "polities/ch29-polity-390.md",
+      "polities/ch29-polity-394.md",
+      "polities/ch29-polity-397.md",
+      "polities/ch29-polity-398.md",
+      "polities/ch29-polity-400.md",
+      "polities/ch29-polity-401.md",
+      "polities/ch29-polity-408.md",
+      "polities/ch29-polity-420.md",
+      "polities/ch29-polity-421.md",
+      "polities/ch29-polity-422.md",
+      "polities/ch29-polity-423.md",
+      "polities/ch29-polity-424.md",
+      "polities/ch29-polity-425.md",
+      "polities/ch29-polity-426.md",
+      "polities/ch29-polity-427.md",
+      "polities/ch29-polity-428.md",
+      "polities/ch29-polity-429.md",
+      "polities/ch29-polity-430.md",
+      "polities/ch29-polity-431.md",
+      "polities/ch29-polity-432.md",
+      "polities/ch29-polity-433.md",
+      "polities/ch29-polity-434.md",
+      "polities/ch29-polity-435.md",
+      "polities/ch29-polity-436.md",
+      "polities/ch29-polity-437.md",
+      "polities/ch29-polity-438.md",
+      "polities/ch29-polity-439.md",
+      "polities/ch29-polity-440.md",
+      "polities/ch29-polity-441.md",
+      "polities/ch29-polity-442.md",
+      "polities/ch29-polity-443.md",
+      "polities/ch29-polity-444.md",
+      "polities/ch29-polity-455.md",
+      "polities/ch29-polity-456.md",
+      "polities/ch29-polity-457.md",
+      "polities/ch29-polity-458.md",
+      "polities/ch29-polity-459.md",
+      "polities/ch29-polity-460.md",
+      "polities/ch29-polity-461.md",
+      "polities/ch29-polity-462.md",
+      "polities/ch29-polity-463.md"
+    ],
+    "ch36-polity": [
+      "polities/ch36-polity-583.md",
+      "polities/ch36-polity-587.md",
+      "polities/ch36-polity-590.md",
+      "polities/ch36-polity-593.md",
+      "polities/ch36-polity-594.md",
+      "polities/ch36-polity-597.md",
+      "polities/ch36-polity-598.md",
+      "polities/ch36-polity-600.md",
+      "polities/ch36-polity-601.md",
+      "polities/ch36-polity-603.md",
+      "polities/ch36-polity-604.md",
+      "polities/ch36-polity-605.md",
+      "polities/ch36-polity-606.md",
+      "polities/ch36-polity-607.md",
+      "polities/ch36-polity-608.md",
+      "polities/ch36-polity-609.md",
+      "polities/ch36-polity-610.md",
+      "polities/ch36-polity-612.md",
+      "polities/ch36-polity-613.md",
+      "polities/ch36-polity-614.md",
+      "polities/ch36-polity-615.md",
+      "polities/ch36-polity-616.md",
+      "polities/ch36-polity-617.md",
+      "polities/ch36-polity-618.md",
+      "polities/ch36-polity-619.md",
+      "polities/ch36-polity-620.md",
+      "polities/ch36-polity-621.md",
+      "polities/ch36-polity-623.md",
+      "polities/ch36-polity-624.md",
+      "polities/ch36-polity-625.md",
+      "polities/ch36-polity-626.md",
+      "polities/ch36-polity-627.md",
+      "polities/ch36-polity-628.md",
+      "polities/ch36-polity-629.md",
+      "polities/ch36-polity-630.md"
+    ],
+    "ch37-polity": [
+      "polities/ch37-polity-1075.md",
+      "polities/ch37-polity-1076.md",
+      "polities/ch37-polity-1079.md",
+      "polities/ch37-polity-1080.md",
+      "polities/ch37-polity-1081.md",
+      "polities/ch37-polity-1082.md",
+      "polities/ch37-polity-1084.md",
+      "polities/ch37-polity-1085.md",
+      "polities/ch37-polity-1086.md",
+      "polities/ch37-polity-1087.md",
+      "polities/ch37-polity-1088.md",
+      "polities/ch37-polity-1089.md",
+      "polities/ch37-polity-1090.md",
+      "polities/ch37-polity-1091.md",
+      "polities/ch37-polity-1092.md",
+      "polities/ch37-polity-1093.md",
+      "polities/ch37-polity-1096.md",
+      "polities/ch37-polity-1102.md",
+      "polities/ch37-polity-1104.md",
+      "polities/ch37-polity-1106.md",
+      "polities/ch37-polity-1109.md",
+      "polities/ch37-polity-1111.md",
+      "polities/ch37-polity-1112.md",
+      "polities/ch37-polity-1113.md",
+      "polities/ch37-polity-1114.md",
+      "polities/ch37-polity-1115.md",
+      "polities/ch37-polity-1116.md",
+      "polities/ch37-polity-1118.md",
+      "polities/ch37-polity-1130.md",
+      "polities/ch37-polity-1131.md",
+      "polities/ch37-polity-1132.md",
+      "polities/ch37-polity-1133.md",
+      "polities/ch37-polity-1134.md",
+      "polities/ch37-polity-1135.md",
+      "polities/ch37-polity-1136.md",
+      "polities/ch37-polity-1137.md",
+      "polities/ch37-polity-1138.md",
+      "polities/ch37-polity-1139.md",
+      "polities/ch37-polity-1140.md",
+      "polities/ch37-polity-1141.md",
+      "polities/ch37-polity-1142.md",
+      "polities/ch37-polity-1143.md",
+      "polities/ch37-polity-1144.md",
+      "polities/ch37-polity-1145.md",
+      "polities/ch37-polity-1146.md",
+      "polities/ch37-polity-1147.md",
+      "polities/ch37-polity-1148.md",
+      "polities/ch37-polity-1149.md",
+      "polities/ch37-polity-1150.md",
+      "polities/ch37-polity-1151.md",
+      "polities/ch37-polity-1152.md",
+      "polities/ch37-polity-1153.md",
+      "polities/ch37-polity-1154.md",
+      "polities/ch37-polity-1155.md",
+      "polities/ch37-polity-1156.md",
+      "polities/ch37-polity-1157.md",
+      "polities/ch37-polity-1158.md",
+      "polities/ch37-polity-1159.md",
+      "polities/ch37-polity-1160.md",
+      "polities/ch37-polity-1161.md",
+      "polities/ch37-polity-1162.md",
+      "polities/ch37-polity-1163.md",
+      "polities/ch37-polity-1164.md",
+      "polities/ch37-polity-1165.md",
+      "polities/ch37-polity-1166.md",
+      "polities/ch37-polity-1167.md",
+      "polities/ch37-polity-1168.md",
+      "polities/ch37-polity-1169.md",
+      "polities/ch37-polity-1170.md",
+      "polities/ch37-polity-1171.md",
+      "polities/ch37-polity-1182.md",
+      "polities/ch37-polity-1183.md",
+      "polities/ch37-polity-1184.md",
+      "polities/ch37-polity-1185.md",
+      "polities/ch37-polity-1186.md",
+      "polities/ch37-polity-1187.md",
+      "polities/ch37-polity-1188.md",
+      "polities/ch37-polity-1189.md",
+      "polities/ch37-polity-1190.md",
+      "polities/ch37-polity-1191.md",
+      "polities/ch37-polity-1192.md"
+    ],
     "ch08-work": [
       "works/ch08-work-202.md",
       "works/ch08-work-203.md",
@@ -2863,6 +5223,131 @@
       "works/ch16-work-176.md",
       "works/ch16-work-177.md",
       "works/ch16-work-178.md"
+    ],
+    "ch19-work": [
+      "works/ch19-work-091.md",
+      "works/ch19-work-092.md",
+      "works/ch19-work-093.md",
+      "works/ch19-work-094.md",
+      "works/ch19-work-097.md",
+      "works/ch19-work-110.md",
+      "works/ch19-work-111.md",
+      "works/ch19-work-112.md",
+      "works/ch19-work-113.md",
+      "works/ch19-work-114.md",
+      "works/ch19-work-115.md",
+      "works/ch19-work-116.md"
+    ],
+    "ch25-work": [
+      "works/ch25-work-083.md",
+      "works/ch25-work-103.md",
+      "works/ch25-work-106.md",
+      "works/ch25-work-113.md",
+      "works/ch25-work-118.md",
+      "works/ch25-work-131.md",
+      "works/ch25-work-144.md",
+      "works/ch25-work-147.md",
+      "works/ch25-work-157.md",
+      "works/ch25-work-160.md",
+      "works/ch25-work-162.md",
+      "works/ch25-work-176.md",
+      "works/ch25-work-193.md"
+    ],
+    "ch28-work": [
+      "works/ch28-work-453.md",
+      "works/ch28-work-456.md",
+      "works/ch28-work-457.md",
+      "works/ch28-work-458.md",
+      "works/ch28-work-460.md",
+      "works/ch28-work-466.md",
+      "works/ch28-work-467.md",
+      "works/ch28-work-469.md",
+      "works/ch28-work-477.md",
+      "works/ch28-work-478.md",
+      "works/ch28-work-483.md",
+      "works/ch28-work-485.md",
+      "works/ch28-work-499.md",
+      "works/ch28-work-514.md",
+      "works/ch28-work-516.md",
+      "works/ch28-work-518.md"
+    ],
+    "ch29-work": [
+      "works/ch29-work-057.md",
+      "works/ch29-work-058.md",
+      "works/ch29-work-063.md",
+      "works/ch29-work-064.md",
+      "works/ch29-work-065.md",
+      "works/ch29-work-066.md",
+      "works/ch29-work-070.md",
+      "works/ch29-work-072.md",
+      "works/ch29-work-073.md",
+      "works/ch29-work-076.md",
+      "works/ch29-work-101.md",
+      "works/ch29-work-102.md",
+      "works/ch29-work-107.md",
+      "works/ch29-work-114.md",
+      "works/ch29-work-118.md",
+      "works/ch29-work-120.md"
+    ],
+    "ch33-work": [
+      "works/ch33-work-005.md",
+      "works/ch33-work-009.md",
+      "works/ch33-work-014.md",
+      "works/ch33-work-021.md"
+    ],
+    "ch36-work": [
+      "works/ch36-work-371.md",
+      "works/ch36-work-382.md",
+      "works/ch36-work-383.md",
+      "works/ch36-work-384.md",
+      "works/ch36-work-399.md"
+    ],
+    "ch37-work": [
+      "works/ch37-work-675.md",
+      "works/ch37-work-679.md",
+      "works/ch37-work-686.md",
+      "works/ch37-work-687.md",
+      "works/ch37-work-688.md",
+      "works/ch37-work-689.md",
+      "works/ch37-work-690.md",
+      "works/ch37-work-691.md",
+      "works/ch37-work-692.md",
+      "works/ch37-work-694.md",
+      "works/ch37-work-695.md",
+      "works/ch37-work-696.md",
+      "works/ch37-work-699.md",
+      "works/ch37-work-700.md",
+      "works/ch37-work-701.md",
+      "works/ch37-work-702.md",
+      "works/ch37-work-709.md",
+      "works/ch37-work-710.md",
+      "works/ch37-work-711.md",
+      "works/ch37-work-713.md",
+      "works/ch37-work-715.md",
+      "works/ch37-work-716.md",
+      "works/ch37-work-717.md",
+      "works/ch37-work-718.md",
+      "works/ch37-work-719.md",
+      "works/ch37-work-720.md",
+      "works/ch37-work-725.md",
+      "works/ch37-work-726.md",
+      "works/ch37-work-727.md",
+      "works/ch37-work-733.md",
+      "works/ch37-work-739.md",
+      "works/ch37-work-741.md",
+      "works/ch37-work-747.md",
+      "works/ch37-work-748.md",
+      "works/ch37-work-749.md",
+      "works/ch37-work-750.md",
+      "works/ch37-work-751.md",
+      "works/ch37-work-752.md",
+      "works/ch37-work-753.md",
+      "works/ch37-work-754.md",
+      "works/ch37-work-755.md",
+      "works/ch37-work-758.md",
+      "works/ch37-work-763.md",
+      "works/ch37-work-766.md",
+      "works/ch37-work-767.md"
     ],
     "ch08-publication": [
       "publications/ch08-publication-244.md",
@@ -3129,6 +5614,413 @@
       "publications/ch16-publication-199.md",
       "publications/ch16-publication-200.md"
     ],
+    "ch19-publication": [
+      "publications/ch19-publication-117.md",
+      "publications/ch19-publication-118.md"
+    ],
+    "ch25-publication": [
+      "publications/ch25-publication-197.md",
+      "publications/ch25-publication-199.md",
+      "publications/ch25-publication-200.md",
+      "publications/ch25-publication-201.md",
+      "publications/ch25-publication-202.md",
+      "publications/ch25-publication-203.md",
+      "publications/ch25-publication-204.md",
+      "publications/ch25-publication-205.md",
+      "publications/ch25-publication-206.md",
+      "publications/ch25-publication-207.md",
+      "publications/ch25-publication-208.md",
+      "publications/ch25-publication-210.md",
+      "publications/ch25-publication-211.md",
+      "publications/ch25-publication-212.md",
+      "publications/ch25-publication-213.md",
+      "publications/ch25-publication-214.md",
+      "publications/ch25-publication-215.md",
+      "publications/ch25-publication-216.md",
+      "publications/ch25-publication-217.md",
+      "publications/ch25-publication-218.md",
+      "publications/ch25-publication-219.md",
+      "publications/ch25-publication-220.md",
+      "publications/ch25-publication-221.md",
+      "publications/ch25-publication-222.md",
+      "publications/ch25-publication-223.md",
+      "publications/ch25-publication-224.md",
+      "publications/ch25-publication-225.md",
+      "publications/ch25-publication-226.md",
+      "publications/ch25-publication-227.md",
+      "publications/ch25-publication-228.md",
+      "publications/ch25-publication-229.md",
+      "publications/ch25-publication-230.md",
+      "publications/ch25-publication-232.md",
+      "publications/ch25-publication-233.md",
+      "publications/ch25-publication-234.md",
+      "publications/ch25-publication-235.md",
+      "publications/ch25-publication-236.md",
+      "publications/ch25-publication-237.md",
+      "publications/ch25-publication-238.md",
+      "publications/ch25-publication-239.md",
+      "publications/ch25-publication-240.md",
+      "publications/ch25-publication-241.md",
+      "publications/ch25-publication-242.md",
+      "publications/ch25-publication-243.md",
+      "publications/ch25-publication-245.md",
+      "publications/ch25-publication-246.md",
+      "publications/ch25-publication-247.md",
+      "publications/ch25-publication-248.md",
+      "publications/ch25-publication-249.md",
+      "publications/ch25-publication-250.md",
+      "publications/ch25-publication-251.md",
+      "publications/ch25-publication-252.md",
+      "publications/ch25-publication-253.md",
+      "publications/ch25-publication-254.md",
+      "publications/ch25-publication-255.md",
+      "publications/ch25-publication-256.md",
+      "publications/ch25-publication-257.md",
+      "publications/ch25-publication-258.md",
+      "publications/ch25-publication-259.md",
+      "publications/ch25-publication-260.md",
+      "publications/ch25-publication-261.md",
+      "publications/ch25-publication-262.md",
+      "publications/ch25-publication-263.md",
+      "publications/ch25-publication-264.md",
+      "publications/ch25-publication-265.md",
+      "publications/ch25-publication-266.md",
+      "publications/ch25-publication-267.md",
+      "publications/ch25-publication-269.md",
+      "publications/ch25-publication-270.md",
+      "publications/ch25-publication-271.md",
+      "publications/ch25-publication-272.md",
+      "publications/ch25-publication-274.md",
+      "publications/ch25-publication-275.md",
+      "publications/ch25-publication-276.md",
+      "publications/ch25-publication-277.md",
+      "publications/ch25-publication-278.md",
+      "publications/ch25-publication-279.md",
+      "publications/ch25-publication-280.md"
+    ],
+    "ch28-publication": [
+      "publications/ch28-publication-523.md",
+      "publications/ch28-publication-524.md",
+      "publications/ch28-publication-525.md",
+      "publications/ch28-publication-526.md",
+      "publications/ch28-publication-527.md",
+      "publications/ch28-publication-528.md",
+      "publications/ch28-publication-529.md",
+      "publications/ch28-publication-530.md",
+      "publications/ch28-publication-532.md",
+      "publications/ch28-publication-533.md",
+      "publications/ch28-publication-534.md",
+      "publications/ch28-publication-535.md",
+      "publications/ch28-publication-536.md",
+      "publications/ch28-publication-537.md",
+      "publications/ch28-publication-538.md",
+      "publications/ch28-publication-539.md",
+      "publications/ch28-publication-540.md",
+      "publications/ch28-publication-541.md",
+      "publications/ch28-publication-542.md",
+      "publications/ch28-publication-544.md",
+      "publications/ch28-publication-545.md",
+      "publications/ch28-publication-546.md",
+      "publications/ch28-publication-547.md",
+      "publications/ch28-publication-548.md",
+      "publications/ch28-publication-549.md",
+      "publications/ch28-publication-550.md",
+      "publications/ch28-publication-551.md",
+      "publications/ch28-publication-552.md",
+      "publications/ch28-publication-553.md",
+      "publications/ch28-publication-554.md",
+      "publications/ch28-publication-555.md",
+      "publications/ch28-publication-556.md",
+      "publications/ch28-publication-557.md",
+      "publications/ch28-publication-558.md",
+      "publications/ch28-publication-559.md",
+      "publications/ch28-publication-560.md",
+      "publications/ch28-publication-561.md",
+      "publications/ch28-publication-562.md",
+      "publications/ch28-publication-564.md",
+      "publications/ch28-publication-565.md",
+      "publications/ch28-publication-566.md",
+      "publications/ch28-publication-567.md",
+      "publications/ch28-publication-568.md",
+      "publications/ch28-publication-569.md",
+      "publications/ch28-publication-570.md",
+      "publications/ch28-publication-571.md",
+      "publications/ch28-publication-572.md",
+      "publications/ch28-publication-573.md",
+      "publications/ch28-publication-574.md",
+      "publications/ch28-publication-575.md",
+      "publications/ch28-publication-578.md",
+      "publications/ch28-publication-579.md"
+    ],
+    "ch29-publication": [
+      "publications/ch29-publication-121.md",
+      "publications/ch29-publication-122.md",
+      "publications/ch29-publication-123.md",
+      "publications/ch29-publication-124.md",
+      "publications/ch29-publication-125.md",
+      "publications/ch29-publication-126.md",
+      "publications/ch29-publication-127.md",
+      "publications/ch29-publication-128.md",
+      "publications/ch29-publication-129.md",
+      "publications/ch29-publication-130.md",
+      "publications/ch29-publication-131.md",
+      "publications/ch29-publication-132.md",
+      "publications/ch29-publication-133.md",
+      "publications/ch29-publication-134.md",
+      "publications/ch29-publication-135.md",
+      "publications/ch29-publication-136.md",
+      "publications/ch29-publication-137.md",
+      "publications/ch29-publication-138.md",
+      "publications/ch29-publication-139.md",
+      "publications/ch29-publication-140.md",
+      "publications/ch29-publication-141.md",
+      "publications/ch29-publication-142.md",
+      "publications/ch29-publication-143.md",
+      "publications/ch29-publication-144.md",
+      "publications/ch29-publication-145.md",
+      "publications/ch29-publication-146.md",
+      "publications/ch29-publication-147.md",
+      "publications/ch29-publication-148.md",
+      "publications/ch29-publication-149.md",
+      "publications/ch29-publication-150.md",
+      "publications/ch29-publication-151.md",
+      "publications/ch29-publication-152.md",
+      "publications/ch29-publication-153.md",
+      "publications/ch29-publication-154.md",
+      "publications/ch29-publication-155.md",
+      "publications/ch29-publication-156.md",
+      "publications/ch29-publication-157.md",
+      "publications/ch29-publication-158.md",
+      "publications/ch29-publication-159.md",
+      "publications/ch29-publication-160.md",
+      "publications/ch29-publication-161.md",
+      "publications/ch29-publication-162.md",
+      "publications/ch29-publication-163.md",
+      "publications/ch29-publication-164.md",
+      "publications/ch29-publication-165.md",
+      "publications/ch29-publication-166.md",
+      "publications/ch29-publication-167.md",
+      "publications/ch29-publication-169.md",
+      "publications/ch29-publication-170.md",
+      "publications/ch29-publication-171.md",
+      "publications/ch29-publication-172.md",
+      "publications/ch29-publication-173.md",
+      "publications/ch29-publication-174.md",
+      "publications/ch29-publication-175.md",
+      "publications/ch29-publication-176.md",
+      "publications/ch29-publication-177.md",
+      "publications/ch29-publication-178.md",
+      "publications/ch29-publication-179.md",
+      "publications/ch29-publication-180.md",
+      "publications/ch29-publication-181.md",
+      "publications/ch29-publication-182.md",
+      "publications/ch29-publication-183.md",
+      "publications/ch29-publication-184.md",
+      "publications/ch29-publication-187.md",
+      "publications/ch29-publication-188.md",
+      "publications/ch29-publication-189.md",
+      "publications/ch29-publication-191.md",
+      "publications/ch29-publication-192.md",
+      "publications/ch29-publication-193.md",
+      "publications/ch29-publication-194.md",
+      "publications/ch29-publication-195.md",
+      "publications/ch29-publication-196.md",
+      "publications/ch29-publication-197.md",
+      "publications/ch29-publication-198.md",
+      "publications/ch29-publication-199.md",
+      "publications/ch29-publication-200.md",
+      "publications/ch29-publication-201.md",
+      "publications/ch29-publication-202.md",
+      "publications/ch29-publication-203.md",
+      "publications/ch29-publication-204.md",
+      "publications/ch29-publication-205.md",
+      "publications/ch29-publication-206.md",
+      "publications/ch29-publication-207.md",
+      "publications/ch29-publication-208.md",
+      "publications/ch29-publication-211.md",
+      "publications/ch29-publication-212.md",
+      "publications/ch29-publication-213.md",
+      "publications/ch29-publication-214.md",
+      "publications/ch29-publication-215.md",
+      "publications/ch29-publication-216.md",
+      "publications/ch29-publication-217.md",
+      "publications/ch29-publication-218.md",
+      "publications/ch29-publication-220.md",
+      "publications/ch29-publication-223.md",
+      "publications/ch29-publication-224.md"
+    ],
+    "ch33-publication": [
+      "publications/ch33-publication-033.md",
+      "publications/ch33-publication-035.md",
+      "publications/ch33-publication-036.md",
+      "publications/ch33-publication-037.md",
+      "publications/ch33-publication-038.md",
+      "publications/ch33-publication-039.md",
+      "publications/ch33-publication-040.md",
+      "publications/ch33-publication-041.md",
+      "publications/ch33-publication-042.md",
+      "publications/ch33-publication-043.md",
+      "publications/ch33-publication-044.md",
+      "publications/ch33-publication-045.md",
+      "publications/ch33-publication-046.md",
+      "publications/ch33-publication-047.md",
+      "publications/ch33-publication-048.md",
+      "publications/ch33-publication-049.md",
+      "publications/ch33-publication-050.md",
+      "publications/ch33-publication-051.md",
+      "publications/ch33-publication-052.md",
+      "publications/ch33-publication-053.md",
+      "publications/ch33-publication-055.md",
+      "publications/ch33-publication-056.md",
+      "publications/ch33-publication-057.md",
+      "publications/ch33-publication-058.md",
+      "publications/ch33-publication-059.md",
+      "publications/ch33-publication-060.md",
+      "publications/ch33-publication-061.md",
+      "publications/ch33-publication-062.md",
+      "publications/ch33-publication-063.md",
+      "publications/ch33-publication-064.md",
+      "publications/ch33-publication-066.md",
+      "publications/ch33-publication-067.md",
+      "publications/ch33-publication-068.md",
+      "publications/ch33-publication-069.md",
+      "publications/ch33-publication-070.md",
+      "publications/ch33-publication-071.md",
+      "publications/ch33-publication-073.md",
+      "publications/ch33-publication-074.md",
+      "publications/ch33-publication-076.md",
+      "publications/ch33-publication-077.md",
+      "publications/ch33-publication-078.md",
+      "publications/ch33-publication-087.md"
+    ],
+    "ch36-publication": [
+      "publications/ch36-publication-424.md",
+      "publications/ch36-publication-425.md",
+      "publications/ch36-publication-426.md",
+      "publications/ch36-publication-427.md",
+      "publications/ch36-publication-428.md",
+      "publications/ch36-publication-429.md",
+      "publications/ch36-publication-430.md",
+      "publications/ch36-publication-431.md",
+      "publications/ch36-publication-432.md",
+      "publications/ch36-publication-433.md",
+      "publications/ch36-publication-434.md",
+      "publications/ch36-publication-435.md",
+      "publications/ch36-publication-436.md",
+      "publications/ch36-publication-437.md",
+      "publications/ch36-publication-438.md",
+      "publications/ch36-publication-439.md",
+      "publications/ch36-publication-440.md",
+      "publications/ch36-publication-441.md",
+      "publications/ch36-publication-442.md",
+      "publications/ch36-publication-443.md",
+      "publications/ch36-publication-444.md",
+      "publications/ch36-publication-445.md",
+      "publications/ch36-publication-446.md",
+      "publications/ch36-publication-447.md",
+      "publications/ch36-publication-448.md",
+      "publications/ch36-publication-449.md",
+      "publications/ch36-publication-450.md",
+      "publications/ch36-publication-451.md",
+      "publications/ch36-publication-452.md",
+      "publications/ch36-publication-453.md",
+      "publications/ch36-publication-455.md",
+      "publications/ch36-publication-456.md",
+      "publications/ch36-publication-457.md",
+      "publications/ch36-publication-458.md",
+      "publications/ch36-publication-459.md",
+      "publications/ch36-publication-460.md",
+      "publications/ch36-publication-461.md",
+      "publications/ch36-publication-462.md",
+      "publications/ch36-publication-463.md",
+      "publications/ch36-publication-464.md",
+      "publications/ch36-publication-465.md",
+      "publications/ch36-publication-466.md",
+      "publications/ch36-publication-467.md",
+      "publications/ch36-publication-468.md",
+      "publications/ch36-publication-469.md",
+      "publications/ch36-publication-470.md",
+      "publications/ch36-publication-471.md",
+      "publications/ch36-publication-472.md",
+      "publications/ch36-publication-473.md",
+      "publications/ch36-publication-474.md",
+      "publications/ch36-publication-475.md",
+      "publications/ch36-publication-476.md",
+      "publications/ch36-publication-477.md",
+      "publications/ch36-publication-478.md",
+      "publications/ch36-publication-479.md",
+      "publications/ch36-publication-480.md",
+      "publications/ch36-publication-481.md",
+      "publications/ch36-publication-482.md",
+      "publications/ch36-publication-483.md",
+      "publications/ch36-publication-484.md",
+      "publications/ch36-publication-485.md",
+      "publications/ch36-publication-486.md",
+      "publications/ch36-publication-487.md",
+      "publications/ch36-publication-488.md",
+      "publications/ch36-publication-489.md",
+      "publications/ch36-publication-490.md",
+      "publications/ch36-publication-491.md",
+      "publications/ch36-publication-493.md",
+      "publications/ch36-publication-494.md",
+      "publications/ch36-publication-495.md",
+      "publications/ch36-publication-496.md",
+      "publications/ch36-publication-497.md"
+    ],
+    "ch37-publication": [
+      "publications/ch37-publication-768.md",
+      "publications/ch37-publication-769.md",
+      "publications/ch37-publication-770.md",
+      "publications/ch37-publication-771.md",
+      "publications/ch37-publication-772.md",
+      "publications/ch37-publication-774.md",
+      "publications/ch37-publication-775.md",
+      "publications/ch37-publication-776.md",
+      "publications/ch37-publication-777.md",
+      "publications/ch37-publication-778.md",
+      "publications/ch37-publication-780.md",
+      "publications/ch37-publication-781.md",
+      "publications/ch37-publication-782.md",
+      "publications/ch37-publication-783.md",
+      "publications/ch37-publication-784.md",
+      "publications/ch37-publication-785.md",
+      "publications/ch37-publication-786.md",
+      "publications/ch37-publication-787.md",
+      "publications/ch37-publication-788.md",
+      "publications/ch37-publication-789.md",
+      "publications/ch37-publication-790.md",
+      "publications/ch37-publication-791.md",
+      "publications/ch37-publication-792.md",
+      "publications/ch37-publication-793.md",
+      "publications/ch37-publication-794.md",
+      "publications/ch37-publication-795.md",
+      "publications/ch37-publication-796.md",
+      "publications/ch37-publication-797.md",
+      "publications/ch37-publication-798.md",
+      "publications/ch37-publication-799.md",
+      "publications/ch37-publication-800.md",
+      "publications/ch37-publication-802.md",
+      "publications/ch37-publication-803.md",
+      "publications/ch37-publication-804.md",
+      "publications/ch37-publication-806.md",
+      "publications/ch37-publication-807.md",
+      "publications/ch37-publication-808.md",
+      "publications/ch37-publication-809.md",
+      "publications/ch37-publication-810.md",
+      "publications/ch37-publication-811.md",
+      "publications/ch37-publication-812.md",
+      "publications/ch37-publication-813.md",
+      "publications/ch37-publication-814.md",
+      "publications/ch37-publication-815.md",
+      "publications/ch37-publication-816.md",
+      "publications/ch37-publication-817.md",
+      "publications/ch37-publication-818.md",
+      "publications/ch37-publication-819.md",
+      "publications/ch37-publication-821.md",
+      "publications/ch37-publication-822.md",
+      "publications/ch37-publication-824.md",
+      "publications/ch37-publication-826.md"
+    ],
     "ch08-term": [
       "terms/ch08-term-277.md",
       "terms/ch08-term-278.md",
@@ -3309,6 +6201,329 @@
       "terms/ch16-term-207.md",
       "terms/ch16-term-208.md"
     ],
+    "ch19-term": [
+      "terms/ch19-term-123.md",
+      "terms/ch19-term-125.md",
+      "terms/ch19-term-126.md",
+      "terms/ch19-term-127.md",
+      "terms/ch19-term-128.md",
+      "terms/ch19-term-129.md",
+      "terms/ch19-term-130.md",
+      "terms/ch19-term-131.md",
+      "terms/ch19-term-132.md",
+      "terms/ch19-term-133.md",
+      "terms/ch19-term-134.md",
+      "terms/ch19-term-135.md",
+      "terms/ch19-term-136.md",
+      "terms/ch19-term-137.md",
+      "terms/ch19-term-138.md",
+      "terms/ch19-term-139.md",
+      "terms/ch19-term-140.md",
+      "terms/ch19-term-141.md",
+      "terms/ch19-term-142.md",
+      "terms/ch19-term-143.md",
+      "terms/ch19-term-144.md",
+      "terms/ch19-term-145.md",
+      "terms/ch19-term-146.md",
+      "terms/ch19-term-147.md",
+      "terms/ch19-term-148.md",
+      "terms/ch19-term-149.md",
+      "terms/ch19-term-150.md",
+      "terms/ch19-term-151.md",
+      "terms/ch19-term-152.md",
+      "terms/ch19-term-153.md",
+      "terms/ch19-term-154.md",
+      "terms/ch19-term-155.md",
+      "terms/ch19-term-156.md",
+      "terms/ch19-term-157.md"
+    ],
+    "ch20-term": [
+      "terms/ch20-term-065.md",
+      "terms/ch20-term-066.md",
+      "terms/ch20-term-067.md",
+      "terms/ch20-term-068.md",
+      "terms/ch20-term-069.md",
+      "terms/ch20-term-070.md",
+      "terms/ch20-term-071.md",
+      "terms/ch20-term-072.md",
+      "terms/ch20-term-073.md",
+      "terms/ch20-term-074.md",
+      "terms/ch20-term-075.md",
+      "terms/ch20-term-076.md",
+      "terms/ch20-term-077.md",
+      "terms/ch20-term-078.md",
+      "terms/ch20-term-079.md",
+      "terms/ch20-term-080.md",
+      "terms/ch20-term-081.md",
+      "terms/ch20-term-082.md",
+      "terms/ch20-term-083.md",
+      "terms/ch20-term-084.md",
+      "terms/ch20-term-085.md",
+      "terms/ch20-term-086.md",
+      "terms/ch20-term-087.md",
+      "terms/ch20-term-088.md",
+      "terms/ch20-term-089.md",
+      "terms/ch20-term-090.md",
+      "terms/ch20-term-091.md",
+      "terms/ch20-term-092.md",
+      "terms/ch20-term-093.md",
+      "terms/ch20-term-094.md",
+      "terms/ch20-term-095.md",
+      "terms/ch20-term-096.md",
+      "terms/ch20-term-097.md",
+      "terms/ch20-term-098.md",
+      "terms/ch20-term-099.md",
+      "terms/ch20-term-100.md",
+      "terms/ch20-term-101.md",
+      "terms/ch20-term-102.md",
+      "terms/ch20-term-103.md",
+      "terms/ch20-term-104.md",
+      "terms/ch20-term-105.md",
+      "terms/ch20-term-106.md",
+      "terms/ch20-term-107.md",
+      "terms/ch20-term-108.md",
+      "terms/ch20-term-109.md",
+      "terms/ch20-term-110.md",
+      "terms/ch20-term-111.md",
+      "terms/ch20-term-112.md",
+      "terms/ch20-term-114.md"
+    ],
+    "ch25-term": [
+      "terms/ch25-term-281.md",
+      "terms/ch25-term-282.md",
+      "terms/ch25-term-283.md",
+      "terms/ch25-term-284.md",
+      "terms/ch25-term-285.md",
+      "terms/ch25-term-286.md",
+      "terms/ch25-term-287.md",
+      "terms/ch25-term-288.md",
+      "terms/ch25-term-289.md",
+      "terms/ch25-term-290.md",
+      "terms/ch25-term-291.md",
+      "terms/ch25-term-292.md",
+      "terms/ch25-term-293.md",
+      "terms/ch25-term-294.md",
+      "terms/ch25-term-295.md",
+      "terms/ch25-term-296.md",
+      "terms/ch25-term-297.md",
+      "terms/ch25-term-298.md",
+      "terms/ch25-term-299.md",
+      "terms/ch25-term-301.md",
+      "terms/ch25-term-302.md",
+      "terms/ch25-term-303.md",
+      "terms/ch25-term-304.md",
+      "terms/ch25-term-305.md",
+      "terms/ch25-term-306.md",
+      "terms/ch25-term-307.md",
+      "terms/ch25-term-308.md",
+      "terms/ch25-term-309.md",
+      "terms/ch25-term-310.md",
+      "terms/ch25-term-311.md",
+      "terms/ch25-term-315.md",
+      "terms/ch25-term-316.md",
+      "terms/ch25-term-317.md",
+      "terms/ch25-term-320.md",
+      "terms/ch25-term-321.md",
+      "terms/ch25-term-322.md",
+      "terms/ch25-term-323.md",
+      "terms/ch25-term-324.md",
+      "terms/ch25-term-325.md",
+      "terms/ch25-term-326.md",
+      "terms/ch25-term-327.md",
+      "terms/ch25-term-328.md",
+      "terms/ch25-term-329.md",
+      "terms/ch25-term-330.md",
+      "terms/ch25-term-331.md",
+      "terms/ch25-term-332.md",
+      "terms/ch25-term-333.md",
+      "terms/ch25-term-334.md",
+      "terms/ch25-term-335.md",
+      "terms/ch25-term-336.md",
+      "terms/ch25-term-337.md",
+      "terms/ch25-term-338.md",
+      "terms/ch25-term-339.md",
+      "terms/ch25-term-341.md",
+      "terms/ch25-term-342.md",
+      "terms/ch25-term-343.md",
+      "terms/ch25-term-344.md",
+      "terms/ch25-term-345.md",
+      "terms/ch25-term-346.md",
+      "terms/ch25-term-347.md",
+      "terms/ch25-term-348.md",
+      "terms/ch25-term-349.md",
+      "terms/ch25-term-350.md",
+      "terms/ch25-term-351.md"
+    ],
+    "ch29-term": [
+      "terms/ch29-term-227.md",
+      "terms/ch29-term-228.md",
+      "terms/ch29-term-229.md",
+      "terms/ch29-term-231.md",
+      "terms/ch29-term-232.md",
+      "terms/ch29-term-233.md",
+      "terms/ch29-term-234.md",
+      "terms/ch29-term-235.md",
+      "terms/ch29-term-236.md",
+      "terms/ch29-term-237.md",
+      "terms/ch29-term-238.md",
+      "terms/ch29-term-239.md",
+      "terms/ch29-term-241.md",
+      "terms/ch29-term-242.md",
+      "terms/ch29-term-243.md",
+      "terms/ch29-term-244.md",
+      "terms/ch29-term-245.md",
+      "terms/ch29-term-246.md",
+      "terms/ch29-term-247.md",
+      "terms/ch29-term-248.md",
+      "terms/ch29-term-249.md",
+      "terms/ch29-term-250.md",
+      "terms/ch29-term-251.md",
+      "terms/ch29-term-252.md",
+      "terms/ch29-term-253.md",
+      "terms/ch29-term-254.md",
+      "terms/ch29-term-255.md",
+      "terms/ch29-term-256.md",
+      "terms/ch29-term-257.md",
+      "terms/ch29-term-258.md",
+      "terms/ch29-term-259.md",
+      "terms/ch29-term-260.md",
+      "terms/ch29-term-261.md",
+      "terms/ch29-term-262.md",
+      "terms/ch29-term-263.md",
+      "terms/ch29-term-264.md",
+      "terms/ch29-term-265.md",
+      "terms/ch29-term-266.md",
+      "terms/ch29-term-267.md",
+      "terms/ch29-term-268.md",
+      "terms/ch29-term-269.md",
+      "terms/ch29-term-270.md",
+      "terms/ch29-term-271.md",
+      "terms/ch29-term-272.md",
+      "terms/ch29-term-273.md",
+      "terms/ch29-term-274.md",
+      "terms/ch29-term-275.md",
+      "terms/ch29-term-276.md",
+      "terms/ch29-term-277.md",
+      "terms/ch29-term-278.md",
+      "terms/ch29-term-279.md",
+      "terms/ch29-term-280.md",
+      "terms/ch29-term-281.md",
+      "terms/ch29-term-282.md",
+      "terms/ch29-term-283.md",
+      "terms/ch29-term-284.md",
+      "terms/ch29-term-285.md",
+      "terms/ch29-term-286.md",
+      "terms/ch29-term-287.md",
+      "terms/ch29-term-288.md",
+      "terms/ch29-term-289.md",
+      "terms/ch29-term-290.md",
+      "terms/ch29-term-291.md",
+      "terms/ch29-term-292.md"
+    ],
+    "ch36-term": [
+      "terms/ch36-term-498.md",
+      "terms/ch36-term-499.md",
+      "terms/ch36-term-500.md"
+    ],
+    "ch37-term": [
+      "terms/ch37-term-828.md",
+      "terms/ch37-term-829.md",
+      "terms/ch37-term-830.md",
+      "terms/ch37-term-831.md",
+      "terms/ch37-term-832.md",
+      "terms/ch37-term-833.md",
+      "terms/ch37-term-835.md",
+      "terms/ch37-term-836.md",
+      "terms/ch37-term-837.md",
+      "terms/ch37-term-838.md",
+      "terms/ch37-term-839.md",
+      "terms/ch37-term-840.md",
+      "terms/ch37-term-841.md",
+      "terms/ch37-term-842.md",
+      "terms/ch37-term-843.md",
+      "terms/ch37-term-844.md",
+      "terms/ch37-term-845.md",
+      "terms/ch37-term-846.md",
+      "terms/ch37-term-847.md",
+      "terms/ch37-term-848.md",
+      "terms/ch37-term-849.md",
+      "terms/ch37-term-850.md",
+      "terms/ch37-term-851.md",
+      "terms/ch37-term-852.md",
+      "terms/ch37-term-853.md",
+      "terms/ch37-term-854.md",
+      "terms/ch37-term-855.md",
+      "terms/ch37-term-856.md",
+      "terms/ch37-term-857.md",
+      "terms/ch37-term-858.md",
+      "terms/ch37-term-859.md",
+      "terms/ch37-term-860.md",
+      "terms/ch37-term-861.md",
+      "terms/ch37-term-862.md",
+      "terms/ch37-term-863.md",
+      "terms/ch37-term-864.md",
+      "terms/ch37-term-865.md",
+      "terms/ch37-term-866.md",
+      "terms/ch37-term-867.md",
+      "terms/ch37-term-868.md",
+      "terms/ch37-term-869.md",
+      "terms/ch37-term-870.md",
+      "terms/ch37-term-871.md",
+      "terms/ch37-term-872.md",
+      "terms/ch37-term-873.md",
+      "terms/ch37-term-874.md",
+      "terms/ch37-term-875.md",
+      "terms/ch37-term-876.md",
+      "terms/ch37-term-877.md",
+      "terms/ch37-term-878.md",
+      "terms/ch37-term-879.md",
+      "terms/ch37-term-880.md",
+      "terms/ch37-term-881.md",
+      "terms/ch37-term-882.md",
+      "terms/ch37-term-883.md",
+      "terms/ch37-term-884.md",
+      "terms/ch37-term-885.md",
+      "terms/ch37-term-886.md",
+      "terms/ch37-term-887.md",
+      "terms/ch37-term-888.md",
+      "terms/ch37-term-889.md",
+      "terms/ch37-term-890.md",
+      "terms/ch37-term-891.md",
+      "terms/ch37-term-892.md",
+      "terms/ch37-term-893.md",
+      "terms/ch37-term-896.md",
+      "terms/ch37-term-897.md",
+      "terms/ch37-term-898.md",
+      "terms/ch37-term-899.md",
+      "terms/ch37-term-900.md",
+      "terms/ch37-term-901.md",
+      "terms/ch37-term-902.md",
+      "terms/ch37-term-903.md",
+      "terms/ch37-term-904.md",
+      "terms/ch37-term-905.md",
+      "terms/ch37-term-906.md",
+      "terms/ch37-term-907.md",
+      "terms/ch37-term-908.md",
+      "terms/ch37-term-909.md",
+      "terms/ch37-term-910.md",
+      "terms/ch37-term-911.md",
+      "terms/ch37-term-912.md",
+      "terms/ch37-term-913.md",
+      "terms/ch37-term-914.md",
+      "terms/ch37-term-915.md",
+      "terms/ch37-term-916.md",
+      "terms/ch37-term-917.md",
+      "terms/ch37-term-918.md",
+      "terms/ch37-term-919.md",
+      "terms/ch37-term-920.md",
+      "terms/ch37-term-921.md",
+      "terms/ch37-term-922.md",
+      "terms/ch37-term-924.md",
+      "terms/ch37-term-925.md",
+      "terms/ch37-term-926.md",
+      "terms/ch37-term-927.md",
+      "terms/ch37-term-928.md"
+    ],
     "ch08-procedure": [
       "procedures/ch08-procedure-365.md",
       "procedures/ch08-procedure-367.md",
@@ -3409,6 +6624,110 @@
       "procedures/ch16-procedure-232.md",
       "procedures/ch16-procedure-233.md"
     ],
+    "ch18-procedure": [
+      "procedures/ch18-procedure-120.md",
+      "procedures/ch18-procedure-122.md",
+      "procedures/ch18-procedure-129.md",
+      "procedures/ch18-procedure-135.md"
+    ],
+    "ch19-procedure": [
+      "procedures/ch19-procedure-164.md",
+      "procedures/ch19-procedure-167.md",
+      "procedures/ch19-procedure-172.md",
+      "procedures/ch19-procedure-174.md",
+      "procedures/ch19-procedure-175.md"
+    ],
+    "ch20-procedure": [
+      "procedures/ch20-procedure-117.md",
+      "procedures/ch20-procedure-118.md"
+    ],
+    "ch25-procedure": [
+      "procedures/ch25-procedure-353.md",
+      "procedures/ch25-procedure-354.md",
+      "procedures/ch25-procedure-355.md",
+      "procedures/ch25-procedure-356.md",
+      "procedures/ch25-procedure-359.md",
+      "procedures/ch25-procedure-360.md",
+      "procedures/ch25-procedure-361.md",
+      "procedures/ch25-procedure-363.md",
+      "procedures/ch25-procedure-364.md",
+      "procedures/ch25-procedure-366.md",
+      "procedures/ch25-procedure-368.md",
+      "procedures/ch25-procedure-370.md",
+      "procedures/ch25-procedure-377.md"
+    ],
+    "ch28-procedure": [
+      "procedures/ch28-procedure-584.md",
+      "procedures/ch28-procedure-586.md",
+      "procedures/ch28-procedure-587.md",
+      "procedures/ch28-procedure-589.md",
+      "procedures/ch28-procedure-594.md",
+      "procedures/ch28-procedure-597.md",
+      "procedures/ch28-procedure-598.md",
+      "procedures/ch28-procedure-600.md",
+      "procedures/ch28-procedure-601.md",
+      "procedures/ch28-procedure-602.md",
+      "procedures/ch28-procedure-603.md",
+      "procedures/ch28-procedure-604.md",
+      "procedures/ch28-procedure-607.md"
+    ],
+    "ch29-procedure": [
+      "procedures/ch29-procedure-300.md",
+      "procedures/ch29-procedure-301.md",
+      "procedures/ch29-procedure-302.md",
+      "procedures/ch29-procedure-303.md",
+      "procedures/ch29-procedure-304.md",
+      "procedures/ch29-procedure-305.md",
+      "procedures/ch29-procedure-306.md",
+      "procedures/ch29-procedure-307.md",
+      "procedures/ch29-procedure-308.md",
+      "procedures/ch29-procedure-309.md",
+      "procedures/ch29-procedure-311.md",
+      "procedures/ch29-procedure-313.md",
+      "procedures/ch29-procedure-314.md",
+      "procedures/ch29-procedure-316.md",
+      "procedures/ch29-procedure-321.md",
+      "procedures/ch29-procedure-323.md",
+      "procedures/ch29-procedure-324.md"
+    ],
+    "ch33-procedure": [
+      "procedures/ch33-procedure-106.md",
+      "procedures/ch33-procedure-108.md"
+    ],
+    "ch36-procedure": [
+      "procedures/ch36-procedure-502.md",
+      "procedures/ch36-procedure-504.md",
+      "procedures/ch36-procedure-505.md",
+      "procedures/ch36-procedure-506.md",
+      "procedures/ch36-procedure-507.md",
+      "procedures/ch36-procedure-508.md",
+      "procedures/ch36-procedure-509.md",
+      "procedures/ch36-procedure-510.md",
+      "procedures/ch36-procedure-512.md",
+      "procedures/ch36-procedure-513.md",
+      "procedures/ch36-procedure-516.md",
+      "procedures/ch36-procedure-517.md",
+      "procedures/ch36-procedure-519.md",
+      "procedures/ch36-procedure-521.md",
+      "procedures/ch36-procedure-522.md"
+    ],
+    "ch37-procedure": [
+      "procedures/ch37-procedure-943.md",
+      "procedures/ch37-procedure-944.md",
+      "procedures/ch37-procedure-946.md",
+      "procedures/ch37-procedure-947.md",
+      "procedures/ch37-procedure-948.md",
+      "procedures/ch37-procedure-949.md",
+      "procedures/ch37-procedure-950.md",
+      "procedures/ch37-procedure-952.md",
+      "procedures/ch37-procedure-953.md",
+      "procedures/ch37-procedure-957.md",
+      "procedures/ch37-procedure-963.md",
+      "procedures/ch37-procedure-964.md",
+      "procedures/ch37-procedure-965.md",
+      "procedures/ch37-procedure-966.md",
+      "procedures/ch37-procedure-967.md"
+    ],
     "ch08-event": [
       "events/ch08-event-406.md",
       "events/ch08-event-416.md",
@@ -3477,6 +6796,133 @@
       "events/ch16-event-250.md",
       "events/ch16-event-260.md"
     ],
+    "ch18-event": [
+      "events/ch18-event-139.md",
+      "events/ch18-event-143.md",
+      "events/ch18-event-150.md",
+      "events/ch18-event-163.md",
+      "events/ch18-event-171.md",
+      "events/ch18-event-172.md"
+    ],
+    "ch19-event": [
+      "events/ch19-event-176.md",
+      "events/ch19-event-177.md",
+      "events/ch19-event-178.md",
+      "events/ch19-event-179.md",
+      "events/ch19-event-190.md",
+      "events/ch19-event-193.md",
+      "events/ch19-event-194.md"
+    ],
+    "ch20-event": [
+      "events/ch20-event-135.md",
+      "events/ch20-event-136.md",
+      "events/ch20-event-138.md",
+      "events/ch20-event-139.md",
+      "events/ch20-event-141.md",
+      "events/ch20-event-142.md",
+      "events/ch20-event-145.md",
+      "events/ch20-event-151.md",
+      "events/ch20-event-153.md",
+      "events/ch20-event-161.md",
+      "events/ch20-event-164.md",
+      "events/ch20-event-170.md",
+      "events/ch20-event-173.md",
+      "events/ch20-event-174.md"
+    ],
+    "ch25-event": [
+      "events/ch25-event-386.md",
+      "events/ch25-event-395.md",
+      "events/ch25-event-397.md",
+      "events/ch25-event-398.md",
+      "events/ch25-event-399.md",
+      "events/ch25-event-400.md",
+      "events/ch25-event-402.md",
+      "events/ch25-event-405.md",
+      "events/ch25-event-406.md",
+      "events/ch25-event-407.md",
+      "events/ch25-event-410.md",
+      "events/ch25-event-412.md",
+      "events/ch25-event-413.md"
+    ],
+    "ch28-event": [
+      "events/ch28-event-609.md",
+      "events/ch28-event-612.md",
+      "events/ch28-event-631.md",
+      "events/ch28-event-638.md"
+    ],
+    "ch29-event": [
+      "events/ch29-event-325.md",
+      "events/ch29-event-329.md",
+      "events/ch29-event-333.md",
+      "events/ch29-event-335.md",
+      "events/ch29-event-337.md",
+      "events/ch29-event-340.md",
+      "events/ch29-event-344.md",
+      "events/ch29-event-350.md",
+      "events/ch29-event-368.md",
+      "events/ch29-event-369.md",
+      "events/ch29-event-371.md",
+      "events/ch29-event-374.md",
+      "events/ch29-event-383.md",
+      "events/ch29-event-384.md"
+    ],
+    "ch33-event": [
+      "events/ch33-event-113.md",
+      "events/ch33-event-114.md",
+      "events/ch33-event-131.md",
+      "events/ch33-event-132.md",
+      "events/ch33-event-133.md",
+      "events/ch33-event-135.md",
+      "events/ch33-event-137.md",
+      "events/ch33-event-138.md",
+      "events/ch33-event-139.md",
+      "events/ch33-event-141.md",
+      "events/ch33-event-142.md"
+    ],
+    "ch36-event": [
+      "events/ch36-event-524.md",
+      "events/ch36-event-525.md",
+      "events/ch36-event-526.md",
+      "events/ch36-event-530.md",
+      "events/ch36-event-531.md",
+      "events/ch36-event-538.md",
+      "events/ch36-event-545.md",
+      "events/ch36-event-548.md",
+      "events/ch36-event-560.md",
+      "events/ch36-event-561.md",
+      "events/ch36-event-575.md",
+      "events/ch36-event-576.md",
+      "events/ch36-event-582.md"
+    ],
+    "ch37-event": [
+      "events/ch37-event-1008.md",
+      "events/ch37-event-1019.md",
+      "events/ch37-event-1021.md",
+      "events/ch37-event-1027.md",
+      "events/ch37-event-1048.md",
+      "events/ch37-event-1050.md",
+      "events/ch37-event-1064.md",
+      "events/ch37-event-1066.md",
+      "events/ch37-event-1067.md",
+      "events/ch37-event-1071.md",
+      "events/ch37-event-1072.md",
+      "events/ch37-event-1073.md",
+      "events/ch37-event-968.md",
+      "events/ch37-event-969.md",
+      "events/ch37-event-971.md",
+      "events/ch37-event-972.md",
+      "events/ch37-event-973.md",
+      "events/ch37-event-974.md",
+      "events/ch37-event-975.md",
+      "events/ch37-event-976.md",
+      "events/ch37-event-978.md",
+      "events/ch37-event-979.md",
+      "events/ch37-event-980.md",
+      "events/ch37-event-981.md",
+      "events/ch37-event-985.md",
+      "events/ch37-event-986.md",
+      "events/ch37-event-992.md"
+    ],
     "ch08-device": [
       "devices/ch08-device-434.md",
       "devices/ch08-device-435.md",
@@ -3530,6 +6976,63 @@
       "devices/ch16-device-323.md",
       "devices/ch16-device-324.md"
     ],
+    "ch19-device": [
+      "devices/ch19-device-264.md",
+      "devices/ch19-device-265.md",
+      "devices/ch19-device-272.md",
+      "devices/ch19-device-275.md",
+      "devices/ch19-device-277.md"
+    ],
+    "ch28-device": [
+      "devices/ch28-device-733.md",
+      "devices/ch28-device-735.md",
+      "devices/ch28-device-738.md",
+      "devices/ch28-device-739.md",
+      "devices/ch28-device-741.md",
+      "devices/ch28-device-742.md",
+      "devices/ch28-device-743.md"
+    ],
+    "ch36-device": [
+      "devices/ch36-device-635.md",
+      "devices/ch36-device-637.md",
+      "devices/ch36-device-644.md"
+    ],
+    "ch37-device": [
+      "devices/ch37-device-1193.md",
+      "devices/ch37-device-1194.md",
+      "devices/ch37-device-1195.md",
+      "devices/ch37-device-1196.md",
+      "devices/ch37-device-1199.md",
+      "devices/ch37-device-1200.md",
+      "devices/ch37-device-1208.md",
+      "devices/ch37-device-1214.md",
+      "devices/ch37-device-1219.md",
+      "devices/ch37-device-1220.md",
+      "devices/ch37-device-1221.md",
+      "devices/ch37-device-1222.md",
+      "devices/ch37-device-1223.md",
+      "devices/ch37-device-1224.md",
+      "devices/ch37-device-1225.md",
+      "devices/ch37-device-1228.md",
+      "devices/ch37-device-1229.md",
+      "devices/ch37-device-1230.md",
+      "devices/ch37-device-1231.md",
+      "devices/ch37-device-1232.md",
+      "devices/ch37-device-1233.md",
+      "devices/ch37-device-1234.md",
+      "devices/ch37-device-1237.md",
+      "devices/ch37-device-1238.md",
+      "devices/ch37-device-1240.md",
+      "devices/ch37-device-1241.md",
+      "devices/ch37-device-1242.md",
+      "devices/ch37-device-1243.md",
+      "devices/ch37-device-1244.md",
+      "devices/ch37-device-1245.md",
+      "devices/ch37-device-1246.md",
+      "devices/ch37-device-1253.md",
+      "devices/ch37-device-1269.md",
+      "devices/ch37-device-1287.md"
+    ],
     "ch11-period": [
       "periods/ch11-period-245.md",
       "periods/ch11-period-246.md",
@@ -3541,6 +7044,18 @@
       "periods/ch15-period-428.md",
       "periods/ch15-period-429.md",
       "periods/ch15-period-430.md"
+    ],
+    "ch25-period": [
+      "periods/ch25-period-461.md",
+      "periods/ch25-period-462.md"
+    ],
+    "ch28-period": [
+      "periods/ch28-period-748.md",
+      "periods/ch28-period-749.md"
+    ],
+    "ch36-period": [
+      "periods/ch36-period-645.md",
+      "periods/ch36-period-649.md"
     ],
     "ch08-movement": [
       "movements/ch08-movement-461.md",
@@ -3600,33 +7115,112 @@
       "movements/ch15-movement-436.md",
       "movements/ch15-movement-438.md",
       "movements/ch15-movement-440.md"
+    ],
+    "ch19-movement": [
+      "movements/ch19-movement-278.md",
+      "movements/ch19-movement-279.md",
+      "movements/ch19-movement-280.md"
+    ],
+    "ch20-movement": [
+      "movements/ch20-movement-194.md",
+      "movements/ch20-movement-195.md",
+      "movements/ch20-movement-196.md",
+      "movements/ch20-movement-197.md",
+      "movements/ch20-movement-198.md",
+      "movements/ch20-movement-199.md",
+      "movements/ch20-movement-200.md"
+    ],
+    "ch25-movement": [
+      "movements/ch25-movement-464.md",
+      "movements/ch25-movement-465.md",
+      "movements/ch25-movement-466.md",
+      "movements/ch25-movement-467.md",
+      "movements/ch25-movement-468.md",
+      "movements/ch25-movement-469.md",
+      "movements/ch25-movement-470.md",
+      "movements/ch25-movement-471.md",
+      "movements/ch25-movement-472.md",
+      "movements/ch25-movement-473.md",
+      "movements/ch25-movement-474.md",
+      "movements/ch25-movement-475.md",
+      "movements/ch25-movement-476.md",
+      "movements/ch25-movement-477.md",
+      "movements/ch25-movement-478.md",
+      "movements/ch25-movement-479.md",
+      "movements/ch25-movement-480.md",
+      "movements/ch25-movement-481.md",
+      "movements/ch25-movement-482.md",
+      "movements/ch25-movement-483.md",
+      "movements/ch25-movement-484.md",
+      "movements/ch25-movement-485.md",
+      "movements/ch25-movement-487.md",
+      "movements/ch25-movement-489.md"
+    ],
+    "ch28-movement": [
+      "movements/ch28-movement-750.md",
+      "movements/ch28-movement-751.md",
+      "movements/ch28-movement-753.md",
+      "movements/ch28-movement-755.md",
+      "movements/ch28-movement-756.md",
+      "movements/ch28-movement-757.md",
+      "movements/ch28-movement-758.md"
+    ],
+    "ch29-movement": [
+      "movements/ch29-movement-476.md",
+      "movements/ch29-movement-477.md",
+      "movements/ch29-movement-478.md",
+      "movements/ch29-movement-479.md",
+      "movements/ch29-movement-480.md",
+      "movements/ch29-movement-481.md",
+      "movements/ch29-movement-482.md",
+      "movements/ch29-movement-483.md",
+      "movements/ch29-movement-484.md",
+      "movements/ch29-movement-485.md",
+      "movements/ch29-movement-486.md",
+      "movements/ch29-movement-487.md",
+      "movements/ch29-movement-488.md",
+      "movements/ch29-movement-489.md",
+      "movements/ch29-movement-490.md"
+    ],
+    "ch33-movement": [
+      "movements/ch33-movement-156.md",
+      "movements/ch33-movement-157.md",
+      "movements/ch33-movement-159.md",
+      "movements/ch33-movement-160.md"
+    ],
+    "ch36-movement": [
+      "movements/ch36-movement-650.md",
+      "movements/ch36-movement-652.md",
+      "movements/ch36-movement-653.md",
+      "movements/ch36-movement-654.md",
+      "movements/ch36-movement-655.md",
+      "movements/ch36-movement-657.md",
+      "movements/ch36-movement-659.md",
+      "movements/ch36-movement-660.md",
+      "movements/ch36-movement-661.md",
+      "movements/ch36-movement-662.md",
+      "movements/ch36-movement-663.md",
+      "movements/ch36-movement-664.md",
+      "movements/ch36-movement-665.md",
+      "movements/ch36-movement-666.md"
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 63,
+    "duplicate_basenames": 139,
     "duplicates_with_disambiguation": 0,
-    "duplicates_without_disambiguation": 1522
+    "duplicates_without_disambiguation": 3589
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 63,
+    "duplicate_basename_groups": 139,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
   "dataflow_issues": [
-    "2020-margolin-whd1-ch18-avant-garde: missing processing directory",
-    "2020-margolin-whd1-ch19-world-war-one: missing processing directory",
     "2020-margolin-whd1-frontmatter: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
     "2020-margolin-whd1-frontmatter: compact-v4 missing output_hashes.summary.md does not match",
-    "2020-margolin-whd2-ch20-soviet-union: missing processing directory",
     "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
     "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.summary.md does not match",
-    "2020-margolin-whd2-ch25-central-eastern-europe: missing processing directory",
-    "2020-margolin-whd2-ch28-america: missing processing directory",
-    "2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil: missing processing directory",
-    "2020-margolin-whd2-ch33-africa: missing processing directory",
-    "2020-margolin-whd2-ch36-asia-japan: missing processing directory",
-    "2020-margolin-whd2-ch37-world-war-two: missing processing directory",
     "2020-margolin-whd2-introduction: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
     "2020-margolin-whd2-introduction: compact-v4 missing output_hashes.summary.md does not match"
   ],
@@ -3638,9 +7232,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 2923,
+    "sources_with_evidence_ref": 6165,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 2821,
+    "evidence_ref_resolvable": 6063,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -3678,7 +7272,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 30,
+    "total_chapters": 39,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -3688,7 +7282,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 30,
+    "total_chapters": 39,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -3697,11 +7291,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 30,
+    "total_packages": 39,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 30,
+    "accepted_with_findings": 39,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -3842,12 +7436,36 @@
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
+        "package": "04-processing/2020-margolin-whd1-ch18-avant-garde",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:4233db51e16bfad102b7a4df77e690294d5fe3468ded6448ff6d935e167d697c",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch19-world-war-one",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:61f53ee68c3832778f06399f2492fe7ee6a50a696604efa82635a2b8f32a7cb1",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
         "package": "04-processing/2020-margolin-whd1-frontmatter",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:2210118f592725b3ac16699b88267025b3b9a7699d0270e6223f2c96f597b59f",
         "omission_count": 0,
         "acceptance_boundary": "Agent 对五份来源全文逐段复读；发现为 OCR 噪声（toc 表格、序号错位）与个别专名译法不确定，均已在 KU/语义单元记录，未构成知识遗漏。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch20-soviet-union",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:882c534ad15dd29cefe89dc5069b66e8b54e7d95a542eda497e97ce928899579",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2020-margolin-whd2-ch21-weimar",
@@ -3882,6 +7500,14 @@
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
+        "package": "04-processing/2020-margolin-whd2-ch25-central-eastern-europe",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:52f9ea697a42c50543808d5b59289063c664b3fd633418b28641e099d098807e",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
         "package": "04-processing/2020-margolin-whd2-ch26-scandinavia",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
@@ -3896,6 +7522,22 @@
         "source_version": "sha256:019ca6b44e53ceb8de5030a01afdc609834cefc989652574e4a6c37421ed2531",
         "omission_count": 0,
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch28-america",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:ba20186b5a270ecf7b0d3a45dd4a2f854623292dd36a34c2676610b56fb280ec",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:761221a5acec062484382e596da90484fdfa9d005e6c00f1282ab538ecf5d642",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2020-margolin-whd2-ch30-latin-america-chile-argentina",
@@ -3922,6 +7564,14 @@
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
+        "package": "04-processing/2020-margolin-whd2-ch33-africa",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:36c061afad88b4199982884d8848b4f8b317d771dec0fc792635d2420210f055",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
         "package": "04-processing/2020-margolin-whd2-ch34-asia-india-burma",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
@@ -3936,6 +7586,22 @@
         "source_version": "sha256:fbdc9f7d0702acfe657bc4066062d4b6318e954b4e3abfc8aa70b60ef080ceb9",
         "omission_count": 0,
         "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch36-asia-japan",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:7fcb5d2e1707f1c9455ea1256c065454b008d424071921af11e9c45608477266",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch37-world-war-two",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:7f10f94f03912a62b2faf24dbb0ba67d87e520fcdfef742ba6664141bda8849d",
+        "omission_count": 0,
+        "acceptance_boundary": "以分类报告主表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2020-margolin-whd2-introduction",
@@ -3960,54 +7626,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 674,
+      "total": 1469,
       "coverage": {
-        "name_original": "674/674",
-        "language_original": "673/674",
-        "name_zh": "674/674",
-        "translation_status": "673/674"
+        "name_original": "1469/1469",
+        "language_original": "1468/1469",
+        "name_zh": "1469/1469",
+        "translation_status": "1468/1469"
       }
     },
     "institutions": {
-      "total": 449,
+      "total": 969,
       "coverage": {
-        "name_original": "438/449",
-        "language_original": "438/449",
-        "name_zh": "438/449",
-        "translation_status": "438/449"
+        "name_original": "958/969",
+        "language_original": "958/969",
+        "name_zh": "958/969",
+        "translation_status": "958/969"
       }
     },
     "works": {
-      "total": 171,
+      "total": 330,
       "coverage": {
-        "title_original": "162/171",
-        "language_original": "162/171",
-        "name_zh": "162/171"
+        "title_original": "321/330",
+        "language_original": "321/330",
+        "name_zh": "321/330"
       }
     },
     "publications": {
-      "total": 326,
+      "total": 731,
       "coverage": {
-        "title_original": "318/326",
-        "language_original": "318/326",
-        "name_zh": "318/326"
+        "title_original": "723/731",
+        "language_original": "723/731",
+        "name_zh": "723/731"
       }
     },
     "terms": {
-      "total": 278,
+      "total": 599,
       "coverage": {
-        "term_original": "258/278",
-        "language_original": "0/278",
-        "name_zh": "258/278",
-        "translation_status": "258/278"
+        "term_original": "579/599",
+        "language_original": "0/599",
+        "name_zh": "579/599",
+        "translation_status": "579/599"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 1898,
-    "indexed": 1898,
-    "declared_total": 1898,
+    "expected": 4098,
+    "indexed": 4098,
+    "declared_total": 4098,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -4015,9 +7681,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 7152,
+    "relation_index_total": 12536,
     "explicit_relation_count": 1344,
-    "inferred_relation_count": 5808,
+    "inferred_relation_count": 11192,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -4076,32 +7742,33 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 2925,
+    "total_units": 6167,
     "source_count_distribution": {
-      "multi_source": 310,
-      "single_source": 2613,
+      "multi_source": 375,
+      "single_source": 5790,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 2919
+      "medium": 6161
     },
     "consensus_distribution": {
-      "tentative": 2925
+      "tentative": 6167
     },
     "evidence_status_distribution": {
       "partially_verified": 104,
-      "source_backed": 2816,
+      "source_backed": 6058,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 374,
+      "count": 937,
       "sample": [
         "persons/king-minos.md",
         "publications/a-h.md",
         "publications/abou-naddara.md",
         "publications/as-aventuras-de-nho-quim.md",
         "publications/as-aventuras-de-ze-caipora.md",
+        "publications/berhanena-salam.md",
         "publications/cabriao.md",
         "publications/ch08-publication-244.md",
         "publications/ch08-publication-245.md",
@@ -4120,8 +7787,7 @@
         "publications/ch08-publication-270.md",
         "publications/ch08-publication-271.md",
         "publications/ch08-publication-272.md",
-        "publications/ch08-publication-273.md",
-        "publications/ch08-publication-274.md"
+        "publications/ch08-publication-273.md"
       ]
     },
     "candidate_debt": {
@@ -4147,8 +7813,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 2613,
-      "tentative_units": 2925,
+      "single_source_units": 5790,
+      "tentative_units": 6167,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -4161,9 +7827,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 14,
+    "title_format_issues": 244,
     "duplicate_titles": 0,
-    "cross_type_same_name": 0,
+    "cross_type_same_name": 23,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -4171,7 +7837,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 2925,
-    "total_findings": 14
+    "total_files": 6167,
+    "total_findings": 267
   }
 }

@@ -137,3 +137,12 @@
 - **外部证据**：Wikipedia EN 120 目标，22 条 strong apply；最终 104 个 KU 为 `partially_verified`/L1。
 - **验证**：6/6 处理包 valid；字段错误 0；层级 2925/2925；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计仅 14 条英语优先标题债务。
 - **报告**：`04-processing/reports/distill-batch-04.md`。
+
+## v8.0 知识蒸馏 Batch D5：剩余 9 章（2026-11-17）
+
+- **范围**：ch18、ch19、ch20、ch25、ch28、ch29、ch33、ch36、ch37；报告候选 4,664 条，9 个 compact-v4 包。
+- **写回**：3,245 新建、118 合并；KU 总数 2,925→6,167；关系 7,152→12,536。
+- **清理**：删除 3 条重复/垃圾卡（People's Commissariat、terms/event ×2）。
+- **外部证据**：Wikipedia collector 在 120 目标批次超时，本批未写回证据；仍为 partially_verified 104。
+- **验证**：9/9 处理包 valid；字段错误 0；层级 6,167/6,167；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计剩 244 title_format + 23 cross_type。
+- **报告**：`04-processing/reports/distill-batch-05.md`。
