@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="世界设计史知识蒸馏：马格林《世界设计史》试点语料的知识图谱。">
-<title>世界设计史知识图谱 · 试点蒸馏</title>
+<meta name="description" content="世界设计史知识蒸馏图谱：马格林《世界设计史》两卷 37 章的知识元与关系。">
+<title>世界设计史知识蒸馏图谱</title>
 <script src="vendor/d3.v7.9.0.min.js"></script>
 <script src="knowledge-graph-data.js"></script>
 <style>
@@ -33,6 +33,11 @@ a{color:var(--primary)}
 .chip.active{border-color:transparent;color:#fff}
 .chip .cnt{opacity:.75;margin-left:4px}
 .search{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin-bottom:12px}
+.controls{display:flex;flex-direction:column;gap:8px;font-size:12.5px;color:var(--ink-soft);margin-bottom:12px;border-top:1px dashed var(--line);padding-top:10px}
+.controls label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.controls button{font:inherit;padding:6px 10px;border:1px solid var(--line);background:var(--surface-soft);border-radius:8px;cursor:pointer;color:var(--ink-soft)}
+.controls button:hover{border-color:var(--primary);color:var(--primary)}
+.visible-count{color:var(--muted)}
 .legend{font-size:12px;color:var(--muted);line-height:1.9}
 .legend b{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:baseline}
 .hier{font-size:12.5px;color:var(--ink-soft);line-height:1.8;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
@@ -43,7 +48,7 @@ a{color:var(--primary)}
 .link.hl{stroke:var(--primary);stroke-opacity:.9;stroke-width:2}
 .node circle{stroke:#fff;stroke-width:1.5;cursor:pointer}
 .node.dim{opacity:.12;pointer-events:none}
-.node text{font-size:10.5px;fill:var(--ink-soft);pointer-events:none}
+.node text{font-size:10.5px;fill:var(--ink-soft);pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
 .node text.hllabel{font-size:12px;fill:var(--ink);font-weight:600}
 .detail{position:absolute;right:12px;top:12px;width:300px;max-height:calc(100% - 24px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:12px 14px;display:none}
 .detail h3{margin:2px 0 4px;font-size:15px}
@@ -52,20 +57,27 @@ a{color:var(--primary)}
 .detail .rel{font-size:12px;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
 .detail .rel a{text-decoration:none}
 .footer{max-width:1240px;margin:0 auto 30px;padding:0 20px;color:var(--muted);font-size:12px}
+.error{margin:16px auto;max-width:1240px;padding:12px 14px;border:1px solid #fecaca;background:#fef2f2;color:#991b1b;border-radius:10px;display:none}
 </style>
 </head>
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <span class="brand">世界设计史知识图谱 <small>World Design History · pilot distillation</small></span>
+    <span class="brand">世界设计史知识蒸馏图谱 <small>World Design History · knowledge distillation</small></span>
     <span class="stat-line" id="statLine"></span>
   </div>
 </header>
+<div class="error" id="error"></div>
 <div class="layout">
   <aside class="panel side">
     <h2>类型筛选</h2>
     <div class="chips" id="typeChips"></div>
-    <input class="search" id="search" type="search" placeholder="搜索名称 / 标签…">
+    <input class="search" id="search" type="search" placeholder="搜索名称 / 英文名 / 标签 / 描述…">
+    <div class="controls">
+      <label><input type="checkbox" id="showAll"> 显示全部节点（较慢）</label>
+      <button id="reset" type="button">重置视图</button>
+      <div class="visible-count" id="visibleCount"></div>
+    </div>
     <div class="legend" id="legend"></div>
     <div class="hier" id="hier"></div>
   </aside>
@@ -75,127 +87,268 @@ a{color:var(--primary)}
   </main>
 </div>
 <div class="footer">
-  数据来源：马格林《世界设计史》第一卷前置部分 + 第二卷导论（MinerU 解析文本；来源见 02-sources 两个登记包）。
+  数据来源：马格林《世界设计史》第一卷、第二卷（MinerU 解析文本；来源见 <code>02-sources/</code>）。
   生成器：<code>05-scripts/build_knowledge_graph_data.py</code>；数据：<code>knowledge-graph-data.js</code>（window.KNOWLEDGE_GRAPH_DATA）。
+  <span id="footerStats"></span>
   全部知识元处于 tentative / source_backed 状态，外部核验前不得视为确认事实。
 </div>
 <script>
-const DATA = window.KNOWLEDGE_GRAPH_DATA || {nodes:[],links:[],structure:{},stats:{}};
-const stats = DATA.stats || {};
-document.getElementById('statLine').textContent =
-  `${stats.total_nodes||0} 个知识元 · ${stats.total_links||0} 条 KU 关系（relation index 共 ${stats.relation_index_total||0} 条）· 层级挂载 ${(stats.hierarchy&&stats.hierarchy.dimension_assigned)||0}/${stats.total_nodes||0}`;
+(function () {
+  const DATA = window.KNOWLEDGE_GRAPH_DATA;
+  const errorBox = document.getElementById('error');
+  if (!DATA || !Array.isArray(DATA.nodes) || !DATA.nodes.length) {
+    errorBox.style.display = 'block';
+    errorBox.textContent = '未能加载 knowledge-graph-data.js：请确认与 knowledge-graph.html 同目录，并通过本地 HTTP 服务打开。';
+    return;
+  }
 
-const TYPE_ZH = {person:'人物',institution:'机构',publication:'出版物',event:'事件',term:'术语',work:'作品',place:'地点',polity:'政治实体',procedure:'程序'};
-const nodes = DATA.nodes.map(n => Object.assign({}, n));
-const nodeById = new Map(nodes.map(n => [n.id, n]));
-const links = (DATA.links||[]).filter(l => nodeById.has(l.source) && nodeById.has(l.target)).map(l => Object.assign({}, l));
+  const stats = DATA.stats || {};
+  const TYPE_ZH = {
+    person: '人物', institution: '机构', place: '地点', polity: '政治实体',
+    work: '作品', publication: '出版物', term: '术语', procedure: '程序',
+    event: '事件', carrier: '载体', device: '装置', period: '时期',
+    movement: '运动 / 风格', genre: '体裁', symbol: '符号 / 品牌',
+    series: '系列', infrastructure: '基础设施'
+  };
+  const FALLBACK_COLORS = ['#2563eb','#16a34a','#d97706','#dc2626','#7c3aed','#0891b2','#db2777','#4b5563'];
+  const MAX_NODES = 600;
 
-const TYPES = ['person','institution','publication','event','term','work','place','polity'];
-const activeTypes = new Set(TYPES);
-const colors = {};
-nodes.forEach(n => { if (!colors[n.type]) colors[n.type] = n.color; });
-TYPES.forEach(t => { if (!colors[t]) colors[t] = '#9CA3AF'; });
-
-const chips = d3.select('#typeChips');
-TYPES.forEach(t => {
-  const cnt = nodes.filter(n => n.type === t).length;
-  if (!cnt) return;
-  const chip = chips.append('span').attr('class','chip active').style('background', colors[t])
-    .html(`${TYPE_ZH[t]}<span class="cnt">${cnt}</span>`);
-  chip.datum(t).on('click', (e,d) => {
-    if (activeTypes.has(d)) { activeTypes.delete(d); chip.classed('active', false).style('background','var(--surface)'); }
-    else { activeTypes.add(d); chip.classed('active', true).style('background', colors[d]); }
-    applyFilter();
+  const allNodes = DATA.nodes.map(n => Object.assign({}, n));
+  const nodeById = new Map(allNodes.map(n => [n.id, n]));
+  const allLinks = (DATA.links || [])
+    .filter(l => nodeById.has(idOf(l.source)) && nodeById.has(idOf(l.target)))
+    .map(l => Object.assign({}, l));
+  const degree = {};
+  allLinks.forEach(l => {
+    const s = idOf(l.source), t = idOf(l.target);
+    degree[s] = (degree[s] || 0) + 1;
+    degree[t] = (degree[t] || 0) + 1;
   });
-});
 
-const legend = d3.select('#legend');
-TYPES.forEach(t => {
-  if (!nodes.some(n=>n.type===t)) return;
-  legend.append('div').html(`<b style="background:${colors[t]}"></b>${TYPE_ZH[t]} · ${nodes.filter(n=>n.type===t).length}`);
-});
+  const typeCounts = {};
+  allNodes.forEach(n => { typeCounts[n.type] = (typeCounts[n.type] || 0) + 1; });
+  const TYPES = Object.keys(typeCounts).sort((a, b) => typeCounts[b] - typeCounts[a]);
+  const colors = {};
+  TYPES.forEach((t, i) => {
+    const sample = allNodes.find(n => n.type === t && n.color && n.color !== '#9CA3AF');
+    colors[t] = (sample && sample.color) || FALLBACK_COLORS[i % FALLBACK_COLORS.length];
+  });
 
-const st = DATA.structure || {};
-const hier = document.getElementById('hier');
-hier.innerHTML = `
-  <div class="lvl">Domain (L1)</div><div>${(st.domains&&st.domains[0])?(st.domains[0].title||st.domains[0].id):'—'}</div>
-  <div class="lvl">Dimension (L2) · ${(st.dimensions||[]).length}</div>
-  <div>${(st.dimensions||[]).map(x=>`${x.code||''} ${x.title||x.id}`).join('；')}</div>
-  <div class="lvl">Theme (L3) · ${(st.themes||[]).length}</div><div>${(st.themes||[]).map(x=>`${x.code||''} ${x.title||x.id}`).join('；')}</div>
-  <div class="lvl">Topic (L6) · ${(st.topics||[]).length}</div><div>${(st.topics||[]).map(x=>x.title||x.id).join('；')}</div>`;
+  const activeTypes = new Set(TYPES);
+  let query = '';
+  let showAll = false;
+  let simulation = null;
+  let nodeSel = null;
+  let linkSel = null;
+  let currentLinks = [];
 
-const stage = document.getElementById('stage');
-const width = stage.clientWidth || 900, height = stage.clientHeight || 700;
-const svg = d3.select('#graph').attr('viewBox', [0,0,width,height]).style('width','100%').style('height','100%');
-const g = svg.append('g');
-svg.call(d3.zoom().scaleExtent([0.25,5]).on('zoom', e => g.attr('transform', e.transform)));
+  const statLine = document.getElementById('statLine');
+  const visibleCount = document.getElementById('visibleCount');
+  const footerStats = document.getElementById('footerStats');
+  const search = document.getElementById('search');
+  const showAllBox = document.getElementById('showAll');
+  const detail = document.getElementById('detail');
+  const params = new URLSearchParams(window.location.search);
+  showAll = params.get('all') === '1';
+  showAllBox.checked = showAll;
 
-const sim = d3.forceSimulation(nodes)
-  .force('link', d3.forceLink(links).id(d => d.id).distance(75).strength(.35))
-  .force('charge', d3.forceManyBody().strength(-240))
-  .force('center', d3.forceCenter(width/2, height/2))
-  .force('collide', d3.forceCollide(20));
+  const total = allNodes.length;
+  const hierarchy = stats.hierarchy || {};
+  statLine.textContent = `${total} 个知识元 · ${allLinks.length} 条 KU 关系（relation index 共 ${stats.relation_index_total || 0} 条）· 层级挂载 ${hierarchy.dimension_assigned || 0}/${total}`;
+  footerStats.textContent = `《世界设计史》两卷 37 章 · ${total} 个 KU · KU 关系 ${allLinks.length} 条 · relation index ${stats.relation_index_total || 0} 条。`;
 
-const link = g.append('g').selectAll('line').data(links).join('line').attr('class','link');
-link.append('title').text(d => `${nodeById.get(d.source.id||d.source).title} —${d.relation_type}→ ${nodeById.get(d.target.id||d.target).title}`);
+  function idOf(value) { return typeof value === 'object' && value !== null ? value.id : value; }
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function matches(node, q) {
+    if (!q) return true;
+    const haystack = [node.title, node.name_en, node.description, node.sub_type, node.primary_theme]
+      .concat(node.tags || []).join(' ').toLowerCase();
+    return haystack.includes(q);
+  }
 
-const node = g.append('g').selectAll('g').data(nodes).join('g').attr('class','node');
-node.append('circle').attr('r', d => 6 + Math.min(10, (parseInt(d.source_count)||1)*2)).attr('fill', d => d.color || '#9CA3AF');
-node.append('title').text(d => d.title);
-node.append('text').attr('dx', 11).attr('dy', 4).text(d => (d.title||'').split('（')[0]);
+  const chips = d3.select('#typeChips');
+  TYPES.forEach(type => {
+    const chip = chips.append('span')
+      .attr('class', 'chip active')
+      .style('background', colors[type])
+      .html(`${escapeHtml(TYPE_ZH[type] || type)}<span class="cnt">${typeCounts[type]}</span>`);
+    chip.on('click', () => {
+      if (activeTypes.has(type)) {
+        activeTypes.delete(type);
+        chip.classed('active', false).style('background', 'var(--surface)');
+      } else {
+        activeTypes.add(type);
+        chip.classed('active', true).style('background', colors[type]);
+      }
+      render();
+    });
+  });
 
-const detail = document.getElementById('detail');
-node.on('click', (e, d) => {
-  e.stopPropagation();
-  const rels = links.filter(l => (l.source.id||l.source)===d.id || (l.target.id||l.target)===d.id).slice(0,40);
-  const relHtml = rels.map(l => {
-    const other = nodeById.get((l.source.id||l.source)===d.id ? (l.target.id||l.target) : (l.source.id||l.source));
-    const arrow = (l.target.id||l.target)===d.id ? `←${l.relation_type}—` : `—${l.relation_type}→`;
-    return `<div>${arrow} <a href="#" data-id="${other.id}">${other.title}</a></div>`;
-  }).join('');
-  detail.innerHTML = `
-    <h3>${d.title}</h3>
-    <div class="meta">${d.type_zh||d.type} · ${d.sub_type||''} · confidence: ${d.confidence||''} · consensus: ${d.consensus||''} · evidence: ${d.evidence_status||''}</div>
-    <div class="desc">${d.description||''}</div>
-    <div class="meta" style="margin-top:6px">主题：${d.primary_theme||''}${(d.secondary_themes&&d.secondary_themes.length)?(' · '+d.secondary_themes.join(',')):''}</div>
-    <div class="desc" style="font-size:12px">文件：${d.path||''}</div>
-    <div class="rel"><b>关系（${rels.length}）</b>${relHtml||'<div>无</div>'}</div>`;
-  detail.style.display = 'block';
-  detail.querySelectorAll('a[data-id]').forEach(a => a.addEventListener('click', ev => {
-    ev.preventDefault();
-    const nd = nodeById.get(a.dataset.id);
-    node.filter(x => x===nd).dispatch('click');
-  }));
-  highlight(d);
-});
-svg.on('click', () => { detail.style.display='none'; dehighlight(); });
+  const legend = d3.select('#legend');
+  TYPES.forEach(type => {
+    legend.append('div').html(
+      `<b style="background:${colors[type]}"></b>${escapeHtml(TYPE_ZH[type] || type)} · ${typeCounts[type]}`
+    );
+  });
 
-function highlight(d){
-  const neighbor = new Set([d.id]);
-  links.forEach(l => { if((l.source.id||l.source)===d.id) neighbor.add(l.target.id||l.target); if((l.target.id||l.target)===d.id) neighbor.add(l.source.id||l.source); });
-  node.classed('dim', n => !neighbor.has(n.id));
-  link.classed('hl', l => (l.source.id||l.source)===d.id || (l.target.id||l.target)===d.id);
-}
-function dehighlight(){
-  node.classed('dim', n => !activeTypes.has(n.type));
-  link.classed('hl', false);
-}
-function applyFilter(){
-  node.classed('dim', n => !activeTypes.has(n.type));
-  link.style('display', l => (activeTypes.has(nodeById.get(l.source.id||l.source).type) && activeTypes.has(nodeById.get(l.target.id||l.target).type)) ? null : 'none');
-}
-applyFilter();
+  const st = DATA.structure || {};
+  document.getElementById('hier').innerHTML = `
+    <div class="lvl">Domain (L1)</div><div>${escapeHtml((st.domains && st.domains[0]) ? (st.domains[0].title || st.domains[0].id) : '—')}</div>
+    <div class="lvl">Dimension (L2) · ${(st.dimensions || []).length}</div>
+    <div>${(st.dimensions || []).map(x => escapeHtml(`${x.code || ''} ${x.title || x.id}`)).join('；')}</div>
+    <div class="lvl">Theme (L3) · ${(st.themes || []).length}</div>
+    <div>${(st.themes || []).map(x => escapeHtml(`${x.code || ''} ${x.title || x.id}`)).join('；')}</div>
+    <div class="lvl">Topic (L6) · ${(st.topics || []).length}</div>
+    <div>${(st.topics || []).map(x => escapeHtml(x.title || x.id)).join('；')}</div>`;
 
-document.getElementById('search').addEventListener('input', e => {
-  const q = e.target.value.trim().toLowerCase();
-  if (!q) { applyFilter(); return; }
-  node.classed('dim', n => !(n.title||'').toLowerCase().includes(q) && !(n.name_en||'').toLowerCase().includes(q) && !(n.tags||[]).join(' ').toLowerCase().includes(q));
-});
+  const stage = document.getElementById('stage');
+  const width = stage.clientWidth || 900;
+  const height = stage.clientHeight || 700;
+  const svg = d3.select('#graph').attr('viewBox', [0, 0, width, height]);
+  const root = svg.append('g');
+  svg.call(d3.zoom().scaleExtent([0.2, 6]).on('zoom', event => root.attr('transform', event.transform)));
 
-sim.on('tick', () => {
-  link.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
-  node.attr('transform', d => `translate(${d.x},${d.y})`);
-});
+  function visibleData() {
+    const q = query.toLowerCase();
+    let nodes = allNodes.filter(n => activeTypes.has(n.type) && matches(n, q));
+    nodes.sort((a, b) => (degree[b.id] || 0) - (degree[a.id] || 0) || (Number(b.source_count) || 0) - (Number(a.source_count) || 0));
+    if (!showAll) nodes = nodes.slice(0, MAX_NODES);
+    const ids = new Set(nodes.map(n => n.id));
+    const links = allLinks.filter(l => ids.has(idOf(l.source)) && ids.has(idOf(l.target)));
+    return { nodes: nodes.map(n => Object.assign({}, n)), links: links.map(l => Object.assign({}, l)) };
+  }
+
+  function render() {
+    if (simulation) simulation.stop();
+    root.selectAll('*').remove();
+    detail.style.display = 'none';
+    const data = visibleData();
+    currentLinks = data.links;
+    visibleCount.textContent = `当前显示 ${data.nodes.length} / ${total} 个节点、${data.links.length} 条关系`;
+
+    linkSel = root.append('g').selectAll('line').data(data.links).join('line').attr('class', 'link');
+    linkSel.append('title').text(d => {
+      const s = nodeById.get(idOf(d.source)), t = nodeById.get(idOf(d.target));
+      return `${s ? s.title : ''} —${d.relation_type || ''}→ ${t ? t.title : ''}`;
+    });
+
+    nodeSel = root.append('g').selectAll('g').data(data.nodes).join('g').attr('class', 'node');
+    nodeSel.append('circle')
+      .attr('r', d => 5 + Math.min(12, (degree[d.id] || 0) * 0.9))
+      .attr('fill', d => colors[d.type] || '#9CA3AF');
+    nodeSel.append('title').text(d => d.title || d.id);
+
+    const labelIds = new Set(
+      data.nodes.slice().sort((a, b) => (degree[b.id] || 0) - (degree[a.id] || 0))
+        .slice(0, showAll ? 60 : 80)
+        .filter(n => (degree[n.id] || 0) >= 2)
+        .map(n => n.id)
+    );
+    nodeSel.append('text')
+      .attr('dx', 10).attr('dy', 4)
+      .text(d => labelIds.has(d.id) ? (d.title || '').split('（')[0] : '');
+
+    nodeSel.on('click', (event, d) => { event.stopPropagation(); selectNode(d); });
+
+    simulation = d3.forceSimulation(data.nodes)
+      .force('link', d3.forceLink(data.links).id(d => d.id).distance(showAll ? 40 : 65).strength(0.25))
+      .force('charge', d3.forceManyBody().strength(showAll ? -45 : -150).theta(0.9))
+      .force('center', d3.forceCenter(width / 2, height / 2))
+      .force('collide', d3.forceCollide(showAll ? 5 : 12))
+      .alphaDecay(showAll ? 0.12 : 0.06);
+
+    simulation.on('tick', () => {
+      linkSel.attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+        .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+      nodeSel.attr('transform', d => `translate(${d.x},${d.y})`);
+    });
+  }
+
+  function selectNode(d) {
+    const rels = allLinks.filter(l => idOf(l.source) === d.id || idOf(l.target) === d.id);
+    const relHtml = rels.slice(0, 40).map(l => {
+      const otherId = idOf(l.source) === d.id ? idOf(l.target) : idOf(l.source);
+      const other = nodeById.get(otherId);
+      const arrow = idOf(l.target) === d.id ? `←${l.relation_type || ''}—` : `—${l.relation_type || ''}→`;
+      return `<div>${escapeHtml(arrow)} <a href="#" data-id="${escapeHtml(otherId)}">${escapeHtml(other ? other.title : otherId)}</a></div>`;
+    }).join('');
+
+    detail.innerHTML = `
+      <h3>${escapeHtml(d.title || d.id)}</h3>
+      <div class="meta">${escapeHtml(TYPE_ZH[d.type] || d.type)} · ${escapeHtml(d.sub_type || '')} · confidence: ${escapeHtml(d.confidence || '')} · consensus: ${escapeHtml(d.consensus || '')} · evidence: ${escapeHtml(d.evidence_status || '')}</div>
+      <div class="desc">${escapeHtml(d.description || '')}</div>
+      <div class="meta" style="margin-top:6px">主题：${escapeHtml(d.primary_theme || '')}${(d.secondary_themes && d.secondary_themes.length) ? ' · ' + escapeHtml(d.secondary_themes.join(',')) : ''}</div>
+      <div class="desc" style="font-size:12px">文件：${escapeHtml(d.path || '')}</div>
+      <div class="rel"><b>关系（${rels.length}）</b>${relHtml || '<div>无</div>'}</div>`;
+    detail.style.display = 'block';
+    detail.querySelectorAll('a[data-id]').forEach(a => {
+      a.addEventListener('click', event => {
+        event.preventDefault();
+        const targetId = a.dataset.id;
+        const target = nodeById.get(targetId);
+        if (!target) return;
+        const visible = nodeSel && nodeSel.data().some(n => n.id === targetId);
+        if (!visible) {
+          query = target.title || '';
+          search.value = query;
+          showAll = true;
+          showAllBox.checked = true;
+          render();
+        }
+        selectNode(target);
+      });
+    });
+    highlight(d);
+  }
+
+  function highlight(d) {
+    if (!nodeSel) return;
+    const neighbor = new Set([d.id]);
+    currentLinks.forEach(l => {
+      if (idOf(l.source) === d.id) neighbor.add(idOf(l.target));
+      if (idOf(l.target) === d.id) neighbor.add(idOf(l.source));
+    });
+    nodeSel.classed('dim', n => !neighbor.has(n.id));
+    linkSel.classed('hl', l => idOf(l.source) === d.id || idOf(l.target) === d.id);
+  }
+
+  svg.on('click', () => {
+    detail.style.display = 'none';
+    if (nodeSel) nodeSel.classed('dim', false);
+    if (linkSel) linkSel.classed('hl', false);
+  });
+
+  let searchTimer = null;
+  search.addEventListener('input', event => {
+    query = event.target.value.trim();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(render, 180);
+  });
+
+  showAllBox.addEventListener('change', event => {
+    showAll = event.target.checked;
+    render();
+  });
+
+  document.getElementById('reset').addEventListener('click', () => {
+    TYPES.forEach(type => activeTypes.add(type));
+    d3.selectAll('.chip').classed('active', true).style('background', function () {
+      const type = TYPES[Array.from(document.querySelectorAll('.chip')).indexOf(this)];
+      return colors[type] || 'var(--surface)';
+    });
+    query = '';
+    search.value = '';
+    showAll = false;
+    showAllBox.checked = false;
+    render();
+  });
+
+  render();
+})();
 </script>
 </body>
 </html>

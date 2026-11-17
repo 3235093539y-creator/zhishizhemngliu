@@ -13,7 +13,7 @@
 
 知识图谱只保留 D3.js 二维展示：
 
-- `knowledge-graph.html`：当前二维主入口，读取现行 `knowledge-graph-data.*`。
+- `knowledge-graph.html`：当前二维主入口，读取现行 `knowledge-graph-data.*`。默认按关系度显示前 600 个节点，侧栏可切换“显示全部”、按 17 类筛选或搜索。
 - `knowledge-graph-2d.html`：早期二维快照，使用独立的 `knowledge-graph-2d-data.*`。
 - `knowledge-graph-2d-manifest.json`：二维快照的入口、依赖与跨平台 LF 规范化 SHA-256 完整性边界。
 
