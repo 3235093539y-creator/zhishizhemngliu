@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch07-cultural-exchange",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md",
+      "sha256": "sha256:7fb424069798212a06762fcadad31e694122feb4196047cf73d5912c81575ad2"
+    }
+  ],
+  "input_fingerprint": "sha256:cc2e54844f723b7cfd4665cc8df033ae936d2abcf47e0c563f0c7e07e7dd977b",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 28,
+    "source_blocks_reviewed": 28,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 578,
+    "scope_lines_reviewed": 578
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:cc2e54844f723b7cfd4665cc8df033ae936d2abcf47e0c563f0c7e07e7dd977b",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "polities/benin-kingdom.md",
+      "works/ashanti-weights.md",
+      "works/asipim-chair.md",
+      "works/sun-stone.md",
+      "terms/quipu.md",
+      "publications/historia-general-sahagun.md",
+      "publications/primer-nueva-coronica.md",
+      "institutions/casa-de-juan-cromberger.md",
+      "publications/bay-psalm-book.md",
+      "works/caslon-type.md",
+      "persons/benjamin-franklin.md",
+      "works/join-or-die.md",
+      "works/taj-mahal.md",
+      "terms/raku-ware.md",
+      "persons/sen-rikyu.md",
+      "terms/ukiyo-e.md",
+      "terms/hangul.md",
+      "persons/li-yu.md"
+    ],
+    "enriched_units": [
+      "british-east-india-company",
+      "colonialism",
+      "qing-empire",
+      "mass-production",
+      "china",
+      "india",
+      "japan",
+      "united-states",
+      "printing",
+      "blue-and-white-porcelain",
+      "jingdezhen",
+      "woodblock-printing"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:5bbc9049ead41f49eef6a77b6430fb9b901d1525640807bd827d22ae8212099a",
+    "semantic-units.jsonl": "sha256:8856492a0ff06e601625327cd7c40368b86f304d7a201f89239ec84a8fcc9812",
+    "candidate-ledger.jsonl": "sha256:f9e13cc5fbb48cd89bf43b8bddb0b13d37e6f2b95e20bfc78cedf3e8b141adb9",
+    "summary.md": "sha256:5e57fbe7fea0931b30197612c9678da5a8983640c2c6811e41d11fa4cb24f3bb"
+  }
+}

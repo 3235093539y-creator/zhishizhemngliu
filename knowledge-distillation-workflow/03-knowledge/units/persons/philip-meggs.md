@@ -2,7 +2,7 @@
 title: 菲利普·梅格斯（Philip Meggs）
 name_en: Philip Meggs
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 平面设计史
 sources:
@@ -13,14 +13,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 417-417）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 563-563）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 678-678）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,7 +60,7 @@ name_original: Philip Meggs
 language_original: en
 name_zh: 菲利普·梅格斯
 aliases:
-- "菲利普·梅格思"
+- 菲利普·梅格思
 translation_status: source_established
 ---
 ## 描述
@@ -58,8 +79,7 @@ translation_status: source_established
 - primary_theme: A.1
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《平面设计史》（A History of Graphic Design）](../publications/a-history-of-graphic-design.md)（作者：作者）
@@ -74,3 +94,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。

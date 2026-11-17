@@ -28,14 +28,49 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 11-29）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 114-116）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 308-308）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 326-326）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 93-93）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 8
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -55,6 +90,34 @@ relations:
   relation_type: associated_work
   note: 曾为该杂志供稿，参与英国设计评论传统
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: publications/stones-of-venice.md
+  relation_type: author_of
+  note: 1853年出版，'哥特的天性'一章赞扬手工艺劳动
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: publications/unto-this-last.md
+  relation_type: author_of
+  note: 1862年结集出版的政治经济学批判
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: persons/thomas-carlyle.md
+  relation_type: influenced_by
+  note: 认同卡莱尔对机械时代的批评
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: movements/arts-and-crafts-movement.md
+  relation_type: associated_person
+  note: 运动的思想奠基人之一
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: persons/arthur-heygate-mackmurdo.md
+  relation_type: influenced
+  note: 拉斯金比莫里斯对马克穆多有更大影响
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: persons/charles-robert-ashbee.md
+  relation_type: influenced
+  note: 阿什比以拉斯金式工艺理想组织耶路撒冷手工艺复兴
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: persons/mohandas-gandhi.md
+  relation_type: influenced
+  note: 《给未来者言》改变了甘地的生活
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: John Ruskin
 language_original: en
@@ -94,6 +157,13 @@ translation_status: source_established
 - The Ruskin, Lancaster University, https://the-ruskin.co.uk/（2026-11-11 读取；确认 Whitehouse Collection 规模、Brantwood 展陈与闭馆信息）。
 - [A.W.N.普金（Augustus Welby Northmore Pugin）](../persons/a-w-n-pugin.md)（受影响于：拉斯金支持普金提出的设计原则）
 - [《设计与制造学报》（Journal of Design and Manufactures）](../publications/journal-of-design-and-manufactures.md)（相关作品：曾为该杂志供稿，参与英国设计评论传统）
+- [《威尼斯之石》（The Stones of Venice）](../publications/stones-of-venice.md)（作者：1853年出版，'哥特的天性'一章赞扬手工艺劳动）
+- [《给未来者言》（Unto This Last）](../publications/unto-this-last.md)（作者：1862年结集出版的政治经济学批判）
+- [托马斯·卡莱尔（Thomas Carlyle）](../persons/thomas-carlyle.md)（受影响于：认同卡莱尔对机械时代的批评）
+- [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（相关人物：运动的思想奠基人之一）
+- [阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）](../persons/arthur-heygate-mackmurdo.md)（影响：拉斯金比莫里斯对马克穆多有更大影响）
+- [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../persons/charles-robert-ashbee.md)（影响：阿什比以拉斯金式工艺理想组织耶路撒冷手工艺复兴）
+- [莫罕达斯·甘地（Mohandas Gandhi）](../persons/mohandas-gandhi.md)（影响：《给未来者言》改变了甘地的生活）
 
 ## 验证状态
 
@@ -110,3 +180,6 @@ translation_status: source_established
 3. Ruskin, John. *The Seven Lamps of Architecture*. 1849.
 4. Ruskin, John. *The Stones of Venice*. 1851–53.
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+7. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。

@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch31-commonwealth",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md",
+      "sha256": "sha256:b4aa30669204961533bd1c6020be1e27e8921a09233c32ac29ca15d167aac4df"
+    }
+  ],
+  "input_fingerprint": "sha256:a5ca8b07f454494f2e42e239258565321c79628371c19f4e8f6a63a3579c55e5",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 896,
+    "scope_lines_reviewed": 896
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:a5ca8b07f454494f2e42e239258565321c79628371c19f4e8f6a63a3579c55e5",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "places/canada.md",
+      "places/australia.md",
+      "institutions/ecole-du-meuble.md",
+      "persons/jean-marie-gauvreau.md",
+      "institutions/canadian-handicrafts-guild.md",
+      "institutions/group-of-seven.md",
+      "persons/jeh-macdonald.md",
+      "persons/thoreau-macdonald.md",
+      "institutions/massey-harris.md",
+      "persons/joseph-armand-bombardier.md",
+      "institutions/australian-made-preference-league.md",
+      "institutions/amalgamated-wireless-australasia.md",
+      "institutions/holdens-motor-body-builders.md",
+      "persons/sydney-ure-smith.md",
+      "publications/the-home.md",
+      "institutions/smith-and-julius-studios.md",
+      "persons/james-northfield.md",
+      "persons/gert-sellheim.md",
+      "institutions/australian-national-travel-association.md",
+      "publications/walkabout.md",
+      "persons/douglas-annand.md",
+      "persons/margaret-preston.md",
+      "institutions/railways-studios.md",
+      "institutions/caxton-press.md"
+    ],
+    "enriched_units": [
+      "new-zealand",
+      "canadian-pacific-railway",
+      "arts-and-crafts-movement",
+      "william-morris",
+      "1929-great-depression",
+      "laszlo-moholy-nagy"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b1717b9dea2ec2c9e31ef4005478d1f50b0f75c7a54d28605eb753e0b1e6b426",
+    "semantic-units.jsonl": "sha256:790aa6142cf9534c61d0c15a6493969b7936dd9b50aa280fd66729ff74915612",
+    "candidate-ledger.jsonl": "sha256:24a826de07b7854b579b5dd69c685195f1e69cddbf2d12a16760013194b31b88",
+    "summary.md": "sha256:9fa621f61fa3cd9db7f46b40a56115cecda3b66953668e6302e44ce29db34736"
+  }
+}

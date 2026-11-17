@@ -7,7 +7,7 @@
 
 - Batch directories: `7`
 - Files: `67`
-- Size: `2150855` bytes
+- Size: `2217160` bytes
 
 ## Retention Signals
 

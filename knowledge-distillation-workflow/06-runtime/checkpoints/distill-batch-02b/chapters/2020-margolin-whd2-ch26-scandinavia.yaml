@@ -1,0 +1,1086 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch26-scandinavia
+  volume: 2
+  chapter_no: 26
+  chapter_zh: 第26章 斯堪的纳维亚
+  pkg_file: ch26-scandinavia.md
+  file_prefix: ch26
+  translation_issues:
+  - 阿尔托夫妇姓氏 Aalto 全章译法混乱：阿尔瓦·阿尔托／阿尔瓦·奥托、艾诺·阿尔托／艾诺·奥托并存，第223行小节标题作「奥托（Aaltos）和阿尔泰克」，属同物异译。
+  - 格雷戈尔·波尔森（Gregor Paulsson）一名多译：波尔森、鲍尔森、保罗森、雷格尔·波尔森并存（第13、32、78、86、154等行）。
+  - 第32行「格雷戈尔·鲍尔森作为瑞士馆的负责人」应为「瑞典馆」，瑞士／瑞典混译。
+  - 第34行「乌诺·阿伦（Uno Åhrén, 1897—199）」卒年数字截断（应为1897—1976）。
+  - 第42行「爱立信的第一款手机」系误译，原文指第一部将扬声器与听筒合一的电话机。
+  - 第107行图注「卡雷·克林特于1993年为Rudolph Rasmussen公司设计的甲板椅」应为1933年（正文第102行即作1933）。
+  - 第158行「司福尔·比特森（Sverre Petterson, 1994—1958）」生年疑为1884之误。
+  - 第203行「威廉·科格为瑞典古斯塔夫斯贝里设计的1993系列」应为1933年（布拉格提卡）。
+  - 第277行杂志《女孩》（fammen）原文疑为《火焰》（Flamman）之误。
+  - 第329、373行文献条目中的「1030年」应为1930年。
+  debt:
+  - 伊莱克斯 V 型吸尘器、AGA 炉、萨沃伊花瓶、PH 系列灯具、Eva 椅、沃尔沃 ÖV4、爱立信 DHB 1001、尼巴斯摩托车等工业产品未单独建 KU，留待后续批次补建。
+  - 斯多克曼百货公司设计室、登·普尔莫特展厅、卡耶·德绍 BO 商店、塔伊托·奥伊、阿斯克家具公司等北欧产销机构未建 KU。
+  - 「瑞典恩典」（Swedish Grace，莫顿·尚德1933年造词，第253行）与 funkis/tradis 论战可后续建 term KU。
+blocks:
+- - 1
+  - 章题与简介：北欧战间期政治经济、「人民之家」与瑞典手工艺设计协会的制造联盟渊源
+- - 17
+  - 瑞典：1917年家居展、驻厂艺术家制度与科格「蓝色百合」餐具
+- - 23
+  - 瑞典：奥列佛玻璃厂（戈特、哈尔德、林德斯特兰）与1925年巴黎博览会瑞典馆
+- - 36
+  - 瑞典：工业设计兴起——沃尔沃ÖV4、爱立信电话、AB瑞典家具厂与瑞典锡
+- - 58
+  - 瑞典：AGA炉、伊莱克斯吸尘器与冰箱、富世华摩托车
+- - 78
+  - 瑞典：功能主义与传统主义论战、1930年斯德哥尔摩展览、《接受》宣言与社会住宅
+- - 92
+  - 丹麦：设计机构格局、卡雷·克林特与丹麦家具学派
+- - 111
+  - 丹麦：亨明森PH灯具、博乔森餐具、费舍尔银器、乔治·詹森与霍姆加德玻璃
+- - 126
+  - 丹麦：工业化产品（Nilfisk、尼巴斯、B&O）与零售展厅（登·普尔莫特、BO）
+- - 150
+  - 挪威：设计协会与论争、蒙西-卡斯钢管椅、古尔布兰森陶瓷、Luxo台灯
+- - 167
+  - 芬兰：工艺意识形态的起源——耶斯特兰达、阿多诺协会与奥托·布鲁诺
+- - 183
+  - 芬兰：玻璃与陶瓷工业——伊塔拉、卡尔胡拉、阿拉伯公司与设计竞赛
+- - 212
+  - 芬兰：金属制品（塔伊托·奥伊）与家具工业（斯多克曼、阿斯克）
+- - 223
+  - 芬兰：阿尔托夫妇、拜米欧疗养院家具与阿尔泰克公司、1939年纽约世博芬兰馆
+- - 269
+  - 斯堪的纳维亚平面设计：瑞典的书籍艺术、功能主义排版与贝克曼海报
+- - 289
+  - 斯堪的纳维亚平面设计：丹麦、挪威、芬兰的商业艺术与书籍设计
+- - null
+  - 参考文献与文献综述
+semantic_units:
+- id: su-1
+  blocks:
+  - ch26-b01
+  summary: 一战期间瑞典、丹麦、挪威中立，芬兰1917年脱离俄国独立；战间期北欧诸国经历20年代繁荣与30年代初大萧条冲击，同时推行女性投票权、社会服务等改革，瑞典总理佩尔·阿尔宾·汉森以「人民之家」（Folkhemmet）概括其福利纲领。北欧各国出口以原材料和农产品为主，未进入大规模批量生产。在瑞典，批评家艾瑞克·韦特格伦与艺术史家格雷戈尔·波尔森领导的瑞典手工艺与设计协会吸收德意志制造联盟（尤穆特修斯）理念，同时受艾伦·凯1899年《每个人的美丽》影响；波尔森1919年出版《更多美好的日用物品》，主张以批量化生产让美的形式为人人共享，与凯和莫里斯的工艺美术路线相对立。
+  uncertainty: ''
+- id: su-2
+  blocks:
+  - ch26-b02
+  - ch26-b03
+  summary: 1917年瑞典手工艺与设计协会在斯德哥尔摩举办家居展，展出阿斯普朗德与玛姆斯登设计的平价样板间，并设机构为工业界介绍驻厂艺术家；科格1917年为古斯塔夫斯贝里设计平民价格「蓝色百合」成套餐具（实际购买者多为知识分子）。奥列佛玻璃厂1916、1917年聘画家西蒙·戈特与爱德华·哈尔德，发展出「圣杯」（Graal）套色切割玻璃工艺，20年代末加入雕塑家林德斯特兰；其作品在1925年巴黎装饰艺术博览会获金奖，瑞典馆以新古典主义风格展示玛姆斯登椅子与阿斯普朗德的赛纳椅等昂贵家具，体现政府出口导向的民族浪漫形象策略。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch26-b04
+  - ch26-b05
+  summary: 巴黎展后协会施压企业雇佣设计师：沃尔沃请肖像画家马斯·奥尔设计ÖV4原型（1927年上市，后转向模仿美国车）；挪威画家让·海尔伯格与工程师布赫克利斯为爱立信设计胶木外壳DHB 1001电话（1932年投产，成为瑞典标准机型）；瑞典锡公司（埃里克森1924年创）1933年起聘流亡的约瑟夫·弗兰克任首席设计师。工程师主导的产品有达伦1922年的AGA炉、温纳·格伦的伊莱克斯V型吸尘器（1921）与L1冰箱（1931）、富世华摩托车（1903年起，曼纳斯特1929年加入后改进发动机与车身）；30年代末伊莱克斯委任雷蒙德·罗维设计流线型产品，销量猛增。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch26-b06
+  summary: 20年代末瑞典功能主义（funkis）与传统主义（tradis）论战加剧，玛姆斯登领导的传统派捍卫个体工匠地位，但功能派占上风：1930年波尔森组织斯德哥尔摩展览，阿斯普朗德任总建筑师，全面展示功能主义家居与建筑，推动低成本大批量生产方向；代表成果有科格1933年可嵌套堆叠的布拉格提卡餐具与马森1934年弯木网面Eva椅（无厂商愿产，马森自设车间制作）。1931年阿伦、阿斯普朗德、马克利乌斯等五建筑师联合波尔森发布宣言《接受》（Acceptera），呼吁接受功能主义、标准化与大批量生产；马克利乌斯与阿尔瓦·默达尔合作设计带日托设施的服务舱住宅区；1937年瑞典合作联盟收购古斯塔夫斯贝里后转产卫浴陶瓷，瑞典因社民党执政得以继续推进社会进步设计，与纳粹德国形成对照。
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch26-b07
+  - ch26-b08
+  - ch26-b09
+  summary: 丹麦设计由装饰艺术博物馆、皇家美术学院家具部与橱柜制造商协会共同推动；克林特1924年创建皇院家具部门，以历史类型研究和人体测量数据（人体工程学先声）奠定丹麦家具方法，其1933年为Rudolph Rasmussen设计的折叠躺椅体现工艺与比例结合，学生库奇（MK旅行椅）、万斯特承其余绪。亨明森1926年与同人创办《批评评论》倡导社会设计，1924年起为Louis Poulsen设计多层罩片PH灯具，受德意志制造联盟与新法兰克福计划设计者推崇；博乔森1931年自设工作坊设计量产不锈钢餐具；费舍尔为A.米克尔森设计银器；尼尔森1927年「金字塔」餐具延续乔治·詹森公司成功；邦为霍姆加德设计转向大批量生产的玻璃器皿。工业产品有菲斯克与尼尔森的Nilfisk便携吸尘器、尼巴斯摩托车（1934年C型「大黄蜂」）、邦&奥拉夫森1925年创办的高端收音机。零售端博乔森建登·普尔莫特展厅，德绍的BO商店（1928—1941）以包豪斯与制造联盟为参照推广现代家居，1940年德军入侵后关闭。
+  uncertainty: ''
+- id: su-6
+  blocks:
+  - ch26-b10
+  summary: 挪威1918年才成立工艺和设计协会，首任主席阿尔斯、副主席普莱茨，协会辩论主题与德、瑞、英同步（如何为大众制造有吸引力的产品）；1920年办「新家」展，1929年工艺导向艺术家分裂出装饰艺术家联合协会（1931年改称应用艺术家协会）以本土传统对抗新古典主义。现代风格实例有蒙西-卡斯1929年沿用布劳耶Cesca椅框架的F-17悬臂钢管椅；古尔布兰森1928—1945年任波斯格伦德瓷器厂艺术总监，吸收俄国构成主义与包豪斯语言设计咖啡具；比特森为哈德兰玻璃厂引入装饰艺术风格；雅各布森据卡沃丁Anglepoise灯原理1934年设计Luxo
+    L-1台灯（1937年上市，后垄断欧美可调节工作灯市场）。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch26-b11
+  summary: 芬兰1917年独立、1919年颁宪法，农业国情使工艺倾向延续；1871年耶斯特兰达创办艺术和工艺学校，1875年芬兰工艺品和设计协会接管。1911年林格伦的学生组建设计师协会阿多诺（Ornamo），筹办1925年巴黎博览会芬兰馆。家具设计师、教育家奥托·布鲁诺1919年起在工业艺术中心学校执教，力倡手工艺高于机器生产，视手工制品为「活着的人」，其将民族特征与种族纯净相混的论述（1923年涉黑人论文）与当时欧洲殖民优越论同调；其以自然为形式源泉的教育深刻影响芬兰玻璃、陶瓷、金属、纺织、家具各业的设计师群体。
+  uncertainty: ''
+- id: su-8
+  blocks:
+  - ch26-b12
+  - ch26-b13
+  summary: 芬兰三大玻璃厂（伊塔拉1881、卡尔胡拉1889、德利玛基1910；卡尔胡拉1917年购伊塔拉，合称卡尔胡拉-伊塔拉至1959年）20年代末以设计竞赛发掘新产品：艾诺·阿尔托1932年以「波纹状容器」（Bölgeblick）压制玻璃获奖，开芬兰功能主义玻璃先声；阿尔托夫妇1933年德利玛基花朵系列、1938年洪格尔Silko系列相继推出；阿尔瓦·阿尔托1936年以芬兰海岸线为灵感的波形花瓶（萨沃伊）获奖。阿拉伯陶瓷公司1873年建、原为瑞典罗斯特兰子厂，1916年由芬兰资本收购，赫利茨扩建电气化与隧道窑并降低成本，成为20世纪二三十年代欧洲最大瓷器厂，出口30余国；1932年耶克霍姆任艺术总监，推AH（1935）、AR「蓝白」（1936）简化餐具。金属业有塔伊托·奥伊（1918年创，泰内尔为灵魂人物，30年代转向照明灯具）。家具业依托森林资源：斯多克曼百货1919年购凯拉瓦工厂，韦斯特1924年任其设计室主任；阿斯克为芬兰首家大规模生产家具的工厂，海金海默、塔皮瓦拉先后任要职推动功能主义生产线。
+  uncertainty: ''
+- id: su-9
+  blocks:
+  - ch26-b14
+  summary: 布鲁诺在《殿堂或者狗窝》中批评阿尔托家具为「贵族创造」，但阿尔托夫妇自20年代起试验曲木：拜米欧结核病疗养院（1929—1933）与维普里图书馆（1930—1935）委托中，阿尔瓦与工厂主柯霍勒合作开发「弯曲的膝盖」层压桦木技术，产出三腿堆叠凳与31/41号拜米欧扶手椅（曲木代替钢管悬臂），艾诺设计配套的廉价耐用病房家具；疗养院委托还带动阿拉伯瓷盆与塔伊托灯具的工业化生产。1933年尚德在伦敦推阿尔托家具并创Finmar公司，吉迪恩邀其在瑞士分销；1935年阿尔托夫妇与古利齐森、哈赫勒共创阿尔泰克公司，销售家具、玻璃、纺织品并以画廊推动芬兰现代艺术。阿尔瓦设计1937巴黎与1939纽约世博芬兰馆（与艾诺合作室内），纽约馆以波纹木墙和摄影壁画将森林表述为芬兰民族身份的核心，其展示手法可见李西茨基科隆Pressa展的影响。
+  uncertainty: ''
+- id: su-10
+  blocks:
+  - ch26-b15
+  - ch26-b16
+  summary: 斯堪的纳维亚印刷与平面艺术相对滞后，海报风格主要借自法国与德国（Sachplakat）。瑞典：科格原为海报设计师后转陶瓷；出版商Norstedt聘科穆丽亚任艺术顾问，其新古典书籍设计与Kumlien字体（1943年Stempel发布）影响深远；1930年斯德哥尔摩展览官方海报（莱韦伦兹设计数字剪影）标志功能主义进入平面领域；比罗将功能主义用于摄影书刊；贝克曼以喷枪摄影图像加无衬线字主导30年代现代海报（如AB Aero「flyg」海报），1936年共创瑞典海报艺术家协会，并与特拉德加合办广告学校。丹麦：宾斯保尔1904年为嘉士伯设计标志标签；因格哈特为哥本哈根电车公司做整体视觉设计，被称丹麦第一位专业设计师；彼得森1925年起在皇院教平面；阿斯穆森1932年「英国应用艺术」展目录沿用齐休新排版原则；海报界安德森、博拉西（约500幅电影海报）仍走插画路线。挪威有比特森、克隆格；芬兰有「三」设计公司（1913）与维克斯特（1923年入职奥塔瓦出版社，1926年创办平面设计学院），30年代萨霍勒等为赫尔辛基1940奥运会申办设计海报（因二战落空）。
+  uncertainty: ''
+- id: su-11
+  blocks:
+  - ch26-b17
+  summary: 章末文献综述与分类书目：斯堪的纳维亚现代设计通史（麦克法登、菲尔夫妇、法伦）、瑞典现代性（《理想与现实》）、丹麦1910—1945设计、挪威（维尔哈根《挪威形式》、法伦博士论文）、芬兰（戈魏玛《芬兰设计：简史》、阿尔泰克与阿尔托研究、霍维奥关于工业艺术学校1871—1973的博士论文）及多篇《斯堪的纳维亚设计历史》期刊论文。
+  uncertainty: ''
+kus:
+- t: institution
+  slug: deutscher-werkbund
+  title: 德意志制造联盟（Deutscher Werkbund）
+  en: Deutscher Werkbund
+  src:
+  - - 13
+    - 15
+  - - 112
+    - 112
+  - - 144
+    - 144
+  rel:
+  - - svenska-slojdforeningen
+    - influenced
+    - 制造联盟理念经波尔森重塑瑞典手工艺与设计协会的方向
+  - - gregor-paulsson
+    - influenced
+    - 波尔森旅德期间吸收穆特修斯与制造联盟思想
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  dim: C
+  theme: C.1
+  role: key_institution
+- t: term
+  slug: mass-production
+  title: 批量生产（mass production）
+  en: mass production
+  src:
+  - - 11
+    - 17
+  - - 54
+    - 54
+  - - 78
+    - 86
+  rel:
+  - - svenska-slojdforeningen
+    - associated_institution
+    - 北欧设计协会推动艺术家参与批量化生产
+  - - modernism
+    - overlaps_with
+    - 北欧功能主义把大批量生产列为新文化价值
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+- t: term
+  slug: modernism
+  title: 现代主义（Modernism）
+  en: Modernism
+  src:
+  - - 56
+    - 56
+  - - 267
+    - 267
+  rel:
+  - - stockholm-exhibition-1930
+    - exemplified_by
+    - 1930年斯德哥尔摩展览是北欧功能主义现代主义的宣示事件
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  dim: B
+  theme: B.1
+  role: term_anchor
+- t: event
+  slug: 1929-great-depression
+  title: 大萧条（Great Depression）
+  en: Great Depression
+  src:
+  - - 7
+    - 7
+  rel:
+  - - stockholm-exhibition-1930
+    - influenced
+    - 大萧条冲击北欧各国，瑞典至30年代末近乎完全复苏，功能主义展在此背景下推动低成本量产
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+- t: person
+  slug: william-morris
+  title: 威廉·莫里斯（William Morris）
+  en: William Morris
+  src:
+  - - 15
+    - 15
+  - - 175
+    - 175
+  rel:
+  - - gregor-paulsson
+    - influenced
+    - 波尔森以批量化美学反对莫里斯式工艺美术理念
+  - - arttu-brummer
+    - influenced
+    - 芬兰农业国情下拉斯金与莫里斯价值观占主导
+  topics:
+  - - design-definition-boundary
+    - historical_context
+  dim: B
+  theme: B.1
+  role: historical_context
+- t: term
+  slug: arts-and-crafts-movement
+  title: 工艺美术运动（Arts and Crafts movement）
+  en: Arts and Crafts movement
+  src:
+  - - 15
+    - 15
+  - - 175
+    - 175
+  rel:
+  - - william-morris
+    - associated_person
+    - 莫里斯为运动核心人物
+  - - arttu-brummer
+    - associated_person
+    - 布鲁诺与艺术和手工艺运动联系紧密
+  topics:
+  - - design-definition-boundary
+    - historical_context
+  dim: B
+  theme: B.1
+  role: historical_context
+- t: person
+  slug: marcel-breuer
+  title: 马塞尔·布劳耶（Marcel Breuer）
+  en: Marcel Breuer
+  src:
+  - - 156
+    - 156
+  - - 229
+    - 229
+  - - 243
+    - 243
+  rel:
+  - - alvar-aalto
+    - influenced
+    - 阿尔托早期偏爱布劳耶的瓦西里椅与钢管嵌套桌，后以曲木替代钢管走独立路线
+  - - bauhaus
+    - associated_institution
+    - 布劳耶的钢管家具为包豪斯出品
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: historical_context
+- t: person
+  slug: el-lissitzky
+  title: 埃尔·李西茨基（El Lissitzky）
+  en: El Lissitzky
+  src:
+  - - 267
+    - 267
+  rel:
+  - - alvar-aalto
+    - influenced
+    - 1939年纽约世博芬兰馆的摄影壁画手法使人想起李西茨基的科隆Pressa展
+  topics:
+  - - print-and-exhibition-culture
+    - historical_context
+  dim: D
+  theme: D.1
+  role: historical_context
+- t: person
+  slug: siegfried-giedion
+  title: 齐格弗里德·吉迪恩（Siegfried Giedion）
+  en: Siegfried Giedion
+  src:
+  - - 253
+    - 253
+  rel:
+  - - alvar-aalto
+    - associated_person
+    - 吉迪恩邀阿尔托经其Wohnbedarf连锁店在瑞士分销家具
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+- t: term
+  slug: streamlined-design
+  title: 流线型设计（streamlining）
+  en: streamlining
+  src:
+  - - 70
+    - 70
+  rel:
+  - - modernism
+    - overlaps_with
+    - 伊莱克斯30年代末委任罗维做流线型产品设计，销量猛增
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+- t: institution
+  slug: bauhaus
+  title: 包豪斯（Bauhaus）
+  en: Bauhaus
+  src:
+  - - 104
+    - 104
+  - - 144
+    - 144
+  - - 158
+    - 158
+  rel:
+  - - marcel-breuer
+    - associated_person
+    - 布劳耶的Cesca椅框架被挪威设计师沿用
+  - - modernism
+    - associated_work
+    - 包豪斯语言经古尔布兰森等人渗入挪威陶瓷设计
+  topics:
+  - - design-definition-boundary
+    - key_institution
+  dim: B
+  theme: B.1
+  role: key_institution
+- t: term
+  slug: worlds-fair
+  title: 世界博览会（World's fair）
+  en: World's fair
+  src:
+  - - 261
+    - 267
+  rel:
+  - - alvar-aalto
+    - associated_person
+    - 阿尔瓦·阿尔托设计1937巴黎与1939纽约世博芬兰馆
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+- t: person
+  slug: gregor-paulsson
+  title: 格雷戈尔·波尔森（Gregor Paulsson）
+  en: Gregor Paulsson
+  sub: critic
+  native: false
+  desc: 瑞典艺术史家、批评家（1889—1977），任职瑞典国家博物馆。1916年起为瑞典手工艺与设计协会核心成员，1920—1933年任协会会长并编辑协会期刊。旅德期间吸收德意志制造联盟与穆特修斯思想，1919年出版《更多美好的日用物品》，主张以批量化生产使美的形式为人人共享。1930年领导组织斯德哥尔摩展览，1931年联合五位建筑师发布功能主义宣言《接受》。
+  core:
+  - - dates
+    - 1889—1977
+  - - works
+    - 《更多美好的日用物品》(1919)、《接受》宣言(1931)
+  - - affiliation
+    - 瑞典手工艺与设计协会会长(1920—1933)
+  tags:
+  - 设计改革
+  - 功能主义
+  - 瑞典
+  src:
+  - - 13
+    - 15
+  - - 78
+    - 78
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: key_person
+  topics:
+  - - design-definition-boundary
+    - key_person
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - svenska-slojdforeningen
+    - member_of
+    - 1920—1933年任协会会长
+  - - deutscher-werkbund
+    - influenced_by
+    - 在德国吸收制造联盟与穆特修斯思想
+  - - stockholm-exhibition-1930
+    - host_of
+    - 1930年领导组织斯德哥尔摩展览
+  - - acceptera
+    - author_of
+    - 1931年联合五建筑师发布《接受》宣言
+  - - mass-production
+    - associated_work
+    - 以批量化生产共享美的形式为核心主张
+  su:
+  - su-1
+  - su-4
+- t: person
+  slug: alvar-aalto
+  title: 阿尔瓦·阿尔托（Alvar Aalto）
+  en: Alvar Aalto
+  sub: architect
+  native: false
+  desc: 芬兰建筑师、家具设计师（1898—1976），毕业于赫尔辛基理工学院。与妻子艾诺自20年代末试验曲木家具，与工厂主柯霍勒开发「弯曲的膝盖」层压桦木技术，为拜米欧疗养院与维普里图书馆设计全套家具。1935年共创阿尔泰克公司。1936年设计萨沃伊花瓶，1937、1939年分别为巴黎与纽约世博会设计芬兰馆。
+  core:
+  - - dates
+    - 1898—1976
+  - - works
+    - 拜米欧41号扶手椅、三腿堆叠凳、萨沃伊花瓶、1939纽约世博芬兰馆
+  - - technique
+    - 「弯曲的膝盖」层压曲木
+  tags:
+  - 曲木家具
+  - 功能主义
+  - 芬兰馆
+  src:
+  - - 193
+    - 193
+  - - 225
+    - 243
+  - - 261
+    - 267
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - aino-aalto
+    - associated_person
+    - 夫妻合作设计家具、室内与展馆
+  - - artek
+    - creator_of
+    - 1935年与艾诺、古利齐森、哈赫勒共创阿尔泰克
+  - - paimio-armchair-41
+    - creator_of
+    - 1932年设计拜米欧41号扶手椅
+  - - marcel-breuer
+    - influenced_by
+    - 早期偏爱布劳耶钢管家具，后以曲木替代
+  - - worlds-fair
+    - associated_work
+    - 设计1937巴黎与1939纽约世博芬兰馆
+  su:
+  - su-8
+  - su-9
+- t: person
+  slug: aino-aalto
+  title: 艾诺·阿尔托（Aino Aalto）
+  en: Aino Aalto
+  sub: designer
+  native: false
+  desc: 芬兰设计师、建筑师（1894—1949），阿尔瓦·阿尔托之妻与合作者，其成就常被忽视。1932年以「波纹状容器」（Bölgeblick）压制玻璃获卡尔胡拉竞赛奖，开芬兰功能主义玻璃先声；拜米欧疗养院时期设计廉价耐用的病房家具；1935年共创阿尔泰克，哈赫勒死后于二战期间独自掌管公司。
+  core:
+  - - dates
+    - 1894—1949
+  - - works
+    - 波纹状容器玻璃(1932)、拜米欧病房家具、纽约世博芬兰馆室内
+  - - affiliation
+    - 阿尔泰克联合创始人与管理者
+  tags:
+  - 玻璃设计
+  - 家具
+  - 芬兰
+  src:
+  - - 189
+    - 191
+  - - 227
+    - 245
+  - - 255
+    - 255
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - alvar-aalto
+    - associated_person
+    - 夫妻合作设计
+  - - artek
+    - creator_of
+    - 1935年联合创立并长期管理阿尔泰克
+  - - mass-production
+    - associated_work
+    - 波纹状容器为可批量生产的压制玻璃
+  su:
+  - su-8
+  - su-9
+- t: person
+  slug: gunnar-asplund
+  title: 冈纳·阿斯普朗德（Gunnar Asplund）
+  en: Gunnar Asplund
+  sub: architect
+  native: false
+  desc: 瑞典建筑师、设计师（1885—1940）。1917年家居展设计平价样板间；1925年巴黎博览会瑞典馆设计昂贵的赛纳椅等成套家具，风格近民族浪漫主义；1930年斯德哥尔摩展览任总建筑师，以玻璃墙、平屋顶展厅全面宣示功能主义；1931年为《接受》宣言联合署名人。
+  core:
+  - - dates
+    - 1885—1940
+  - - works
+    - 赛纳椅(1925)、1930年斯德哥尔摩展览主体建筑
+  tags:
+  - 瑞典
+  - 功能主义
+  - 展览建筑
+  src:
+  - - 17
+    - 17
+  - - 32
+    - 32
+  - - 80
+    - 86
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - stockholm-exhibition-1930
+    - associated_work
+    - 任1930年斯德哥尔摩展览总建筑师
+  - - acceptera
+    - associated_work
+    - 《接受》宣言联合署名人
+  - - gregor-paulsson
+    - associated_person
+    - 与波尔森共同推动功能主义
+  su:
+  - su-2
+  - su-4
+- t: person
+  slug: wilhelm-kage
+  title: 威廉·科格（Wilhelm Käge）
+  en: Wilhelm Käge
+  sub: designer
+  native: false
+  desc: 瑞典设计师（1889—1960），原为海报设计师，1917年转任古斯塔夫斯贝里陶瓷厂驻厂艺术家。当年设计平民价格「蓝色百合」成套餐具；1933年设计可嵌套堆叠、仅以绿色圆环为饰的布拉格提卡（Praktika）陶器餐具，被视为斯德哥尔摩展览后低成本量产路线的代表成果。
+  core:
+  - - dates
+    - 1889—1960
+  - - works
+    - 「蓝色百合」餐具(1917)、布拉格提卡餐具(1933)
+  tags:
+  - 陶瓷
+  - 餐具
+  - 瑞典
+  src:
+  - - 19
+    - 21
+  - - 80
+    - 82
+  - - 275
+    - 275
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - gustavsberg
+    - associated_institution
+    - 1917年起任古斯塔夫斯贝里驻厂设计师
+  - - stockholm-exhibition-1930
+    - associated_work
+    - 布拉格提卡延续展览的低成本量产方向
+  su:
+  - su-2
+  - su-4
+- t: person
+  slug: bruno-mathsson
+  title: 布鲁诺·马森（Bruno Mathsson）
+  en: Bruno Mathsson
+  sub: designer
+  native: false
+  desc: 瑞典木匠、家具设计师（1907—1988）。1934年设计的Eva椅以弯曲压层木与网状织物构成，基于坐姿研究提供最舒适坐感；因无厂商愿投产而在自家车间制作。其对木材与织物的选择被视为北欧偏爱自然材料的瑞典现代特征典范。
+  core:
+  - - dates
+    - 1907—1988
+  - - works
+    - Eva椅(1934)
+  - - materials
+    - 弯曲压层木、网状织物
+  tags:
+  - 家具
+  - 曲木
+  - 瑞典
+  src:
+  - - 80
+    - 82
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - alvar-aalto
+    - overlaps_with
+    - 与阿尔托同以曲木路线突破北欧家具技术与传统
+  su:
+  - su-4
+- t: person
+  slug: kaare-klint
+  title: 卡雷·克林特（Kaare Klint）
+  en: Kaare Klint
+  sub: designer
+  native: false
+  desc: 丹麦建筑师、家具设计师（1888—1954），1924年在丹麦皇家美术学院创建家具与室内装饰部门。以研究历史椅类（英军拆卸椅、客轮甲板折叠椅）与人体测量数据奠定丹麦家具设计方法，成为后来人体工程学的早期案例；1933年为Rudolph Rasmussen设计木框藤面折叠躺椅。其学生库奇、万斯特等均成杰出设计师。
+  core:
+  - - dates
+    - 1888—1954
+  - - works
+    - 折叠躺椅(1933)、皇院家具教学体系
+  - - method
+    - 人体测量数据与历史类型研究
+  tags:
+  - 丹麦家具
+  - 人体工程学
+  - 设计教育
+  src:
+  - - 98
+    - 104
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  - - design-history-institutionalization
+    - key_person
+  rel:
+  - - modernism
+    - influenced
+    - 以工艺与理性方法替代德国现代运动的工业美学
+  su:
+  - su-5
+- t: person
+  slug: poul-henningsen
+  title: 波尔·亨明森（Poul Henningsen）
+  en: Poul Henningsen
+  sub: designer
+  native: false
+  desc: 丹麦设计师、评论家（1894—1967）。1926年与同人创办《批评评论》，倡导以社会需求为中心的设计方法。1924年起为Louis Poulsen设计多层金属罩片PH系列灯具，以精密调试的曲率滤除眩光，并持续迭代加层；其工业美学灯具在丹麦国外（尤其德意志制造联盟与新法兰克福计划圈层）大受欢迎，亦设计钢管家具。
+  core:
+  - - dates
+    - 1894—1967
+  - - works
+    - PH系列灯具(1924起)、《批评评论》(1926—1928)
+  tags:
+  - 照明设计
+  - 社会设计
+  - 丹麦
+  src:
+  - - 112
+    - 112
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - deutscher-werkbund
+    - associated_institution
+    - PH灯具受德国制造联盟与新法兰克福计划设计者推崇
+  - - mass-production
+    - associated_work
+    - 致力于设计可大批量生产的灯具
+  su:
+  - su-5
+- t: person
+  slug: arttu-brummer
+  title: 奥托·布鲁诺（Arttu Brummer）
+  en: Arttu Brummer
+  sub: educator
+  native: false
+  desc: 芬兰家具设计师、教育家（1891—1951），阿多诺协会合作者，1919年起在工业艺术中心学校执教。芬兰最有力的手工艺提倡者，视手工制品为「活着的人」而贬机械制品僵硬冰冷；敦促学生以自然为形式源泉，其将民族特征与种族纯净相混的论述与当时欧洲殖民优越论同调。在《殿堂或者狗窝》中批评阿尔托家具为「贵族创造」。
+  core:
+  - - dates
+    - 1891—1951
+  - - works
+    - 1925巴黎博览会芬兰馆家具、国会大厦家具
+  - - stance
+    - 手工艺至上、反阿尔托精英主义
+  tags:
+  - 芬兰
+  - 手工艺
+  - 设计教育
+  src:
+  - - 177
+    - 181
+  - - 225
+    - 225
+  dim: B
+  theme: B.1
+  role: key_person
+  topics:
+  - - design-definition-boundary
+    - key_person
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - arts-and-crafts-movement
+    - influenced_by
+    - 与工艺美术运动及民族浪漫主义建筑师联系紧密
+  - - alvar-aalto
+    - influenced
+    - 公开批评阿尔托家具为「贵族创造」
+  su:
+  - su-7
+  - su-9
+- t: institution
+  slug: svenska-slojdforeningen
+  title: 瑞典手工艺与设计协会（Svenska Slöjdföreningen）
+  en: Svenska Slöjdföreningen
+  sub: association
+  native: false
+  desc: 瑞典设计改革协会。战间期在波尔森等人领导下吸收德意志制造联盟理念，推动工业界雇佣驻厂艺术家（奥列佛、古斯塔夫斯贝里），1917年举办面向工人阶级的家居展，与AB瑞典家具厂等制造商合作量产大众家具，1930年主办斯德哥尔摩展览，是瑞典功能主义转向的组织中枢。
+  core:
+  - - role
+    - 瑞典设计改革与工业合作的枢纽协会
+  - - journal
+    - 《瑞典手工艺和设计协会杂志》
+  tags:
+  - 瑞典
+  - 设计协会
+  - 制造联盟影响
+  src:
+  - - 13
+    - 21
+  - - 54
+    - 54
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - deutscher-werkbund
+    - influenced_by
+    - 协会方向受制造联盟重新定位
+  - - gregor-paulsson
+    - associated_person
+    - 波尔森1920—1933年任会长
+  - - stockholm-exhibition-1930
+    - host_of
+    - 主办1930年斯德哥尔摩展览
+  su:
+  - su-1
+  - su-2
+  - su-4
+- t: institution
+  slug: orrefors
+  title: 奥列佛玻璃厂（Orrefors）
+  en: Orrefors
+  sub: manufacturer
+  native: false
+  desc: 瑞典玻璃制造商。1916年聘西蒙·戈特、1917年聘爱德华·哈尔德为驻厂艺术家，两位画家在工匠协助下发展出「圣杯」（Graal）套色切割玻璃；20年代末加入雕塑家维克·林德斯特兰。其艺术玻璃在1925年巴黎装饰艺术博览会获金奖。
+  core:
+  - - industry
+    - 艺术玻璃
+  - - works
+    - 「圣杯」（Graal）玻璃
+  tags:
+  - 瑞典
+  - 玻璃
+  - 驻厂艺术家
+  src:
+  - - 17
+    - 17
+  - - 23
+    - 32
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - svenska-slojdforeningen
+    - associated_institution
+    - 经协会安排雇佣艺术家驻厂
+  su:
+  - su-2
+- t: institution
+  slug: gustavsberg
+  title: 古斯塔夫斯贝里陶瓷厂（Gustavsberg）
+  en: Gustavsberg
+  sub: manufacturer
+  native: false
+  desc: 瑞典陶瓷制造商。1917年聘威廉·科格为驻厂艺术家，生产面向工人阶级的「蓝色百合」餐具与1933年布拉格提卡量产餐具；1937年被瑞典合作联盟收购后转向社会需求，1939年起生产卫浴陶瓷，在设计管理领域具先驱地位。
+  core:
+  - - industry
+    - 陶瓷餐具与卫浴
+  - - works
+    - 「蓝色百合」、布拉格提卡
+  tags:
+  - 瑞典
+  - 陶瓷
+  - 批量生产
+  src:
+  - - 19
+    - 19
+  - - 90
+    - 90
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - wilhelm-kage
+    - associated_person
+    - 科格为其设计两大餐具系列
+  - - mass-production
+    - associated_work
+    - 以低价量产餐具服务大众市场
+  su:
+  - su-2
+  - su-4
+- t: institution
+  slug: artek
+  title: 阿尔泰克公司（Artek）
+  en: Artek
+  sub: company
+  native: false
+  desc: 芬兰设计公司与画廊，1935年由阿尔瓦与艾诺·阿尔托、梅尔·古利齐森、尼尔斯-古斯塔夫·哈赫勒联合创立，旨在销售阿尔托夫妇的家具、玻璃与纺织品，其名寓「艺术与技术的结合」。附设画廊举办毕加索、雷捷、卡尔德等现代艺术展，并承接公共场所室内委托；哈赫勒死后艾诺于二战期间独自掌管公司。
+  core:
+  - - founded
+    - '1935'
+  - - founders
+    - 阿尔托夫妇、古利齐森、哈赫勒
+  tags:
+  - 芬兰
+  - 家具
+  - 现代艺术
+  src:
+  - - 255
+    - 257
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - alvar-aalto
+    - associated_person
+    - 联合创始人，家具主要由其设计
+  - - aino-aalto
+    - associated_person
+    - 联合创始人，二战期间独自掌管
+  su:
+  - su-9
+- t: institution
+  slug: arabia
+  title: 阿拉伯陶瓷公司（Arabia）
+  en: Arabia
+  sub: manufacturer
+  native: false
+  desc: 芬兰最大陶瓷厂，1873年建立，原为瑞典罗斯特兰陶瓷厂子厂，1916年由芬兰投资商收购。赫利茨领导下电气化扩建，1929年建出口部门，产品销往30余国，为20世纪二三十年代欧洲最大瓷器工厂；1932年耶克霍姆任艺术总监，推AH、AR「蓝白」简化餐具，并为拜米欧疗养院生产阿尔瓦·阿尔托设计的瓷盥洗盆。
+  core:
+  - - founded
+    - '1873'
+  - - status
+    - 20世纪二三十年代欧洲最大瓷器厂
+  tags:
+  - 芬兰
+  - 陶瓷
+  - 出口
+  src:
+  - - 195
+    - 203
+  - - 251
+    - 251
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - alvar-aalto
+    - associated_person
+    - 生产阿尔瓦设计的瓷盥洗盆
+  - - mass-production
+    - associated_work
+    - 以自动化与时间研究支撑3万种产品的量产
+  su:
+  - su-8
+  - su-9
+- t: event
+  slug: stockholm-exhibition-1930
+  title: 1930年斯德哥尔摩展览（Stockholm Exhibition 1930）
+  en: Stockholm Exhibition 1930
+  sub: exhibition
+  native: false
+  desc: 1930年由瑞典手工艺与设计协会主办、波尔森组织、阿斯普朗德任总建筑师的大型展览，以玻璃墙、平屋顶展厅全面展示功能主义家居用品与建筑，包括工业化社会工作间、医院与酒店内部。展览为「共享美丽事物」的社会纲领注入活力，奠定功能主义在瑞典设计中的主导地位；其官方海报与标志亦将功能主义引入平面设计。1933年尚德观展后造出「瑞典恩典」一说。
+  core:
+  - - date
+    - '1930'
+  - - place
+    - 斯德哥尔摩
+  - - significance
+    - 北欧功能主义的宣示事件
+  tags:
+  - 展览
+  - 功能主义
+  - 瑞典
+  src:
+  - - 32
+    - 32
+  - - 78
+    - 82
+  - - 253
+    - 253
+  - - 279
+    - 283
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  - - industrial-production-and-craft
+    - evidence_event
+  rel:
+  - - svenska-slojdforeningen
+    - hosted_by
+    - 由瑞典手工艺与设计协会主办
+  - - gunnar-asplund
+    - associated_person
+    - 阿斯普朗德任总建筑师
+  - - gregor-paulsson
+    - associated_person
+    - 波尔森领导组织
+  - - modernism
+    - instantiates
+    - 北欧功能主义现代主义的集中展示
+  - - acceptera
+    - predecessor_of
+    - 展览次年催生《接受》宣言
+  su:
+  - su-4
+- t: publication
+  slug: acceptera
+  title: 《接受》宣言（Acceptera）
+  en: Acceptera
+  sub: manifesto
+  native: false
+  desc: 1931年由乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘、斯文·马克利乌斯、埃斯基尔·森达尔五位建筑师联合格雷戈尔·波尔森发布的功能主义宣言，呼吁大众认识到功能主义、标准化与大批量生产是新文化价值体系的重要组成部分。
+  core:
+  - - date
+    - '1931'
+  - - authors
+    - 阿伦、阿斯普朗德、甘、马克利乌斯、森达尔、波尔森
+  tags:
+  - 宣言
+  - 功能主义
+  - 瑞典
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: representative_work
+  topics:
+  - - design-definition-boundary
+    - representative_work
+  rel:
+  - - stockholm-exhibition-1930
+    - successor_of
+    - 作为1930年斯德哥尔摩展览的后续理论升温
+  - - gregor-paulsson
+    - authored_by
+    - 波尔森联合署名
+  - - mass-production
+    - has_subject
+    - 以标准化与大批量生产为核心议题
+  su:
+  - su-4
+- t: term
+  slug: folkhemmet
+  title: 「人民之家」（Folkhemmet）
+  en: Folkhemmet
+  sub: concept
+  native: false
+  desc: 瑞典社会民主纲领术语，由总理佩尔·阿尔宾·汉森首次提出，把瑞典社会定义为一个可以照顾民众需求的人民之家，用以阐述20世纪30年代瑞典的改革项目（女性投票权、社会服务、规范化工时等），构成瑞典社会进步设计的政治语境。
+  core:
+  - - coined_by
+    - 佩尔·阿尔宾·汉森
+  - - context
+    - 1930年代瑞典社会民主改革
+  tags:
+  - 福利国家
+  - 瑞典
+  - 社会民主
+  src:
+  - - 9
+    - 9
+  dim: E
+  theme: E.1
+  role: term_anchor
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  rel:
+  - - stockholm-exhibition-1930
+    - influenced
+    - 「共享美丽事物」的展览纲领与人民之家纲领呼应
+  su:
+  - su-1
+- t: work
+  slug: paimio-armchair-41
+  title: 拜米欧41号扶手椅（Paimio Armchair 41）
+  en: Paimio Armchair 41
+  sub: furniture
+  native: false
+  desc: 阿尔瓦·阿尔托1932年为拜米欧结核病疗养院设计的扶手椅。坐垫与靠背由单张多次弯曲的压合木板构成，椅背放低以增舒适感；框架以闭合弯曲桦木代替四条腿。依托与柯霍勒合作开发的「弯曲的膝盖」层压曲木技术，以木材的有机弹性替代钢管悬臂。
+  core:
+  - - date
+    - '1932'
+  - - designer
+    - 阿尔瓦·阿尔托（与奥托·柯霍勒合作）
+  - - materials
+    - 弯曲压合板、层压桦木
+  tags:
+  - 曲木家具
+  - 疗养院
+  - 芬兰
+  src:
+  - - 237
+    - 243
+  - - 247
+    - 249
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - alvar-aalto
+    - created_by
+    - 阿尔瓦·阿尔托设计
+  - - marcel-breuer
+    - influenced_by
+    - 以曲木悬臂回应布劳耶钢管椅的悬臂原理
+  su:
+  - su-9

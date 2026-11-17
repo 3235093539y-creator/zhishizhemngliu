@@ -2,7 +2,7 @@
 title: 新艺术运动（Art Nouveau）
 name_en: Art Nouveau
 type: movement
-sub_type: "design_movement"
+sub_type: design_movement
 tags:
 - 设计运动
 sources:
@@ -13,14 +13,49 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 122-122）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 13-13）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 21-23）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第30章 拉丁美洲：智利、阿根廷。
+  location: 第30章 拉丁美洲：智利、阿根廷（行 189-193）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch30-latin-america-chile-argentina
+    source_file: 02-sources/2020-margolin-whd2-ch30-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md
+    chapter_id: ch30-latin-america-chile-argentina
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第30章 拉丁美洲：智利、阿根廷。
+  location: 第30章 拉丁美洲：智利、阿根廷（行 249-249）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch30-latin-america-chile-argentina
+    source_file: 02-sources/2020-margolin-whd2-ch30-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md
+    chapter_id: ch30-latin-america-chile-argentina
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 6
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -29,6 +64,10 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: term_anchor
+- topic: topics/design-definition-boundary.md
+  role: term_anchor
+- topic: topics/design-definition-boundary.md
+  role: historical_context
 relations:
 - target: movements/arts-and-crafts-movement.md
   relation_type: derived_from
@@ -38,6 +77,30 @@ relations:
   relation_type: predecessor_of
   note: 新艺术为一战后广为传播的现代设计方法扫清障碍
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: persons/arthur-heygate-mackmurdo.md
+  relation_type: associated_person
+  note: 佩夫斯纳称其1883年《雷恩市教堂》扉页曲线是新艺术早期例子，本章认为此说仅有形式类比依据
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: terms/art-deco.md
+  relation_type: source_of
+  note: 装饰艺术风格的部分装饰母题与工艺传统源自新艺术运动
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: institutions/societe-des-artistes-decorateurs.md
+  relation_type: associated_institution
+  note: SAD的年度沙龙承接了新艺术运动的装饰展览传统
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: institutions/editorial-zig-zag.md
+  relation_type: influenced
+  note: 《蜿蜒》封面与插图大量采用新艺术装饰与字体
+  evidence: 来源：第30章 拉丁美洲：智利、阿根廷（2020-margolin-whd2-ch30-latin-america-chile-argentina）
+- target: publications/caras-y-caretas.md
+  relation_type: influenced
+  note: 《面孔与面具》版式与字体模仿新艺术风格
+  evidence: 来源：第30章 拉丁美洲：智利、阿根廷（2020-margolin-whd2-ch30-latin-america-chile-argentina）
+- target: events/colombian-centenary-exhibition-1910.md
+  relation_type: associated_institution
+  note: 博览会建筑折中欧洲风格，主要回溯新艺术
+  evidence: 来源：第30章 拉丁美洲：智利、阿根廷（2020-margolin-whd2-ch30-latin-america-chile-argentina）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: Art Nouveau
 name_zh: 新艺术运动
@@ -60,13 +123,18 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-under-political-economy.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（term_anchor）；topics/design-definition-boundary.md（term_anchor）；topics/design-definition-boundary.md（historical_context）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（派生于：世纪之交的相关运动，由工艺美术运动语境转向新视觉语言）
 - [terms/german-modern-design.md](../terms/german-modern-design.md)（先于：新艺术为一战后广为传播的现代设计方法扫清障碍）
+- [阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）](../persons/arthur-heygate-mackmurdo.md)（相关人物：佩夫斯纳称其1883年《雷恩市教堂》扉页曲线是新艺术早期例子，本章认为此说仅有形式类比依据）
+- [装饰艺术（Art Deco）](../terms/art-deco.md)（为…之源：装饰艺术风格的部分装饰母题与工艺传统源自新艺术运动）
+- [艺术家-装饰家协会（Société des Artistes Décorateurs）](../institutions/societe-des-artistes-decorateurs.md)（相关机构：SAD的年度沙龙承接了新艺术运动的装饰展览传统）
+- [蜿蜒出版社（Editorial Zig-Zag）](../institutions/editorial-zig-zag.md)（影响：《蜿蜒》封面与插图大量采用新艺术装饰与字体）
+- [《面孔与面具》（Caras y Caretas）](../publications/caras-y-caretas.md)（影响：《面孔与面具》版式与字体模仿新艺术风格）
+- [1910年哥伦比亚独立百年博览会（Exposición del Centenario）](../events/colombian-centenary-exhibition-1910.md)（相关机构：博览会建筑折中欧洲风格，主要回溯新艺术）
 
 ## 验证状态
 
@@ -78,3 +146,6 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第30章 拉丁美洲：智利、阿根廷。

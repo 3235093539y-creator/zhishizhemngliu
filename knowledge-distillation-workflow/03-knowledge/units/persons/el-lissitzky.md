@@ -2,7 +2,7 @@
 title: 埃尔·李西茨基（El Lissitzky）
 name_en: El Lissitzky
 type: person
-sub_type: "artist"
+sub_type: artist
 tags:
 - 构成主义
 - 版式设计
@@ -29,14 +29,70 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 247-247）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 461-467）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 267-267）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 54-54）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 513-522）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 550-554）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 65-65）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 560-560）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 11
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -45,14 +101,44 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
-relations: []
+- topic: topics/print-and-exhibition-culture.md
+  role: historical_context
+relations:
+- target: terms/new-typography.md
+  relation_type: influenced
+  note: 其封面与版式成为欧洲新版面与瑞士构成主义的语汇来源
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: publications/de-stijl-magazine.md
+  relation_type: associated_work
+  note: 凡·杜斯伯格将其《两个正方形》荷兰语译本作为《风格》一期出版
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: persons/alvar-aalto.md
+  relation_type: influenced
+  note: 1939年纽约世博芬兰馆的摄影壁画手法使人想起李西茨基的科隆Pressa展
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: publications/ussr-in-construction.md
+  relation_type: associated_work
+  note: 1932年起设计多期，1937年宪法特刊创「史诗的叙述」风格
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: polities/soviet-union.md
+  relation_type: associated_institution
+  note: 以展览设计担任「国家设计师」
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: events/levant-fair.md
+  relation_type: influenced
+  note: 其1928年Pressa苏联馆的照片蒙太奇手法被该地区展会与设计师援引
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: persons/ze-ev-raban.md
+  relation_type: overlaps_with
+  note: 两人同以希伯来字母作现代版面实验，路向各异
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: El Lissitzky
 language_original: en
 name_zh: 埃尔·李西茨基
 aliases:
-- "埃尔·利西茨基"
-- "Lazar Markovich Lissitzky"
+- 埃尔·利西茨基
+- Lazar Markovich Lissitzky
 translation_status: source_established
 ---
 ## 描述
@@ -71,12 +157,18 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/print-and-exhibition-culture.md（historical_context）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [新版式（Die Neue Typographie）](../terms/new-typography.md)（影响：其封面与版式成为欧洲新版面与瑞士构成主义的语汇来源）
+- [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：凡·杜斯伯格将其《两个正方形》荷兰语译本作为《风格》一期出版）
+- [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（影响：1939年纽约世博芬兰馆的摄影壁画手法使人想起李西茨基的科隆Pressa展）
+- [《建设中的苏联》（USSR in Construction）](../publications/ussr-in-construction.md)（相关作品：1932年起设计多期，1937年宪法特刊创「史诗的叙述」风格）
+- [苏联（Soviet Union）](../polities/soviet-union.md)（相关机构：以展览设计担任「国家设计师」）
+- [列万特展览会（Levant Fair）](../events/levant-fair.md)（影响：其1928年Pressa苏联馆的照片蒙太奇手法被该地区展会与设计师援引）
+- [泽埃夫·拉班（Ze'ev Raban）](../persons/ze-ev-raban.md)（交叠于：两人同以希伯来字母作现代版面实验，路向各异）
 
 ## 验证状态
 
@@ -89,3 +181,7 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+9. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+11. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。

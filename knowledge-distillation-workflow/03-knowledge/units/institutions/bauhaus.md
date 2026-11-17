@@ -29,14 +29,84 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 94-96）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 119-121）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 104-104）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 144-144）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 158-158）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 93-93）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 300-300）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 361-361）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 374-376）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 445-445）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 13
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -46,6 +116,10 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
 - topic: topics/design-history-institutionalization.md
+  role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
+- topic: topics/design-definition-boundary.md
   role: key_institution
 relations:
 - target: places/weimar.md
@@ -72,6 +146,26 @@ relations:
   relation_type: influenced_by
   note: 格罗皮乌斯在包豪斯创建宣言中赞同琼斯'装饰源自建筑'的观点
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/walter-gropius.md
+  relation_type: associated_person
+  note: 格罗皮乌斯作为德国包豪斯的第一位代表人物，在学院宣言中把中世纪教堂视作匠人为崇高目标合作的典范
+  evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
+- target: persons/marcel-breuer.md
+  relation_type: associated_person
+  note: 布劳耶的Cesca椅框架被挪威设计师沿用
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: movements/modernism.md
+  relation_type: associated_work
+  note: 包豪斯语言经古尔布兰森等人渗入挪威陶瓷设计
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: persons/herbert-bayer.md
+  relation_type: associated_person
+  note: 拜耶1928年离开包豪斯后在多兰德工作室继续现代设计
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: polities/nazi-germany.md
+  relation_type: influenced_by
+  note: 包豪斯出身设计师在纳粹德国以妥协方式继续工作
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Bauhaus
 language_original: en
@@ -97,7 +191,7 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
+- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/design-history-institutionalization.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）；topics/design-definition-boundary.md（key_institution）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -107,6 +201,11 @@ translation_status: source_established
 - [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（主办：1923年主办校展）
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：格罗皮乌斯、陶特等核心成员均为联盟成员）
 - [欧文·琼斯（Owen Jones）](../persons/owen-jones.md)（受影响于：格罗皮乌斯在包豪斯创建宣言中赞同琼斯'装饰源自建筑'的观点）
+- [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（相关人物：格罗皮乌斯作为德国包豪斯的第一位代表人物，在学院宣言中把中世纪教堂视作匠人为崇高目标合作的典范）
+- [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：布劳耶的Cesca椅框架被挪威设计师沿用）
+- [现代主义（Modernism）](../movements/modernism.md)（相关作品：包豪斯语言经古尔布兰森等人渗入挪威陶瓷设计）
+- [赫伯特·拜耳（Herbert Bayer）](../persons/herbert-bayer.md)（相关人物：拜耶1928年离开包豪斯后在多兰德工作室继续现代设计）
+- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（受影响于：包豪斯出身设计师在纳粹德国以妥协方式继续工作）
 
 ## 验证状态
 
@@ -120,3 +219,7 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+13. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

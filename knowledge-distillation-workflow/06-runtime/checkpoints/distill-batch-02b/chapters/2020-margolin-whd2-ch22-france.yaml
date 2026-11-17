@@ -1,0 +1,1042 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch22-france
+  volume: 2
+  chapter_no: 22
+  chapter_zh: 第22章 法国
+  pkg_file: ch22-france.md
+  file_prefix: ch22
+  translation_issues:
+  - 第96行把艺术家-装饰家协会的主要管理者写作“费尔南达·戴维”，原文应为 Fernand David（男性名），中译误作女性名。
+  - 让·杜帕（Jean Dupas）同物异译：第39行作“让·迪帕”，第210、216行作“尚·杜帕”。
+  - 莫里斯·杜弗莱纳（Maurice Dufrène）同物异译：第19行作“毛里斯·杜弗莱纳”，第96、114、136行“毛里斯/莫里斯”混用。
+  - 安德烈·勒费布尔（André Lefebvre, 1894—1964）同物异译：第172行作“勒费布尔”，第174行作“勒菲弗”，生卒相同。
+  - 费尔南·莱热（Fernand Léger）第78行作“费尔南达·雷格尔”，误作女性名；第24章第473行作“费尔南德·莱热”，同一人两译。
+  - 第17行“马塞尔·桧林（Marcel Genévrière, 1885—1967）”中译名与原文名音值不符，疑为“热内夫里埃”一类译名的讹写。
+  - 第69行“雪铁龙住宅”（Maison Citrohan）是勒·柯布西耶的住宅原型，与汽车品牌“雪铁龙”同形异指，易误读。
+  - '第244—249行夹入版式识别噪声（“Director: LUCIEL VOGEL”“4. 45610”及公式残片），非正文内容。'
+  - “康泰纳仕”（Condé Nast）第230—231、315行沿用旧译，学界多作“康泰纳斯特/康德纳斯”。
+  debt:
+  - 1925年博览会苏联馆建筑师（康斯坦丁·梅尔尼科夫）与罗德钦科工人俱乐部仅按本章转述建关系，未外部核验。
+  - 标致、雪铁龙各车型产量数字（“宝贝”10万辆、C型出租5000余辆）本章未给出处，待核。
+  - 跨大西洋总公司（Transat）、“德贝尔尼和佩尼奥”造字厂、“法兰西”号客轮未单独建条，事实并入诺曼底号与佩尼奥条目叙述。
+  - 1937年法国展“没有独立工业产品馆”的判断为作者论断，需与其他卷章对读。
+  acceptance_note: 对第22章全文（含图版说明与参考文献）逐块复读；格鲁特、杜南、拉托、马莱特-史提文斯等次要设计师未逐一建条为规模裁决，事实保留在语义单元摘要中。
+blocks:
+- - 1
+  - 章题与引言：战后法国经济、奢侈品路线与“回归秩序”
+- - 15
+  - 艺术家-装饰家协会沙龙、法国艺术品公司与百货公司工作室
+- - 21
+  - 装饰艺术风格的界定与1925年博览会
+- - 27
+  - 博览会“法国大使馆”：格鲁特、杜南、帕图与鲁尔曼
+- - 45
+  - 时尚界赞助、艾琳·格雷的漆艺与拉托
+- - 55
+  - 法国风格派先锋艺术：荷兰风格派与黎明宫咖啡厅
+- - 65
+  - 新精神与纯粹主义：勒·柯布西耶与新精神馆
+- - 82
+  - 巴黎达达主义
+- - 94
+  - SAD之后：现代艺术家联盟与钢管家具
+- - 123
+  - 家居艺术沙龙
+- - 138
+  - 火车、汽车和飞机
+- - 184
+  - 国际殖民地展览（1931）
+- - 198
+  - 海洋大客轮：“法兰西”号与“诺曼底”号
+- - 218
+  - 1937年巴黎展
+- - 224
+  - 平面设计：杂志、广告与摄影
+- - 288
+  - 商标、标志与字体排版
+- - 323
+  - 参考文献与文献综述：通史、装饰艺术、纯粹主义、达达与展览研究
+- - null
+  - 著作与论文目录（至文末）
+semantic_units:
+- id: su-1
+  blocks:
+  - ch22-b01
+  - ch22-b02
+  - ch22-b03
+  summary: 一战结束后法国以《凡尔赛条约》索取赔款，但政府长期扶持奢侈品制造而不鼓励大批量生产，使法国在以机器与管理取胜的经济竞赛中落后。1901年艺术家-装饰家协会（SAD）成立，以年度沙龙展出家具、瓷器与玻璃的优秀设计，使装饰艺术家脱离纯艺术的等级压制；1911年起筹划国际装饰艺术展，因战争延后，最终定于1925年举办。装饰艺术风格一面承接历史主义与新艺术运动的华丽装饰，一面受风格派与构成主义几何化影响，词语至1960年代才出现，1930年代才与钢、混凝土、玻璃等工业材料结合。
+  uncertainty: “回归秩序”运动与SAD的关系本章只作并置陈述，未给出组织化证据。
+- id: su-2
+  blocks:
+  - ch22-b04
+  - ch22-b05
+  summary: 1925年博览会的“法国大使馆”含25个房间，由SAD最著名成员设计：格鲁特为大使夫人卧室作鲨鱼皮五斗橱，杜南作黑漆吸烟室与蛋壳漆艺，帕图的“收藏家之家”以秩序感替代新艺术运动，鲁尔曼为其设计大沙龙与家具并被推为最伟大的装饰艺术风格家具工艺家。苏与米尔、D.I.M.、多米尼克等私人工作室及巴黎春天“普里马韦拉”、拉斐德“拉·迈特瑞斯”、乐蓬马歇“波莫纳”、卢浮尔“斯塔迪”等百货公司工作室承接室内与限量家具。时尚界是最活跃的赞助方：杜塞委托艾琳·格雷设计漆艺屏风与塔尔博特公寓室内，勒格林以非洲凳椅为原型设计家具，拉托为朗文作庞贝风格青铜家具并设计球形香水瓶。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch22-b06
+  - ch22-b07
+  summary: 凡·杜斯伯格1923年移居巴黎，在罗斯伯格画廊展出风格派住宅模型并提出建筑客观法则，但被法国批评界忽视，风格派亦被排除在1925年荷兰展厅之外；他随后主持斯特拉斯堡黎明宫咖啡厅室内，客户很快改造，十年后设计几乎消失。1917年阿波利奈尔讲演“新精神”，1920年勒·柯布西耶、奥泽方、德尔梅创办《新精神》，1923年出版《走向新建筑》主张“住宅是居住的机器”。1925年博览会邀其设计建筑师住宅，他提交民粹主义的“新精神馆”，被组织者置于展场边缘；馆内陈列“目标-型”家具与纯粹主义绘画，成为其获得公众认知与后续委托的起点。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch22-b08
+  - ch22-b09
+  summary: 巴黎达达由布莱顿、艾吕雅、苏波特、阿拉贡等人承接阿波利奈尔遗产，1920年邀杜尚、曼·雷、毕卡比亚、查拉来巴黎，出版《391》《达达公报》《达达电话》《带刺的心灵》；1923年“带刺的心灵之夜”以斗殴收场，布莱顿随即转向超现实主义。1929年SAD评审拒绝举办大规模现代家具展，马莱特-史提文斯、茹尔丹、赫比斯特、夏罗、亨利、贝里安、格雷与勒·柯布西耶等退出另组现代艺术家联盟（UAM）；贝里安此前在“拉·迈特瑞斯”与勒·柯布西耶、纳雷合作为索耐特开发钢管家具。1930年SAD邀德意志制造联盟赴巴黎展出，格罗皮乌斯任总监，率布劳耶、拜耶、莫霍利-纳吉以十层酒店公寓为题展示钢管家具与共享空间。
+  uncertainty: UAM与CIAM的组织关系本章仅作比较，未给成员交叉证据。
+- id: su-5
+  blocks:
+  - ch22-b10
+  - ch22-b11
+  summary: 1923年成立的“家居艺术沙龙”独立于SAD，由布莱顿创建，以家庭主妇为对象展示大批量制造的家居用品，设竞赛与论坛，1930年起举办整宅与工薪公寓设计，推动厨房按科学管理原则成为独立功能空间；1934年UAM曾在沙龙办特展，但合作未持续。铁路方面，多特里1926年委托帕孔主持机车、车厢与车站设计，聘卡桑德拉、菲克斯-马尔索、朱诺作海报，241-101 Etat成为法国火车模板。汽车方面，标致（1889年蒸汽三轮车、1934年“日食401”可伸缩硬顶、1935年402空气动力学车身）、雷诺（NN、Monasix、Nervastella等）、雪铁龙（1919年A型、1921年C型、1925年全钢车身、1934年7型车）构成三大路线；菲戈尼、普尔图等车身厂为富户定制。
+  uncertainty: “日食401”可伸缩硬顶由牙科技师波林发明并于1932年取得专利一说，本章未给专利号。
+- id: su-6
+  blocks:
+  - ch22-b12
+  - ch22-b13
+  summary: 1931年国际殖民地展把整个帝国的代表物带到巴黎，以“教化使命”向公众证明殖民地是法国作为帝国与国家的基础：法国展厅展示非洲、近东、远东与太平洋民族的本土建筑，西非展厅以巨型木构与茅草强化原始刻板形象，吴哥窟复制品由布兰奇兄弟的法国建筑公司建造，海报由德默尔设计。海运方面，1931年后大萧条冲击奢侈品出口，艾里布《利润与损失》主张回归手工艺；跨大西洋总公司的“法兰西”号（1927年启用）与“诺曼底”号（1931年使用、1935年首航）以整体现代室内打破历史风格，亚克维奇设计船体与水下的球首，艾斯珀特、帕图、帕孔、杜南、杜帕参与室内，晚宴厅据称长于凡尔赛镜厅。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch22-b14
+  - ch22-b15
+  summary: 1937年巴黎展在战争阴影下开幕：法国以从现代主义到纪念性古典主义的展厅展示奢侈品与工业制品，SAD保持全比例住宅传统，UAM首次独立展出但缺少独立工业产品馆，外国馆逾四十个，苏联馆与斯佩尔设计的德国馆正面相对。平面设计方面，战前时尚杂志与巴比尔、勒帕普、马丁等插画家延续，1925年后摄影逐步替代时装画；1928年沃格尔创办几乎全用照片的《Vu》，布歇、科勒、朱伯、帕瑞、亨利等推动广告与工业摄影，混合新客观主义与超现实主义。海报形成卡皮耶罗—卡桑德拉—卡吕—卢波—柯林的谱系，卡桑德拉以片段化图像创造新海报语言并兼擅喷笔与字体；商标以米其林人、微笑奶牛（拉比耶）、鲸鱼盐等人物与动物形象为主，缺少德国式的标志理论家。
+  uncertainty: 《Vu》创刊年本章作1928年；“法国第一本几乎全用照片的杂志”未给比较依据。
+- id: su-8
+  blocks:
+  - ch22-b16
+  summary: 1923年德贝尔尼与佩尼奥合并为20世纪二三十年代最重要的造字公司，查尔斯·佩尼奥延续委托艺术家设计字体的传统，推出斯芬克斯、毕弗（1929，卡桑德拉设计）、钢铁（1930）、佩尼奥（1937，被巴黎国际展选为官方字体）等；1932年班卓琴与泡芙体未成功，1934年“电影”体由贾诺设计，佩尼奥并购买“未来体”法国版权以“欧洲”之名销售。1927年他创办《工艺美术图形》至1939年，与沃克斯合作“印刷娱乐”样本；1931年托尔梅出版《布局的理论与实践》，其历史取向与奇肖尔德的新排版决裂主张相反。移民设计师阿迦与布罗多维奇把法国时装画、立体主义与超现实主义带入《时尚》与百货公司广告。
+  uncertainty: “1933年或1934年左右卡桑德拉开始设计佩尼奥体”为本章的模糊纪年。
+- id: su-9
+  blocks:
+  - ch22-b17
+  - ch22-b18
+  summary: 本章参考文献分“文献综述”与“著作”两层：综述按通史（工业设计史、设计的现代性、设计的现代主义、二十世纪家具设计等）、装饰艺术风格、风格派与纯粹主义、巴黎达达、单体设计师专著（鲁尔曼、勒·柯布西耶、艾琳·格雷）与1925/1937年展览图录分组，另列装饰艺术平面设计与海报专著（卡桑德拉、柯林、布罗多维奇）；“著作”层按作者字序列出西文原版书目。两层合起来构成法国1920—1930年代设计研究的基本书目框架。
+  uncertainty: ''
+kus:
+- t: person
+  slug: le-corbusier
+  title: 勒·柯布西耶（Le Corbusier）
+  en: Le Corbusier
+  sub: architect
+  desc: 瑞士出生的建筑师，本名查尔斯-爱德华·杰尼尔。1920年与奥泽方、诗人德尔梅创办《新精神》，1923年出版《走向新建筑》，宣称“住宅是居住的机器”“机器是设计的理想模板”。1925年为装饰艺术博览会设计“新精神馆”，1928年与贝里安、纳雷合作开发钢管家具。
+  core:
+  - - dates
+    - 1887—1965
+  - - works
+    - 新精神馆、《走向新建筑》、《今日装饰艺术》
+  - - 主张
+    - 住宅是居住的机器；机器是设计的理想模板
+  tags:
+  - 机器美学
+  - 纯粹主义
+  - 钢管家具
+  src:
+  - - 69
+    - 80
+  - - 108
+    - 114
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  - - design-definition-boundary
+    - key_person
+  rel:
+  - - l-esprit-nouveau
+    - creator_of
+    - 与奥泽方、德尔梅共同创办《新精神》杂志
+  - - pavillon-de-lesprit-nouveau
+    - creator_of
+    - 设计1925年博览会“新精神馆”
+  - - modernism
+    - influenced
+    - 其机器美学论战成为现代主义建筑的核心表述
+  - - machine-aesthetics
+    - instantiates
+    - 《走向新建筑》把机器确立为设计模板
+  su:
+  - su-3
+- t: work
+  slug: pavillon-de-lesprit-nouveau
+  title: 新精神馆（Pavillon de l'Esprit Nouveau）
+  en: Pavillon de l'Esprit Nouveau
+  sub: architecture
+  desc: 勒·柯布西耶为1925年巴黎国际装饰艺术与现代工业博览会设计的示范住宅。以标准构件装配成单元住宅，被组织者安排在展场边缘；馆内陈列“目标-型”家具、纯粹主义绘画与“巴黎伏瓦辛规划”，由前卫飞机设计师伏瓦辛资助，是其获得公众认知与后续委托的起点。
+  core:
+  - - dates
+    - 1925年
+  - - 设计者
+    - 勒·柯布西耶
+  - - 资助人
+    - 夏布里埃-伏瓦辛
+  tags:
+  - 示范住宅
+  - 标准构件
+  - 博览会
+  src:
+  - - 73
+    - 80
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - le-corbusier
+    - created_by
+    - 勒·柯布西耶设计
+  - - exposition-internationale-arts-decoratifs-1925
+    - part_of
+    - 为1925年博览会而建
+  - - mass-production
+    - instantiates
+    - 以标准构件装配的单元住宅
+  su:
+  - su-3
+- t: publication
+  slug: l-esprit-nouveau
+  title: 《新精神》（L'Esprit Nouveau）
+  en: L'Esprit Nouveau
+  sub: journal
+  desc: 1920年由勒·柯布西耶、奥泽方与诗人德尔梅创办的杂志。创刊号赞颂立方体、圆锥体、球体、圆柱体与棱锥体的纯粹形式之美，并认为飞机与汽车代表时代风格；第四期刊出《纯粹主义》一文，成为法国机器美学的宣言阵地。
+  core:
+  - - dates
+    - 1920年创刊
+  - - 创办人
+    - 勒·柯布西耶、奥泽方、德尔梅
+  tags:
+  - 纯粹主义
+  - 机器美学
+  src:
+  - - 69
+    - 71
+  dim: B
+  theme: B.1
+  role: source_publication
+  topics:
+  - - design-definition-boundary
+    - source_publication
+  rel:
+  - - le-corbusier
+    - associated_person
+    - 创办人之一
+  - - machine-aesthetics
+    - has_subject
+    - 宣扬机器美学与纯粹形式
+  su:
+  - su-3
+- t: person
+  slug: eileen-gray
+  title: 艾琳·格雷（Eileen Gray）
+  en: Eileen Gray
+  sub: designer
+  desc: 爱尔兰设计师，早年在巴黎随日本漆艺师菅原精造学漆艺，为雅克·杜塞设计漆艺屏风，为塔尔博特夫人设计整宅室内与“床船”沙发。1926年前后停止漆艺家具，转向钢管、玻璃等现代材料，1926—1929年为自宅设计可折叠、可调节的钢管家具；1929年参与创立现代艺术家联盟。
+  core:
+  - - dates
+    - 1879—1976
+  - - works
+    - 漆艺屏风、塔尔博特公寓室内、钢管床头桌
+  tags:
+  - 漆艺
+  - 钢管家具
+  - 灵活家具
+  src:
+  - - 46
+    - 53
+  - - 108
+    - 112
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - union-des-artistes-modernes
+    - member_of
+    - 1929年创始成员之一
+  - - le-corbusier
+    - associated_person
+    - 与勒·柯布西耶同被视为1920年代末钢管家具的代表
+  - - art-deco
+    - associated_person
+    - 早期漆艺家具属装饰艺术奢侈品序列
+  su:
+  - su-2
+  - su-4
+- t: person
+  slug: jacques-emile-ruhlmann
+  title: 雅克-埃米尔·鲁尔曼（Jacques-Émile Ruhlmann）
+  en: Jacques-Émile Ruhlmann
+  sub: craftsman
+  desc: 法国装饰艺术风格家具工艺家，坚持18世纪古典主义造型，以纤细锥形腿、乌木面板与象牙镶嵌著称。1919年秋季沙龙展出“战车橱柜”，为1925年博览会设计“收藏家之家”的大沙龙，公开声明只为有非凡品位、付得起费用的富人设计。
+  core:
+  - - dates
+    - 1879—1933
+  - - works
+    - 战车橱柜、收藏家之家室内
+  tags:
+  - 装饰艺术
+  - 镶嵌
+  - 奢侈品家具
+  src:
+  - - 39
+    - 44
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - exposition-internationale-arts-decoratifs-1925
+    - associated_person
+    - 设计博览会“收藏家之家”室内
+  - - art-deco
+    - instantiates
+    - 被视为法国装饰艺术风格最杰出的家具工艺家
+  su:
+  - su-2
+- t: institution
+  slug: societe-des-artistes-decorateurs
+  title: 艺术家-装饰家协会（Société des Artistes Décorateurs）
+  en: Société des Artistes Décorateurs
+  sub: association
+  desc: 1901年成立于法国，以年度沙龙展出家具、瓷器与玻璃的优秀设计，使装饰艺术家脱离纯艺术高于装饰艺术的等级关系。1911年起筹划国际装饰艺术展，1919年沙龙展出廉价家具，1925年最终举办国际装饰艺术与现代工业博览会；1929年评审风波导致部分成员另组现代艺术家联盟。
+  core:
+  - - dates
+    - 1901年成立
+  - - events
+    - 1919年沙龙、1925年国际装饰艺术与现代工业博览会
+  tags:
+  - 年度沙龙
+  - 装饰艺术
+  - 展览组织
+  src:
+  - - 11
+    - 13
+  - - 19
+    - 19
+  - - 27
+    - 29
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - exposition-internationale-arts-decoratifs-1925
+    - host_of
+    - 发起并主办1925年博览会
+  - - union-des-artistes-modernes
+    - predecessor_of
+    - 1929年评审风波后部分成员另组现代艺术家联盟
+  - - art-nouveau
+    - successor_of
+    - 在反对新艺术装饰与“回归秩序”中确立自身
+  su:
+  - su-1
+  - su-2
+- t: event
+  slug: exposition-internationale-arts-decoratifs-1925
+  title: 1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）
+  en: Exposition Internationale des Arts Décoratifs et Industriels Modernes
+  sub: exhibition
+  desc: 1925年在巴黎举办，由艺术家-装饰家协会筹办。组委会未严格限定展品须为现代风格，传统室内与家具广泛展出；展场以奢侈品阵营为主导，法国因战时积怨未允许德国建馆，美国未参展；苏联首次参加国际展览，梅尔尼科夫设计苏联馆并展出罗德钦科的工人俱乐部。
+  core:
+  - - dates
+    - 1925年
+  - - place
+    - 巴黎
+  - - 主导
+    - 奢侈品室内与百货公司设计工作室
+  tags:
+  - 博览会
+  - 装饰艺术
+  - 苏联馆
+  src:
+  - - 21
+    - 29
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  rel:
+  - - societe-des-artistes-decorateurs
+    - hosted_by
+    - 由艺术家-装饰家协会筹办
+  - - france
+    - occurred_at
+    - 巴黎举办
+  - - deutscher-werkbund
+    - associated_institution
+    - 法国未允许德国建馆
+  - - soviet-union
+    - associated_institution
+    - 苏联首次参加国际展览，梅尔尼科夫设计苏联馆
+  su:
+  - su-1
+- t: term
+  slug: art-deco
+  title: 装饰艺术（Art Deco）
+  en: Art Deco
+  sub: style
+  desc: 两次世界大战之间法国主导的装饰风格。词语至1960年代才出现；一面承接历史主义与新艺术运动的华丽装饰，一面受风格派与构成主义的极简与几何化影响，也吸收野兽派色彩、立体主义线条、非洲艺术形式与俄罗斯芭蕾服饰。早期主要用于装饰艺术而非批量产品，1930年代逐渐认同钢、混凝土与玻璃等工业材料。
+  core:
+  - - period
+    - 1920—1930年代
+  - - 命名
+    - 术语至1960年代才出现
+  tags:
+  - 装饰艺术
+  - 几何化
+  - 奢侈品
+  src:
+  - - 21
+    - 25
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel:
+  - - art-nouveau
+    - derived_from
+    - 装饰母题部分承自新艺术运动与历史主义
+  - - modernism
+    - overlaps_with
+    - 与几何化现代主义部分重叠，但主要服务奢侈品市场
+  - - exposition-internationale-arts-decoratifs-1925
+    - associated_institution
+    - 风格因1925年博览会而得名
+  su:
+  - su-1
+- t: institution
+  slug: union-des-artistes-modernes
+  title: 现代艺术家联盟（Union des Artistes Modernes）
+  en: Union des Artistes Modernes
+  sub: association
+  desc: 1929年SAD沙龙评审拒绝举办大规模现代家具展后成立。创始成员几乎都是建筑师或家具设计师，包括马莱特-史提文斯、茹尔丹、赫比斯特、夏罗、亨利、贝里安、格雷与勒·柯布西耶；另有卡桑德拉、卡吕、柯林等平面设计师，以及奢侈品工艺师、金匠与装订商，因此难以对大众住宅或批量生产提出统一立场。
+  core:
+  - - dates
+    - 1929年成立
+  - - members
+    - 马莱特-史提文斯、贝里安、格雷、勒·柯布西耶
+  tags:
+  - 现代主义
+  - 家具
+  - 展览
+  src:
+  - - 119
+    - 121
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - societe-des-artistes-decorateurs
+    - successor_of
+    - 自SAD分裂成立
+  - - modernism
+    - associated_institution
+    - 以推广现代主义室内与家具为目标
+  - - eileen-gray
+    - associated_person
+    - 创始成员之一
+  su:
+  - su-4
+- t: institution
+  slug: salon-des-arts-menagers
+  title: 家居艺术沙龙（Salon des Arts Ménagers）
+  en: Salon des Arts Ménagers
+  sub: exhibition_organizer
+  desc: 1923年由朱勒斯-路易斯·布莱顿创立，完全独立于艺术家-装饰家协会，展出各类大批量制造的家居用品。以家庭主妇为首要对象，设竞赛与论坛，鼓励制造商采纳原为医院、学校、监狱创造的机器；1930年起提倡整体住宅，被视为制造商与消费者之间的媒介，作用与德意志制造联盟类似。
+  core:
+  - - dates
+    - 1923年成立
+  - - founder
+    - 朱勒斯-路易斯·布莱顿
+  tags:
+  - 批量生产
+  - 家务合理化
+  - 展览
+  src:
+  - - 123
+    - 136
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - deutscher-werkbund
+    - overlaps_with
+    - 作为制造商与消费者之间的媒介，作用与德意志制造联盟类似
+  - - mass-production
+    - has_subject
+    - 以大批量制造的家居用品为展示对象
+  su:
+  - su-5
+- t: person
+  slug: andre-citroen
+  title: 安德烈·雪铁龙（André Citroën）
+  en: André Citroën
+  sub: entrepreneur
+  desc: 机械工程师。1912年参观福特美国工厂，1919年推出A型车（名称模仿福特A型车），被视为欧洲第一辆流水线制造汽车；1921年推出面向妇女市场的C型车，1925年使雪铁龙成为欧洲首家采用全钢车身的公司。7型车的开发使其破产，公司随后被米其林收购。
+  core:
+  - - dates
+    - 1878—1935
+  - - works
+    - A型车、C型车、7型车（Traction Avant）
+  tags:
+  - 流水线
+  - 汽车工业
+  - 全钢车身
+  src:
+  - - 164
+    - 174
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - citroen
+    - creator_of
+    - 创立并经营雪铁龙公司
+  - - mass-production
+    - instantiates
+    - 1919年推出欧洲首批流水线汽车
+  - - ford-model-t
+    - influenced_by
+    - 生产方式与车型命名均追随福特
+  su:
+  - su-5
+- t: institution
+  slug: citroen
+  title: 雪铁龙公司（Citroën）
+  en: Citroën
+  sub: manufacturer
+  desc: 法国主要汽车制造商之一。1919年推出A型车，1921年C型车面向妇女市场，1925年率先采用全钢车身；1934年推出7型车，随后因资金问题被米其林收购，博兰格尔接管至1935年安德烈·雪铁龙去世。
+  core:
+  - - dates
+    - 1919年建厂（本章）
+  - - models
+    - A型、C型、C2、C3、7型
+  tags:
+  - 汽车工业
+  - 批量生产
+  src:
+  - - 164
+    - 174
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - andre-citroen
+    - associated_person
+    - 创始人
+  - - citroen-traction-avent
+    - creator_of
+    - 1934年推出7型车
+  - - mass-production
+    - instantiates
+    - 接近福特式大批量制造模式
+  su:
+  - su-5
+- t: work
+  slug: peugeot-402
+  title: 标致402（Peugeot 402）
+  en: Peugeot 402
+  sub: vehicle
+  desc: 1935年标致推出的首款空气动力学车身车型，设计师包括亨利·托马斯与空气动力学家让·安捷尔，具流畅线条与圆润盾形护罩；属“索肖火箭”系列，托马斯可能受1934年克莱斯勒“气流”轿车影响。
+  core:
+  - - dates
+    - 1935年
+  - - series
+    - 索肖火箭系列
+  tags:
+  - 流线型
+  - 汽车设计
+  src:
+  - - 152
+    - 157
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - streamlined-design
+    - instantiates
+    - 标致首款空气动力学车身
+  - - citroen-traction-avent
+    - overlaps_with
+    - 同期法国空气动力学车身的两条代表路线
+  su:
+  - su-5
+- t: work
+  slug: citroen-traction-avent
+  title: 雪铁龙7型车（Traction Avant）
+  en: Traction Avant
+  sub: vehicle
+  desc: 1934年推出，项目工程师安德烈·勒费布尔，车身由意大利人弗拉米尼奥·贝托尼设计。具液压制动、橡胶发动机座、无仪表盘与全金属车身，重量分布均匀以减少风阻；开发成本导致雪铁龙破产并被米其林收购，其设计语言延伸至2CV。
+  core:
+  - - dates
+    - 1934年
+  - - designers
+    - 贝托尼、勒费布尔
+  tags:
+  - 流线型
+  - 全金属车身
+  - 汽车设计
+  src:
+  - - 171
+    - 174
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - citroen
+    - created_by
+    - 雪铁龙公司产品
+  - - streamlined-design
+    - instantiates
+    - 全金属流线型轿车
+  su:
+  - su-5
+- t: work
+  slug: ss-normandie
+  title: “诺曼底”号（SS Normandie）
+  en: SS Normandie
+  sub: ship
+  desc: 跨大西洋总公司建造的法国豪华客轮，1931年投入使用，1935年首航前完成全部机器与室内装备。船体由俄国移民船舶建筑师亚克维奇设计，室内由艾斯珀特、帕图、帕孔、杜南、杜帕等上百名设计师与工艺师参与；晚宴厅高三层甲板，据称长于凡尔赛镜厅。1940年在纽约被美军截获改装，失火倾覆，1946年报废。
+  core:
+  - - dates
+    - 1931年投入使用，1935年首航
+  - - designers
+    - 亚克维奇、艾斯珀特、杜南、杜帕
+  tags:
+  - 客轮室内
+  - 装饰艺术
+  - 流线型
+  src:
+  - - 206
+    - 212
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - art-deco
+    - instantiates
+    - 室内采用装饰艺术与现代主义风格
+  - - exposition-internationale-arts-decoratifs-1925
+    - influenced_by
+    - 其装饰取向受1925年博览会推动
+  su:
+  - su-6
+- t: event
+  slug: exposition-coloniale-1931
+  title: 1931年巴黎国际殖民地展览（Exposition Coloniale Internationale）
+  en: Exposition Coloniale Internationale
+  sub: exhibition
+  desc: 1931年在巴黎举办，把整个法兰西帝国的代表物带到都会，以“教化使命”向法国公众证明殖民地是帝国与国家的基础。中心舞台属法国：搭建非洲、近东、远东与太平洋民族的本土建筑，展出北非地毯、铜器与手工皮革；西非展厅强化原始刻板形象，吴哥窟复制品由布兰奇兄弟的法国建筑公司建造，海报由德默尔设计。
+  core:
+  - - dates
+    - 1931年
+  - - place
+    - 巴黎
+  - - 海报设计
+    - 让-维克多·德默尔
+  tags:
+  - 殖民主义
+  - 博览会
+  - 帝国宣传
+  src:
+  - - 184
+    - 196
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel:
+  - - france
+    - occurred_at
+    - 巴黎举办
+  - - colonialism
+    - instantiates
+    - 以展览呈现帝国对殖民地的教化使命
+  su:
+  - su-6
+- t: event
+  slug: exposition-internationale-1937-paris
+  title: 1937年巴黎国际艺术与技术博览会（Exposition Internationale des Arts et Techniques）
+  en: Exposition Internationale des Arts et Techniques
+  sub: exhibition
+  desc: 1937年举办，因大萧条主要由法国政府出资，与1925年以私人资金为主不同。设四十余个外国展厅；苏联馆（艾芬设计，顶部穆希娜《工人与集体农庄女庄员》）与斯佩尔设计的德国馆（鹰与卐字）正面相对。SAD保持全比例富裕住宅传统，UAM首次拥有独立展厅，但没有独立的工业产品馆。
+  core:
+  - - dates
+    - 1937年
+  - - place
+    - 巴黎
+  - - 对峙展馆
+    - 苏联馆与德国馆
+  tags:
+  - 博览会
+  - 意识形态对峙
+  - 国策
+  src:
+  - - 218
+    - 223
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel:
+  - - france
+    - occurred_at
+    - 巴黎举办，政府提供主要经费
+  - - union-des-artistes-modernes
+    - associated_institution
+    - UAM首次拥有独立展厅
+  - - soviet-union
+    - associated_institution
+    - 苏联馆与德国馆正面相对
+  - - nazi-germany
+    - associated_institution
+    - 德国馆由斯佩尔设计，传达纳粹意识形态
+  su:
+  - su-7
+- t: person
+  slug: cassandre
+  title: A.M.卡桑德拉（A.M. Cassandre）
+  en: A.M. Cassandre
+  sub: designer
+  desc: 法国海报艺术家，以图像与文字片段拼合的新海报语言著称：1925年《不妥协者》以电报线连接耳朵的头部表现新闻速度，1927年《北线快车》《北部之星》以斜角与消失点表现运动。亦为造字厂设计毕弗体与钢铁体，兼擅喷笔与照片拼贴，并开办小型海报学校。
+  core:
+  - - dates
+    - 1901—1968
+  - - works
+    - 《不妥协者》《北线快车》《北部之星》、毕弗体
+  tags:
+  - 海报
+  - 立体主义
+  - 字体设计
+  src:
+  - - 259
+    - 269
+  - - 303
+    - 305
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - bifur
+    - creator_of
+    - 为德贝尔尼和佩尼奥公司设计毕弗体
+  - - new-typography
+    - overlaps_with
+    - 以厚重无衬线字体与构成式图像回应新版式，但保留装饰性构成
+  - - art-deco
+    - associated_person
+    - 其字体与海报被视为装饰艺术风格的代表
+  su:
+  - su-7
+- t: person
+  slug: charles-peignot
+  title: 查尔斯·佩尼奥（Charles Peignot）
+  en: Charles Peignot
+  sub: designer
+  desc: 1923年两家字体公司合并为“德贝尔尼和佩尼奥”后出任领导，延续委托艺术家设计字体的传统，推出斯芬克斯、毕弗、钢铁、佩尼奥等字体；1927年创办《工艺美术图形》并出版至1939年，1930年加入现代艺术家联盟，并购买“未来体”法国版权以“欧洲”之名销售。
+  core:
+  - - dates
+    - 1897—1983
+  - - works
+    - 佩尼奥体、《工艺美术图形》
+  tags:
+  - 字体设计
+  - 排版
+  - 设计杂志
+  src:
+  - - 301
+    - 311
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - cassandre
+    - associated_person
+    - 委托卡桑德拉设计毕弗体与钢铁体
+  - - union-des-artistes-modernes
+    - member_of
+    - 1930年加入
+  - - bifur
+    - associated_person
+    - 在其主持的造字厂发布
+  su:
+  - su-8
+- t: work
+  slug: bifur
+  title: 毕弗体（Bifur）
+  en: Bifur
+  sub: typeface
+  desc: 1929年由德贝尔尼和佩尼奥公司发布、卡桑德拉设计的字体。几何形状与粗细线条的组合把它与立体派美学联系起来，成为重要的装饰艺术风格字体，主要用于广告，能赋予广告或画册所需的现代感。
+  core:
+  - - dates
+    - 1929年发布
+  - - designer
+    - A.M.卡桑德拉
+  tags:
+  - 字体设计
+  - 装饰艺术
+  - 广告
+  src:
+  - - 303
+    - 304
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - cassandre
+    - created_by
+    - 卡桑德拉设计
+  - - art-deco
+    - instantiates
+    - 装饰艺术风格的代表性字体
+  su:
+  - su-8
+- t: term
+  slug: art-nouveau
+  title: 新艺术运动（Art Nouveau）
+  en: Art Nouveau
+  sub: design_movement
+  desc: 合并条目：本章把新艺术运动作为被“回归秩序”反对的对象，其精心装饰被指为1925年前后法国设计需要摆脱的遗产。
+  src:
+  - - 13
+    - 13
+  - - 21
+    - 23
+  dim: B
+  theme: B.1
+  role: historical_context
+  topics:
+  - - design-definition-boundary
+    - historical_context
+  rel:
+  - - art-deco
+    - source_of
+    - 装饰艺术风格的部分装饰母题与工艺传统源自新艺术运动
+  - - societe-des-artistes-decorateurs
+    - associated_institution
+    - SAD的年度沙龙承接了新艺术运动的装饰展览传统
+  su:
+  - su-1
+- t: term
+  slug: mass-production
+  title: 批量生产（mass production）
+  en: Mass Production
+  sub: concept
+  desc: 合并条目：本章以“大批量制造”为线索比较法、德、英三国的产业政策，并指出法国奢侈品路线使批量制造长期发展缓慢。
+  src:
+  - - 9
+    - 9
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - exposition-internationale-arts-decoratifs-1925
+    - associated_institution
+    - 1925年博览会几乎不展出批量产品
+  - - salon-des-arts-menagers
+    - associated_institution
+    - 家居艺术沙龙以批量产品为展示对象
+  su:
+  - su-1
+- t: term
+  slug: modernism
+  title: 现代主义（Modernism）
+  en: Modernism
+  sub: design_movement
+  desc: 合并条目：本章把法国现代主义视为与SAD奢侈品路线并行的少数派，由《新精神》、纯粹主义与现代艺术家联盟承载。
+  src:
+  - - 96
+    - 98
+  - - 119
+    - 119
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel:
+  - - union-des-artistes-modernes
+    - associated_institution
+    - 现代艺术家联盟为其组织载体
+  - - le-corbusier
+    - associated_person
+    - 勒·柯布西耶为其核心表述者
+  su:
+  - su-4
+- t: institution
+  slug: deutscher-werkbund
+  title: 德意志制造联盟（Deutscher Werkbund）
+  en: Deutscher Werkbund
+  sub: association
+  desc: 合并条目：本章以德意志制造联盟为法国对照项——它促进大批量制造，并在1930年受邀赴巴黎展出。
+  src:
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - bauhaus
+    - associated_institution
+    - 1930年巴黎展由格罗皮乌斯任总监，团队多为包豪斯前教员
+  - - salon-des-arts-menagers
+    - overlaps_with
+    - 两者都充当制造商与消费者之间的媒介
+  su:
+  - su-4
+- t: institution
+  slug: bauhaus
+  title: 包豪斯（Bauhaus）
+  en: Bauhaus
+  sub: school
+  desc: 合并条目：本章提及包豪斯宣言、首任校长格罗皮乌斯，以及布劳耶、拜耶、莫霍利-纳吉组成的1930年巴黎展团队。
+  src:
+  - - 119
+    - 121
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - deutscher-werkbund
+    - associated_institution
+    - 1930年赴巴黎展团队由包豪斯前教员组成
+  - - walter-gropius
+    - associated_person
+    - 首任校长，并任1930年德意志制造联盟巴黎展总监
+  su:
+  - su-4
+- t: term
+  slug: de-stijl
+  title: 风格派（De Stijl）
+  en: De Stijl
+  sub: design_movement
+  desc: 合并条目：本章叙凡·杜斯伯格1923年移居巴黎后的展览与黎明宫室内，以及风格派几何对法国装饰艺术与勒·柯布西耶的影响。
+  src:
+  - - 59
+    - 63
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel:
+  - - art-deco
+    - influenced
+    - 风格派的极简与几何化影响装饰艺术风格
+  - - le-corbusier
+    - associated_person
+    - 勒·柯布西耶吸收其几何元素与轴测视图
+  su:
+  - su-3
+- t: term
+  slug: new-typography
+  title: 新版式（Die Neue Typographie）
+  en: New Typography
+  sub: concept
+  desc: 合并条目：本章以奇肖尔德的新版式与托尔梅《布局的理论与实践》对置，说明法国现代排版主张与传统决裂的程度较低。
+  src:
+  - - 313
+    - 313
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - jan-tschichold
+    - associated_person
+    - 奇肖尔德为新版式的发起者
+  - - charles-peignot
+    - associated_person
+    - 佩尼奥的排版观与其决裂式主张不同
+  su:
+  - su-8
+- t: term
+  slug: streamlined-design
+  title: 流线型设计（streamlining）
+  en: Streamlining
+  sub: style
+  desc: 合并条目：本章以标致401/402、雪铁龙7型车与法国铁路机车的空气动力学车身为流线型在法国的落地形态。
+  src:
+  - - 140
+    - 156
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - peugeot-402
+    - exemplified_by
+    - 标致402为其在法国汽车中的实例
+  - - citroen-traction-avent
+    - exemplified_by
+    - 雪铁龙7型车以全金属流线车身实现该风格
+  su:
+  - su-5

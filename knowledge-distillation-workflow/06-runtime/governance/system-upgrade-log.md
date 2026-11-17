@@ -99,3 +99,22 @@
 - **工具**：新增 `05-scripts/apply_unit_candidates.py`；修复 `build_chapters_batch.py` 的 README 跳过与 `existing_target` 状态、`audit_relation_consistency.py` 的 17 类目录、`audit_unverified_queue.py` 的 README 跳过。
 - **验证**：3/3 处理包通过；字段错误 0；层级 320/320；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
 - **报告**：`04-processing/reports/distill-batch-01.md`。
+
+## v7.6 知识蒸馏 Batch D2A：ch02–ch07（2026-11-17）
+
+- **范围**：6 章、180 条候选、6 个 compact-v4 处理包；均通过覆盖与语义工件校验。
+- **写回**：128 个新 KU、52 个既有 KU 合并；KU 总数 320→448；关系 1135→1872（显式 643）。
+- **外部证据**：Wikipedia EN 120 目标，48 条 strong 证据 apply 为 `partially_verified`/L1；弱匹配/无页面阻断；Wikidata 未跑。
+- **修复**：3 条 `contains` 关系的反向 `member_of` 对齐；来源登记累计 9 条。
+- **验证**：字段错误 0；层级 448/448；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
+- **报告**：`04-processing/reports/distill-batch-02a.md`。
+
+## v7.7 知识蒸馏 Batch D2B：剩余 11 章（2026-11-17）
+
+- **范围**：ch10、ch22–ch24、ch26–ch27、ch30–ch32、ch34–ch35；330 条候选、11 个 compact-v4 处理包。
+- **写回**：225 个新 KU、105 个既有 KU 合并；合并重复 Ashbee 后 KU 总数 448→672；关系 1872→3364。
+- **去重**：`great-exhibition-1851`、`great-depression` 映射到既有 slug；`c-r-ashbee` 合并入 `charles-robert-ashbee`。
+- **外部证据**：Wikipedia EN 120 目标，45 条 strong 证据 apply 为 `partially_verified`/L1；弱匹配/无页面阻断。
+- **修复**：ch30/ch32 source-map 末块补至文件末尾；Gorell 报告标题补英文。
+- **验证**：11/11 处理包 valid；字段错误 0；层级 672/672；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
+- **报告**：`04-processing/reports/distill-batch-02b.md`。

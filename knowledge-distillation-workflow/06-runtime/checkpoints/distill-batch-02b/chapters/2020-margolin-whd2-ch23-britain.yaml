@@ -1,0 +1,1143 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch23-britain
+  volume: 2
+  chapter_no: 23
+  chapter_zh: 第23章 英国
+  pkg_file: ch23-britain.md
+  file_prefix: ch23
+  translation_issues:
+  - 第3行章题作“第23章 英国(1918—1939)”，第5行正文起句却是“的持续年份是1926年至1933年”，句首主语（帝国营销管理局）脱落，疑为版式切分或 OCR 丢行。
+  - “史蒂芬·塔伦茨（Stephen Tallents）”与文献综述中的“斯蒂芬·康斯坦丁（Stephen Constantine）”，“Stephen”一作史蒂芬一作斯蒂芬，未统一。
+  - 第7行“威廉·克洛福德（William Crawford, 1840—1922）爵士”与第319行“W.S.克洛福德有限责任公司”实为同一广告世家，但此处生卒（卒于1922年）与帝国营销管理局（1926年设立）的顾问身份矛盾，疑人名或卒年有误。
+  - 第9行“胡瑞德·泰勒（Fred Taylor）”音译与原文名不符，通译“弗雷德·泰勒”；同段“巴格斯大夫·布拉泽斯”（Beggarstaff Brothers）译名怪异，通译“贝格斯塔夫兄弟”。
+  - 第42行“珍·杜巴斯（Jean Dupas）”与第22章“让·迪帕/尚·杜帕”同指一人，三处译名互异。
+  - 第66行“德国麦森瓷展（Weissenh of Exhibition）”实指1927年斯图加特魏森霍夫住宅展（Weissenhof），与麦森瓷器无关，且原文拼写断裂。
+  - 第148行“1955年，该电熨斗上市”与上下文1930年代语境矛盾，疑为1935年。
+  - 第286行图版文字“NO SERIPS, NO THICKS AND THING”为“No serifs, no thicks and thins”的 OCR 讹误。
+  - 第303、307行“斯坦利·莫里斯”与第280行起“斯坦利·莫里森”同指 Stanley Morison，同章两译。
+  - 第357行“约翰·罗伊（John Gilroy, 1898—1985）”，Gilroy 通译“吉尔罗伊”，译名脱落音节，后文“罗伊”沿用。
+  - 第313行“艾希莉·克劳福德（Ashley Crawford）（1930）”与同段“威廉·克洛福德广告部主任艾希莉·哈文登所设计”互牾，该字体实为 Ashley Havinden 所绘。
+  - 第216行“伯灵顿·瑟弗（Burlington Zephyr）”应为伯灵顿“和风号”列车，Zephyr 作车型名而非人名；同段“飞行的汉堡包（Fliegende Hamburger）”是德国柴油动车，与“美国第一辆流线型火车”的判断并置易混。
+  - 第282行“查尔斯·W.霍尔森（Charles W. Hobson）”与第319行“查尔斯·W.霍布森”同指一人，同章两译。
+  - 第343行“考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系”误，Lund Humphries 是出版社兼画廊，非画家。
+  - 第234行“罗马的阿基塔利亚（Aquitania）和毛利塔里亚（Mauretania）”中“罗马的”疑为“丘纳德公司的”，两船属丘纳德，与罗马无涉。
+  debt:
+  - BBC广播大厦、玛丽女王号、A4流线型机车、奥斯汀7等节的事实仅据本章，未与第17章伦敦地铁、第21章魏玛（德绍包豪斯）交叉核验。
+  - 佩夫斯纳同一著作在本章第15行作《英格兰工业设计探索》、第162与386行作《英格兰工业艺术调查》，同书异名未统一，待核原书名 An Enquiry into Industrial Art in England。
+  - 帝国营销管理局“逾600幅海报”与“不少于500个英国小城镇”两组数字本章未给出处。
+  - 芬玛、普兰、迈克简易家具、华林&吉洛等短命公司未单独建条，事实并入希玛耶夫、科茨与语义单元摘要。
+  - 格罗皮乌斯、布鲁尔、莫霍利-纳吉迁英的具体年份本章只作“随希特勒势力扩大”的模糊表述，未给纪年。
+  - KU 上限 30 条，汽车、铁路、客轮、陶瓷、电器各节的次级对象（劳斯莱斯、宾利、莫里斯、奥斯汀、A4、玛丽女王、克利夫、安格泡灯等）未逐项建条。
+  acceptance_note: 对第23章全文（含图版说明与参考书目）逐块复读；因 KU 规模上限作取舍，交通与陶瓷、电器节的次要对象事实保留在语义单元摘要中，不另建条。
+blocks:
+- - 1
+  - 章题与帝国营销管理局（1926—1933）：塔伦茨、600余幅殖民地海报与“互补经济”
+- - 13
+  - 室内设计的状况：佩夫斯纳《英格兰工业设计探索》对九成工业品的批评
+- - 17
+  - 工业艺术协会、工业设计公司与戈登·拉塞尔：设计职业化与家具现代化
+- - 31
+  - 弗兰克·皮克与伦敦地铁：海报赞助、霍顿车站、贝克示意图
+- - 58
+  - 英国现代主义设计的开端：希尔家、华林&吉洛与希玛耶夫
+- - 66
+  - 钢制家具入英：索耐特、P.E.L. 与 BBC 广播大厦室内
+- - 78
+  - 戈雷尔报告及其影响：艺术与工业委员会与多兰大厅展
+- - 88
+  - 现代主义运动继续：Isokon、朗街公寓、布鲁尔长椅与芬玛
+- - 118
+  - 现代主义和工业艺术传统：莫里、库珀、克利夫、地毯与织物
+- - 138
+  - 电器与家用设备：红犀牛收音机、HMV熨斗与安格泡灯
+- - 156
+  - 关于现代主义的论争：莱瑟比、格劳克、卡林顿、伯特伦、里德与佩夫斯纳
+- - 166
+  - 交通（一）汽车：劳斯莱斯、宾利、福特、莫里斯、奥斯汀7与壳牌广告
+- - 203
+  - 交通（二）铁路：四大公司、A4流线型机车与招贴宣传
+- - 232
+  - 交通（三）大型客轮：玛丽女王、俄里翁与奥卡德斯
+- - 246
+  - 交通（四）帝国航空：飞船、莫霍利-纳吉展览与李-艾略特标志
+- - 276
+  - 平面设计（一）排版印刷：莫里森、Gill Sans、新罗马体与沃德
+- - 317
+  - 平面设计（二）广告：克洛福德、哈文登、考福尔、移民设计师与幽默传统
+- - 368
+  - 参考文献：文献综述与研究述评
+- - null
+  - 参考书目：西文文献按作者字序排列（392行起至文末）
+semantic_units:
+- id: su-1
+  blocks:
+  - ch23-b01
+  summary: 帝国营销管理局1926年设立、1933年停止运作，用报纸广告、商业橱窗、广播、展览、电影与户外海报推广殖民地出产的食品与原料，海报总数逾600幅，简化版还分发到英国与海外学校，不少于500个英国小城镇以库存点张贴。局长史蒂芬·塔伦茨被视为英国公共关系奠基者，顾问团含威廉·克洛福德与主持海报小组委员会的弗兰克·皮克，影视部由约翰·格里尔逊负责。海报艺术家多为传统画家与插图画家（普赖斯、泰勒、纽伯德、皮尔斯、休史密斯、安斯沃思、吉尔等），受贝格斯塔夫兄弟平淡色谱影响，唯一有现代主义趣味的是考福尔，但他压抑个人风格以适应管理局方针。潜在战略是“互补经济”：殖民地输送原料换取英国工业品与食物，同时强化印度稻农、锡兰采茶女工与非洲棉花劳工的种族刻板形象。
+  uncertainty: 克洛福德生卒（1840—1922）与其1926年后任管理局顾问的身份矛盾，待核。
+- id: su-2
+  blocks:
+  - ch23-b02
+  - ch23-b03
+  summary: 佩夫斯纳1934年移民英国，在1937年出版的《英格兰工业设计探索》中给出“90%的英国工业产业在艺术品位上有异议”的结论：多数工厂没有设计，产品取决于销售商、管理者与店员意愿，设计师底薪低、地方城镇缺艺术修养、销售部门干涉设计。应对之道有三：1930年八位设计师成立工业艺术协会（SIA）以职业化对抗制造商漠视，发起人米尔纳·格雷1921年创办伦敦第一个多功能工作室“巴西特-格雷”，1935年改组为工业设计公司，米沙·布莱克加盟，业务从书籍装帧、插图、广告扩展到包装、陶瓷、织物、地毯、收音机盒与取暖器，并以调查研究为方法先导；1915年成立的工业设计协会（DIA）以展览与短命刊物提升设计，其成员戈登·拉塞尔1923年前后开始设计家具，1929年成立公司，从科兹沃尔德乡村工艺与吉姆森转向光洁线条的现代家具，1930年其兄R.D.拉塞尔为墨菲收音机公司设计的木质收音机盒成为代表作。
+  uncertainty: SIA 成立年份本章作1930年，与英国设计史通行的1930年一致，但“八位设计师”名单本章未列。
+- id: su-3
+  blocks:
+  - ch23-b04
+  summary: 弗兰克·皮克1909年入职伦敦地铁，1920年代任伦敦旅客委员会常务总经理（该委员会1933年成立，统合铁路、电车与公交），以目的地意象（动物园、剧场、公园、乡村、奥林匹亚车展、英国工业展）组织海报，赞助内文森、皮尔斯、伯勒斯、惠斯勒、佩顿、泰勒、詹姆斯与美国人考福尔，也雇用杜巴斯、莫霍利-纳吉、施莱格与曼·雷；考福尔1931年《动力，伦敦地铁的神经中枢》以隐喻替代叙事。他聘霍顿设计车站，1931年萨德伯里镇站以清水砖与玻璃体现北欧几何形式，售票处、钟表、垃圾桶与指引标志全部专项设计；1924年换装新车，1930年代为车辆内饰委托多恩、马克思、纳什与斯特劳布设计织物。贝克1931年起以站距均等化与水平、垂直、对角线系统重绘示意图，1933年启用，1938年全系统综合图因信息过杂未发布。皮克服膺莫里斯“艺术是公民生活一部分”的信念，建立了为公众服务而设计的理念。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch23-b05
+  - ch23-b06
+  summary: 与德国、斯堪的纳维亚不同，现代设计在英国未成普遍力量，传统在民族与国家意识中仍然强大。1926年安布罗斯·希尔以希尔家工厂引进受鲁尔曼影响的深色硬木家具，由约翰逊改为厚重块面以迎合英国趣味；1928年华林&吉洛设现代艺术工作室，聘俄国人希玛耶夫主持，并与法国装饰师福洛在伦敦展厅办68间展位的“现代艺术展”，刻意呈现奢侈品风格而非平民趣味。钢制家具1927年经斯图加特魏森霍夫展进入德国，希玛耶夫是英国第一位为室内设计不锈钢家具者；英国舆论1929年认为钢管家具“对大众过于艰涩”、1930年讥为“煤气管材料”，索耐特1929年在伦敦设展厅后才受注意。实用家具有限公司（P.E.L.）聘伯纳德设计椅子，1931—1933年投产SP4B等型号；BBC广播大厦（迈尔设计，1932年完工）大量采购P.E.L.的RP6椅并买下波洛克版权，麦格拉斯、希玛耶夫与科茨设计工作室家具、悬浮麦克风与信号系统，1930年三人成立“二十世纪团体”。
+  uncertainty: “魏森霍夫展”中译作“麦森瓷展”，原文拼写亦断裂，展出年份本章未明写。
+- id: su-5
+  blocks:
+  - ch23-b07
+  summary: 1933年BBC播出“设计与现代生活”系列谈话，DIA 主席皮克在总结中反复申说“功能适用性”。此前一年商业部发布洛德·戈雷尔主持的《优秀设计与日常用品的生产与展览》（戈雷尔报告），主张以展览、艺术教育与聘用工业设计师提升设计水平；报告的直接结果是1933年成立艺术与工业委员会，皮克任主席，成员含实业家、设计师与批评家（仅一名女性），无年度拨款、按项目向政府求款，是首个由政府机构任命的设计促进组织，与不依赖政府的德意志制造联盟不同。同年多兰大厅举办大型英国工业艺术展，焦点为室内，参展者从奥利弗·希尔到希玛耶夫、科茨；1935年皇家艺术研究院与皇家艺术学会在柏林顿宫办“工业中的英国艺术”展。两展传播了优秀设计概念，但吸引大众不如《每日邮报》1908年发起的“理想家居展”与1915年起的英国工业展会，说明廉价而简素的现代产品在英国仍未获充分接受。
+  uncertainty: 戈雷尔报告发布年份本章作“BBC访谈节目前一年”即1932年，通行说法为1932年，未给月份。
+- id: su-6
+  blocks:
+  - ch23-b08
+  summary: BBC广播大厦只是政府项目，未带动民用家具市场的现代主义。麦格拉斯转向建筑，希玛耶夫与科茨继续活跃，1940年希玛耶夫移居美国。科茨的支持者是 Venesta 胶合板厂市场经理普里查德，他曾办过柯布西耶、让纳雷与贝里安参与的展览；1933年两人创办 Isokon，目标为标准化房间原型，首个项目是钢筋混凝土四层公寓朗街公寓（1934），室内嵌入家具、独立式储藏与现代厨卫，体现1929年 CIAM 的“极少主义”。科茨同时活跃于 MARS（CIAM 英国分部）与“第一单元”（成员含本·尼克尔森、摩尔、赫普沃斯、里德、纳什），为
+    P.E.L. 设计钢椅与沙发床。格罗皮乌斯、布鲁尔、莫霍利-纳吉迁英后，格罗皮乌斯实际控制 Isokon 设计方向并推荐布鲁尔任首席设计师，布鲁尔1936年的胶合板悬臂躺椅被视为两战之间英国最好的现代家具。希玛耶夫1932年创办普兰公司，以聚合 P.E.L. 钢管、贝斯特灯具与唐纳德织物为销售方案，1938年售出后关闭；萨默斯1929年创办迈克简易家具公司，1934年单件弯曲胶合板沙发椅获批评界盛赞但无市场；贝蒂·乔尔走法国装饰路线；1934年尚德与邦弗瑞成立芬玛销售阿尔托曲木家具，英国成为其最大海外市场。
+  uncertainty: 朗街公寓层数本章作四层，与常见记载（五层）或有出入；普兰公司名本章作“普兰”，疑为 Plan Ltd.。
+- id: su-7
+  blocks:
+  - ch23-b09
+  - ch23-b10
+  summary: 陶瓷、玻璃、银器与纺织厂同样接受几何形式，也有厂继续传统。基思·莫里是“流畅设计形式”最有力支持者，建筑师出身，为史蒂文森&威廉姆斯设计玻璃器、为威治伍德设计咖啡具与啤酒杯，格林哈尔希指其啤酒杯仍带都铎乡村酒馆的怀旧感。苏西·库珀1929年自建陶瓷厂，以平版印刷过度纹饰做彩色表面；克拉里斯·克利夫1928年在纽波特陶器厂推出“传奇”系列，以角度形状与鲜艳色彩回应1925年巴黎展，雇“传奇女孩”参加各地贸易展，1930年代初任威尔金森艺术总监，统管纳什、格兰特、贝尔等欧米茄工作坊艺术家的设计。地毯业多以传统图样低价销售，但多恩与考福尔把巴黎的抽象豪华地毯带入克莱瑞芝酒店，哈文登、希玛耶夫、培根、赫普沃斯、佩普拉也设计现代地毯，威尔顿皇家地毯厂与爱丁堡纺织厂能产抽象多节地毯；纺织业中斯特劳布在赫利俄斯推动动力织机现代织物，马克思为伦敦交通全部车辆设计家具装饰织物。电器方面，红犀牛公司1921年由科尔创办，1934年科茨设计的圆形
+    AD-65 以人造树胶注塑降低成本；巴曼的 HMV 流线型电熨斗、卡沃丹1932年发明的安格泡灯（弹簧结构，用于办公室、工厂、医院与家庭）与贝斯特1930年的 Bestlite 桌灯（改良戴尔 Typ K）共同扩张了电器市场；布莱德按弗雷德里克《家务工程》原则设计合理化厨房，1935年为帕金森火炉厂设计煤气炉。
+  uncertainty: HMV 熨斗“1955年上市”与1930年代语境矛盾，疑为1935年。
+- id: su-8
+  blocks:
+  - ch23-b11
+  summary: 英国现代主义论争集中于三题：传统与现代、英国风格与国际风格、手工艺与机器产品。莱瑟比深刻影响 DIA 理念，但视现代主义为一种流行形式；格劳克寻求英国风格与大众生产、现代性的糅合；卡林顿1934年《文明中的设计》试图从机器文明尺度保护大众利益；伯特伦1937年在 BBC 谈设计并出《日常生活的设计》《设计》两本小册子，把好设计与坏设计的区分接回特雷克等19世纪改革者的朴素美学、适用性与材料原则。里德是机器美学最热情的支持者，1934年《艺术与工业》称抽象艺术家是机器产品最好的灵感来源，请拜尔装帧，并把威治伍德、伦敦交通车站、希玛耶夫的“Ecko”收音机匣与米斯的悬臂椅、林迪希的包豪斯陶瓷并置，积极促成格罗皮乌斯等包豪斯成员迁英。佩夫斯纳1937年《英格兰工业艺术调查》与其《现代运动的先驱者》建立从水晶宫到格罗皮乌斯、迈耶法古斯工厂的现代设计谱系。四人的著作未说服英国大众，但拓展了“优秀设计”的公共话语，并被
+    BBC、政府报告与委员会、展览接受。
+  uncertainty: ''
+- id: su-9
+  blocks:
+  - ch23-b12
+  summary: 英国虽发明蒸汽机车，汽车工业却让位于德、法、美；福特1911年设装配厂，T型车迅速占市。英国先聚焦奢侈车：1907年劳斯莱斯“银魅”以工艺与低噪音立最高标准，1925年停产；宾利1920年代初以游览车兼赛车起家，车身由马利纳、格尼、范登普拉斯等厂承制，1931年劳斯莱斯收购宾利。阿斯顿·马丁聘贝尔泰利兄弟，1927年以T型为基础结合赛车仪表盘与圆形挡泥板；捷豹源于1922年里昂斯与沃姆斯利的燕子边车公司，先做铝制“齐柏林”边车，SS1 1936年投产，1933年改名
+    SS 汽车公司，1930年代中期才用“捷豹”之名。大众市场由莫里斯与奥斯丁对垒：莫里斯仿福特以低价与体量取胜，1913年“牛津”、1915年“考利”，1924年超过福特成为英国最大汽车商，1928年“米诺尔”因时机与价格失利；奥斯丁1905年建厂，一战军需获利，1922年与埃奇设计“奥斯汀7”，以四座游览车形态胜过福特T型，成为第一款面向低收入家庭的小汽车，生产至1939年。汽车普及带动公路建设与加油泵：1914年英国引进第一个路边汽油泵，壳牌为主要客户，1929年多数泵装计量显示器；贝丁顿1929年任壳牌公关经理，聘萨瑟兰、纳什、考福尔等以“看英国首次使用壳牌”“无论你去哪儿，你觉得壳牌可靠”等系列把乡村风景变成汽车目的地，完成从兜售汽油到建立品牌忠诚的转向。
+  uncertainty: “奥斯汀7超过福特T型”指英国市场份额，本章未给销量数据；莫里斯“在底特律配备部件”一说与英国本土生产并置，语义含混。
+- id: su-10
+  blocks:
+  - ch23-b13
+  summary: 1921年铁路法后英国铁路归伦敦中部苏格兰（LMS）、伦敦东北（LNER）、大西部（GWR）与南部（SR）四家经营，为与汽车、航空竞争而更新机车车辆并强化宣传。LNER 首席机械工程师格雷斯利1922年推出“太平洋号”A1、A2、A3，细长锅炉与低烟道轮廓已有现代面貌；1935年为乔治五世登基发布全流线型 A4 机车头（Silver Jubilee），受德国柴油动车与美国伯灵顿“和风号”空气动力学启发，速度超过多数汽车；两年后 LMS 首席机械工程师斯坦菲尔德推出“加冕礼号”（Coronation
+    Scot）。LNER 广告经理蒂斯代尔整合72000块广告牌，与丹德里奇一道效法皮克，聘泰勒、纽伯德、勃朗琼、阿雷克塞耶夫、卡桑德尔、马弗特与珀维斯；珀维斯1928年“东岸愉悦”系列以单调色彩与三段式构图接续贝格斯塔夫与浮世绘手法，文字用1928年蒙纳发布的 Gill Sans，丹德里奇将其用于字符、图标与“苏格兰飞人”机车品牌。LMS 转而聘皇家艺术院系统画家以建立学院形象（如购米莱《泡沫》为肥皂广告），仅少量现代海报委托卡桑德尔；GWR 与 SR 亦偶聘考福尔、库珀。
+  uncertainty: A4 机车头发布年份本章作1935年，图版说明作1936年，两处不一致。
+- id: su-11
+  blocks:
+  - ch23-b14
+  summary: 1920—1930年代初法国客轮（巴黎号、诺曼底号）为世界航线立下室内设计新标准。英国丘纳德1934年与白星合并，建“玛丽女王”号，1936年首航，以“英国式折中主义”把现代元素与传统英国风格并置：室内用三十余种来自殖民地的木材，头等舱手工雕刻镶薄木，浴室用新型福米卡贴面，舞厅、大堂与可容800人的餐厅构成船上最大公共空间，长期重定义了客轮室内风格。新西兰建筑师罗克为安德森家族的“俄里翁”（1935）与“奥卡德斯”（1937）设计现代室内，与船东约定不复制传统，向爱丁堡纺织厂订地毯（考福尔、多恩曾在此任职），系统使用铬合金与人造树胶，考福尔另设计招贴、邀请函、手册与行李标签；俄里翁是世界上第一艘装空调的船（限餐厅），走英澳移民航线，装饰不如玛丽女王奢华。
+  uncertainty: “玛丽女王”室内木材“不止30种”与“来自殖民地”的比例本章未给。
+- id: su-12
+  blocks:
+  - ch23-b15
+  summary: 1923年英国铁路合并为四大公司的同一年，政府委员会建议合并战后形成的几条航空线；1924年帝国航空成立，使命是开辟通往欧洲、亚洲与中东的远行航线，以航空贸易维系帝国联系，与1924年温布利展、帝国营销管理局项目同属一套帝国宣传。1927年起经波斯湾开罗—巴士拉开帝国航线，1929年伦敦—卡拉奇首航用肖特兄弟三引擎双翼 S8“飞船”，随后延伸至南非、坦噶尼喀、新加坡与澳大利亚；1937年参与帝国航空邮件项目，一年内向非洲与印度运送100吨邮件。1936年肖特发展为四引擎高翼
+    S23“帝国飞行体”，以流线型船体、舞会大厅、抽烟室与可躺座椅号称世界最奢华航班，库珀为其设计碗碟；1935年英国航空成立，1939年与帝国航空合并为国有英国海外航空公司（BOAC）。广告强调速度（省出探亲时间）与奢华舒适，安斯沃思用纽拉特式人物图解服务，莫霍利-纳吉1935年设计巡回近两年的“帝国航空”展，末场设在行驶的列车上；李-艾略特以飞鸟为公司标志，受考福尔1917年《每日先驱报》有棱角鸟形影响。海报从本·尼克尔森的抽象到商业图解并存，哈尔·伍尔夫的招贴以微笑的非洲人欢迎下机游客，强化帝国主义愿景。
+  uncertainty: “1924年温布利展”与帝国营销管理局（1926年设立）并置叙述，年份先后本章未作辨析。
+- id: su-13
+  blocks:
+  - ch23-b16
+  summary: 1922年莫里森任蒙纳公司版式顾问，此后四十年影响英国排版，使蒙纳成为机器活字主要供应商。莫里森非印刷工出身，原任曼彻斯特“Cloister”出版社设计主任，1922年为装饰协会（Fleuron Society）创始成员，与西蒙、梅内尔、纽迪吉特推动私人出版社传统转入商业印刷；1923年与西蒙办《装饰》杂志至1930年，并在蒙纳重排巴斯克维尔、福尼尔、本博、瓦尔鲍姆等古典字体。他聘吉尔设计 Gill Sans（1928年发布），吉尔另作佩尔佩图阿（1929—1930）与戈尔登可克瑞（1929），并为吉宾斯的出版社刻木刻、出《四福音》（1931）；吉尔1946年《印刷术随笔》区分“工业印刷”的朴素高效与“人工印刷”的粗糙，与莫里森承认机器协作的立场相别。莫里森著《艺术印刷四百年》（1924）、《印刷术基本原理》（1929）、《打字的类型》（1953），1929年起任《泰晤士报》顾问，据
+    Plantin 体设计新罗马体，1932年启用并由蒙纳推广。蒙纳另委托哈文登的 Ashley 体（1930）、沃尔普的 Albertus（1932—1940）；沃德1927年起编《蒙纳纪事》，1929年任外宣经理，1932年《印刷是无形的》（后题《水晶高脚杯》）以水晶杯透明性喻好印刷。
+  uncertainty: 《印刷术随笔》年份本章作1946年，通行版本为1931年初版、1946年再版，待核。
+- id: su-14
+  blocks:
+  - ch23-b17
+  summary: 两战之间英国广告业繁荣，主要代理为 W.S.克洛福德、斯图尔特广告经销处与曼彻斯特的霍布森经销处；克洛福德长于公共活动，主持1931年“英国大采购”并在帝国营销管理局活跃。哈文登1922年入克洛福德为实习生，后任艺术主任，与米尔斯、桑斯特组成团队服务克莱斯勒、Eno 果盐、杜瓦威士忌、辛普森与恺撒丝袜；克莱斯勒欧洲广告以抽象插图呈现，辛普森的零售企业形象统一到广告、包装、标签与请柬，'P' 字统领字组。考福尔1915年赴英，为《每日先驱报》作抽象飞鸟招贴（受漩涡派与内文森、刘易斯影响），1927—1929年为克洛福德设计，1930年代起用摄影与照片蒙太奇，作威尔斯《即将到来之事的形状》与里德《当代艺术》封面；1932年起与伦德·汉弗莱斯出版社画廊合作，1935年奇肖尔德在此首展，随后接企鹅与艾伦·莱恩的设计委托，施莱格、莱维特-黑姆亦在此展出后移民英国。1930年代中期移民潮带来施莱格、Lewitt-Him、亨利翁，本地则有埃克斯利与隆贝尔、盖姆斯、费顿、基利（为邮政总局作“深夜邮件”，只画轨道信号）；塔伦茨1933年转任邮政总局公关经理，延续委托专业者的做法。另一路是幽默插画传统：哈索尔、惠斯勒为福特纳姆&梅森作谐趣图，哈里斯为保卫尔牛肉汁作穿睡衣的年轻人，吉尔罗伊为吉尼斯作“吉尼斯黑啤带给你力量”等系列。幽默是英国广告的特别面相，但在地铁、壳牌、帝国航空、铁路与邮政总局的公共宣传中并不明显，因这些部门的宣传经理把广告当作公共艺术以提升文化形象。
+  uncertainty: “吉尔罗伊”本章译作“约翰·罗伊”，人物同一；奇肖尔德1935年展的“首次”范围（该画廊首次个展）未界定。
+- id: su-15
+  blocks:
+  - ch23-b18
+  - ch23-b19
+  summary: 本章参考文献分“文献综述”与“参考书目”两层：综述评述道林《英国工业艺术调查》、开放大学《建筑与设计史（1890—1939）》《英国设计调查（1915—1939）》《电子家庭》等基础研究，以及格林哈尔希“英国式折中主义”、斯帕克“折中主义、经验主义与反工业化”、伍德汉姆关于1935年“工业中的英国艺术”与帝国展的论文；帝国营销管理局研究有康斯坦丁与梅雷迪斯，伦敦地铁研究有巴曼的皮克传记与格林的《地铁的艺术》；设计委员会出过拉塞尔、格雷与布莱克、斯特劳布等小传，女性设计师研究集中在地毯、纺织、陶瓷与家庭电学；现代主义部分引侯德、内勒、理查兹与格罗皮乌斯《新建筑与包豪斯》；家具与销售史有蒂尔森、普里查德、夏普等《30年代的钢管家具》与戴维斯论芬玛；设计批评原典列伯特伦、卡林顿、格劳克、佩夫斯纳与里德；印刷史以贝克《斯坦利·莫里森》与约克《埃里克·吉尔》为里程碑；广告与平面设计研究有哈文登、霍沃思-布斯论考福尔、施莱格传记与休伊特论珀维斯及壳牌广告的系列论文。书目层按作者字序列出西文原版。
+  uncertainty: ''
+kus:
+- t: institution
+  slug: empire-marketing-board
+  title: 帝国营销管理局（Empire Marketing Board）
+  en: Empire Marketing Board
+  sub: government_body
+  desc: 1926年设立、1933年停止运作的英国政府机构，以报纸广告、商业橱窗、广播、展览、电影与户外海报推广来自殖民地的食品与原料，海报总数逾600幅，简化版分发到英国与海外学校。局长史蒂芬·塔伦茨被视为英国公共关系奠基者，顾问团含威廉·克洛福德与主持海报小组委员会的弗兰克·皮克，影视部由约翰·格里尔逊负责。其海报以“互补经济”为潜在战略，把殖民地画成向英国输送原料、换取工业品与食物的链条，同时强化了印度稻农、锡兰采茶女工与非洲棉花劳工的种族刻板形象。
+  core:
+  - - dates
+    - 1926—1933
+  - - output
+    - 逾600幅海报，另有广播、展览与影片
+  - - people
+    - 塔伦茨（局长）、克洛福德、皮克、格里尔逊
+  tags:
+  - 帝国营销
+  - 殖民地宣传
+  - 海报运动
+  src:
+  - - 5
+    - 11
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel:
+  - - stephen-tallents
+    - associated_person
+    - 塔伦茨任局长，领导全部媒介活动
+  - - frank-pick
+    - associated_person
+    - 皮克任海报小组委员会负责人，并带入地铁海报经验
+  - - poster
+    - instantiates
+    - 以逾600幅海报构成帝国营销的主要媒介
+  su:
+  - su-1
+- t: person
+  slug: stephen-tallents
+  title: 史蒂芬·塔伦茨（Stephen Tallents）
+  en: Stephen Tallents
+  sub: official
+  desc: 1884—1958，英国公务员，帝国营销管理局局长，在很大程度上被视为英国公共关系的创始人；除监管逾600幅海报的广告活动外，还设立管理局影视部并交由约翰·格里尔逊负责。1933年管理局停止运作后转任邮政总局公关经理，延续把招贴与拍摄任务委托给专业人士的做法。
+  core:
+  - - dates
+    - 1884—1958
+  - - posts
+    - 帝国营销管理局局长；邮政总局公关经理（1933年起）
+  tags:
+  - 公共关系
+  - 帝国营销
+  - 公共宣传
+  src:
+  - - 5
+    - 7
+  - - 353
+    - 353
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - empire-marketing-board
+    - associated_institution
+    - 任局长，领导其全部媒介活动
+  - - poster
+    - associated_person
+    - 以海报为主要宣传媒介，并主张委托专业艺术家
+  su:
+  - su-1
+  - su-14
+- t: person
+  slug: frank-pick
+  title: 弗兰克·皮克（Frank Pick）
+  en: Frank Pick
+  sub: official
+  desc: 1909年入职伦敦地铁，1920年代任伦敦旅客委员会常务总经理，1933年后继续为伦敦客运委员会维持其设计标准；以目的地意象组织地铁海报，长期赞助本土与海外艺术家。聘查尔斯·霍顿设计车站并统一售票处、钟表、垃圾桶与指引标志，支持亨利·贝克1931—1933年重绘地铁示意图，为车辆内饰委托多恩、马克思、纳什与斯特劳布设计织物。曾任工业设计协会主席，1933年起任艺术与工业委员会主席，服膺莫里斯“艺术是公民生活一部分”的信念。
+  core:
+  - - dates
+    - 本章未给出（待核）
+  - - posts
+    - 伦敦旅客委员会常务总经理；工业设计协会主席；艺术与工业委员会主席
+  - - works
+    - 地铁车站与车辆设计标准、贝克示意图的推行
+  tags:
+  - 伦敦地铁
+  - 公共设计
+  - 海报赞助
+  src:
+  - - 31
+    - 31
+  - - 37
+    - 37
+  - - 48
+    - 56
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  - - design-history-institutionalization
+    - key_person
+  rel:
+  - - london-underground
+    - associated_institution
+    - 1909年起供职，长期主持其设计事务
+  - - henry-beck
+    - associated_person
+    - 支持并采纳贝克1933年的地铁示意图
+  - - design-and-industries-association
+    - member_of
+    - 任主席，并在BBC谈话中申说功能适用性
+  - - council-for-art-and-industry
+    - member_of
+    - 1933年起任该委员会主席
+  su:
+  - su-3
+  - su-5
+- t: person
+  slug: henry-beck
+  title: 亨利·贝克（Henry Beck）
+  en: Henry Beck
+  sub: designer
+  desc: 1903—1974，伦敦地铁工程测绘员。1931年起设计新版地铁示意图，淡化真实站距、只求空间感相似，并以水平、垂直与对角线构成线路方位系统；1933年该图成功向公众推出，此后数版陆续修订。1938年为整个伦敦交通系统绘制综合图，因信息过杂未被交通委员会发布。
+  core:
+  - - dates
+    - 1903—1974
+  - - works
+    - 伦敦地铁示意图（1933年启用）、1938年全系统综合图
+  tags:
+  - 地铁示意图
+  - 信息设计
+  - 图解
+  src:
+  - - 54
+    - 54
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - london-underground
+    - associated_institution
+    - 受雇于地铁系统，负责线路示意图改版
+  - - frank-pick
+    - associated_person
+    - 在皮克治下完成示意图设计并获得推行
+  su:
+  - su-3
+- t: institution
+  slug: design-and-industries-association
+  title: 工业设计协会（Design and Industries Association）
+  en: Design and Industries Association
+  sub: association
+  desc: 1915年成立的英国设计促进组织（本章作“工业设计协会”），以经常性展览与若干短命刊物提升设计水平，刊物虽发行短暂却因成员努力影响甚大。其“功能适用性”主张经BBC系列谈话与政府报告扩散，成为英国政府推广优秀设计的基础；莱瑟比深刻影响其理念，弗兰克·皮克任主席，戈登·拉塞尔等成员以产品实践其原则。
+  core:
+  - - dates
+    - 1915年成立
+  - - program
+    - 展览、刊物与“功能适用性”主张
+  - - people
+    - 莱瑟比（思想影响）、皮克（主席）、拉塞尔（成员）
+  tags:
+  - 设计促进
+  - 功能适用性
+  - 英国设计
+  src:
+  - - 21
+    - 21
+  - - 82
+    - 82
+  - - 156
+    - 156
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel:
+  - - frank-pick
+    - associated_person
+    - 任主席并在BBC谈话中反复申说功能适用性
+  - - gorell-report
+    - influenced
+    - 其自1915年以来的优秀设计主张构成报告的舆论基础
+  - - society-of-industrial-artists
+    - overlaps_with
+    - 两者同为1930年代英国设计职业化组织
+  su:
+  - su-2
+  - su-5
+- t: institution
+  slug: society-of-industrial-artists
+  title: 工业艺术协会（Society of Industrial Artists, SIA）
+  en: Society of Industrial Artists
+  sub: association
+  desc: 1930年由八位设计师组建的英国设计职业组织，目标是以设计理念与职业化对抗制造商对设计的漠不关心。发起人之一米尔纳·格雷长期活跃，他同时是伦敦第一个多功能设计工作室“巴西特-格雷”（1921）的合伙创立人，该工作室1935年改组为工业设计公司，米沙·布莱克于同期加盟。
+  core:
+  - - dates
+    - 1930年成立
+  - - founders
+    - 八位设计师，含米尔纳·格雷
+  tags:
+  - 设计职业化
+  - 英国设计
+  - 设计师组织
+  src:
+  - - 17
+    - 17
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel:
+  - - design-and-industries-association
+    - overlaps_with
+    - 同以展览、出版物与职业化提升设计地位
+  - - gorell-report
+    - influenced
+    - 协会的职业化诉求在戈雷尔报告的政策设计中得到回应
+  su:
+  - su-2
+- t: person
+  slug: gordon-russell
+  title: 戈登·拉塞尔（Gordon Russell）
+  en: Gordon Russell
+  sub: designer
+  desc: 1892—1980，英国家具设计师与制造商。1923年前后开始设计家具，1929年成立戈登拉塞尔有限责任公司；早期受科兹沃尔德乡村工艺与恩斯特·吉姆森影响，1930年代初转向光洁线条与表面的现代书柜、书架与室内家具，并与建筑师、室内设计师合作。公司最著名的产品是1930年其兄 R.D. 拉塞尔为墨菲收音机公司设计的几何形木质收音机盒。
+  core:
+  - - dates
+    - 1892—1980
+  - - firm
+    - 戈登拉塞尔有限责任公司（1929）
+  - - works
+    - 现代书柜与室内家具、墨菲收音机盒（R.D. 拉塞尔设计）
+  tags:
+  - 英国家具
+  - 乡村工艺
+  - 收音机盒
+  src:
+  - - 21
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - design-and-industries-association
+    - member_of
+    - 以展览与出版物推动英国设计水平
+  - - modernism
+    - instantiates
+    - 把乡村工艺简化为适应机器生产的有限形式
+  su:
+  - su-2
+- t: person
+  slug: serge-chermayeff
+  title: 塞吉·希玛耶夫（Serge Chermayeff）
+  en: Serge Chermayeff
+  sub: designer
+  desc: 1900—1996，俄裔英国设计师，少年时到英国。1928年加入家具制造商华林&吉洛，主持其新设的现代艺术工作室，并与法国装饰师保罗·福洛在伦敦展厅组织68间展位的“现代艺术展”。他是英国第一位为室内设计不锈钢家具的设计师，1929年与福洛合作钢管椅与桌；1932年创办普兰公司，1933年与普里查德共同创办 Isokon，1940年移居美国。
+  core:
+  - - dates
+    - 1900—1996
+  - - firms
+    - 华林&吉洛现代艺术工作室、普兰公司（1932）、Isokon（1933）
+  tags:
+  - 钢管家具
+  - 现代室内
+  - 英国现代主义
+  src:
+  - - 64
+    - 68
+  - - 92
+    - 92
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - isokon
+    - creator_of
+    - 1933年与普里查德共同创办
+  - - wells-coates
+    - associated_person
+    - 与科茨同为二十世纪团体成员并参与BBC项目
+  - - modernism
+    - instantiates
+    - 以钢管与胶合板家具把大陆现代主义引入英国
+  su:
+  - su-4
+  - su-6
+- t: person
+  slug: wells-coates
+  title: 威尔斯·科茨（Wells Coates）
+  en: Wells Coates
+  sub: architect
+  desc: 1895—1958，英国建筑师与设计师。1930年与希玛耶夫、麦格拉斯成立“二十世纪团体”；为BBC广播大厦设计工作室家具、悬浮麦克风与可协同控制十间以内工作室的信号系统，其悬浮麦克风成为BBC标准设备。1933年与普里查德创办 Isokon 并主持朗街公寓（1934）室内，为 P.E.L. 设计钢椅与沙发床；活跃于 MARS 与“第一单元”。
+  core:
+  - - dates
+    - 1895—1958
+  - - works
+    - BBC广播大厦室内与悬浮麦克风、朗街公寓室内、Isokon 夹板书柜
+  - - groups
+    - 二十世纪团体、MARS、第一单元
+  tags:
+  - 广播大厦
+  - 极少主义
+  - 现代室内
+  src:
+  - - 72
+    - 76
+  - - 94
+    - 98
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - isokon
+    - creator_of
+    - 与普里查德共同创办并设计朗街公寓室内
+  - - serge-chermayeff
+    - associated_person
+    - 同属二十世纪团体与英国现代主义网络
+  su:
+  - su-4
+  - su-6
+- t: institution
+  slug: isokon
+  title: Isokon 有限责任公司（Isokon Ltd.）
+  en: Isokon Ltd.
+  sub: company
+  desc: 1933年普里查德与科茨创立、由建筑公司改名的英国现代家具与住宅企业，目标是设计标准化房间原型；首个大项目为钢筋混凝土四层标准化公寓朗街公寓（1934），室内嵌入家具、独立式储藏与现代厨卫设备。格罗皮乌斯迁英后成为其设计实际控制者，推荐布鲁尔为首席设计师，布鲁尔1936年的胶合板悬臂躺椅被视为两战之间英国最好的现代家具；莫霍利-纳吉为公司设计传单。
+  core:
+  - - dates
+    - 1933年创立
+  - - works
+    - 朗街公寓（1934）、布鲁尔悬臂躺椅（1936）
+  - - people
+    - 普里查德、科茨、格罗皮乌斯、布鲁尔、莫霍利-纳吉
+  tags:
+  - 现代家具
+  - 胶合板
+  - 标准化住宅
+  src:
+  - - 94
+    - 102
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - wells-coates
+    - associated_person
+    - 共同创办并设计朗街公寓室内
+  - - marcel-breuer
+    - associated_person
+    - 布鲁尔任首席设计师，设计胶合板悬臂躺椅
+  - - walter-gropius
+    - associated_person
+    - 格罗皮乌斯成为公司设计方向的实际控制者
+  su:
+  - su-6
+- t: publication
+  slug: gorell-report
+  title: 《优秀设计与日常用品的生产与展览》（戈雷尔报告）
+  en: Report on the Production and Exhibition of Good Design in Everyday Goods (Gorell Report)
+  sub: report
+  desc: 英国商业部在BBC“设计与现代生活”系列谈话前一年发布的报告，因由洛德·戈雷尔主持而通称戈雷尔报告。报告力推优秀设计，提倡以更多展览、重视艺术教育与激励制造商聘用工业设计师来提升社会整体设计水平；其直接结果是商业部1933年成立艺术与工业委员会。
+  core:
+  - - issuer
+    - 英国商业部
+  - - chair
+    - 洛德·戈雷尔
+  - - effect
+    - 促成1933年艺术与工业委员会
+  tags:
+  - 设计政策
+  - 优秀设计
+  - 英国
+  src:
+  - - 80
+    - 82
+  dim: E
+  theme: E.1
+  role: representative_work
+  topics:
+  - - design-under-political-economy
+    - representative_work
+  rel:
+  - - council-for-art-and-industry
+    - influenced
+    - 报告促成了艺术与工业委员会的设立
+  - - design-and-industries-association
+    - influenced_by
+    - 承接协会自1915年以来的优秀设计主张
+  su:
+  - su-5
+- t: institution
+  slug: council-for-art-and-industry
+  title: 艺术与工业委员会（Council for Art and Industry）
+  en: Council for Art and Industry
+  sub: government_body
+  desc: 1933年依戈雷尔报告由英国商业部设立的设计促进机构，主席为弗兰克·皮克，成员含实业家、设计师与批评家，其中仅一名女性。委员会无政府年度资助，须按项目向政府寻求财政支持；与不依赖德国政府的德意志制造联盟不同，它是首批由政府机构任命的设计促进组织之一。1930年代发布多份报告，力图让英国海外贸易政策把设计视为关键方面，并在国内消费者中提升优秀设计的价值。
+  core:
+  - - dates
+    - 1933年设立
+  - - chair
+    - 弗兰克·皮克
+  - - status
+    - 首个由政府任命的设计促进组织之一，无年度拨款
+  tags:
+  - 设计政策
+  - 英国政府
+  - 优秀设计
+  src:
+  - - 82
+    - 84
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel:
+  - - frank-pick
+    - associated_person
+    - 任委员会主席
+  - - gorell-report
+    - derived_from
+    - 依戈雷尔报告的建议设立
+  - - design-and-industries-association
+    - overlaps_with
+    - 承接并推广协会长期主张的优秀设计目标
+  su:
+  - su-5
+- t: person
+  slug: eric-gill
+  title: 埃里克·吉尔（Eric Gill）
+  en: Eric Gill
+  sub: designer
+  desc: 英国雕刻师与书法家，曾在中央工艺美术学院学习字体设计，与爱德华·约翰斯顿同学。受约翰斯顿为伦敦地铁设计的无衬线字体启发，1928年经莫里森委托为蒙纳公司设计 Gill Sans，另作佩尔佩图阿（1929—1930）与戈尔登可克瑞（1929）；为吉宾斯的戈尔登可克瑞出版社刻木刻，1931年出版豪华本《四福音》。1946年《印刷术随笔》区分“工业印刷”的朴素高效与“人工印刷”的粗糙，其浪漫化的工匠立场与莫里森的机器协作观相别。
+  core:
+  - - dates
+    - 本章未给出（待核）
+  - - works
+    - Gill Sans（1928）、Perpetua、Golden Cockerel、《四福音》木刻
+  - - text
+    - 《印刷术随笔》
+  tags:
+  - 字体设计
+  - 蒙纳
+  - 木刻
+  src:
+  - - 286
+    - 301
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - monotype-corporation
+    - associated_institution
+    - 受莫里森委托为蒙纳设计 Gill Sans
+  - - stanley-morison
+    - associated_person
+    - 由莫里森延聘并与其在印刷观念上相别
+  su:
+  - su-13
+- t: person
+  slug: stanley-morison
+  title: 斯坦利·莫里森（Stanley Morison）
+  en: Stanley Morison
+  sub: designer
+  desc: 1889—1967，英国排版家与印刷史家。1922年任蒙纳公司版式设计顾问，此后四十年影响英国排版，使蒙纳成为机器活字主要供应商；非印刷工出身，原任曼彻斯特“Cloister”出版社设计主任。1922年为装饰协会创始成员，1923年与西蒙办《装饰》杂志，在蒙纳重排巴斯克维尔、福尼尔、本博与瓦尔鲍姆。著有《艺术印刷四百年》（1924）、《印刷术基本原理》（1929）、《打字的类型》（1953）；1929年起任《泰晤士报》顾问，据 Plantin 体设计新罗马体。
+  core:
+  - - dates
+    - 1889—1967
+  - - post
+    - 蒙纳公司版式顾问（1922年起）
+  - - works
+    - Times New Roman、《装饰》杂志、《印刷术基本原理》
+  tags:
+  - 排版
+  - 蒙纳
+  - 泰晤士报
+  src:
+  - - 280
+    - 284
+  - - 303
+    - 311
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - monotype-corporation
+    - associated_institution
+    - 任版式设计顾问四十年
+  - - times-new-roman
+    - creator_of
+    - 1929年为《泰晤士报》设计，1932年启用
+  - - eric-gill
+    - associated_person
+    - 延聘吉尔设计 Gill Sans
+  su:
+  - su-13
+- t: work
+  slug: times-new-roman
+  title: 新罗马体（Times New Roman）
+  en: Times New Roman
+  sub: typeface
+  desc: 莫里森1929年任《泰晤士报》顾问后为该报设计的新字体，很大程度上受早期 Plantin 体影响，1932年随报纸改版启用，随后由蒙纳公司推广到更广泛用途。它既满足现代字体的需求，又植根于传统字体，市场反应良好。
+  core:
+  - - dates
+    - 设计1929年，启用1932年
+  - - designer
+    - 斯坦利·莫里森
+  - - source
+    - 受 Plantin 体影响
+  tags:
+  - 字体
+  - 报纸
+  - 蒙纳
+  src:
+  - - 303
+    - 311
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - stanley-morison
+    - created_by
+    - 莫里森为《泰晤士报》设计
+  - - monotype-corporation
+    - published_by
+    - 由蒙纳公司铸排并推广
+  su:
+  - su-13
+- t: institution
+  slug: monotype-corporation
+  title: 蒙纳公司（Monotype Corporation）
+  en: Monotype Corporation
+  sub: type_foundry
+  desc: 英国机器活字铸造与排印企业，1922年聘莫里森为版式顾问后成为英国机器活字印刷的主要供应商。公司据此重排巴斯克维尔、福尼尔、本博与瓦尔鲍姆等古典字体，发布吉尔设计的 Gill Sans（1928）、佩尔佩图阿，并铸排新罗马体；另委托哈文登的 Ashley 体与沃尔普的 Albertus。1927年起由沃德主编《蒙纳纪事》，1929年沃德任外宣经理，使公司理念传达至大众。
+  core:
+  - - role
+    - 英国机器活字主要供应商
+  - - people
+    - 莫里森（顾问）、吉尔（字体）、沃德（外宣）
+  - - periodical
+    - 《蒙纳纪事》（1927年起）
+  tags:
+  - 铸字
+  - 活字印刷
+  - 字体
+  src:
+  - - 280
+    - 286
+  - - 313
+    - 315
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - stanley-morison
+    - associated_person
+    - 1922年起任版式设计顾问
+  - - eric-gill
+    - associated_person
+    - 委托吉尔设计 Gill Sans
+  - - times-new-roman
+    - associated_work
+    - 铸排并推广新罗马体
+  su:
+  - su-13
+- t: person
+  slug: e-mcknight-kauffer
+  title: 麦克莱特·考福尔（E. McKnight Kauffer）
+  en: E. McKnight Kauffer
+  sub: designer
+  desc: 1890—1954，美国平面设计师，1915年赴英，除一段国外时期外一直留至1940年返美。1921年起为弗兰克·皮克采用，长期为伦敦地铁设计海报，1931年《动力，伦敦地铁的神经中枢》以隐喻替代叙事；为《每日先驱报》所作抽象飞鸟招贴受漩涡派、内文森与刘易斯影响，使其成为有现代主义兴趣的商业艺术家。1927—1929年为 W.S. 克洛福德设计，1930年代起使用摄影与照片蒙太奇，作威尔斯《即将到来之事的形状》与里德《当代艺术》封面；亦为壳牌、英国石油与帝国航空做实验性设计。
+  core:
+  - - dates
+    - 1890—1954
+  - - clients
+    - 伦敦地铁、壳牌、英国石油、帝国航空、克洛福德
+  - - works
+    - 1931年伦敦地铁海报、《当代艺术》封面（1936）
+  tags:
+  - 海报
+  - 地铁
+  - 照片蒙太奇
+  src:
+  - - 37
+    - 37
+  - - 333
+    - 343
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - london-underground
+    - associated_institution
+    - 1921年起长期为其设计海报
+  - - shell-mex
+    - associated_institution
+    - 为壳牌与英国石油设计现代主义招贴
+  - - poster
+    - instantiates
+    - 以隐喻与几何构成改造英国商业海报语言
+  - - photography
+    - uses_procedure
+    - 1930年代起以摄影与照片蒙太奇作封面与广告
+  su:
+  - su-3
+  - su-14
+- t: institution
+  slug: shell-mex
+  title: 壳牌公司（Shell Mex）
+  en: Shell Mex
+  sub: company
+  desc: 英国壳牌集团在国际上使用的名称，1938年前后加入“英国石油”并在其旗下销售汽油。1920年代起以货车与卡车车身作广告位，1929年前后多数加油泵装上计量显示器以取信消费者，并自建加油站提供保养服务。1929年聘杰克·贝丁顿任公关经理，延请萨瑟兰、纳什与考福尔等艺术家绘制“看英国首次使用壳牌”“无论你去哪儿，你觉得壳牌可靠”等系列，把英国乡村塑造为汽车旅行的目的地，完成从兜售汽油到建立品牌忠诚的转向。
+  core:
+  - - dates
+    - 1920—1930年代活跃
+  - - people
+    - 贝丁顿（1929年起任公关经理）
+  - - campaigns
+    - “看英国首次使用壳牌”“无论你去哪儿，你觉得壳牌可靠”
+  tags:
+  - 石油
+  - 广告
+  - 汽车旅行
+  src:
+  - - 189
+    - 195
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - e-mcknight-kauffer
+    - associated_person
+    - 为其与英国石油设计现代主义招贴
+  - - poster
+    - instantiates
+    - 以系列旅行海报建立品牌忠诚
+  su:
+  - su-9
+- t: institution
+  slug: imperial-airways
+  title: 帝国航空公司（Imperial Airways）
+  en: Imperial Airways
+  sub: company
+  desc: 1924年依政府委员会建议、由战后几条航空线合并而成的英国航空公司，使命是开辟通往欧洲、亚洲与中东的远行航线，以航空贸易维系帝国联系。1929年以肖特三引擎双翼 S8 首航伦敦—卡拉奇，随后延伸至南非、新加坡与澳大利亚；1936年发展为四引擎 S23“帝国飞行体”，以流线型船体、舞会大厅与可躺座椅号称世界最奢华航班。1939年与英国航空合并为国有英国海外航空公司（BOAC）。
+  core:
+  - - dates
+    - 1924年成立，1939年并入BOAC
+  - - aircraft
+    - S8（1929）、S23 帝国飞行体（1936）
+  - - designers
+    - 莫霍利-纳吉（展览）、李-艾略特（标志）、库珀（餐具）
+  tags:
+  - 航空
+  - 帝国航线
+  - 客舱设计
+  src:
+  - - 248
+    - 262
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel:
+  - - laszlo-moholy-nagy
+    - associated_person
+    - 1935年设计巡回近两年的“帝国航空”展
+  - - poster
+    - instantiates
+    - 以速度与奢华并重的方式组织广告
+  - - streamlined-design
+    - instantiates
+    - S23 以流线型船体与美式流线型列车并置
+  su:
+  - su-12
+- t: work
+  slug: austin-seven
+  title: 奥斯汀7（Austin Seven）
+  en: Austin Seven
+  sub: vehicle
+  desc: 1922年由赫伯特·奥斯丁与年轻设计师斯坦利·埃奇设计的英国小汽车，被设计成带引擎盖与挡风玻璃的四座游览车，是第一辆迎合较低收入家庭的小汽车。它在欧洲大众市场胜过福特T型，广泛使用使英国大众得以开辟公路并形成汽车文化；1925年改版内部空间更宽敞，生产持续至1939年。
+  core:
+  - - dates
+    - 1922年推出，生产至1939年
+  - - designers
+    - 赫伯特·奥斯丁、斯坦利·埃奇
+  - - type
+    - 四座游览车，低价小汽车
+  tags:
+  - 汽车
+  - 大众市场
+  - 英国
+  src:
+  - - 182
+    - 182
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - mass-production
+    - instantiates
+    - 以低价小汽车实现英国式的大众生产与消费
+  su:
+  - su-9
+- t: term
+  slug: modernism
+  title: 现代主义（Modernism）
+  en: Modernism
+  src:
+  - - 60
+    - 60
+  - - 156
+    - 164
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel:
+  - - bauhaus
+    - associated_institution
+    - 借包豪斯迁英成员获得技术与话语支持
+  - - design-and-industries-association
+    - associated_institution
+    - 协会以“功能适用性”翻译现代主义主张
+  su:
+  - su-4
+  - su-8
+- t: term
+  slug: mass-production
+  title: 批量生产（Mass Production）
+  en: Mass production
+  src:
+  - - 170
+    - 184
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - austin-seven
+    - exemplified_by
+    - 奥斯汀7是英国低价量产小汽车的代表
+  su:
+  - su-9
+- t: term
+  slug: streamlined-design
+  title: 流线型设计（Streamlining）
+  en: Streamlining
+  src:
+  - - 148
+    - 150
+  - - 207
+    - 216
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - imperial-airways
+    - exemplified_by
+    - S23 帝国飞行体以流线型船体呈现
+  su:
+  - su-7
+  - su-10
+- t: institution
+  slug: london-underground
+  title: 伦敦地铁（London Underground）
+  en: London Underground
+  src:
+  - - 31
+    - 56
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - frank-pick
+    - associated_person
+    - 皮克长期主持其广告与设计标准
+  - - henry-beck
+    - associated_person
+    - 1933年启用贝克设计的线路示意图
+  - - poster
+    - instantiates
+    - 以目的地意象组织系列海报
+  su:
+  - su-3
+- t: term
+  slug: poster
+  title: 海报（Poster）
+  en: Poster
+  src:
+  - - 9
+    - 9
+  - - 37
+    - 37
+  - - 220
+    - 222
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - frank-pick
+    - associated_person
+    - 对地铁海报保持高标准并建立赞助制度
+  - - e-mcknight-kauffer
+    - associated_person
+    - 英国现代主义海报的代表作者
+  su:
+  - su-1
+  - su-3
+  - su-10
+- t: procedure
+  slug: photography
+  title: 摄影（Photography）
+  en: Photography
+  src:
+  - - 335
+    - 337
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - e-mcknight-kauffer
+    - procedure_used_by
+    - 考福尔1930年代以摄影与照片蒙太奇作封面与广告
+  su:
+  - su-14
+- t: person
+  slug: nikolaus-pevsner
+  title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  en: Nikolaus Pevsner
+  src:
+  - - 15
+    - 15
+  - - 162
+    - 162
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel:
+  - - pioneers-of-the-modern-movement
+    - author_of
+    - 以《现代运动的先驱者》建立从水晶宫到法古斯工厂的谱系
+  - - gorell-report
+    - associated_work
+    - 其1937年英国工业艺术调查与政府设计政策互为语境
+  su:
+  - su-2
+  - su-8
+- t: person
+  slug: walter-gropius
+  title: 沃尔特·格罗皮乌斯（Walter Gropius）
+  en: Walter Gropius
+  src:
+  - - 98
+    - 100
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - isokon
+    - associated_institution
+    - 迁英后成为 Isokon 设计方向的实际控制者
+  - - marcel-breuer
+    - associated_person
+    - 推荐布鲁尔出任 Isokon 首席设计师
+  su:
+  - su-6
+- t: person
+  slug: marcel-breuer
+  title: 马塞尔·布鲁尔（Marcel Breuer）
+  en: Marcel Breuer
+  src:
+  - - 98
+    - 102
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - isokon
+    - associated_institution
+    - 任首席设计师，设计胶合板悬臂躺椅（1936）
+  - - walter-gropius
+    - associated_person
+    - 由格罗皮乌斯推荐任职
+  su:
+  - su-6
+- t: person
+  slug: laszlo-moholy-nagy
+  title: 拉兹洛·莫霍利-纳吉（László Moholy-Nagy）
+  en: László Moholy-Nagy
+  src:
+  - - 42
+    - 42
+  - - 262
+    - 262
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - imperial-airways
+    - associated_institution
+    - 1935年设计“帝国航空”巡回展
+  - - isokon
+    - associated_institution
+    - 为 Isokon 设计宣传传单
+  su:
+  - su-4
+  - su-12

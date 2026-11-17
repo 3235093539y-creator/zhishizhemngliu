@@ -1,45 +1,72 @@
 ---
-title: "《风格》（De Stijl magazine）"
-name_en: "De Stijl magazine"
+title: 《风格》（De Stijl magazine）
+name_en: De Stijl magazine
 type: publication
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: D
-secondary_dimensions: [C]
+secondary_dimensions:
+- C
 primary_theme: D.1
-secondary_themes: [C.1]
+secondary_themes:
+- C.1
 role_in_theme: key_publication
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: key_publication
-    primary: true
-  - topic: topics/materials-tools-and-techniques.md
-    role: key_publication
-    primary: false
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
-sub_type: "periodical"
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
+  primary: true
+- topic: topics/materials-tools-and-techniques.md
+  role: key_publication
+  primary: false
+- topic: topics/design-definition-boundary.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+sub_type: periodical
 tags:
-- "movement / style / schoo"
-- "边界例举"
-- "第24章"
-- "外部补足"
+- movement / style / schoo
+- 边界例举
+- 第24章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第24章。"
-    location: "第24章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch24
-      chapter_id: ch24
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
+  location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch24
+    chapter_id: ch24
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 73-73）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 163-170）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: persons/theo-van-doesburg.md
+  relation_type: created_by
+  note: 1917年创办并主编至1931年
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: movements/de-stijl.md
+  relation_type: instantiates
+  note: 作为运动的理论与宣言平台
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 ---
 ## 描述
 
@@ -56,10 +83,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）；topics/materials-tools-and-techniques.md（key_publication）
 - role_in_theme: key_publication
+- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）；topics/materials-tools-and-techniques.md（key_publication）；topics/design-definition-boundary.md（representative_work）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
-
 ## 相关知识元
 
 - [风格派](../movements/de-stijl.md)：运动本体与杂志分离。
@@ -68,6 +94,8 @@ evidence_status: source_backed
 
 - Tate, "De Stijl", https://www.tate.org.uk/art/art-terms/d/de-stijl（2026-11-11 读取；确认定义、1917 年、Mondrian/Van Doesburg、新造型主义与 1923 年分歧）。
 - MoMA, "DE STIJL" master checklist PDF, https://assets.moma.org/documents/moma_master-checklist_325874.pdf（检索摘要；确认 MoMA 藏首期、1921 年封面与纪念号）。
+- [特奥·凡·杜斯伯格（Theo van Doesburg）](../persons/theo-van-doesburg.md)（创作者：1917年创办并主编至1931年）
+- [风格派（De Stijl）](../movements/de-stijl.md)（体现：作为运动的理论与宣言平台）
 
 ## 验证状态
 
@@ -82,3 +110,4 @@ evidence_status: source_backed
 2. Tate. "De Stijl." Accessed 2026-11-11. https://www.tate.org.uk/art/art-terms/d/de-stijl.
 3. Jaffé, Hans L. C. *De Stijl*. 1971.
 4. Fabre, Gladys, and Doris Wintgens Hötte, eds. *Van Doesburg and the International Avant-Garde*. Tate Publishing, 2009.
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

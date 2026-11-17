@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch35-asia-china-siam",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md",
+      "sha256": "sha256:045cf430b785ba02d44ebbe463aa2a12fa71203eb763d7d386ab7cee4d054b63"
+    }
+  ],
+  "input_fingerprint": "sha256:fbdc9f7d0702acfe657bc4066062d4b6318e954b4e3abfc8aa70b60ef080ceb9",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 17,
+    "source_blocks_reviewed": 17,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 474,
+    "scope_lines_reviewed": 474
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:fbdc9f7d0702acfe657bc4066062d4b6318e954b4e3abfc8aa70b60ef080ceb9",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/sun-yat-sen.md",
+      "persons/chiang-kai-shek.md",
+      "persons/cai-yuanpei.md",
+      "persons/lin-fengmian.md",
+      "persons/zhang-guangyu.md",
+      "persons/zhou-muqiao.md",
+      "persons/zheng-mantuo.md",
+      "persons/hang-zhiying.md",
+      "persons/xie-zhiguang.md",
+      "persons/lu-xun.md",
+      "persons/tao-yuanqing.md",
+      "persons/qian-juntao.md",
+      "persons/feng-zikai.md",
+      "terms/yuefenpai.md",
+      "terms/national-products-movement.md",
+      "terms/new-culture-movement.md",
+      "publications/shanghai-sketch.md",
+      "persons/gao-jianfu.md",
+      "polities/siam.md",
+      "persons/king-vajiravudh.md"
+    ],
+    "enriched_units": [
+      "qipao",
+      "kuomintang",
+      "new-life-movement",
+      "shanghai",
+      "qing-dynasty",
+      "republic-of-china",
+      "may-fourth-movement",
+      "new-youth",
+      "meili-cigarettes",
+      "xie-zhiguang-meili-cigarette-ad"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:710e61e256c8d916cb9d51702f463c6d19d732ccdfd9078917df166a00640b5f",
+    "semantic-units.jsonl": "sha256:81087bf138f89b71b99d269ecb39f68ed4e9ee8e626cabdadb11a266f20fa05f",
+    "candidate-ledger.jsonl": "sha256:ebd6ee59c07dcc91c51cbc728fa76911bddc216ceca72da3259e9f51975f4b00",
+    "summary.md": "sha256:eaec94a25df200c1fdfabc374d5d037b19aee4a8f9c10c7b081103aaf481a1c9"
+  }
+}

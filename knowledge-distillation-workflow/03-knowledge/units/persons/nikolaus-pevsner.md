@@ -27,14 +27,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 15-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 162-162）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -48,6 +62,10 @@ relations:
   relation_type: author_of
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: publications/gorell-report.md
+  relation_type: associated_work
+  note: 其1937年英国工业艺术调查与政府设计政策互为语境
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Nikolaus Pevsner
 language_original: en
@@ -76,6 +94,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》](../publications/pioneers-of-the-modern-movement.md)（作者：作者）
+- [《优秀设计与日常用品的生产与展览》（戈雷尔报告）](../publications/gorell-report.md)（相关作品：其1937年英国工业艺术调查与政府设计政策互为语境）
 
 ## 验证状态
 
@@ -88,3 +107,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。

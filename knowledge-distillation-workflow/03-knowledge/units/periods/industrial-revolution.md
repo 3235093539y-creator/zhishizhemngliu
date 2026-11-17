@@ -48,14 +48,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 53-53）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 72-72）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 86-86）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: places/united-kingdom.md
@@ -66,6 +87,10 @@ relations:
   relation_type: associated_work
   note: 先进科技与机械设备将资源转化为产品
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: works/water-mill.md
+  relation_type: derived_from
+  note: 中世纪水磨等科技进步在很大程度上推动了工业革命的出现；卢卡斯质疑'中世纪水磨是工业革命早期形式'之说
+  evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
 ---
 
 ## 描述
@@ -92,6 +117,7 @@ relations:
 
 - [英国（United Kingdom）](../places/united-kingdom.md)（发生于：19世纪中期英国是世界领先的工业强国）
 - [批量生产（mass production）](../terms/mass-production.md)（相关作品：先进科技与机械设备将资源转化为产品）
+- [直轮水磨（Vertical water mill）](../works/water-mill.md)（派生于：中世纪水磨等科技进步在很大程度上推动了工业革命的出现；卢卡斯质疑'中世纪水磨是工业革命早期形式'之说）
 
 ## 验证状态
 
@@ -104,3 +130,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第8章。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。

@@ -2,10 +2,10 @@
 title: 齐格弗里德·吉迪恩（Siegfried Giedion）
 name_en: Siegfried Giedion
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史早期叙述
-- "外部补足"
+- 外部补足
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 29-29）
@@ -14,14 +14,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 253-253）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -30,17 +37,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
+- topic: topics/industrial-production-and-craft.md
+  role: key_person
 relations:
 - target: publications/mechanization-takes-command.md
   relation_type: author_of
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: persons/alvar-aalto.md
+  relation_type: associated_person
+  note: 吉迪恩邀阿尔托经其Wohnbedarf连锁店在瑞士分销家具
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Siegfried Giedion
 language_original: en
 name_zh: 齐格弗里德·吉迪恩
 aliases:
-- "吉迪恩"
+- 吉迪恩
 translation_status: source_established
 ---
 ## 描述
@@ -61,9 +74,8 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-history-institutionalization.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [现代主义](../movements/modernism.md)：Giedion 的现代建筑史叙述与 modernism 运动互为语境。
@@ -72,6 +84,7 @@ translation_status: source_established
 ## 外部补足
 
 - ETH Zürich gta Archives, Collection, https://archiv.gta.arch.ethz.ch/en/collection（2026-11-11 读取；确认 Giedion Nachlass 与 CIAM 档案入藏）。
+- [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（相关人物：吉迪恩邀阿尔托经其Wohnbedarf连锁店在瑞士分销家具）
 
 ## 验证状态
 
@@ -87,4 +100,4 @@ translation_status: source_established
 2. ETH Zürich gta Archives. "Collection." Accessed 2026-11-11. https://archiv.gta.arch.ethz.ch/en/collection.
 3. Giedion, Sigfried. *Space, Time and Architecture*. Cambridge, MA: Harvard University Press, 1941.
 4. Giedion, Sigfried. *Mechanization Takes Command*. New York: Oxford University Press, 1948.
-
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。

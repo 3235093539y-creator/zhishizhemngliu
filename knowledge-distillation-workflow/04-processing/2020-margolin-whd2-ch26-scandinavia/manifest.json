@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch26-scandinavia",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md",
+      "sha256": "sha256:02d570d8f7d93048c8680cab041a481481a8dcf395f4e2a18975ac79f8fd6cff"
+    }
+  ],
+  "input_fingerprint": "sha256:00f1996d01cecfdd353a5b488683f7ae2516074d8ffcdd71062ef273137f4fd9",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 17,
+    "source_blocks_reviewed": 17,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 415,
+    "scope_lines_reviewed": 415
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:00f1996d01cecfdd353a5b488683f7ae2516074d8ffcdd71062ef273137f4fd9",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/gregor-paulsson.md",
+      "persons/alvar-aalto.md",
+      "persons/aino-aalto.md",
+      "persons/gunnar-asplund.md",
+      "persons/wilhelm-kage.md",
+      "persons/bruno-mathsson.md",
+      "persons/kaare-klint.md",
+      "persons/poul-henningsen.md",
+      "persons/arttu-brummer.md",
+      "institutions/svenska-slojdforeningen.md",
+      "institutions/orrefors.md",
+      "institutions/gustavsberg.md",
+      "institutions/artek.md",
+      "institutions/arabia.md",
+      "events/stockholm-exhibition-1930.md",
+      "publications/acceptera.md",
+      "terms/folkhemmet.md",
+      "works/paimio-armchair-41.md"
+    ],
+    "enriched_units": [
+      "deutscher-werkbund",
+      "mass-production",
+      "modernism",
+      "1929-great-depression",
+      "william-morris",
+      "arts-and-crafts-movement",
+      "marcel-breuer",
+      "el-lissitzky",
+      "siegfried-giedion",
+      "streamlined-design",
+      "bauhaus",
+      "worlds-fair"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:2782ff625b6d08260171d6ff749e0df5dd4f98e27525b018e01149a22eca9339",
+    "semantic-units.jsonl": "sha256:bccbb2570ed208e063c041e7ec00a757237d7c4789e3f00a51f6ad6969bce108",
+    "candidate-ledger.jsonl": "sha256:a41464a32b7ed2838034121078d51bdb8a34a73b66c55b9ebd891a113a940e86",
+    "summary.md": "sha256:809acc26bc3fb677949bae61f569dc492cacf64bff08c6e66f716fc5d52a995b"
+  }
+}

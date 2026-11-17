@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-17T19:36:44",
+  "timestamp": "2026-11-17T20:56:54",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 320,
+    "total_units": 672,
     "type_coverage": "16/17",
     "base_type_coverage": "16/17",
     "structure_node_coverage": "4/6",
@@ -30,26 +30,26 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 320,
-    "complete_assignments": 320,
+    "total_units": 672,
+    "complete_assignments": 672,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "320/320",
-      "primary_dimension": "320/320",
-      "primary_theme": "320/320",
-      "topic_memberships": "320/320"
+      "primary_domain": "672/672",
+      "primary_dimension": "672/672",
+      "primary_theme": "672/672",
+      "topic_memberships": "672/672"
     }
   },
   "counts_by_type": {
-    "persons": 67,
-    "institutions": 37,
-    "places": 29,
-    "polities": 10,
-    "works": 26,
-    "publications": 38,
-    "terms": 43,
-    "procedures": 18,
-    "events": 16,
+    "persons": 207,
+    "institutions": 95,
+    "places": 47,
+    "polities": 15,
+    "works": 63,
+    "publications": 65,
+    "terms": 95,
+    "procedures": 23,
+    "events": 26,
     "carriers": 4,
     "devices": 4,
     "periods": 4,
@@ -179,7 +179,43 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/argentina.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/auditorium-cave.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/australia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/canada.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/chile.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/colombia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/constantinople.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hong-kong.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/iran.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/jingdezhen.md",
         "field": "modern_name"
       },
       {
@@ -187,7 +223,43 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/lebanon.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/nigeria.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/olduvai-gorge.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/palestine.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pompeii.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/syria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/tel-aviv.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/turkey.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/uruguay.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/venezuela.md",
         "field": "modern_name"
       }
     ],
@@ -196,120 +268,120 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 4
+    "warning_count": 22
   },
   "type_body_coverage": {
     "person": {
-      "total": 67,
+      "total": 207,
       "coverage": {
-        "birth_death": "1/67",
-        "nationality": "1/67",
-        "occupation": "36/67",
-        "contribution_scope": "25/67",
-        "representative_works": "4/67",
-        "associated_institutions": "0/67"
+        "birth_death": "1/207",
+        "nationality": "1/207",
+        "occupation": "36/207",
+        "contribution_scope": "25/207",
+        "representative_works": "4/207",
+        "associated_institutions": "0/207"
       }
     },
     "institution": {
-      "total": 37,
+      "total": 95,
       "coverage": {
-        "official_name": "0/37",
-        "institution_type": "20/37",
-        "location": "4/37",
-        "active_period": "4/37",
-        "parent_institution": "0/37",
-        "collections": "1/37"
+        "official_name": "0/95",
+        "institution_type": "20/95",
+        "location": "4/95",
+        "active_period": "4/95",
+        "parent_institution": "0/95",
+        "collections": "1/95"
       }
     },
     "place": {
-      "total": 29,
+      "total": 47,
       "coverage": {
-        "modern_name": "7/29",
-        "historical_names": "0/29",
-        "coordinates": "0/29",
-        "spatial_scope": "7/29",
-        "administrative_context": "0/29",
-        "related_events": "0/29"
+        "modern_name": "7/47",
+        "historical_names": "0/47",
+        "coordinates": "0/47",
+        "spatial_scope": "7/47",
+        "administrative_context": "0/47",
+        "related_events": "0/47"
       }
     },
     "polity": {
-      "total": 10,
+      "total": 15,
       "coverage": {
-        "polity_type": "2/10",
-        "period_active": "2/10",
-        "capital": "0/10",
-        "territory": "1/10",
-        "government_form": "1/10",
-        "sovereignty": "0/10",
-        "ruling_house": "0/10",
-        "predecessor": "0/10",
-        "successor": "0/10",
-        "related_peoples": "0/10",
-        "related_places": "0/10",
-        "related_events": "0/10"
+        "polity_type": "2/15",
+        "period_active": "2/15",
+        "capital": "1/15",
+        "territory": "1/15",
+        "government_form": "1/15",
+        "sovereignty": "0/15",
+        "ruling_house": "0/15",
+        "predecessor": "0/15",
+        "successor": "0/15",
+        "related_peoples": "0/15",
+        "related_places": "0/15",
+        "related_events": "0/15"
       }
     },
     "work": {
-      "total": 26,
+      "total": 63,
       "coverage": {
-        "title_original": "0/26",
-        "creator": "9/26",
-        "year": "0/26",
-        "medium": "0/26",
-        "format": "0/26",
-        "collection": "0/26",
-        "image_assets": "0/26",
-        "visual_features": "0/26"
+        "title_original": "0/63",
+        "creator": "11/63",
+        "year": "0/63",
+        "medium": "0/63",
+        "format": "0/63",
+        "collection": "0/63",
+        "image_assets": "0/63",
+        "visual_features": "0/63"
       }
     },
     "publication": {
-      "total": 38,
+      "total": 65,
       "coverage": {
-        "title_original": "1/38",
-        "author": "18/38",
-        "publication_year": "6/38",
-        "publisher": "8/38",
-        "doi": "0/38",
-        "isbn": "0/38",
-        "worldcat": "0/38",
-        "archive_url": "0/38",
-        "edition": "0/38"
+        "title_original": "1/65",
+        "author": "25/65",
+        "publication_year": "6/65",
+        "publisher": "10/65",
+        "doi": "0/65",
+        "isbn": "0/65",
+        "worldcat": "0/65",
+        "archive_url": "0/65",
+        "edition": "0/65"
       }
     },
     "term": {
-      "total": 43,
+      "total": 95,
       "coverage": {
-        "term_original": "11/43",
-        "name_zh": "11/43",
-        "definition": "12/43",
-        "scope_note": "1/43",
-        "broader_terms": "0/43",
-        "narrower_terms": "0/43",
-        "related_terms": "2/43"
+        "term_original": "11/95",
+        "name_zh": "11/95",
+        "definition": "12/95",
+        "scope_note": "1/95",
+        "broader_terms": "0/95",
+        "narrower_terms": "0/95",
+        "related_terms": "2/95"
       }
     },
     "procedure": {
-      "total": 18,
+      "total": 23,
       "coverage": {
-        "action_name": "0/18",
-        "steps": "0/18",
-        "inputs": "0/18",
-        "outputs": "0/18",
-        "constraints": "0/18",
-        "example_works": "0/18",
-        "historical_context": "0/18"
+        "action_name": "0/23",
+        "steps": "0/23",
+        "inputs": "0/23",
+        "outputs": "0/23",
+        "constraints": "0/23",
+        "example_works": "0/23",
+        "historical_context": "0/23"
       }
     },
     "event": {
-      "total": 16,
+      "total": 26,
       "coverage": {
-        "date": "11/16",
-        "location": "8/16",
-        "participants": "1/16",
-        "cause": "1/16",
-        "result": "11/16",
-        "associated_works": "0/16",
-        "source_basis": "0/16"
+        "date": "15/26",
+        "location": "8/26",
+        "participants": "1/26",
+        "cause": "1/26",
+        "result": "11/26",
+        "associated_works": "0/26",
+        "source_basis": "0/26"
       }
     },
     "carrier": {
@@ -409,14 +481,7 @@
     "dimension_candidate_rows": 1
   },
   "dataflow_issues": [
-    "2020-margolin-whd1-ch02-early-civilizations: missing processing directory",
-    "2020-margolin-whd1-ch03-classical-byzantium: missing processing directory",
-    "2020-margolin-whd1-ch04-medieval-europe-islam: missing processing directory",
-    "2020-margolin-whd1-ch05-asia-africa-americas: missing processing directory",
-    "2020-margolin-whd1-ch06-renaissance-ottoman: missing processing directory",
-    "2020-margolin-whd1-ch07-cultural-exchange: missing processing directory",
     "2020-margolin-whd1-ch08-industrial-revolution: missing processing directory",
-    "2020-margolin-whd1-ch10-arts-and-crafts: missing processing directory",
     "2020-margolin-whd1-ch11-exhibition-era-europe: missing processing directory",
     "2020-margolin-whd1-ch12-art-nouveau: missing processing directory",
     "2020-margolin-whd1-ch13-america: missing processing directory",
@@ -430,20 +495,10 @@
     "2020-margolin-whd2-ch20-soviet-union: missing processing directory",
     "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
     "2020-margolin-whd2-ch21-weimar: compact-v4 missing output_hashes.summary.md does not match",
-    "2020-margolin-whd2-ch22-france: missing processing directory",
-    "2020-margolin-whd2-ch23-britain: missing processing directory",
-    "2020-margolin-whd2-ch24-western-southern-europe: missing processing directory",
     "2020-margolin-whd2-ch25-central-eastern-europe: missing processing directory",
-    "2020-margolin-whd2-ch26-scandinavia: missing processing directory",
-    "2020-margolin-whd2-ch27-italy-germany-ussr-portugal: missing processing directory",
     "2020-margolin-whd2-ch28-america: missing processing directory",
     "2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil: missing processing directory",
-    "2020-margolin-whd2-ch30-latin-america-chile-argentina: missing processing directory",
-    "2020-margolin-whd2-ch31-commonwealth: missing processing directory",
-    "2020-margolin-whd2-ch32-near-middle-east: missing processing directory",
     "2020-margolin-whd2-ch33-africa: missing processing directory",
-    "2020-margolin-whd2-ch34-asia-india-burma: missing processing directory",
-    "2020-margolin-whd2-ch35-asia-china-siam: missing processing directory",
     "2020-margolin-whd2-ch36-asia-japan: missing processing directory",
     "2020-margolin-whd2-ch37-world-war-two: missing processing directory",
     "2020-margolin-whd2-introduction: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
@@ -457,9 +512,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 314,
-    "sources_without_evidence_ref": 6,
-    "evidence_ref_resolvable": 212,
+    "sources_with_evidence_ref": 670,
+    "sources_without_evidence_ref": 2,
+    "evidence_ref_resolvable": 568,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -473,8 +528,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 345,
-    "explicit_relations_with_evidence": 345
+    "explicit_relations": 1344,
+    "explicit_relations_with_evidence": 1344
   },
   "source_hash": {
     "total_sources": 0,
@@ -497,7 +552,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 6,
+    "total_chapters": 23,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -507,7 +562,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 6,
+    "total_chapters": 23,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -516,11 +571,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 6,
+    "total_packages": 23,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 6,
+    "accepted_with_findings": 23,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -530,7 +585,55 @@
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:18c0ac8bf84adb135c0958403bf9a6e291642fda9a0f6b6f9b07320a5e3840db",
         "omission_count": 0,
-        "acceptance_boundary": "已通读全文113行并逐块核对行号；正文三处截断（第11、25、93行）已记入 translation_issues。"
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch02-early-civilizations",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:178d6adbc73c8f50d8e6735a658933e8f499679961cd99be357eac238a22fb58",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch03-classical-byzantium",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:58638ea6fa0d09fa9439c74a776f8466ab3e228ddcb01961448d01f461a36705",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch04-medieval-europe-islam",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:f9d2845b0100df4fea48cb992a8767b2a55986e81e9948b6081c0c4acd8dfa23",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch05-asia-africa-americas",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:54056f11dcd0f3cf46312d609fd1cfbe587c54653c738c27b9f39b9779b33caf",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch06-renaissance-ottoman",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:9fb67552bb913a522d6f63d8995ae8a3daeaa430c6626ec4b29c0a9f58d1aa67",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch07-cultural-exchange",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:cc2e54844f723b7cfd4665cc8df033ae936d2abcf47e0c563f0c7e07e7dd977b",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
         "package": "04-processing/2020-margolin-whd1-ch09-exhibition-era-britain",
@@ -538,7 +641,15 @@
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:bdecf0cc479b277a3debe5a50be5ac5a811675193fb52c98a2a0a71b9015cfbc",
         "omission_count": 0,
-        "acceptance_boundary": "已通读全文332行并逐块核对行号；末块以 null 收束至文末。"
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch10-arts-and-crafts",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:41627f57d992ed6af98ab7bb9123f0cfce3de8942b1c66451893b4614f87bac2",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
         "package": "04-processing/2020-margolin-whd1-ch17-euro-american-modern",
@@ -546,7 +657,7 @@
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:ed0164565a1bf111bb1cf6a4c2a69e431145c8371c89913c063c09f670d9f226",
         "omission_count": 0,
-        "acceptance_boundary": "对第17章全文（含图版说明与参考文献）逐块通读；因每章KU上限30，大规模裁剪次级实体入语义单元，四国分区各保留代表性人物/机构/作品。"
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
         "package": "04-processing/2020-margolin-whd1-frontmatter",
@@ -563,6 +674,86 @@
         "source_version": "sha256:2a5e3ffd6f74bc09d285a07ecf83a386f8ee5eb26d4532db93efb2c07cacadcc",
         "omission_count": 0,
         "acceptance_boundary": "Agent 对第21章全文（595行）逐段复读；发现为宝马成立年、普利茅斯归属、Gebrauchsgraphik创刊年、同刊异译、利霍茨基国籍表述、梅赴苏纪年等中译疑误，均已记录，未构成知识遗漏。次要人物未建条目为有意的规模裁决，事实保留于摘要。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch22-france",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:23b07bb7bbd958268b8c09a2945bae6a587fee61cbb62da42a081bb3757c84ae",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch23-britain",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:101b3bccb7de020a047f0a816a7f575577d466d4b9b0e84c377f8503c210185b",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch24-western-southern-europe",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:14157d683187377ff05fa9e9564c24215ec36e34f740a48c2da8aa0a34efa43d",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch26-scandinavia",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:00f1996d01cecfdd353a5b488683f7ae2516074d8ffcdd71062ef273137f4fd9",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch27-italy-germany-ussr-portugal",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:019ca6b44e53ceb8de5030a01afdc609834cefc989652574e4a6c37421ed2531",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch30-latin-america-chile-argentina",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:741e067dcc307fd705fb851a21a6baa3ec9493e6af0189576a4f02516c31ec2f",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch31-commonwealth",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:a5ca8b07f454494f2e42e239258565321c79628371c19f4e8f6a63a3579c55e5",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch32-near-middle-east",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:5f61cd49e02cefd2d1ec41fbe802e5d047948448d46968b13df79f8d63d5e979",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch34-asia-india-burma",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:af9607dd8b5fb364722a5c13c374d2fc9b06d4d84d1662e75f84680960e94d66",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd2-ch35-asia-china-siam",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:fbdc9f7d0702acfe657bc4066062d4b6318e954b4e3abfc8aa70b60ef080ceb9",
+        "omission_count": 0,
+        "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
       },
       {
         "package": "04-processing/2020-margolin-whd2-introduction",
@@ -587,54 +778,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 67,
+      "total": 207,
       "coverage": {
-        "name_original": "67/67",
-        "language_original": "66/67",
-        "name_zh": "67/67",
-        "translation_status": "66/67"
+        "name_original": "207/207",
+        "language_original": "206/207",
+        "name_zh": "207/207",
+        "translation_status": "206/207"
       }
     },
     "institutions": {
-      "total": 37,
+      "total": 95,
       "coverage": {
-        "name_original": "26/37",
-        "language_original": "26/37",
-        "name_zh": "26/37",
-        "translation_status": "26/37"
+        "name_original": "84/95",
+        "language_original": "84/95",
+        "name_zh": "84/95",
+        "translation_status": "84/95"
       }
     },
     "works": {
-      "total": 26,
+      "total": 63,
       "coverage": {
-        "title_original": "17/26",
-        "language_original": "17/26",
-        "name_zh": "17/26"
+        "title_original": "54/63",
+        "language_original": "54/63",
+        "name_zh": "54/63"
       }
     },
     "publications": {
-      "total": 38,
+      "total": 65,
       "coverage": {
-        "title_original": "30/38",
-        "language_original": "30/38",
-        "name_zh": "30/38"
+        "title_original": "57/65",
+        "language_original": "57/65",
+        "name_zh": "57/65"
       }
     },
     "terms": {
-      "total": 43,
+      "total": 95,
       "coverage": {
-        "term_original": "23/43",
-        "language_original": "0/43",
-        "name_zh": "23/43",
-        "translation_status": "23/43"
+        "term_original": "75/95",
+        "language_original": "0/95",
+        "name_zh": "75/95",
+        "translation_status": "75/95"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 211,
-    "indexed": 211,
-    "declared_total": 211,
+    "expected": 525,
+    "indexed": 525,
+    "declared_total": 525,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -642,14 +833,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 1135,
-    "explicit_relation_count": 345,
-    "inferred_relation_count": 790,
+    "relation_index_total": 3364,
+    "explicit_relation_count": 1344,
+    "inferred_relation_count": 2020,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "44/74"
+    "relation_type_coverage": "55/74"
   },
   "output_file_back": {
     "total_outputs": 2,
@@ -670,11 +861,11 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 92,
+    "total": 93,
     "rule_authority": 20,
     "frontmatter": 0,
     "verification_semantics": 20,
-    "traceability": 8,
+    "traceability": 9,
     "dataflow": 0,
     "report_freshness": 10,
     "engineering_safety": 4,
@@ -703,40 +894,32 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 320,
+    "total_units": 672,
     "source_count_distribution": {
-      "multi_source": 101,
-      "single_source": 213,
-      "zero": 6
+      "multi_source": 290,
+      "single_source": 380,
+      "zero": 2
     },
     "confidence_distribution": {
-      "low": 7,
-      "medium": 313
+      "low": 6,
+      "medium": 666
     },
     "consensus_distribution": {
-      "tentative": 320
+      "tentative": 672
     },
     "evidence_status_distribution": {
-      "partially_verified": 36,
-      "source_backed": 278,
-      "unverified": 6
+      "partially_verified": 95,
+      "source_backed": 572,
+      "unverified": 5
     },
     "isolated_units": {
-      "count": 13,
+      "count": 5,
       "sample": [
         "persons/king-minos.md",
-        "publications/book-of-the-dead.md",
-        "publications/de-stijl-magazine.md",
         "publications/five-year-plan.md",
-        "publications/kaogongji.md",
-        "publications/new-youth.md",
-        "works/bronze-square-ding.md",
         "works/first-argentine-silent-film.md",
         "works/jedermann-sein-eigner-fussball-cover.md",
-        "works/new-york-crystal-palace.md",
-        "works/parthenon.md",
-        "works/tiger-balm-hexagonal-tin.md",
-        "works/xie-zhiguang-meili-cigarette-ad.md"
+        "works/new-york-crystal-palace.md"
       ]
     },
     "candidate_debt": {
@@ -762,9 +945,9 @@
       }
     },
     "research_debt": {
-      "single_source_units": 213,
-      "tentative_units": 320,
-      "low_confidence_units": 7,
+      "single_source_units": 380,
+      "tentative_units": 672,
+      "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
     }
@@ -786,7 +969,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 320,
+    "total_files": 672,
     "total_findings": 0
   }
 }

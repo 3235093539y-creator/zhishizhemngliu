@@ -2,7 +2,7 @@
 title: 巴塞罗那德国馆（Barcelona Pavilion）
 name_en: Barcelona Pavilion
 type: work
-sub_type: "exhibition_design"
+sub_type: exhibition_design
 tags:
 - 现代建筑
 - 博览会展馆
@@ -14,14 +14,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 594-594）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -30,6 +37,8 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_work
+- topic: topics/industrial-production-and-craft.md
+  role: representative_work
 relations:
 - target: persons/mies-van-der-rohe.md
   relation_type: created_by
@@ -39,6 +48,14 @@ relations:
   relation_type: located_at
   note: 1929年巴塞罗那国际博览会德国馆
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/gatepac.md
+  relation_type: associated_institution
+  note: 为西班牙理性主义者提供现代家具的范式
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: movements/de-stijl.md
+  relation_type: overlaps_with
+  note: 以自由平面与极少构件实现另一种几何现代性
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Barcelona Pavilion
 language_original: en
@@ -62,13 +79,14 @@ name_zh: 巴塞罗那德国馆
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_work
-- topic_memberships: topics/design-under-political-economy.md（key_work）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_work）；topics/industrial-production-and-craft.md（representative_work）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [米斯·凡·德·罗（Mies van der Rohe）](../persons/mies-van-der-rohe.md)（创作者：1929年设计）
 - [巴塞罗那（Barcelona）](../places/barcelona.md)（位于：1929年巴塞罗那国际博览会德国馆）
+- [西班牙当代建筑进步建筑师和技工团（GATEPAC）](../institutions/gatepac.md)（相关机构：为西班牙理性主义者提供现代家具的范式）
+- [风格派（De Stijl）](../movements/de-stijl.md)（交叠于：以自由平面与极少构件实现另一种几何现代性）
 
 ## 验证状态
 
@@ -81,3 +99,4 @@ name_zh: 巴塞罗那德国馆
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

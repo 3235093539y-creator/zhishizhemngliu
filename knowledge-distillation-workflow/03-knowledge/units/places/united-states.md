@@ -1,6 +1,6 @@
 ---
-title: "美国（United States）"
-name_en: "United States"
+title: 美国（United States）
+name_en: United States
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,55 +10,80 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "待人工统一口径"
-- "边界例举"
-- "第19章"
-- "第29章"
+- 待人工统一口径
+- 边界例举
+- 第19章
+- 第29章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第19章。"
-    location: "第19章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch19
-      chapter_id: ch19
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第29章。"
-    location: "第29章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch29
-      chapter_id: ch29
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第32章。"
-    location: "第32章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch32
-      chapter_id: ch32
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第37章。"
-    location: "第37章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch37
-      chapter_id: ch37
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第19章。
+  location: 第19章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch19
+    chapter_id: ch19
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第29章。
+  location: 第29章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch29
+    chapter_id: ch29
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
+  location: 第32章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch32
+    chapter_id: ch32
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+  location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch37
+    chapter_id: ch37
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 157-217）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 221-254）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
-disambiguation: "place / polity"
+disambiguation: place / polity
+relations:
+- target: places/united-kingdom.md
+  relation_type: influenced_by
+  note: 英属殖民地，1776年宣布独立
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: terms/colonialism.md
+  relation_type: influenced_by
+  note: 殖民统治塑造其早期工艺与印刷业
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
 ---
 
 ## 描述
@@ -79,13 +104,13 @@ disambiguation: "place / polity"
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）
 - role_in_theme: geographical_context
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [英国（United Kingdom）](../places/united-kingdom.md)（受影响于：英属殖民地，1776年宣布独立）
+- [殖民主义（colonialism）](../terms/colonialism.md)（受影响于：殖民统治塑造其早期工艺与印刷业）
 
 ## 验证状态
 
@@ -100,3 +125,4 @@ disambiguation: "place / polity"
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第29章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。

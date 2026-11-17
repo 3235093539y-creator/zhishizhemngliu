@@ -1,0 +1,95 @@
+---
+title: 特奥·凡·杜斯伯格（Theo van Doesburg）
+name_en: Theo van Doesburg
+type: person
+sub_type: artist
+tags:
+- 风格派
+- 前卫
+- 版式
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 71-79）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 163-170）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: B
+primary_theme: B.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/design-definition-boundary.md
+  role: key_person
+relations:
+- target: movements/de-stijl.md
+  relation_type: creator_of
+  note: 1917年创立风格派并主编其期刊
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: publications/de-stijl-magazine.md
+  relation_type: creator_of
+  note: 创办并主持期刊至1931年去世
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: terms/amsterdam-school.md
+  relation_type: overlaps_with
+  note: 以几何普世语言对抗表现主义的地方装饰
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Theo van Doesburg
+language_original: en
+name_zh: 特奥·凡·杜斯伯格
+translation_status: source_established
+---
+
+## 描述
+
+1888—1931，荷兰画家、诗人、室内设计师与建筑师，1917年创立风格派并创办同名期刊，坚持出版至去世。1918年首份宣言由其与蒙德里安、哈查尔、范特霍夫、维尔斯签署；1919年与范特霍夫为德·里赫特改造住宅暖房，以黑绿橙方形图案铺满墙与天花板。1919年设计整套直线段字母表，1921年与蒙德里安改杂志标志为无衬线加大红首字母；1920—1923年居德国，其原则经新客观主义扩散，后在荷兰称“新客观性”。
+
+## 核心内容
+
+- **dates**: 1888—1931
+- **role**: 风格派创立者、《风格》主编
+- **works**: 德·里赫特住宅暖房（1919）、直线字母表（1919）、《古典主义、巴洛克风格、现代主义》封面
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: B
+- primary_theme: B.1
+- role_in_theme: key_person
+- topic_memberships: topics/design-definition-boundary.md（key_person）
+- scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [风格派（De Stijl）](../movements/de-stijl.md)（所创作：1917年创立风格派并主编其期刊）
+- [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（所创作：创办并主持期刊至1931年去世）
+- [阿姆斯特丹学派（Amsterdam School）](../terms/amsterdam-school.md)（交叠于：以几何普世语言对抗表现主义的地方装饰）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第24章 西欧与南欧），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

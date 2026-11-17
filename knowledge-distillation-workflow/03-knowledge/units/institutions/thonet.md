@@ -2,7 +2,7 @@
 title: 托尼特公司（Thonet）
 name_en: Thonet
 type: institution
-sub_type: "manufacturer"
+sub_type: manufacturer
 tags:
 - 钢管家具
 - 量产
@@ -14,15 +14,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 92-92）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
-last_verified: '2026-11-10'
+source_count: 2
+last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 1
-evidence_status: source_backed
+version: 3
+evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
 primary_theme: E.1
@@ -30,16 +37,23 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 relations:
 - target: persons/marcel-breuer.md
   relation_type: associated_person
   note: 买断其'标准家具'目录设计并率先量产其钢管椅
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: works/sussex-chair.md
+  relation_type: associated_work
+  note: 萨塞克斯椅被认为在一定程度上不比维也纳生产的索耐特椅差
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Thonet
 language_original: en
 name_zh: 托尼特公司
 translation_status: source_established
+verification_level: L1
 ---
 
 ## 描述
@@ -58,21 +72,26 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-under-political-economy.md（key_institution）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：买断其'标准家具'目录设计并率先量产其钢管椅）
+- [萨塞克斯椅（Sussex chair）](../works/sussex-chair.md)（相关作品：萨塞克斯椅被认为在一定程度上不比维也纳生产的索耐特椅差）
 
 ## 验证状态
 
-- evidence_status: source_backed
-- last_verified: 2026-11-10
-- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第21章魏玛德国），未执行外部权威核验
-- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
-- 卷二出版铭未见于本摄入语料，引用信息待核
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Thonet
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
 
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。

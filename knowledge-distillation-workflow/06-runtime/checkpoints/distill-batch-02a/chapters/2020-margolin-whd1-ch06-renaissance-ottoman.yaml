@@ -1,0 +1,1103 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+  volume: 1
+  chapter_no: 6
+  chapter_zh: 第6章 欧洲文艺复兴与奥斯曼帝国
+  pkg_file: ch06-renaissance-ottoman.md
+  file_prefix: ch06
+  translation_issues:
+  - 菲利普·梅格斯译名不统一：第417、563行作“梅格思”，第678行作“梅格斯”。
+  - 第541行“克里斯托弗·普拉丁（Christophe Plutin）”：Plantin 误拼为 Plutin，通行译名“普朗坦”。
+  - 第174行“劳伦·简思龙·科斯特（Laurens Jansroon Coster）”：Jansroon 疑为 Janszoon 之误。
+  - 第202行“麦克·乌戈穆特（Micheal Wohlgemut）”“威尔海姆·普莱登沃夫（Wihelm Pleydenwurff）”：Micheal、Wihelm 疑为 Michael、Wilhelm 之误。
+  - 第202行《纽伦堡纪事》（Liber Chronicarium）：书名应为 Liber Chronicarum，拼写疑误。
+  - 第417行“约翰内斯·雷格蒙塔努斯（Johanne Regionmontanus）”：应为 Regiomontanus；其著作《天文法》（Calendrium）通常作 Calendarium/Kalendarium。
+  - 第21行“阿诺德·佩斯（Anold Pacey）”：Anold 应为 Arnold；第678行又译“佩西”，同物异译。
+  - 第573行“奥斯曼（Osmen）”：应为 Osman，拼写疑误。
+  - 第581行“穆罕默德二世（1453—1481年）统治”：其在位为1451—1481年，1453年为攻陷君士坦丁堡之年，纪年疑误。
+  - 第64行“安东尼奥·波拉约洛（Antonio Pollailuo）”：应为 Pollaiuolo，拼写疑误。
+  - Colbert 译作“科博特”（通行“柯尔贝尔”）、Cellini 译作“塞里尼”（通行“切利尼”）、Francesco de Hollanda 译作“汉兰达”（通行“奥兰达”），属同物异译素材。
+  debt:
+  - 第82行威尼斯军械厂“雇用16,000名工人”数字待核。
+  - 第168行古腾堡生卒年作1398—1468年，与通行的约1400—1468年说有出入，待核。
+blocks:
+- - 1
+  - 章题与卷首图版
+- - 5
+  - 简介：文艺复兴与奥斯曼并置、火药与帝国主义
+- - 21
+  - 机械艺术思想：培根、伽利略、佩蒂与劳动分工
+- - 39
+  - 意大利：工坊制度、素描概念与韦罗基奥
+- - 64
+  - 达·芬奇、卡索奈长箱与慕拉诺玻璃
+- - 80
+  - 威尼斯军械厂的流水线造船
+- - 89
+  - 葡萄牙和西班牙：航海扩张与卡拉维尔/克拉克帆船
+- - 101
+  - 西班牙家具设计：雕花立橱与修士椅
+- - 108
+  - 荷兰：东印度公司、快速平底船与家居设计
+- - 114
+  - 法国：弗朗西斯一世、塞里尼盐罐与科博特的国家制造体系
+- - 128
+  - 路易十四、哥白林厂、勒·布朗与布勒
+- - 138
+  - 英国：城市化、羊毛贸易、东印度公司与家具市场
+- - 164
+  - 印刷业节题与德国：从木刻书籍到古腾堡
+- - 194
+  - 凹版印刷、印刷业传播、纽伦堡纪事与宗教改革
+- - 211
+  - 《纽伦堡纪事》图版插页与克拉纳赫后续
+- - 298
+  - 丢勒与霍尔拜因
+- - 310
+  - 意大利印刷业：苏比亚克、简森、阿尔都斯与拉特多特
+- - 419
+  - 法国印刷业：艾斯提艾尼、托里、加拉蒙蒂与皇家罗马字体
+- - 520
+  - 英国印刷业：卡克斯顿
+- - 539
+  - 低地国家：普拉丁、艾尔塞维尔与克罗姆博格
+- - 549
+  - 希伯来排版与印刷行业
+- - 557
+  - 后续进展：图书市场与报纸的出现
+- - 571
+  - 奥斯曼帝国：崛起、征服与宫廷艺术
+- - 591
+  - 伊兹尼克瓷砖与陶瓷
+- - 601
+  - 奥斯曼金属工艺
+- - 607
+  - 奥斯曼武器和船舶
+- - 629
+  - 奥斯曼书法、图书装饰与印刷
+- - null
+  - 参考文献
+semantic_units:
+- id: su-1
+  blocks:
+  - ch06-b01
+  - ch06-b02
+  - ch06-b03
+  summary: 文艺复兴（约13—17世纪）与奥斯曼帝国（15—17世纪早期达顶峰）并置考察：15世纪活字印刷使古典文献广泛传播，火药武器改变欧洲权力关系，欧洲国家与奥斯曼均走扩张主义。思想转型方面，弗朗西斯·培根主张以自然观察取代神学束缚，阿诺德·佩斯认为其著作引导人们把机械工具视为生产活动的象征；伽利略以木梁数学分析解决比例难题，为机械设计奠定理论基础；威廉·佩蒂在爱尔兰调查中实践劳动分工，早于英国工厂系统百余年。同期欧洲从城邦、公国走向国家，银行业与信用体系传播，城镇中产阶级崛起为消费阶级，而农民多以自制木器、陶器自给。
+  uncertainty: “阿诺德·佩斯（Anold Pacey）”拼写疑误（见 translation_issues）。
+- id: su-2
+  blocks:
+  - ch06-b04
+  - ch06-b05
+  - ch06-b06
+  summary: 意大利艺术生产以工坊为基础，行会仍约束艺术家；瓦萨里与阿尔贝蒂等理论家把素描（disegno）提升为心智能力，阿尔贝蒂《论建筑艺术》（1485）主张建筑师以和谐空间结构呈现形式。韦罗基奥工坊最为全能，承接铸钟、陵墓、绘画与旗帜委托，1468年为领主宫制铜质灯台纪念科莱奥尼战争结束。达·芬奇15岁入其门下，1482年赴米兰为斯福尔扎服务，注册身份为“公爵的画师与工程师”，其纺织机器设计预见自动化流程，剪毛机保护套设计领先工业设计师数世纪。卡索奈长箱为常见婚嫁家具；慕拉诺为威尼斯玻璃中心，16世纪末七千人口中近半从事玻璃业。威尼斯军械厂（1104年建、1320年扩建）采用劳动分工、标准件与水道移动生产线，16世纪早期雇工16,000人，最高效时一天交付一艘海军船只，被视为工业革命前欧洲最大工业综合体。
+  uncertainty: 军械厂雇工数字待核。
+- id: su-3
+  blocks:
+  - ch06-b07
+  - ch06-b08
+  - ch06-b09
+  summary: 葡萄牙人以卡拉维尔轻帆船（两三根桅杆、三角帆、阔体高速）探索非洲海岸，1460年抵塞拉利昂，15世纪后期开辟印度航线并控制印度洋航路，1510年征服果阿，是欧洲第一个大规模贩运黑奴的国家；15世纪末卡拉维尔被更大吨位的克拉克大帆船取代。西班牙费迪南德与伊莎贝拉资助哥伦布，1492年意外登陆加勒比群岛。西班牙家具受穆迪哈尔风格影响，出现骨质象牙镶嵌的雕花立橱与皮质修士椅。1602年荷兰东印度公司成立，为第一家发行股票并拥国家权力的公司；荷兰发明快速平底船（fluitschip），长窄三桅、大货仓、少船员，配合风车锯与标准件，使其商船队在16世纪初至17世纪中叶扩大十倍。荷、西、葡因忽视生产而渐衰，为英法让路。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch06-b10
+  - ch06-b11
+  summary: 弗朗西斯一世（1515—1547）招募意大利工匠入皇家工厂，1516年邀达·芬奇赴法；又赞助金匠塞里尼，塞里尼1540—1543年为国王完成黄金珐琅盐罐（彩图12）。路易十四时期，财政部长科博特推行国家经济主义：设造船学校、创法国东印度公司、颁行产品标准与监察制度，提高了工业效率却扼杀了独立企业与中产阶级市场。1665年建圣安东尼制镜厂，1688年工人发明玻璃板材制法，促成凡尔赛宫镜厅；哥白林厂1668年改为家具工厂，勒·布朗1663年起主事，1667年升为“皇家家具工厂之冠”，统率织工、细木工、金银匠为宫廷制造全套奢华家具。安德烈·查尔斯·布勒1672年入选凡尔赛宫细木工匠，其黄铜玳瑁镶嵌的“布勒风格”18—19世纪席卷欧洲。
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch06-b12
+  summary: 英国15世纪末至17世纪中期人口激增、城市扩张，诺丁汉、布里斯托、伯明翰兴起。羊毛出口从原毛到半成品再到17世纪末全为本国染色成品，家庭手工业散布农村，17世纪末英国成欧洲最大羊毛成衣出口国。16世纪中期政府成立系列贸易公司，东印度公司（1600）最成功。社会流动性造就独立于政府的新商业阶级，议会权力高于王权使企业家享有罕见自由，为工业革命奠基。家具面向广大个人市场：伊丽莎白一世时期重舒适与软垫，出现“无双柜”、百褶裙式椅、抽屉柜（1620）、高脚橱柜；复辟时期（1660年起）工艺提高，出现卧椅、软垫沙发与拉盖书桌雏形。加瑞特·简森为威廉三世与玛丽二世制家具，人称“英国的布勒”，或为英国第一位获个人声誉的家具工匠。
+  uncertainty: ''
+- id: su-6
+  blocks:
+  - ch06-b13
+  - ch06-b14
+  summary: 木刻书籍（30—50页、以图传教）生产受行会分工约束且雕版不可复用，催生新印刷法。古腾堡从金匠转向印刷，将问题拆为耐用活字、压印机械与稠厚油墨三点：刻钢凸模压入铜黄铜成凹模，选用Textura哥特体（助手舍弗参与），发明亚麻籽油灯烟墨与螺旋压印机。1452年或为卡萨努斯印赎罪券；1450—1455年为印《圣经》向福斯特举债、抵押设备并被迫合伙，最终由福斯特与舍弗于1455年完成42行《圣经》（1282页、每页2500余字、290种活字、手工红字印刷）。同期凹雕术在德国莱茵兰与意大利北部独立出现，源自金匠与乌银镶嵌工艺。到1480年印刷业传遍德、意、法、西、葡诸城镇；1460年左右皮菲斯特首试木版插图。1493年克伯格公司出版《纽伦堡纪事》，以645块雕版成1800余幅插图。印刷业助推宗教改革：1517年路德钉九十五条论纲，复印件使其扩散为大争议。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch06-b15
+  - ch06-b16
+  summary: 克拉纳赫在维滕堡任宫廷画师，为路德绘像提高其知名度，并管理传播新教的印刷社，其工坊为路德1522年9月译本《新约全书》制木刻插图（后由梅尔吉奥·鲁特出版）。丢勒掌握木刻、雕版、蚀刻与铜版雕刻，兼做纹章商业设计（1521年纽伦堡市徽），1515年《度量的艺术》提出方形框构字体系与Textura构造模型。霍尔拜因在巴塞尔为弗罗本工作，创标题页、首字母与商标的新装饰设计，《死亡之舞》系列影响尤大；弗罗本与伊拉兹马斯交好，欧普瑞纳斯承其人文出版传统并刊拉丁语《古兰经》。
+  uncertainty: ''
+- id: su-8
+  blocks:
+  - ch06-b17
+  summary: 意大利为第二个设印刷社的国家，动力来自宗教：1465年斯温海姆与帕纳茨在苏比亚克修道院开印，后迁罗马，将罗马碑铭大写与卡洛林小草结合，造成第一种罗马字体。佛罗伦萨梅蒂奇家族忽视印刷。威尼斯成为中心：简森1470年为尤西比乌斯《福音护教论》制作的罗马字体被誉最出众，因其首次基于排版原则而非手抄本设计，版面留白简洁。阿尔都斯·马努蒂乌斯1494年创阿尔丁出版社，1502年起刊希腊罗马经典与但丁；格里夫为其创斜体字与多款罗马字体。1499年《寻爱绮梦》以薄轮廓木刻、充足留白与宽行距树立插图本新标准，与《纽伦堡纪事》的拥挤排版形成对比；阿尔都斯并以海豚绕锚图形作社徽。拉特多特1476年首次加入标题页，1482年为欧几里得《几何原理》配第一份成功科学图解，1486年发行首份字体样表。
+  uncertainty: ''
+- id: su-9
+  blocks:
+  - ch06-b18
+  - ch06-b19
+  summary: 法国印刷受阿尔都斯影响：艾斯提艾尼1503年在巴黎设印刷机构；托里1529年《鲜花遍野》为第一部字体理论文本，提出重音、撇号等符号、人体比例比较与10×10网格构字法，1530年被任命为“国王印刷匠”；加拉蒙蒂师从托里，创“希腊皇家字体”，约1550年为罗伯特·艾斯提艾尼设计罗马体与斜体。1692年路易十四召集加宗领导的委员会，以48×48网格设计“皇家罗马字体”，格朗让完成字模雕刻。英国方面，卡克斯顿1474年左右在布鲁日印出第一本英文书，后于威斯敏斯特设社，出版《坎特伯雷故事集》《亚瑟之死》等近百种，创立“印刷匠—出版人”企业模式，但其沿用德国黑体字阻碍了英国字体创新。
+  uncertainty: ''
+- id: su-10
+  blocks:
+  - ch06-b20
+  - ch06-b21
+  - ch06-b22
+  summary: 低地国家：普拉丁1555年在安特卫普设印刷社，1573年成八卷多语种《圣经》，雇用塞邦、乐贝、格兰荣并喜用百合花饰；艾尔塞维尔家族1583年在莱顿创业，重易读性，曾为受宗教压迫的伽利略出书，万·迪克的字体设计助荷兰字模行销欧洲。克罗姆博格1502年在塞维利亚设社，预见美洲贸易前景而获墨西哥印刷特权。希伯来印刷：1492年驱逐令后犹太人迁散，嘉顿1475年在卡拉布里亚印出第一本标日期希伯来书；松奇诺家族出书130余种；鲍姆博格约1517年在威尼斯设社，出230余种含九卷《犹太法典》；1512年起布拉格亦印希伯来书。后续：15世纪末欧洲已印三万至三万五千种图书、重印一千五百万至两千万本，印刷商是第一批制造业企业家；17世纪出现报纸，最古老正式报纸1604年（沃尔芬比特尔），英国首份真正报纸为1666年《伦敦宪报》；菲尔博士为牛津大学出版社购入荷兰法国铸模（菲尔字体）。
+  uncertainty: ''
+- id: su-11
+  blocks:
+  - ch06-b23
+  - ch06-b24
+  summary: 奥斯曼帝国13世纪末由奥斯曼创立，1453年穆罕默德二世占君士坦丁堡、更名伊斯坦布尔并定都，拜占庭帝国瓦解；1516—1517年马木路克苏丹屈服。穆罕默德减税促工商、引进意大利工匠，1465年建成托普卡皮宫（鼎盛时近四千人居住），陶瓷大量自中国进口。苏莱曼大帝（1520—1566）时帝国达顶峰，皇家“才艺人协会”（Ehl-i-Hiref）1526年约40个团体600余人、17世纪达2000人，直接对苏丹负责。装饰风格上，沙阿·库鲁创受中国影响的“saz”风格（神话鸟兽裹于大花长叶），其徒卡拉·梅米16世纪40年代创以郁金香、玫瑰、风信子为主的花卉风格。16世纪伊兹尼克以陶瓷闻名，塞利姆一世遣七百工匠开发本土陶瓷以抗衡中国波斯瓷；瓷砖用于宫殿清真寺，苏丹艾哈迈德清真寺（1609—1616）尤为显眼，后因皇室令工坊迁伊斯坦布尔而衰落。
+  uncertainty: “奥斯曼（Osmen）”与穆罕默德二世纪年疑误（见 translation_issues）。
+- id: su-12
+  blocks:
+  - ch06-b25
+  - ch06-b26
+  summary: 奥斯曼金属工艺受巴尔干征服与马木路克战利品影响，16世纪中期形成以宝石镶嵌（murassa）为代表的风格；苏雷曼尼亚清真寺周边产高质量“苏雷曼尼亚火盆”。武器方面，亚塔安弯刀以轻弧刃与骨质象牙柄著称，刃上题字装饰；巴耶济德二世时火器大进，匈牙利工匠奥班为穆罕默德二世铸“大土耳其射石炮”（长27英尺、射千磅石弹），助破君士坦丁堡；托普哈内铸造厂1562年产火枪1012支。船舶方面，地中海轻帆船为常见交通船，皇家船配十六双桨；巴耶济德一世建首座军械厂，苏莱曼扩至二百座船坞，采威尼斯式划桨战船与西班牙式gokeler船，与威尼斯军备竞赛；1773年穆斯塔法三世设皇家海军工程学校。
+  uncertainty: ''
+- id: su-13
+  blocks:
+  - ch06-b27
+  summary: 奥斯曼书法为地位象征：迪瓦尼草体15世纪末至17世纪初发展，用于苏丹内阁公文；图格拉等同皇家印章，发源于苏莱曼时期，专职抄写员tughrakesh为每份公文新制图格拉，16—19世纪字母周围绕以繁茂植物。皇家画室生产装饰插图书籍，承塞尔柱“rumi”图案并发展saz与花卉风格；那卡斯·奥斯曼16世纪晚期创经典微型画风格，1558年完成《苏莱曼大帝》史卷插画。印刷方面，穆特菲卡1729年设奥斯曼首家出版社，请愿书《印刷的效用》论证保存文档与传播知识之必要，艾哈迈德三世限其只出非宗教书；至1743年出书17种，含伊斯兰第一本插画图书《美洲大陆发现史》与讨论伽利略、哥白尼的《世界之镜》，并自制纳什基风格阿拉伯活字。此前欧洲已有阿拉伯语印刷：1514年法诺《Kitab
+    salat al-sawa'i》为首本活字阿拉伯语书；梅蒂奇出版社在罗马刊《用药标准》与《阿拉伯语字母表》（1592）；1704年黎巴嫩山东正教出版社亦印阿拉伯语礼拜书。
+  uncertainty: ''
+- id: su-14
+  blocks:
+  - ch06-b28
+  summary: 文献综述与书目：意大利文艺复兴部分据科尔、威廉姆斯、斯托克斯塔德与卢西-史密斯；科技部分据黑德里克、佩西、克兰兹伯格/珀塞尔；欧洲印刷史主要据菲利普·梅格斯《平面设计史》，另有查普尔、斯坦伯格、厄普代克；希伯来印刷据亚德尼，伊斯兰书法据韦尔奇及相关网站。
+  uncertainty: ''
+kus:
+- t: polity
+  slug: ottoman-empire
+  title: 奥斯曼帝国（Ottoman Empire）
+  en: Ottoman Empire
+  src:
+  - - 7
+    - 13
+  - - 571
+    - 590
+  - - 593
+    - 599
+  rel:
+  - - mehmed-ii
+    - ruled_by
+    - 1453年攻占君士坦丁堡并定都，帝国进入鼎盛轨道
+  - - topkapi-palace
+    - associated_work
+    - 1465年建成的皇宫
+  - - iznik-tile
+    - associated_work
+    - 皇家支持的本土陶瓷产业
+  - - colonialism
+    - overlaps_with
+    - 与欧洲列强同为扩张主义帝国
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+- t: institution
+  slug: british-east-india-company
+  title: 英国东印度公司（British East India Company）
+  en: British East India Company
+  src:
+  - - 148
+    - 150
+  rel:
+  - - united-kingdom
+    - located_at
+    - 1600年成立于英国，为16世纪中期系列贸易公司中最成功者
+  - - india
+    - associated_institution
+    - 为与东亚、东南亚和印度建立贸易关系而设
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  dim: E
+  theme: E.1
+  role: key_institution
+- t: term
+  slug: colonialism
+  title: 殖民主义（colonialism）
+  en: Colonialism
+  src:
+  - - 13
+    - 13
+  - - 93
+    - 93
+  rel:
+  - - ottoman-empire
+    - overlaps_with
+    - 欧洲国家正式允许帝国企业扩张，奥斯曼同样采取扩张主义战略
+  - - british-east-india-company
+    - associated_institution
+    - 公司制为殖民经营的载体
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  dim: E
+  theme: E.1
+  role: term_anchor
+- t: procedure
+  slug: printing
+  title: 印刷（Printing）
+  en: Printing
+  src:
+  - - 9
+    - 9
+  - - 168
+    - 172
+  - - 198
+    - 198
+  - - 559
+    - 561
+  rel:
+  - - gutenberg-bible
+    - procedure_used_by
+    - 1455年42行《圣经》为活字印刷奠基之作
+  - - letterpress-printing
+    - contains
+    - 凸版印刷为早期主要印刷方式
+  - - intaglio-printing
+    - contains
+    - 凹雕术同期独立出现
+  topics:
+  - - print-and-exhibition-culture
+    - procedure
+  dim: D
+  theme: D.1
+  role: procedure
+- t: procedure
+  slug: letterpress-printing
+  title: 凸版印刷（Letterpress printing）
+  en: Letterpress printing
+  src:
+  - - 168
+    - 168
+  rel:
+  - - printing
+    - part_of
+    - 木版与活字凸版是印刷术的早期形态
+  - - johannes-gutenberg
+    - popularized_by
+    - 古腾堡的活字凸版方法使印刷机械化
+  topics:
+  - - print-and-exhibition-culture
+    - procedure
+  dim: D
+  theme: D.1
+  role: procedure
+- t: procedure
+  slug: intaglio-printing
+  title: 凹版印刷（Intaglio printing）
+  en: Intaglio printing
+  src:
+  - - 194
+    - 196
+  rel:
+  - - printing
+    - part_of
+    - 与凸版相反的凹线拓印技术
+  - - germany
+    - located_at
+    - 在德国莱茵兰和意大利北部独立出现
+  topics:
+  - - print-and-exhibition-culture
+    - procedure
+  dim: D
+  theme: D.1
+  role: procedure
+- t: term
+  slug: standardization
+  title: 标准化（Standardization）
+  en: Standardization
+  src:
+  - - 80
+    - 80
+  - - 110
+    - 110
+  rel:
+  - - venetian-arsenal
+    - procedure_used_by
+    - 威尼斯军械厂采用标准件制造
+  - - mass-production
+    - overlaps_with
+    - 标准件储藏与应用支撑规模生产
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+- t: person
+  slug: philip-meggs
+  title: 菲利普·梅格斯（Philip Meggs）
+  en: Philip Meggs
+  src:
+  - - 417
+    - 417
+  - - 563
+    - 563
+  - - 678
+    - 678
+  rel:
+  - - a-history-of-graphic-design
+    - author_of
+    - 本章欧洲印刷史的主要资料来源
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  dim: A
+  theme: A.1
+  role: key_person
+- t: person
+  slug: jan-tschichold
+  title: 扬·奇肖尔德（Jan Tschichold）
+  en: Jan Tschichold
+  src:
+  - - 314
+    - 314
+  rel:
+  - - type-design
+    - uses_procedure
+    - 19世纪末新艺术运动改革为其现代罗马字体工作打下基础
+  - - germany
+    - located_at
+    - 德国排版师
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  dim: D
+  theme: D.1
+  role: key_person
+- t: person
+  slug: johannes-gutenberg
+  title: 约翰·古腾堡（Johann Gutenberg）
+  en: Johann Gutenberg
+  native: false
+  sub: inventor
+  desc: 美因茨金匠出身的印刷先驱（1398—1468年）。他把印刷难题拆为耐用活字、压印机械与稠厚油墨三项，刻钢凸模压铜成凹模，选用Textura哥特体，发明亚麻籽油灯烟墨与螺旋压印机，主导42行《圣经》印刷工程，却因举债被福斯特夺去成果。
+  core:
+  - - dates
+    - 1398—1468年（本章纪年，待核）
+  - - works
+    - 活字印刷体系、42行《圣经》
+  tags:
+  - 活字印刷
+  - 美因茨
+  src:
+  - - 168
+    - 192
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - letterpress-printing
+    - creator_of
+    - 15世纪中期设计出活字凸版印刷方法
+  - - gutenberg-bible
+    - creator_of
+    - 1450—1455年《圣经》印刷工程主导者
+  - - johann-fust
+    - associated_person
+    - 因举债与抵押被迫合伙并被夺去设备
+  su:
+  - su-6
+  uncertainty: 生卒年本章作1398—1468，通行说约1400—1468，待核。
+- t: publication
+  slug: gutenberg-bible
+  title: 古腾堡《圣经》（Gutenberg Bible）
+  en: Gutenberg Bible (42-line Bible)
+  native: false
+  sub: religious_text
+  desc: 1455年问世的第一部活字印刷《圣经》，由福斯特与舍弗在古腾堡被夺去设备后完成出版。每页两栏42行、共1,282页、每页2,500余字，用290种活字排版，姓名缩写等以手工红字印刷完成。
+  core:
+  - - dates
+    - 1455年
+  - - format
+    - 两栏42行、1282页
+  tags:
+  - 摇篮本
+  - 活字印刷
+  src:
+  - - 184
+    - 190
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - johannes-gutenberg
+    - created_by
+    - 古腾堡设计排版并主导三年印制
+  - - johann-fust
+    - published_by
+    - 福斯特与舍弗合伙完成出版
+  - - letterpress-printing
+    - uses_procedure
+    - 活字凸版印刷的奠基性产品
+  su:
+  - su-6
+- t: person
+  slug: johann-fust
+  title: 约翰·福斯特（Johann Fust）
+  en: Johann Fust
+  native: false
+  sub: entrepreneur
+  desc: 富有的美因茨商人。他贷款给古腾堡并接受印刷设备抵押，在《圣经》将成时要求立刻还本付息，随后与皮特·舍弗合伙于1455年完成《圣经》出版，奠定两人在欧洲印刷业的主要地位。
+  core:
+  - - role
+    - 出资人与出版合伙人
+  tags:
+  - 出版
+  - 美因茨
+  src:
+  - - 184
+    - 188
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - gutenberg-bible
+    - publisher_of
+    - 与舍弗合伙出版1455年《圣经》
+  - - johannes-gutenberg
+    - associated_person
+    - 借贷、抵押与诉讼关系
+  su:
+  - su-6
+- t: person
+  slug: peter-schoffer
+  title: 皮特·舍弗（Peter Schöffer）
+  en: Peter Schöffer
+  native: false
+  sub: publisher
+  desc: 古腾堡的助手和领班（1425—1503年），经验丰富的图书彩饰员与抄写员，可能参与字体设计并设计了大号《圣经》中相当多的内容；在福斯特诉古腾堡案中作证，后与福斯特合伙完成《圣经》并出版《拉丁诗集》等名作。
+  core:
+  - - dates
+    - 1425—1503年
+  - - works
+    - 42行《圣经》、《拉丁诗集》
+  tags:
+  - 出版
+  - 字体设计
+  src:
+  - - 176
+    - 192
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - gutenberg-bible
+    - publisher_of
+    - 与福斯特共同出版《圣经》并设计其内容
+  - - johann-fust
+    - associated_person
+    - 合伙创办欧洲首家重要印刷公司
+  su:
+  - su-6
+- t: person
+  slug: nicolas-jenson
+  title: 尼古拉斯·简森（Nicolas Jenson）
+  en: Nicolas Jenson
+  native: false
+  sub: designer
+  desc: 法国人（1420—1480年），图尔皇家造币厂前任大师，移居美因茨学习印刷后赴威尼斯。1470年为尤西比乌斯《福音护教论》制作的罗马字体被一些学者认为是有史以来最出众的字体，因其首次构建于排版印刷原则而非手抄本之上，推动了字体设计脱离手抄传统。
+  core:
+  - - dates
+    - 1420—1480年
+  - - works
+    - 1470年罗马字体
+  tags:
+  - 字体设计
+  - 威尼斯
+  src:
+  - - 318
+    - 318
+  - - 358
+    - 360
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - type-design
+    - uses_procedure
+    - 以排版原则设计罗马字模，突破手抄传统
+  - - aldus-manutius
+    - influenced
+    - 其罗马字体传统由阿尔丁出版社推广
+  su:
+  - su-8
+- t: person
+  slug: aldus-manutius
+  title: 阿尔都斯·马努蒂乌斯（Aldus Manutius）
+  en: Aldus Manutius
+  native: false
+  sub: publisher
+  desc: 威尼斯印刷大亨（1450—1515年），希腊学者。1494年成立阿尔丁出版社，1502年起刊行希腊罗马经典与但丁作品，可能发明口袋书；以海豚绕锚图形为社徽，致力于把罗马字体推广为德国之外的出版规范。
+  core:
+  - - dates
+    - 1450—1515年
+  - - works
+    - 阿尔丁出版社、《寻爱绮梦》
+  tags:
+  - 出版
+  - 威尼斯
+  - 人文主义
+  src:
+  - - 362
+    - 362
+  - - 369
+    - 371
+  - - 413
+    - 415
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - hypnerotomachia-poliphili
+    - publisher_of
+    - 1499年出版《寻爱绮梦》
+  - - nicolas-jenson
+    - influenced_by
+    - 继承并推广简森的罗马字体传统
+  su:
+  - su-8
+- t: publication
+  slug: hypnerotomachia-poliphili
+  title: 《寻爱绮梦》（Hypnerotomachia Poliphili）
+  en: Hypnerotomachia Poliphili
+  native: false
+  sub: monograph
+  desc: 弗兰西斯科·克罗纳所著，1499年阿尔丁出版社刊行，是阿尔都斯唯一插图丰富的图书。以薄轮廓木刻、充足留白与宽行距树立插图本新的优雅标准，与《纽伦堡纪事》的拥挤排版形成鲜明对比。
+  core:
+  - - dates
+    - 1499年
+  - - design
+    - 木刻插图、留白版式
+  tags:
+  - 摇篮本
+  - 书籍设计
+  src:
+  - - 371
+    - 371
+  - - 392
+    - 392
+  - - 415
+    - 415
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - aldus-manutius
+    - published_by
+    - 阿尔丁出版社1499年刊行
+  - - printing
+    - uses_procedure
+    - 木刻插图与活字排版结合的典范
+  su:
+  - su-8
+- t: person
+  slug: geoffroy-tory
+  title: 杰弗里·托里（Geoffroy Tory）
+  en: Geoffroy Tory
+  native: false
+  sub: designer
+  desc: 法国学者、印刷匠、字型设计师与雕工（1480—1533年），曾留学意大利并为艾斯提艾尼校读。1529年完成《鲜花遍野》——第一部字体理论文本，提出重音、撇号等符号、字体与人体比例比较及10×10网格构字法；1530年被弗朗西斯一世任命为“国王印刷匠”。
+  core:
+  - - dates
+    - 1480—1533年
+  - - works
+    - 《鲜花遍野》（1529）
+  tags:
+  - 字体设计
+  - 法国印刷
+  src:
+  - - 423
+    - 425
+  - - 471
+    - 475
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - claude-garamond
+    - influenced
+    - 加拉蒙蒂师从托里
+  - - type-design
+    - uses_procedure
+    - 《鲜花遍野》提出网格构字理论
+  su:
+  - su-9
+- t: person
+  slug: claude-garamond
+  title: 克劳德·加拉蒙蒂（Claude Garamond）
+  en: Claude Garamond
+  native: false
+  sub: designer
+  desc: 法国独立印刷匠与字体设计师（约1490—1561年），师从托里。首份委托为“希腊皇家字体”，奠定19世纪前希腊字母设计基调；约1550年为罗伯特·艾斯提艾尼设计的罗马体与斜体最为著名，注重大小写字母协调，推动字体脱离手写模仿。
+  core:
+  - - dates
+    - 约1490—1561年
+  - - works
+    - 希腊皇家字体、罗马体与斜体
+  tags:
+  - 字体设计
+  - 法国印刷
+  src:
+  - - 477
+    - 481
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - geoffroy-tory
+    - influenced_by
+    - 师从托里
+  - - type-design
+    - uses_procedure
+    - 字模切割与罗马字体设计
+  su:
+  - su-9
+- t: work
+  slug: romain-du-roi
+  title: 皇家罗马字体（Romain du Roi）
+  en: Romain du Roi
+  native: false
+  sub: typeface
+  desc: 1692年路易十四召集尼古拉斯·加宗领导的学者委员会为皇家印刷局设计的新字体，以48×48网格规范每个字母，追求数学和谐；字模由菲利普·格朗让雕刻，他凭经验克服了网格图稿的生硬刻板。
+  core:
+  - - dates
+    - 1692年立项，1695年图版
+  - - designer
+    - 菲利普·格朗让（刻模）
+  tags:
+  - 字体
+  - 法国
+  - 网格设计
+  src:
+  - - 518
+    - 518
+  - - 525
+    - 526
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - type-design
+    - instantiates
+    - 以数学网格规范字母设计的皇家字体
+  - - france
+    - located_at
+    - 路易十四皇家印刷局项目
+  su:
+  - su-9
+- t: person
+  slug: william-caxton
+  title: 威廉·卡克斯顿（William Caxton）
+  en: William Caxton
+  native: false
+  sub: publisher
+  desc: 英国商人出身的印刷匠（约1422—1491年），在布鲁日与曼森合作，约1474年印出第一本英文书《特洛伊历史回溯》英译本；后于威斯敏斯特设社，出版《坎特伯雷故事集》《亚瑟之死》等近百种图书，创立“印刷匠—出版人”合一的企业模式，但沿用德国黑体字阻碍了英国字体创新。
+  core:
+  - - dates
+    - 约1422—1491年
+  - - works
+    - 第一本英文印刷书（约1474）
+  tags:
+  - 英国印刷
+  - 出版
+  src:
+  - - 522
+    - 522
+  - - 528
+    - 537
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - united-kingdom
+    - associated_person
+    - 在威斯敏斯特设出版社，协调英语方言规范
+  - - letterpress-printing
+    - uses_procedure
+    - 以bàtarde哥特体活字印刷
+  su:
+  - su-9
+- t: person
+  slug: ibrahim-muteferrika
+  title: 易卜拉欣·穆特菲卡（Ibrahim Muteferrika）
+  en: Ibrahim Muteferrika
+  native: false
+  sub: publisher
+  desc: 特兰西瓦尼亚出生的奥斯曼出版家（1674—1745年），原匈牙利一神论教徒后皈依伊斯兰教，兼具大使、经济学家、史学家等身份。1729年在伊斯坦布尔设立奥斯曼第一家出版社，以《印刷的效用》请愿书说服艾哈迈德三世（限非宗教内容），至1743年出版17种图书，含伊斯兰第一本插画图书《美洲大陆发现史》（1732），并自制纳什基风格阿拉伯活字。
+  core:
+  - - dates
+    - 1674—1745年
+  - - works
+    - 奥斯曼首家出版社（1729）
+  tags:
+  - 奥斯曼
+  - 阿拉伯语印刷
+  src:
+  - - 647
+    - 653
+  - - 660
+    - 660
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - ottoman-empire
+    - associated_person
+    - 1729年获准设立帝国首家出版社
+  - - type-design
+    - uses_procedure
+    - 设计制作纳什基风格阿拉伯活字
+  su:
+  - su-13
+- t: term
+  slug: saz-style
+  title: 萨兹风格（Saz style）
+  en: Saz style
+  native: false
+  sub: style
+  desc: 16世纪早期奥斯曼装饰风格，由巴格达画家沙阿·库鲁创造：受中国与亚洲内陆绘画影响，表现神话鸟兽被大花长叶植物包裹，绘画表现力逼真。库鲁约1520年入皇家画室、1545年任首席画师；其风格亦出现于伊兹尼克瓷砖。
+  core:
+  - - creator
+    - 沙阿·库鲁
+  - - period
+    - 16世纪早期
+  tags:
+  - 奥斯曼
+  - 装饰风格
+  src:
+  - - 589
+    - 589
+  - - 593
+    - 593
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - china
+    - influenced_by
+    - 受中国与亚洲内陆绘画影响
+  - - iznik-tile
+    - influenced
+    - saz风格出现于伊兹尼克瓷砖
+  su:
+  - su-11
+- t: term
+  slug: tughra
+  title: 图格拉（Tughra）
+  en: Tughra
+  native: false
+  sub: symbol_type
+  desc: 奥斯曼皇家花押印章，等同于玉玺，发源于苏莱曼统治时期。专职皇室抄写员（tughrakesh）为每份公文设计新图格拉，用于硬币、建筑与官方公文；16—19世纪字母周围常绕以繁茂植物，体现穆斯林书法家宁装饰勿简化的美学。
+  core:
+  - - origin
+    - 苏莱曼时期
+  - - use
+    - 公文、硬币、建筑
+  tags:
+  - 奥斯曼
+  - 书法
+  - 印章
+  src:
+  - - 633
+    - 639
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - ottoman-empire
+    - part_of
+    - 苏丹权威的视觉标志
+  su:
+  - su-13
+- t: work
+  slug: topkapi-palace
+  title: 托普卡皮宫（Topkapi Palace）
+  en: Topkapi Palace
+  native: false
+  sub: architecture
+  desc: 穆罕默德二世1465年建成的伊斯坦布尔皇宫，宏伟如小型城池，鼎盛时近四千人居住，征用大量能工巧匠完成石木工程；其家具多委托法国工匠生产，陶瓷大量自中国进口，可与凡尔赛宫与泰姬陵相比较。
+  core:
+  - - dates
+    - 1465年建成
+  - - location
+    - 伊斯坦布尔
+  tags:
+  - 奥斯曼建筑
+  - 宫殿
+  src:
+  - - 579
+    - 579
+  dim: E
+  theme: E.1
+  role: representative_work
+  topics:
+  - - design-under-political-economy
+    - representative_work
+  rel:
+  - - mehmed-ii
+    - commissioned_by
+    - 穆罕默德二世1465年敕建
+  - - ottoman-empire
+    - located_at
+    - 位于帝国首都伊斯坦布尔
+  su:
+  - su-11
+- t: institution
+  slug: venetian-arsenal
+  title: 威尼斯军械厂（Venetian Arsenal）
+  en: Venetian Arsenal
+  native: false
+  sub: manufacturer
+  desc: 威尼斯国家造船厂，约1104年建成、1320年扩建为新军械厂。采用劳动分工、标准件与水道移动生产线（框架—覆板建舱—部件安装三步工序），16世纪早期雇工16,000人，最高效时一天交付一艘海军船只，被一些学者视为欧洲工业革命之前最大的工业综合体。
+  core:
+  - - dates
+    - 1104年始建，1320年扩建
+  - - workforce
+    - 16世纪早期16,000人
+  tags:
+  - 造船
+  - 流水线
+  - 威尼斯
+  src:
+  - - 80
+    - 82
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel:
+  - - mass-production
+    - predecessor_of
+    - 移动生产线早于亨利·福特数世纪
+  - - standardization
+    - uses_procedure
+    - 采用标准件制造与劳动分工
+  su:
+  - su-2
+  uncertainty: 雇工16,000人之说待核。
+- t: term
+  slug: fluyt
+  title: 快速平底船（Fluyt / fluitschip）
+  en: Fluyt (fluitschip)
+  native: false
+  sub: ship_type
+  desc: 荷兰发明的专用货船，长窄造型、三桅、单层甲板下设大货仓，船员少、造价廉，功能类似今日大型油轮，被称为15世纪后期到19世纪间船舶设计中最伟大的创新，助荷兰17世纪登上海洋霸主地位。
+  core:
+  - - invented
+    - 荷兰
+  - - use
+    - 大宗货物运输
+  tags:
+  - 造船
+  - 荷兰
+  - 海上贸易
+  src:
+  - - 110
+    - 110
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - netherlands
+    - associated_work
+    - 荷兰发明并支撑其海洋霸权
+  - - standardization
+    - uses_procedure
+    - 以标准件与高效组装方法建造
+  su:
+  - su-3
+- t: person
+  slug: andre-charles-boulle
+  title: 安德烈·查尔斯·布勒（André-Charles Boulle）
+  en: André-Charles Boulle
+  native: false
+  sub: designer
+  desc: 法国细木工匠（1642—1732年），1672年被路易十四选为凡尔赛宫细木工匠，宫中大部分家具出自其手。其黄铜与玳瑁镶嵌技艺（源自16世纪意大利工匠）被称作“布勒风格”，18—19世纪席卷欧洲并被广泛模仿；他还研究印度与南美进口木材，开创使用贵重材料的先例。
+  core:
+  - - dates
+    - 1642—1732年
+  - - works
+    - 布勒风格镶嵌家具
+  tags:
+  - 家具
+  - 法国巴洛克
+  - 镶嵌
+  src:
+  - - 134
+    - 136
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - france
+    - located_at
+    - 巴黎，凡尔赛宫主要家具制作者
+  - - mass-production
+    - influenced
+    - 20世纪20年代法国家具工匠将其风格搬上流水线
+  su:
+  - su-4
+- t: person
+  slug: leonardo-da-vinci
+  title: 李奥纳多·达·芬奇（Leonardo da Vinci）
+  en: Leonardo da Vinci
+  native: false
+  sub: artist
+  desc: 意大利文艺复兴艺术家与工程师（1452—1519年），15岁入韦罗基奥工坊，1482年赴米兰为斯福尔扎服务，注册为“公爵的画师与工程师”。其纺织机器设计预见自动化制造流程，剪毛机保护套设计领先第一批工业设计师数世纪；1516年应弗朗西斯一世之邀赴法。
+  core:
+  - - dates
+    - 1452—1519年
+  - - works
+    - 机械设计图纸、纺织机器
+  tags:
+  - 文艺复兴
+  - 工程师
+  - 机械设计
+  src:
+  - - 64
+    - 72
+  - - 116
+    - 116
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - mass-production
+    - predecessor_of
+    - 其自动化制造设想领先工业革命数世纪
+  - - france
+    - located_at
+    - 1516年赴法为弗朗西斯一世效力
+  su:
+  - su-2
+  - su-4
+- t: person
+  slug: mehmed-ii
+  title: 穆罕默德二世（Mehmed II）
+  en: Mehmed II
+  native: false
+  sub: politician
+  desc: 奥斯曼苏丹。1453年指挥攻占君士坦丁堡，更名伊斯坦布尔并定都，成为穆斯林世界最强大君主；通过减税与引进意大利工匠促进工业贸易复苏，1465年敕建托普卡皮宫，并建加农炮铸造厂、委奥班铸大土耳其射石炮。
+  core:
+  - - dates
+    - 在位1451—1481年（本章作1453—1481，疑误）
+  - - works
+    - 攻占君士坦丁堡、托普卡皮宫
+  tags:
+  - 奥斯曼
+  - 苏丹
+  src:
+  - - 575
+    - 575
+  - - 579
+    - 581
+  - - 615
+    - 617
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - topkapi-palace
+    - creator_of
+    - 1465年敕建托普卡皮宫
+  - - ottoman-empire
+    - associated_institution
+    - 攻占君士坦丁堡并定都的苏丹
+  su:
+  - su-11
+  - su-12
+  uncertainty: 本章所记在位年“1453—1481”疑误，应为1451—1481（见 translation_issues）。
+- t: term
+  slug: iznik-tile
+  title: 伊兹尼克陶瓷（Iznik pottery and tiles）
+  en: Iznik pottery and tiles
+  native: false
+  sub: vessel_type
+  desc: 16世纪安纳托利亚小镇伊兹尼克的陶瓷与搪瓷产品。塞利姆一世遣七百工匠赴伊斯坦布尔与伊兹尼克开发本土陶瓷以抗衡中国波斯瓷；瓷砖用松绿、珊瑚红、硬蓝等色，饰几何与宫廷花卉图案，大量用于宫殿与清真寺，苏丹艾哈迈德清真寺（1609—1616）尤为显眼，后因皇室令工坊迁走而衰落。
+  core:
+  - - period
+    - 16世纪
+  - - use
+    - 宫殿与清真寺瓷砖
+  tags:
+  - 奥斯曼
+  - 陶瓷
+  - 瓷砖
+  src:
+  - - 593
+    - 597
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - ottoman-empire
+    - located_at
+    - 安纳托利亚的皇家陶瓷产地
+  - - saz-style
+    - influenced_by
+    - 瓷砖纹饰采用沙阿·库鲁的saz风格
+  su:
+  - su-11

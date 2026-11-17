@@ -1,6 +1,6 @@
 ---
-title: "青铜方鼎（Bronze square ding）"
-name_en: "Bronze square ding"
+title: 青铜方鼎（Bronze square ding）
+name_en: Bronze square ding
 type: work
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,58 @@ primary_theme: C.1
 secondary_themes: []
 role_in_theme: key_work
 topic_memberships:
-  - topic: topics/materials-tools-and-techniques.md
-    role: key_work
-    primary: true
-hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。"
-sub_type: "metalwork"
+- topic: topics/materials-tools-and-techniques.md
+  role: key_work
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。
+sub_type: metalwork
 tags:
-- "work vs term"
-- "边界例举"
-- "第2章"
-- "外部补足"
+- work vs term
+- 边界例举
+- 第2章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第2章。"
-    location: "第2章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch2
-      chapter_id: ch2
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
+  location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch2
+    chapter_id: ch2
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+  location: 第2章 早期文明（行 188-188）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch02-early-civilizations
+    source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
+    chapter_id: ch02-early-civilizations
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+  location: 第2章 早期文明（行 192-194）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch02-early-civilizations
+    source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
+    chapter_id: ch02-early-civilizations
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: terms/ding-vessel.md
+  relation_type: variant_of
+  note: 方鼎为方腹四足、鼎口两耳的鼎之变体，表面饰人物肖像、抽象纹饰和兽面
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
+- target: procedures/bronze-piece-mold-casting.md
+  relation_type: uses_procedure
+  note: 商朝青铜方鼎以范铸法浇铸（图2.10，公元前16世纪）
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
 ---
 ## 描述
 
@@ -53,10 +78,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/materials-tools-and-techniques.md（key_work）
 - role_in_theme: key_work
+- topic_memberships: topics/materials-tools-and-techniques.md（key_work）；topics/industrial-production-and-craft.md（representative_work）
 - scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - [鼎（器型）](../terms/ding-vessel.md)：类型名与具体方鼎分离。
@@ -65,6 +89,8 @@ evidence_status: source_backed
 ## 外部补足
 
 - National Museum of China, "Houmuwu square cauldron (ding)", https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/201911/t20191121_172579.html（2026-11-11 读取；确认尺寸、重量、纹饰与铭文）。
+- [鼎（Ding）](../terms/ding-vessel.md)（变体于：方鼎为方腹四足、鼎口两耳的鼎之变体，表面饰人物肖像、抽象纹饰和兽面）
+- [青铜范铸（Bronze piece-mold casting）](../procedures/bronze-piece-mold-casting.md)（使用方法：商朝青铜方鼎以范铸法浇铸（图2.10，公元前16世纪））
 
 ## 验证状态
 
@@ -77,3 +103,4 @@ evidence_status: source_backed
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，第2章。
 2. National Museum of China. "Houmuwu square cauldron (ding)." Accessed 2026-11-11. https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/201911/t20191121_172579.html.
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。

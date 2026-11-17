@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch24-western-southern-europe",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md",
+      "sha256": "sha256:905e4b4703096393b88de46405f4bf1985317850c07ee299cd9faa2c39070dbd"
+    }
+  ],
+  "input_fingerprint": "sha256:14157d683187377ff05fa9e9564c24215ec36e34f740a48c2da8aa0a34efa43d",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 956,
+    "scope_lines_reviewed": 956
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:14157d683187377ff05fa9e9564c24215ec36e34f740a48c2da8aa0a34efa43d",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "institutions/vank.md",
+      "terms/amsterdam-school.md",
+      "persons/gerrit-rietveld.md",
+      "persons/theo-van-doesburg.md",
+      "persons/piet-zwart.md",
+      "institutions/philips.md",
+      "institutions/ptt-dutch-post.md",
+      "institutions/isad-la-cambre.md",
+      "terms/seven-arts.md",
+      "persons/sigfried-giedion.md",
+      "persons/max-bill.md",
+      "persons/richard-paul-lohse.md",
+      "persons/ernst-keller.md",
+      "institutions/fad-spain.md",
+      "institutions/gatepac.md",
+      "persons/josep-renau.md",
+      "persons/eleftherios-venizelos.md",
+      "institutions/sivitanidios-school.md"
+    ],
+    "enriched_units": [
+      "henry-van-de-velde",
+      "de-stijl",
+      "de-stijl-magazine",
+      "new-typography",
+      "jan-tschichold",
+      "photomontage",
+      "photography",
+      "poster",
+      "el-lissitzky",
+      "barcelona-pavilion",
+      "futura-typeface",
+      "francisco-franco"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:990f84f44a285e67354a37261e91ba41df520c478ff343c31336d35693165133",
+    "semantic-units.jsonl": "sha256:dc5e45de8ad542decf7a4fc805af2ebac6263c3bf0616530bc92854213dcc2a8",
+    "candidate-ledger.jsonl": "sha256:2df65f4a51a933dbefcbb2d7be9f0cbdee00596ae45583027c4dc77bb81a7d69",
+    "summary.md": "sha256:3eec0b46dbf465b7763c36b85d8759ba48cfd982120bb2f3f1bdaa04ed886c22"
+  }
+}

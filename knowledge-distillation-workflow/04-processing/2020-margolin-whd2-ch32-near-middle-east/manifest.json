@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch32-near-middle-east",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md",
+      "sha256": "sha256:c130ce2f4296e575e3f0f04b6b3ed4339584c5272ac2bd1dd3ad8794d5445b55"
+    }
+  ],
+  "input_fingerprint": "sha256:5f61cd49e02cefd2d1ec41fbe802e5d047948448d46968b13df79f8d63d5e979",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 27,
+    "source_blocks_reviewed": 27,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 1263,
+    "scope_lines_reviewed": 1263
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:5f61cd49e02cefd2d1ec41fbe802e5d047948448d46968b13df79f8d63d5e979",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "places/turkey.md",
+      "persons/mustafa-kemal-ataturk.md",
+      "institutions/sumerbank.md",
+      "persons/ihap-hulusi-gorey.md",
+      "events/izmir-international-fair.md",
+      "institutions/misr-bank.md",
+      "institutions/misr-egyptian-airlines.md",
+      "publications/al-hilal.md",
+      "places/palestine.md",
+      "institutions/bezalel-school-of-arts-and-crafts.md",
+      "persons/boris-schatz.md",
+      "persons/ze-ev-raban.md",
+      "persons/charles-robert-ashbee.md",
+      "events/levant-fair.md",
+      "persons/arieh-el-hanani.md",
+      "persons/franz-krausz.md",
+      "places/tel-aviv.md",
+      "places/iran.md",
+      "persons/reza-shah.md",
+      "publications/iran-e-emruz.md",
+      "places/syria.md",
+      "places/lebanon.md"
+    ],
+    "enriched_units": [
+      "ottoman-empire",
+      "egypt",
+      "eric-gill",
+      "grete-schutte-lihotzky",
+      "frankfurt-kitchen",
+      "john-ruskin",
+      "william-morris",
+      "el-lissitzky"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:c9f2f5e18fd2cb05eaf514026e55c8edf9711a5aab8865ffdc725d94a776eb0d",
+    "semantic-units.jsonl": "sha256:a4c0477a5c11822fbcb7bce0e9f8ef5178d18d51a19491fc1cfd118e7739aaee",
+    "candidate-ledger.jsonl": "sha256:874f76880e9a2c7e6576bb3f4af54967fac226897bd36d1d83404ff432109a35",
+    "summary.md": "sha256:0ecbbf771dda348777d628ad4ff15bb625076312363d0feef1cfe0f53b671110"
+  }
+}

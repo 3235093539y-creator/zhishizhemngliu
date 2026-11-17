@@ -1,6 +1,6 @@
 ---
-title: "埃及（Egypt）"
-name_en: "Egypt"
+title: 埃及（Egypt）
+name_en: Egypt
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,40 +10,86 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: geographical_context
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "place vs polity"
-- "边界例举"
-- "第2章"
-- "第32章"
+- place vs polity
+- 边界例举
+- 第2章
+- 第32章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第2章。"
-    location: "第2章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch2
-      chapter_id: ch2
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第32章。"
-    location: "第32章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch32
-      chapter_id: ch32
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
+  location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch2
+    chapter_id: ch2
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
+  location: 第32章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch32
+    chapter_id: ch32
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+  location: 第2章 早期文明（行 101-105）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch02-early-civilizations
+    source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
+    chapter_id: ch02-early-civilizations
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 137-179）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 181-262）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 4
 evidence_status: source_backed
+relations:
+- target: terms/hieroglyphs.md
+  relation_type: host_of
+  note: 埃及人设计的象形文字系统最早可追溯至公元前3100年左右第一王朝早期
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
+- target: terms/pharaoh.md
+  relation_type: ruled_by
+  note: 埃及经济由国家控制，其统治者是法老
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
+- target: institutions/misr-bank.md
+  relation_type: contains
+  note: 1920年由政府出资设立、创办近20家企业的银行
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: publications/al-hilal.md
+  relation_type: contains
+  note: 在开罗出版并成为首个大众画报的杂志
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: institutions/misr-egyptian-airlines.md
+  relation_type: contains
+  note: 1932年由埃及银行创办的国家航空公司
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
 ---
 
 ## 描述
@@ -63,13 +109,16 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）
 - role_in_theme: geographical_context
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [象形文字（Hieroglyphs）](../terms/hieroglyphs.md)（主办：埃及人设计的象形文字系统最早可追溯至公元前3100年左右第一王朝早期）
+- [法老（Pharaoh）](../terms/pharaoh.md)（统治者为：埃及经济由国家控制，其统治者是法老）
+- [埃及银行（Bank Misr）](../institutions/misr-bank.md)（包含：1920年由政府出资设立、创办近20家企业的银行）
+- [《新月》（Al-Hilal）](../publications/al-hilal.md)（包含：在开罗出版并成为首个大众画报的杂志）
+- [埃及航空公司（Misr Egyptian Airlines）](../institutions/misr-egyptian-airlines.md)（包含：1932年由埃及银行创办的国家航空公司）
 
 ## 验证状态
 
@@ -82,3 +131,5 @@ evidence_status: source_backed
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。

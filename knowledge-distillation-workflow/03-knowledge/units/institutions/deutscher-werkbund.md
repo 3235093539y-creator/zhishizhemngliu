@@ -43,14 +43,63 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 331-331）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 121-121）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 13-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 112-112）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 144-144）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 162-162）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 196-196）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 12
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -60,6 +109,8 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
 - topic: topics/industrial-production-and-craft.md
+  role: key_institution
+- topic: topics/design-history-institutionalization.md
   role: key_institution
 relations:
 - target: events/form-ohne-ornament-exhibition-1924.md
@@ -90,6 +141,26 @@ relations:
   relation_type: overlaps_with
   note: 魏玛年代重心转为政治意味更淡薄的现代主义表达
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: movements/arts-and-crafts-movement.md
+  relation_type: influenced_by
+  note: 穆特修斯赴英考察艺术与手工艺成就，回国后促成制造联盟1907年建立
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: institutions/salon-des-arts-menagers.md
+  relation_type: overlaps_with
+  note: 两者都充当制造商与消费者之间的媒介
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: institutions/svenska-slojdforeningen.md
+  relation_type: influenced
+  note: 制造联盟理念经波尔森重塑瑞典手工艺与设计协会的方向
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: persons/gregor-paulsson.md
+  relation_type: influenced
+  note: 波尔森旅德期间吸收穆特修斯与制造联盟思想
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: series/milan-triennale.md
+  relation_type: associated_institution
+  note: 1930年三年展德国展区展示德国艺术与工业融合成就
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Deutscher Werkbund
 language_original: en
@@ -113,7 +184,7 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
+- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -124,6 +195,11 @@ translation_status: source_established
 - [赫尔曼·穆特修斯（Hermann Muthesius）](../persons/hermann-muthesius.md)（相关人物：创立中的领导者）
 - [彼得·贝伦斯（Peter Behrens）](../persons/peter-behrens.md)（相关人物：最早加入的领先设计师之一）
 - [现代主义（Modernism）](../movements/modernism.md)（交叠于：魏玛年代重心转为政治意味更淡薄的现代主义表达）
+- [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（受影响于：穆特修斯赴英考察艺术与手工艺成就，回国后促成制造联盟1907年建立）
+- [家居艺术沙龙（Salon des Arts Ménagers）](../institutions/salon-des-arts-menagers.md)（交叠于：两者都充当制造商与消费者之间的媒介）
+- [瑞典手工艺与设计协会（Svenska Slöjdföreningen）](../institutions/svenska-slojdforeningen.md)（影响：制造联盟理念经波尔森重塑瑞典手工艺与设计协会的方向）
+- [格雷戈尔·波尔森（Gregor Paulsson）](../persons/gregor-paulsson.md)（影响：波尔森旅德期间吸收穆特修斯与制造联盟思想）
+- [米兰三年展（Milan Triennale）](../series/milan-triennale.md)（相关机构：1930年三年展德国展区展示德国艺术与工业融合成就）
 
 ## 验证状态
 
@@ -137,3 +213,7 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+7. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+10. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+12. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

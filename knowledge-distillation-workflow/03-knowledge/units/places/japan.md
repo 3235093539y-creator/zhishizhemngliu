@@ -1,6 +1,6 @@
 ---
-title: "日本（Japan）"
-name_en: "Japan"
+title: 日本（Japan）
+name_en: Japan
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,40 +10,107 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: geographical_context
+- topic: topics/industrial-production-and-craft.md
+  role: historical_context
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "place vs polity"
-- "边界例举"
-- "第36章"
-- "第32章"
+- place vs polity
+- 边界例举
+- 第36章
+- 第32章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第36章。"
-    location: "第36章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch36
-      chapter_id: ch36
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第32章。"
-    location: "第32章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch32
-      chapter_id: ch32
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第36章。
+  location: 第36章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch36
+    chapter_id: ch36
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
+  location: 第32章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch32
+    chapter_id: ch32
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 96-106）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 114-120）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 417-483）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 120-122）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 136-138）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 162-164）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 5
 evidence_status: source_backed
+relations:
+- target: places/china.md
+  relation_type: influenced_by
+  note: 铁器、汉字、儒学与雕版印刷均自中国传入
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: publications/tale-of-genji.md
+  relation_type: associated_work
+  note: 平安时代宫廷文学《源氏物语》
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: terms/ukiyo-e.md
+  relation_type: associated_work
+  note: 18世纪中叶浮世绘黄金时期
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: persons/e-w-godwin.md
+  relation_type: influenced
+  note: 戈德温的盎格鲁-日本家具风格源于对日本美学的抽象运用
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: persons/walter-crane.md
+  relation_type: influenced
+  note: 克兰玩具书插图显示与日本版画的密切关系
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
 ---
 
 ## 描述
@@ -63,13 +130,16 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）
 - role_in_theme: geographical_context
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）；topics/industrial-production-and-craft.md（historical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [中国（China）](../places/china.md)（受影响于：铁器、汉字、儒学与雕版印刷均自中国传入）
+- [《源氏物语》（The Tale of Genji）](../publications/tale-of-genji.md)（相关作品：平安时代宫廷文学《源氏物语》）
+- [浮世绘（Ukiyo-e）](../terms/ukiyo-e.md)（相关作品：18世纪中叶浮世绘黄金时期）
+- [爱德华·威廉·戈德温（E. W. Godwin）](../persons/e-w-godwin.md)（影响：戈德温的盎格鲁-日本家具风格源于对日本美学的抽象运用）
+- [瓦尔特·克兰（Walter Crane）](../persons/walter-crane.md)（影响：克兰玩具书插图显示与日本版画的密切关系）
 
 ## 验证状态
 
@@ -82,3 +152,6 @@ evidence_status: source_backed
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第36章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+8. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。

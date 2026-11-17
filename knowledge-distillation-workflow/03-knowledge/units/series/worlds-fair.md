@@ -41,14 +41,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 261-267）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: events/1851-crystal-palace-exhibition.md
@@ -59,6 +66,10 @@ relations:
   relation_type: associated_work
   note: 世博会是工业时代国家展示产品的机制
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/alvar-aalto.md
+  relation_type: associated_person
+  note: 阿尔瓦·阿尔托设计1937巴黎与1939纽约世博芬兰馆
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
 ---
 
 ## 描述
@@ -85,6 +96,7 @@ relations:
 
 - [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（例证：1851年万国工业博览会是第一届世界博览会）
 - [工业革命（Industrial Revolution）](../periods/industrial-revolution.md)（相关作品：世博会是工业时代国家展示产品的机制）
+- [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（相关人物：阿尔瓦·阿尔托设计1937巴黎与1939纽约世博芬兰馆）
 
 ## 验证状态
 
@@ -97,3 +109,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。

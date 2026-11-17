@@ -1,6 +1,6 @@
 ---
-title: "米兰三年展（Milan Triennale）"
-name_en: "Milan Triennale"
+title: 米兰三年展（Milan Triennale）
+name_en: Milan Triennale
 type: series
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,25 +10,70 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: evidence_event
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: evidence_event
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。"
-sub_type: "exhibition_series"
+- topic: topics/print-and-exhibition-culture.md
+  role: evidence_event
+  primary: true
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+- topic: topics/design-definition-boundary.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
+sub_type: exhibition_series
 tags:
-- "待人工统一口径"
-- "边界例举"
-sources: []
+- 待人工统一口径
+- 边界例举
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 123-123）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 151-155）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 175-181）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 196-196）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: low
 consensus: tentative
-source_count: 0
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: unverified
-disambiguation: "series / event / venue / organizer"
+disambiguation: series / event / venue / organizer
+relations:
+- target: persons/gio-ponti.md
+  relation_type: associated_person
+  note: 庞蒂长期担任三年展管理者
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: persons/edoardo-persico.md
+  relation_type: associated_person
+  note: 佩西科组织1936年第六届三年展
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: institutions/deutscher-werkbund.md
+  relation_type: associated_institution
+  note: 制造联盟在三年展组织德国展区
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 ---
 
 ## 描述
@@ -49,13 +94,14 @@ disambiguation: "series / event / venue / organizer"
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）
 - role_in_theme: evidence_event
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）；topics/design-definition-boundary.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [吉奥·庞蒂（Gio Ponti）](../persons/gio-ponti.md)（相关人物：庞蒂长期担任三年展管理者）
+- [厄多纳多·佩西科（Edoardo Persico）](../persons/edoardo-persico.md)（相关人物：佩西科组织1936年第六届三年展）
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：制造联盟在三年展组织德国展区）
 
 ## 验证状态
 
@@ -67,3 +113,4 @@ disambiguation: "series / event / venue / organizer"
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》中译本（章节待补）。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

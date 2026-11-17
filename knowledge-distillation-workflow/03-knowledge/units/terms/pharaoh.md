@@ -1,6 +1,6 @@
 ---
-title: "法老（Pharaoh）"
-name_en: "Pharaoh"
+title: 法老（Pharaoh）
+name_en: Pharaoh
 type: term
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,47 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: term_anchor
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: term_anchor
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "role"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: term_anchor
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: role
 tags:
-- "person vs term"
-- "边界例举"
-- "第2章"
-- "外部补足"
+- person vs term
+- 边界例举
+- 第2章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第2章。"
-    location: "第2章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch2
-      chapter_id: ch2
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
+  location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch2
+    chapter_id: ch2
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+  location: 第2章 早期文明（行 101-103）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch02-early-civilizations
+    source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
+    chapter_id: ch02-early-civilizations
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: places/egypt.md
+  relation_type: ruler_of
+  note: 法老作为埃及统治者控制国家经济，国家扶持民用项目、工艺工坊和官僚机构
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
 ---
 
 ## 描述
@@ -55,10 +69,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（term_anchor）
 - role_in_theme: term_anchor
+- topic_memberships: topics/empires-colonies-and-nation-states.md（term_anchor）；topics/design-under-political-economy.md（term_anchor）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - [埃及](../places/egypt.md)：法老作为统治者与埃及地理/文明实体分离；`ruled_by` / `ruler_of` 待建。
@@ -66,6 +79,7 @@ evidence_status: source_backed
 ## 外部补足
 
 - Wikipedia, "Pharaoh", https://en.wikipedia.org/wiki/Pharaoh（2026-11-11 读取正文与参考文献；用于补足词源、王权角色与时间范围）。
+- [埃及（Egypt）](../places/egypt.md)（统治：法老作为埃及统治者控制国家经济，国家扶持民用项目、工艺工坊和官僚机构）
 
 ## 验证状态
 
@@ -81,3 +95,4 @@ evidence_status: source_backed
 3. Gardiner, Alan H. *Egyptian Grammar*. 3rd ed., 1957, pp. 71–76.
 4. Wilkinson, Toby A. H. *Early Dynastic Egypt*. 2001.
 5. Shaw, Garry J. *The Pharaoh: Life at Court and on Campaign*. 2012.
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。

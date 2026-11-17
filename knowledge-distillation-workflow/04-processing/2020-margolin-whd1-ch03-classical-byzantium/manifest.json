@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch03-classical-byzantium",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md",
+      "sha256": "sha256:30843c62408e5558c68df9d0abf18c2cd17038a3c9c71c107beb8b3cbc903195"
+    }
+  ],
+  "input_fingerprint": "sha256:58638ea6fa0d09fa9439c74a776f8466ab3e228ddcb01961448d01f461a36705",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 21,
+    "source_blocks_reviewed": 21,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 182,
+    "scope_lines_reviewed": 182
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:58638ea6fa0d09fa9439c74a776f8466ab3e228ddcb01961448d01f461a36705",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/polykleitos.md",
+      "persons/plutarch.md",
+      "persons/exekias.md",
+      "persons/philon-of-byzantium.md",
+      "persons/ctesibius.md",
+      "persons/archimedes.md",
+      "persons/hero-of-alexandria.md",
+      "works/doryphoros.md",
+      "terms/klismos.md",
+      "works/aeolipile.md",
+      "works/water-mill.md",
+      "works/portland-vase.md",
+      "works/gundestrup-cauldron.md",
+      "procedures/glassblowing.md",
+      "terms/libelli.md",
+      "terms/roman-shop-sign.md",
+      "terms/greek-alphabet.md",
+      "terms/roman-alphabet.md",
+      "terms/roman-capital-scripts.md",
+      "terms/la-tene-culture.md",
+      "terms/migration-period.md",
+      "terms/etruscans.md",
+      "polities/roman-empire.md",
+      "polities/byzantine-empire.md",
+      "places/constantinople.md",
+      "places/pompeii.md",
+      "publications/mechanike-syntaxis.md"
+    ],
+    "enriched_units": [
+      "parthenon",
+      "trireme",
+      "craftsman"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b2b7beaa9d02c38c41ebf146eb494ce365366aed43962d9f2329540d09ac6b12",
+    "semantic-units.jsonl": "sha256:e2692cea5d9e3d8b6f1f28361c5a44d46ac2b18b9f2c119e1f2d8a3f78d2adbf",
+    "candidate-ledger.jsonl": "sha256:12aa2e1fe721f1f2a052c985746933dfc1db1b6145d593533b00add213e3757b",
+    "summary.md": "sha256:dc1759f4040a578db033fd10a286cd1a8385dd79e8017c26d9645b3d2ec8e18f"
+  }
+}

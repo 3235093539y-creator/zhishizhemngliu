@@ -1,0 +1,1046 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch03-classical-byzantium
+  volume: 1
+  chapter_no: 3
+  chapter_zh: 第3章 古典时期和早期拜占庭
+  pkg_file: ch03-classical-byzantium.md
+  file_prefix: ch03
+  translation_issues:
+  - 第2行'(公元前 900 元元 800)'应为'公元前900—公元800'，'元元'为明显排校错误。
+  - 第28行句末'不仅是一名技艺精湛的陶'被图版截断，第34行行首残留'49 器技师'（页码残留混入正文）。
+  - 第40行'他们的设'被截断，接第46行'计基于结构元素之间的关系'；第132行'在它矗'句末截断。
+  - '''克里斯莫斯椅（kismos）''应为 klismos，原文括注拼写疑误。'
+  - '''古讷斯楚普大锅（Gundestrip Cauldron）''通译贡德斯特鲁普大锅（Gundestrup Cauldron），拼写与译名均误。'
+  - '''伊特鲁亚人（Etruscans）''（第14行）与''伊楚利亚人（Etruscans）''（第104行）同一对象前后译名不一。'
+  - 第66行'并率先使用拉丁字母'句意含混（希腊人先于罗马使用该字母系统？），疑译文逻辑损伤。
+  - 第104行'将字母表中字母数量由24个缩减至23个'：拉丁字母早期数量通行说法为21个，待核。
+  - 第84行波特兰花瓶定年'公元前1世纪'与图3.05图注'5-25年'（公元后）不一致。
+  - 第82行'这种风格在1500年前就预示着18世纪下半叶洛可可建筑装饰艺术风格的盛行'——'1500年前'表述歧义（应为'早于其约1500年'）。
+  - 第144行文献综述'《希腊古典时期贸易和工业》（Trade and Industry in Classical Greece and Alison Burford）'书名与作者名粘连，显系编排错误。
+  - 第69行图3.04图注'查士丁尼大帝门楣……公元前538年'：查士丁尼在位为公元6世纪，'公元前538年'应为公元538年（或另有所指），纪年矛盾。
+  debt:
+  - 柏拉图《理想国》、伯里克利、菲狄亚斯、欧弗洛尼奥斯、阿玛西斯、罗慕路斯·奥古斯都、亚当·卢卡斯、康斯坦丁大帝等人物未建档，史实保留于语义单元。
+  - 床弩炮/轻弩炮/蝎式弩、投石器、龟盾攻城车、攻城槌、X型折叠椅、克尔利斯椅（sella curulis）、安色尔字体（uncials）、库迈字母、哈尔斯塔特文化、萨珊王朝星月币、维苏威火山爆发（79年）、赫库兰尼姆古城等未单独建档。
+  - 文献综述所引霍伯、伯福德、阿米蒂奇、福布斯、黑德里克、霍奇思、克兰兹伯格、佩西、威尔森、桑普森等书目未建 KU。
+  - 欧洲铁器时代/罗马铁器时代/日耳曼铁器时代的分期叙述含较多断代细节，待与考古学标准分期核对。
+  acceptance_note: 已通读全文182行并逐块核对行号；正文两处截断与多处译名问题已记入 translation_issues。
+blocks:
+- - 3
+  - 章题与年代范围
+- - 21
+  - 简介：希腊罗马的手艺人地位、发明观念与帝国扩张
+- - 25
+  - 希腊手工艺品：图像在公共交流中的角色
+- - 33
+  - 陶艺画家、器型与署名
+- - 35
+  - 陶绘技术、题材与公共记录功能
+- - 39
+  - 希腊家具：克里斯莫斯椅
+- - 47
+  - 图3.02与希腊家具美学、X型折叠椅
+- - 51
+  - 希腊发明家：菲隆、特西比乌斯、阿基米德、希罗
+- - 61
+  - 图3.03、奴工问题、攻城机器与船舶建造
+- - 66
+  - 希腊文字
+- - 71
+  - 图3.04：铭文
+- - 74
+  - 罗马工艺品：水力与生产技术
+- - 79
+  - 军备工厂与军工生产
+- - 83
+  - 罗马日用工艺与家具
+- - 91
+  - 玻璃制品、波特兰花瓶与图3.05
+- - 98
+  - 罗马标识与商店符号
+- - 103
+  - 海报 libelli 与庞贝公告
+- - 117
+  - 罗马碑文、造字师与字体：图3.06/3.07
+- - 128
+  - 欧洲铁器时代及大迁徙时期
+- - 139
+  - 拜占庭：君士坦丁堡、市徽与菲隆
+- - null
+  - 参考文献与文献综述
+semantic_units:
+- id: su-1
+  blocks:
+  - ch03-b01
+  - ch03-b02
+  summary: 大约公元前8世纪到公元5世纪间希腊和罗马经历兴盛衰亡。两种文明对器物制造者之间的关系有更一致的认知：所有设计或制造物品的群体都被视为手艺人（希腊语称'banausoi'），从建筑师、雕刻家、工程师、陶艺画家到修鞋匠皆是；但希腊人和罗马人均不重视手艺人，因其从事体力而非脑力工作——柏拉图在《理想国》中说手工劳作压垮身体、呆板生活摧毁思想；普鲁塔克则称有天分的年轻人不会渴望成为伟大艺术家。大多数工匠是奴隶或被解放的奴隶，但希腊手工匠人作为统一阶层获得身份认同（'器物制造者'）。希腊人最早认识到有必要对艺术和科技进行阐释，发明作为设计新事物的独特思想活动出现；罗马人把工程设计视为发明形式，实现道路、桥梁、沟渠及下水道等大型技术项目。罗马人重实践，公元2世纪帝国从幼发拉底河扩至北非和苏格兰；罗马法律体系为市场经济提供统一清晰框架，严格保护契约与财产，但贸易被视为低等阶层活动。约公元前900年起直至公元476年罗马陷落（罗慕路斯·奥古斯都被废黜），希腊罗马一直是地中海及欧洲最先进的文明，而欧洲其他族群仍以农业和基础工具为主。
+  uncertainty: ''
+- id: su-2
+  blocks:
+  - ch03-b03
+  - ch03-b04
+  - ch03-b05
+  summary: 古希腊社会中图像比文本扮演更重要的角色：古风及古典时期早期民众读写能力弱，图像在公共交流中作用尤大，阿里斯托芬、亚里士多德等作家也参考店铺上方公共标示牌的图像。雕像以物化形式塑造公共价值、树立行为典范。另一重要视觉形象创造者是陶艺画家：双耳瓶为带凸起把手的大体量圆形贮存容器，大酒壶似水壶，基里克斯（kylix）为颈短面宽的水杯（约前540年阿玛西斯所绘马厩场景基里克斯）。陶艺家与画家通常在容器上署名，有时为同一人（埃克塞基亚斯兼具陶艺家与画家身份），欧弗洛尼奥斯等则仅为画家。陶艺画家须与化妆土（泥土和水的混合物）打交道，烧制前几乎看不清图案、烧制后才显现颜色；早期在红色陶器上绘黑色图形，后变为黑色陶器上绘红色图形。题材包括神话场景（阿亚克斯、赫拉克勒斯的功绩）与日常生活（妇女聚于公共水井、匠人铸造铜像）；陶器肩负记录公众生活的功能，直到希腊晚期读写能力发展后书籍才取而代之，陶器上的神话故事随之减少直至消失。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch03-b06
+  - ch03-b07
+  summary: 希腊家具中只有执政官等权贵才能拥有仪式用椅，但出现了新式椅子：克里斯莫斯椅（klismos，中译括注'kismos'疑误）为与女性相关的轻便座椅。希腊早期为座椅形制进行大量实验，直到公元前5世纪实现规格统一；克里斯莫斯椅为居家舒适和美观而非仪式设计，从弧形椅背到曲形椅腿比例精巧，反映希腊人对结构元素间平衡美的关注（同样体现于帕特农神庙）。希腊设计师（家具设计师与建筑师）注重朴素之美并具哲学含义：设计基于结构元素之间的关系，而非仪式性构件或显示权力的建筑装饰；从克里斯莫斯椅可见美的观念已同叙事功能分离。其他家具类型包括板凳、沙发、床头柜、小桌子及婴儿高脚椅；X型折叠椅与埃及早期椅子相似、造型简单，据希腊作家记载其轻便或因奴隶需为主人外出携带。克里斯莫斯椅和X型折叠椅体现设计美学萌芽：功能与外形联系、装饰依附于结构、形态倾向流线型。
+  uncertainty: kismos 拼写疑误（见 translation_issues）。
+- id: su-4
+  blocks:
+  - ch03-b08
+  - ch03-b09
+  summary: 希腊发明家引入力学基本原理并尝试水、空气和风能等新能源，制造齿轮、螺丝、杠杆等基础机械装置。拜占庭的菲隆（约前280—前220年）最著名；亚历山大的特西比乌斯（前285—前222年）撰写第一本压缩空气论著并制造第一台气泵；阿基米德（前287—前212年）发现并提出机械原理，创造杠杆秤、滑轮组及蜗杆等模型；亚历山大的希罗（约10—70年）为重要理论家及多产实验者，著《气体力学》《折光仪》《弹弩》《力学》，描述螺旋压榨机榨橄榄油与红酒，设想风轮（风力驱动设备雏形）与汽转球（aeolipile/希罗引擎：带底部热源的蓄水池与两喷嘴旋转球，蒸汽喷出产生助推力）——许多学者视其为早期蒸汽机。理论型发明家为机械装置构思新理论并据此设计设备，理论与产品制造的分离是发明史上变革性时刻；作者认为若非观点未被拓展，可把这些理论型发明家视为早期的设计研究人员，但希腊人和罗马人均未重视发明创造。古典学者曾讨论大量奴工是否阻碍了省力机器发明。希腊人制造大量攻城机器（投石器、龟盾攻城车、攻城槌）后被罗马人采用改进；因生活与海息息相关，船舶建造技术亦达较高水平，大量借鉴腓尼基人和埃及人的早期设计（尤其三排桨座战船）。
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch03-b10
+  - ch03-b11
+  summary: 希腊受教育阶层在文本创作领域极其活跃，高水平哲学论述依赖音标字母。约公元前1000年早期希腊人采用腓尼基字母并传播至周围城邦，把一些腓尼基语辅音变成元音，约公元前400年编制成为全希腊通用标准的字母表。与腓尼基人的粗糙记号不同，希腊石刻家开发了结构对称的字母；到公元2世纪希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字，书写于莎草纸手稿（也可见于木板、蜡板或泥板）。起初希腊人像腓尼基人一样从右到左书写，后调换书写顺序。
+  uncertainty: 第66行'率先使用拉丁字母'句意含混（见 translation_issues）。
+- id: su-6
+  blocks:
+  - ch03-b12
+  - ch03-b13
+  - ch03-b14
+  - ch03-b15
+  - ch03-b16
+  - ch03-b17
+  - ch03-b18
+  summary: 罗马人日常生活中保留早期生产技术痕迹（铸造家用锡器的黏土模具、铸造开放式船只的石模）；相比希腊人更有意识地开发利用水力——据亚当·卢卡斯，2世纪前半叶直轮水磨在罗马帝国广泛应用，工业上用于锯木厂、切割大理石及锻造厂制铁。罗马人倾向创制战争用品：公元前100年之前在锡拉库扎、雷焦等城建大规模装甲工厂，后迁至金属矿山附近；金工铁匠忙于盾牌、宝剑、头盔等军工（克罗斯比·加勒特青铜阅兵头盔带自然主义面具，面甲似年轻男性面庞、头盔似弗吉尼亚无边便帽，象征从专制中获得自由）。罗马工程师发展各种弹射器（床弩炮、马车驱动的轻弩炮、单人操作的蝎式弩）。日用工艺品范围远超早期文明：金属工匠常用黄铜、锡、铁，罗马人最先认识铁的真正价值（铸战剑），锡多用于家用器具；铸造后经车床反转及切割，用模具制造器物成为批量生产小件物品的基本方式。罗马陶器未在叙事绘画面取得实质发展，家具缺乏希腊的哲学使命感而更添浮华装饰（为富人设计的青铜雕刻长沙发饰动物头或美娜德与萨提尔半身像，预示18世纪洛可可风格）；公务家具克尔利斯椅（sella
+    curulis）为X型折叠椅。玻璃制品再兴：公元前1世纪玻璃吹制技术发明彻底改变生产——融化玻璃由内而外吹胀成型，有时置于模具中塑形；罗马人还精通玻璃切削浮雕，公元前1世纪的波特兰花瓶为紫罗兰双耳瓶覆白色玻璃层、雕刻倾斜女性与裸体男性画面（不带特定神话指涉，罗马人倾向以愉悦图案代替神话故事）。视觉传播进一步发展：商人把特定图形作象征性标志（灌木表酒馆、山羊表奶制品、拉磨骡子表面包师），可能由专业标识画家绘制，见于庞贝与赫库兰尼姆废墟（涂色或石质、赤陶浮雕）；约公元70年酒馆标识描绘搬运双耳壶的奴隶与酒神巴克斯踩葡萄，赫库兰尼姆有带鞋丘比特的手绘鞋匠标志；某些标识采用叙事性策略。被称为
+    libelli 的罗马海报用于宣传在售地产、公布潜逃债务人及招领失物，由专业文字书写员书写于便笺并张贴于柱上；公元79年维苏威火山爆发后庞贝废墟房屋和商店墙壁上留有公共浴室开业、选举、商品广告及斗剑表演等公告，但便笺传播效果受限。公共纪念碑上的皇家碑文以方形大写字母记录庆祝军事胜利：负责文字排布的'造字师'（ordinator）先用画笔把字母画在石头上、石匠再雕刻成型，早期罗马字母已具形式美感；王室碑文刻于赞美王权的公共古迹、字母较大、书写雕刻形态优美。罗马字母曾被称为库迈字母，从希腊文字系统西方样式发展而来，经伊特鲁亚人采用发展，古罗马人进一步发展并缩减字母数量，中世纪又添加字母构成现今26个字母；除方块大写字母外还有方形大写字体（capitalis
+    quadrata）与简写大写字体（capitalis rustica）两种非正式字体，见于庞贝和赫库兰尼姆墙壁告示。
+  uncertainty: 波特兰花瓶定年、字母数量等见 translation_issues。
+- id: su-7
+  blocks:
+  - ch03-b19
+  - ch03-b20
+  - ch03-b21
+  summary: 考古学家据材质把欧洲铁器时代分为前罗马时期和罗马时期：奥地利哈尔斯塔特遗址出土作为陪葬品的铁剑和匕首，其文化以青铜容器、头盔、盾牌、马饰及内部复杂曲线图案（含动物植物形象）的青铜、铁、金制品为特点。之后的拉坦诺文化（前450年—公元1年，后被罗马帝国征服）器物见于爱尔兰、英国、法国、西班牙、奥地利部分地区，凯尔特人和高卢人属其族群；代表器物为拉坦诺后期金属制品古讷斯楚普大锅（Gundestrup，出土于丹麦希默兰半岛，发源地存争议，前1世纪，带浮雕面板、希腊神灵头像及野猪、狗、飞马等形象）。5世纪罗马衰落时铁器使用已扩展至欧洲大部；罗马铁器时代特指斯堪的纳维亚、德国北部及荷兰；其后的日耳曼铁器时代即欧洲民族大迁徙时期（自罗马衰落绵延至约公元800年），来自东部的游牧民族（西哥特、东哥特、汪达尔、法兰克、盎格鲁-撒克逊、匈奴人等）将精力用于战争，部分族群定居并形成基本政治体系，引领欧洲中世纪到来；丹麦划艇和木质货车亦属该时期。好战游牧民族打磨宝剑、匕首、头盔、盾牌等武器，工具制造无大发展，亦制玻璃容器，但不关注哲学、科学或艺术。拜占庭作为罗马帝国的延伸达到与希腊罗马匹敌的水平：据史料前667年希腊殖民者建城并以国王'拜占斯'命名，因占据欧亚间有利位置起初是贸易城市；康斯坦丁大帝于330年在此重建皇宫，337年其去世后城市更名君士坦丁堡，延续千年至1453年奥斯曼土耳其进攻。拜占庭以星星和新月为市徽（可追溯至苏美尔时期，波斯萨珊王朝先将其做在硬币上）；基督教建筑与教会艺术盛行，工程亦受重视。希腊工程师菲隆（约前280—前220年）编撰《力学纲要》，旨在将力学一般原理用于修建港口、制造大炮、建造堡垒及制作机械玩具等特定工程；他在《气体力学》中首次述及水磨，还设想弩的链条装置、流体动力卡纵装置（盥洗盆自动出水）及右手持酒壶的类人自动装置（杯子放左手即激发倾倒并按预期水酒混合）——依据基础机械原理设想多种应用方式，是物质世界建构多样化手工艺品综合思考的早期案例。文献综述列出霍伯、伯福德、阿米蒂奇、福布斯、黑德里克、霍奇思、克兰兹伯格与珀塞尔、佩西、威尔森、桑普森等关于希腊罗马匠人、工程史与广告史的著作。
+  uncertainty: 古讷斯楚普大锅译名、图3.04纪年见 translation_issues。
+kus:
+- t: work
+  slug: parthenon
+  title: 帕特农神庙（Parthenon）
+  en: Parthenon
+  src:
+  - - 10
+    - 10
+  - - 38
+    - 38
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - klismos
+    - overlaps_with
+    - 希腊人对结构元素间平衡美的关注同时体现于克里斯莫斯椅与帕特农神庙的设计
+- t: term
+  slug: trireme
+  title: 三排桨座战船（Trireme）
+  en: Trireme
+  src:
+  - - 60
+    - 60
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+  rel:
+  - - phoenicians
+    - influenced_by
+    - 希腊船舶建造大量借鉴腓尼基人和埃及人的早期设计，尤其是三排桨座战船
+- t: term
+  slug: craftsman
+  title: 工匠（Craftsman）
+  en: Craftsman
+  src:
+  - - 6
+    - 10
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  dim: B
+  theme: B.1
+  role: term_anchor
+  rel:
+  - - exekias
+    - associated_person
+    - 陶艺画家埃克塞基亚斯等署名匠人属希腊统一的'器物制造者'阶层
+- t: person
+  slug: polykleitos
+  title: 波留克列特斯（Polykleitos）
+  en: Polykleitos
+  sub: artist
+  desc: 希腊雕塑家，设计了比例匀称的执矛人（Doryphoros）；普鲁塔克将其与菲狄亚斯并列为希腊大艺术家的例子。奥林匹亚亦有一位列特斯。生卒年本章未给出（待核）。
+  core:
+  - - known_for
+    - 执矛人（比例匀称的典范）
+  tags:
+  - 希腊雕塑
+  - 比例法则
+  src:
+  - - 10
+    - 10
+  - - 18
+    - 18
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - doryphoros
+    - creator_of
+    - 波留克列特斯设计了比例匀称的执矛人
+  su:
+  - su-1
+- t: person
+  slug: plutarch
+  title: 普鲁塔克（Plutarch）
+  en: Plutarch
+  sub: scholar
+  desc: 罗马年代史编撰者。曾写道一个有天分的年轻人不会渴望成为一个伟大的艺术家（即便看过雕塑家菲狄亚斯或波留克列特斯的作品），因为艺术家不能仅通过艺术作品给人带来愉悦感就该获得尊重——该记载是罗马社会轻视艺术及手工艺品的例证。生卒年本章未给出（待核）。
+  core:
+  - - source_value
+    - 手艺人社会地位的史学记载
+  tags:
+  - 罗马史学
+  - 匠人地位
+  src:
+  - - 18
+    - 18
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: key_person
+  rel:
+  - - craftsman
+    - has_subject
+    - 普鲁塔克的记载论及希腊罗马手艺人的社会地位
+  su:
+  - su-1
+- t: person
+  slug: exekias
+  title: 埃克塞基亚斯（Exekias）
+  en: Exekias
+  sub: craftsman
+  desc: 希腊陶艺家兼画家，在陶器容器上署名的匠人之例——既是陶艺家也是画家；与之相对，欧弗洛尼奥斯（Euphronios）或以首字母缩写A.D.署名者只是画家。活跃年代本章未给出（待核）。
+  core:
+  - - identity
+    - 陶艺家兼画家（署名匠人）
+  tags:
+  - 希腊陶绘
+  - 署名制度
+  src:
+  - - 26
+    - 26
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  dim: D
+  theme: D.1
+  role: key_person
+  rel:
+  - - craftsman
+    - member_of
+    - 埃克塞基亚斯属希腊统一的手艺人阶层（banausoi/器物制造者）
+  su:
+  - su-2
+- t: person
+  slug: philon-of-byzantium
+  title: 拜占庭的菲隆（Philon of Byzantium）
+  en: Philon of Byzantium
+  sub: engineer
+  desc: 希腊工程师、最早的一批机械装置理论家（约公元前280—公元前220年），希腊发明家中最著名者。编撰大型力学著作《力学纲要》，旨在将力学一般原理用于军事及民用工程（修建港口、制造大炮、建造堡垒及制作机械玩具）；《气体力学》中首次述及水磨，还设想弩的链条装置（使弓不断射箭）、流体动力卡纵装置（盥洗盆自动出水）及右手持酒壶、可自动斟酒混合水酒的类人自动装置——依据基础机械原理设想多种应用方式，是综合思考的早期案例。
+  core:
+  - - dates
+    - 约前280—前220年
+  - - works
+    - 《力学纲要》《气体力学》
+  - - devices
+    - 水磨、连发弩、自动侍酒装置
+  tags:
+  - 希腊工程
+  - 力学理论
+  - 自动装置
+  src:
+  - - 48
+    - 48
+  - - 136
+    - 138
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - mechanike-syntaxis
+    - author_of
+    - 菲隆编撰《力学纲要》
+  - - ctesibius
+    - associated_person
+    - 与特西比乌斯、希罗同为希腊理论型发明家
+  su:
+  - su-4
+  - su-7
+- t: person
+  slug: ctesibius
+  title: 亚历山大的特西比乌斯（Ctesibius）
+  en: Ctesibius
+  sub: inventor
+  desc: 希腊发明家（公元前285—公元前222年），撰写了第一本关于压缩空气的论著，并制造了第一台气泵。
+  core:
+  - - dates
+    - 前285—前222年
+  - - achievements
+    - 第一部压缩空气论著、第一台气泵
+  tags:
+  - 希腊发明
+  - 气动技术
+  src:
+  - - 48
+    - 48
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - philon-of-byzantium
+    - associated_person
+    - 与菲隆、希罗同为构思机械新理论并设计设备的希腊理论型发明家
+  su:
+  - su-4
+- t: person
+  slug: archimedes
+  title: 阿基米德（Archimedes）
+  en: Archimedes
+  sub: inventor
+  desc: 最初以数学家闻名（公元前287—公元前212年），发现并提出机械原理，并依此创造杠杆秤、滑轮组以及使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。古典学者曾讨论大量奴工是否阻碍了他和希罗所发明的省力机器的应用。
+  core:
+  - - dates
+    - 前287—前212年
+  - - devices
+    - 杠杆秤、滑轮组、蜗杆
+  tags:
+  - 希腊科学
+  - 机械原理
+  src:
+  - - 48
+    - 48
+  - - 56
+    - 56
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - hero-of-alexandria
+    - associated_person
+    - 其机械原理与新能源设备构想与希罗的发明同属希腊理论发明传统
+  su:
+  - su-4
+- t: person
+  slug: hero-of-alexandria
+  title: 亚历山大的希罗（Hero of Alexandria）
+  en: Hero of Alexandria
+  sub: inventor
+  desc: 希腊重要的理论家及多产的实验者（约10—70年）。论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）；《力学》描述螺旋压榨机压榨橄榄油与萃取红酒，还设想能带动机械部件运转的风轮（风力驱动设备雏形）与汽转球（aeolipile，亦称希罗引擎）——许多学者认为其即早期蒸汽机。
+  core:
+  - - dates
+    - 约10—70年
+  - - works
+    - 《气体力学》《折光仪》《弹弩》《力学》
+  - - devices
+    - 汽转球、风轮、螺旋压榨机
+  tags:
+  - 希腊发明
+  - 蒸汽机先驱
+  - 力学
+  src:
+  - - 48
+    - 48
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - aeolipile
+    - creator_of
+    - 希罗设想汽转球（希罗引擎）
+  su:
+  - su-4
+- t: work
+  slug: doryphoros
+  title: 执矛人（Spear Bearer / Doryphoros）
+  en: Doryphoros
+  sub: monument
+  desc: 波留克列特斯设计的比例匀称的雕塑，与帕特农神庙同为希腊人对创造美好艺术及建筑物骄傲之情的例证。创作年代本章未给出（待核）。
+  core:
+  - - creator
+    - 波留克列特斯
+  - - significance
+    - 希腊比例匀称理想的典范
+  tags:
+  - 希腊雕塑
+  - 比例
+  src:
+  - - 10
+    - 10
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - polykleitos
+    - created_by
+    - 执矛人由波留克列特斯设计
+  - - parthenon
+    - overlaps_with
+    - 同为希腊理想美的代表性例证
+  su:
+  - su-1
+- t: term
+  slug: klismos
+  title: 克里斯莫斯椅（Klismos）
+  en: Klismos
+  sub: other
+  desc: 希腊新式椅子形制，与女性相关的轻便座椅。希腊早期为座椅形制进行大量实验，直到公元前5世纪才实现规格统一；克里斯莫斯椅为居家舒适和美观（而非仪式）设计，从弧形椅背到曲形椅腿所有部分比例精巧，反映希腊人对结构元素间平衡美的关注。从中可见美的观念已同叙事功能分离，设计美学的萌芽：功能与外形联系、装饰性元素依附于结构性设计、形态倾向流线型。中译本括注'kismos'疑为 klismos 拼写之误。
+  core:
+  - - type
+    - 轻便座椅（椅子形制）
+  - - standardization
+    - 前5世纪实现规格统一
+  - - aesthetic
+    - 结构元素间的平衡美
+  tags:
+  - 希腊家具
+  - 椅子形制
+  - 设计美学
+  src:
+  - - 36
+    - 38
+  - - 46
+    - 46
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+  rel:
+  - - parthenon
+    - overlaps_with
+    - 其比例关注与帕特农神庙的设计共通
+  su:
+  - su-3
+- t: work
+  slug: aeolipile
+  title: 汽转球（Aeolipile）
+  en: Aeolipile
+  sub: machine
+  desc: 亚历山大的希罗设想的装置（1世纪），亦称希罗引擎：包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管；热水顺管道流入球体，蒸汽从喷嘴喷出产生助推力使球体滚动。许多学者认为希罗的汽转球就是早期蒸汽机。
+  core:
+  - - inventor
+    - 亚历山大的希罗
+  - - date
+    - 1世纪
+  - - principle
+    - 蒸汽反冲推动旋转
+  tags:
+  - 蒸汽机先驱
+  - 希腊机械
+  - 能源装置
+  src:
+  - - 48
+    - 48
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - hero-of-alexandria
+    - created_by
+    - 由希罗设计（图3.03）
+  su:
+  - su-4
+- t: work
+  slug: water-mill
+  title: 直轮水磨（Vertical water mill）
+  en: Vertical water mill
+  sub: machine
+  desc: 2世纪前半叶开始在罗马帝国被广泛应用的水力机械；在工业方面还被用于锯木厂和切割大理石及锻造厂制铁。据亚当·卢卡斯的研究，罗马人相比希腊人更有意识地开发利用水力。
+  core:
+  - - date
+    - 2世纪前半叶广泛应用
+  - - industrial_uses
+    - 锯木、切割大理石、锻造制铁
+  tags:
+  - 水力机械
+  - 罗马工程
+  src:
+  - - 74
+    - 74
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - roman-empire
+    - located_at
+    - 在罗马帝国境内广泛应用
+  su:
+  - su-6
+- t: work
+  slug: portland-vase
+  title: 波特兰花瓶（Portland Vase）
+  en: Portland Vase
+  sub: glass
+  desc: 公元前1世纪的罗马玻璃器（图3.05图注作5-25年，与正文纪年不一致）：紫罗兰双耳瓶外层覆盖一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面几名裸体男性的画面。画面带神话色彩但人物不具特定性，罗马人倾向以令人愉悦的图案代替特定神话故事。
+  core:
+  - - date
+    - 公元前1世纪（图注作5-25年）
+  - - technique
+    - 吹制加覆层切削浮雕
+  - - iconography
+    - 非特定性神话人物
+  tags:
+  - 罗马玻璃
+  - 切削浮雕
+  src:
+  - - 84
+    - 90
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - glassblowing
+    - uses_procedure
+    - 以公元前1世纪发明的玻璃吹制技术成型，再经玻璃切削制成浮雕
+  su:
+  - su-6
+- t: work
+  slug: gundestrup-cauldron
+  title: 贡德斯特鲁普大锅（Gundestrup Cauldron）
+  en: Gundestrup Cauldron
+  sub: metalwork
+  desc: 拉坦诺文化后期的银制金属器皿，出土于丹麦希默兰半岛，发源地仍极具争议；历史可追溯至公元前1世纪。以一系列带有浮雕图形的面板为特点，每张面板上都有一个希腊神灵的头像，还包括现实生活和神话中的动物形象（野猪、狗和飞马）。中译本作'古讷斯楚普大锅（Gundestrip Cauldron）'，拼写与译名均误。
+  core:
+  - - date
+    - 公元前1世纪
+  - - findspot
+    - 丹麦希默兰半岛
+  - - decoration
+    - 浮雕面板：希腊神灵头像与动物形象
+  tags:
+  - 拉坦诺文化
+  - 银器
+  - 凯尔特艺术
+  src:
+  - - 122
+    - 122
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - denmark
+    - located_at
+    - 出土于丹麦希默兰半岛
+  - - la-tene-culture
+    - instantiates
+    - 被视为拉坦诺文化后期金属制品的鲜明例子
+  su:
+  - su-7
+- t: procedure
+  slug: glassblowing
+  title: 玻璃吹制（Glassblowing）
+  en: Glassblowing
+  sub: craft
+  desc: 公元前1世纪期间发明的玻璃成型工艺，彻底改变了玻璃生产：融化后的玻璃通过由内而外吹胀可被塑造成容器或其他物品，人们有时也将容器置于模具中塑成特殊形状。上一章提及一些学者认为腓尼基人在公元前50年左右发明了该技术。
+  core:
+  - - date
+    - 公元前1世纪
+  - - process
+    - 吹胀成型，亦可入模塑形
+  tags:
+  - 玻璃工艺
+  - 罗马工艺
+  src:
+  - - 84
+    - 84
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  dim: C
+  theme: C.1
+  role: procedure
+  rel:
+  - - portland-vase
+    - procedure_used_by
+    - 该技术用于波特兰花瓶等罗马玻璃器的成型
+  su:
+  - su-6
+- t: term
+  slug: libelli
+  title: 罗马海报（libelli）
+  en: Libelli
+  sub: poster_type
+  desc: 罗马人设计的早期海报，用于公示信息及宣传贩售商品，充当着希伯来人和希腊人熟知的城邦叫卖者的职能：宣传在售地产、公布潜逃债务人及招领失物。通常由专业文字书写员书写在某种材料的便笺上并被张贴于柱子上；因书写于便笺，传播效果受到限制。公元79年维苏威火山爆发后，庞贝废墟的房屋和商店墙壁上发现了类似公告（公共浴室开业、选举、商品广告及斗剑表演）。
+  core:
+  - - function
+    - 公示信息与商品宣传
+  - - writers
+    - 专业文字书写员
+  - - limits
+    - 便笺载体限制传播效果
+  tags:
+  - 早期广告
+  - 海报
+  - 罗马传播
+  src:
+  - - 100
+    - 100
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - roman-shop-sign
+    - overlaps_with
+    - 罗马海报与商店标识同属早期广告与视觉传播形式
+  su:
+  - su-6
+- t: term
+  slug: roman-shop-sign
+  title: 罗马商店标识（Roman shop sign）
+  en: Roman shop sign
+  sub: symbol_type
+  desc: 罗马商人用作象征性标志的特定图形，传达商店、酒馆或商贸系统的特点：灌木表示酒馆，山羊特指奶制品，拉磨的骡子表示面包师；一些街道名亦来源于标识（如'戴帽熊大街'）。可能由专业标识画家绘制；赫库兰尼姆和庞贝废墟中发现的标识一部分涂有颜色，其他由石头或赤陶浮雕制成（约公元70年酒馆标识描绘搬运双耳壶的两名奴隶与酒神巴克斯踩葡萄；赫库兰尼姆有带鞋丘比特的鞋匠标志）。大部分标识代表可辨识的服务或产品，某些采用叙事性策略把产品嵌入故事或情景。各行各业手艺人或商人还会在住宅或店铺外悬挂独有工具标志，墓碑上亦会出现。
+  core:
+  - - examples
+    - 灌木=酒馆、山羊=奶制品、拉磨骡子=面包师
+  - - makers
+    - 专业标识画家
+  - - findspots
+    - 庞贝、赫库兰尼姆
+  tags:
+  - 商店标识
+  - 早期广告
+  - 罗马视觉传播
+  src:
+  - - 94
+    - 98
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - pompeii
+    - located_at
+    - 庞贝与赫库兰尼姆废墟中保存大量此类标识
+  su:
+  - su-6
+- t: term
+  slug: greek-alphabet
+  title: 希腊字母（Greek alphabet）
+  en: Greek alphabet
+  sub: script
+  desc: 约公元前1000年早期希腊人采用腓尼基字母并传播至周围城邦，把一些腓尼基语辅音变成元音，并在公元前400年左右编制字母表，成为整个希腊的通用标准。希腊石刻家开发了结构对称的字母以区别于腓尼基人的粗糙记号；到公元2世纪希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字，书写于莎草纸手稿，也见于木板、蜡板或泥板。起初从右到左书写，后调换顺序。
+  core:
+  - - origin
+    - 采用并改造腓尼基字母（约前1000年）
+  - - standardization
+    - 约前400年编制字母表
+  - - cursive_forms
+    - 安色尔字体（uncials）
+  tags:
+  - 字母文字
+  - 希腊
+  - 书写系统
+  src:
+  - - 64
+    - 66
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - phoenician-alphabet
+    - derived_from
+    - 约公元前1000年采用腓尼基字母并将部分辅音变为元音
+  - - roman-alphabet
+    - predecessor_of
+    - 希腊字母是留给罗马人的极其重要遗产（经伊特鲁亚人）
+  su:
+  - su-5
+- t: term
+  slug: roman-alphabet
+  title: 罗马字母（Roman alphabet）
+  en: Roman alphabet
+  sub: script
+  desc: 曾被称为库迈字母（Cumaean），从希腊文字系统的一种西方样式发展而来；早期罗马统治者伊特鲁亚人采用并发展了这一文字系统，古罗马人进一步发展并用其书写拉丁语——修改某些字母并将字母数量缩减，中世纪又添加字母，最终26个字母构成现今的罗马字母表。在发展的早期阶段罗马字母已具备形式美感，此后字体设计师几乎无法超越。
+  core:
+  - - origin
+    - 库迈字母（希腊文字西方样式）
+  - - transmitters
+    - 伊特鲁亚人
+  - - final_form
+    - 26个字母
+  tags:
+  - 字母文字
+  - 罗马
+  - 字体史
+  src:
+  - - 66
+    - 66
+  - - 104
+    - 114
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - greek-alphabet
+    - derived_from
+    - 由希腊文字系统的西方样式（库迈字母）发展而来
+  - - etruscans
+    - introduced_by
+    - 伊特鲁亚人采用并发展了这一文字系统
+  su:
+  - su-5
+  - su-6
+- t: term
+  slug: roman-capital-scripts
+  title: 罗马大写字体（capitalis quadrata 与 capitalis rustica）
+  en: Roman capital scripts
+  sub: script
+  desc: 罗马人除古罗马方块大写字母外发明的两种用于书面文字的简略字体：方形大写字体（capitalis quadrata）与简写大写字体（capitalis rustica，图3.07维吉尔梵蒂冈抄本）。两种字体均用于非正式交流，见于庞贝和赫库兰尼姆古城墙壁上张贴的告示。皇家碑文则以方形大写字母书写：负责文字排布的'造字师'（ordinator）先用画笔把字母形状画在石头上，石匠再雕刻成型。
+  core:
+  - - variants
+    - capitalis quadrata、capitalis rustica
+  - - use
+    - 非正式交流（庞贝、赫库兰尼姆告示）
+  - - related_role
+    - 造字师（ordinator）
+  tags:
+  - 字体史
+  - 罗马书写
+  - 大写字母
+  src:
+  - - 102
+    - 102
+  - - 116
+    - 116
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - roman-alphabet
+    - variant_of
+    - 两种简略字体是罗马字母的非正式书写变体
+  su:
+  - su-6
+- t: term
+  slug: la-tene-culture
+  title: 拉坦诺文化（La Tène culture）
+  en: La Tène culture
+  sub: period
+  desc: 哈尔斯塔特文化之外的欧洲铁器时代考古学文化，公元前450年至公元1世纪间蓬勃发展，之后被罗马帝国征服。器物见于爱尔兰部分地区、英国、法国、西班牙和奥地利部分地区；凯尔特人和高卢人均属已知族群。手工艺品出口至地中海区域，后期金属制品以贡德斯特鲁普大锅为鲜明例子。
+  core:
+  - - date_range
+    - 前450年—公元1年
+  - - peoples
+    - 凯尔特人、高卢人
+  - - signature_artifact
+    - 贡德斯特鲁普大锅
+  tags:
+  - 铁器时代
+  - 凯尔特
+  - 欧洲考古
+  src:
+  - - 122
+    - 122
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+  rel:
+  - - gundestrup-cauldron
+    - contains
+    - 拉坦诺文化后期金属制品以贡德斯特鲁普大锅为代表
+  su:
+  - su-7
+- t: term
+  slug: migration-period
+  title: 欧洲民族大迁徙时期（Migration Period）
+  en: Migration Period
+  sub: period
+  desc: 罗马铁器时代之后的日耳曼铁器时代。来自东部的游牧民族（凯尔特人、西哥特人、东哥特人、汪达尔人、法兰克人、盎格鲁-撒克逊人及匈奴人）将大部分精力用于战争，持久战事从罗马衰落起绵延到大约公元800年；部分族群最终定居并逐步形成基本政治体系，引领欧洲中世纪的到来。该时期与'中世纪早期'重合；其后为中世纪中期（1000—1300年）及中世纪后期（1300—1453年，与文艺复兴重叠）。好战民族打磨宝剑、匕首、头盔、盾牌等武器，工具制造无大发展，亦制玻璃容器。
+  core:
+  - - date_range
+    - 罗马衰落—约公元800年
+  - - peoples
+    - 西哥特、东哥特、汪达尔、法兰克、盎格鲁-撒克逊、匈奴等
+  - - artifacts
+    - 丹麦划艇、木质货车
+  tags:
+  - 民族大迁徙
+  - 中世纪早期
+  - 铁器时代
+  src:
+  - - 126
+    - 128
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  dim: E
+  theme: E.1
+  role: term_anchor
+  rel:
+  - - roman-empire
+    - overlaps_with
+    - 大迁徙时期自罗马衰落起，部分族群定居形成的基本政治体系成为欧洲中世纪先声
+  su:
+  - su-7
+- t: term
+  slug: etruscans
+  title: 伊特鲁亚人（Etruscans）
+  en: Etruscans
+  sub: ethnic_group
+  desc: 早期罗马统治者，采用并发展了源自希腊文字系统西方样式（库迈字母）的文字系统，为罗马字母的重要传递者。中译本中又作'伊楚利亚人'，前后译名不一。
+  core:
+  - - role
+    - 罗马字母的采用者与发展者
+  tags:
+  - 意大利古族
+  - 书写系统
+  src:
+  - - 14
+    - 14
+  - - 104
+    - 104
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  dim: E
+  theme: E.1
+  role: term_anchor
+  rel:
+  - - roman-empire
+    - predecessor_of
+    - 伊特鲁亚人为早期罗马统治者
+  - - roman-alphabet
+    - associated_work
+    - 其采用发展的字母系统为罗马字母的前身
+  su:
+  - su-1
+  - su-6
+- t: polity
+  slug: roman-empire
+  title: 罗马帝国（Roman Empire）
+  en: Roman Empire
+  sub: empire
+  desc: 罗马人极具实践精神，工程设计远超希腊，把精力投入城镇、桥梁、道路及沟渠等建筑；致力于扩张，到公元2世纪帝国从近东的幼发拉底河扩展至非洲北部、最北至苏格兰。高度发达的罗马法律体系为市场经济提供统一清晰的框架（给予个体商贩合理自由、严格保护契约与财产、裁决纠纷），通过促进遥远生产中心之间的贸易交换发展成广阔贸易区。公元476年罗马陷落、罗慕路斯·奥古斯都被德国侵略者废黜。
+  core:
+  - - peak_extent
+    - 公元2世纪：幼发拉底河至北非、苏格兰
+  - - infrastructure
+    - 道路、桥梁、沟渠、下水道
+  - - fall
+    - 公元476年
+  tags:
+  - 罗马
+  - 帝国
+  - 古代工程
+  src:
+  - - 14
+    - 20
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+  rel:
+  - - byzantine-empire
+    - predecessor_of
+    - 拜占庭作为罗马帝国的延伸
+  - - la-tene-culture
+    - overlaps_with
+    - 拉坦诺文化于公元1年后被罗马帝国征服
+  su:
+  - su-1
+- t: polity
+  slug: byzantine-empire
+  title: 拜占庭帝国（Byzantine Empire）
+  en: Byzantine Empire
+  sub: empire
+  desc: 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。首都君士坦丁堡占据欧洲及亚洲间有利地理位置，延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻。基督教建筑与教会艺术盛行，同时对工程亦十分感兴趣。拥有以星星和新月为标志的市徽（可追溯至苏美尔时期；波斯萨珊王朝先将星月做在硬币上）。
+  core:
+  - - capital
+    - 君士坦丁堡
+  - - duration
+    - 至1453年（奥斯曼进攻）
+  - - emblem
+    - 星星和新月
+  tags:
+  - 拜占庭
+  - 中世纪
+  - 君士坦丁堡
+  src:
+  - - 130
+    - 138
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+  rel:
+  - - roman-empire
+    - successor_of
+    - 作为罗马帝国的延伸发展
+  - - constantinople
+    - has_capital
+    - 君士坦丁堡为其首都
+  - - ottoman-empire
+    - overlaps_with
+    - 1453年奥斯曼土耳其对其发动进攻，帝国终结
+  su:
+  - su-7
+- t: place
+  slug: constantinople
+  title: 君士坦丁堡（Constantinople）
+  en: Constantinople
+  sub: city
+  desc: 据史料记载公元前667年希腊殖民者建城，以希腊国王'拜占斯'（Byzas）之名为其命名（拜占庭）；因占据欧亚间有利地理位置起初是贸易城市。罗马康斯坦丁（君士坦丁）大帝于330年在这里重建皇宫，337年其去世后城市更名为君士坦丁堡，延续千年之久至1453年奥斯曼土耳其进攻。
+  core:
+  - - founded
+    - 前667年（希腊殖民者，以拜占斯命名）
+  - - renamed
+    - 337年更名君士坦丁堡
+  - - end
+    - 1453年奥斯曼进攻
+  tags:
+  - 拜占庭
+  - 君士坦丁堡
+  - 战略要地
+  src:
+  - - 132
+    - 132
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+  rel:
+  - - byzantine-empire
+    - capital_of
+    - 拜占庭帝国首都
+  su:
+  - su-7
+- t: place
+  slug: pompeii
+  title: 庞贝（Pompeii）
+  en: Pompeii
+  sub: site
+  desc: 罗马城市，公元79年维苏威火山爆发使其一片狼藉。废墟中的房屋和商店墙壁上发现了大量罗马公告与早期广告（公共浴室正式开业、选举、商品广告及斗剑表演）以及商店标识，是罗马视觉传播研究的关键遗址；赫库兰尼姆古城的废墟中亦有类似发现。
+  core:
+  - - destruction
+    - 公元79年维苏威火山爆发
+  - - evidence
+    - 墙壁公告、商店标识
+  tags:
+  - 罗马遗址
+  - 早期广告
+  - 考古遗址
+  src:
+  - - 96
+    - 100
+  topics:
+  - - print-and-exhibition-culture
+    - geographical_context
+  dim: D
+  theme: D.1
+  role: geographical_context
+  rel:
+  - - roman-empire
+    - located_at
+    - 庞贝为罗马帝国城市
+  - - roman-shop-sign
+    - associated_work
+    - 废墟中保存大量罗马商店标识与公告
+  su:
+  - su-6
+- t: publication
+  slug: mechanike-syntaxis
+  title: 《力学纲要》（Mechanike Syntaxis）
+  en: Mechanike Syntaxis
+  sub: technical_manual
+  desc: 拜占庭的菲隆编撰的大型力学著作，旨在将力学的一般原理用于特定工程，包括军事及民用项目：修建港口、制造大炮、建造堡垒及制作机械玩具。出版信息本章未给出（待核）。
+  core:
+  - - author
+    - 拜占庭的菲隆
+  - - scope
+    - 军事与民用工程的一般力学原理
+  tags:
+  - 力学著作
+  - 希腊工程
+  src:
+  - - 136
+    - 136
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - philon-of-byzantium
+    - authored_by
+    - 由菲隆编撰
+  su:
+  - su-7

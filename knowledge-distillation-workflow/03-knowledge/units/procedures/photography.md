@@ -1,6 +1,6 @@
 ---
-title: "摄影（Photography）"
-name_en: "Photography"
+title: 摄影（Photography）
+name_en: Photography
 type: procedure
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,41 +10,77 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: procedure
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: procedure
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
-sub_type: "craft"
+- topic: topics/print-and-exhibition-culture.md
+  role: procedure
+  primary: true
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+sub_type: craft
 tags:
-- "待人工统一口径"
-- "边界例举"
-- "第21章"
-- "第11章"
+- 待人工统一口径
+- 边界例举
+- 第21章
+- 第11章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第21章。"
-    location: "第21章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: 2020-margolin-whd2-ch21-weimar
-      chapter_id: ch21
-      chunk_id: null
-      source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第11章。"
-    location: "第11章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch11
-      chapter_id: ch11
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
+  location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    chapter_id: ch21
+    chunk_id: null
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第11章。
+  location: 第11章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch11
+    chapter_id: ch11
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 335-337）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 546-546）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 670-673）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 4
 evidence_status: source_backed
-disambiguation: "procedure / term"
+disambiguation: procedure / term
+relations:
+- target: persons/e-mcknight-kauffer.md
+  relation_type: procedure_used_by
+  note: 考福尔1930年代以摄影与照片蒙太奇作封面与广告
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: institutions/ptt-dutch-post.md
+  relation_type: procedure_used_by
+  note: 1931年起以摄影肖像设计邮票
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: terms/new-typography.md
+  relation_type: associated_work
+  note: 新摄影成为新版面版式的核心素材
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 ---
 
 ## 描述
@@ -65,13 +101,14 @@ disambiguation: "procedure / term"
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（procedure）
 - role_in_theme: procedure
+- topic_memberships: topics/print-and-exhibition-culture.md（procedure）；topics/print-and-exhibition-culture.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [麦克莱特·考福尔（E. McKnight Kauffer）](../persons/e-mcknight-kauffer.md)（方法用于：考福尔1930年代以摄影与照片蒙太奇作封面与广告）
+- [荷兰邮局（PTT）](../institutions/ptt-dutch-post.md)（方法用于：1931年起以摄影肖像设计邮票）
+- [新版式（Die Neue Typographie）](../terms/new-typography.md)（相关作品：新摄影成为新版面版式的核心素材）
 
 ## 验证状态
 
@@ -84,3 +121,5 @@ disambiguation: "procedure / term"
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第11章。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

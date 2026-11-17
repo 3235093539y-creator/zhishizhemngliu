@@ -1,6 +1,6 @@
 ---
-title: "凹版印刷（Intaglio printing）"
-name_en: "Intaglio printing"
+title: 凹版印刷（Intaglio printing）
+name_en: Intaglio printing
 type: procedure
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,25 +10,41 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: procedure
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: procedure
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
-sub_type: "craft"
+- topic: topics/print-and-exhibition-culture.md
+  role: procedure
+  primary: true
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+sub_type: craft
 tags:
-- "待人工统一口径"
-- "边界例举"
-sources: []
+- 待人工统一口径
+- 边界例举
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 194-196）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: low
 consensus: tentative
-source_count: 0
+source_count: 1
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: unverified
-disambiguation: "procedure / term"
+disambiguation: procedure / term
+relations:
+- target: procedures/printing.md
+  relation_type: part_of
+  note: 与凸版相反的凹线拓印技术
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: places/germany.md
+  relation_type: located_at
+  note: 在德国莱茵兰和意大利北部独立出现
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
 ---
 
 ## 描述
@@ -49,13 +65,13 @@ disambiguation: "procedure / term"
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（procedure）
 - role_in_theme: procedure
+- topic_memberships: topics/print-and-exhibition-culture.md（procedure）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [印刷（Printing）](../procedures/printing.md)（部分于：与凸版相反的凹线拓印技术）
+- [德国（Germany）](../places/germany.md)（位于：在德国莱茵兰和意大利北部独立出现）
 
 ## 验证状态
 
@@ -67,3 +83,4 @@ disambiguation: "procedure / term"
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》中译本（章节待补）。
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。

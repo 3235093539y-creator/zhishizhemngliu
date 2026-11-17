@@ -1,0 +1,93 @@
+---
+title: 土耳其（Turkey）
+name_en: Turkey
+type: place
+sub_type: country
+tags:
+- 凯末尔主义
+- 国家主义
+- 进口替代
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 23-73）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
+created: '2026-11-17'
+updated: 2026-11-17
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-17
+review_due: '2027-11-17'
+version: 2
+evidence_status: partially_verified
+primary_domain: world-design-history
+primary_dimension: E
+primary_theme: E.1
+role_in_theme: geographical_context
+topic_memberships:
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
+relations:
+- target: polities/ottoman-empire.md
+  relation_type: successor_of
+  note: 1923年继承帝国核心疆域并废除君主制
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: persons/mustafa-kemal-ataturk.md
+  relation_type: ruled_by
+  note: 1923年起任首任总统并主导改革
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: institutions/sumerbank.md
+  relation_type: contains
+  note: 1930年代监管并新建国营工厂的银行
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+modern_name: Turkey
+name_zh: 土耳其
+translation_status: source_established
+verification_level: L1
+---
+
+## 描述
+
+1923年在奥斯曼帝国废墟上建立的共和国，凯末尔以世俗化、文字拉丁化与国家主义工业政策推动现代化。1930年代以五年计划、苏美尔银行与国营工厂推进进口替代，并以展馆、海报与画报塑造工业国家形象。
+
+## 核心内容
+
+- **founded**: 1923
+- **capital**: 安卡拉
+- **policy**: 国家主义、五年计划、文字拉丁化（1928）
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: E
+- primary_theme: E.1
+- role_in_theme: geographical_context
+- topic_memberships: topics/design-under-political-economy.md（geographical_context）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [奥斯曼帝国（Ottoman Empire）](../polities/ottoman-empire.md)（继起于：1923年继承帝国核心疆域并废除君主制）
+- [穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）](../persons/mustafa-kemal-ataturk.md)（统治者为：1923年起任首任总统并主导改革）
+- [苏美尔银行（Sümerbank）](../institutions/sumerbank.md)（包含：1930年代监管并新建国营工厂的银行）
+
+## 验证状态
+
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Turkey
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。

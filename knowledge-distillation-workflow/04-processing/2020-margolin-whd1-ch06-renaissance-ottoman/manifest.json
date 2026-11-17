@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch06-renaissance-ottoman",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md",
+      "sha256": "sha256:7e574c906b3d1741c3599496c057a602b266de6af3b5a8aec232d77ac52ad33b"
+    }
+  ],
+  "input_fingerprint": "sha256:9fb67552bb913a522d6f63d8995ae8a3daeaa430c6626ec4b29c0a9f58d1aa67",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 28,
+    "source_blocks_reviewed": 28,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 724,
+    "scope_lines_reviewed": 724
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:9fb67552bb913a522d6f63d8995ae8a3daeaa430c6626ec4b29c0a9f58d1aa67",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/johannes-gutenberg.md",
+      "publications/gutenberg-bible.md",
+      "persons/johann-fust.md",
+      "persons/peter-schoffer.md",
+      "persons/nicolas-jenson.md",
+      "persons/aldus-manutius.md",
+      "publications/hypnerotomachia-poliphili.md",
+      "persons/geoffroy-tory.md",
+      "persons/claude-garamond.md",
+      "works/romain-du-roi.md",
+      "persons/william-caxton.md",
+      "persons/ibrahim-muteferrika.md",
+      "terms/saz-style.md",
+      "terms/tughra.md",
+      "works/topkapi-palace.md",
+      "institutions/venetian-arsenal.md",
+      "terms/fluyt.md",
+      "persons/andre-charles-boulle.md",
+      "persons/leonardo-da-vinci.md",
+      "persons/mehmed-ii.md",
+      "terms/iznik-tile.md"
+    ],
+    "enriched_units": [
+      "ottoman-empire",
+      "british-east-india-company",
+      "colonialism",
+      "printing",
+      "letterpress-printing",
+      "intaglio-printing",
+      "standardization",
+      "philip-meggs",
+      "jan-tschichold"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e6ad5fd58b24d7b90c50270596b99d2337adb7e03d3acc9ccbbb397d41450187",
+    "semantic-units.jsonl": "sha256:f48841f22a0bb0bffafb9f13b78e715a322e1806c1eab44451c81882e2810c3b",
+    "candidate-ledger.jsonl": "sha256:6037164b16937bd30c2772a9530508d5e9cecb8dfce0ddf11383e01567ea3ea6",
+    "summary.md": "sha256:29c3921089e42a667237cf21133bbc6b1f592e9f799255b3c2cb70b98b9d5500"
+  }
+}

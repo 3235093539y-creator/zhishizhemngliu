@@ -2,7 +2,7 @@
 title: 工艺美术运动（Arts and Crafts movement）
 name_en: Arts and Crafts Movement
 type: movement
-sub_type: "design_movement"
+sub_type: design_movement
 tags:
 - 设计运动
 - 资本主义内阻力
@@ -21,14 +21,84 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 33-39）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 185-185）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 331-331）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 15-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 175-175）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 75-77）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 335-349）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 554-556）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 63-63）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 67-67）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 12
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,11 +107,43 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+- topic: topics/design-definition-boundary.md
+  role: historical_context
+- topic: topics/design-definition-boundary.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: historical_context
 relations:
 - target: persons/william-morris.md
   relation_type: associated_person
   note: 运动领导者
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: persons/john-ruskin.md
+  relation_type: influenced_by
+  note: 设计师们先是受拉斯金著述影响
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: institutions/deutscher-werkbund.md
+  relation_type: influenced
+  note: 经穆特修斯宣传间接促成1907年制造联盟的建立
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: persons/arttu-brummer.md
+  relation_type: associated_person
+  note: 布鲁诺与艺术和手工艺运动联系紧密
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: institutions/canadian-handicrafts-guild.md
+  relation_type: influenced
+  note: 行会以工艺美术运动的美学与社会议程组织生产
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+- target: places/new-zealand.md
+  relation_type: influenced
+  note: 经英国式艺术学校影响本国手工艺与家居设计
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+- target: persons/ananda-coomaraswamy.md
+  relation_type: associated_person
+  note: 库马拉斯瓦米与阿什比等成员的友谊
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: Arts and Crafts movement
 name_zh: 工艺美术运动
@@ -64,12 +166,17 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-under-political-economy.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）；topics/design-definition-boundary.md（historical_context）；topics/design-definition-boundary.md（term_anchor）；topics/industrial-production-and-craft.md（historical_context）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [威廉·莫里斯（William Morris）](../persons/william-morris.md)（相关人物：运动领导者）
+- [约翰·拉斯金（John Ruskin）](../persons/john-ruskin.md)（受影响于：设计师们先是受拉斯金著述影响）
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（影响：经穆特修斯宣传间接促成1907年制造联盟的建立）
+- [奥托·布鲁诺（Arttu Brummer）](../persons/arttu-brummer.md)（相关人物：布鲁诺与艺术和手工艺运动联系紧密）
+- [加拿大手工艺品行会（Canadian Handicrafts Guild）](../institutions/canadian-handicrafts-guild.md)（影响：行会以工艺美术运动的美学与社会议程组织生产）
+- [新西兰（New Zealand）](../places/new-zealand.md)（影响：经英国式艺术学校影响本国手工艺与家居设计）
+- [阿南达·库马拉斯瓦米（Ananda Kentish Coomaraswamy）](../persons/ananda-coomaraswamy.md)（相关人物：库马拉斯瓦米与阿什比等成员的友谊）
 
 ## 验证状态
 
@@ -81,3 +188,7 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+7. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+10. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+12. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。

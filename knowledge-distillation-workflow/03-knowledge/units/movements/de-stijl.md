@@ -1,44 +1,90 @@
 ---
-title: "风格派（De Stijl）"
-name_en: "De Stijl"
+title: 风格派（De Stijl）
+name_en: De Stijl
 type: movement
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: C
-secondary_dimensions: [D]
+secondary_dimensions:
+- D
 primary_theme: C.1
-secondary_themes: [D.1]
+secondary_themes:
+- D.1
 role_in_theme: term_anchor
 topic_memberships:
-  - topic: topics/industrial-production-and-craft.md
-    role: term_anchor
-    primary: true
-  - topic: topics/print-and-exhibition-culture.md
-    role: term_anchor
-    primary: false
-hierarchy_scope_note: "主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。"
-sub_type: "design_movement"
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+  primary: true
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+  primary: false
+- topic: topics/design-definition-boundary.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
+sub_type: design_movement
 tags:
-- "movement / style / schoo"
-- "边界例举"
-- "第24章"
+- movement / style / schoo
+- 边界例举
+- 第24章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第24章。"
-    location: "第24章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch24
-      chapter_id: ch24
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
+  location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch24
+    chapter_id: ch24
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 59-63）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 71-79）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 98-98）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 4
 evidence_status: source_backed
+relations:
+- target: terms/art-deco.md
+  relation_type: influenced
+  note: 风格派的极简与几何化影响装饰艺术风格
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: persons/le-corbusier.md
+  relation_type: associated_person
+  note: 勒·柯布西耶吸收其几何元素与轴测视图
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: publications/de-stijl-magazine.md
+  relation_type: associated_work
+  note: 以同名期刊传播其理论与形式原则
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: persons/gerrit-rietveld.md
+  relation_type: associated_person
+  note: 红蓝椅与施罗德住宅成为其空间原则的范例
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: institutions/bauhaus.md
+  relation_type: influenced
+  note: 其几何语言经新客观主义影响德国与荷兰功能主义
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 ---
 
 ## 描述
@@ -58,13 +104,16 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/industrial-production-and-craft.md（term_anchor）；topics/print-and-exhibition-culture.md（term_anchor）
 - role_in_theme: term_anchor
+- topic_memberships: topics/industrial-production-and-craft.md（term_anchor）；topics/print-and-exhibition-culture.md（term_anchor）；topics/design-definition-boundary.md（term_anchor）
 - scope_note: 主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [装饰艺术（Art Deco）](../terms/art-deco.md)（影响：风格派的极简与几何化影响装饰艺术风格）
+- [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：勒·柯布西耶吸收其几何元素与轴测视图）
+- [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：以同名期刊传播其理论与形式原则）
+- [格里特·里特维德（Gerrit Rietveld）](../persons/gerrit-rietveld.md)（相关人物：红蓝椅与施罗德住宅成为其空间原则的范例）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：其几何语言经新客观主义影响德国与荷兰功能主义）
 
 ## 验证状态
 
@@ -76,3 +125,5 @@ evidence_status: source_backed
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

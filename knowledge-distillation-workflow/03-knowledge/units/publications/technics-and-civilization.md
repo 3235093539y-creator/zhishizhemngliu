@@ -2,7 +2,7 @@
 title: 《技术与文明》（Technics and Civilization）
 name_en: Technics and Civilization
 type: publication
-sub_type: "monograph"
+sub_type: monograph
 tags:
 - 技术史
 sources:
@@ -13,14 +13,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 21-21）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -29,6 +36,8 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/margolin-global-design-history-project.md
   role: supporting_source
+- topic: topics/design-under-political-economy.md
+  role: representative_work
 relations:
 - target: persons/lewis-mumford.md
   relation_type: authored_by
@@ -55,9 +64,8 @@ name_zh: 《技术与文明》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）；topics/design-under-political-economy.md（representative_work）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [刘易斯·芒福德（Lewis Mumford）](../persons/lewis-mumford.md)（作者为：作者）
@@ -72,3 +80,4 @@ name_zh: 《技术与文明》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。

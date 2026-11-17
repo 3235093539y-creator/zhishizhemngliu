@@ -1,6 +1,6 @@
 ---
-title: "印度（India）"
-name_en: "India"
+title: 印度（India）
+name_en: India
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,86 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: geographical_context
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "place vs polity"
-- "边界例举"
-- "第34章"
-- "外部补足"
+- place vs polity
+- 边界例举
+- 第34章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第34章。"
-    location: "第34章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch34
-      chapter_id: ch34
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
+  location: 第34章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch34
+    chapter_id: ch34
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 124-140）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 357-385）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 14-14）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 5
 evidence_status: source_backed
+relations:
+- target: terms/damascus-steel.md
+  relation_type: source_of
+  note: 印度早在公元200年即产优质钢并远销海外
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: terms/brahmi-script.md
+  relation_type: associated_work
+  note: 婆罗米文为印度第一个文字系统
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: works/taj-mahal.md
+  relation_type: associated_work
+  note: 沙贾汗所建泰姬陵
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: institutions/british-east-india-company.md
+  relation_type: influenced_by
+  note: 莫卧儿统治者让东印度公司掌控国家大部分权力
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: polities/british-india.md
+  relation_type: ruled_by
+  note: 1900—1945年间为英属印度
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
 ---
 
 ## 描述
@@ -53,10 +106,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）
 - role_in_theme: geographical_context
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - [英属印度](../polities/british-india.md)：地理区域与殖民地政权分离；`located_at` / `has_territory` 待建。
@@ -64,6 +116,11 @@ evidence_status: source_backed
 ## 外部补足
 
 - Wikipedia, "India", https://en.wikipedia.org/wiki/India（2026-11-11 读取导言与信息框；用于补足地理、面积、人口与政体事实）。
+- [大马士革钢（Damascus steel）](../terms/damascus-steel.md)（为…之源：印度早在公元200年即产优质钢并远销海外）
+- [婆罗米文（Brahmi script）](../terms/brahmi-script.md)（相关作品：婆罗米文为印度第一个文字系统）
+- [泰姬陵（Taj Mahal）](../works/taj-mahal.md)（相关作品：沙贾汗所建泰姬陵）
+- [英国东印度公司（British East India Company）](../institutions/british-east-india-company.md)（受影响于：莫卧儿统治者让东印度公司掌控国家大部分权力）
+- [英属印度（British India）](../polities/british-india.md)（统治者为：1900—1945年间为英属印度）
 
 ## 验证状态
 
@@ -77,3 +134,6 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
 2. Wikipedia contributors. "India." *Wikipedia*, accessed 2026-11-11. https://en.wikipedia.org/wiki/India.
 3. Office of the Registrar General & Census Commissioner, India. *Census of India 2011*. 2011.
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。

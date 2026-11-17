@@ -2,7 +2,7 @@
 title: 扬·奇肖尔德（Jan Tschichold）
 name_en: Jan Tschichold
 type: person
-sub_type: "designer"
+sub_type: designer
 tags:
 - 新印刷体
 - 德国现代设计
@@ -21,14 +21,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 314-314）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 243-243）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 526-532）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -36,6 +57,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/print-and-exhibition-culture.md
   role: key_person
 relations:
 - target: persons/laszlo-moholy-nagy.md
@@ -50,12 +73,28 @@ relations:
   relation_type: influenced_by
   note: 1923年参观包豪斯展后转向现代设计（见第二卷第21章）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: procedures/type-design.md
+  relation_type: uses_procedure
+  note: 19世纪末新艺术运动改革为其现代罗马字体工作打下基础
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: places/germany.md
+  relation_type: located_at
+  note: 德国排版师
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: terms/new-typography.md
+  relation_type: creator_of
+  note: 发起并系统化新版面运动
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: persons/max-bill.md
+  relation_type: associated_person
+  note: 与比尔在瑞士新版面实践上互为参照
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Jan Tschichold
 language_original: en
 name_zh: 扬·奇肖尔德
 aliases:
-- "扬·奇希霍尔德"
+- 扬·奇希霍尔德
 translation_status: source_established
 ---
 ## 描述
@@ -74,15 +113,18 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/print-and-exhibition-culture.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [拉兹洛·莫霍利·纳吉（László Moholy-Nagy）](../persons/laszlo-moholy-nagy.md)（受影响于：1923年参观魏玛包豪斯展，受莫霍利·纳吉新版式尝试的直接影响（见第二卷第21章））
 - [埃尔·李西茨基（El Lissitzky）](../persons/el-lissitzky.md)（受影响于：李西茨基在柏林出版的《关于两个正方形》《为了声音》等革新专著影响其版式革新（见第二卷第21章））
 - [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（受影响于：1923年参观包豪斯展后转向现代设计（见第二卷第21章））
+- [字体设计（Type design）](../procedures/type-design.md)（使用方法：19世纪末新艺术运动改革为其现代罗马字体工作打下基础）
+- [德国（Germany）](../places/germany.md)（位于：德国排版师）
+- [新版式（Die Neue Typographie）](../terms/new-typography.md)（所创作：发起并系统化新版面运动）
+- [马克斯·比尔（Max Bill）](../persons/max-bill.md)（相关人物：与比尔在瑞士新版面实践上互为参照）
 
 ## 验证状态
 
@@ -96,3 +138,5 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

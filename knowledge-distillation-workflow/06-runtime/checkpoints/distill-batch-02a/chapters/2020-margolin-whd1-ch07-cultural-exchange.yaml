@@ -1,0 +1,1087 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+  volume: 1
+  chapter_no: 7
+  chapter_zh: 第7章 文化的交汇
+  pkg_file: ch07-cultural-exchange.md
+  file_prefix: ch07
+  translation_issues:
+  - 第49行太阳石“直径12英尺（3.657,6米）”：数字格式错乱，应为约3.66米。
+  - 第53行“Chicba”应为 Chicha（奇恰玉米酒）；“Paccba”与“Paccha”前后不一；“Rebbeca Stone Miller”应为 Rebecca；“Icipalli”应作 icpalli。
+  - 第359行“莫卧儿王朝（1556—1707年）”与第9行“莫卧儿王朝（Mughal, 1526—1857年）”纪年矛盾（1556—1707实为阿克巴至奥朗则布）。
+  - 第361行泰姬陵“1632至1648年间”修建与图7.14说明“1632—1653年”纪年不一致。
+  - 第455行“未来的幕府将军丰臣秀吉”：丰臣秀吉从未任幕府将军，侵朝掠印刷设备者虽为秀吉，称谓有误（德川家康才是幕府将军）。
+  - 第421行“座”的注文排版错乱（“$^{2}$”“$^{2}$人$^{2}$”）；“东京的银座”于江户时代语境应作江户。
+  - 第43行“起源于原被称作‘墨西卡’（Mexica）……的玛雅和阿兹特克”：句法混乱，墨西卡为阿兹特克人自称，与玛雅无涉。
+  - 第137行“残酷与正义行径”：语义矛盾，应为“残酷与不义”。
+  - 第385行果阿“临近东南海岸”：果阿位于印度西南海岸，方位有误。
+  - 第149行“危地马拉（Guatamala）”：应为 Guatemala，拼写疑误。
+  - 乔瓦尼·佩奥利：本章作“乔瓦尼·佩奥利（Giovanni Paoli）”，第6章作“乔万尼保利”；Cromberger 第6章译“克罗姆博格”，本章译“克伦伯格”，跨章同物异译。
+  - 第359行“米尔·阿里（出生年不详—1446年）”：卒年与通行的约1556年说矛盾，疑将两位米尔·阿里混同，待核。
+  debt:
+  - 第421行“座（za）”段落排版错乱处的原文还原待核。
+  - 莫卧儿王朝起讫两组纪年（1526—1857／1556—1707）需按原文口径统一。
+blocks:
+- - 1
+  - 章题与卷首图版
+- - 5
+  - 简介：国际贸易、奴隶贸易与殖民扩张
+- - 17
+  - 贝宁王国：奥巴与工匠行会
+- - 23
+  - 非洲工艺传统：性别分工与阿桑特砝码
+- - 31
+  - 非洲家具：头枕、肘椅与埃斯皮孟座椅
+- - 41
+  - 拉丁美洲：征服阿兹特克与印加
+- - 49
+  - 阿兹特克太阳石与制陶
+- - 53
+  - 印加陶器、纺织品与结绳记事
+- - 63
+  - 土著手稿：玛雅古抄本与萨哈贡通志
+- - 73
+  - 图版插页与古阿曼·波马《新历史与好政府》
+- - 139
+  - 美洲的印刷业：墨西哥、利马与各地首印
+- - 153
+  - 美洲殖民地：节题
+- - 155
+  - 第一代美国人：独木舟与圆锥帐篷
+- - 189
+  - 英国殖民者：奴隶工匠与清教徒工具改良
+- - 205
+  - 殖民地家具：威廉-玛丽、安妮女王与温莎椅
+- - 219
+  - 美国殖民地的书籍与报纸：海湾圣诗、卡斯隆体与独立宣言图版
+- - 340
+  - 富兰克林与报纸版式、广告革新
+- - 355
+  - 印度：伊斯兰影响与莫卧儿宫廷工艺
+- - 363
+  - 泰姬陵与印欧家具交汇
+- - 379
+  - 印度造船、白棉布贸易与果阿印刷
+- - 387
+  - 中国：明清陶瓷、家具与李渔
+- - 415
+  - 日本：幕府变迁、座与战国
+- - 429
+  - 宝剑与火枪
+- - 437
+  - 陶瓷：濑户、茶道、乐烧与家纹
+- - 447
+  - 印刷与书法
+- - 479
+  - 日本的贸易与锁国
+- - 485
+  - 朝鲜：金属活字与谚文
+- - null
+  - 参考文献
+semantic_units:
+- id: su-1
+  blocks:
+  - ch07-b01
+  - ch07-b02
+  summary: 1200—1750年间国际贸易网络活跃：欧洲国家寻香料、贩奴隶，殖民主义与贸易扩张同步，巴西归葡萄牙、中南美余部归西班牙，印度因莫卧儿统治者让权于英国东印度公司而渐成殖民地，中国以瓷器行销全球而无领土野心，日本苦于幕府战乱并与西方失联；17世纪后期英国凭科技、企业家与中产阶级市场成为世界霸主。奴隶贸易使非洲丧失大量工业人口，换回布匹、五金、烈酒与火器却无助于其制造业。
+  uncertainty: ''
+- id: su-2
+  blocks:
+  - ch07-b03
+  - ch07-b04
+  - ch07-b05
+  summary: 贝宁王国（今尼日利亚南部）10世纪起即有政治影响，奥巴掌握政权经济；工匠编入行会，居宫殿东侧专区，产品归奥巴所有，以象牙雕、木雕、黄铜青铜铸工闻名。阿桑特王国17世纪控制加纳中南部，都库马西，穆斯林商人带来黄铜容器与几何砝码，18世纪砝码出现谚语动物人物造型。非洲工艺与性别分工紧密（男锻木、女陶织），守传统而少创新。家具方面：头枕最早可追溯至11世纪；1481年葡萄牙人把“肘椅”引入加纳，非洲人大量仿造，或演变为阿桑特的埃斯皮孟座椅（寓意坚固构造与稳定政权）。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch07-b06
+  - ch07-b07
+  - ch07-b08
+  summary: 1519年科尔蒂斯抵墨西哥，1521年特诺奇提特兰陷落、阿兹特克亡；1533年皮萨罗征服印加，次年巴西沦为葡萄牙殖民地。征服带来战乱疾病，土著文明被欧洲农矿取代，殖民者只掠夺金银而无生产意识。阿兹特克太阳石1479年刻成，直径12英尺、重约24吨，中心为太阳神托纳蒂乌，可能用于确立特诺奇提特兰的世界中心地位或作献祭祭台；阿兹特克制陶不用陶轮。印加有Urpu储运酒罐（尖底）、Paccha祭祀灌洒装置与几何纹饰陶器；Icipalli高背椅为蒙特苏马二世宝座。Quipu结绳以颜色与绳结记事，由“结绳官”掌管经济与人口统计，因与印加宗教相连而被西班牙人毁弃。
+  uncertainty: 太阳石尺寸换算、Chicha等拼写疑误（见 translation_issues）。
+- id: su-4
+  blocks:
+  - ch07-b09
+  - ch07-b10
+  summary: 玛雅人约公元5世纪制Huan纸并创带插画的折叠古抄本，多被征服者与教士以异教为由销毁。殖民时期教士留下人种学巨著：萨哈贡以45年写成《新西班牙风物通志》（12章、西语与纳瓦特尔语、2000余幅当地艺术家插图）；秘鲁土著古阿曼·波马·德·阿亚拉著《新历史与好政府》（约1200页、近400幅全页插图），强烈批判西班牙人虐待殖民地人民。
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch07-b11
+  summary: 传播天主教是西班牙殖民印刷的动机。1538年克伦伯格成立新大陆第一家印刷企业，帕布洛1539年抵墨，1540年出第一部书《成人手艺指南》。埃斯皮诺萨为墨西哥第一位铸字工，1571年为莫利纳《西墨双语词典》混用罗马与哥特字体；欧恰特1563—1592年出书，其子梅尔吉奥继承。1584年利马设南美首家出版社（里卡多）；约1613年玻利维亚有耶稣会印刷品；1705年巴拉圭耶稣会印第安人建木版印刷厂；1747年丰塞卡在里约设巴西第一个有据可查的印刷社；1723年古巴哈布雷印《药物的海关费率》；1660年危地马拉有美洲第四家印刷厂。1764年《哈瓦那公报》为古巴第一本期刊，1790年首份报纸出现。
+  uncertainty: ''
+- id: su-6
+  blocks:
+  - ch07-b12
+  - ch07-b13
+  - ch07-b14
+  summary: 1607年英国殖民者到来之前，北美土著已有精巧工艺：桦树皮独木舟（根须缝合、树脂堵缝，战船长至100英尺）与平原印第安圆锥帐篷（兽皮蒙面、顶口排烟、折叠马运）展现先进材料与结构知识，后启发美国帆布独木舟与铝制独木舟及各类帐篷。1619年首批非洲奴隶抵达，南方种植园依赖黑奴工匠（杰尼根四分其劳动关系）。1635年逾两万清教徒移民新英格兰，家庭即工坊，高度自给；移民改良斧头（加重、双刃、弯长柄）与镰刀，以朴素持续的工具改进奠定美洲生产力，重功能轻装饰。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch07-b15
+  - ch07-b16
+  - ch07-b17
+  summary: 殖民地家具：1700年皇家总督引入威廉-玛丽风格（受杰森设计影响），安妮女王风格以希腊罗马式弯腿为特征，温莎椅1725年前后自费城大量仿制并成美国殖民地风格。印刷业：1640年戴在马萨诸塞坎布里奇印出殖民地第一本书《海湾圣诗》；卡斯隆体主导18世纪殖民地印刷并用于《独立宣言》（1776年当列普印制）；殖民地最早《圣经》以阿尔冈昆语印制。1690年哈里斯办首份报纸《国内外公共事件报》，一期即被查封；1704年坎贝尔《波士顿新闻通报》为首份稳定报纸，采双栏与大报头。富兰克林1729年在费城设印刷厂并办《宾夕法尼亚公报》，革新版式（大字号、新行距）、1754年刊政治漫画《加入或灭亡》，并首创分栏留白、分隔线与图片式广告。
+  uncertainty: ''
+- id: su-8
+  blocks:
+  - ch07-b18
+  - ch07-b19
+  - ch07-b20
+  summary: 伊斯兰教8世纪传入印度，催生书法与坚达尼棉织。莫卧儿时期阿克巴建画室，波斯艺术家指导形成莫卧儿细密画，《艾穆孜纳玛》含1400幅图、耗时15年；沙贾汗（1628—1658）尚奢华，1632年起建泰姬陵（白色大理石嵌宝石，书法植物纹饰）。欧洲商人携家具原型令印度工匠仿制，形成印欧“混血”风格（葡萄牙嵌骨象牙、荷兰科罗曼德淡色家具、18世纪英国影响）。古吉拉特邦苏拉特因东印度公司造船而成中心，印度木工手艺优于英国但导航与铁料滞后。calico白棉布畅销英国、威胁毛纺业，英国1720、1721年两颁禁令，反促本土棉纺业取代羊毛。果阿1556年出印度最早印刷品（宗教册子），1679年出葡泰字典，哈雷印刷匠制印度第一套泰米尔金属活字。
+  uncertainty: 莫卧儿纪年、泰姬陵纪年与果阿方位疑误（见 translation_issues）。
+- id: su-9
+  blocks:
+  - ch07-b21
+  summary: 明代官窑陶瓷服务宫廷，钴料多来自波斯，青花风格受波斯影响；1644年清朝建立后青花瓷广泛流行欧洲，清代工匠建成更可控的精细流水线。景德镇为中国最大瓷器产地，模块化分工细至一件瓷器经手70人，装饰由专业工坊以有限母题组合印制，西方商人亦供图样或运素瓷赴欧加彩。明清家具主供内需：宫廷用漆饰螺钿，由内务府管理（类似哥白林厂）；文人崇尚简约内敛，官帽椅为代表。李渔（1611—1680）《闲情偶寄》主张自然是美的源头、陈设应时常变更、穷人亦可装饰，并设计桌炉椅轿一体的“暖椅”。
+  uncertainty: ''
+- id: su-10
+  blocks:
+  - ch07-b22
+  - ch07-b23
+  - ch07-b24
+  summary: 镰仓幕府（1185—1333）后足利尊氏1338年开室町时代，技艺外流；行会“座”由寺院发起、14世纪成势。战国时代织田信长重整经济、开放行会、首将火器用于战事，1576年建六艘铁甲安宅船（史上第一艘铁甲战船）；丰臣秀吉1590年统一，德川家康开德川幕府。朱印船结合西方、日本与中国设计经营东南亚贸易。刀剑方面，抗元经验与战国混战促成打刀取代太刀，终成“大小对刀”。1543年葡萄牙人传入火绳枪，1550年日本已大规模生产。陶瓷：加藤景正约1227年赴华学艺，归国在濑户设厂，为“古陶六都”之首；16世纪茶道勃兴，千利休改良茶道美学并请朝次郎创乐烧茶碗（高温取烧、铅光粗陶）。家纹为单色家族纹章，最古约1100年，15世纪书籍已收250余种。
+  uncertainty: “座”段落排版错乱（见 translation_issues）。
+- id: su-11
+  blocks:
+  - ch07-b25
+  - ch07-b26
+  summary: 11世纪日本寺院始以木版印经；1590年耶稣会在长崎以欧洲印刷机印日语罗马字读物与《平家物语》部分；1593年日本以朝鲜活字印首批书籍，后阳成天皇刊“皇家版本”。德川家康1599—1606年大量印书；本阿弥光悦与角仓素庵在京都嵯峨刊行豪华插图本（云母彩纸），1608年《伊势物语》为活字美学高峰；17世纪50年代活字废弃、木版回归，工序分工细化，18世纪中期彩色雕版印刷普及，促成浮世绘黄金时期（葛饰北斋、安藤广重、东洲斋写乐）。贸易方面，因忌惮天主教，1633—1639年锁国，唯荷兰与中国得通商；1853年佩里来航、1854年《神奈川条约》开国，日本须急追科技。
+  uncertainty: “未来的幕府将军丰臣秀吉”称谓有误（见 translation_issues）。
+- id: su-12
+  blocks:
+  - ch07-b27
+  summary: 朝鲜13世纪早期始用活字，因缺硬木而以金属活字弥补（得益于铸钟造币经验）；现存最早为1377年金属活字《佛教先贤与庄园大师选讲》（直指）。1392年设印刷处；其金属活字早于德国，标志排版印刷术源于东亚。世宗大王（1418—1450）为提升识字率集学者创制，1446年颁行谚文（Hangul），以字块集合成音节，多见于妇女与通俗小说。
+  uncertainty: ''
+- id: su-13
+  blocks:
+  - ch07-b28
+  summary: 文献综述与书目：非洲据西贝尔《非洲家具与室内饰物》；拉美据米勒《中美洲艺术》《安第斯艺术》与奥斯瓦尔德《美洲出版印刷》；美国殖民地据波特《现代黑人艺术》与普罗斯《美国设计伦理》；印度据哈比布、柯沙文与普里奥尔卡；中国据波林纳/汉德勒与杭间/郭秋惠；日本据科尼克基《日本图书》与罗兰论耶稣会出版社。
+  uncertainty: ''
+kus:
+- t: institution
+  slug: british-east-india-company
+  title: 英国东印度公司（British East India Company）
+  en: British East India Company
+  src:
+  - - 9
+    - 9
+  - - 379
+    - 379
+  rel:
+  - - india
+    - located_at
+    - 其造船决定刺激苏拉特成为造船中心
+  - - colonialism
+    - associated_institution
+    - 掌控印度大部分权力，致其沦为殖民地
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  dim: E
+  theme: E.1
+  role: key_institution
+- t: term
+  slug: colonialism
+  title: 殖民主义（colonialism）
+  en: Colonialism
+  src:
+  - - 7
+    - 15
+  - - 43
+    - 47
+  - - 61
+    - 61
+  rel:
+  - - benin-kingdom
+    - influenced
+    - 奴隶贸易与殖民接触改变西非王国
+  - - united-states
+    - influenced
+    - 英属北美殖民地的建立与治理
+  - - quipu
+    - influenced
+    - 西班牙征服者视结绳为皈依障碍而毁弃
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  dim: E
+  theme: E.1
+  role: term_anchor
+- t: polity
+  slug: qing-empire
+  title: 清帝国（Qing Empire）
+  en: Qing Empire
+  src:
+  - - 391
+    - 391
+  - - 403
+    - 403
+  rel:
+  - - blue-and-white-porcelain
+    - associated_work
+    - 清代青花瓷广泛流行于欧洲
+  - - mass-production
+    - uses_procedure
+    - 清代陶瓷工匠建成精细的生产流水线
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+- t: term
+  slug: mass-production
+  title: 批量生产（mass production）
+  en: Mass Production
+  src:
+  - - 391
+    - 393
+  - - 399
+    - 399
+  rel:
+  - - blue-and-white-porcelain
+    - exemplified_by
+    - 一件瓷器多达70名工匠分工的流水线
+  - - standardization
+    - overlaps_with
+    - 模块化装饰母题的组合印制
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  dim: C
+  theme: C.1
+  role: term_anchor
+- t: place
+  slug: china
+  title: 中国（China）
+  en: China
+  src:
+  - - 389
+    - 413
+  rel:
+  - - qing-empire
+    - ruled_by
+    - 1644年清朝建立后瓷器外销欧洲
+  - - jingdezhen
+    - contains
+    - 最大瓷器生产地景德镇
+  topics:
+  - - industrial-production-and-craft
+    - geographical_context
+  dim: C
+  theme: C.1
+  role: geographical_context
+- t: place
+  slug: india
+  title: 印度（India）
+  en: India
+  src:
+  - - 357
+    - 385
+  rel:
+  - - taj-mahal
+    - associated_work
+    - 沙贾汗所建泰姬陵
+  - - british-east-india-company
+    - influenced_by
+    - 莫卧儿统治者让东印度公司掌控国家大部分权力
+  topics:
+  - - industrial-production-and-craft
+    - geographical_context
+  dim: C
+  theme: C.1
+  role: geographical_context
+- t: place
+  slug: japan
+  title: 日本（Japan）
+  en: Japan
+  src:
+  - - 417
+    - 483
+  rel:
+  - - china
+    - influenced_by
+    - 茶、陶瓷技术与文字均受中国影响
+  - - ukiyo-e
+    - associated_work
+    - 18世纪中叶浮世绘黄金时期
+  topics:
+  - - industrial-production-and-craft
+    - geographical_context
+  dim: C
+  theme: C.1
+  role: geographical_context
+- t: place
+  slug: united-states
+  title: 美国（United States）
+  en: United States
+  src:
+  - - 157
+    - 217
+  - - 221
+    - 254
+  rel:
+  - - united-kingdom
+    - influenced_by
+    - 英属殖民地，1776年宣布独立
+  - - colonialism
+    - influenced_by
+    - 殖民统治塑造其早期工艺与印刷业
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  dim: E
+  theme: E.1
+  role: geographical_context
+- t: procedure
+  slug: printing
+  title: 印刷（Printing）
+  en: Printing
+  src:
+  - - 141
+    - 151
+  - - 221
+    - 256
+  - - 385
+    - 385
+  - - 451
+    - 461
+  - - 487
+    - 489
+  rel:
+  - - bay-psalm-book
+    - procedure_used_by
+    - 1640年北美殖民地第一本印刷书
+  - - woodblock-printing
+    - contains
+    - 日本木版印刷为其分支
+  - - casa-de-juan-cromberger
+    - procedure_used_by
+    - 新大陆第一家印刷企业
+  topics:
+  - - print-and-exhibition-culture
+    - procedure
+  dim: D
+  theme: D.1
+  role: procedure
+- t: term
+  slug: blue-and-white-porcelain
+  title: 青花瓷（Blue-and-white porcelain）
+  en: Blue-and-white porcelain
+  native: true
+  sub: vessel_type
+  desc: 明代官窑结合波斯钴料形成的釉下蓝彩风格，1644年清朝建立后广泛流行于欧洲；景德镇以模块化分工生产，装饰由有限母题组合印制，亦销往印度、暹罗、波斯等地，部分带阿拉伯铭文。
+  core:
+  - - dates
+    - 明清两代
+  - - place
+    - 景德镇
+  tags:
+  - 瓷器
+  - 外销瓷
+  - 钴蓝
+  src:
+  - - 389
+    - 399
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - jingdezhen
+    - located_at
+    - 最大生产地
+  - - mass-production
+    - instantiates
+    - 70名工匠分工的流水线产品
+  - - china
+    - part_of
+    - 中国外销瓷代表
+  su:
+  - su-9
+- t: place
+  slug: jingdezhen
+  title: 景德镇（Jingdezhen）
+  en: Jingdezhen
+  native: true
+  sub: city
+  desc: 江西省东北部瓷都，当时中国最大的瓷器生产地；以模块化生产工艺向世界市场供应被统称为“china”的瓷器，装饰多由专业工坊艺术家完成。
+  core:
+  - - significance
+    - 世界瓷器市场供应地
+  tags:
+  - 瓷都
+  - 陶瓷生产
+  src:
+  - - 393
+    - 399
+  dim: C
+  theme: C.1
+  role: geographical_context
+  topics:
+  - - industrial-production-and-craft
+    - geographical_context
+  rel:
+  - - china
+    - located_at
+    - 江西省东北部
+  - - blue-and-white-porcelain
+    - associated_work
+    - 青花瓷主产地
+  su:
+  - su-9
+- t: procedure
+  slug: woodblock-printing
+  title: 雕版印刷（Woodblock printing）
+  en: Woodblock printing
+  native: true
+  sub: printing
+  desc: 日本11世纪起寺院以木版印经；活字印刷于17世纪50年代废弃后，木版因成本与书法字形适配优势回归。德川时代木刻印刷分工为雕版刻工、印刷工、装订工等工序，18世纪中期彩色雕版普及，促成浮世绘。
+  core:
+  - - revival
+    - 17世纪50年代后
+  - - division
+    - 刻工、印刷工、装订工
+  tags:
+  - 木版印刷
+  - 日本
+  - 浮世绘
+  src:
+  - - 451
+    - 451
+  - - 461
+    - 477
+  dim: D
+  theme: D.1
+  role: procedure
+  topics:
+  - - print-and-exhibition-culture
+    - procedure
+  rel:
+  - - printing
+    - part_of
+    - 日本印刷业的主体工艺
+  - - ukiyo-e
+    - procedure_used_by
+    - 彩色木雕印刷促成浮世绘
+  su:
+  - su-11
+- t: polity
+  slug: benin-kingdom
+  title: 贝宁王国（Kingdom of Benin）
+  en: Kingdom of Benin
+  native: false
+  sub: kingdom
+  desc: 埃多语王国，位于今尼日利亚南部，政治影响自10世纪延续至19世纪。最高统治者奥巴掌握政权与经济；工匠编入行会、居于宫殿东侧专区，以象牙雕、木雕、黄铜青铜铸工、织绣闻名，产品归奥巴所有。
+  core:
+  - - dates
+    - 10世纪—19世纪
+  - - ruler
+    - 奥巴（Oba）
+  tags:
+  - 西非
+  - 贝宁铜器
+  - 行会
+  src:
+  - - 15
+    - 21
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel:
+  - - colonialism
+    - influenced_by
+    - 1472年葡萄牙人抵达，奴隶贸易与殖民接触随之而来
+  - - asipim-chair
+    - overlaps_with
+    - 同属西非王权工艺文化圈
+  su:
+  - su-2
+- t: work
+  slug: ashanti-weights
+  title: 阿桑特砝码（Asante gold weights）
+  en: Asante gold weights
+  native: false
+  sub: metalwork
+  desc: 加纳阿桑特王国的黄铜砝码（图7.01，18—19世纪晚期）。最早为正方或长方形、一侧刻几何图案，18世纪出现实用器与贵重器造型及谚语中的动物人物形象；贸易参与者依社会地位与品位配备。
+  core:
+  - - dates
+    - 18—19世纪晚期
+  - - material
+    - 黄铜
+  tags:
+  - 阿桑特
+  - 黄铜
+  - 度量衡
+  src:
+  - - 24
+    - 29
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - asipim-chair
+    - overlaps_with
+    - 同属阿桑特王国工艺
+  su:
+  - su-2
+- t: work
+  slug: asipim-chair
+  title: 埃斯皮孟座椅（Asipim chair）
+  en: Asipim chair
+  native: false
+  sub: furniture
+  desc: 阿桑特王国皇家座椅（图7.02，19世纪晚期/20世纪早期），其名含“坚固的构造”与“稳定的政权”双重寓意。或源于1481年葡萄牙人引入加纳的“肘椅”，非洲人视之为名望权力象征并大量仿造。
+  core:
+  - - dates
+    - 19世纪晚期/20世纪早期
+  - - meaning
+    - 坚固构造与稳定政权
+  tags:
+  - 座椅
+  - 阿桑特
+  - 权力象征
+  src:
+  - - 34
+    - 39
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - colonialism
+    - influenced_by
+    - 欧洲肘椅经殖民接触传入并被仿造
+  - - benin-kingdom
+    - overlaps_with
+    - 同属西非王权座椅文化
+  su:
+  - su-2
+- t: work
+  slug: sun-stone
+  title: 阿兹特克太阳石（Aztec Sun Stone）
+  en: Aztec Sun Stone
+  native: false
+  sub: monument
+  desc: 1479年刻成的巨型圆形玄武岩历法石，直径12英尺、重约24吨，曾在特诺奇提特兰向公众展示。中心为太阳神托纳蒂乌，周围刻月日符号与代表四个纪元的矩形；或用于确立特诺奇提特兰的世界中心地位，或为献祭祭台。
+  core:
+  - - dates
+    - 1479年
+  - - size
+    - 直径12英尺、约24吨
+  tags:
+  - 阿兹特克
+  - 历法
+  - 石刻
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel:
+  - - mexico
+    - located_at
+    - 特诺奇提特兰（今墨西哥城）
+  su:
+  - su-3
+  uncertainty: 用途考古学界未定（宗教活动、世界中心或祭台诸说）。
+- t: term
+  slug: quipu
+  title: 结绳记事（Quipu）
+  en: Quipu
+  native: false
+  sub: tool_type
+  desc: 印加以美洲驼毛或棉纱捻织的彩色结绳记录工具：绳结数量表事件数量，颜色或含非数值信息，或亦含语义信息。由专家“结绳官”（Quipucamayocs）记录经济产出与人口；因与印加宗教相连，被西班牙征服者毁弃。
+  core:
+  - - material
+    - 驼毛、棉纱
+  - - keepers
+    - 结绳官
+  tags:
+  - 印加
+  - 信息记录
+  - 结绳
+  src:
+  - - 55
+    - 58
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - primer-nueva-coronica
+    - subject_of
+    - 图7.03结绳插图载于该书
+  - - colonialism
+    - influenced_by
+    - 被西班牙征服者视为皈依天主教的障碍而毁弃
+  su:
+  - su-3
+- t: publication
+  slug: historia-general-sahagun
+  title: 《新西班牙风物通志》（Historia General de las Cosas de Nueva España）
+  en: La Historia General de las Cosas de Nueva España
+  native: false
+  sub: edited_volume
+  desc: 方济会修士贝尔纳迪奥·德·萨哈贡（1499—1590）以45年整理原生墨西哥文化写成，分12章，用西班牙语与纳瓦特尔语手写，含2000余幅当地艺术家绘制插图，记录阿兹特克礼仪、经济、文化与自然风貌，带有为西班牙入侵辩护的倾向。
+  core:
+  - - author
+    - 贝尔纳迪奥·德·萨哈贡
+  - - illustrations
+    - 2000余幅
+  tags:
+  - 人种学
+  - 手抄本
+  - 墨西哥
+  src:
+  - - 71
+    - 71
+  - - 108
+    - 108
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - mexico
+    - located_at
+    - 记录新西班牙（墨西哥）土著文化
+  - - primer-nueva-coronica
+    - overlaps_with
+    - 同为殖民时期土著文化插图手稿
+  su:
+  - su-4
+- t: publication
+  slug: primer-nueva-coronica
+  title: 《新历史与好政府》（El primer nueva corónica y buen gobierno）
+  en: El primer nueva corónica y buen gobierno
+  native: false
+  sub: monograph
+  desc: 秘鲁土著菲利佩·古阿曼·波马·德·阿亚拉（约1535—约1616）所著编年史，约1200页西班牙语散文（部分用盖丘亚语），含近400幅全页插图，记载安第斯地区起源至早期西班牙统治，强烈批判殖民者的残酷行径。
+  core:
+  - - author
+    - 古阿曼·波马·德·阿亚拉
+  - - illustrations
+    - 近400幅
+  tags:
+  - 编年史
+  - 手抄本
+  - 秘鲁
+  src:
+  - - 58
+    - 58
+  - - 73
+    - 73
+  - - 137
+    - 137
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - historia-general-sahagun
+    - overlaps_with
+    - 同为殖民时期土著视角插图手稿
+  - - quipu
+    - has_subject
+    - 书中载有结绳记事插图（图7.03）
+  su:
+  - su-4
+- t: institution
+  slug: casa-de-juan-cromberger
+  title: 卡萨·德·胡安·克伦伯格出版公司（Casa de Juan Cromberger）
+  en: Casa de Juan Cromberger
+  native: false
+  sub: publisher
+  desc: 1538年由塞维利亚印刷商胡安·克伦伯格创立，为新大陆第一家印刷企业；乔瓦尼·佩奥利（后改名胡安·帕布洛）1539年抵墨经营，1540年发行第一部书《成人手艺指南》，设于墨西哥城。
+  core:
+  - - dates
+    - 1538年创立
+  - - first_book
+    - 《成人手艺指南》（1540）
+  tags:
+  - 印刷
+  - 墨西哥
+  - 殖民出版
+  src:
+  - - 141
+    - 141
+  dim: D
+  theme: D.1
+  role: key_institution
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  rel:
+  - - mexico
+    - located_at
+    - 设于墨西哥城（原特诺奇提特兰）
+  - - printing
+    - uses_procedure
+    - 以欧洲活字印刷服务传教出版
+  su:
+  - su-5
+- t: publication
+  slug: bay-psalm-book
+  title: 《海湾圣诗》（Bay Psalm Book）
+  en: Bay Psalm Book
+  native: false
+  sub: religious_text
+  desc: 1640年由英国锁匠出身的印刷商史蒂芬·戴在马萨诸塞坎布里奇印刷厂印行，为英属北美殖民地印刷的第一本书（图7.11）。
+  core:
+  - - dates
+    - 1640年
+  - - printer
+    - 史蒂芬·戴
+  tags:
+  - 摇篮本
+  - 北美殖民地
+  src:
+  - - 221
+    - 221
+  - - 247
+    - 247
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - united-states
+    - located_at
+    - 马萨诸塞坎布里奇
+  - - printing
+    - uses_procedure
+    - 殖民地印刷业的开端
+  su:
+  - su-7
+- t: work
+  slug: caslon-type
+  title: 卡斯隆体（Caslon type）
+  en: Caslon type
+  native: false
+  sub: typeface
+  desc: 英国雕刻师威廉·卡斯隆设计的罗马字体，18世纪主导英属北美殖民地全部印刷字体，并最终应用于《独立宣言》（1776年当列普印制）；富兰克林的印刷品亦多选用之。
+  core:
+  - - designer
+    - 威廉·卡斯隆
+  - - use
+    - 殖民地印刷、《独立宣言》
+  tags:
+  - 字体
+  - 英国
+  - 美国印刷
+  src:
+  - - 250
+    - 250
+  - - 336
+    - 336
+  - - 342
+    - 342
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - united-kingdom
+    - located_at
+    - 英国设计，主导殖民地印刷
+  - - bay-psalm-book
+    - influenced
+    - 殖民地印刷字体传统的形成背景
+  su:
+  - su-7
+- t: person
+  slug: benjamin-franklin
+  title: 本杰明·富兰克林（Benjamin Franklin）
+  en: Benjamin Franklin
+  native: false
+  sub: publisher
+  desc: 美国发明家、科学家、外交家与印刷商（1706—1790年）。1729年在费城设印刷厂并收购报纸改名《宾夕法尼亚公报》，革新报纸版式（大字号、新行距、三栏大图），1754年刊出或为美国首份政治漫画的《加入或灭亡》，并首创广告分栏留白与图片式广告。
+  core:
+  - - dates
+    - 1706—1790年
+  - - works
+    - 《宾夕法尼亚公报》、《加入或灭亡》
+  tags:
+  - 印刷
+  - 报纸
+  - 广告
+  src:
+  - - 342
+    - 353
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - join-or-die
+    - creator_of
+    - 1754年创作并刊载此政治漫画
+  - - caslon-type
+    - associated_work
+    - 其印刷品巩固卡斯隆体在美国的主导地位
+  - - united-states
+    - located_at
+    - 费城
+  su:
+  - su-7
+- t: work
+  slug: join-or-die
+  title: 《加入或灭亡》（Join, or Die）
+  en: Join, or Die
+  native: false
+  sub: image
+  desc: 富兰克林1754年创作并刊于《宾夕法尼亚公报》的木刻政治漫画，或为美国首份政治漫画：被切成碎块的蛇象征各殖民地，告诫团结是反抗英国的关键（图7.13）。
+  core:
+  - - dates
+    - 1754年
+  - - author
+    - 本杰明·富兰克林
+  tags:
+  - 政治漫画
+  - 木刻
+  - 报纸
+  src:
+  - - 342
+    - 342
+  - - 349
+    - 349
+  dim: D
+  theme: D.1
+  role: representative_work
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  rel:
+  - - benjamin-franklin
+    - created_by
+    - 富兰克林创作
+  - - united-states
+    - located_at
+    - 费城《宾夕法尼亚公报》
+  su:
+  - su-7
+- t: work
+  slug: taj-mahal
+  title: 泰姬陵（Taj Mahal）
+  en: Taj Mahal
+  native: false
+  sub: architecture
+  desc: 沙贾汗为其第三任妻子修建的陵墓，1632年起建于阿格拉（本章正文作至1648年、图版说明作1653年）。白色大理石镶嵌宝石，高耸穹顶与四座尖塔，以书法、植物与抽象图案装饰（伊斯兰教忌拟人形式），动用建筑师、工匠、书法家与成千上万劳力。
+  core:
+  - - dates
+    - 1632—1648/1653年
+  - - patron
+    - 沙贾汗
+  tags:
+  - 莫卧儿建筑
+  - 陵墓
+  src:
+  - - 361
+    - 367
+  dim: E
+  theme: E.1
+  role: representative_work
+  topics:
+  - - design-under-political-economy
+    - representative_work
+  rel:
+  - - india
+    - located_at
+    - 印度北方邦阿格拉
+  su:
+  - su-8
+  uncertainty: 建成纪年正文与图版说明不一（见 translation_issues）。
+- t: term
+  slug: raku-ware
+  title: 乐烧（Raku ware）
+  en: Raku ware
+  native: true
+  sub: vessel_type
+  desc: 制瓦师朝次郎（1516—约1592）应千利休之请创制的手造茶碗：红或黑色陶土、样式粗犷，高温烧至通红取出，于露天或特制容器中冷却形成带铅的光泽；“Raku”意为欣赏、放松。其特殊烧制技术形成日本陶瓷的独特风格。
+  core:
+  - - creator
+    - 朝次郎
+  - - period
+    - 16世纪
+  tags:
+  - 茶道
+  - 陶瓷
+  - 日本
+  src:
+  - - 443
+    - 443
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel:
+  - - sen-rikyu
+    - associated_person
+    - 千利休请制瓦师朝次郎制作
+  - - japan
+    - located_at
+    - 日本茶道陶瓷
+  su:
+  - su-10
+- t: person
+  slug: sen-rikyu
+  title: 千利休（Sen Rikyu）
+  en: Sen Rikyu
+  native: false
+  sub: artist
+  desc: 16世纪日本茶道大师（约1521—1591年），先后为织田信长与丰臣秀吉服务。他构想独立茶室（双入口、低门楣示谦恭）、创极简茶具与石灯庭院，以不对称设计消解完美主义，并请朝次郎制乐烧茶碗，其美学延续至今。
+  core:
+  - - dates
+    - 约1521—1591年
+  - - works
+    - 茶道美学改良、乐烧倡制
+  tags:
+  - 茶道
+  - 日本美学
+  src:
+  - - 441
+    - 443
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel:
+  - - raku-ware
+    - influenced
+    - 其极简美学促成乐烧风格
+  - - japan
+    - located_at
+    - 安土桃山时代日本
+  su:
+  - su-10
+- t: term
+  slug: ukiyo-e
+  title: 浮世绘（Ukiyo-e）
+  en: Ukiyo-e
+  native: true
+  sub: style
+  desc: 日本彩色木雕印刷的世俗画样式，起源于整合插图故事的绘本，后用于戏院单张宣传页与海报；18世纪中叶为黄金时期，代表艺术家有葛饰北斋、安藤广重与东洲斋写乐，描绘城市生活、室内与艺妓肖像。
+  core:
+  - - period
+    - 18世纪中叶黄金期
+  - - artists
+    - 葛饰北斋、安藤广重、东洲斋写乐
+  tags:
+  - 木刻版画
+  - 日本
+  - 彩色印刷
+  src:
+  - - 477
+    - 477
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - woodblock-printing
+    - uses_procedure
+    - 彩色雕版印刷
+  - - japan
+    - located_at
+    - 江户时代日本
+  su:
+  - su-11
+- t: term
+  slug: hangul
+  title: 谚文（Hangul）
+  en: Hangul
+  native: true
+  sub: script
+  desc: 1446年朝鲜世宗大王颁行的拼音字母，为提升民众识字率而集学者创制；不同于希腊罗马字母的线性书写，谚文以字块集合形成音节，其后多用于妇女与通俗小说作家群体。
+  core:
+  - - dates
+    - 1446年颁行
+  - - creator
+    - 世宗大王（召集学者）
+  tags:
+  - 文字系统
+  - 朝鲜
+  src:
+  - - 491
+    - 491
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - china
+    - influenced_by
+    - 以中国书法为书写语言的基础
+  su:
+  - su-12
+- t: person
+  slug: li-yu
+  title: 李渔（Li Yu）
+  en: Li Yu
+  native: true
+  sub: theorist
+  desc: 明清之际文人（1611—1680年），辞官追求美的哲学，兼事园艺、织物与家具。《闲情偶寄》主张自然是美的源头、室内陈设应时常变更、穷人亦能以有用之物装饰，并设计桌炉椅轿一体的“暖椅”。
+  core:
+  - - dates
+    - 1611—1680年
+  - - works
+    - 《闲情偶寄》
+  tags:
+  - 室内设计
+  - 文人美学
+  - 明清
+  src:
+  - - 411
+    - 413
+  dim: B
+  theme: B.1
+  role: key_person
+  topics:
+  - - design-definition-boundary
+    - key_person
+  rel:
+  - - interior-design
+    - influenced
+    - 《闲情偶寄》系统论述室内装饰的原创与实用
+  - - china
+    - located_at
+    - 明清之际中国
+  su:
+  - su-9

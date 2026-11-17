@@ -1,0 +1,83 @@
+{
+  "doc_id": "2020-margolin-whd1-ch10-arts-and-crafts",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md",
+      "sha256": "sha256:cfdba1c273c9c9735ea016f703c238280bed5cff912d5ff46d6f497487aa66a8"
+    }
+  ],
+  "input_fingerprint": "sha256:41627f57d992ed6af98ab7bb9123f0cfce3de8942b1c66451893b4614f87bac2",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 13,
+    "source_blocks_reviewed": 13,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 434,
+    "scope_lines_reviewed": 434
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:41627f57d992ed6af98ab7bb9123f0cfce3de8942b1c66451893b4614f87bac2",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/thomas-carlyle.md",
+      "publications/stones-of-venice.md",
+      "publications/unto-this-last.md",
+      "institutions/pre-raphaelite-brotherhood.md",
+      "works/red-house.md",
+      "persons/philip-webb.md",
+      "institutions/morris-marshall-faulkner-and-co.md",
+      "works/sussex-chair.md",
+      "publications/kelmscott-chaucer.md",
+      "persons/emery-walker.md",
+      "persons/arthur-heygate-mackmurdo.md",
+      "institutions/century-guild.md",
+      "publications/hobby-horse.md",
+      "persons/e-w-godwin.md",
+      "persons/james-mcneill-whistler.md",
+      "works/peacock-room.md",
+      "persons/aubrey-beardsley.md",
+      "persons/walter-crane.md",
+      "persons/c-r-ashbee.md",
+      "institutions/liberty-and-co.md",
+      "persons/william-richard-lethaby.md",
+      "institutions/central-school-of-arts-and-crafts.md"
+    ],
+    "enriched_units": [
+      "william-morris",
+      "john-ruskin",
+      "arts-and-crafts-movement",
+      "kensington-museum",
+      "deutscher-werkbund",
+      "art-nouveau",
+      "thonet",
+      "japan",
+      "1851-crystal-palace-exhibition",
+      "kelmscott-press"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:d796286e30d4c52f27c1c68558a251ed701039b6691bed7e4db298836826fe18",
+    "semantic-units.jsonl": "sha256:e0c743b690bae47b15a85c3d591ba3014b3b4fbd25b7cb1d86861db03c190c79",
+    "candidate-ledger.jsonl": "sha256:8c664d6ea610952e073779d4eb46cfb2007c06a2167aeb03f128558f87cebcdc",
+    "summary.md": "sha256:47fd3ec0b5b964141784b33f087eeeebf6619846d5d240cbeae625d5353eb3c6"
+  }
+}

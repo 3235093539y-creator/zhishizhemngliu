@@ -2,7 +2,7 @@
 title: 阿道夫·希特勒（Adolf Hitler）
 name_en: Adolf Hitler
 type: person
-sub_type: "politician"
+sub_type: politician
 tags:
 - 纳粹
 - 二战
@@ -14,14 +14,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 386-395）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 462-464）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -30,13 +44,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
-relations: []
+- topic: topics/design-under-political-economy.md
+  role: key_person
+relations:
+- target: polities/nazi-germany.md
+  relation_type: associated_institution
+  note: 1933年起任元首
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: institutions/nazi-party.md
+  relation_type: member_of
+  note: 1919年加入德国工人党，后成为纳粹党领袖
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Adolf Hitler
 language_original: en
 name_zh: 阿道夫·希特勒
 aliases:
-- "希特勒"
+- 希特勒
 translation_status: source_established
 ---
 ## 描述
@@ -55,12 +79,13 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（historical_context）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（historical_context）；topics/design-under-political-economy.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（相关机构：1933年起任元首）
+- [纳粹党（Nazi Party）](../institutions/nazi-party.md)（成员：1919年加入德国工人党，后成为纳粹党领袖）
 
 ## 验证状态
 
@@ -73,3 +98,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

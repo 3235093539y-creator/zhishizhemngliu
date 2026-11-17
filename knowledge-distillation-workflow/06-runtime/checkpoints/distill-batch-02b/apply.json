@@ -1,0 +1,82 @@
+{
+  "status": "applied",
+  "chapters": [
+    {
+      "doc_id": "2020-margolin-whd1-ch10-arts-and-crafts",
+      "records": 32,
+      "new": 22,
+      "merged": 10,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch22-france",
+      "records": 28,
+      "new": 19,
+      "merged": 9,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch23-britain",
+      "records": 30,
+      "new": 18,
+      "merged": 12,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch24-western-southern-europe",
+      "records": 30,
+      "new": 18,
+      "merged": 12,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch26-scandinavia",
+      "records": 30,
+      "new": 18,
+      "merged": 12,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch27-italy-germany-ussr-portugal",
+      "records": 30,
+      "new": 17,
+      "merged": 13,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch30-latin-america-chile-argentina",
+      "records": 30,
+      "new": 28,
+      "merged": 2,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch31-commonwealth",
+      "records": 30,
+      "new": 24,
+      "merged": 6,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch32-near-middle-east",
+      "records": 30,
+      "new": 22,
+      "merged": 8,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch34-asia-india-burma",
+      "records": 30,
+      "new": 19,
+      "merged": 11,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd2-ch35-asia-china-siam",
+      "records": 30,
+      "new": 20,
+      "merged": 10,
+      "dangling": []
+    }
+  ]
+}

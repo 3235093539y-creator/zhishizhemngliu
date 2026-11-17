@@ -1,0 +1,89 @@
+---
+title: 奥博利·比亚兹莱（Aubrey Beardsley）
+name_en: Aubrey Beardsley
+type: person
+sub_type: artist
+tags:
+- 书籍插图
+- 日本主义
+- 颓废派
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 166-177）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 327-334）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: D
+primary_theme: D.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/print-and-exhibition-culture.md
+  role: key_person
+relations:
+- target: places/japan.md
+  relation_type: influenced_by
+  note: 日本印刷品中修长的女性形象刺激了其风格
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: institutions/kelmscott-press.md
+  relation_type: associated_institution
+  note: 丹特委托其将凯尔姆斯哥特的书籍装饰风格用于大众读物
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Aubrey Beardsley
+language_original: en
+name_zh: 奥博利·比亚兹莱
+translation_status: source_established
+---
+
+## 描述
+
+英国插图艺术家（1872—1898），受日本版画修长女性形象影响，是19世纪90年代'紫色的十年'新风格的代表。1893年受出版商丹特委托为《亚瑟王之死》绘制插图（因模仿凯尔姆斯哥特风格激怒莫里斯），1894年为王尔德《莎乐美》所作插图更为成功；还担任《黄书》《萨伏依》杂志艺术指导，并为《工作室》设计了第一期封面。
+
+## 核心内容
+
+- **dates**: 1872—1898
+- **works**: 《亚瑟王之死》插图（1893）、《莎乐美》插图（1894）
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: D
+- primary_theme: D.1
+- role_in_theme: key_person
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [日本（Japan）](../places/japan.md)（受影响于：日本印刷品中修长的女性形象刺激了其风格）
+- [凯姆斯科特出版社（Kelmscott Press）](../institutions/kelmscott-press.md)（相关机构：丹特委托其将凯尔姆斯哥特的书籍装饰风格用于大众读物）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第一卷第10章 手工艺理想与艺术运动：英国及其他地区），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。

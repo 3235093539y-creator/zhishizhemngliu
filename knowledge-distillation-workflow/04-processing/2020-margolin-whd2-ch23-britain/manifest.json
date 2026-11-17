@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch23-britain",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md",
+      "sha256": "sha256:b06e70326786ff170645bc9ab732cb25cbcdec8268ab68cb95beeb8505e1ce44"
+    }
+  ],
+  "input_fingerprint": "sha256:101b3bccb7de020a047f0a816a7f575577d466d4b9b0e84c377f8503c210185b",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 19,
+    "source_blocks_reviewed": 19,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 528,
+    "scope_lines_reviewed": 528
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:101b3bccb7de020a047f0a816a7f575577d466d4b9b0e84c377f8503c210185b",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "institutions/empire-marketing-board.md",
+      "persons/stephen-tallents.md",
+      "persons/henry-beck.md",
+      "institutions/society-of-industrial-artists.md",
+      "persons/gordon-russell.md",
+      "persons/serge-chermayeff.md",
+      "persons/wells-coates.md",
+      "institutions/isokon.md",
+      "publications/gorell-report.md",
+      "institutions/council-for-art-and-industry.md",
+      "persons/eric-gill.md",
+      "persons/stanley-morison.md",
+      "works/times-new-roman.md",
+      "institutions/monotype-corporation.md",
+      "persons/e-mcknight-kauffer.md",
+      "institutions/shell-mex.md",
+      "institutions/imperial-airways.md",
+      "works/austin-seven.md"
+    ],
+    "enriched_units": [
+      "frank-pick",
+      "design-and-industries-association",
+      "modernism",
+      "mass-production",
+      "streamlined-design",
+      "london-underground",
+      "poster",
+      "photography",
+      "nikolaus-pevsner",
+      "walter-gropius",
+      "marcel-breuer",
+      "laszlo-moholy-nagy"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:beb869341381fe6eab4815b7b698e27e27b60df7e8577c6440e4b1b6d4a86bb0",
+    "semantic-units.jsonl": "sha256:5f3dc7eb7392c8d6dca8ae8f349535e0ab8e5f69c3ced44b820ffee8eb2e4fbc",
+    "candidate-ledger.jsonl": "sha256:9fd9ee436c56edf17d91bb29f9729eccd6bcc778331e01c6fa4b2472788332f9",
+    "summary.md": "sha256:417d111990f0cdef6005199af51de0af04a526fc66efd00ee70a46d76021c9b6"
+  }
+}

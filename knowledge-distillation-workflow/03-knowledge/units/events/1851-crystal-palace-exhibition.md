@@ -31,14 +31,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+  location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 5-5）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch10-arts-and-crafts
+    source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
+    chapter_id: ch10-arts-and-crafts
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -47,6 +54,8 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: evidence_event
+- topic: topics/print-and-exhibition-culture.md
+  role: historical_context
 relations:
 - target: persons/henry-cole.md
   relation_type: associated_person
@@ -60,6 +69,10 @@ relations:
   relation_type: instantiates
   note: 第一届世界博览会
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: movements/arts-and-crafts-movement.md
+  relation_type: predecessor_of
+  note: 博览会后科尔的设计推动是艺术与手工艺运动兴起的制度背景
+  evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ---
 ## 描述
@@ -79,7 +92,7 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: evidence_event
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/print-and-exhibition-culture.md（historical_context）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -91,6 +104,7 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 - V&A, "The foundation of the V&A's Collections: the Great Exhibition of 1851", https://www.vam.ac.uk/articles/the-great-exhibition-of-1851（2026-11-11 读取；确认日期、组织、建筑、参观/展商数据与遗产）。
 - [水晶宫（Crystal Palace）](../works/crystal-palace.md)（位于：博览会在帕克斯顿设计的水晶宫举行）
 - [世界博览会（World's fair）](../series/worlds-fair.md)（体现：第一届世界博览会）
+- [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（先于：博览会后科尔的设计推动是艺术与手工艺运动兴起的制度背景）
 
 ## 验证状态
 
@@ -105,3 +119,4 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 2. V&A. "The foundation of the V&A's Collections: the Great Exhibition of 1851." Accessed 2026-11-11. https://www.vam.ac.uk/articles/the-great-exhibition-of-1851.
 3. Bryant, Julius. *The Great Exhibition in Art*. V&A Publishing, 2025.
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。

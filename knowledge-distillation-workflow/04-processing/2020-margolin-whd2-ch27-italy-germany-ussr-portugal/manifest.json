@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch27-italy-germany-ussr-portugal",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md",
+      "sha256": "sha256:58751f7da2d278be8bb254d5a11d9c174b60d6c600de6e690c11864687f32792"
+    }
+  ],
+  "input_fingerprint": "sha256:019ca6b44e53ceb8de5030a01afdc609834cefc989652574e4a6c37421ed2531",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 26,
+    "source_blocks_reviewed": 26,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 923,
+    "scope_lines_reviewed": 923
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:019ca6b44e53ceb8de5030a01afdc609834cefc989652574e4a6c37421ed2531",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "terms/futurism.md",
+      "terms/novecento-movement.md",
+      "persons/gio-ponti.md",
+      "persons/giuseppe-terragni.md",
+      "persons/filippo-tommaso-marinetti.md",
+      "persons/edoardo-persico.md",
+      "persons/adriano-olivetti.md",
+      "institutions/fiat.md",
+      "events/mostra-della-rivoluzione-fascista-1932.md",
+      "terms/socialist-realism.md",
+      "persons/joseph-stalin.md",
+      "persons/alexander-rodchenko.md",
+      "publications/ussr-in-construction.md",
+      "persons/antonio-de-oliveira-salazar.md",
+      "polities/estado-novo.md",
+      "persons/antonio-ferro.md",
+      "events/portuguese-world-exhibition-1940.md"
+    ],
+    "enriched_units": [
+      "benito-mussolini",
+      "adolf-hitler",
+      "nazi-germany",
+      "soviet-union",
+      "el-lissitzky",
+      "bauhaus",
+      "mass-production",
+      "streamlined-design",
+      "new-typography",
+      "milan-triennale",
+      "deutscher-werkbund",
+      "herbert-bayer",
+      "olivetti"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:ebc0ab386b4ed9320d80e6e80a974214cc0a180bfbdfee8822102f0de464a865",
+    "semantic-units.jsonl": "sha256:a292ee0adc37dadbea911aa69bc8e6befe849cdde1a15c7c603c0d4282c4c113",
+    "candidate-ledger.jsonl": "sha256:8cddd52154ceac0974b7388fd9bd13cfb7f6a8b45fbb0dd1efbb48d12e049ae3",
+    "summary.md": "sha256:0f09318a820014da70eaf0efdf2596691457572ad3ceb2956a166eca50312344"
+  }
+}

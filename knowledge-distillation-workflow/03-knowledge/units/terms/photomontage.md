@@ -2,7 +2,7 @@
 title: 蒙太奇（photomontage）
 name_en: Photomontage
 type: term
-sub_type: "technology"
+sub_type: technology
 tags:
 - 达达
 - 视觉技术
@@ -29,14 +29,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 257-257）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 673-673）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -58,6 +72,14 @@ relations:
   relation_type: associated_person
   note: 以蒙太奇探索性别身份与文化道德
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: persons/josep-renau.md
+  relation_type: procedure_used_by
+  note: 以照片合成制作内战政治海报
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: persons/piet-zwart.md
+  relation_type: procedure_used_by
+  note: 1920年代中期起用于 NKF 与邮局广告
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: photomontage
 name_zh: 蒙太奇
@@ -81,13 +103,14 @@ translation_status: source_established
 - primary_theme: D.1
 - role_in_theme: term_anchor
 - topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [柏林达达（Berlin Dada）](../movements/berlin-dada.md)（派生于：柏林达达发展出的技术）
 - [约翰·哈特菲尔德（John Heartfield）](../persons/john-heartfield.md)（相关人物：将其发展为政治鼓动手段）
 - [汉娜·霍克（Hannah Höch）](../persons/hannah-hoch.md)（相关人物：以蒙太奇探索性别身份与文化道德）
+- [何塞普·雷诺（Josep Renau）](../persons/josep-renau.md)（方法用于：以照片合成制作内战政治海报）
+- [皮特·兹瓦特（Piet Zwart）](../persons/piet-zwart.md)（方法用于：1920年代中期起用于 NKF 与邮局广告）
 
 ## 验证状态
 
@@ -100,3 +123,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

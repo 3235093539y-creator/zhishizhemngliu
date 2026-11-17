@@ -1,0 +1,1054 @@
+meta:
+  doc_id: 2020-margolin-whd2-ch35-asia-china-siam
+  volume: 2
+  chapter_no: 35
+  chapter_zh: 第35章 亚洲：中国和暹罗
+  pkg_file: ch35-asia-china-siam.md
+  file_prefix: ch35
+  translation_issues:
+  - 行14：'《凡《尔赛条约》'衍一'《'字。
+  - 行20：'1921年，中国共产党正式成立'一句在同段中重复出现两次。
+  - 行61：'直到1911年孙中山执政后'纪年含糊，孙中山1912年1月才就任临时大总统。
+  - 杭穉英译名前后不一：行146作'杭穉英'、行153作'杭释英'、行156图注作'禪英工作室'、行178作'杭稗英'。
+  - 行192：《上海画报》（Shanghai Sketch）与行258《上海漫画》实为同一本1928年创刊的讽刺周刊，译名不统一。
+  - 行250：威廉·姜别利生卒作'1830—1866'有误，应为1830—1886（译者注仅说明电镀法，未指出生卒错误）。
+  - 张光宇生卒前后不一：行80称'生卒不详'（译者注1900—1965），行258作'1900—1964'（译者注指出应为1965）。
+  - 叶灵凤生卒前后不一：行225作'1905—1975'，行260作'1904—1975'（译者注指出前文为是）。
+  - 李叔同生卒前后不一：行235作'1880—1942'，行273却称'生卒不详'（译者注指出矛盾）。
+  - 行178：谢之光'罗马名 T. K. Zia'拼写待核，疑为 T. K. Zia/Tsa 的讹写。
+  - 行174：'卷尾猴'乔治·斯巴乔科夫（Georgi Sapojnikov），通作 Georgii Sapojnikoff。
+  - 行111：将新生活运动口号与20世纪60年代'小红书'并置的表述为原文比喻，译文处理含混。
+  - 行289：'明治变革'应为'明治维新'（同物异译，见第36章）。
+  debt:
+  - 洪青、王梓濂、伍联德、柳小沫、萨尼赫·克莱克鲁安、亨·维察孔等生卒不详，未建档。
+  - 《东方杂志》《良友画报》《时代漫画》《木刻界》、商务印书馆、开明书店、现代版画会等仅作关联引用，未独立建档。
+blocks:
+- - 25
+  - 章题与简介：中国政局与东南亚概况
+- - 58
+  - 中国：手工艺、早期工业化及早期设计
+- - 75
+  - 艺术教育及1925年国际装饰艺术博览会
+- - 95
+  - 摩登上海
+- - 114
+  - 国货运动
+- - 179
+  - 广告：月份牌、烟草公司与广告公司
+- - 183
+  - 出版业概览
+- - 214
+  - 期刊杂志
+- - 247
+  - 出版业和五四运动：书籍封面设计
+- - 253
+  - 版式与字体
+- - 270
+  - 漫画和讽刺期刊
+- - 282
+  - 新兴版画运动和宣传画
+- - 309
+  - 暹罗：手工艺与经济
+- - 323
+  - 暹罗：平面设计
+- - 339
+  - 文献综述
+- - 451
+  - 著作书目
+- - null
+  - 摘录、论文与网络资料
+semantic_units:
+- id: su-1
+  blocks:
+  - ch35-b01
+  summary: 简介概述1900—1939年中国政局与东南亚格局：清末开始工业化，孙中山领导的革命推翻清王朝，袁世凯继任后1916年去世引发军阀混战；1914年日本占胶州并提出'二十一条'，《凡尔赛条约》确认日本权益引发1919年五四运动；1921年中国共产党成立；华盛顿会议肯定'门户开放'；孙中山按苏维埃阵线重组国民党并提出三民主义；1925年后蒋介石北伐、定都南京，'南京十年'与国共内战、长征、新生活运动相继展开；日本1931年侵东北、1937年全面侵华并谋求'大东亚共荣圈'；暹罗保持独立，东南亚其余地区分属英法荷美殖民。
+  uncertainty: ''
+- id: su-2
+  blocks:
+  - ch35-b02
+  summary: 中国早期工业化以通商口岸为起点，1842年《南京条约》后确立、1895年向外资开放；共和时期手工业仍占70%工业产出；大隆铁工厂1902年由严裕棠等创办，从修船转型为自产纺织机器并自设7家纺织厂，1937年有员工1300人；1933年上海有300余家机械工厂，国产机器以低价取胜；消费品工业生产搪瓷、自行车、缝纫机、自来水笔，'三大件'成为彩礼标配；军阀兴建兵工厂；人力车经中国工匠改良，1924年北京引进法国电车；内河航运仍以传统平底帆船和舢舨为主。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch35-b03
+  summary: 民国时期现代化艺术教育起步：蔡元培任教育部长时倡导美育，1917年任北大校长并推动新文化运动，1924年在巴黎参与中国艺术展名誉工作；1925年巴黎装饰艺术博览会上中国非正式参展；1928年蔡元培与林风眠在杭州创办中国第一所国立美术学院，林风眠任首任校长，设计系教授多留学法国并引入装饰艺术风格；刘海粟1912年办校、1921年发展为上海美术专科学校，成为上海平面设计师的主要培养基地；孙中山任命高剑父负责广东省工业美术委员会并任工业美术学校校长。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch35-b04
+  summary: '''东方巴黎''上海是中国贸易、生产与印刷中心：《工艺美术》《美术生活》等杂志讨论工业艺术与装饰艺术产品；张光宇等设计师创作融合中国元素的装饰艺术家具，1932年出版《近代工艺美术》；南京路先施、永安、新新、大新四大百货公司采用自动扶梯与娱乐中心模式，新新百货由匈牙利建筑师贡达设计；三友实业社''桃花源''陈列室以现代方式陈设家居；旗袍成为中西结合的时尚标志，由电影明星与月份牌仕女推动。'
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch35-b05
+  summary: 国货运动起源于一战时期对美日商品的抵制，1911年中华国货维持会成立；针对'二十一条'的抵制日货浪潮推动运动；1927年南京国民政府成立后运动壮大，1928年确立'国货标准'并以'国货之镜'专题展强化，上海市国货陈列馆开业；1930年永安百货与约70家国内供应商签约；1928年商贸部上海国货展上蒋介石将国货消费与公民责任联系；1934年新生活运动使'购买国货'上升为公民义务。上海同时成为全国商业美术中心，装饰艺术风格主导广告与字体设计。
+  uncertainty: ''
+- id: su-6
+  blocks:
+  - ch35-b06
+  summary: 月份牌是共和时期主要广告媒体：英美烟草1915年设艺术部，周慕桥以墨线勾边手工填彩开创月份牌传统；南洋兄弟烟草公司以潘达微、周柏生等塑造本土产品形象；郑曼陀1914年左右引入'擦笔水彩'技法并革新题材，加入情色元素；商务印书馆1911年推出通用彩色月份牌、1918年设中国宣传公司；杭穉英工作室年产80余幅月份牌，为黄楚九的中法大药房等客户服务；黄楚九以'人丹'与'龙虎'商标抵制日货并善用广告；广告公司自1909年维罗、1918年克劳公司始，克劳融合美国营销与中国视觉习惯；谢之光以删减文字、突出产品的报纸广告突破月份牌传统，1934年为美丽牌香烟绘制裸体女郎广告。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch35-b07
+  - ch35-b08
+  summary: 上海是全国出版中心，商务印书馆、中华书局、世界书局、大东书局为主要出版商；《东方杂志》1904年创刊；高奇峰、高剑父1912年创办《真相画报》，首开画报先河并以漫画针砭时事、首用照片叙事，一年后因批评袁世凯被迫停刊；伍联德1925年创办《良友画报》，以美女照片封面与西方报头字体展现现代性，并借鉴德国画报使用蒙太奇技法，组合照片表现'醉上海'，同时也质疑西方奢侈生活；1934年新生活运动影响杂志编辑方针，《美术生活》刊郎静山裸体摄影；构成主义风格影响《画报周刊》《华中月报》；天津《方舟》（1934—1937）报头采用德国新字体并以蒙太奇照片为设计策略。
+  uncertainty: ''
+- id: su-8
+  blocks:
+  - ch35-b09
+  - ch35-b10
+  summary: 五四后书籍装帧勃兴：《新青年》（1915）发起新文化运动；鸳鸯蝴蝶派与新文化作家分流，文学社与创造社影响《短篇小说杂志》《创造月刊》封面；叶灵凤将比亚兹莱风格带入中国而遭鲁迅批评；鲁迅自1909年起设计封面并与陶元庆、陈之佛合作，陶元庆1926年为《彷徨》设计的封面被视为最佳，陈之佛为《东方杂志》《短篇小说杂志》长期设计并出版教科书《图案过程》；钱君匋1925年入开明书店，封面风格从自然纹样与叙事图像转向俄罗斯构成主义；传教士宋体（美华体）、1916年仿宋体与黑体构成有限但实验性强的字体谱系，中西杂交的'上海风格'（海派）形成。
+  uncertainty: ''
+- id: su-9
+  blocks:
+  - ch35-b11
+  - ch35-b12
+  summary: '''漫画''一词1925年由郑振铎用于丰子恺作品，丰子恺以水墨漫画评论日常；1927年叶浅予、张光宇、鲁少飞等创办上海漫画会，1928—1930年编辑《上海漫画》，刊出中国第一篇连环漫画《王先生》，封面兼及现代女性与对蒋介石、国民党的讽刺；《时代漫画》（1934—1937）以墨水瓶骑士封面宣示战斗姿态；鲁迅1927年起收藏国外版画、1928年出版木刻集，倡导木刻为社会与政治媒介，1930年组织苏联版画展并支持左翼作家联盟；1934年李桦在广州组织现代版画会，出版《现代版画》《木刻界》（唐英伟主编），抗战爆发后艺术家赴延安，鲁迅艺术文学院以版画为共产党主要宣传手段。'
+  uncertainty: ''
+- id: su-10
+  blocks:
+  - ch35-b13
+  - ch35-b14
+  summary: 暹罗在朱拉隆功国王时期开启现代化改革并保持独立；拉玛六世1912年创办艺术部、1913年启动艺术及手工艺学校计划并设年度展览会，1915年以《觉醒、暹罗》呼吁自给自足，推动暹罗参加都灵、莱比锡、旧金山博览会，筹划1925年暹罗王国展览会但被继任者拉玛七世终止；1932年政变后改君主立宪，1933年新艺术学校转向西方科技；暹罗自主设计邮票与官方文件，拉利斯王子设计以迦楼罗为核心的官方标志；通俗小说与女性杂志催生亨·维察孔、萨尼赫·克莱克鲁安等封面与广告画家，山嘎啤酒红狮标志与中国月份牌并行流传。
+  uncertainty: ''
+- id: su-11
+  blocks:
+  - ch35-b15
+  - ch35-b16
+  - ch35-b17
+  summary: 参考书目分文献综述、著作（综合/中国/暹罗及东南亚）、摘录、论文与网络资料：王受之《中国现代设计：一次回顾》、罗斯基与费惟恺的中国经济研究、格特《中国制造》、科克伦的商业网络研究、梁庄爱伦《兜售幸福》、李欧梵《上海摩登》、米尼克与焦平《20世纪中国平面设计》、里德《古滕堡在上海》、苏立文的中国艺术史著作；暹罗部分以韦拉拉玛六世研究与阿纳克《泰国平面设计百年》为主。
+  uncertainty: ''
+kus:
+- t: term
+  slug: qipao
+  title: 旗袍（Qipao）
+  en: Qipao
+  src:
+  - - 94
+    - 94
+  - - 135
+    - 135
+  rel:
+  - - yuefenpai
+    - associated_work
+    - 月份牌仕女与电影明星推动旗袍风尚
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+- t: institution
+  slug: kuomintang
+  title: 国民党（Kuomintang）
+  en: Kuomintang
+  src:
+  - - 10
+    - 10
+  - - 18
+    - 20
+  - - 109
+    - 109
+  rel:
+  - - sun-yat-sen
+    - associated_person
+    - 孙中山为国民党领导者并按苏维埃阵线重组
+  - - chiang-kai-shek
+    - associated_person
+    - 1925年后蒋介石接掌领导权
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  dim: E
+  theme: E.1
+  role: key_institution
+- t: term
+  slug: new-life-movement
+  title: 新生活运动（New Life Movement）
+  en: New Life Movement
+  src:
+  - - 20
+    - 20
+  - - 111
+    - 111
+  - - 205
+    - 205
+  rel:
+  - - chiang-kai-shek
+    - introduced_by
+    - 由蒋介石号召发起
+  - - national-products-movement
+    - influenced
+    - 新生活运动敦促'购买国货'
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  dim: E
+  theme: E.1
+  role: term_anchor
+- t: place
+  slug: shanghai
+  title: 上海（Shanghai）
+  en: Shanghai
+  src:
+  - - 8
+    - 8
+  - - 76
+    - 80
+  rel:
+  - - republic-of-china
+    - part_of
+    - 民国时期最大的通商口岸
+  - - yuefenpai
+    - host_of
+    - 月份牌广告业的中心
+  topics:
+  - - print-and-exhibition-culture
+    - geographical_context
+  dim: D
+  theme: D.1
+  role: geographical_context
+- t: term
+  slug: qing-dynasty
+  title: 清王朝（Qing dynasty）
+  en: Qing dynasty
+  src:
+  - - 8
+    - 10
+  - - 61
+    - 61
+  rel:
+  - - republic-of-china
+    - successor_of
+    - 辛亥革命后中华民国取代清王朝
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+- t: polity
+  slug: republic-of-china
+  title: 中华民国（Republic of China）
+  en: Republic of China
+  src:
+  - - 10
+    - 10
+  - - 98
+    - 98
+  rel:
+  - - qing-dynasty
+    - predecessor_of
+    - 辛亥革命推翻清王朝后建立
+  - - sun-yat-sen
+    - ruled_by
+    - 孙中山曾短暂担任临时大总统
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  dim: E
+  theme: E.1
+  role: historical_context
+- t: event
+  slug: may-fourth-movement
+  title: 五四运动（May Fourth Movement）
+  en: May Fourth Movement
+  src:
+  - - 14
+    - 14
+  - - 113
+    - 113
+  - - 217
+    - 217
+  rel:
+  - - treaty-of-versailles-signing
+    - derived_from
+    - 《凡尔赛条约》确认日本在胶州权益成为导火索
+  - - new-culture-movement
+    - influenced
+    - 五四后数百种新刊物抨击传统催生新文化出版高潮
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  dim: E
+  theme: E.1
+  role: evidence_event
+- t: publication
+  slug: new-youth
+  title: 《新青年》（New Youth）
+  en: New Youth
+  src:
+  - - 217
+    - 217
+  rel:
+  - - new-culture-movement
+    - source_of
+    - 新文化运动最初由1915年创刊的《新青年》发起
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  dim: D
+  theme: D.1
+  role: key_publication
+- t: term
+  slug: meili-cigarettes
+  title: 美丽牌香烟（Meili cigarettes）
+  en: Meili cigarettes
+  src:
+  - - 178
+    - 178
+  rel:
+  - - xie-zhiguang-meili-cigarette-ad
+    - associated_work
+    - 谢之光1934年绘制的裸体女郎广告
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+- t: work
+  slug: xie-zhiguang-meili-cigarette-ad
+  title: 谢之光“美丽牌香烟”广告（Xie Zhiguang Meili cigarette advertisement）
+  en: Xie Zhiguang Meili cigarette advertisement
+  src:
+  - - 178
+    - 178
+  rel:
+  - - xie-zhiguang
+    - created_by
+    - 谢之光1934年绘制
+  - - meili-cigarettes
+    - has_subject
+    - 美丽牌香烟广告
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  dim: D
+  theme: D.1
+  role: representative_work
+- t: person
+  slug: sun-yat-sen
+  title: 孙中山（Sun Yat-sen）
+  native: true
+  sub: politician
+  desc: 本章未给生卒（1925年逝世）。领导革命运动推翻清王朝，曾短暂担任中华民国临时大总统，后成为国民党领导者；接受俄国支持后按苏维埃阵线重组国民党，1924年国民党一大接受其三民主义（民族、民权、民生）；曾任命画家高剑父负责广东省工业美术委员会。
+  core:
+  - - dates
+    - 本章未给出（1925年逝世）
+  - - ideas
+    - 三民主义
+  tags:
+  - 辛亥革命
+  - 国民党
+  - 民国
+  src:
+  - - 10
+    - 10
+  - - 18
+    - 20
+  - - 61
+    - 61
+  - - 74
+    - 74
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - kuomintang
+    - member_of
+    - 国民党领导者
+  - - cai-yuanpei
+    - associated_person
+    - 蔡元培曾在孙中山政府任教育部长
+  - - gao-jianfu
+    - associated_person
+    - 任命高剑父负责广东省工业美术委员会
+  su:
+  - su-1
+  - su-3
+  en: Sun Yat-sen
+- t: person
+  slug: chiang-kai-shek
+  title: 蒋介石（Chiang Kai-shek）
+  native: true
+  sub: politician
+  desc: 本章未给生卒。1925年孙中山逝世后接掌国民党领导权，率北伐掌控中国南方及中部，定都南京，1927—1937年执政称'南京十年'；1928年为国货展发表演讲，将国货消费与公民责任联系；1934年号召'新生活运动'，主旨在于加强个人纪律、反对浪费与腐败。
+  core:
+  - - dates
+    - 本章未给出（待核）
+  - - works
+    - 北伐、新生活运动
+  tags:
+  - 国民党
+  - 南京十年
+  - 新生活运动
+  src:
+  - - 20
+    - 20
+  - - 109
+    - 111
+  - - 205
+    - 205
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - kuomintang
+    - member_of
+    - 1925年后接掌国民党
+  - - new-life-movement
+    - source_of
+    - 新生活运动由蒋介石号召发起
+  su:
+  - su-1
+  - su-5
+  en: Chiang Kai-shek
+- t: person
+  slug: cai-yuanpei
+  title: 蔡元培（Cai Yuanpei）
+  native: true
+  sub: educator
+  desc: 1868—1940。现代艺术教育先锋。曾在孙中山及袁世凯时期短暂担任教育部长，倡导艺术训练与美育；1917年出任北京大学校长，主张以美育取代宗教；为1917—1923年新文化运动中坚，批判儒家价值观并呼吁引入西方政治、艺术与科学思想；1924年旅居巴黎时任斯特拉斯堡中国艺术展名誉主席；1928年与林风眠创办中国第一所国立美术学院。
+  core:
+  - - dates
+    - 1868—1940
+  - - works
+    - 国立美术学院（杭州）
+  - - ideas
+    - 以美育代宗教
+  tags:
+  - 美育
+  - 新文化运动
+  - 艺术教育
+  src:
+  - - 66
+    - 70
+  - - 227
+    - 227
+  - - 273
+    - 273
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - lin-fengmian
+    - associated_person
+    - 与林风眠共同创办国立美术学院
+  - - new-culture-movement
+    - associated_person
+    - 1917—1923年新文化运动中坚力量
+  - - sun-yat-sen
+    - associated_person
+    - 曾任孙中山政府教育部长
+  su:
+  - su-3
+  - su-8
+  en: Cai Yuanpei
+- t: person
+  slug: lin-fengmian
+  title: 林风眠（Lin Fengmian）
+  native: true
+  sub: artist
+  desc: 1900—1991。有西方教育背景的中国画家。曾任1925年巴黎世博会中国展组织者；1928年与蔡元培创办国立美术学院并任首任校长，对学生进行中国传统艺术训练的同时推动现代表达，设计系课程引入装饰艺术风格。
+  core:
+  - - dates
+    - 1900—1991
+  - - works
+    - 国立美术学院首任校长
+  tags:
+  - 艺术教育
+  - 装饰艺术
+  - 杭州
+  src:
+  - - 70
+    - 72
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - cai-yuanpei
+    - associated_person
+    - 与蔡元培共同创办国立美术学院
+  su:
+  - su-3
+  en: Lin Fengmian
+- t: person
+  slug: zhang-guangyu
+  title: 张光宇（Zhang Guangyu）
+  native: true
+  sub: designer
+  desc: 1900—1965（正文行258误作1900—1964，译者注已指出）。商业设计师与漫画家。参与融合中国元素的装饰艺术风格现代家具设计，1932年出版《近代工艺美术》，视柏林、巴黎、维也纳为工艺美术新风格发源地；1927年与叶浅予、鲁少飞创办上海漫画会并编辑《上海漫画》，为《时代漫画》绘制墨水瓶骑士创刊封面；曾为南洋兄弟烟草公司绘月份牌，后任职英美烟草公司艺术部。
+  core:
+  - - dates
+    - 1900—1965
+  - - works
+    - 《近代工艺美术》(1932)、《时代漫画》创刊封面
+  tags:
+  - 装饰艺术
+  - 漫画
+  - 商业美术
+  src:
+  - - 80
+    - 85
+  - - 258
+    - 262
+  - - 269
+    - 269
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - shanghai-sketch
+    - associated_work
+    - 创办上海漫画会并任《上海漫画》编辑
+  su:
+  - su-4
+  - su-9
+  en: Zhang Guangyu
+- t: person
+  slug: zhou-muqiao
+  title: 周慕桥（Zhou Muqiao）
+  native: true
+  sub: artist
+  desc: 1868—1922。早期月份牌画家，一些学者认为他是第一位月份牌艺术家。19世纪80年代起为吴友如《飞影阁画报》绘制仕女插画，至迟1908年开始为英美烟草公司设计月份牌，以黑色墨线勾边、手工填彩、石印呈现，画面中新式裙装的女性置身于传统风景，周边绘有精细边框与产品包装。
+  core:
+  - - dates
+    - 1868—1922
+  - - works
+    - 英美烟草月份牌、协和贸易公司海报(1914)
+  tags:
+  - 月份牌
+  - 石印
+  - 仕女画
+  src:
+  - - 121
+    - 123
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - yuefenpai
+    - associated_work
+    - 开创月份牌绘画传统
+  - - xie-zhiguang
+    - influenced
+    - 谢之光曾短暂研习其线描绘法
+  su:
+  - su-6
+  en: Zhou Muqiao
+- t: person
+  slug: zheng-mantuo
+  title: 郑曼陀（Zheng Mantuo）
+  native: true
+  sub: artist
+  desc: 1888—1961。月份牌革新者。1914年左右起将'擦笔水彩'技法引入月份牌，以炭精粉做明暗再覆水彩，色调层次超越周慕桥的线绘法；以半身人像取代全身像，描绘电话女郎等现代生活女性并加入情色元素，1919年为大昌烟草公司绘贵妃出浴图；20世纪30年代重执画笔，记录西方服饰与生活方式在上海的普及。
+  core:
+  - - dates
+    - 1888—1961
+  - - works
+    - 大昌烟草贵妃出浴图(1919)、茂伦丝缎厂月份牌(约1927)
+  tags:
+  - 月份牌
+  - 擦笔水彩
+  - 商业美术
+  src:
+  - - 129
+    - 135
+  - - 138
+    - 140
+  - - 149
+    - 149
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - yuefenpai
+    - associated_work
+    - 革新月份牌技法与题材
+  - - hang-zhiying
+    - influenced
+    - 其改革令众多月份牌画家改变画风
+  su:
+  - su-6
+  en: Zheng Mantuo
+- t: person
+  slug: hang-zhiying
+  title: 杭穉英（Hang Zhiying）
+  native: true
+  sub: designer
+  desc: 1900—1947。上海最重要的月份牌画家。十余岁入商务印书馆艺术部，1922年离开并自办工作室，聚集李慕白、金雪尘等画家与学徒团队，每年创作80余幅月份牌并承接烟卡、包装、广告与杂志封面订单；其风格以特写头像、灿烂笑容与婀娜身姿为特征，受西方广告肖像画影响。
+  core:
+  - - dates
+    - 1900—1947
+  - - works
+    - 杭穉英工作室月份牌
+  tags:
+  - 月份牌
+  - 商业美术工作室
+  - 上海
+  src:
+  - - 146
+    - 156
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - zheng-mantuo
+    - influenced_by
+    - 画风受郑曼陀等前辈影响又自成一格
+  - - yuefenpai
+    - associated_work
+    - 上海首屈一指的月份牌工作室主持人
+  su:
+  - su-6
+  en: Hang Zhiying
+- t: person
+  slug: xie-zhiguang
+  title: 谢之光（Xie Zhiguang）
+  native: true
+  sub: designer
+  desc: 1900—1976。克劳广告公司关键中国画家，罗马名T. K. Zia（拼写待核）。曾研习周慕桥线描绘法，为华成烟草与南洋兄弟烟草公司工作；吸收美国广告视觉策略，以缩减文字、消除背景、突出产品的报纸广告突破月份牌传统，1921年为上海湘雅公司设计花露水广告；1934年为美丽牌香烟绘制横躺吸烟的裸体女郎广告。
+  core:
+  - - dates
+    - 1900—1976
+  - - works
+    - 美丽牌香烟广告(1934)、湘雅公司报纸广告(1921)
+  tags:
+  - 报纸广告
+  - 月份牌
+  - 上海
+  src:
+  - - 176
+    - 178
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - xie-zhiguang-meili-cigarette-ad
+    - creator_of
+    - 1934年为美丽牌香烟绘制广告
+  - - zhou-muqiao
+    - influenced_by
+    - 曾短暂研习周慕桥的线描绘法
+  su:
+  - su-6
+  en: Xie Zhiguang
+- t: person
+  slug: lu-xun
+  title: 鲁迅（Lu Xun）
+  native: true
+  sub: scholar
+  desc: 1881—1936。作家、学者、翻译家。1911年应蔡元培之邀负责教育部文化事务；1909年即为自己早期短篇小说集设计封面，1923年以汉代装饰纹样设计《桃色的云》封面；邀请陶元庆、陈之佛等艺术家设计书刊封面；1927年起收藏欧美俄版画，1928年出版五册国外木刻集，倡导木刻版画为社会与政治媒介，1930年在上海协助组织苏联版画漫画海报展，支持左翼作家联盟。
+  core:
+  - - dates
+    - 1881—1936
+  - - works
+    - 《桃色的云》封面(1923)、《彷徨》封面委托(1926)
+  tags:
+  - 书籍装帧
+  - 新兴版画
+  - 新文化
+  src:
+  - - 225
+    - 231
+  - - 273
+    - 275
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - tao-yuanqing
+    - associated_person
+    - 与陶元庆合作设计书刊封面
+  - - new-culture-movement
+    - associated_person
+    - 新文化运动激发其创作
+  su:
+  - su-8
+  - su-9
+  en: Lu Xun
+- t: person
+  slug: tao-yuanqing
+  title: 陶元庆（Tao Yuanqing）
+  native: true
+  sub: artist
+  desc: 1893—1929。画家，在杭州国立艺术院教授设计。1924年起与鲁迅合作，为译著《苦闷的象征》绘制封面；兼取古代中国图案纹饰与现代西方艺术为封面设计来源；1926年为鲁迅短篇小说集《彷徨》设计的封面（三个简化坐姿人物、灿烂太阳、仿宋体标题）被一些学者视为其最佳作品。
+  core:
+  - - dates
+    - 1893—1929
+  - - works
+    - 《彷徨》封面(1926)、《苦闷的象征》封面
+  tags:
+  - 书籍装帧
+  - 封面设计
+  src:
+  - - 231
+    - 231
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - lu-xun
+    - associated_person
+    - 为鲁迅著译绘制封面
+  su:
+  - su-8
+  en: Tao Yuanqing
+- t: person
+  slug: qian-juntao
+  title: 钱君匋（Qian Juntao）
+  native: true
+  sub: designer
+  desc: 1907—1998。平面设计师。上海艺术师范学校求学时受丰子恺深刻影响；1925年入开明书店成为设计团队最重要成员，为书刊设计不同风格封面；1930年左右转向俄罗斯构成主义，模仿罗德琴科、李西茨基、波波娃，以构成主义方法改良汉字字体并设计几何封面，如1935年《文艺月报》创刊号封面。
+  core:
+  - - dates
+    - 1907—1998
+  - - works
+    - 《文艺月报》封面(1935)、《学生杂志》《新女性》封面
+  tags:
+  - 书籍装帧
+  - 构成主义
+  - 封面设计
+  src:
+  - - 235
+    - 239
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - feng-zikai
+    - influenced_by
+    - 求学时受丰子恺深刻影响
+  - - el-lissitzky
+    - influenced_by
+    - 封面模仿李西茨基等构成主义艺术家
+  su:
+  - su-8
+  en: Qian Juntao
+- t: person
+  slug: feng-zikai
+  title: 丰子恺（Feng Zikai）
+  native: true
+  sub: artist
+  desc: 1898—1975。漫画家、文学家，李叔同学生。1925年郑振铎首次以'漫画'一词描绘其作品发表于《文学周刊》，由此被视为中国漫画的创始人；以简单水墨画幽默评论日常生活，1926年出版《子恺漫画》；任上海开明书店董事；抗战期间其极简线条成为漫画战的表现范例（见第37章）。
+  core:
+  - - dates
+    - 1898—1975
+  - - works
+    - 《子恺漫画》(1926)
+  tags:
+  - 漫画
+  - 水墨
+  - 开明书店
+  src:
+  - - 235
+    - 235
+  - - 256
+    - 256
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - qian-juntao
+    - associated_person
+    - 钱君匋求学时受其深刻影响
+  su:
+  - su-9
+  en: Feng Zikai
+- t: term
+  slug: yuefenpai
+  title: 月份牌（Calendar posters）
+  native: true
+  sub: poster_type
+  desc: 共和时期中国最主要的广告媒体，即附有日历的商业海报。最初由香烟公司赞助，化妆品与家用药品商随后跟进；美女肖像映射从传统到现代的价值变迁，经周慕桥、郑曼陀、杭穉英等画家的技法与题材革新而演变；中国内地创造的月份牌亦经香港华人社区传播至东南亚，并向暹罗华侨推广国货。
+  core:
+  - - makers
+    - 周慕桥、郑曼陀、杭穉英、关蕙农
+  - - media
+    - 石印彩色海报
+  tags:
+  - 月份牌
+  - 广告
+  - 上海
+  src:
+  - - 12
+    - 12
+  - - 117
+    - 123
+  - - 322
+    - 322
+  dim: D
+  theme: D.1
+  role: term_anchor
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  rel:
+  - - poster
+    - variant_of
+    - 日历海报这一海报类型变体
+  - - zhou-muqiao
+    - popularized_by
+    - 周慕桥被视为第一位月份牌艺术家
+  - - shanghai
+    - hosted_by
+    - 上海为月份牌广告业中心
+  su:
+  - su-4
+  - su-6
+  en: Calendar posters
+- t: term
+  slug: national-products-movement
+  title: 国货运动（National Products Movement）
+  native: true
+  sub: campaign
+  desc: 起源于一战时期对美日商品抵制的消费民族主义运动。1911年中华国货维持会成立，主张新共和国的生存依赖于保护自身产业；1928年'国货标准'确立国货定义，并以'国货之镜'专题展与上海市国货陈列馆强化；1934年新生活运动后，购买国货被上升为公民对国家的最高职责。
+  core:
+  - - dates
+    - 1911—1930年代
+  - - events
+    - 1911中华国货维持会、1928国货标准、1928上海国货展
+  tags:
+  - 国货
+  - 消费民族主义
+  - 民国
+  src:
+  - - 98
+    - 111
+  dim: E
+  theme: E.1
+  role: term_anchor
+  topics:
+  - - design-under-political-economy
+    - term_anchor
+  rel:
+  - - kuomintang
+    - associated_institution
+    - 南京国民政府支持并壮大该运动
+  - - new-life-movement
+    - influenced_by
+    - 新生活运动使购买国货成为公民义务
+  - - may-fourth-movement
+    - associated_person
+    - 五四后的民族意识为运动背景
+  su:
+  - su-5
+  en: National Products Movement
+- t: term
+  slug: new-culture-movement
+  title: 新文化运动（New Culture Movement）
+  native: true
+  sub: campaign
+  desc: 1915年由《新青年》发起的思想文化改良运动（1917—1923年为高潮）。蔡元培为中坚力量，批判传统儒家价值观，呼吁引入西方政治、艺术与科学思想；文学上推动白话文取代八股文，其文化民族主义在书籍与杂志封面设计中得到明显表现。
+  core:
+  - - dates
+    - 1915—1923（高潮期）
+  - - ideas
+    - 白话文、科学、民主
+  tags:
+  - 新文化运动
+  - 五四
+  - 出版
+  src:
+  - - 66
+    - 66
+  - - 217
+    - 221
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel:
+  - - new-youth
+    - derived_from
+    - 由1915年创刊的《新青年》发起
+  - - cai-yuanpei
+    - associated_person
+    - 蔡元培为1917—1923年中坚力量
+  su:
+  - su-3
+  - su-8
+  en: New Culture Movement
+- t: publication
+  slug: shanghai-sketch
+  title: 《上海漫画》（Shanghai Sketch）
+  native: true
+  sub: periodical
+  desc: 上海漫画会的讽刺周刊，叶浅予、张光宇编辑，1928年创刊、1930年停刊（译文行192亦作《上海画报》）。以小报形式出版，每期含四页漫画及照片、绘画、散文，刊出中国第一篇连环漫画《王先生》（叶浅予绘）；封面风格多变，既描绘现代上海女性，也以政治漫画批判蒋介石及国民党。
+  core:
+  - - dates
+    - 1928—1930
+  - - editors
+    - 叶浅予、张光宇
+  tags:
+  - 讽刺期刊
+  - 漫画
+  - 上海
+  src:
+  - - 192
+    - 192
+  - - 258
+    - 262
+  - - 266
+    - 267
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel:
+  - - zhang-guangyu
+    - associated_person
+    - 张光宇任编辑并绘制封面
+  su:
+  - su-7
+  - su-9
+  en: Shanghai Sketch
+- t: person
+  slug: gao-jianfu
+  title: 高剑父（Gao Jianfu）
+  native: true
+  sub: artist
+  desc: 1879—1951。画家，岭南画派代表。1917年国民党重组后，孙中山任命其负责广东省工业美术委员会并担任工业美术学校校长；1912年与其弟高奇峰在上海共同创办《真相画报》。
+  core:
+  - - dates
+    - 1879—1951
+  - - works
+    - 《真相画报》(1912)、广东省工业美术委员会
+  tags:
+  - 岭南画派
+  - 艺术教育
+  - 广州
+  src:
+  - - 74
+    - 74
+  - - 190
+    - 190
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel:
+  - - sun-yat-sen
+    - associated_person
+    - 孙中山任命其负责广东省工业美术委员会
+  - - kuomintang
+    - associated_person
+    - 任职于重组后的国民党南方政府
+  su:
+  - su-3
+  - su-7
+  en: Gao Jianfu
+- t: polity
+  slug: siam
+  title: 暹罗（Siam）
+  en: Siam
+  sub: kingdom
+  desc: 东南亚王国，1949年永久改名泰国。在朱拉隆功国王（在位至1910年）时期开启行政与教育改革，凭借巧妙外交保持独立，是二战前东南亚唯一未沦为殖民地的国家；经济上依赖柚木和锡出口，地方手工艺在乡村延续，城市支持小型工业生产；20世纪30年代以展览与海报发展本土平面设计。
+  core:
+  - - renamed
+    - 1949年改名泰国
+  - - exports
+    - 柚木、锡
+  tags:
+  - 暹罗
+  - 东南亚
+  - 王国
+  src:
+  - - 24
+    - 24
+  - - 287
+    - 291
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel:
+  - - king-vajiravudh
+    - ruled_by
+    - 拉玛六世国王（1910—1925在位）
+  su:
+  - su-1
+  - su-10
+- t: person
+  slug: king-vajiravudh
+  title: 拉玛六世国王（King Vajiravudh）
+  en: King Vajiravudh
+  sub: politician
+  desc: 本章未给生卒（1925年逝世）。暹罗国王，朱拉隆功之子。1912年创办艺术部，1913年启动艺术及手工艺学校计划并设立年度艺术与手工艺展览会；1915年发表《觉醒、暹罗》反对进口、呼吁自给自足；推动暹罗参加1911年都灵、1914年莱比锡、1915年旧金山博览会；策划1925年暹罗王国展览会，去世后由拉玛七世终止；作为多产作家以作品展现民族主义情怀，并委托拉利斯王子设计官方标志。
+  core:
+  - - dates
+    - 本章未给出（1925年逝世）
+  - - works
+    - 《觉醒、暹罗》(1915)、暹罗王国展览会计划
+  tags:
+  - 暹罗
+  - 民族主义
+  - 手工艺复兴
+  src:
+  - - 287
+    - 291
+  - - 306
+    - 306
+  - - 316
+    - 316
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel:
+  - - siam
+    - associated_institution
+    - 暹罗国王（拉玛六世）
+  su:
+  - su-10

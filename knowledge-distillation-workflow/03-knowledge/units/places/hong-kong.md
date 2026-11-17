@@ -1,0 +1,93 @@
+---
+title: 香港（Hong Kong）
+name_en: Hong Kong
+type: place
+sub_type: treaty_port
+tags:
+- 香港
+- 出口制造
+- 月份牌
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 10-10）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 253-263）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: D
+primary_theme: D.1
+role_in_theme: geographical_context
+topic_memberships:
+- topic: topics/print-and-exhibition-culture.md
+  role: geographical_context
+relations:
+- target: places/united-kingdom.md
+  relation_type: ruled_by
+  note: 英国统治期间延续创业历史
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: persons/kwan-wai-nung.md
+  relation_type: associated_person
+  note: 关蕙农事业的基地
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: institutions/chinese-manufacturers-association.md
+  relation_type: host_of
+  note: 1934年中国制造商协会成立地
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+modern_name: Hong Kong
+name_zh: 香港
+translation_status: source_established
+---
+
+## 描述
+
+英国统治下的中国南方港口城市。20世纪初制造文化发达，钟表、餐具、家具、皮具等由小型工厂生产并出口；1906年举办首届香港艺术及手工艺展；1932年渥太华协定后向英联邦出口；1934年中国制造商协会成立；1937年日本侵华后众多上海公司迁入；也是关蕙农月份牌与中药包装设计的中心。
+
+## 核心内容
+
+- **events**: 1906年首届香港艺术及手工艺展
+- **industries**: 家具、药品包装、平面设计
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: D
+- primary_theme: D.1
+- role_in_theme: geographical_context
+- topic_memberships: topics/print-and-exhibition-culture.md（geographical_context）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [英国（United Kingdom）](../places/united-kingdom.md)（统治者为：英国统治期间延续创业历史）
+- [关蕙农（Kwan Wai Nung）](../persons/kwan-wai-nung.md)（相关人物：关蕙农事业的基地）
+- [中国制造商协会（Chinese Manufacturers Association）](../institutions/chinese-manufacturers-association.md)（主办：1934年中国制造商协会成立地）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第34章 亚洲：印度、缅甸及其他地区），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。

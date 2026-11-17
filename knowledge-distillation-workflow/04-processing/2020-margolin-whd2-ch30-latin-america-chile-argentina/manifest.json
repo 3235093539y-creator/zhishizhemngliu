@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch30-latin-america-chile-argentina",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch30-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md",
+      "sha256": "sha256:006c2e021db1692bc1b9a79b6847f43abbc13fe1648199171232e116949b9c66"
+    }
+  ],
+  "input_fingerprint": "sha256:741e067dcc307fd705fb851a21a6baa3ec9493e6af0189576a4f02516c31ec2f",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch30-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 24,
+    "source_blocks_reviewed": 24,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 563,
+    "scope_lines_reviewed": 563
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:741e067dcc307fd705fb851a21a6baa3ec9493e6af0189576a4f02516c31ec2f",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "places/chile.md",
+      "institutions/sociedad-de-fomento-fabril.md",
+      "persons/carlos-ibanez-del-campo.md",
+      "institutions/corporacion-de-fomento-de-la-produccion.md",
+      "institutions/escuela-de-artes-aplicadas-universidad-de-chile.md",
+      "persons/carlos-isamitt.md",
+      "terms/mapuche.md",
+      "persons/camilo-mori.md",
+      "institutions/union-cartelistas-de-chile.md",
+      "institutions/editorial-zig-zag.md",
+      "places/argentina.md",
+      "institutions/grupo-austral.md",
+      "works/bfk-chair.md",
+      "publications/caras-y-caretas.md",
+      "persons/achille-mauzan.md",
+      "persons/attilio-rossi.md",
+      "places/colombia.md",
+      "persons/rafael-reyes-prieto.md",
+      "events/colombian-centenary-exhibition-1910.md",
+      "persons/sergio-trujillo-magnenat.md",
+      "places/venezuela.md",
+      "persons/juan-vicente-gomez.md",
+      "institutions/escuela-de-artes-plasticas-y-aplicadas-de-caracas.md",
+      "persons/rafael-rivero-oramas.md",
+      "places/uruguay.md",
+      "persons/jose-batlle-y-ordonez.md",
+      "persons/pedro-figari.md",
+      "persons/joaquin-torres-garcia.md"
+    ],
+    "enriched_units": [
+      "art-nouveau",
+      "1929-great-depression"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f41425e4c73116b73a826cc10913976a373f027b6166e258b882c8fcb9c5c56c",
+    "semantic-units.jsonl": "sha256:181e467e81a24fa801846485a04c43f1d0a41f7ee427fd75135466762698081b",
+    "candidate-ledger.jsonl": "sha256:ad7bc26c8b93d123f9abb73e61b55fa2dae920d9371c00cc9feef380ad9c3a91",
+    "summary.md": "sha256:d22edbd932a92c1e38e49cb83e87a6618439aa906d0ffc8d598f49b14ade1fc9"
+  }
+}

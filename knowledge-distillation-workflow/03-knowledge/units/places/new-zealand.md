@@ -1,6 +1,6 @@
 ---
-title: "新西兰（New Zealand）"
-name_en: "New Zealand"
+title: 新西兰（New Zealand）
+name_en: New Zealand
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,51 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "待人工统一口径"
-- "边界例举"
-- "第37章"
+- 待人工统一口径
+- 边界例举
+- 第37章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第37章。"
-    location: "第37章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch37
-      chapter_id: ch37
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+  location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch37
+    chapter_id: ch37
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 538-548）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
-disambiguation: "place / polity"
+disambiguation: place / polity
+relations:
+- target: institutions/railways-studios.md
+  relation_type: contains
+  note: 1920年设立的铁路宣传部门，是本国商业艺术的主要雇主
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+- target: movements/arts-and-crafts-movement.md
+  relation_type: influenced_by
+  note: 英国工艺美术运动经艺术学校影响本国手工艺与家居设计
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
 ---
 
 ## 描述
@@ -57,13 +75,13 @@ disambiguation: "place / polity"
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）
 - role_in_theme: geographical_context
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [新西兰铁路工作室（Railways Studios）](../institutions/railways-studios.md)（包含：1920年设立的铁路宣传部门，是本国商业艺术的主要雇主）
+- [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（受影响于：英国工艺美术运动经艺术学校影响本国手工艺与家居设计）
 
 ## 验证状态
 
@@ -75,3 +93,4 @@ disambiguation: "place / polity"
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。

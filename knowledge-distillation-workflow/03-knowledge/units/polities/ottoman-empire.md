@@ -2,7 +2,7 @@
 title: 奥斯曼帝国（Ottoman Empire）
 name_en: Ottoman Empire
 type: polity
-sub_type: "empire"
+sub_type: empire
 tags:
 - 帝国
 - 一战
@@ -15,14 +15,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 7-13）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 571-590）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+  location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 593-599）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch06-renaissance-ottoman
+    source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
+    chapter_id: ch06-renaissance-ottoman
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
+  location: 第32章 近东及中东地区（行 5-21）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch32-near-middle-east
+    source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
+    chapter_id: ch32-near-middle-east
+    chunk_id: null
 created: '2026-11-10'
-updated: 2026-11-17
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 5
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 2
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -31,7 +59,35 @@ role_in_theme: historical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
-relations: []
+relations:
+- target: persons/mehmed-ii.md
+  relation_type: ruled_by
+  note: 1453年攻占君士坦丁堡并定都，帝国进入鼎盛轨道
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: works/topkapi-palace.md
+  relation_type: associated_work
+  note: 1465年建成的皇宫
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: terms/iznik-tile.md
+  relation_type: associated_work
+  note: 皇家支持的本土陶瓷产业
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: terms/colonialism.md
+  relation_type: overlaps_with
+  note: 与欧洲列强同为扩张主义帝国
+  evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+- target: places/turkey.md
+  relation_type: predecessor_of
+  note: 1923年在其核心疆域上建立土耳其共和国
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: places/palestine.md
+  relation_type: contains
+  note: 一战前巴勒斯坦为其行省，最大投入为海法支线
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: places/syria.md
+  relation_type: contains
+  note: 一战前叙利亚与黎巴嫩为其行省
+  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 verification_level: L1
 ---
@@ -54,11 +110,17 @@ verification_level: L1
 - primary_theme: E.1
 - role_in_theme: historical_context
 - topic_memberships: topics/design-under-political-economy.md（historical_context）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
+- [穆罕默德二世（Mehmed II）](../persons/mehmed-ii.md)（统治者为：1453年攻占君士坦丁堡并定都，帝国进入鼎盛轨道）
+- [托普卡皮宫（Topkapi Palace）](../works/topkapi-palace.md)（相关作品：1465年建成的皇宫）
+- [伊兹尼克陶瓷（Iznik pottery and tiles）](../terms/iznik-tile.md)（相关作品：皇家支持的本土陶瓷产业）
+- [殖民主义（colonialism）](../terms/colonialism.md)（交叠于：与欧洲列强同为扩张主义帝国）
+- [土耳其（Turkey）](../places/turkey.md)（先于：1923年在其核心疆域上建立土耳其共和国）
+- [巴勒斯坦（Palestine）](../places/palestine.md)（包含：一战前巴勒斯坦为其行省，最大投入为海法支线）
+- [叙利亚（Syria）](../places/syria.md)（包含：一战前叙利亚与黎巴嫩为其行省）
 
 ## 验证状态
 
@@ -75,3 +137,5 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。

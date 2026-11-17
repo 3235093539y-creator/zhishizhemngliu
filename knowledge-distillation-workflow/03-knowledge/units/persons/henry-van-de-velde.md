@@ -7,6 +7,9 @@ tags:
 - 新艺术
 - 教育改革
 - 标准化论战
+- 新艺术运动
+- 比利时
+- 设计教育
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 137-149）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 322-332）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +47,8 @@ primary_theme: C.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
 - target: institutions/deutscher-werkbund.md
@@ -51,6 +63,18 @@ relations:
   relation_type: associated_work
   note: 其装饰性线条融入结构的设计被广泛认可
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: institutions/isad-la-cambre.md
+  relation_type: creator_of
+  note: 1927年创办并主持高等装饰艺术学院
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: terms/seven-arts.md
+  relation_type: overlaps_with
+  note: 与“7艺术”同倡工业材料与标准化，但路径为学院建制
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: works/futura-typeface.md
+  relation_type: uses_procedure
+  note: 在 ISAD 印刷厂率先以未来体排印比利时文本
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Henry van de Velde
 language_original: en
@@ -74,14 +98,16 @@ translation_status: source_established
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_person
-- topic_memberships: topics/industrial-production-and-craft.md（key_person）
+- topic_memberships: topics/industrial-production-and-craft.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（成员：最早加盟的领先实用艺术家）
 - [赫尔曼·穆特修斯（Hermann Muthesius）](../persons/hermann-muthesius.md)（相关人物：1914年科隆标准化论战对手）
 - [新艺术运动（Art Nouveau）](../movements/art-nouveau.md)（相关作品：其装饰性线条融入结构的设计被广泛认可）
+- [高等装饰艺术学院（ISAD / 拉坎布尔）](../institutions/isad-la-cambre.md)（所创作：1927年创办并主持高等装饰艺术学院）
+- [“7艺术”运动（7 Arts）](../terms/seven-arts.md)（交叠于：与“7艺术”同倡工业材料与标准化，但路径为学院建制）
+- [未来体（Futura）](../works/futura-typeface.md)（使用方法：在 ISAD 印刷厂率先以未来体排印比利时文本）
 
 ## 验证状态
 
@@ -93,3 +119,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

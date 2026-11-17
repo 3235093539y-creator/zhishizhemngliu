@@ -2,7 +2,7 @@
 title: 马塞尔·布劳耶（Marcel Breuer）
 name_en: Marcel Breuer
 type: person
-sub_type: "educator"
+sub_type: educator
 tags:
 - 包豪斯
 - 钢管家具
@@ -28,14 +28,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 98-102）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 156-156）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 229-229）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 243-243）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 7
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -43,6 +71,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/bauhaus.md
@@ -53,12 +83,24 @@ relations:
   relation_type: associated_institution
   note: 其钢管椅设计后由托尼特买断并量产
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/isokon.md
+  relation_type: associated_institution
+  note: 任首席设计师，设计胶合板悬臂躺椅（1936）
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: persons/walter-gropius.md
+  relation_type: associated_person
+  note: 由格罗皮乌斯推荐任职
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: persons/alvar-aalto.md
+  relation_type: influenced
+  note: 阿尔托早期偏爱布劳耶的瓦西里椅与钢管嵌套桌，后以曲木替代钢管走独立路线
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Marcel Breuer
 language_original: en
 name_zh: 马塞尔·布劳耶
 aliases:
-- "布劳耶"
+- 布劳耶
 translation_status: source_established
 ---
 ## 描述
@@ -78,13 +120,15 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：家具工作室学生（魏玛）→导师（德绍））
 - [托尼特公司（Thonet）](../institutions/thonet.md)（相关机构：其钢管椅设计后由托尼特买断并量产）
+- [Isokon 有限责任公司（Isokon Ltd.）](../institutions/isokon.md)（相关机构：任首席设计师，设计胶合板悬臂躺椅（1936））
+- [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（相关人物：由格罗皮乌斯推荐任职）
+- [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（影响：阿尔托早期偏爱布劳耶的瓦西里椅与钢管嵌套桌，后以曲木替代钢管走独立路线）
 
 ## 验证状态
 
@@ -97,3 +141,5 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+7. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。

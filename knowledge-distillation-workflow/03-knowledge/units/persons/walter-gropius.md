@@ -2,7 +2,7 @@
 title: 沃尔特·格罗皮乌斯（Walter Gropius）
 name_en: Walter Gropius
 type: person
-sub_type: "architect"
+sub_type: architect
 tags:
 - 包豪斯
 - 现代建筑
@@ -35,14 +35,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 98-100）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -50,6 +57,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/bauhaus.md
@@ -60,12 +69,20 @@ relations:
   relation_type: member_of
   note: 制造联盟成员，与陶特同为激进派
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/isokon.md
+  relation_type: associated_institution
+  note: 迁英后成为 Isokon 设计方向的实际控制者
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: persons/marcel-breuer.md
+  relation_type: associated_person
+  note: 推荐布鲁尔出任 Isokon 首席设计师
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Walter Gropius
 language_original: en
 name_zh: 沃尔特·格罗皮乌斯
 aliases:
-- "瓦尔特·格罗皮乌斯"
+- 瓦尔特·格罗皮乌斯
 translation_status: source_established
 ---
 ## 描述
@@ -86,13 +103,14 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：首任校长（1919—1928））
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（成员：制造联盟成员，与陶特同为激进派）
+- [Isokon 有限责任公司（Isokon Ltd.）](../institutions/isokon.md)（相关机构：迁英后成为 Isokon 设计方向的实际控制者）
+- [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：推荐布鲁尔出任 Isokon 首席设计师）
 
 ## 验证状态
 
@@ -105,3 +123,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。

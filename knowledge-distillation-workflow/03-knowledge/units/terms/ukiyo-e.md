@@ -1,0 +1,87 @@
+---
+title: 浮世绘（Ukiyo-e）
+name_en: Ukiyo-e
+type: term
+sub_type: style
+tags:
+- 木刻版画
+- 日本
+- 彩色印刷
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 477-477）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+created: '2026-11-17'
+updated: 2026-11-17
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-17
+review_due: '2027-11-17'
+version: 2
+evidence_status: partially_verified
+primary_domain: world-design-history
+primary_dimension: D
+primary_theme: D.1
+role_in_theme: term_anchor
+topic_memberships:
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+relations:
+- target: procedures/woodblock-printing.md
+  relation_type: uses_procedure
+  note: 彩色雕版印刷
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: places/japan.md
+  relation_type: located_at
+  note: 江户时代日本
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+term_original: Ukiyo-e
+name_zh: 浮世绘
+translation_status: original
+verification_level: L1
+---
+
+## 描述
+
+日本彩色木雕印刷的世俗画样式，起源于整合插图故事的绘本，后用于戏院单张宣传页与海报；18世纪中叶为黄金时期，代表艺术家有葛饰北斋、安藤广重与东洲斋写乐，描绘城市生活、室内与艺妓肖像。
+
+## 核心内容
+
+- **period**: 18世纪中叶黄金期
+- **artists**: 葛饰北斋、安藤广重、东洲斋写乐
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: D
+- primary_theme: D.1
+- role_in_theme: term_anchor
+- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [雕版印刷（Woodblock printing）](../procedures/woodblock-printing.md)（使用方法：彩色雕版印刷）
+- [日本（Japan）](../places/japan.md)（位于：江户时代日本）
+
+## 验证状态
+
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: term_existence
+- **来源URL**: https://en.wikipedia.org/wiki/Ukiyo-e
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。

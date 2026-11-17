@@ -2,7 +2,7 @@
 title: 拉兹洛·莫霍利-纳吉（László Moholy-Nagy）
 name_en: László Moholy-Nagy
 type: person
-sub_type: "educator"
+sub_type: educator
 tags:
 - 包豪斯
 - 构成主义
@@ -37,14 +37,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 42-42）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 262-262）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 511-511）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+  location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 521-525）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch31-commonwealth
+    source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
+    chapter_id: ch31-commonwealth
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 8
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -52,6 +80,10 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/design-definition-boundary.md
   role: key_person
 relations:
 - target: institutions/bauhaus.md
@@ -62,12 +94,28 @@ relations:
   relation_type: replaces
   note: 1923年接管伊顿基础课程
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/imperial-airways.md
+  relation_type: associated_institution
+  note: 1935年设计“帝国航空”巡回展
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: institutions/isokon.md
+  relation_type: associated_institution
+  note: 为 Isokon 设计宣传传单
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: persons/douglas-annand.md
+  relation_type: influenced
+  note: 其整体规划与照片蒙太奇方法经柯林斯夫妇与奥尔德姆传入澳大利亚展馆设计
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+- target: places/australia.md
+  relation_type: influenced
+  note: 达尔·柯林斯与阿利斯泰尔·莫里森在其伦敦工作室受训后回国
+  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: László Moholy-Nagy
 language_original: en
 name_zh: 拉兹洛·莫霍利-纳吉
 aliases:
-- "拉兹洛·莫霍利·纳吉"
+- 拉兹洛·莫霍利·纳吉
 translation_status: source_established
 ---
 ## 描述
@@ -87,13 +135,16 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/print-and-exhibition-culture.md（key_person）；topics/design-definition-boundary.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：教员（1923—1928））
 - [约翰内斯·伊顿（Johannes Itten）](../persons/johannes-itten.md)（接替：1923年接管伊顿基础课程）
+- [帝国航空公司（Imperial Airways）](../institutions/imperial-airways.md)（相关机构：1935年设计“帝国航空”巡回展）
+- [Isokon 有限责任公司（Isokon Ltd.）](../institutions/isokon.md)（相关机构：为 Isokon 设计宣传传单）
+- [道格拉斯·安南德（Douglas Annand）](../persons/douglas-annand.md)（影响：其整体规划与照片蒙太奇方法经柯林斯夫妇与奥尔德姆传入澳大利亚展馆设计）
+- [澳大利亚（Australia）](../places/australia.md)（影响：达尔·柯林斯与阿利斯泰尔·莫里森在其伦敦工作室受训后回国）
 
 ## 验证状态
 
@@ -106,3 +157,5 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。

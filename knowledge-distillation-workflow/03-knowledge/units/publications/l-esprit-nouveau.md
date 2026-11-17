@@ -1,0 +1,80 @@
+---
+title: 《新精神》（L'Esprit Nouveau）
+name_en: L'Esprit Nouveau
+type: publication
+sub_type: journal
+tags:
+- 纯粹主义
+- 机器美学
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 69-71）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: B
+primary_theme: B.1
+role_in_theme: source_publication
+topic_memberships:
+- topic: topics/design-definition-boundary.md
+  role: source_publication
+relations:
+- target: persons/le-corbusier.md
+  relation_type: associated_person
+  note: 创办人之一
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: terms/machine-aesthetics.md
+  relation_type: has_subject
+  note: 宣扬机器美学与纯粹形式
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+title_original: L'Esprit Nouveau
+language_original: en
+name_zh: 《新精神》
+---
+
+## 描述
+
+1920年由勒·柯布西耶、奥泽方与诗人德尔梅创办的杂志。创刊号赞颂立方体、圆锥体、球体、圆柱体与棱锥体的纯粹形式之美，并认为飞机与汽车代表时代风格；第四期刊出《纯粹主义》一文，成为法国机器美学的宣言阵地。
+
+## 核心内容
+
+- **dates**: 1920年创刊
+- **创办人**: 勒·柯布西耶、奥泽方、德尔梅
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: B
+- primary_theme: B.1
+- role_in_theme: source_publication
+- topic_memberships: topics/design-definition-boundary.md（source_publication）
+- scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：创办人之一）
+- [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（论及：宣扬机器美学与纯粹形式）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第22章 法国），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。

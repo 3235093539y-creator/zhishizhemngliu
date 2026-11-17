@@ -2,7 +2,7 @@
 title: 未来体（Futura）
 name_en: Futura
 type: work
-sub_type: "typeface"
+sub_type: typeface
 tags:
 - 字体设计
 - 无衬线
@@ -15,14 +15,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 359-359）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,6 +38,8 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_work
+- topic: topics/print-and-exhibition-culture.md
+  role: representative_work
 relations:
 - target: persons/paul-renner.md
   relation_type: created_by
@@ -40,6 +49,14 @@ relations:
   relation_type: derived_from
   note: 新版式无衬线主张的字体实现
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: persons/henry-van-de-velde.md
+  relation_type: associated_person
+  note: 在 ISAD 印刷厂率先以其排印文本
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: institutions/isad-la-cambre.md
+  relation_type: associated_work
+  note: 成为该院印刷厂的标准现代字体
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Futura
 language_original: en
@@ -62,13 +79,14 @@ name_zh: 未来体
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_work
-- topic_memberships: topics/print-and-exhibition-culture.md（key_work）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/print-and-exhibition-culture.md（key_work）；topics/print-and-exhibition-culture.md（representative_work）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [保罗·伦纳（Paul Renner）](../persons/paul-renner.md)（创作者：伦纳设计）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（派生于：新版式无衬线主张的字体实现）
+- [亨利·凡·德·维尔德（Henry van de Velde）](../persons/henry-van-de-velde.md)（相关人物：在 ISAD 印刷厂率先以其排印文本）
+- [高等装饰艺术学院（ISAD / 拉坎布尔）](../institutions/isad-la-cambre.md)（相关作品：成为该院印刷厂的标准现代字体）
 
 ## 验证状态
 
@@ -81,3 +99,4 @@ name_zh: 未来体
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

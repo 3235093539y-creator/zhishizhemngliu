@@ -1,6 +1,6 @@
 ---
-title: "《死亡之书》（Book of the Dead）"
-name_en: "Book of the Dead"
+title: 《死亡之书》（Book of the Dead）
+name_en: Book of the Dead
 type: publication
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,47 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: key_publication
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: key_publication
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
-sub_type: "religious_text"
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
+  primary: true
+- topic: topics/print-and-exhibition-culture.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+sub_type: religious_text
 tags:
-- "work vs publication"
-- "边界例举"
-- "第2章"
-- "外部补足"
+- work vs publication
+- 边界例举
+- 第2章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第2章。"
-    location: "第2章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch2
-      chapter_id: ch2
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
+  location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch2
+    chapter_id: ch2
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
+  location: 第2章 早期文明（行 111-111）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch02-early-civilizations
+    source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
+    chapter_id: ch02-early-civilizations
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: carriers/papyrus-scroll.md
+  relation_type: associated_work
+  note: 《死亡之书》为置于死者陵墓的咒语卷轴，抄写员记录象形文本、艺术家绘制图片共同制作
+  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
 ---
 ## 描述
 
@@ -53,10 +67,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）
 - role_in_theme: key_publication
+- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）；topics/print-and-exhibition-culture.md（representative_work）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
-
 ## 相关知识元
 
 - [莎草纸卷轴](../carriers/papyrus-scroll.md)：具体载体与文本内容分离。
@@ -65,6 +78,7 @@ evidence_status: source_backed
 
 - The British Museum, collection object records EA10844 and EA9913,2（检索摘要，2026-11-11；WebFetch 被 403 拦截）。https://www.britishmuseum.org/collection/object/Y_EA10844-8
 - HathiTrust, *The Book of the Dead: Facsimile of the Papyrus of Ani in the British Museum*（检索摘要；1894 年版记录）。https://catalog.hathitrust.org/Record/102469287/Home
+- [莎草纸卷轴（Papyrus scroll）](../carriers/papyrus-scroll.md)（相关作品：《死亡之书》为置于死者陵墓的咒语卷轴，抄写员记录象形文本、艺术家绘制图片共同制作）
 
 ## 验证状态
 
@@ -79,3 +93,4 @@ evidence_status: source_backed
 2. The British Museum. "Book of the Dead" object records EA10844, EA9913,2. Accessed 2026-11-11. https://www.britishmuseum.org/collection/object/Y_EA10844-8.
 3. Budge, E. A. Wallis. *The Book of the Dead: The Papyrus of Ani in the British Museum*. 1895.
 4. Renouf, P. Le Page, ed. *The Book of the Dead: Facsimile of the Papyrus of Ani*. 2nd ed., 1894.
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。

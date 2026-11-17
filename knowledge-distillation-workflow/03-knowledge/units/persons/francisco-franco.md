@@ -2,7 +2,7 @@
 title: 弗朗西斯科·弗朗哥（Francisco Franco）
 name_en: Francisco Franco
 type: person
-sub_type: "politician"
+sub_type: politician
 tags:
 - 西班牙内战
 sources:
@@ -13,14 +13,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 577-577）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+  location: 第24章 西欧与南欧（行 657-659）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch24-western-southern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
+    chapter_id: ch24-western-southern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -29,13 +50,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
-relations: []
+- topic: topics/design-under-political-economy.md
+  role: key_person
+relations:
+- target: terms/poster.md
+  relation_type: has_subject
+  note: 成为内战共和党宣传海报的主要敌对形象
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: terms/photomontage.md
+  relation_type: has_subject
+  note: 雷诺等以照片合成将其军队与盟国作为攻击对象
+  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Francisco Franco
 language_original: en
 name_zh: 弗朗西斯科·弗朗哥
 aliases:
-- "弗朗西斯科·佛朗哥"
+- 弗朗西斯科·佛朗哥
 translation_status: source_established
 ---
 ## 描述
@@ -53,12 +84,13 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（historical_context）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（historical_context）；topics/design-under-political-economy.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [海报（Poster）](../terms/poster.md)（论及：成为内战共和党宣传海报的主要敌对形象）
+- [蒙太奇（photomontage）](../terms/photomontage.md)（论及：雷诺等以照片合成将其军队与盟国作为攻击对象）
 
 ## 验证状态
 
@@ -71,3 +103,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。

@@ -15,14 +15,14 @@ sources:
     chapter_id: ch21-weimar
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: 2026-11-17
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: '2026-11-10'
+last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 1
-evidence_status: source_backed
+version: 2
+evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
 primary_theme: D.1
@@ -40,6 +40,7 @@ relations:
   note: 参展者，展后转向共产主义出版物
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+verification_level: L1
 ---
 
 ## 描述
@@ -68,11 +69,15 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 ## 验证状态
 
-- evidence_status: source_backed
-- last_verified: 2026-11-10
-- no-data: 本条目仅基于单一来源（《世界设计史》第二卷第21章魏玛德国），未执行外部权威核验
-- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
-- 卷二出版铭未见于本摄入语料，引用信息待核
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: event_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/First_International_Dada_Fair
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
 
 ## 参考文献
 

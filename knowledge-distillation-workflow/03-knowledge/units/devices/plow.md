@@ -1,6 +1,6 @@
 ---
-title: "犁（Plow）"
-name_en: "Plow"
+title: 犁（Plow）
+name_en: Plow
 type: device
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,54 @@ primary_theme: C.1
 secondary_themes: []
 role_in_theme: representative_work
 topic_memberships:
-  - topic: topics/materials-tools-and-techniques.md
-    role: representative_work
-    primary: true
-hierarchy_scope_note: "主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。"
-sub_type: "tool"
+- topic: topics/materials-tools-and-techniques.md
+  role: representative_work
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。
+sub_type: tool
 tags:
-- "work vs procedure"
-- "边界例举"
-- "第2章"
-- "外部补足"
+- work vs procedure
+- 边界例举
+- 第2章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第2章。"
-    location: "第2章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch2
-      chapter_id: ch2
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
+  location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch2
+    chapter_id: ch2
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 25-25）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
+  location: 第4章 中世纪欧洲和伊斯兰世界（行 33-33）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch04-medieval-europe-islam
+    source_file: 02-sources/2020-margolin-whd1-ch04-medieval-europe-islam/ch04-medieval-europe-islam.md
+    chapter_id: ch04-medieval-europe-islam
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: terms/horse-collar.md
+  relation_type: overlaps_with
+  note: 重轮犁与马匹颈圈同属中世纪农业技术革新，颈圈使役畜拖力增至公牛的三到四倍
+  evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
 ---
 
 ## 描述
@@ -55,10 +76,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/materials-tools-and-techniques.md（representative_work）
 - role_in_theme: representative_work
+- topic_memberships: topics/materials-tools-and-techniques.md（representative_work）；topics/industrial-production-and-craft.md（representative_work）
 - scope_note: 主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - [犁耕](../procedures/plowing.md)：犁是工具，犁耕是可执行工序；二者分离，`procedure_used_by` / `uses_procedure` 待建。
@@ -66,6 +86,7 @@ evidence_status: source_backed
 ## 外部补足
 
 - Wikipedia, "Plow", https://en.wikipedia.org/wiki/Plow（2026-11-11 读取正文与参考文献；用于补足定义、历史、类型、部件）。
+- [马匹颈圈（Horse collar）](../terms/horse-collar.md)（交叠于：重轮犁与马匹颈圈同属中世纪农业技术革新，颈圈使役畜拖力增至公牛的三到四倍）
 
 ## 验证状态
 
@@ -79,3 +100,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
 2. Wikipedia contributors. "Plow." *Wikipedia*, accessed 2026-11-11. https://en.wikipedia.org/wiki/Plow.
 3. Collingwood, R. G., et al. *Roman Britain and the English Settlements*. 1936; reprinted 1998.
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。

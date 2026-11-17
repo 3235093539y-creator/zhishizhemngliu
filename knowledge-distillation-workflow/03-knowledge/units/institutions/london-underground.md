@@ -36,14 +36,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 31-56）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: persons/frank-pick.md
@@ -54,6 +61,14 @@ relations:
   relation_type: associated_work
   note: 1916年起采用的公司字体
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: persons/henry-beck.md
+  relation_type: associated_person
+  note: 1933年启用贝克设计的线路示意图
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: terms/poster.md
+  relation_type: instantiates
+  note: 以目的地意象组织系列海报
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
 ---
 
 ## 描述
@@ -80,6 +95,8 @@ relations:
 
 - [弗兰克·皮克（Frank Pick）](../persons/frank-pick.md)（相关人物：皮克自1909年起掌管其可视化环境）
 - [铁路体（Johnston's Railway type）](../works/johnston-railway-type.md)（相关作品：1916年起采用的公司字体）
+- [亨利·贝克（Henry Beck）](../persons/henry-beck.md)（相关人物：1933年启用贝克设计的线路示意图）
+- [海报（Poster）](../terms/poster.md)（体现：以目的地意象组织系列海报）
 
 ## 验证状态
 
@@ -92,3 +109,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第23章。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。

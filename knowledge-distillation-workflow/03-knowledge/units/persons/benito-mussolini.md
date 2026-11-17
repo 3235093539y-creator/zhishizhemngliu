@@ -2,7 +2,7 @@
 title: 贝尼托·墨索里尼（Benito Mussolini）
 name_en: Benito Mussolini
 type: person
-sub_type: "politician"
+sub_type: politician
 tags:
 - 法西斯主义
 sources:
@@ -13,14 +13,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 20-34）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 64-64）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -29,13 +50,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
-relations: []
+- topic: topics/design-under-political-economy.md
+  role: key_person
+relations:
+- target: events/mostra-della-rivoluzione-fascista-1932.md
+  relation_type: associated_person
+  note: 以大型展览强化法西斯理念，1932年革命展纪念其执政十年
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: terms/futurism.md
+  relation_type: associated_work
+  note: 资助1919年战后首届未来主义展，对马里内蒂保持容忍
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Benito Mussolini
 language_original: en
 name_zh: 贝尼托·墨索里尼
 aliases:
-- "墨索里尼"
+- 墨索里尼
 translation_status: source_established
 ---
 ## 描述
@@ -54,12 +85,13 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（historical_context）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（historical_context）；topics/design-under-political-economy.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [法西斯革命展（Mostra della Rivoluzione Fascista 1932）](../events/mostra-della-rivoluzione-fascista-1932.md)（相关人物：以大型展览强化法西斯理念，1932年革命展纪念其执政十年）
+- [未来主义（Futurism）](../terms/futurism.md)（相关作品：资助1919年战后首届未来主义展，对马里内蒂保持容忍）
 
 ## 验证状态
 
@@ -72,3 +104,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

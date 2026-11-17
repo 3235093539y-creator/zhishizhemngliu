@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd2-ch34-asia-india-burma",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md",
+      "sha256": "sha256:1d6a5f5c4fd51c2996576aa86c5f45cd3c9e68b5702005508ba0a1ed3e2cf4d4"
+    }
+  ],
+  "input_fingerprint": "sha256:af9607dd8b5fb364722a5c13c374d2fc9b06d4d84d1662e75f84680960e94d66",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 16,
+    "source_blocks_reviewed": 16,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 425,
+    "scope_lines_reviewed": 425
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:af9607dd8b5fb364722a5c13c374d2fc9b06d4d84d1662e75f84680960e94d66",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/mohandas-gandhi.md",
+      "events/swadeshi-movement.md",
+      "persons/e-b-havell.md",
+      "persons/ananda-coomaraswamy.md",
+      "persons/alfred-chatterton.md",
+      "works/manik-bagh.md",
+      "persons/eckart-muthesius.md",
+      "terms/khadi.md",
+      "works/charkha.md",
+      "institutions/tata-iron-and-steel-company.md",
+      "persons/jamshedji-tata.md",
+      "persons/raja-ravi-varma.md",
+      "persons/dadasaheb-phalke.md",
+      "works/kali-cigarette-calendar-poster.md",
+      "persons/m-v-dhurandhar.md",
+      "persons/aw-boon-haw.md",
+      "persons/kwan-wai-nung.md",
+      "places/hong-kong.md",
+      "institutions/chinese-manufacturers-association.md"
+    ],
+    "enriched_units": [
+      "tiger-balm",
+      "haw-par-brothers",
+      "tiger-balm-leaping-tiger-logo",
+      "tiger-balm-hexagonal-tin",
+      "john-ruskin",
+      "william-morris",
+      "arts-and-crafts-movement",
+      "colonialism",
+      "british-india",
+      "india",
+      "lithography"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:f5bf44779cce1add97b4e4fab5d157f667780fc6a70c97b8753d8665b525c51b",
+    "semantic-units.jsonl": "sha256:c584c122e0467f6367099b6081a840d1a139e3c456846b7c5ac2ddd1d775bd22",
+    "candidate-ledger.jsonl": "sha256:714bc2fa9a03a4a8ced9bf19eaba1ee0f8052f3d32be16bdec250b157472a3be",
+    "summary.md": "sha256:85f5b994295837b2db68166bd0d5954df968e68696e286cd2fce7884f55216fa"
+  }
+}

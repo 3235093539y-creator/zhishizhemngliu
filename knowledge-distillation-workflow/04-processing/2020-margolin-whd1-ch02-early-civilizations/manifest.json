@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch02-early-civilizations",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md",
+      "sha256": "sha256:4b4f4123e934562249a851686a7fd9c6f394453fa180a3400b4ba353d2297787"
+    }
+  ],
+  "input_fingerprint": "sha256:178d6adbc73c8f50d8e6735a658933e8f499679961cd99be357eac238a22fb58",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 30,
+    "source_blocks_reviewed": 30,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 278,
+    "scope_lines_reviewed": 278
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:178d6adbc73c8f50d8e6735a658933e8f499679961cd99be357eac238a22fb58",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/sarah-allan.md",
+      "terms/ubaid-period.md",
+      "terms/uruk-period.md",
+      "works/lydian-gold-coin.md",
+      "persons/croesus.md",
+      "terms/phoenicians.md",
+      "terms/phoenician-alphabet.md",
+      "works/ahiram-sarcophagus.md",
+      "terms/hieroglyphs.md",
+      "works/tutankhamun-throne.md",
+      "works/egyptian-folding-stool.md",
+      "terms/shang-dynasty.md",
+      "terms/zhou-dynasty.md",
+      "terms/oracle-bone-script.md",
+      "terms/chinese-characters.md"
+    ],
+    "enriched_units": [
+      "mesopotamia",
+      "sumerians",
+      "cuneiform",
+      "cuneiform-writing",
+      "clay-tablet",
+      "cylinder-seal",
+      "egypt",
+      "pharaoh",
+      "book-of-the-dead",
+      "papyrus-scroll",
+      "trireme",
+      "kaogongji",
+      "bronze-piece-mold-casting",
+      "ding-vessel",
+      "bronze-square-ding"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:45b10baaa293b82c020554f95ade2f721152c279a179807b72bafb293e2ae3cd",
+    "semantic-units.jsonl": "sha256:ce3aaf2f002acd23e9498f4d823399c938994518c8220e2e4ffa53181d5f163f",
+    "candidate-ledger.jsonl": "sha256:15d201eaa4c5bbe96d330f15b606ba84fcf851a5afc28f5fc0a995482bec57e0",
+    "summary.md": "sha256:93d37727f55679276672d28570fe57234ae916ef78f41c92cada572a903cd17e"
+  }
+}

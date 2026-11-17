@@ -2,7 +2,7 @@
 title: 批量生产（mass production）
 name_en: Mass Production
 type: term
-sub_type: "concept"
+sub_type: concept
 tags:
 - 生产体制
 sources:
@@ -20,14 +20,112 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 19-27）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+  location: 第5章 亚洲、非洲和美洲（行 181-189）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch05-asia-africa-americas
+    source_file: 02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md
+    chapter_id: ch05-asia-africa-americas
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 391-393）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+  location: 第7章 文化的交汇（行 399-399）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch07-cultural-exchange
+    source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
+    chapter_id: ch07-cultural-exchange
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+  location: 第22章 法国（行 15-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch22-france
+    source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
+    chapter_id: ch22-france
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 170-184）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 11-17）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 54-54）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+  location: 第26章 斯堪的纳维亚（行 78-86）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch26-scandinavia
+    source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
+    chapter_id: ch26-scandinavia
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 196-196）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 206-206）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+  location: 第27章 意大利、德国、苏联和葡萄牙（行 255-264）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch27-italy-germany-ussr-portugal
+    source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
+    chapter_id: ch27-italy-germany-ussr-portugal
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 16
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -36,7 +134,53 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: term_anchor
-relations: []
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+relations:
+- target: procedures/modular-production.md
+  relation_type: exemplified_by
+  note: 中国模块化生产是批量生产技术的早期思考与探索
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: works/qin-terracotta-army.md
+  relation_type: exemplified_by
+  note: 兵马俑以有限模块组合实现大规模陶俑生产
+  evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
+- target: terms/blue-and-white-porcelain.md
+  relation_type: exemplified_by
+  note: 一件瓷器多达70名工匠分工的流水线
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: terms/standardization.md
+  relation_type: overlaps_with
+  note: 模块化装饰母题的组合印制
+  evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: events/exposition-internationale-arts-decoratifs-1925.md
+  relation_type: associated_institution
+  note: 1925年博览会几乎不展出批量产品
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: institutions/salon-des-arts-menagers.md
+  relation_type: associated_institution
+  note: 家居艺术沙龙以批量产品为展示对象
+  evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: works/austin-seven.md
+  relation_type: exemplified_by
+  note: 奥斯汀7是英国低价量产小汽车的代表
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: institutions/svenska-slojdforeningen.md
+  relation_type: associated_institution
+  note: 北欧设计协会推动艺术家参与批量化生产
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: movements/modernism.md
+  relation_type: overlaps_with
+  note: 北欧功能主义把大批量生产列为新文化价值
+  evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: series/milan-triennale.md
+  relation_type: associated_work
+  note: 1940年第七届三年展以「国际系列产品博览会」推广大批量制造
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: institutions/fiat.md
+  relation_type: associated_institution
+  note: 菲亚特以福特式大批量生产改变意大利汽车制造
+  evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: mass production
 name_zh: 批量生产
@@ -59,12 +203,22 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-under-political-economy.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [模块化生产（Modular production）](../procedures/modular-production.md)（例证：中国模块化生产是批量生产技术的早期思考与探索）
+- [秦始皇陵兵马俑（Qin Terracotta Army）](../works/qin-terracotta-army.md)（例证：兵马俑以有限模块组合实现大规模陶俑生产）
+- [青花瓷（Blue-and-white porcelain）](../terms/blue-and-white-porcelain.md)（例证：一件瓷器多达70名工匠分工的流水线）
+- [标准化（Standardization）](../terms/standardization.md)（交叠于：模块化装饰母题的组合印制）
+- [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（相关机构：1925年博览会几乎不展出批量产品）
+- [家居艺术沙龙（Salon des Arts Ménagers）](../institutions/salon-des-arts-menagers.md)（相关机构：家居艺术沙龙以批量产品为展示对象）
+- [奥斯汀7（Austin Seven）](../works/austin-seven.md)（例证：奥斯汀7是英国低价量产小汽车的代表）
+- [瑞典手工艺与设计协会（Svenska Slöjdföreningen）](../institutions/svenska-slojdforeningen.md)（相关机构：北欧设计协会推动艺术家参与批量化生产）
+- [现代主义（Modernism）](../movements/modernism.md)（交叠于：北欧功能主义把大批量生产列为新文化价值）
+- [米兰三年展（Milan Triennale）](../series/milan-triennale.md)（相关作品：1940年第七届三年展以「国际系列产品博览会」推广大批量制造）
+- [菲亚特公司（Fiat）](../institutions/fiat.md)（相关机构：菲亚特以福特式大批量生产改变意大利汽车制造）
 
 ## 验证状态
 
@@ -77,3 +231,9 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
+7. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+9. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+10. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+13. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+16. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。

@@ -1,45 +1,72 @@
 ---
-title: "虎标万金油（Tiger Balm）"
-name_en: "Tiger Balm"
+title: 虎标万金油（Tiger Balm）
+name_en: Tiger Balm
 type: symbol
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: D
-secondary_dimensions: [E]
+secondary_dimensions:
+- E
 primary_theme: D.1
-secondary_themes: [E.1]
+secondary_themes:
+- E.1
 role_in_theme: representative_work
 topic_memberships:
-  - topic: topics/brands-trademarks-and-mass-consumption.md
-    role: representative_work
-    primary: true
-  - topic: topics/design-under-political-economy.md
-    role: representative_work
-    primary: false
-hierarchy_scope_note: "主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
-sub_type: "brand"
+- topic: topics/brands-trademarks-and-mass-consumption.md
+  role: representative_work
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: representative_work
+  primary: false
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+sub_type: brand
 tags:
-- "logo / symbol / brand / "
-- "边界例举"
-- "第34章"
-- "外部补足"
+- 'logo / symbol / brand / '
+- 边界例举
+- 第34章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第34章。"
-    location: "第34章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch34
-      chapter_id: ch34
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
+  location: 第34章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch34
+    chapter_id: ch34
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 12-12）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+  location: 第34章 亚洲：印度、缅甸及其他地区（行 244-246）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch34-asia-india-burma
+    source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
+    chapter_id: ch34-asia-india-burma
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: institutions/haw-par-brothers.md
+  relation_type: associated_institution
+  note: 虎豹有限公司旗下核心产品
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: symbols/tiger-balm-leaping-tiger-logo.md
+  relation_type: associated_work
+  note: 跃虎商标为广告核心
+  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
 ---
 
 ## 描述
@@ -57,10 +84,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/brands-trademarks-and-mass-consumption.md（representative_work）；topics/design-under-political-economy.md（representative_work）
 - role_in_theme: representative_work
+- topic_memberships: topics/brands-trademarks-and-mass-consumption.md（representative_work）；topics/design-under-political-economy.md（representative_work）；topics/print-and-exhibition-culture.md（term_anchor）
 - scope_note: 主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
-
 ## 相关知识元
 
 - [虎豹有限公司](../institutions/haw-par-brothers.md)：品牌（symbol）与公司（institution）分离。
@@ -68,6 +94,8 @@ evidence_status: source_backed
 ## 外部补足
 
 - Wikipedia, "Tiger Balm", https://en.wikipedia.org/wiki/Tiger_Balm（2026-11-11 读取正文与参考文献；用于补足前身、命名、迁移、产品与配方）。
+- [虎豹有限公司（Haw Par Brothers）](../institutions/haw-par-brothers.md)（相关机构：虎豹有限公司旗下核心产品）
+- [虎标万金油跃虎商标（Tiger Balm leaping tiger logo）](../symbols/tiger-balm-leaping-tiger-logo.md)（相关作品：跃虎商标为广告核心）
 
 ## 验证状态
 
@@ -83,3 +111,4 @@ evidence_status: source_backed
 3. Seng, Tan. "Tiger Balm, the Panacea for All Ills." 2020.
 4. Pwint, Nyein. "Tiger Balm – from Yangon to the World." 2019.
 5. Singapore Management University. "Tiger Balm: Roaring Back to Success." 2016.
+3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。

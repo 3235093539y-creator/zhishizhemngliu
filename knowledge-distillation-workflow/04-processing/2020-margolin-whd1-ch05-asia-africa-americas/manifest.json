@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch05-asia-africa-americas",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md",
+      "sha256": "sha256:5030f7454c7317170de74e2e205b0b509d16bc35d24c8d1c0837ed5ce89725b4"
+    }
+  ],
+  "input_fingerprint": "sha256:54056f11dcd0f3cf46312d609fd1cfbe587c54653c738c27b9f39b9779b33caf",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch05-asia-africa-americas/ch05-asia-africa-americas.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 20,
+    "source_blocks_reviewed": 20,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 269,
+    "scope_lines_reviewed": 269
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:54056f11dcd0f3cf46312d609fd1cfbe587c54653c738c27b9f39b9779b33caf",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "works/qin-terracotta-army.md",
+      "procedures/modular-production.md",
+      "terms/blue-and-white-porcelain.md",
+      "places/jingdezhen.md",
+      "terms/junk-ship.md",
+      "terms/gunpowder.md",
+      "publications/wujing-zongyao.md",
+      "persons/cai-lun.md",
+      "procedures/papermaking.md",
+      "procedures/woodblock-printing.md",
+      "publications/diamond-sutra.md",
+      "persons/bi-sheng.md",
+      "procedures/movable-type-printing.md",
+      "persons/shen-kuo.md",
+      "publications/dream-pool-essays.md",
+      "persons/wang-zhen.md",
+      "publications/tale-of-genji.md",
+      "terms/damascus-steel.md",
+      "terms/brahmi-script.md",
+      "works/igbo-ukwu-bronze-vessel.md",
+      "places/nigeria.md",
+      "terms/maya-script.md",
+      "works/moche-stirrup-vessel.md"
+    ],
+    "enriched_units": [
+      "mass-production",
+      "teotihuacan-clay-molds",
+      "bronze-piece-mold-casting",
+      "china",
+      "japan",
+      "india",
+      "colonialism"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:38c1d05c9dbeb8d4d2ad1f517049bf8a9a421d2f282972dde959d80f803ac4df",
+    "semantic-units.jsonl": "sha256:4ac027e1b839574d195fc8eb6c1795374f11310e840a0a86a1c5e5eec4c7f7eb",
+    "candidate-ledger.jsonl": "sha256:3979c1610eb7cd1c5205ad24a7450753a5a79583a7227026554e9be1da7272a9",
+    "summary.md": "sha256:637a73f26c3debad8b4e3feafc6f9ef9dab44a7e72f73b3e833aa8024f589561"
+  }
+}

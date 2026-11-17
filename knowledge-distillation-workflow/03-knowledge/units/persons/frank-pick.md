@@ -7,6 +7,8 @@ tags:
 - 设计管理
 - 公共图形
 - 伦敦地铁
+- 公共设计
+- 海报赞助
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 352-381）
@@ -15,14 +17,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 31-31）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 37-37）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+  location: 第23章 英国（行 48-56）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch23-britain
+    source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
+    chapter_id: ch23-britain
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +53,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
 - target: institutions/london-underground.md
@@ -44,6 +69,14 @@ relations:
   relation_type: member_of
   note: 1915年创建参与者之一
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: persons/henry-beck.md
+  relation_type: associated_person
+  note: 支持并采纳贝克1933年的地铁示意图
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: institutions/council-for-art-and-industry.md
+  relation_type: member_of
+  note: 1933年起任该委员会主席
+  evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Frank Pick
 language_original: en
@@ -67,14 +100,15 @@ verification_level: L1
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [伦敦地铁（London Underground）](../institutions/london-underground.md)（相关机构：1909年任交通发展主任）
 - [爱德华·约翰斯顿（Edward Johnston）](../persons/edward-johnston.md)（相关人物：委托其设计地铁字体与标志）
 - [设计与产业协会（Design and Industries Association）](../institutions/design-and-industries-association.md)（成员：1915年创建参与者之一）
+- [亨利·贝克（Henry Beck）](../persons/henry-beck.md)（相关人物：支持并采纳贝克1933年的地铁示意图）
+- [艺术与工业委员会（Council for Art and Industry）](../institutions/council-for-art-and-industry.md)（成员：1933年起任该委员会主席）
 
 ## 验证状态
 
@@ -91,3 +125,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。

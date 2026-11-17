@@ -1,0 +1,47 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2020-margolin-whd1-ch02-early-civilizations",
+      "records": 30,
+      "new": 15,
+      "merged": 15,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch03-classical-byzantium",
+      "records": 30,
+      "new": 27,
+      "merged": 3,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch04-medieval-europe-islam",
+      "records": 30,
+      "new": 24,
+      "merged": 6,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch05-asia-africa-americas",
+      "records": 30,
+      "new": 23,
+      "merged": 7,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch06-renaissance-ottoman",
+      "records": 30,
+      "new": 21,
+      "merged": 9,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch07-cultural-exchange",
+      "records": 30,
+      "new": 21,
+      "merged": 9,
+      "dangling": []
+    }
+  ]
+}
