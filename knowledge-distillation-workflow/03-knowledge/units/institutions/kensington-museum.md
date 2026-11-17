@@ -2,7 +2,7 @@
 title: 肯辛顿博物馆（Kensington Museum）
 name_en: Kensington Museum
 type: institution
-sub_type: "museum"
+sub_type: museum
 tags:
 - 博物馆
 - 设计改良
@@ -14,14 +14,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 83-85）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,7 +37,17 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_institution
-relations: []
+- topic: topics/design-history-institutionalization.md
+  role: key_institution
+relations:
+- target: persons/henry-cole.md
+  relation_type: created_by
+  note: 科尔在展后购地南肯辛顿建成产品博物馆，1857年改称南肯辛顿博物馆
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: events/1851-crystal-palace-exhibition.md
+  relation_type: derived_from
+  note: 以水晶宫展览盈利与改革计划为背景建立
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Kensington Museum
 language_original: en
@@ -54,12 +71,13 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_institution
-- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
+- [亨利·科尔（Henry Cole）](../persons/henry-cole.md)（创作者：科尔在展后购地南肯辛顿建成产品博物馆，1857年改称南肯辛顿博物馆）
+- [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（派生于：以水晶宫展览盈利与改革计划为背景建立）
 
 ## 验证状态
 
@@ -71,3 +89,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

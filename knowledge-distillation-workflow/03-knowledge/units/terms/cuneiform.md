@@ -28,14 +28,15 @@ sources:
       chunk_id: null
     source_file_status: needs_precise_source_file
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: 2026-11-17
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: '2026-11-11'
+last_verified: 2026-11-17
 review_due: '2027-11-11'
-version: 2
-evidence_status: source_backed
+version: 3
+evidence_status: partially_verified
+verification_level: L1
 ---
 
 ## 描述
@@ -65,10 +66,15 @@ evidence_status: source_backed
 
 ## 验证状态
 
-- evidence_status: source_backed
-- verification_level: 未评级
-- last_verified: 2026-11-11
-- limits: 依据《世界设计史》中译本分析文档；非第21章来源文件待补，未回核原书页码。
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: term_existence
+- **来源URL**: https://en.wikipedia.org/wiki/Cuneiform
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
 
 ## 参考文献
 

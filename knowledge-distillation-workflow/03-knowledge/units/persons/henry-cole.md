@@ -2,7 +2,7 @@
 title: 亨利·科尔（Henry Cole）
 name_en: Henry Cole
 type: person
-sub_type: "official"
+sub_type: official
 tags:
 - 设计改革
 - 博览会
@@ -14,14 +14,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 11-11）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 27-41）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 61-87）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,17 +51,39 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
+- topic: topics/design-history-institutionalization.md
+  role: key_person
 relations:
 - target: institutions/kensington-museum.md
   relation_type: associated_institution
   note: 创始人
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: institutions/summerlys-art-manufactures.md
+  relation_type: creator_of
+  note: 1847年创建萨默利艺术产品公司
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: publications/journal-of-design-and-manufactures.md
+  relation_type: creator_of
+  note: 1849年创办《设计与制造学报》
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: events/1851-crystal-palace-exhibition.md
+  relation_type: associated_person
+  note: 展览委员会首要推动人，展后声望巩固
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: institutions/kensington-museum.md
+  relation_type: creator_of
+  note: 建成产品博物馆，1857年改称南肯辛顿博物馆
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/gottfried-semper.md
+  relation_type: associated_person
+  note: 雇用森佩尔任教并吸收其博物馆主张
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Henry Cole
 language_original: en
 name_zh: 亨利·科尔
 aliases:
-- "科尔"
+- 科尔
 translation_status: source_established
 ---
 ## 描述
@@ -58,12 +101,16 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/design-history-institutionalization.md（key_person）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（相关机构：创始人）
+- [萨默利艺术产品公司（Summerly's Art Manufactures）](../institutions/summerlys-art-manufactures.md)（所创作：1847年创建萨默利艺术产品公司）
+- [《设计与制造学报》（Journal of Design and Manufactures）](../publications/journal-of-design-and-manufactures.md)（所创作：1849年创办《设计与制造学报》）
+- [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（相关人物：展览委员会首要推动人，展后声望巩固）
+- [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（所创作：建成产品博物馆，1857年改称南肯辛顿博物馆）
+- [戈特弗里德·森佩尔（Gottfried Semper）](../persons/gottfried-semper.md)（相关人物：雇用森佩尔任教并吸收其博物馆主张）
 
 ## 验证状态
 
@@ -75,3 +122,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

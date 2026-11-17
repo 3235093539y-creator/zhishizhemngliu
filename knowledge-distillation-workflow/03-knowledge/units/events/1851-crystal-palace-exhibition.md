@@ -1,12 +1,14 @@
 ---
 title: 1851年水晶宫展览（Crystal Palace Exhibition 1851）
 name_en: Crystal Palace Exhibition 1851
-aliases: ["1851 年万国工业博览会（Great Exhibition 1851）", "Great Exhibition 1851"]
+aliases:
+- 1851 年万国工业博览会（Great Exhibition 1851）
+- Great Exhibition 1851
 type: event
-sub_type: "exhibition"
+sub_type: exhibition
 tags:
 - 博览会
-- "外部补足"
+- 外部补足
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 61-61）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 7-11）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 71-81）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -36,6 +52,14 @@ relations:
   relation_type: associated_person
   note: 组织者
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: works/crystal-palace.md
+  relation_type: located_at
+  note: 博览会在帕克斯顿设计的水晶宫举行
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: series/worlds-fair.md
+  relation_type: instantiates
+  note: 第一届世界博览会
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ---
 ## 描述
@@ -54,10 +78,9 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）
 - role_in_theme: evidence_event
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [水晶宫](../works/crystal-palace.md)：场馆建筑与单届博览会分离。
@@ -66,6 +89,8 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 外部补足
 
 - V&A, "The foundation of the V&A's Collections: the Great Exhibition of 1851", https://www.vam.ac.uk/articles/the-great-exhibition-of-1851（2026-11-11 读取；确认日期、组织、建筑、参观/展商数据与遗产）。
+- [水晶宫（Crystal Palace）](../works/crystal-palace.md)（位于：博览会在帕克斯顿设计的水晶宫举行）
+- [世界博览会（World's fair）](../series/worlds-fair.md)（体现：第一届世界博览会）
 
 ## 验证状态
 
@@ -79,3 +104,4 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 1. 维克多·马格林：《世界设计史》第一卷，中译本，第9章。
 2. V&A. "The foundation of the V&A's Collections: the Great Exhibition of 1851." Accessed 2026-11-11. https://www.vam.ac.uk/articles/the-great-exhibition-of-1851.
 3. Bryant, Julius. *The Great Exhibition in Art*. V&A Publishing, 2025.
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

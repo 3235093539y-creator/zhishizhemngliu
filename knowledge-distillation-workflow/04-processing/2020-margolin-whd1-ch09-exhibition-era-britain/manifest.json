@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch09-exhibition-era-britain",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md",
+      "sha256": "sha256:d9580435900bb58fd675be7f4064490db8f2edfd0ae4e88011c1d1bfcdc18ae2"
+    }
+  ],
+  "input_fingerprint": "sha256:bdecf0cc479b277a3debe5a50be5ac5a811675193fb52c98a2a0a71b9015cfbc",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 16,
+    "source_blocks_reviewed": 16,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 333,
+    "scope_lines_reviewed": 333
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:bdecf0cc479b277a3debe5a50be5ac5a811675193fb52c98a2a0a71b9015cfbc",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/a-w-n-pugin.md",
+      "persons/joseph-paxton.md",
+      "persons/gottfried-semper.md",
+      "persons/owen-jones.md",
+      "persons/christopher-dresser.md",
+      "institutions/select-committee-on-arts-and-manufactures.md",
+      "institutions/summerlys-art-manufactures.md",
+      "publications/journal-of-design-and-manufactures.md",
+      "publications/contrasts-pugin.md",
+      "publications/wissenschaft-industrie-und-kunst.md",
+      "works/houses-of-parliament.md",
+      "works/rover-safety-bicycle.md",
+      "persons/john-kemp-starley.md",
+      "institutions/thames-ironworks.md",
+      "institutions/w-g-armstrong-company.md",
+      "publications/illustrated-london-news.md",
+      "publications/industrial-art-of-the-nineteenth-century.md",
+      "terms/art-director.md"
+    ],
+    "enriched_units": [
+      "1851-crystal-palace-exhibition",
+      "crystal-palace",
+      "worlds-fair",
+      "henry-cole",
+      "kensington-museum",
+      "grammar-of-ornament",
+      "john-ruskin",
+      "industrial-revolution",
+      "united-kingdom",
+      "nikolaus-pevsner",
+      "bauhaus",
+      "william-morris"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:77493ec27d1b52bb3e39d25a284781f1e5ae2ad8616eeab01ad825df92145183",
+    "semantic-units.jsonl": "sha256:9bd7eaab67728a4d468fd87aa3dfc2ff22323b5dac079f85039fde25c2ab6386",
+    "candidate-ledger.jsonl": "sha256:cd26b94ac63e8bc482047078ae5102bbe9b975d3caa691c8832d9954a5c8fdd5",
+    "summary.md": "sha256:3bbdf3619cd4096e9ebcea529ae0d651b29194a4228cc5c3a393cea99a9023d3"
+  }
+}

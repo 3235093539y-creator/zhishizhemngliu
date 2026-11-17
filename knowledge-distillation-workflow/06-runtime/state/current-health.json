@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-13T18:55:20",
+  "timestamp": "2026-11-17T19:36:44",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 253,
+    "total_units": 320,
     "type_coverage": "16/17",
     "base_type_coverage": "16/17",
     "structure_node_coverage": "4/6",
@@ -30,26 +30,26 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 253,
-    "complete_assignments": 253,
+    "total_units": 320,
+    "complete_assignments": 320,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "253/253",
-      "primary_dimension": "253/253",
-      "primary_theme": "253/253",
-      "topic_memberships": "253/253"
+      "primary_domain": "320/320",
+      "primary_dimension": "320/320",
+      "primary_theme": "320/320",
+      "topic_memberships": "320/320"
     }
   },
   "counts_by_type": {
-    "persons": 41,
-    "institutions": 31,
-    "places": 25,
+    "persons": 67,
+    "institutions": 37,
+    "places": 29,
     "polities": 10,
-    "works": 18,
-    "publications": 30,
-    "terms": 31,
-    "procedures": 16,
-    "events": 15,
+    "works": 26,
+    "publications": 38,
+    "terms": 43,
+    "procedures": 18,
+    "events": 16,
     "carriers": 4,
     "devices": 4,
     "periods": 4,
@@ -173,46 +173,63 @@
     "invalid_dates": [],
     "invalid_enums": {},
     "source_count_mismatch": [],
-    "unknown_fields": [],
+    "unknown_fields": [
+      {
+        "file": "03-knowledge/units/places/altamira.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/auditorium-cave.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lascaux.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/olduvai-gorge.md",
+        "field": "modern_name"
+      }
+    ],
     "missing_conditional": [],
     "invalid_language": [],
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 0
+    "warning_count": 4
   },
   "type_body_coverage": {
     "person": {
-      "total": 41,
+      "total": 67,
       "coverage": {
-        "birth_death": "1/41",
-        "nationality": "1/41",
-        "occupation": "36/41",
-        "contribution_scope": "25/41",
-        "representative_works": "4/41",
-        "associated_institutions": "0/41"
+        "birth_death": "1/67",
+        "nationality": "1/67",
+        "occupation": "36/67",
+        "contribution_scope": "25/67",
+        "representative_works": "4/67",
+        "associated_institutions": "0/67"
       }
     },
     "institution": {
-      "total": 31,
+      "total": 37,
       "coverage": {
-        "official_name": "0/31",
-        "institution_type": "20/31",
-        "location": "4/31",
-        "active_period": "4/31",
-        "parent_institution": "0/31",
-        "collections": "1/31"
+        "official_name": "0/37",
+        "institution_type": "20/37",
+        "location": "4/37",
+        "active_period": "4/37",
+        "parent_institution": "0/37",
+        "collections": "1/37"
       }
     },
     "place": {
-      "total": 25,
+      "total": 29,
       "coverage": {
-        "modern_name": "7/25",
-        "historical_names": "0/25",
-        "coordinates": "0/25",
-        "spatial_scope": "7/25",
-        "administrative_context": "0/25",
-        "related_events": "0/25"
+        "modern_name": "7/29",
+        "historical_names": "0/29",
+        "coordinates": "0/29",
+        "spatial_scope": "7/29",
+        "administrative_context": "0/29",
+        "related_events": "0/29"
       }
     },
     "polity": {
@@ -233,66 +250,66 @@
       }
     },
     "work": {
-      "total": 18,
+      "total": 26,
       "coverage": {
-        "title_original": "0/18",
-        "creator": "9/18",
-        "year": "0/18",
-        "medium": "0/18",
-        "format": "0/18",
-        "collection": "0/18",
-        "image_assets": "0/18",
-        "visual_features": "0/18"
+        "title_original": "0/26",
+        "creator": "9/26",
+        "year": "0/26",
+        "medium": "0/26",
+        "format": "0/26",
+        "collection": "0/26",
+        "image_assets": "0/26",
+        "visual_features": "0/26"
       }
     },
     "publication": {
-      "total": 30,
+      "total": 38,
       "coverage": {
-        "title_original": "1/30",
-        "author": "15/30",
-        "publication_year": "6/30",
-        "publisher": "8/30",
-        "doi": "0/30",
-        "isbn": "0/30",
-        "worldcat": "0/30",
-        "archive_url": "0/30",
-        "edition": "0/30"
+        "title_original": "1/38",
+        "author": "18/38",
+        "publication_year": "6/38",
+        "publisher": "8/38",
+        "doi": "0/38",
+        "isbn": "0/38",
+        "worldcat": "0/38",
+        "archive_url": "0/38",
+        "edition": "0/38"
       }
     },
     "term": {
-      "total": 31,
+      "total": 43,
       "coverage": {
-        "term_original": "11/31",
-        "name_zh": "11/31",
-        "definition": "11/31",
-        "scope_note": "1/31",
-        "broader_terms": "0/31",
-        "narrower_terms": "0/31",
-        "related_terms": "2/31"
+        "term_original": "11/43",
+        "name_zh": "11/43",
+        "definition": "12/43",
+        "scope_note": "1/43",
+        "broader_terms": "0/43",
+        "narrower_terms": "0/43",
+        "related_terms": "2/43"
       }
     },
     "procedure": {
-      "total": 16,
+      "total": 18,
       "coverage": {
-        "action_name": "0/16",
-        "steps": "0/16",
-        "inputs": "0/16",
-        "outputs": "0/16",
-        "constraints": "0/16",
-        "example_works": "0/16",
-        "historical_context": "0/16"
+        "action_name": "0/18",
+        "steps": "0/18",
+        "inputs": "0/18",
+        "outputs": "0/18",
+        "constraints": "0/18",
+        "example_works": "0/18",
+        "historical_context": "0/18"
       }
     },
     "event": {
-      "total": 15,
+      "total": 16,
       "coverage": {
-        "date": "11/15",
-        "location": "8/15",
-        "participants": "1/15",
-        "cause": "1/15",
-        "result": "11/15",
-        "associated_works": "0/15",
-        "source_basis": "0/15"
+        "date": "11/16",
+        "location": "8/16",
+        "participants": "1/16",
+        "cause": "1/16",
+        "result": "11/16",
+        "associated_works": "0/16",
+        "source_basis": "0/16"
       }
     },
     "carrier": {
@@ -392,7 +409,6 @@
     "dimension_candidate_rows": 1
   },
   "dataflow_issues": [
-    "2020-margolin-whd1-ch01-prehistory: missing processing directory",
     "2020-margolin-whd1-ch02-early-civilizations: missing processing directory",
     "2020-margolin-whd1-ch03-classical-byzantium: missing processing directory",
     "2020-margolin-whd1-ch04-medieval-europe-islam: missing processing directory",
@@ -400,7 +416,6 @@
     "2020-margolin-whd1-ch06-renaissance-ottoman: missing processing directory",
     "2020-margolin-whd1-ch07-cultural-exchange: missing processing directory",
     "2020-margolin-whd1-ch08-industrial-revolution: missing processing directory",
-    "2020-margolin-whd1-ch09-exhibition-era-britain: missing processing directory",
     "2020-margolin-whd1-ch10-arts-and-crafts: missing processing directory",
     "2020-margolin-whd1-ch11-exhibition-era-europe: missing processing directory",
     "2020-margolin-whd1-ch12-art-nouveau: missing processing directory",
@@ -408,7 +423,6 @@
     "2020-margolin-whd1-ch14-canada-australia-nz: missing processing directory",
     "2020-margolin-whd1-ch15-early-industrialization: missing processing directory",
     "2020-margolin-whd1-ch16-asia-africa-preindustrial: missing processing directory",
-    "2020-margolin-whd1-ch17-euro-american-modern: missing processing directory",
     "2020-margolin-whd1-ch18-avant-garde: missing processing directory",
     "2020-margolin-whd1-ch19-world-war-one: missing processing directory",
     "2020-margolin-whd1-frontmatter: compact-v4 missing output_hashes.candidate-ledger.jsonl does not match",
@@ -443,9 +457,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 247,
+    "sources_with_evidence_ref": 314,
     "sources_without_evidence_ref": 6,
-    "evidence_ref_resolvable": 145,
+    "evidence_ref_resolvable": 212,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -459,8 +473,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 184,
-    "explicit_relations_with_evidence": 184
+    "explicit_relations": 345,
+    "explicit_relations_with_evidence": 345
   },
   "source_hash": {
     "total_sources": 0,
@@ -483,7 +497,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 3,
+    "total_chapters": 6,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -493,7 +507,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 3,
+    "total_chapters": 6,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -502,14 +516,38 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 3,
+    "total_packages": 6,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 3,
+    "accepted_with_findings": 6,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "04-processing/2020-margolin-whd1-ch01-prehistory",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:18c0ac8bf84adb135c0958403bf9a6e291642fda9a0f6b6f9b07320a5e3840db",
+        "omission_count": 0,
+        "acceptance_boundary": "已通读全文113行并逐块核对行号；正文三处截断（第11、25、93行）已记入 translation_issues。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch09-exhibition-era-britain",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:bdecf0cc479b277a3debe5a50be5ac5a811675193fb52c98a2a0a71b9015cfbc",
+        "omission_count": 0,
+        "acceptance_boundary": "已通读全文332行并逐块核对行号；末块以 null 收束至文末。"
+      },
+      {
+        "package": "04-processing/2020-margolin-whd1-ch17-euro-american-modern",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:ed0164565a1bf111bb1cf6a4c2a69e431145c8371c89913c063c09f670d9f226",
+        "omission_count": 0,
+        "acceptance_boundary": "对第17章全文（含图版说明与参考文献）逐块通读；因每章KU上限30，大规模裁剪次级实体入语义单元，四国分区各保留代表性人物/机构/作品。"
+      },
       {
         "package": "04-processing/2020-margolin-whd1-frontmatter",
         "reread_status": "accepted_with_findings",
@@ -549,54 +587,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 41,
+      "total": 67,
       "coverage": {
-        "name_original": "41/41",
-        "language_original": "40/41",
-        "name_zh": "41/41",
-        "translation_status": "40/41"
+        "name_original": "67/67",
+        "language_original": "66/67",
+        "name_zh": "67/67",
+        "translation_status": "66/67"
       }
     },
     "institutions": {
-      "total": 31,
+      "total": 37,
       "coverage": {
-        "name_original": "20/31",
-        "language_original": "20/31",
-        "name_zh": "20/31",
-        "translation_status": "20/31"
+        "name_original": "26/37",
+        "language_original": "26/37",
+        "name_zh": "26/37",
+        "translation_status": "26/37"
       }
     },
     "works": {
-      "total": 18,
+      "total": 26,
       "coverage": {
-        "title_original": "9/18",
-        "language_original": "9/18",
-        "name_zh": "9/18"
+        "title_original": "17/26",
+        "language_original": "17/26",
+        "name_zh": "17/26"
       }
     },
     "publications": {
-      "total": 30,
+      "total": 38,
       "coverage": {
-        "title_original": "22/30",
-        "language_original": "22/30",
-        "name_zh": "22/30"
+        "title_original": "30/38",
+        "language_original": "30/38",
+        "name_zh": "30/38"
       }
     },
     "terms": {
-      "total": 31,
+      "total": 43,
       "coverage": {
-        "term_original": "11/31",
-        "language_original": "0/31",
-        "name_zh": "11/31",
-        "translation_status": "11/31"
+        "term_original": "23/43",
+        "language_original": "0/43",
+        "name_zh": "23/43",
+        "translation_status": "23/43"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 151,
-    "indexed": 151,
-    "declared_total": 151,
+    "expected": 211,
+    "indexed": 211,
+    "declared_total": 211,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -604,14 +642,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 529,
-    "explicit_relation_count": 184,
-    "inferred_relation_count": 345,
+    "relation_index_total": 1135,
+    "explicit_relation_count": 345,
+    "inferred_relation_count": 790,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "38/74"
+    "relation_type_coverage": "44/74"
   },
   "output_file_back": {
     "total_outputs": 2,
@@ -621,25 +659,25 @@
     "deferred": 2
   },
   "runtime_artifact_retention": {
-    "files": 66,
+    "files": 67,
     "r1_provenance": 66,
     "r2_validated": 0,
     "review_required": 0,
-    "ephemeral_residue": 0,
+    "ephemeral_residue": 1,
     "duplicate_capacity_signal": 0,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 93,
+    "total": 92,
     "rule_authority": 20,
     "frontmatter": 0,
     "verification_semantics": 20,
     "traceability": 8,
     "dataflow": 0,
     "report_freshness": 10,
-    "engineering_safety": 5,
+    "engineering_safety": 4,
     "recall_quality": 15,
     "semantic_artifact_integrity": 15
   },
@@ -665,51 +703,40 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 253,
+    "total_units": 320,
     "source_count_distribution": {
-      "multi_source": 73,
-      "single_source": 174,
+      "multi_source": 101,
+      "single_source": 213,
       "zero": 6
     },
     "confidence_distribution": {
       "low": 7,
-      "medium": 246
+      "medium": 313
     },
     "consensus_distribution": {
-      "tentative": 253
+      "tentative": 320
     },
     "evidence_status_distribution": {
-      "source_backed": 247,
+      "partially_verified": 36,
+      "source_backed": 278,
       "unverified": 6
     },
     "isolated_units": {
-      "count": 119,
+      "count": 13,
       "sample": [
-        "carriers/clay-tablet.md",
-        "carriers/oracle-bone-fragment.md",
-        "carriers/papyrus-scroll.md",
-        "devices/plow.md",
-        "devices/potters-wheel.md",
-        "devices/printing-press.md",
-        "devices/teotihuacan-clay-molds.md",
-        "events/may-fourth-movement.md",
-        "events/meiji-restoration.md",
-        "events/treaty-of-versailles-signing.md",
-        "infrastructures/canadian-pacific-line.md",
-        "infrastructures/london-underground-lines.md",
-        "institutions/british-east-india-company.md",
-        "institutions/canadian-pacific-railway.md",
-        "institutions/dada-club.md",
-        "institutions/exhibition-organizing-committee.md",
-        "institutions/haw-par-brothers.md",
-        "institutions/kuomintang.md",
-        "institutions/london-underground.md",
-        "institutions/museum-of-modern-art.md",
-        "institutions/nazi-party.md",
-        "institutions/peoples-commissariat-of-enlightenment.md",
-        "institutions/vienna-secession.md",
-        "movements/bauhaus-style.md",
-        "movements/dada.md"
+        "persons/king-minos.md",
+        "publications/book-of-the-dead.md",
+        "publications/de-stijl-magazine.md",
+        "publications/five-year-plan.md",
+        "publications/kaogongji.md",
+        "publications/new-youth.md",
+        "works/bronze-square-ding.md",
+        "works/first-argentine-silent-film.md",
+        "works/jedermann-sein-eigner-fussball-cover.md",
+        "works/new-york-crystal-palace.md",
+        "works/parthenon.md",
+        "works/tiger-balm-hexagonal-tin.md",
+        "works/xie-zhiguang-meili-cigarette-ad.md"
       ]
     },
     "candidate_debt": {
@@ -735,8 +762,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 174,
-      "tentative_units": 253,
+      "single_source_units": 213,
+      "tentative_units": 320,
       "low_confidence_units": 7,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -759,7 +786,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 253,
+    "total_files": 320,
     "total_findings": 0
   }
 }

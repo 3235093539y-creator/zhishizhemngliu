@@ -1,6 +1,6 @@
 ---
-title: "智人（Homo sapiens）"
-name_en: "Homo sapiens"
+title: 智人（Homo sapiens）
+name_en: Homo sapiens
 type: term
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,54 @@ primary_theme: B.1
 secondary_themes: []
 role_in_theme: term_anchor
 topic_memberships:
-  - topic: topics/humanity-civilization-and-culture.md
-    role: term_anchor
-    primary: true
-hierarchy_scope_note: "主挂载 B.1（人类、文明与文化概念）。 跨切面关系以 relations 为准。"
-sub_type: "species"
+- topic: topics/humanity-civilization-and-culture.md
+  role: term_anchor
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系以 relations 为准。
+sub_type: species
 tags:
-- "person vs term"
-- "边界例举"
-- "第1章"
-- "外部补足"
+- person vs term
+- 边界例举
+- 第1章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第1章。"
-    location: "第1章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch1
-      chapter_id: ch1
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第1章。
+  location: 第1章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch1
+    chapter_id: ch1
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。
+  location: 第1章 史前时代（行 17-17）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch01-prehistory
+    source_file: 02-sources/2020-margolin-whd1-ch01-prehistory/ch01-prehistory.md
+    chapter_id: ch01-prehistory
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。
+  location: 第1章 史前时代（行 59-63）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch01-prehistory
+    source_file: 02-sources/2020-margolin-whd1-ch01-prehistory/ch01-prehistory.md
+    chapter_id: ch01-prehistory
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: terms/homo-habilis.md
+  relation_type: successor_of
+  note: 智人约20万年前起源，与穴居人共存至约3万年前，制造了奥瑞纳与Mode 5细石器工具
+  evidence: 来源：第1章 史前时代（2020-margolin-whd1-ch01-prehistory）
 ---
 
 ## 描述
@@ -55,10 +76,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: B
 - primary_theme: B.1
-- topic_memberships: topics/humanity-civilization-and-culture.md（term_anchor）
 - role_in_theme: term_anchor
+- topic_memberships: topics/humanity-civilization-and-culture.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: 主挂载 B.1（人类、文明与文化概念）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - [能人](homo-habilis.md)：同属人属的早期物种；两者为 `predecessor_of` / `successor_of` 候选，待 relation 审查。
@@ -66,6 +86,7 @@ evidence_status: source_backed
 ## 外部补足
 
 - Wikipedia, "Homo sapiens", https://en.wikipedia.org/wiki/Homo_sapiens（2026-11-11 读取正文；用于补足定义、起源、特征与古人类关系）。
+- [能人（Homo habilis）](../terms/homo-habilis.md)（继起于：智人约20万年前起源，与穴居人共存至约3万年前，制造了奥瑞纳与Mode 5细石器工具）
 
 ## 验证状态
 
@@ -78,3 +99,4 @@ evidence_status: source_backed
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第1章。
 2. Wikipedia contributors. "Homo sapiens." *Wikipedia*, accessed 2026-11-11. https://en.wikipedia.org/wiki/Homo_sapiens.
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。

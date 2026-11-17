@@ -1,0 +1,85 @@
+---
+title: 科学管理（Scientific management）
+name_en: Scientific management
+type: procedure
+sub_type: management_method
+tags:
+- 效率
+- 管理方法
+- 生产系统
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 17-17）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 471-483）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 2
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: C
+primary_theme: C.1
+role_in_theme: term_anchor
+topic_memberships:
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+relations:
+- target: persons/frederick-taylor.md
+  relation_type: introduced_by
+  note: 泰勒系统提出并推广
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: terms/mass-production.md
+  relation_type: procedure_used_by
+  note: 为批量生产与流水线提供管理基础
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+---
+
+## 描述
+
+泰勒提出的管理方法：规范工人工作表现，把人力劳动集成到更大的生产系统；由中央计划部门规划并监督，用计时器分析任务、移除冗余动作、设定固定工时。其原则随后被吉尔布雷斯夫妇的动作研究、办公室与家务管理（斯科特、弗雷德里克）乃至零售业（桑德斯自助超市）扩展，深刻限制工人自主决策权。
+
+## 核心内容
+
+- **提出者**: 弗雷德里克·温斯洛·泰勒
+- **标志文本**: 《科学管理的原则》（1911）
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: C
+- primary_theme: C.1
+- role_in_theme: term_anchor
+- topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
+- scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）](../persons/frederick-taylor.md)（提出者：泰勒系统提出并推广）
+- [批量生产（mass production）](../terms/mass-production.md)（方法用于：为批量生产与流水线提供管理基础）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第一卷第17章 欧美现代设计），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。

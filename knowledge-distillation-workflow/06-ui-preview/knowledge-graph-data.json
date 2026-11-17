@@ -286,7 +286,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "exhibition",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "1851 年万国工业博览会（Great Exhibition of the Works of Industry of All Nations）于 1851 年 5 月 1 日至 10 月 11 日在伦敦海德公园水晶宫举行，是第一次国际工业博览会；由 Prince Albert、Henry Cole 等推动，展示全球原料、机械、制造品与美术。",
       "path": "events/1851-crystal-palace-exhibition.md",
@@ -350,7 +350,7 @@
       "consensus": "tentative",
       "sub_type": "crisis",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "1929年美国股票市场崩溃后接踵而来的经济大萧条，对美国重重一击，给资本主义经济造成极大破坏；20世纪30年代许多美国人过得很艰难。",
       "path": "events/1929-great-depression.md",
       "primary_domain": "world-design-history",
@@ -659,6 +659,39 @@
       "hierarchy_scope_note": "主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "events:newark-modern-german-applied-arts-exhibition",
+      "title": "纽瓦克“现代德国实用艺术”展（Modern German Applied Arts, Newark 1912）",
+      "name_en": "Modern German Applied Arts exhibition, Newark Museum",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "展览",
+        "美国设计教育",
+        "制造联盟"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1912年纽瓦克博物馆举办、馆长约翰·科顿·达纳提出的展览，展出1300件由德意志制造联盟挑选的德国实用与图形艺术样品，是现代欧洲设计首次在美国展出；达纳原向大都会艺术博物馆提供展品遭拒（该馆不展商用产品），展览成功促使大都会改变态度并于1917年办“设计师和博物馆”展，意味着美国设计审美意识的推动者已经出现。",
+      "path": "events/newark-modern-german-applied-arts-exhibition.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "events:second-world-war",
       "title": "第二次世界大战（Second World War）",
       "name_en": "Second World War",
@@ -851,7 +884,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "manufacturer",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "德国最大的电器产品生产商：战前由设计指导彼得·贝伦斯创造的产品成绩成为标杆；20年代生产大量吊灯、吹风机、真空吸尘器及收音机，'均未能达到战前同类产品的审美水准'——本章以此说明20年代德国大型公司对设计的关注度远不如战前。",
       "path": "institutions/aeg.md",
@@ -864,6 +897,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "key_institution"
         }
       ],
@@ -915,7 +952,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "design_school",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "1919年4月成立于魏玛（沿用凡·德·维尔德校舍与部分教员），格罗皮乌斯任校长；早期以'大教堂'构建范本组织工作室（形式导师+工作室导师双轨，重视手工艺）；1923年展览后转向艺术与技术结合；1924年图林根议会（右翼）缩减经费关闭学校，1925年在德绍复校（赫西市长支持），德绍时期为现代产品风格诞生的温床，工作室成为'为批量生产新范本不断尝试的实验室'；1926年完成玻璃幕墙校舍；1928年格罗",
       "path": "institutions/bauhaus.md",
@@ -928,6 +965,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/design-history-institutionalization.md",
           "role": "key_institution"
         }
       ],
@@ -1130,6 +1171,39 @@
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "institutions:design-and-industries-association",
+      "title": "设计与产业协会（Design and Industries Association）",
+      "name_en": "Design and Industries Association",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计改革",
+        "英国",
+        "适用性"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "association",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1915年成立于英国，由设计师、教育者与制造商（皮克、海奥、斯塔博、里奇等，精神领袖莱斯比）为回应手工艺展览协会的金融失败而创建，目的是使朴素诚信的商品以平实价格面向公众，座右铭“适用性”；早期活动仿效制造联盟在展览中说服厂家生产符合其目标的货物，但对工业模型比制造联盟有更多保留。",
+      "path": "institutions/design-and-industries-association.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "institutions:design-history-forum",
       "title": "设计史论坛（Design History Forum）",
       "name_en": "Design History Forum",
@@ -1206,7 +1280,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "association",
-      "source_count": "3",
+      "source_count": "5",
       "evidence_status": "source_backed",
       "description": "德国工业设计改良组织：1914年科隆博览会上穆特休斯与凡·德·威尔德就标准化问题激烈争论（因战争中止）；战后重建中部分成员倾向手工生产（1919年主席波尔兹格演讲将工业视作无情逐利者、遭制造商博世反驳），1921年起重新关注德国工业产品质量；1924年主办'无装饰的形式'展，标志转向新写实主义理性审美；1926年将注意力从手工业和机器生产转向建筑，1926年集会决定次年在斯图加特举办住宅设计展（魏",
       "path": "institutions/deutscher-werkbund.md",
@@ -1219,6 +1293,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "key_institution"
         }
       ],
@@ -1406,7 +1484,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "museum",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "亨利·科尔创立的博物馆，旨在搜集来自所有时间段制作的优良产品样品，并通过展示提高当代设计实践的质量（据个人附记表述）。",
       "path": "institutions/kensington-museum.md",
@@ -1419,6 +1497,10 @@
       "topic_memberships": [
         {
           "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/design-history-institutionalization.md",
           "role": "key_institution"
         }
       ],
@@ -1505,7 +1587,7 @@
       "consensus": "tentative",
       "sub_type": "international_body",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "威尔逊'十四点和平原则'倡导的国际机构，旨在维护与实现集体安全、防止世界冲突；最初形成于1919年的巴黎和约；美国国会未通过协定，美国实际未参与。",
       "path": "institutions/league-of-nations.md",
       "primary_domain": "world-design-history",
@@ -1537,7 +1619,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "government_body",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "伦敦地铁按边界例举的主类型判为 `institution`（`government_body/company`）。\n判定依据：运营组织\n例举表归属：`institution`（government_body/company）",
       "path": "institutions/london-underground.md",
@@ -1550,6 +1632,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_institution"
+        },
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
           "role": "key_institution"
         }
       ],
@@ -1688,6 +1774,38 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "institutions:olivetti",
+      "title": "奥利维蒂公司（Olivetti）",
+      "name_en": "Olivetti & Company",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "打字机",
+        "意大利工业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卡米约·奥利维蒂1908年在都灵创立的打字机制造公司，生产头号意大利产打字机。以不同于美国同行的制造方法取胜：理解科技的文化内涵并使其体现在设计、公司组织与产品宣传中；从建厂之初即提供干净明亮、配备最新设备的工作场所，其后的产品设计（如经尼扎索利之手）与企业形象成为意大利工业设计的先声。",
+      "path": "institutions/olivetti.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "institutions:peoples-commissariat-of-enlightenment",
       "title": "人民教育委员会（People's Commissariat of Enlightenment）",
       "name_en": "People's Commissariat of Enlightenment",
@@ -1719,6 +1837,105 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。"
+    },
+    {
+      "id": "institutions:select-committee-on-arts-and-manufactures",
+      "title": "艺术与制造特选委员会（Select Committee on Arts and Manufactures）",
+      "name_en": "Select Committee on Arts and Manufactures",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计教育",
+        "设计改革",
+        "英国政府"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "government_body",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国政府1835年因法国出口产品威胁而成立的委员会，宗旨是'在本国民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法'。其调查与建议最重要的成就是促成以培养设计师为目的的设计学校体系：1837年伦敦首校开班，1842至1852年间21家公办分校在曼彻斯特、伯明翰等工业城市创立。",
+      "path": "institutions/select-committee-on-arts-and-manufactures.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "institutions:summerlys-art-manufactures",
+      "title": "萨默利艺术产品公司（Summerly's Art Manufactures）",
+      "name_en": "Summerly's Art Manufactures",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计公司",
+        "艺术制造",
+        "设计改革"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "design_firm",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1847年亨利·科尔以其化名费列克斯·萨默利创建的英国最早的设计公司之一，目标是重扬'将最好的艺术与日常用具结合起来'的传统。科尔作为中间人联合戴斯、瑞德格瑞福、贝尔等学院派艺术家与明顿等顶尖制造商，生产茶具、花瓶、银质洗礼杯具等日用器物，1849年前一直在艺术协会展览上展出。",
+      "path": "institutions/summerlys-art-manufactures.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "institutions:thames-ironworks",
+      "title": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）",
+      "name_en": "Thames Ironworks and Ship Building Company",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "造船",
+        "军舰",
+        "海军"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1857年成立的英国最大造船厂之一，设计建造商用船只与皇家海军新式战船，包括1860年铁身三桅舰'勇士号'、1863年'牛头人号'与1890年装配111吨重炮的'绝伦号'，并承接丹麦、希腊、葡萄牙、俄罗斯、西班牙、奥斯曼帝国及日本海军订单，1898年为日本建造其第一艘战列舰'敷岛号'。船厂组织类似大型工厂，由车间、铸造厂、设计办公室等部门协同。",
+      "path": "institutions/thames-ironworks.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "institutions:thonet",
@@ -1767,7 +1984,7 @@
       "consensus": "tentative",
       "sub_type": "publisher",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "魏玛大众传媒巨头：《柏林画报》（1892年创立、第一本画报杂志、1928年销量160万册）隶属于该公司；还出版许多特殊画报期刊，如思想先进的文化杂志《友好》（Uhu）与女性时尚月刊《女士》（Die Dame）。",
       "path": "institutions/ullstein-verlag.md",
       "primary_domain": "world-design-history",
@@ -1848,6 +2065,39 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。"
+    },
+    {
+      "id": "institutions:w-g-armstrong-company",
+      "title": "W.G.阿姆斯特朗公司（W. G. Armstrong）",
+      "name_en": "W. G. Armstrong",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "军备",
+        "火炮",
+        "机械制造"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1847年成立的英国机械制造企业，原为液压机器厂，受英国军队委托改进火炮。1859年成功生产后膛装填野战加农炮，世界各处军队竞相购买，美国内战期间为南北双方供应军火；19世纪90年代将海军舰船纳入军备产品线，以弹道与抛射剂研究闻名。",
+      "path": "institutions/w-g-armstrong-company.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "movements:art-nouveau",
@@ -2240,7 +2490,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "age",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "青铜时代按边界例举的主类型判为 `term`（`period`）。\n判定依据：时期\n例举表归属：`term`（period）",
       "path": "periods/bronze-age.md",
@@ -2254,6 +2504,10 @@
         {
           "topic": "topics/materials-tools-and-techniques.md",
           "role": "historical_context"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
         }
       ],
       "hierarchy_scope_note": "主挂载 C.1（材料、工具与制作技术）。 跨切面关系以 relations 为准。"
@@ -2273,7 +2527,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "era",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "工业革命按边界例举的主类型判为 `term`（`period`）。\n判定依据：作为时代分期；具体节点另建 event\n例举表归属：`term`（period）",
       "path": "periods/industrial-revolution.md",
@@ -2292,6 +2546,10 @@
         },
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "historical_context"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "historical_context"
         }
       ],
@@ -2364,6 +2622,39 @@
       "hierarchy_scope_note": "主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "persons:a-w-n-pugin",
+      "title": "A.W.N.普金（Augustus Welby Northmore Pugin）",
+      "name_en": "Augustus Welby Northmore Pugin",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "哥特复兴",
+        "设计理论",
+        "建筑"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "英国建筑师（1812—1852），哥特复兴设计的中坚人物。1835年加入天主教，主张哥特风格的整体回归，认为其形式蕴藏精神内涵；强调建筑结构的重要性，主张装饰应丰富结构而非单纯附加。1836年出版《对照》，1841年出版《尖顶或基督教建筑的真正原理》；与查尔斯·巴里合作设计议会大厦，负责哥特式正面装潢与上议院室内装修，并与哈德曼、克瑞斯合伙经营金属工艺与装潢业务。",
+      "path": "persons/a-w-n-pugin.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "persons:adolf-hitler",
       "title": "阿道夫·希特勒（Adolf Hitler）",
       "name_en": "Adolf Hitler",
@@ -2427,6 +2718,136 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "persons:camillo-olivetti",
+      "title": "卡米约·奥利维蒂（Camillo Olivetti）",
+      "name_en": "Camillo Olivetti",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "打字机",
+        "企业文化",
+        "意大利工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "entrepreneur",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "意大利工程师、企业家，都灵理工学院电气工程出身，曾赴美学习自动化与新兴机械。1908年创立奥利维蒂公司生产打字机；与美国厂商把打字机推销为办公用品不同，他把打字机与传统手写联系起来、视为文化成就，MI 模型1911年在都灵展览会亮相，并以但丁指认打字机的海报与善待员工的明亮车间进行文化营销；后由雕塑家尼扎索利负责产品设计使后续模型更加出众。",
+      "path": "persons/camillo-olivetti.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:christian-jurgensen-thomsen",
+      "title": "克里斯蒂安·于尔根森·汤姆森（Christian Jürgensen Thomsen）",
+      "name_en": "Christian Jürgensen Thomsen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "考古学",
+        "史前分期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "丹麦考古学家（1788—1865），于19世纪初系统总结石器、青铜、铁器三时代体系，目的是为不同地区、不同时代的史前古器物建立分类体系，使相似器物可基于外观、材料等因素相联系并按年代顺序排列。中译本将其名误排为'克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）'。",
+      "path": "persons/christian-jurgensen-thomsen.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:christopher-dresser",
+      "title": "克里斯托弗·德雷瑟（Christopher Dresser）",
+      "name_en": "Christopher Dresser",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "金属器皿",
+        "日本主义",
+        "工业设计先驱"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "英国设计师（1834—1904），13岁入伦敦老艺术学校，以绘画技艺结合植物学著称，被称为'艺术界的植物学家'，获耶拿大学荣誉博士学位。1862年出版《装饰艺术》。19世纪七八十年代为休金和希思、詹姆斯·迪克森等公司设计玻璃与电镀金属器具，1876年作为英国政府代表出访日本；常被誉为现代风格鼻祖，但本章认为其作品是森佩尔与琼斯设计思想及个人功能—形式思考的产物。",
+      "path": "persons/christopher-dresser.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:christopher-stringer",
+      "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+      "name_en": "Christopher Stringer",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "古人类学",
+        "人类起源"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "古人类学家，'走出非洲'理论的提出者，该理论得到最广泛支持。生卒年本章未给出（待核）。",
+      "path": "persons/christopher-stringer.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "E",
+      "primary_theme": "E.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-under-political-economy.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "persons:clive-dilnot",
       "title": "克莱夫·迪尔洛特（Clive Dilnot）",
       "name_en": "Clive Dilnot",
@@ -2444,6 +2865,38 @@
       "evidence_status": "source_backed",
       "description": "克莱夫·迪尔洛特（Clive Dilnot）是设计史家、批评家与理论家，Parsons School of Design 设计研究教授（2002 年起）；研究设计史、设计伦理与设计知识，主编《A John Heskett Reader》，著《Rethinking Design》四卷。",
       "path": "persons/clive-dilnot.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:daniel-wilson",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "name_en": "Daniel Wilson",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "考古学",
+        "史前概念"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "苏格兰考古学家（1816—1892），以三时代系统为依据在丹麦国家博物馆模仿托姆森的古器物排列方式，并于1851年发表专著，向以英语为母语的大众介绍'史前'一词。",
+      "path": "persons/daniel-wilson.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "A",
@@ -2490,6 +2943,39 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:edward-johnston",
+      "title": "爱德华·约翰斯顿（Edward Johnston）",
+      "name_en": "Edward Johnston",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "字体设计",
+        "书法",
+        "伦敦地铁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "英国书法家，中央工艺美术学校莱斯比的得意门生，后任教皇家艺术学院。1906年出版名著《写作、照明与刻字》，在欧洲大陆与英格兰均负盛名，被视为理解手写字体与印刷模型关系的专家；受皮克委托于1916年为伦敦地铁研究出清晰、饱满、带微妙书法笔触与非凡分寸感的新字体，并把红圆蓝条地铁标志的字样改为自己的整齐字体。",
+      "path": "persons/edward-johnston.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:el-lissitzky",
@@ -2540,7 +3026,7 @@
       "consensus": "tentative",
       "sub_type": "architect",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "法兰克福市政'新法兰克福'多学科设计团队（建筑师、规划师、家具设计师、图形设计师）的组建者；采用模块化门窗与建筑组件、可拼搭地板预制件、特定位置混凝土预制墙板削减技术成本，平顶为最具代表性的设计特征（后被纳粹视作具有种族歧视意味的类似地中海风格）；关注标准化廉价家具（引入克莱默、舒斯特）；1925—1930年间率设计队伍前往苏联，在乌拉尔山脉马格尼托格尔斯克参加新工业城市建筑项目（正文时间表述与通",
       "path": "persons/ernst-may.md",
       "primary_domain": "world-design-history",
@@ -2619,6 +3105,137 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:frank-pick",
+      "title": "弗兰克·皮克（Frank Pick）",
+      "name_en": "Frank Pick",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "设计管理",
+        "公共图形",
+        "伦敦地铁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "official",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "伦敦地铁交通发展主任。虽无图形艺术背景，1909年上任后规划公交线路、整顿地铁站广告（特制发光板与海报分区），委托哈索尔、阿特维尔、布兰奇温、泰勒、考夫等风格多样的艺术家，并委托约翰斯顿设计新字体与地铁标志，为伦敦地铁设定明显的现代图形风格；亦是设计与产业协会的创建参与者。",
+      "path": "persons/frank-pick.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:frederick-taylor",
+      "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
+      "name_en": "Frederick Winslow Taylor",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "科学管理",
+        "效率",
+        "时间研究"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "engineer",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "美国效率工程师，工作效率最伟大的理论家。以伯利恒钢铁厂项目把工人从500人减到140人，重新设计工人铁铲；主张工作计划由中央管理部门规划、以计时器分析任务耗时、移除不必要动作并设定固定工时；1911年出版《科学管理的原则》，声称保证雇主与雇员成功的最大可能性，但以牺牲工作满意度为条件，与拉斯金、莫里斯的手工艺理论对立；德英法曾派研究人员赴美学习其方法。",
+      "path": "persons/frederick-taylor.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:gottfried-semper",
+      "title": "戈特弗里德·森佩尔（Gottfried Semper）",
+      "name_en": "Gottfried Semper",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "设计理论",
+        "建筑",
+        "流亡者"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "德国建筑师与理论家（1803—1879），1849年因参与革命活动被驱离德国流亡伦敦。在《设计与制造学报》发表文章，负责水晶宫世博会中加拿大、丹麦、埃及和瑞典场馆事务，后被科尔聘为艺术学校教师。1852年出版《科学、工业与艺术》，主张区分机器应用的正确与错误方法、风格由功能原型演化而来、设计教育扎根车间；1855年离开英国赴苏黎世联邦理工学院任建筑系主任。",
+      "path": "persons/gottfried-semper.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:gottlieb-daimler",
+      "title": "戈特利布·戴姆勒（Gottlieb Daimler）",
+      "name_en": "Gottlieb Daimler",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "内燃机",
+        "汽车工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "engineer",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "德国工程师。虽非内燃机发明者，但将其变得更小更轻并提升转速，与迈巴赫1885年共获四冲程内燃机专利并造出世界第一辆摩托车；1886年定制车身装高速引擎成首台四轮机动车，1896年其公司为英国客户造出世界第一辆卡车；授权法国潘哈德-勒瓦索尔公司生产发动机，把汽车制造业传播到法国。",
+      "path": "persons/gottlieb-daimler.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:grete-schutte-lihotzky",
@@ -2765,7 +3382,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "official",
-      "source_count": "1",
+      "source_count": "4",
       "evidence_status": "source_backed",
       "description": "英国公务员：1851年水晶宫展览组织者、设计期刊编辑、设计公司创立者、设计教育发起者、肯辛顿博物馆创始人；其设计文化成为其他工业化国家的模仿对象。",
       "path": "persons/henry-cole.md",
@@ -2779,9 +3396,79 @@
         {
           "topic": "topics/print-and-exhibition-culture.md",
           "role": "key_person"
+        },
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:henry-ford",
+      "title": "亨利·福特（Henry Ford）",
+      "name_en": "Henry Ford",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "流水线",
+        "批量生产",
+        "汽车工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "entrepreneur",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "美国汽车制造商，自行车机械师出身，1896年造出四轮机动车。认识到合理价格会带来更广泛购买人群，1908年推出最便宜的 Model T，1910年开高地公园工厂，以每十秒一台的速度生产，产量从1910年3.2万辆增至1916年73.5万辆；以连续传送带与底盘组装流水线把组装时间从12小时以上压到3小时以内，降低对工人技术要求，一战时占据一半市场；拒绝改变造型并坚持黑色，另经加兰开发福特森F型拖拉机",
+      "path": "persons/henry-ford.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:henry-van-de-velde",
+      "title": "亨利·凡·德·维尔德（Henry van de Velde）",
+      "name_en": "Henry van de Velde",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "新艺术",
+        "教育改革",
+        "标准化论战"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "比利时新艺术设计师，1899年移居柏林开设设计公司，早期代表作有哈比理发店与哈瓦那烟草公司雪茄店室内；1902年应萨克森-魏玛大公之邀任艺术顾问，后任新建工艺美术学校校长，开展工艺培训并建立学生与当地艺术家、企业家的合作，任教至1914年一战爆发；1914年科隆论战中反对穆特修斯的标准化主张，捍卫艺术家个人自由，称出口需要是“对我们工业的诅咒”。",
+      "path": "persons/henry-van-de-velde.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:herbert-bayer",
@@ -2815,6 +3502,39 @@
         }
       ],
       "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:hermann-muthesius",
+      "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+      "name_en": "Hermann Muthesius",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "教育改革",
+        "标准化",
+        "制造联盟"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "德国建筑专员、批评家与教育改革者。1896—1903年任驻伦敦使馆建筑专员，向德国传回英国建筑、手工艺与设计报告；1904年出版三卷《英国之家》；回国后入普鲁士商业贸易部门主持工艺美术教育改革，任命新艺术设计师执掌重点院校；1907年就任柏林商学院名誉主席并以演讲“实用艺术的意义”抨击华而不实的装饰；1914年科隆会议上提出类型化/标准化十项主张，引发与凡·德·维尔德的著名论战。",
+      "path": "persons/hermann-muthesius.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:jan-tschichold",
@@ -2949,6 +3669,38 @@
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "persons:john-kemp-starley",
+      "title": "约翰·肯普·斯塔里（John Kemp Starley）",
+      "name_en": "John Kemp Starley",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "自行车",
+        "发明家"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "inventor",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国自行车设计者（1854—1901），'漫游者'自行车设计者。其叔约翰·斯塔里是纺织机械制造商，1876年申请第一辆三轮车专利；他针对高轮车的安全隐患持续改进，1885年推出'安全漫游者'，确立现代自行车的基本构型。",
+      "path": "persons/john-kemp-starley.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "persons:john-ruskin",
       "title": "约翰·拉斯金（John Ruskin）",
       "name_en": "John Ruskin",
@@ -2962,7 +3714,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "critic",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "约翰·拉斯金（John Ruskin，1819–1900）是英国作家、艺术家、艺术批评家与社会思想家；他以哥特式建筑、自然观察与手工艺伦理为核心，批判工业资本主义，深刻影响威廉·莫里斯与工艺美术运动。",
       "path": "persons/john-ruskin.md",
@@ -2976,9 +3728,77 @@
         {
           "topic": "topics/design-under-political-economy.md",
           "role": "key_person"
+        },
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:joseph-paxton",
+      "title": "约瑟夫·帕克斯顿（Joseph Paxton）",
+      "name_en": "Joseph Paxton",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "展览建筑",
+        "预制建造"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "英国造园师（1801—1865），曾设计温室。在1851年万国工业博览会委员会方案遭广泛质疑后，他基于温室设计经验提出铁与玻璃预制构件建筑方案并得以实施，水晶宫历时九个月在海德公园建成。",
+      "path": "persons/joseph-paxton.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:karl-benz",
+      "title": "卡尔·本茨（Karl Benz）",
+      "name_en": "Karl Benz",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "汽车工业",
+        "内燃机"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "entrepreneur",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国工程师与汽车制造先驱。与戴姆勒、迈巴赫同期于1880年代中期完善内燃机，1886年设计制造首辆由发动机驱动的三轮燃油汽车，其妻子与两个儿子完成65英里试驾后大众开始购买；1894年奔驰一号系列获专利，为首辆系列型汽车，其公司还生产了首台机动公交车。",
+      "path": "persons/karl-benz.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:king-minos",
@@ -3114,6 +3934,38 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "persons:le-corbusier",
+      "title": "勒·柯布西耶（Le Corbusier）",
+      "name_en": "Le Corbusier",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "现代建筑",
+        "法国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "瑞士出生的建筑师（本名查尔斯·让娜雷），在法国积极介绍现代建筑与设计原则。1912年出版《德国的装饰艺术运动》，批评法国装饰艺术“不管格拉塞，不管拉斯金，不管莫里斯”，并称赞其在德国观察到的实用艺术新方向；1917年定居巴黎，进行建筑实践并建工作室生产现代家具，把法国建筑与设计进一步推向现代。",
+      "path": "persons/le-corbusier.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "persons:lewis-mumford",
       "title": "刘易斯·芒福德（Lewis Mumford）",
       "name_en": "Lewis Mumford",
@@ -3127,7 +3979,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "theorist",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "《技术与文明》（1934）作者；马格林自述该书是对其世界设计史计划激励最大的一部著作——以世界视角描写“工艺”，纠正了对 technics 课题的疏忽。",
       "path": "persons/lewis-mumford.md",
@@ -3141,6 +3993,10 @@
         {
           "topic": "topics/margolin-global-design-history-project.md",
           "role": "supporting_source"
+        },
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
@@ -3178,6 +4034,71 @@
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "persons:louis-leakey",
+      "title": "路易斯·利基（Louis Leakey）",
+      "name_en": "Louis Leakey",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "考古学",
+        "石器工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "考古学家，20世纪30年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦类型工具。生卒年本章未给出（待核）。",
+      "path": "persons/louis-leakey.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:lucian-bernhard",
+      "title": "卢西恩·伯恩哈德（Lucian Bernhard）",
+      "name_en": "Lucian Bernhard",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "实情招贴",
+        "商业艺术",
+        "海报"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德国平面设计师。受比格斯塔夫兄弟简洁图形影响，以普里斯特火柴公司海报大赛获奖作品（火柴堆叠拼出文字 Priester）开创“适当的海报派”；此后为格罗瓦尔德公司等设计商业海报，惯用大字体实心框架文字与绿、赭、黑等背景的强烈对比，对象为鞋、打字机、香烟等静物；后自创字型，1913年由弗林施铸字厂推出。",
+      "path": "persons/lucian-bernhard.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "persons:marcel-breuer",
       "title": "马塞尔·布劳耶（Marcel Breuer）",
       "name_en": "Marcel Breuer",
@@ -3208,6 +4129,71 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:marek-kohn",
+      "title": "马雷克·科恩（Marek Kohn）",
+      "name_en": "Marek Kohn",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "史前研究",
+        "手斧"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与史蒂芬·米森共同提出许多阿舍利手斧可能具有象征性目的的学者：手斧显示出超越使用需求的高度技巧、设计和对称性，且一些斧头在实际使用时不是太大就是太小，可能是男性寻找配偶的展示品。生卒年本章未给出（待核）。",
+      "path": "persons/marek-kohn.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:maria-montessori",
+      "title": "玛丽亚·蒙台梭利（Maria Montessori）",
+      "name_en": "Maria Montessori",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "教育设计",
+        "儿童家具",
+        "教具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "educator",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "意大利教育家。从心理失常儿童转向1906年前后接管的罗马圣洛伦佐学校正常儿童，抛弃办公桌而代以小桌椅，设计“物化的抽象”教具（多彩的棒、立方体、片状物）、储物橱柜与儿童尺度水池，把教室从教师在前、学生成行的独裁空间重构为更有活力、更解放的空间；其先例为裴斯塔洛齐与弗勒贝尔，但她是第一个认识到重构整个教育环境可增强儿童自主性与独立性的人，其努力在一定程度上没有被理解为设计。",
+      "path": "persons/maria-montessori.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:marianne-brandt",
@@ -3288,7 +4274,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "scholar",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "设计史早期叙述的代表史家，《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（1936）作者；据马格林，该书出版时并未与设计史学科发展相联系。",
       "path": "persons/nikolaus-pevsner.md",
@@ -3305,6 +4291,72 @@
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:owen-jones",
+      "title": "欧文·琼斯（Owen Jones）",
+      "name_en": "Owen Jones",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "装饰理论",
+        "彩色印刷",
+        "设计教育"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architect",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国建筑师、设计师与理论家（1809—1874），科尔圈中好友。早年合著《阿尔汉布拉宫的平面、立面、截面与细节》。1856年出版《装饰法则》，收112幅彩色石版图版、逾2,400幅装饰案例与37项设计原则，主张装饰源自建筑、应建立在几何结构之上、反对复古混搭，是第一位从太平洋岛屿原住民装饰中发现价值的学者。",
+      "path": "persons/owen-jones.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:paul-poiret",
+      "title": "保罗·波烈（Paul Poiret）",
+      "name_en": "Paul Poiret",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "时装",
+        "装饰艺术",
+        "时尚插画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "designer",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "法国时装设计师，曾为收藏家多塞特工作。推出以直线为基础的更古典的女装，融合俄罗斯芭蕾舞与穆斯林头巾元素；承认时尚属装饰艺术更大范畴，1911年访德后回巴黎创马丁工作室（工人家庭年轻女孩的装饰艺术工作室，运营至1929）与马丁之家商店，是法国第一个创新香水系列的时装设计师，并以艾里布、莱帕普画册开创时尚插画营销。",
+      "path": "persons/paul-poiret.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:paul-renner",
@@ -3383,7 +4435,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "architect",
-      "source_count": "3",
+      "source_count": "5",
       "evidence_status": "source_backed",
       "description": "战前作为设计指导为德国通用电气公司（AEG）创造的产品审美成绩，成为20年代该公司未能超越的标杆；格罗皮乌斯战前曾短暂任职于其工作室；1927年参加魏森霍夫展，与格罗皮乌斯、勒·柯布西耶等同为参展领军建筑师。",
       "path": "persons/peter-behrens.md",
@@ -3396,6 +4448,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "key_person"
         }
       ],
@@ -3463,6 +4519,38 @@
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:steven-mithen",
+      "title": "史蒂芬·米森（Steven Mithen）",
+      "name_en": "Steven Mithen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "史前研究",
+        "手斧"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与马雷克·科恩共同提出阿舍利手斧象征性目的说的学者。生卒年本章未给出（待核）。",
+      "path": "persons/steven-mithen.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:victor-margolin",
@@ -3641,7 +4729,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "designer",
-      "source_count": "2",
+      "source_count": "4",
       "evidence_status": "source_backed",
       "description": "工艺美术运动领导者；受拉斯金启发，领导抵制“廉价和肮脏”商品的运动，欣赏中世纪视觉形式与社会形态；其运动传播至多国。",
       "path": "persons/william-morris.md",
@@ -3654,6 +4742,10 @@
       "topic_memberships": [
         {
           "topic": "topics/design-under-political-economy.md",
+          "role": "key_person"
+        },
+        {
+          "topic": "topics/design-definition-boundary.md",
           "role": "key_person"
         }
       ],
@@ -3673,7 +4765,7 @@
       "consensus": "tentative",
       "sub_type": "politician",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "美国总统，'十四点和平原则'提出者，倡导由一个国际机构维护与实现集体安全以防止世界冲突；但美国国会未通过协定、不支持美国参与国际同盟。",
       "path": "persons/woodrow-wilson.md",
       "primary_domain": "world-design-history",
@@ -3689,6 +4781,102 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "persons:wright-brothers",
+      "title": "莱特兄弟（Wilbur and Orville Wright）",
+      "name_en": "Wilbur and Orville Wright",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "航空",
+        "动力飞行"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "inventor",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "美国自行车机械师兄弟，被公认为第一架动力飞机的设计者。1903年试飞成功，此前试验过一系列滑翔机并在风道中试验200个以上模型；1909年以发明赢得美国军方购机合同，开启军用航空并促成本章所述1930年代民用航空时代的到来。本章并记新西兰人皮尔斯的竹架单翼机与其同期之说。",
+      "path": "persons/wright-brothers.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "places:altamira",
+      "title": "阿尔塔米拉（Altamira）",
+      "name_en": "Altamira",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "岩画",
+        "旧石器时代晚期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "西班牙北部旧石器时代晚期岩画遗址，与拉斯科等同为最受关注的早期岩画地点；图画多描绘鸟、动物和狩猎场景，近年研究者倾向于将其诠释为对狩猎者实际观察的描述。",
+      "path": "places/altamira.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "geographical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "places:auditorium-cave",
+      "title": "中央邦礼堂洞穴（Auditorium Cave, Madhya Pradesh）",
+      "name_en": "Auditorium Cave, Madhya Pradesh",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "岩石艺术",
+        "石刻"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "印度中央邦的洞穴遗址，许多学者称其石刻是最古老的岩石艺术，认为至少有290,000年历史，并推断随碳年代测定技术精确化其历史可能达到700,000年。",
+      "path": "places/auditorium-cave.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "geographical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "places:austria",
@@ -3834,7 +5022,7 @@
       "consensus": "tentative",
       "sub_type": "city",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "美国城市，伊利诺伊大学所在地；《设计问题》1984年由芝加哥伊利诺伊大学首次出版。",
       "path": "places/chicago.md",
       "primary_domain": "world-design-history",
@@ -4186,6 +5374,38 @@
       "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "places:lascaux",
+      "title": "拉斯科（Lascaux）",
+      "name_en": "Lascaux",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "岩画",
+        "旧石器时代晚期"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "法国西南部旧石器时代晚期岩画遗址，与佩什摩尔、哥姆洞穴及西班牙北部的阿尔塔米拉、卡斯蒂约同为最受关注的早期岩画地点，其图画起源被归于约公元前40000年至公元前10000年，远早于新石器时代定居文化的开始。",
+      "path": "places/lascaux.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "geographical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "places:mesopotamia",
       "title": "美索不达米亚（Mesopotamia）",
       "name_en": "Mesopotamia",
@@ -4200,7 +5420,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "region",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "美索不达米亚按边界例举的主类型判为 `place`（`region`）。\n判定依据：地理区域\n例举表归属：`place`",
       "path": "places/mesopotamia.md",
@@ -4214,6 +5434,10 @@
         {
           "topic": "topics/empires-colonies-and-nation-states.md",
           "role": "geographical_context"
+        },
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "historical_context"
         }
       ],
       "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
@@ -4351,6 +5575,38 @@
       "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "places:olduvai-gorge",
+      "title": "奥杜韦峡谷（Olduvai Gorge）",
+      "name_en": "Olduvai Gorge",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "考古遗址",
+        "石器工业"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "坦桑尼亚的峡谷，奥杜韦文化由此得名；20世纪30年代考古学家路易斯·利基在此发现第一批该类型的工具。",
+      "path": "places/olduvai-gorge.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "geographical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "places:poland",
       "title": "波兰（Poland）",
       "name_en": "Poland",
@@ -4398,7 +5654,7 @@
       "consensus": "tentative",
       "sub_type": "city",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "中国逐步向现代性文化迈进的显现之地；导论称其为'现代西方理念在亚洲地区被迫切接受的楷模之地'。",
       "path": "places/shanghai.md",
       "primary_domain": "world-design-history",
@@ -4431,7 +5687,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "country",
-      "source_count": "4",
+      "source_count": "6",
       "evidence_status": "source_backed",
       "description": "英国按边界例举的主类型判为 `place`（`country`）。\n判定依据：地理义 place；政权义用“联合王国/大英帝国”\n例举表归属：地理义 place；政权义用“联合王国/大英帝国”",
       "path": "places/united-kingdom.md",
@@ -4444,6 +5700,10 @@
       "topic_memberships": [
         {
           "topic": "topics/empires-colonies-and-nation-states.md",
+          "role": "geographical_context"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "geographical_context"
         }
       ],
@@ -4698,7 +5958,7 @@
       "consensus": "tentative",
       "sub_type": "empire",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "一战前其苏丹统治非洲和中东大部分地区；第一次世界大战是帝国转折点——解体为土耳其、埃及等新独立国家，及巴勒斯坦、伊拉克、黎巴嫩、叙利亚等后期才走向独立的政体。",
       "path": "polities/ottoman-empire.md",
       "primary_domain": "world-design-history",
@@ -4796,7 +6056,7 @@
       "consensus": "tentative",
       "sub_type": "federation",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "1917年十月革命后形成的行业社会主义与计划经济体系；总论将其列为资本主义之外的平行经济系统；世界设计史第2卷自俄国革命开始叙述。",
       "path": "polities/soviet-union.md",
       "primary_domain": "world-design-history",
@@ -4829,7 +6089,7 @@
       "consensus": "tentative",
       "sub_type": "regime",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "1918—1933年的德国共和政体：一战战败终结1871年以来两代君主政权，1918年11月9日社会民主党宣布共和；因安全考量议会在魏玛召开并制定新宪法（赋予女性选举权，'当时的欧洲堪称自由之最'）；共和国内左右翼极端组织并立，14年间价值冲突贯穿艺术、建筑、设计、文学与音乐领域；1923年恶性通胀后经道威斯计划短期复苏，1929年崩盘后政治混乱，1933年1月30日希特勒成为共和国首脑。",
       "path": "polities/weimar-republic.md",
       "primary_domain": "world-design-history",
@@ -5078,6 +6338,38 @@
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
     },
     {
+      "id": "procedures:levallois-technique",
+      "title": "勒瓦卢瓦技术（Levallois technique）",
+      "name_en": "Levallois technique",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "石器工艺",
+        "史前技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "craft",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "莫斯特类型工具所用的复杂制作工序，是一种系统方法，能将鳞片石石芯像龟甲一样通体磨光。",
+      "path": "procedures/levallois-technique.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "procedure",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "procedure"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "procedures:lithography",
       "title": "平版印刷（Lithography）",
       "name_en": "Lithography",
@@ -5242,6 +6534,39 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
+    },
+    {
+      "id": "procedures:scientific-management",
+      "title": "科学管理（Scientific management）",
+      "name_en": "Scientific management",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "效率",
+        "管理方法",
+        "生产系统"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "management_method",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "泰勒提出的管理方法：规范工人工作表现，把人力劳动集成到更大的生产系统；由中央计划部门规划并监督，用计时器分析任务、移除冗余动作、设定固定工时。其原则随后被吉尔布雷斯夫妇的动作研究、办公室与家务管理（斯科特、弗雷德里克）乃至零售业（桑德斯自助超市）扩展，深刻限制工人自主决策权。",
+      "path": "procedures/scientific-management.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "procedures:screen-printing",
@@ -5579,6 +6904,104 @@
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "publications:contrasts-pugin",
+      "title": "《对照》（Contrasts）",
+      "name_en": "Contrasts",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "哥特复兴",
+        "设计批评",
+        "版画集"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "普金1836年出版的蚀刻版画合集，通过并置图像将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池的缺陷与中世纪作品的优势进行对比，是其哥特复兴主张的图像化宣言。",
+      "path": "publications/contrasts-pugin.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:das-englische-haus",
+      "title": "《英国之家》（Das Englische Haus）",
+      "name_en": "Das Englische Haus",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "工艺美术运动",
+        "英国设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "穆特修斯1904年出版的三卷本著作，详细列举并描述英国的艺术、手工艺、唯美主义、建筑、室内与家具设计，含1851年世界博览会编年史及皮金的新哥特主义与拉斯金的哲学；是第一本向德国民众全面介绍工艺美术运动历史的著作，以完整文献与插图成为建筑师与设计师的珍贵资源。",
+      "path": "publications/das-englische-haus.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:das-plakat",
+      "title": "《海报》（Das Plakat）",
+      "name_en": "Das Plakat",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "商业艺术",
+        "海报",
+        "期刊"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "periodical",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "汉斯·萨克斯1910年创办的月刊，起步阶段针对海报艺术，此后11年间扩展到海报、包装、商标等工业领域的商业艺术运用；通过展示当代设计与批判文章，使年轻艺术家看到作为商业设计师谋生的可能，并影响实用艺术院校开设商业艺术课程（如柏林莱曼学院），其影响被比照德意志制造联盟对产品设计、室内与建筑的提升。",
+      "path": "publications/das-plakat.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "publications:dawes-plan-1924",
       "title": "道威斯计划（Dawes Plan 1924）",
       "name_en": "Dawes Plan",
@@ -5860,7 +7283,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "technical_manual",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "《装饰法则》（*The Grammar of Ornament*）是 Owen Jones 1856 年在伦敦 Day and Son 出版的装饰图案图集；100 幅对开石版图由 F. Bedford 绘石、Day and Son 彩色印刷，是 19 世纪设计教育、色彩理论与装饰研究的关键文本。",
       "path": "publications/grammar-of-ornament.md",
@@ -5874,6 +7297,10 @@
         {
           "topic": "topics/print-and-exhibition-culture.md",
           "role": "key_publication"
+        },
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "representative_work"
         }
       ],
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。"
@@ -5909,6 +7336,72 @@
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:illustrated-london-news",
+      "title": "《伦敦新闻画报》（The Illustrated London News）",
+      "name_en": "The Illustrated London News",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "画报",
+        "插图新闻",
+        "木刻印刷"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "newspaper",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "1842年创刊的伦敦第一份带插图周刊，采用激进的大规模发行方法，首次深入运用木刻印版与木刻活字技术印制多幅图片与文字。初期以英国社会生活为主，后演变为派艺术家赴世界各地采集新闻，成为研究19世纪伦敦人审视自己、观察世界的重要视觉档案，也是大西洋两岸图片新闻业的标杆。",
+      "path": "publications/illustrated-london-news.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:industrial-art-of-the-nineteenth-century",
+      "title": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）",
+      "name_en": "The Industrial Art of the Nineteenth Century",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "展览图录",
+        "彩色印刷",
+        "艺术总监"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "catalogue",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马修·迪格比·怀亚特编辑的两卷本作品集，1851—1853年分部出版，收录水晶宫博览会产品的彩色雕版图片。20名艺术家在博览会上绘制展品，由平版印刷工转印石版付印，怀亚特统筹绘图、印刷、排版全流程；成为评估1851年博览会展品的无价宝库，也是艺术总监统筹大规模插画图书的典型案例。",
+      "path": "publications/industrial-art-of-the-nineteenth-century.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "publications:industrial-design",
@@ -5972,6 +7465,39 @@
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:journal-of-design-and-manufactures",
+      "title": "《设计与制造学报》（Journal of Design and Manufactures）",
+      "name_en": "Journal of Design and Manufactures",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计杂志",
+        "设计批评",
+        "装饰理论"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "journal",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "亨利·科尔1849年创办的设计杂志，理查德·瑞德格瑞福任主编，发行三年。杂志倡导扭转英国产品历史折中主义与视觉夸张混乱的美学，主张装饰重要性仅次于被装饰对象、以平面化图案替换浮雕样式；普金与拉斯金等作者供稿，为英国萌芽中的设计评论传统做出贡献，但批评普金的哥特风格不适合现代产品。",
+      "path": "publications/journal-of-design-and-manufactures.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "publications:journal-of-design-history",
@@ -6250,7 +7776,7 @@
       "consensus": "tentative",
       "sub_type": "monograph",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "克里彭多夫著；被总论引证以说明设计的产物须高于其本身承载的意义、使用方式对设计史至关重要。",
       "path": "publications/the-semantic-turn.md",
       "primary_domain": "world-design-history",
@@ -6281,7 +7807,7 @@
       "consensus": "tentative",
       "sub_type": "article",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "迪尔洛特的开创性文章，分两部分先后登载于《设计问题》最初发行的两期；帮助建立设计史领域的视角框架。",
       "path": "publications/the-state-of-design-history.md",
       "primary_domain": "world-design-history",
@@ -6294,6 +7820,38 @@
         {
           "topic": "topics/design-history-institutionalization.md",
           "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "publications:the-transformations-of-man",
+      "title": "《人类进化过程》（The Transformations of Man）",
+      "name_en": "The Transformations of Man",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "文明理论",
+        "史学著作"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "刘易斯·芒福德的著作。本章引用该书观点：将早期文明相关的活动视作文明的表现，将文化定义为与狩猎者和采集者小社会组织方式的分离。出版信息本章未给出（待核）。",
+      "path": "publications/the-transformations-of-man.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "representative_work"
         }
       ],
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
@@ -6331,6 +7889,38 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
+    },
+    {
+      "id": "publications:wissenschaft-industrie-und-kunst",
+      "title": "《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）",
+      "name_en": "Wissenschaft, Industrie und Kunst",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计理论",
+        "世博会批评"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "森佩尔1852年在伦敦用德语出版的小书，可能源于阿尔伯特亲王加强技师培训的要求。书中批评水晶宫世博会各种风格的杂乱混合，主张风格的来源不是历史而应由产品功能所需的基本原型演化而来，并将时间、产地与当地风俗归入形式的决定要素；建议以收藏各时期作品的装饰艺术博物馆提升公众品位。",
+      "path": "publications/wissenschaft-industrie-und-kunst.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "publications:world-history-of-design",
@@ -6479,7 +8069,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "exhibition_series",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "世界博览会按边界例举的主类型判为 `term`（`series/concept`）。\n判定依据：系列/制度\n例举表归属：`term`（series/concept）",
       "path": "series/worlds-fair.md",
@@ -6499,6 +8089,10 @@
         {
           "topic": "topics/design-under-political-economy.md",
           "role": "evidence_event"
+        },
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "term_anchor"
         }
       ],
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
@@ -6766,6 +8360,104 @@
       "hierarchy_scope_note": "主挂载 D.1（品牌、商标与大众消费）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
     },
     {
+      "id": "terms:acheulean",
+      "title": "阿舍利工具（Acheulean）",
+      "name_en": "Acheulean",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石器工业",
+        "手斧",
+        "史前技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "继奥杜韦之后的新式石器工业（Mode 2），170万年前即奥杜韦衰落期开始传播到整个非洲及亚洲、欧洲大多数地方，由智人之前的原始人创造；名称源于法国亚眠郊区圣阿舍利。以心形、锥形、卵形手斧及切肉刀、刮刀、再加工鳞片刀为特征，石头两端经对称处理故称两面器，材料除鹅卵石外还有火石、石英，并使用骨、角、木。马雷克·科恩与史蒂芬·米森认为许多手斧显示出超越使用需求的技巧、设计与对称，可能具有象征性目的，甚",
+      "path": "terms/acheulean.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:art-director",
+      "title": "艺术总监（Art director）",
+      "name_en": "Art director",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "出版业",
+        "职业史",
+        "插画"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "profession",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "19世纪中期英国大规模插画出版业催生的新职位，负责监督指导出版社图片准备乃至整个出版流程。早在1848年就有一位匿名英国出版商以'艺术总监'职位名招聘全职员工；相当数量杂志另设'艺术编辑'一职，其具体职责尚不清楚。这一角色在下一个世纪成为出版流程中不可或缺的部分。",
+      "path": "terms/art-director.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:aurignacian",
+      "title": "奥瑞纳文化（Aurignacian）",
+      "name_en": "Aurignacian",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石器工业",
+        "身体装饰"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "Mode 4工具所属的考古文化，与47,000至41,000年前欧洲和西南亚地区相关，因最早发现于法国南部村庄奥瑞纳克得名，由迁徙到欧洲的智人制造。代表器物为用精制岩心打造的长火石刀和处理过的骨头或鹿角工具；同期智人还制造项链、手镯和象牙珠，身体装饰的出现在工具制造中引入新元素，暗示人开始有意识地注意自己在他人面前的形象。",
+      "path": "terms/aurignacian.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "terms:automobile",
       "title": "汽车（Automobile）",
       "name_en": "Automobile",
@@ -6814,7 +8506,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "concept",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "文明按边界例举的主类型判为 `term`（`concept`）。\n判定依据：概念\n例举表归属：`term`（concept）",
       "path": "terms/civilization-concept.md",
@@ -6827,6 +8519,10 @@
       "topic_memberships": [
         {
           "topic": "topics/humanity-civilization-and-culture.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/design-history-institutionalization.md",
           "role": "term_anchor"
         }
       ],
@@ -6896,6 +8592,38 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:composite-tool",
+      "title": "复合工具（Composite tool）",
+      "name_en": "Composite tool",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "史前工具",
+        "工具类型"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "tool_type",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "由两种不同材料结合在一起组成的工具。矛和箭被认为是复合式工具，最早的镰刀（火石刀片插入弯木或骨块）也是复合工具；弓与箭的结合被视为第一种复合抛射武器。",
+      "path": "terms/composite-tool.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:craftsman",
@@ -6977,7 +8705,7 @@
       "consensus": "tentative",
       "sub_type": "concept",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "尤利耶尔提出的观点：一种设计实践的思想，将研讨会、杂志、出版物、展览会、推动公共言论并影响设计师实践的政策等辅助性社会活动全部考虑进来；亦含设计学校史、城市/宗教/国家品牌化、职业实践、著作权观念与消费新形式。",
       "path": "terms/culture-of-design.md",
       "primary_domain": "world-design-history",
@@ -7010,7 +8738,7 @@
       "consensus": "tentative",
       "sub_type": "script",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "楔形文字按边界例举的主类型判为 `term`（`script`）。\n判定依据：文字系统\n例举表归属：`term`（script）",
       "path": "terms/cuneiform.md",
       "primary_domain": "world-design-history",
@@ -7173,7 +8901,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "species",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "能人按边界例举的主类型判为 `term`（`species`）。\n判定依据：物种\n例举表归属：`term`（species）",
       "path": "terms/homo-habilis.md",
@@ -7186,6 +8914,10 @@
       "topic_memberships": [
         {
           "topic": "topics/humanity-civilization-and-culture.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "term_anchor"
         }
       ],
@@ -7207,7 +8939,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "species",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "智人（*Homo sapiens*）是人属中唯一现存物种，也是分布最广、数量最多的灵长类。其学名意为“智慧的人”；以直立行走、脑容量大、语言与累积文化为主要特征。",
       "path": "terms/homo-sapiens.md",
@@ -7220,6 +8952,10 @@
       "topic_memberships": [
         {
           "topic": "topics/humanity-civilization-and-culture.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
           "role": "term_anchor"
         }
       ],
@@ -7271,7 +9007,7 @@
       "consensus": "tentative",
       "sub_type": "concept",
       "source_count": "1",
-      "evidence_status": "source_backed",
+      "evidence_status": "partially_verified",
       "description": "英国在被卷入批量生产世界时'在踌躇之中'形成的产品设计美学：安装复杂机器装备、提升生产效率与改进方法。",
       "path": "terms/machine-aesthetics.md",
       "primary_domain": "world-design-history",
@@ -7320,6 +9056,38 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "terms:microlith",
+      "title": "细石器（Microlith）",
+      "name_en": "Microlith",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "史前工具",
+        "复合工具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "tool_type",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "智人发明的Mode 5工具，由小块石头制成，用作矛等狩猎武器的尖端，之后也用作箭头；用树脂、动物筋或皮条制成的捆绑物固定在木条、骨头等杆状物体上，属复合工具。",
+      "path": "terms/microlith.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "terms:modernity",
       "title": "现代性（modernity）",
       "name_en": "Modernity",
@@ -7350,6 +9118,38 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:mousterian",
+      "title": "莫斯特类型（Mousterian）",
+      "name_en": "Mousterian",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石器工业",
+        "史前技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "石器时代第三种工具制造技术（Mode 3），由阿舍利石器演变而来，其特点是以勒瓦卢瓦技术制作工具。该技术与穴居人有关；穴居人最初出现于60万至35万年前，与智人共存至约3万年前。",
+      "path": "terms/mousterian.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:new-life-movement",
@@ -7416,6 +9216,70 @@
         }
       ],
       "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:oldowan",
+      "title": "奥杜韦文化（Oldowan）",
+      "name_en": "Oldowan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "石器工业",
+        "史前技术"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "technology",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与能人及东非直立人、直立猿人相关的最早可辨识石器工业（Mode 1），得名于坦桑尼亚奥杜韦峡谷，1930年代路易斯·利基在此发现第一批此类工具。原材料多为溪流中的光滑岩心（鹅卵石），工具制造者用球面石锤击打岩心剥离锋利的薄鳞片石，鳞片石用于切割、岩心用于砍斫。奥杜韦文化在东非繁盛后传播至南非、南亚、西南亚和欧洲多地。",
+      "path": "terms/oldowan.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:out-of-africa-theory",
+      "title": "走出非洲理论（Out of Africa theory）",
+      "name_en": "Out of Africa theory",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "人类起源",
+        "迁徙理论"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克里斯托弗·斯特林格提出并获最广泛支持的现代人类起源理论，推定现代人类起源于100,000多年前的非洲，随后在100,000至50,000年间迁至各大陆。与之对抗的是米尔福德·沃尔波夫主张的人类在世界各地相互独立由早期物种进化而来的理论。近期以澳大利亚和美拉尼西亚土著人DNA样本比较早期人类遗传特征的研究支持'走出非洲'说，认为智人迁出非洲后未与当地早期物种发生基因混合。",
+      "path": "terms/out-of-africa-theory.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "E",
+      "primary_theme": "E.1",
+      "secondary_themes": [],
+      "role_in_theme": "historical_context",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-under-political-economy.md",
+          "role": "historical_context"
+        }
+      ],
+      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:pharaoh",
@@ -7683,6 +9547,71 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "terms:sachplakat",
+      "title": "适当的海报派（Sachplakat）",
+      "name_en": "Sachplakat",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "海报",
+        "商业艺术",
+        "德国平面设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "style",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "又译“实情招贴”，由伯恩哈德开创的德国商业海报风格：单一写实物体配粗体框架文字与不寻常底色，以强烈对比取代叙事场景，是法国谢列特式陈述海报的对立物；尔特、吉普开斯、奥本海姆等亦以此风格创作，成为德国战前商业艺术的标志。",
+      "path": "terms/sachplakat.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "terms:sickle",
+      "title": "镰刀（Sickle）",
+      "name_en": "Sickle",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "农具",
+        "复合工具"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "tool_type",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "用来割草或谷物的弯刀片工具，可追溯至18,000至8,000年前，残余发现于巴勒斯坦附近和约旦境内，表明在农业成为定居社会主要活动之前原始耕作工具就已长期存在。第一批镰刀是复合工具，火石锯齿形刀片插入弯曲的木头或骨头块中，使用拉锯动作而非后来金属镰刀的扫除式收割姿势。",
+      "path": "terms/sickle.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "terms:standardization",
       "title": "标准化（Standardization）",
       "name_en": "Standardization",
@@ -7723,6 +9652,38 @@
       "hierarchy_scope_note": "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
     },
     {
+      "id": "terms:stone-age",
+      "title": "石器时代（Stone Age）",
+      "name_en": "Stone Age",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "史前分期",
+        "三时代系统"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "period",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "丹麦考古学家托姆森于19世纪初系统总结的三时代之一。学者将其进一步划分为旧石器时代（200万年前至公元前10000年）、中石器时代（公元前10000—前7000年）和新石器时代（公元前7000—前2300年），旧石器时代又分早、中、晚三期。各地区脱离石器时代的时间相差数千年。",
+      "path": "terms/stone-age.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "terms:sumerians",
       "title": "苏美尔人（Sumerians）",
       "name_en": "Sumerians",
@@ -7754,6 +9715,38 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 B.1（人类、文明与文化概念）。 跨切面关系以 relations 为准。"
+    },
+    {
+      "id": "terms:three-age-system",
+      "title": "三时代系统（Three-age system）",
+      "name_en": "Three-age system",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "考古学分类",
+        "史前史"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "以石头、青铜、铁三种原材料的使用将史前人类工具制造划分为三个时期的分类体系，由丹麦考古学家托姆森于19世纪初提出，目的是为不同地区、不同时代的史前古器物建立可按外观、材料等因素联系并按年代顺序排列的分类。该系统也让人们能更好理解制造石器的人类及其祖先。",
+      "path": "terms/three-age-system.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-history-institutionalization.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:trireme",
@@ -7934,7 +9927,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "architecture",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "水晶宫按边界例举的主类型判为 `work`（`architecture`）。\n判定依据：1851 年博览会主场馆，作为设计物讨论\n例举表归属：`work`（architecture）",
       "path": "works/crystal-palace.md",
@@ -7954,6 +9947,10 @@
         {
           "topic": "topics/production-organization-and-standardization.md",
           "role": "key_work"
+        },
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "representative_work"
         }
       ],
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。"
@@ -8039,7 +10036,7 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "vehicle",
-      "source_count": "2",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "福特 T 型车按边界例举的主类型判为 `work`（`vehicle`）。\n判定依据：具体型号\n例举表归属：`work`（vehicle）",
       "path": "works/ford-model-t.md",
@@ -8059,6 +10056,10 @@
         {
           "topic": "topics/brands-trademarks-and-mass-consumption.md",
           "role": "key_work"
+        },
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
         }
       ],
       "hierarchy_scope_note": "主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。"
@@ -8163,6 +10164,71 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "works:holmegaard-bow",
+      "title": "候姆皋弓（Holmgaard bow）",
+      "name_en": "Holmegaard bow",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "复合武器",
+        "史前器物"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "weapon",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "现存最古老完好的弓，来自丹麦，可追溯至约公元前9,000年。制作需将木条从大木块削制并塑形以赋予拉伸强度，木材须有弹性，表明制作人需熟悉射箭过程中各部分如何结合，是那个时代的先进物品，今天人们仍遵循这种设计制造弓箭。中译名'候姆皋'疑为 Holmegaard 的音译误写。",
+      "path": "works/holmegaard-bow.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "works:houses-of-parliament",
+      "title": "议会大厦（Houses of Parliament）",
+      "name_en": "Houses of Parliament",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "哥特复兴",
+        "建筑",
+        "伦敦"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "architecture",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伦敦的英国议会大厦，哥特复兴风格，1837年始建、1860年完工。查尔斯·巴里爵士与普金合作设计，普金很可能负责建筑正面的哥特式装潢与上议院室内装修，从华丽宝座到彩色玻璃窗细节丰富，其内饰风格的统一依靠大量工匠协同合作完成。",
+      "path": "works/houses-of-parliament.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-definition-boundary.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "works:jedermann-sein-eigner-fussball-cover",
       "title": "《人人足球》封面（Jedermann sein eigner Fussball cover）",
       "name_en": "Jedermann sein eigner Fussball cover",
@@ -8197,6 +10263,72 @@
       "hierarchy_scope_note": "主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "works:johnston-railway-type",
+      "title": "铁路体（Johnston's Railway type）",
+      "name_en": "Johnston's Railway type",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "无衬线字体",
+        "公共图形",
+        "伦敦地铁"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "typeface",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "约翰斯顿1916年为伦敦地铁设计的无衬线字体：清晰、饱满、带微妙书法笔触与非凡分寸感；起初以平版印刷字模应用，一战后制成不同字号与材质的版本，是这个时代英国字体设计思路的特例，也是地铁系统最持久的视觉资产之一。",
+      "path": "works/johnston-railway-type.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "works:jomon-pottery",
+      "title": "绳文陶罐（Jomon pottery）",
+      "name_en": "Jomon pottery",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "陶器",
+        "绳文时代",
+        "早期工艺"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ceramic",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与日本绳文时代（约公元前12000—前300年）相关的早期陶器样本，被普遍认为是世界上最古老的陶器之一。陶罐不同于作为身体延伸的工具，是装盛器皿，其用途在找到泥土制造技术前已被构想，基本功能自发明以来几个世纪未变；常用绳按压形成图案装饰，重复的几何图形可能仅有装饰功能，代表早期工艺而非工具制造，即设计生成了一种物的恒定形态。中国湖南亦出土18,000年前的陶器碎片，表明陶器历史比原先想象的更悠久。",
+      "path": "works/jomon-pottery.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "works:kandem-lamp",
       "title": "康登床头灯（Kandem Lamp）",
       "name_en": "Kandem Bedside Lamp",
@@ -8228,6 +10360,38 @@
         }
       ],
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "works:montessori-materials",
+      "title": "蒙台梭利教具（Montessori materials）",
+      "name_en": "Montessori materials",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "教具",
+        "教育设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "tool",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "蒙台梭利设计的系列教育器材：多彩的棒、立方体与片状物等“物化的抽象”，使儿童关注长度、大小、颜色等物体特质并逐步吸收其体现的概念；另含帮助儿童练习扣衬衫扣子等日常任务的设备、储存橱柜与儿童可自行清洁的水池，是设计思维进入教育环境的代表案例。",
+      "path": "works/montessori-materials.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "works:new-york-crystal-palace",
@@ -8304,6 +10468,72 @@
       "hierarchy_scope_note": "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系以 relations 为准。"
     },
     {
+      "id": "works:priester-match-poster",
+      "title": "普里斯特火柴海报（Priester Matches poster）",
+      "name_en": "Priester Matches poster",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "实情招贴",
+        "海报",
+        "火柴"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "poster",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伯恩哈德为普里斯特火柴公司海报大赛设计的获奖作品：以木质火柴的堆叠映射出文字 Priester，黑色大理石纹路背景与火柴图样形成鲜明对比，是“适当的海报派”的奠基之作；评审团包括格罗瓦尔德、豪乐鲍姆和施密特。",
+      "path": "works/priester-match-poster.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "D",
+      "primary_theme": "D.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-and-exhibition-culture.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
+      "id": "works:rover-safety-bicycle",
+      "title": "“安全漫游者”自行车（Rover Safety bicycle）",
+      "name_en": "Rover Safety bicycle",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "自行车",
+        "交通工具",
+        "工业设计"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "vehicle",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "考文垂的斯塔里与萨顿公司1885年推出的自行车，约翰·肯普·斯塔里设计，取代了前轮巨大的'便士法辛车'。代表性特点是前后相似的轮子、靠背座椅、车把与连接前后轮的链传动，是现代自行车的原型；后续改进包括轻质车架与1888年邓禄普发明的充气轮胎。",
+      "path": "works/rover-safety-bicycle.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "works:tiger-balm-hexagonal-tin",
       "title": "虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）",
       "name_en": "Tiger Balm hexagonal tin",
@@ -8369,6 +10599,38 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
+      "id": "works:wright-flyer",
+      "title": "莱特飞行者一号（Wright Flyer）",
+      "name_en": "Wright Flyer",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "飞机",
+        "动力飞行"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "aircraft",
+      "source_count": "1",
+      "evidence_status": "partially_verified",
+      "description": "莱特兄弟设计的第一架动力飞机，1903年试飞成功。木质框架覆帆布、双翼外张以捕捉气流，动力系统依托内燃机技术；其成功开启了军用与民用航空的序列。",
+      "path": "works/wright-flyer.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/industrial-production-and-craft.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
+    },
+    {
       "id": "works:xie-zhiguang-meili-cigarette-ad",
       "title": "谢之光“美丽牌香烟”广告（Xie Zhiguang Meili cigarette advertisement）",
       "name_en": "Xie Zhiguang Meili cigarette advertisement",
@@ -8404,9 +10666,144 @@
   ],
   "links": [
     {
+      "source": "persons:a-w-n-pugin",
+      "target": "publications:contrasts-pugin",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "works:houses-of-parliament",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "persons:john-ruskin",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "publications:journal-of-design-and-manufactures",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "persons:william-morris",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:camillo-olivetti",
+      "target": "institutions:olivetti",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christian-jurgensen-thomsen",
+      "target": "terms:three-age-system",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-dresser",
+      "target": "persons:gottfried-semper",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-dresser",
+      "target": "publications:grammar-of-ornament",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-dresser",
+      "target": "places:japan",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-dresser",
+      "target": "movements:modernism",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-stringer",
+      "target": "terms:out-of-africa-theory",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:clive-dilnot",
       "target": "publications:the-state-of-design-history",
       "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:daniel-wilson",
+      "target": "persons:christian-jurgensen-thomsen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:edward-johnston",
+      "target": "works:johnston-railway-type",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:edward-johnston",
+      "target": "institutions:london-underground",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8434,6 +10831,87 @@
       "source": "persons:fernand-braudel",
       "target": "publications:civilization-and-capitalism",
       "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frank-pick",
+      "target": "institutions:london-underground",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frank-pick",
+      "target": "persons:edward-johnston",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frank-pick",
+      "target": "institutions:design-and-industries-association",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frederick-taylor",
+      "target": "procedures:scientific-management",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gottfried-semper",
+      "target": "publications:wissenschaft-industrie-und-kunst",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gottfried-semper",
+      "target": "persons:henry-cole",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gottfried-semper",
+      "target": "persons:christopher-dresser",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gottfried-semper",
+      "target": "institutions:kensington-museum",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:gottlieb-daimler",
+      "target": "persons:karl-benz",
+      "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8485,9 +10963,117 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:henry-cole",
+      "target": "institutions:summerlys-art-manufactures",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-cole",
+      "target": "publications:journal-of-design-and-manufactures",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-cole",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-cole",
+      "target": "institutions:kensington-museum",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-cole",
+      "target": "persons:gottfried-semper",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-ford",
+      "target": "works:ford-model-t",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-ford",
+      "target": "persons:william-morris",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-van-de-velde",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-van-de-velde",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:henry-van-de-velde",
+      "target": "movements:art-nouveau",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:herbert-bayer",
       "target": "institutions:bauhaus",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hermann-muthesius",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:hermann-muthesius",
+      "target": "publications:das-englische-haus",
+      "relation_type": "author_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8557,6 +11143,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:john-kemp-starley",
+      "target": "works:rover-safety-bicycle",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:john-ruskin",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:john-ruskin",
+      "target": "publications:journal-of-design-and-manufactures",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:joseph-paxton",
+      "target": "works:crystal-palace",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:joseph-paxton",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:karl-benz",
+      "target": "persons:gottlieb-daimler",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:klaus-krippendorff",
       "target": "publications:the-semantic-turn",
       "relation_type": "author_of",
@@ -8593,8 +11233,26 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:le-corbusier",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:lewis-mumford",
       "target": "publications:technics-and-civilization",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:lewis-mumford",
+      "target": "publications:the-transformations-of-man",
       "relation_type": "author_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -8605,6 +11263,24 @@
       "source": "persons:li-yanzu",
       "target": "publications:world-history-of-design",
       "relation_type": "contributor_to",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:louis-leakey",
+      "target": "places:olduvai-gorge",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:lucian-bernhard",
+      "target": "works:priester-match-poster",
+      "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8623,6 +11299,24 @@
       "source": "persons:marcel-breuer",
       "target": "institutions:thonet",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:marek-kohn",
+      "target": "persons:steven-mithen",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:maria-montessori",
+      "target": "works:montessori-materials",
+      "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8650,6 +11344,60 @@
       "source": "persons:nikolaus-pevsner",
       "target": "publications:pioneers-of-the-modern-movement",
       "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:owen-jones",
+      "target": "publications:grammar-of-ornament",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:owen-jones",
+      "target": "persons:henry-cole",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:owen-jones",
+      "target": "institutions:bauhaus",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:owen-jones",
+      "target": "persons:christopher-dresser",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:paul-poiret",
+      "target": "institutions:vienna-secession",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:paul-poiret",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8692,6 +11440,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:peter-behrens",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:peter-behrens",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:peter-behrens",
+      "target": "institutions:bauhaus",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:philip-meggs",
       "target": "publications:a-history-of-graphic-design",
       "relation_type": "author_of",
@@ -8704,6 +11479,15 @@
       "source": "persons:siegfried-giedion",
       "target": "publications:mechanization-takes-command",
       "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:steven-mithen",
+      "target": "terms:acheulean",
+      "relation_type": "has_subject",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8818,9 +11602,36 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:william-morris",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:wright-brothers",
+      "target": "works:wright-flyer",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:aeg",
       "target": "persons:peter-behrens",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:aeg",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "associated_institution",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8872,6 +11683,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:bauhaus",
+      "target": "persons:owen-jones",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:burg-giebichenstein-halle",
       "target": "institutions:bauhaus",
       "relation_type": "associated_institution",
@@ -8892,6 +11712,24 @@
     {
       "source": "institutions:china-industrial-design-association",
       "target": "persons:li-yanzu",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:design-and-industries-association",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:design-and-industries-association",
+      "target": "persons:frank-pick",
       "relation_type": "associated_person",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -8944,6 +11782,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:peter-behrens",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "movements:modernism",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:kensington-museum",
+      "target": "persons:henry-cole",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:kensington-museum",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:kpm",
       "target": "institutions:bauhaus",
       "relation_type": "associated_institution",
@@ -8965,6 +11848,24 @@
       "source": "institutions:league-of-nations",
       "target": "events:first-world-war",
       "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:london-underground",
+      "target": "persons:frank-pick",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:london-underground",
+      "target": "works:johnston-railway-type",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -8998,6 +11899,69 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:olivetti",
+      "target": "persons:camillo-olivetti",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:select-committee-on-arts-and-manufactures",
+      "target": "persons:henry-cole",
+      "relation_type": "successor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:select-committee-on-arts-and-manufactures",
+      "target": "places:united-kingdom",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:summerlys-art-manufactures",
+      "target": "persons:henry-cole",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:summerlys-art-manufactures",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:thames-ironworks",
+      "target": "institutions:w-g-armstrong-company",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:thames-ironworks",
+      "target": "events:first-world-war",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:thonet",
       "target": "persons:marcel-breuer",
       "relation_type": "associated_person",
@@ -9019,6 +11983,87 @@
       "source": "institutions:university-of-illinois-chicago",
       "target": "places:chicago",
       "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:w-g-armstrong-company",
+      "target": "institutions:thames-ironworks",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:altamira",
+      "target": "places:lascaux",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:auditorium-cave",
+      "target": "places:lascaux",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:lascaux",
+      "target": "places:altamira",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:mesopotamia",
+      "target": "terms:cuneiform",
+      "relation_type": "host_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:olduvai-gorge",
+      "target": "persons:louis-leakey",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:olduvai-gorge",
+      "target": "terms:oldowan",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:united-kingdom",
+      "target": "periods:industrial-revolution",
+      "relation_type": "host_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:united-kingdom",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "host_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9124,9 +12169,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:crystal-palace",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "host_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:crystal-palace",
+      "target": "persons:joseph-paxton",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:fagus-factory",
       "target": "persons:walter-gropius",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ford-model-t",
+      "target": "persons:henry-ford",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:ford-model-t",
+      "target": "terms:mass-production",
+      "relation_type": "instantiates",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9187,6 +12268,60 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:holmegaard-bow",
+      "target": "terms:composite-tool",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:houses-of-parliament",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:houses-of-parliament",
+      "target": "places:united-kingdom",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:johnston-railway-type",
+      "target": "persons:edward-johnston",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:johnston-railway-type",
+      "target": "persons:frank-pick",
+      "relation_type": "commissioned_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:jomon-pottery",
+      "target": "places:japan",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "works:kandem-lamp",
       "target": "persons:marianne-brandt",
       "relation_type": "created_by",
@@ -9199,6 +12334,51 @@
       "source": "works:kandem-lamp",
       "target": "institutions:bauhaus",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:montessori-materials",
+      "target": "persons:maria-montessori",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:priester-match-poster",
+      "target": "persons:lucian-bernhard",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:priester-match-poster",
+      "target": "terms:sachplakat",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:rover-safety-bicycle",
+      "target": "persons:john-kemp-starley",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:rover-safety-bicycle",
+      "target": "terms:mass-production",
+      "relation_type": "instantiates",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9226,6 +12406,15 @@
       "source": "works:wassily-chair",
       "target": "institutions:thonet",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:wright-flyer",
+      "target": "persons:wright-brothers",
+      "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9313,6 +12502,69 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:contrasts-pugin",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:contrasts-pugin",
+      "target": "periods:industrial-revolution",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:das-englische-haus",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:das-englische-haus",
+      "target": "movements:arts-and-crafts-movement",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:das-englische-haus",
+      "target": "persons:john-ruskin",
+      "relation_type": "cites",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:das-plakat",
+      "target": "terms:sachplakat",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:das-plakat",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:dawes-plan-1924",
       "target": "events:1929-great-depression",
       "relation_type": "predecessor_of",
@@ -9385,6 +12637,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:grammar-of-ornament",
+      "target": "persons:owen-jones",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:grammar-of-ornament",
+      "target": "persons:christopher-dresser",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:grammar-of-ornament",
+      "target": "terms:grammar-of-ornament-principle",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:history-of-design-1400-2000",
       "target": "institutions:bard-graduate-center",
       "relation_type": "published_by",
@@ -9397,6 +12676,42 @@
       "source": "publications:history-of-design-1400-2000",
       "target": "publications:introduction-to-design-and-culture",
       "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:illustrated-london-news",
+      "target": "publications:industrial-art-of-the-nineteenth-century",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:illustrated-london-news",
+      "target": "terms:printing-technology",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:industrial-art-of-the-nineteenth-century",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:industrial-art-of-the-nineteenth-century",
+      "target": "terms:art-director",
+      "relation_type": "instantiates",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9433,6 +12748,33 @@
       "source": "publications:introduction-to-design-and-culture",
       "target": "institutions:design-history-society",
       "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:journal-of-design-and-manufactures",
+      "target": "persons:henry-cole",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:journal-of-design-and-manufactures",
+      "target": "persons:gottfried-semper",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:journal-of-design-and-manufactures",
+      "target": "persons:a-w-n-pugin",
+      "relation_type": "has_subject",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9583,6 +12925,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:the-transformations-of-man",
+      "target": "persons:lewis-mumford",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:wissenschaft-industrie-und-kunst",
+      "target": "persons:gottfried-semper",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:wissenschaft-industrie-und-kunst",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "publications:wissenschaft-industrie-und-kunst",
+      "target": "institutions:kensington-museum",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:world-history-of-design",
       "target": "institutions:jiangsu-phoenix-fine-arts-publishing",
       "relation_type": "published_by",
@@ -9610,9 +12988,90 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:acheulean",
+      "target": "terms:oldowan",
+      "relation_type": "successor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:acheulean",
+      "target": "terms:mousterian",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-director",
+      "target": "publications:illustrated-london-news",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:art-director",
+      "target": "publications:industrial-art-of-the-nineteenth-century",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:aurignacian",
+      "target": "terms:mousterian",
+      "relation_type": "successor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:aurignacian",
+      "target": "terms:homo-sapiens",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:civilization-concept",
+      "target": "terms:culture-concept",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:colonialism",
       "target": "polities:ottoman-empire",
       "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "terms:sickle",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "works:holmegaard-bow",
+      "relation_type": "contains",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9664,6 +13123,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:homo-habilis",
+      "target": "terms:homo-sapiens",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:homo-sapiens",
+      "target": "terms:homo-habilis",
+      "relation_type": "successor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:lowercase-design",
       "target": "persons:victor-margolin",
       "relation_type": "introduced_by",
@@ -9682,9 +13159,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:microlith",
+      "target": "terms:homo-sapiens",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:microlith",
+      "target": "terms:composite-tool",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "terms:modernity",
       "target": "places:shanghai",
       "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mousterian",
+      "target": "terms:acheulean",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mousterian",
+      "target": "procedures:levallois-technique",
+      "relation_type": "uses_procedure",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9712,6 +13225,42 @@
       "source": "terms:new-typography",
       "target": "persons:el-lissitzky",
       "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "terms:acheulean",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "places:olduvai-gorge",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:out-of-africa-theory",
+      "target": "persons:christopher-stringer",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:out-of-africa-theory",
+      "target": "terms:homo-sapiens",
+      "relation_type": "has_subject",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9772,9 +13321,108 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:sachplakat",
+      "target": "persons:lucian-bernhard",
+      "relation_type": "popularized_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sachplakat",
+      "target": "movements:modernism",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sickle",
+      "target": "terms:composite-tool",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stone-age",
+      "target": "terms:three-age-system",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:stone-age",
+      "target": "periods:bronze-age",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "persons:christian-jurgensen-thomsen",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:levallois-technique",
+      "target": "terms:mousterian",
+      "relation_type": "procedure_used_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:scientific-management",
+      "target": "persons:frederick-taylor",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:scientific-management",
+      "target": "terms:mass-production",
+      "relation_type": "procedure_used_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:1851-crystal-palace-exhibition",
       "target": "persons:henry-cole",
       "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "works:crystal-palace",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "series:worlds-fair",
+      "relation_type": "instantiates",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -9898,6 +13546,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:newark-modern-german-applied-arts-exhibition",
+      "target": "places:united-states",
+      "relation_type": "occurred_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:newark-modern-german-applied-arts-exhibition",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "has_subject",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:second-world-war",
       "target": "events:first-world-war",
       "relation_type": "successor_of",
@@ -9937,6 +13603,33 @@
       "source": "events:weissenhof-exhibition-1927",
       "target": "institutions:thonet",
       "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:bronze-age",
+      "target": "terms:three-age-system",
+      "relation_type": "member_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:industrial-revolution",
+      "target": "places:united-kingdom",
+      "relation_type": "occurred_at",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:industrial-revolution",
+      "target": "terms:mass-production",
+      "relation_type": "associated_work",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10060,6 +13753,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "series:worlds-fair",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "series:worlds-fair",
+      "target": "periods:industrial-revolution",
+      "relation_type": "associated_work",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "persons:christian-jurgensen-thomsen",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "movements:modernism",
+      "target": "persons:christopher-dresser",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:out-of-africa-theory",
+      "target": "persons:christopher-stringer",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "polities:soviet-union",
       "target": "persons:ernst-may",
       "relation_type": "overlaps_with",
@@ -10069,9 +13807,54 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:design-and-industries-association",
+      "target": "persons:frank-pick",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:scientific-management",
+      "target": "persons:frederick-taylor",
+      "relation_type": "created_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "polities:soviet-union",
       "target": "persons:hannes-meyer",
       "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:william-morris",
+      "target": "persons:henry-ford",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:henry-van-de-velde",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:hermann-muthesius",
+      "relation_type": "contains",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10105,6 +13888,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:le-corbusier",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:world-history-of-design",
       "target": "persons:li-yanzu",
       "relation_type": "contributed_by",
@@ -10114,9 +13906,54 @@
       "evidence_ref": {}
     },
     {
+      "source": "places:olduvai-gorge",
+      "target": "persons:louis-leakey",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:vienna-secession",
+      "target": "persons:paul-poiret",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:walter-gropius",
       "target": "persons:peter-behrens",
       "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "persons:peter-behrens",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:bauhaus",
+      "target": "persons:peter-behrens",
+      "relation_type": "influenced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:acheulean",
+      "target": "persons:steven-mithen",
+      "relation_type": "subject_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10222,6 +14059,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:deutscher-werkbund",
+      "target": "institutions:design-and-industries-association",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:design-history-society",
       "target": "institutions:design-history-forum",
       "relation_type": "predecessor_of",
@@ -10243,6 +14089,24 @@
       "source": "events:weissenhof-exhibition-1927",
       "target": "institutions:deutscher-werkbund",
       "relation_type": "hosted_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "movements:modernism",
+      "target": "institutions:deutscher-werkbund",
+      "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "institutions:kensington-museum",
+      "relation_type": "source_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10276,6 +14140,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:henry-cole",
+      "target": "institutions:select-committee-on-arts-and-manufactures",
+      "relation_type": "predecessor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:united-kingdom",
+      "target": "institutions:select-committee-on-arts-and-manufactures",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "institutions:summerlys-art-manufactures",
+      "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:first-world-war",
+      "target": "institutions:thames-ironworks",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:berliner-illustrierte-zeitung",
       "target": "institutions:ullstein-verlag",
       "relation_type": "published_by",
@@ -10288,6 +14188,42 @@
       "source": "places:chicago",
       "target": "institutions:university-of-illinois-chicago",
       "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:lascaux",
+      "target": "places:auditorium-cave",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:cuneiform",
+      "target": "places:mesopotamia",
+      "relation_type": "hosted_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:industrial-revolution",
+      "target": "places:united-kingdom",
+      "relation_type": "hosted_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "places:united-kingdom",
+      "relation_type": "hosted_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10366,9 +14302,27 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "works:crystal-palace",
+      "relation_type": "hosted_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:walter-gropius",
       "target": "works:fagus-factory",
       "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mass-production",
+      "target": "works:ford-model-t",
+      "relation_type": "exemplified_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10420,9 +14374,72 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:composite-tool",
+      "target": "works:holmegaard-bow",
+      "relation_type": "exemplified_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "works:houses-of-parliament",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:united-kingdom",
+      "target": "works:houses-of-parliament",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frank-pick",
+      "target": "works:johnston-railway-type",
+      "relation_type": "commissioner_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:japan",
+      "target": "works:jomon-pottery",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:marianne-brandt",
       "target": "works:kandem-lamp",
       "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sachplakat",
+      "target": "works:priester-match-poster",
+      "relation_type": "exemplified_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mass-production",
+      "target": "works:rover-safety-bicycle",
+      "relation_type": "exemplified_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10477,6 +14494,51 @@
       "source": "terms:photomontage",
       "target": "publications:berliner-illustrierte-zeitung",
       "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:industrial-revolution",
+      "target": "publications:contrasts-pugin",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "movements:arts-and-crafts-movement",
+      "target": "publications:das-englische-haus",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:john-ruskin",
+      "target": "publications:das-englische-haus",
+      "relation_type": "cited_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sachplakat",
+      "target": "publications:das-plakat",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "publications:das-plakat",
+      "relation_type": "influenced",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10546,6 +14608,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:grammar-of-ornament-principle",
+      "target": "publications:grammar-of-ornament",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:bard-graduate-center",
       "target": "publications:history-of-design-1400-2000",
       "relation_type": "publisher_of",
@@ -10564,6 +14635,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:printing-technology",
+      "target": "publications:illustrated-london-news",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "publications:industrial-art-of-the-nineteenth-century",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "publications:introduction-to-design-and-culture",
       "target": "publications:industrial-design",
       "relation_type": "overlaps_with",
@@ -10576,6 +14665,15 @@
       "source": "institutions:design-history-society",
       "target": "publications:introduction-to-design-and-culture",
       "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:a-w-n-pugin",
+      "target": "publications:journal-of-design-and-manufactures",
+      "relation_type": "subject_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10672,6 +14770,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "events:1851-crystal-palace-exhibition",
+      "target": "publications:wissenschaft-industrie-und-kunst",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "institutions:jiangsu-phoenix-fine-arts-publishing",
       "target": "publications:world-history-of-design",
       "relation_type": "publisher_of",
@@ -10699,9 +14806,63 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:mousterian",
+      "target": "terms:acheulean",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mousterian",
+      "target": "terms:aurignacian",
+      "relation_type": "predecessor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:homo-sapiens",
+      "target": "terms:aurignacian",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:culture-concept",
+      "target": "terms:civilization-concept",
+      "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "polities:ottoman-empire",
       "target": "terms:colonialism",
       "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:sickle",
+      "target": "terms:composite-tool",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:holmegaard-bow",
+      "target": "terms:composite-tool",
+      "relation_type": "member_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10762,9 +14923,36 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:homo-sapiens",
+      "target": "terms:microlith",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "terms:microlith",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "places:shanghai",
       "target": "terms:modernity",
       "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:acheulean",
+      "target": "terms:mousterian",
+      "relation_type": "source_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10798,6 +14986,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "places:olduvai-gorge",
+      "target": "terms:oldowan",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christopher-stringer",
+      "target": "terms:out-of-africa-theory",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:homo-sapiens",
+      "target": "terms:out-of-africa-theory",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "movements:berlin-dada",
       "target": "terms:photomontage",
       "relation_type": "source_of",
@@ -10819,6 +15034,78 @@
       "source": "terms:mass-production",
       "target": "terms:rationalization",
       "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:lucian-bernhard",
+      "target": "terms:sachplakat",
+      "relation_type": "popularizer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "movements:modernism",
+      "target": "terms:sachplakat",
+      "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "terms:stone-age",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:bronze-age",
+      "target": "terms:stone-age",
+      "relation_type": "successor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:christian-jurgensen-thomsen",
+      "target": "terms:three-age-system",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "persons:frederick-taylor",
+      "target": "procedures:scientific-management",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:mass-production",
+      "target": "procedures:scientific-management",
+      "relation_type": "uses_procedure",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "works:crystal-palace",
+      "target": "events:1851-crystal-palace-exhibition",
+      "relation_type": "location_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -10897,9 +15184,45 @@
       "evidence_ref": {}
     },
     {
+      "source": "places:united-states",
+      "target": "events:newark-modern-german-applied-arts-exhibition",
+      "relation_type": "scene_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "institutions:deutscher-werkbund",
+      "target": "events:newark-modern-german-applied-arts-exhibition",
+      "relation_type": "subject_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "events:first-world-war",
       "target": "events:second-world-war",
       "relation_type": "predecessor_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "periods:bronze-age",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "places:united-kingdom",
+      "target": "periods:industrial-revolution",
+      "relation_type": "scene_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -11402,20 +15725,20 @@
     ]
   },
   "stats": {
-    "total_nodes": 253,
-    "total_links": 289,
-    "relation_index_total": 529,
-    "skipped_non_unit_relations": 240,
+    "total_nodes": 320,
+    "total_links": 518,
+    "relation_index_total": 1135,
+    "skipped_non_unit_relations": 617,
     "by_type": {
-      "person": 41,
-      "institution": 31,
-      "place": 25,
+      "person": 67,
+      "institution": 37,
+      "place": 29,
       "polity": 10,
-      "work": 18,
-      "publication": 30,
-      "term": 31,
-      "procedure": 16,
-      "event": 15,
+      "work": 26,
+      "publication": 38,
+      "term": 43,
+      "procedure": 18,
+      "event": 16,
       "carrier": 4,
       "device": 4,
       "infrastructure": 2,
@@ -11425,10 +15748,10 @@
       "symbol": 7
     },
     "hierarchy": {
-      "domain_assigned": 253,
-      "dimension_assigned": 253,
-      "theme_assigned": 253,
-      "topic_assigned": 253
+      "domain_assigned": 320,
+      "dimension_assigned": 320,
+      "theme_assigned": 320,
+      "topic_assigned": 320
     },
     "structure_nodes": {
       "domains": 1,

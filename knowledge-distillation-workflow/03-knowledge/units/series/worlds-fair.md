@@ -1,44 +1,64 @@
 ---
-title: "世界博览会（World's fair）"
-name_en: "World's fair"
+title: 世界博览会（World's fair）
+name_en: World's fair
 type: series
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: D
-secondary_dimensions: [E]
+secondary_dimensions:
+- E
 primary_theme: D.1
-secondary_themes: [E.1]
+secondary_themes:
+- E.1
 role_in_theme: evidence_event
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: evidence_event
-    primary: true
-  - topic: topics/design-under-political-economy.md
-    role: evidence_event
-    primary: false
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
-sub_type: "exhibition_series"
+- topic: topics/print-and-exhibition-culture.md
+  role: evidence_event
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: evidence_event
+  primary: false
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+sub_type: exhibition_series
 tags:
-- "event vs period / proces"
-- "边界例举"
-- "第9章"
+- event vs period / proces
+- 边界例举
+- 第9章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第9章。"
-    location: "第9章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch9
-      chapter_id: ch9
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
+  location: 第9章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch9
+    chapter_id: ch9
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 7-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: events/1851-crystal-palace-exhibition.md
+  relation_type: exemplified_by
+  note: 1851年万国工业博览会是第一届世界博览会
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: periods/industrial-revolution.md
+  relation_type: associated_work
+  note: 世博会是工业时代国家展示产品的机制
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 ---
 
 ## 描述
@@ -58,13 +78,13 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/design-under-political-economy.md（evidence_event）
 - role_in_theme: evidence_event
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/design-under-political-economy.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（例证：1851年万国工业博览会是第一届世界博览会）
+- [工业革命（Industrial Revolution）](../periods/industrial-revolution.md)（相关作品：世博会是工业时代国家展示产品的机制）
 
 ## 验证状态
 
@@ -76,3 +96,4 @@ evidence_status: source_backed
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

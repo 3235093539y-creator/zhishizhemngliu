@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `6`
-- Files: `66`
-- Size: `2112157` bytes
+- Batch directories: `7`
+- Files: `67`
+- Size: `2150855` bytes
 
 ## Retention Signals
 
@@ -15,11 +15,11 @@
 - Exact duplicate groups: `0`
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
-- Ephemeral residue: `0`
+- Ephemeral residue: `1`
 - R1 provenance: `66` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
-- R3 ephemeral residue: `0` files
+- R3 ephemeral residue: `1` files
 - These are capacity signals only; they do not authorize deletion or historical rewrite.
 - [Runtime artifact retention policy](../../.agents/skills/00-coordination/system-upgrade/references/runtime-artifact-retention.md)
 
@@ -32,7 +32,7 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 6 | [summary](person-alias-audit/summary.md) |
+| `other` | 7 | [summary](person-alias-audit/summary.md) |
 
 ## Recent Batches (15)
 

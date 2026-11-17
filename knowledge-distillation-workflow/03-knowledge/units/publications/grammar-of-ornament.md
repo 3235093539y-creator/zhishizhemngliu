@@ -1,6 +1,6 @@
 ---
-title: "《装饰法则》（The Grammar of Ornament）"
-name_en: "The Grammar of Ornament"
+title: 《装饰法则》（The Grammar of Ornament）
+name_en: The Grammar of Ornament
 type: publication
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,55 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: key_publication
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: key_publication
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。"
-sub_type: "technical_manual"
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
+  primary: true
+- topic: topics/design-definition-boundary.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。
+sub_type: technical_manual
 tags:
-- "publication vs term"
-- "边界例举"
-- "第9章"
-- "外部补足"
+- publication vs term
+- 边界例举
+- 第9章
+- 外部补足
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第9章。"
-    location: "第9章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch9
-      chapter_id: ch9
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
+  location: 第9章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch9
+    chapter_id: ch9
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 99-107）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: persons/owen-jones.md
+  relation_type: authored_by
+  note: 欧文·琼斯1856年出版
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/christopher-dresser.md
+  relation_type: associated_person
+  note: 德雷瑟为该书绘制植物与花卉图谱
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: terms/grammar-of-ornament-principle.md
+  relation_type: contains
+  note: 书中提出37项设计原则与装饰法则
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 ---
 
 ## 描述
@@ -55,10 +77,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）
 - role_in_theme: key_publication
+- topic_memberships: topics/print-and-exhibition-culture.md（key_publication）；topics/design-definition-boundary.md（representative_work）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（手工艺理想与工业生产）为次要分析轴。
-
 ## 相关知识元
 
 - [工艺美术运动](../movements/arts-and-crafts-movement.md)：该书为 19 世纪装饰改革与图案教学提供了重要语汇。
@@ -68,6 +89,9 @@ evidence_status: source_backed
 
 - Internet Archive, *The Grammar of Ornament* (1856), https://archive.org/details/grammarofornamen00jone（2026-11-11 读取 metadata；确认 1856 年初版与 1986 重印信息）。
 - Cooper Hewitt, Smithsonian Design Museum, object 2318798060, https://collection.cooperhewitt.org/objects/2318798060/（检索摘要，2026-11-11；确认 Dresser 插图与 57×78 cm 开本）。
+- [欧文·琼斯（Owen Jones）](../persons/owen-jones.md)（作者为：欧文·琼斯1856年出版）
+- [克里斯托弗·德雷瑟（Christopher Dresser）](../persons/christopher-dresser.md)（相关人物：德雷瑟为该书绘制植物与花卉图谱）
+- [装饰规则（Grammar of ornament）](../terms/grammar-of-ornament-principle.md)（包含：书中提出37项设计原则与装饰法则）
 
 ## 验证状态
 
@@ -83,4 +107,4 @@ evidence_status: source_backed
 2. Jones, Owen. *The Grammar of Ornament*. London: Day and Son, 1856.
 3. Internet Archive. "The Grammar of Ornament." Accessed 2026-11-11. https://archive.org/details/grammarofornamen00jone.
 4. Cooper Hewitt, Smithsonian Design Museum. "The Grammar of Ornament, Book." Object 2318798060. Accessed 2026-11-11. https://collection.cooperhewitt.org/objects/2318798060/.
-
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

@@ -16,5 +16,6 @@
 | `field-migration-v2.1.json` | 迁移变更集（110 文件 / 178 处） | 脚本生成，可复现 |
 | `hierarchy-batch-01.md` | 119 个 KU 层级挂载批次报告 | 253/253 完整；低置信度 2 条待复核 |
 | `hierarchy-review-2026-11-13.md` | Domus Nova 与 King Minos 复核 | Domus Nova 改判 symbol；King Minos 降为 low |
+| `distill-batch-01.md` | ch01 / ch09 / ch17 知识蒸馏批次 | 90 候选，67 新 KU，36 条 L1 外部证据 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

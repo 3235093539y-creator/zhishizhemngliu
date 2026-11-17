@@ -1,6 +1,12 @@
-generated: '2026-11-13'
-total: 151
+generated: '2026-11-17'
+total: 211
 index:
+- slug: persons/a-w-n-pugin
+  type: persons
+  name_en: Augustus Welby Northmore Pugin
+  title: A.W.N.普金（Augustus Welby Northmore Pugin）
+  name_original: Augustus Welby Northmore Pugin
+  language_original: en
 - slug: persons/adolf-hitler
   type: persons
   name_en: Adolf Hitler
@@ -13,17 +19,53 @@ index:
   title: 贝尼托·墨索里尼（Benito Mussolini）
   name_original: Benito Mussolini
   language_original: en
+- slug: persons/camillo-olivetti
+  type: persons
+  name_en: Camillo Olivetti
+  title: 卡米约·奥利维蒂（Camillo Olivetti）
+  name_original: Camillo Olivetti
+  language_original: en
+- slug: persons/christian-jurgensen-thomsen
+  type: persons
+  name_en: Christian Jürgensen Thomsen
+  title: 克里斯蒂安·于尔根森·汤姆森（Christian Jürgensen Thomsen）
+  name_original: Christian Jürgensen Thomsen
+  language_original: en
+- slug: persons/christopher-dresser
+  type: persons
+  name_en: Christopher Dresser
+  title: 克里斯托弗·德雷瑟（Christopher Dresser）
+  name_original: Christopher Dresser
+  language_original: en
+- slug: persons/christopher-stringer
+  type: persons
+  name_en: Christopher Stringer
+  title: 克里斯托弗·斯特林格（Christopher Stringer）
+  name_original: Christopher Stringer
+  language_original: en
 - slug: persons/clive-dilnot
   type: persons
   name_en: Clive Dilnot
   title: 克莱夫·迪尔洛特（Clive Dilnot）
   name_original: Clive Dilnot
   language_original: en
+- slug: persons/daniel-wilson
+  type: persons
+  name_en: Daniel Wilson
+  title: 丹尼尔·威尔逊（Daniel Wilson）
+  name_original: Daniel Wilson
+  language_original: en
 - slug: persons/edmund-rumpler
   type: persons
   name_en: Edmund Rumpler
   title: 爱德蒙·仑普勒（Edmund Rumpler）
   name_original: Edmund Rumpler
+  language_original: en
+- slug: persons/edward-johnston
+  type: persons
+  name_en: Edward Johnston
+  title: 爱德华·约翰斯顿（Edward Johnston）
+  name_original: Edward Johnston
   language_original: en
 - slug: persons/el-lissitzky
   type: persons
@@ -48,6 +90,30 @@ index:
   name_en: Francisco Franco
   title: 弗朗西斯科·弗朗哥（Francisco Franco）
   name_original: Francisco Franco
+  language_original: en
+- slug: persons/frank-pick
+  type: persons
+  name_en: Frank Pick
+  title: 弗兰克·皮克（Frank Pick）
+  name_original: Frank Pick
+  language_original: en
+- slug: persons/frederick-taylor
+  type: persons
+  name_en: Frederick Winslow Taylor
+  title: 弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）
+  name_original: Frederick Winslow Taylor
+  language_original: en
+- slug: persons/gottfried-semper
+  type: persons
+  name_en: Gottfried Semper
+  title: 戈特弗里德·森佩尔（Gottfried Semper）
+  name_original: Gottfried Semper
+  language_original: en
+- slug: persons/gottlieb-daimler
+  type: persons
+  name_en: Gottlieb Daimler
+  title: 戈特利布·戴姆勒（Gottlieb Daimler）
+  name_original: Gottlieb Daimler
   language_original: en
 - slug: persons/grete-schutte-lihotzky
   type: persons
@@ -79,11 +145,29 @@ index:
   title: 亨利·科尔（Henry Cole）
   name_original: Henry Cole
   language_original: en
+- slug: persons/henry-ford
+  type: persons
+  name_en: Henry Ford
+  title: 亨利·福特（Henry Ford）
+  name_original: Henry Ford
+  language_original: en
+- slug: persons/henry-van-de-velde
+  type: persons
+  name_en: Henry van de Velde
+  title: 亨利·凡·德·维尔德（Henry van de Velde）
+  name_original: Henry van de Velde
+  language_original: en
 - slug: persons/herbert-bayer
   type: persons
   name_en: Herbert Bayer
   title: 赫伯特·拜耳（Herbert Bayer）
   name_original: Herbert Bayer
+  language_original: en
+- slug: persons/hermann-muthesius
+  type: persons
+  name_en: Hermann Muthesius
+  title: 赫尔曼·穆特修斯（Hermann Muthesius）
+  name_original: Hermann Muthesius
   language_original: en
 - slug: persons/jan-tschichold
   type: persons
@@ -109,11 +193,29 @@ index:
   title: 约翰·赫斯克特（John Heskett）
   name_original: John Heskett
   language_original: en
+- slug: persons/john-kemp-starley
+  type: persons
+  name_en: John Kemp Starley
+  title: 约翰·肯普·斯塔里（John Kemp Starley）
+  name_original: John Kemp Starley
+  language_original: en
 - slug: persons/john-ruskin
   type: persons
   name_en: John Ruskin
   title: 约翰·拉斯金（John Ruskin）
   name_original: John Ruskin
+  language_original: en
+- slug: persons/joseph-paxton
+  type: persons
+  name_en: Joseph Paxton
+  title: 约瑟夫·帕克斯顿（Joseph Paxton）
+  name_original: Joseph Paxton
+  language_original: en
+- slug: persons/karl-benz
+  type: persons
+  name_en: Karl Benz
+  title: 卡尔·本茨（Karl Benz）
+  name_original: Karl Benz
   language_original: en
 - slug: persons/king-minos
   type: persons
@@ -139,6 +241,12 @@ index:
   title: 拉兹洛·莫霍利-纳吉（László Moholy-Nagy）
   name_original: László Moholy-Nagy
   language_original: en
+- slug: persons/le-corbusier
+  type: persons
+  name_en: Le Corbusier
+  title: 勒·柯布西耶（Le Corbusier）
+  name_original: Le Corbusier
+  language_original: en
 - slug: persons/lewis-mumford
   type: persons
   name_en: Lewis Mumford
@@ -151,11 +259,35 @@ index:
   title: 李砚祖（Li Yanzu）
   name_original: 李砚祖
   language_original: zh
+- slug: persons/louis-leakey
+  type: persons
+  name_en: Louis Leakey
+  title: 路易斯·利基（Louis Leakey）
+  name_original: Louis Leakey
+  language_original: en
+- slug: persons/lucian-bernhard
+  type: persons
+  name_en: Lucian Bernhard
+  title: 卢西恩·伯恩哈德（Lucian Bernhard）
+  name_original: Lucian Bernhard
+  language_original: en
 - slug: persons/marcel-breuer
   type: persons
   name_en: Marcel Breuer
   title: 马塞尔·布劳耶（Marcel Breuer）
   name_original: Marcel Breuer
+  language_original: en
+- slug: persons/marek-kohn
+  type: persons
+  name_en: Marek Kohn
+  title: 马雷克·科恩（Marek Kohn）
+  name_original: Marek Kohn
+  language_original: en
+- slug: persons/maria-montessori
+  type: persons
+  name_en: Maria Montessori
+  title: 玛丽亚·蒙台梭利（Maria Montessori）
+  name_original: Maria Montessori
   language_original: en
 - slug: persons/marianne-brandt
   type: persons
@@ -174,6 +306,18 @@ index:
   name_en: Nikolaus Pevsner
   title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
   name_original: Nikolaus Pevsner
+  language_original: en
+- slug: persons/owen-jones
+  type: persons
+  name_en: Owen Jones
+  title: 欧文·琼斯（Owen Jones）
+  name_original: Owen Jones
+  language_original: en
+- slug: persons/paul-poiret
+  type: persons
+  name_en: Paul Poiret
+  title: 保罗·波烈（Paul Poiret）
+  name_original: Paul Poiret
   language_original: en
 - slug: persons/paul-renner
   type: persons
@@ -204,6 +348,12 @@ index:
   name_en: Siegfried Giedion
   title: 齐格弗里德·吉迪恩（Siegfried Giedion）
   name_original: Siegfried Giedion
+  language_original: en
+- slug: persons/steven-mithen
+  type: persons
+  name_en: Steven Mithen
+  title: 史蒂芬·米森（Steven Mithen）
+  name_original: Steven Mithen
   language_original: en
 - slug: persons/victor-margolin
   type: persons
@@ -247,6 +397,30 @@ index:
   title: 伍德罗·威尔逊（Woodrow Wilson）
   name_original: Woodrow Wilson
   language_original: en
+- slug: persons/wright-brothers
+  type: persons
+  name_en: Wilbur and Orville Wright
+  title: 莱特兄弟（Wilbur and Orville Wright）
+  name_original: Wilbur and Orville Wright
+  language_original: en
+- slug: terms/acheulean
+  type: terms
+  name_en: Acheulean
+  title: 阿舍利工具（Acheulean）
+  name_original: Acheulean
+  language_original: ''
+- slug: terms/art-director
+  type: terms
+  name_en: Art director
+  title: 艺术总监（Art director）
+  name_original: Art director
+  language_original: ''
+- slug: terms/aurignacian
+  type: terms
+  name_en: Aurignacian
+  title: 奥瑞纳文化（Aurignacian）
+  name_original: Aurignacian
+  language_original: ''
 - slug: terms/automobile
   type: terms
   name_en: '"Automobile"'
@@ -255,8 +429,8 @@ index:
   language_original: ''
 - slug: terms/civilization-concept
   type: terms
-  name_en: '"Civilization"'
-  title: '"文明（Civilization）"'
+  name_en: Civilization
+  title: 文明（Civilization）
   name_original: ''
   language_original: ''
 - slug: terms/clay-mold
@@ -270,6 +444,12 @@ index:
   name_en: Colonialism
   title: 殖民主义（colonialism）
   name_original: colonialism
+  language_original: ''
+- slug: terms/composite-tool
+  type: terms
+  name_en: Composite tool
+  title: 复合工具（Composite tool）
+  name_original: Composite tool
   language_original: ''
 - slug: terms/craftsman
   type: terms
@@ -321,14 +501,14 @@ index:
   language_original: ''
 - slug: terms/homo-habilis
   type: terms
-  name_en: '"Homo habilis"'
-  title: '"能人（Homo habilis）"'
+  name_en: Homo habilis
+  title: 能人（Homo habilis）
   name_original: ''
   language_original: ''
 - slug: terms/homo-sapiens
   type: terms
-  name_en: '"Homo sapiens"'
-  title: '"智人（Homo sapiens）"'
+  name_en: Homo sapiens
+  title: 智人（Homo sapiens）
   name_original: ''
   language_original: ''
 - slug: terms/lowercase-design
@@ -349,11 +529,23 @@ index:
   title: 批量生产（mass production）
   name_original: mass production
   language_original: ''
+- slug: terms/microlith
+  type: terms
+  name_en: Microlith
+  title: 细石器（Microlith）
+  name_original: Microlith
+  language_original: ''
 - slug: terms/modernity
   type: terms
   name_en: Modernity
   title: 现代性（modernity）
   name_original: modernity
+  language_original: ''
+- slug: terms/mousterian
+  type: terms
+  name_en: Mousterian
+  title: 莫斯特类型（Mousterian）
+  name_original: Mousterian
   language_original: ''
 - slug: terms/new-life-movement
   type: terms
@@ -366,6 +558,18 @@ index:
   name_en: New Typography
   title: 新版式（Die Neue Typographie）
   name_original: Die Neue Typographie
+  language_original: ''
+- slug: terms/oldowan
+  type: terms
+  name_en: Oldowan
+  title: 奥杜韦文化（Oldowan）
+  name_original: Oldowan
+  language_original: ''
+- slug: terms/out-of-africa-theory
+  type: terms
+  name_en: Out of Africa theory
+  title: 走出非洲理论（Out of Africa theory）
+  name_original: Out of Africa theory
   language_original: ''
 - slug: terms/pharaoh
   type: terms
@@ -415,17 +619,41 @@ index:
   title: 合理化（Rationalization）
   name_original: Rationalization
   language_original: ''
+- slug: terms/sachplakat
+  type: terms
+  name_en: Sachplakat
+  title: 适当的海报派（Sachplakat）
+  name_original: Sachplakat
+  language_original: ''
+- slug: terms/sickle
+  type: terms
+  name_en: Sickle
+  title: 镰刀（Sickle）
+  name_original: Sickle
+  language_original: ''
 - slug: terms/standardization
   type: terms
   name_en: '"Standardization"'
   title: '"标准化（Standardization）"'
   name_original: ''
   language_original: ''
+- slug: terms/stone-age
+  type: terms
+  name_en: Stone Age
+  title: 石器时代（Stone Age）
+  name_original: Stone Age
+  language_original: ''
 - slug: terms/sumerians
   type: terms
   name_en: '"Sumerians"'
   title: '"苏美尔人（Sumerians）"'
   name_original: ''
+  language_original: ''
+- slug: terms/three-age-system
+  type: terms
+  name_en: Three-age system
+  title: 三时代系统（Three-age system）
+  name_original: Three-age system
   language_original: ''
 - slug: terms/trireme
   type: terms
@@ -468,6 +696,24 @@ index:
   name_en: Civilization and Capitalism, 15th-18th Centuries
   title: 《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th-18th Centuries）
   name_original: Civilization and Capitalism, 15th-18th Centuries
+  language_original: en
+- slug: publications/contrasts-pugin
+  type: publications
+  name_en: Contrasts
+  title: 《对照》（Contrasts）
+  name_original: Contrasts
+  language_original: en
+- slug: publications/das-englische-haus
+  type: publications
+  name_en: Das Englische Haus
+  title: 《英国之家》（Das Englische Haus）
+  name_original: Das Englische Haus
+  language_original: en
+- slug: publications/das-plakat
+  type: publications
+  name_en: Das Plakat
+  title: 《海报》（Das Plakat）
+  name_original: Das Plakat
   language_original: en
 - slug: publications/dawes-plan-1924
   type: publications
@@ -519,8 +765,8 @@ index:
   language_original: en
 - slug: publications/grammar-of-ornament
   type: publications
-  name_en: '"The Grammar of Ornament"'
-  title: '"《装饰法则》（The Grammar of Ornament）"'
+  name_en: The Grammar of Ornament
+  title: 《装饰法则》（The Grammar of Ornament）
   name_original: ''
   language_original: ''
 - slug: publications/history-of-design-1400-2000
@@ -528,6 +774,18 @@ index:
   name_en: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
   title: '''《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）'''
   name_original: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
+  language_original: en
+- slug: publications/illustrated-london-news
+  type: publications
+  name_en: The Illustrated London News
+  title: 《伦敦新闻画报》（The Illustrated London News）
+  name_original: The Illustrated London News
+  language_original: en
+- slug: publications/industrial-art-of-the-nineteenth-century
+  type: publications
+  name_en: The Industrial Art of the Nineteenth Century
+  title: 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）
+  name_original: The Industrial Art of the Nineteenth Century
   language_original: en
 - slug: publications/industrial-design
   type: publications
@@ -540,6 +798,12 @@ index:
   name_en: Introduction to Design and Culture in the 20th Century
   title: 《20世纪的设计与文化导论》（Introduction to Design and Culture in the 20th Century）
   name_original: Introduction to Design and Culture in the 20th Century
+  language_original: en
+- slug: publications/journal-of-design-and-manufactures
+  type: publications
+  name_en: Journal of Design and Manufactures
+  title: 《设计与制造学报》（Journal of Design and Manufactures）
+  name_original: Journal of Design and Manufactures
   language_original: en
 - slug: publications/journal-of-design-history
   type: publications
@@ -601,12 +865,24 @@ index:
   title: 《设计史状态》（The State of Design History）
   name_original: The State of Design History
   language_original: en
+- slug: publications/the-transformations-of-man
+  type: publications
+  name_en: The Transformations of Man
+  title: 《人类进化过程》（The Transformations of Man）
+  name_original: The Transformations of Man
+  language_original: en
 - slug: publications/treaty-of-nanking
   type: publications
   name_en: '"Treaty of Nanking"'
   title: '"《南京条约》（Treaty of Nanking）"'
   name_original: ''
   language_original: ''
+- slug: publications/wissenschaft-industrie-und-kunst
+  type: publications
+  name_en: Wissenschaft, Industrie und Kunst
+  title: 《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+  name_original: Wissenschaft, Industrie und Kunst
+  language_original: en
 - slug: publications/world-history-of-design
   type: publications
   name_en: World History of Design
@@ -639,8 +915,8 @@ index:
   language_original: en
 - slug: works/crystal-palace
   type: works
-  name_en: '"Crystal Palace"'
-  title: '"水晶宫（Crystal Palace）"'
+  name_en: Crystal Palace
+  title: 水晶宫（Crystal Palace）
   name_original: ''
   language_original: ''
 - slug: works/fagus-factory
@@ -657,8 +933,8 @@ index:
   language_original: ''
 - slug: works/ford-model-t
   type: works
-  name_en: '"Ford Model T"'
-  title: '"福特 T 型车（Ford Model T）"'
+  name_en: Ford Model T
+  title: 福特 T 型车（Ford Model T）
   name_original: ''
   language_original: ''
 - slug: works/frankfurt-kitchen
@@ -679,17 +955,47 @@ index:
   title: 霍恩街住宅（Haus am Horn）
   name_original: Haus am Horn
   language_original: en
+- slug: works/holmegaard-bow
+  type: works
+  name_en: Holmegaard bow
+  title: 候姆皋弓（Holmgaard bow）
+  name_original: Holmgaard bow
+  language_original: en
+- slug: works/houses-of-parliament
+  type: works
+  name_en: Houses of Parliament
+  title: 议会大厦（Houses of Parliament）
+  name_original: Houses of Parliament
+  language_original: en
 - slug: works/jedermann-sein-eigner-fussball-cover
   type: works
   name_en: '"Jedermann sein eigner Fussball cover"'
   title: '"《人人足球》封面（Jedermann sein eigner Fussball cover）"'
   name_original: ''
   language_original: ''
+- slug: works/johnston-railway-type
+  type: works
+  name_en: Johnston's Railway type
+  title: 铁路体（Johnston's Railway type）
+  name_original: Johnston's Railway type
+  language_original: en
+- slug: works/jomon-pottery
+  type: works
+  name_en: Jomon pottery
+  title: 绳文陶罐（Jomon pottery）
+  name_original: Jomon pottery
+  language_original: en
 - slug: works/kandem-lamp
   type: works
   name_en: Kandem Bedside Lamp
   title: 康登床头灯（Kandem Lamp）
   name_original: Kandem Lamp
+  language_original: en
+- slug: works/montessori-materials
+  type: works
+  name_en: Montessori materials
+  title: 蒙台梭利教具（Montessori materials）
+  name_original: Montessori materials
   language_original: en
 - slug: works/new-york-crystal-palace
   type: works
@@ -703,6 +1009,18 @@ index:
   title: '"帕特农神庙（Parthenon）"'
   name_original: ''
   language_original: ''
+- slug: works/priester-match-poster
+  type: works
+  name_en: Priester Matches poster
+  title: 普里斯特火柴海报（Priester Matches poster）
+  name_original: Priester Matches poster
+  language_original: en
+- slug: works/rover-safety-bicycle
+  type: works
+  name_en: Rover Safety bicycle
+  title: “安全漫游者”自行车（Rover Safety bicycle）
+  name_original: Rover Safety bicycle
+  language_original: en
 - slug: works/tiger-balm-hexagonal-tin
   type: works
   name_en: '"Tiger Balm hexagonal tin"'
@@ -714,6 +1032,12 @@ index:
   name_en: Wassily Chair
   title: 瓦西里椅（Wassily Chair）
   name_original: Wassily Chair
+  language_original: en
+- slug: works/wright-flyer
+  type: works
+  name_en: Wright Flyer
+  title: 莱特飞行者一号（Wright Flyer）
+  name_original: Wright Flyer
   language_original: en
 - slug: works/xie-zhiguang-meili-cigarette-ad
   type: works
@@ -775,6 +1099,12 @@ index:
   title: '"达达俱乐部（Dada Club）"'
   name_original: ''
   language_original: ''
+- slug: institutions/design-and-industries-association
+  type: institutions
+  name_en: Design and Industries Association
+  title: 设计与产业协会（Design and Industries Association）
+  name_original: Design and Industries Association
+  language_original: en
 - slug: institutions/design-history-forum
   type: institutions
   name_en: Design History Forum
@@ -849,8 +1179,8 @@ index:
   language_original: en
 - slug: institutions/london-underground
   type: institutions
-  name_en: '"London Underground"'
-  title: '"伦敦地铁（London Underground）"'
+  name_en: London Underground
+  title: 伦敦地铁（London Underground）
   name_original: ''
   language_original: ''
 - slug: institutions/malik-verlag
@@ -877,12 +1207,36 @@ index:
   title: 新法兰克福计划（The New Frankfurt）
   name_original: The New Frankfurt
   language_original: en
+- slug: institutions/olivetti
+  type: institutions
+  name_en: Olivetti & Company
+  title: 奥利维蒂公司（Olivetti）
+  name_original: Olivetti
+  language_original: en
 - slug: institutions/peoples-commissariat-of-enlightenment
   type: institutions
   name_en: '"People''s Commissariat of Enlightenment"'
   title: '"人民教育委员会（People''s Commissariat of Enlightenment）"'
   name_original: ''
   language_original: ''
+- slug: institutions/select-committee-on-arts-and-manufactures
+  type: institutions
+  name_en: Select Committee on Arts and Manufactures
+  title: 艺术与制造特选委员会（Select Committee on Arts and Manufactures）
+  name_original: Select Committee on Arts and Manufactures
+  language_original: en
+- slug: institutions/summerlys-art-manufactures
+  type: institutions
+  name_en: Summerly's Art Manufactures
+  title: 萨默利艺术产品公司（Summerly's Art Manufactures）
+  name_original: Summerly's Art Manufactures
+  language_original: en
+- slug: institutions/thames-ironworks
+  type: institutions
+  name_en: Thames Ironworks and Ship Building Company
+  title: 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）
+  name_original: Thames Ironworks and Ship Building Company
+  language_original: en
 - slug: institutions/thonet
   type: institutions
   name_en: Thonet
@@ -907,3 +1261,9 @@ index:
   title: '"维也纳分离派（Vienna Secession）"'
   name_original: ''
   language_original: ''
+- slug: institutions/w-g-armstrong-company
+  type: institutions
+  name_en: W. G. Armstrong
+  title: W.G.阿姆斯特朗公司（W. G. Armstrong）
+  name_original: W. G. Armstrong
+  language_original: en

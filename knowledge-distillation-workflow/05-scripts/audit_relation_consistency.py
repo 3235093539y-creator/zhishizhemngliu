@@ -90,7 +90,11 @@ def load_jsonl(path):
     ]
 
 all_units = set()
-for dname in ["persons","institutions","places","polities","works","publications","terms","procedures","events"]:
+for dname in [
+    "persons", "institutions", "places", "polities", "works", "publications",
+    "terms", "procedures", "events", "carriers", "devices", "periods",
+    "movements", "genres", "symbols", "series", "infrastructures",
+]:
     d = UNITS / dname
     if d.exists():
         for f in d.rglob("*.md"):

@@ -1,52 +1,72 @@
 ---
-title: "福特 T 型车（Ford Model T）"
-name_en: "Ford Model T"
+title: 福特 T 型车（Ford Model T）
+name_en: Ford Model T
 type: work
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: C
-secondary_dimensions: [D]
+secondary_dimensions:
+- D
 primary_theme: C.1
-secondary_themes: [D.1]
+secondary_themes:
+- D.1
 role_in_theme: key_work
 topic_memberships:
-  - topic: topics/production-organization-and-standardization.md
-    role: key_work
-    primary: true
-  - topic: topics/brands-trademarks-and-mass-consumption.md
-    role: key_work
-    primary: false
-hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。"
-sub_type: "vehicle"
+- topic: topics/production-organization-and-standardization.md
+  role: key_work
+  primary: true
+- topic: topics/brands-trademarks-and-mass-consumption.md
+  role: key_work
+  primary: false
+- topic: topics/industrial-production-and-craft.md
+  role: representative_work
+hierarchy_scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。
+sub_type: vehicle
 tags:
-- "work vs term"
-- "边界例举"
-- "第17章"
-- "第28章"
+- work vs term
+- 边界例举
+- 第17章
+- 第28章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第17章。"
-    location: "第17章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch17
-      chapter_id: ch17
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第28章。"
-    location: "第28章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch28
-      chapter_id: ch28
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
+  location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch17
+    chapter_id: ch17
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第28章。
+  location: 第28章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch28
+    chapter_id: ch28
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 88-97）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: persons/henry-ford.md
+  relation_type: created_by
+  note: 亨利·福特主持设计生产
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: terms/mass-production.md
+  relation_type: instantiates
+  note: 移动装配流水线量产的典型产品
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
 ---
 
 ## 描述
@@ -66,13 +86,13 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/production-organization-and-standardization.md（key_work）；topics/brands-trademarks-and-mass-consumption.md（key_work）
 - role_in_theme: key_work
+- topic_memberships: topics/production-organization-and-standardization.md（key_work）；topics/brands-trademarks-and-mass-consumption.md（key_work）；topics/industrial-production-and-craft.md（representative_work）
 - scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 D.1（品牌、商标与大众消费）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [亨利·福特（Henry Ford）](../persons/henry-ford.md)（创作者：亨利·福特主持设计生产）
+- [批量生产（mass production）](../terms/mass-production.md)（体现：移动装配流水线量产的典型产品）
 
 ## 验证状态
 
@@ -85,3 +105,4 @@ evidence_status: source_backed
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第28章。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。

@@ -1,0 +1,93 @@
+---
+title: 欧文·琼斯（Owen Jones）
+name_en: Owen Jones
+type: person
+sub_type: architect
+tags:
+- 装饰理论
+- 彩色印刷
+- 设计教育
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 99-107）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: B
+primary_theme: B.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/design-definition-boundary.md
+  role: key_person
+relations:
+- target: publications/grammar-of-ornament.md
+  relation_type: author_of
+  note: 1856年出版《装饰法则》
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/henry-cole.md
+  relation_type: associated_person
+  note: 科尔圈中好友，受聘任教
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: institutions/bauhaus.md
+  relation_type: influenced
+  note: 格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/christopher-dresser.md
+  relation_type: associated_person
+  note: 德雷瑟为《装饰法则》绘制植物图谱
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Owen Jones
+language_original: en
+name_zh: 欧文·琼斯
+translation_status: source_established
+---
+
+## 描述
+
+英国建筑师、设计师与理论家（1809—1874），科尔圈中好友。早年合著《阿尔汉布拉宫的平面、立面、截面与细节》。1856年出版《装饰法则》，收112幅彩色石版图版、逾2,400幅装饰案例与37项设计原则，主张装饰源自建筑、应建立在几何结构之上、反对复古混搭，是第一位从太平洋岛屿原住民装饰中发现价值的学者。
+
+## 核心内容
+
+- **dates**: 1809—1874
+- **works**: 《装饰法则》（1856）
+- **principle**: 装饰应适宜、合乎比例、和谐，建立在几何结构基础上
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: B
+- primary_theme: B.1
+- role_in_theme: key_person
+- topic_memberships: topics/design-definition-boundary.md（key_person）
+- scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [《装饰法则》（The Grammar of Ornament）](../publications/grammar-of-ornament.md)（作者：1856年出版《装饰法则》）
+- [亨利·科尔（Henry Cole）](../persons/henry-cole.md)（相关人物：科尔圈中好友，受聘任教）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张）
+- [克里斯托弗·德雷瑟（Christopher Dresser）](../persons/christopher-dresser.md)（相关人物：德雷瑟为《装饰法则》绘制植物图谱）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第一卷第9章 博览会时代：英国），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

@@ -2,7 +2,7 @@
 title: 彼得·贝伦斯（Peter Behrens）
 name_en: Peter Behrens
 type: person
-sub_type: "architect"
+sub_type: architect
 tags:
 - AEG
 - 工业设计先驱
@@ -28,14 +28,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 133-133）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 151-184）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -43,6 +57,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/aeg.md
@@ -53,12 +69,24 @@ relations:
   relation_type: influenced
   note: 格罗皮乌斯战前曾任职其工作室
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/deutscher-werkbund.md
+  relation_type: member_of
+  note: 最早加入的设计师，后因联盟与德国对外政策联系而退出
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: persons/hermann-muthesius.md
+  relation_type: associated_person
+  note: 经穆特修斯任命执掌杜塞尔多夫工艺美院
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: institutions/bauhaus.md
+  relation_type: influenced
+  note: 其预科课程被叙述为包豪斯预备课程的先声
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Peter Behrens
 language_original: en
 name_zh: 彼得·贝伦斯
 aliases:
-- "贝伦斯"
+- 贝伦斯
 translation_status: source_established
 ---
 ## 描述
@@ -77,13 +105,15 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [德国通用电气公司（AEG）](../institutions/aeg.md)（相关机构：战前设计指导，其成绩为20年代AEG未能超越的标杆）
 - [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（影响：格罗皮乌斯战前曾任职其工作室）
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（成员：最早加入的设计师，后因联盟与德国对外政策联系而退出）
+- [赫尔曼·穆特修斯（Hermann Muthesius）](../persons/hermann-muthesius.md)（相关人物：经穆特修斯任命执掌杜塞尔多夫工艺美院）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：其预科课程被叙述为包豪斯预备课程的先声）
 
 ## 验证状态
 
@@ -96,3 +126,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。

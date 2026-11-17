@@ -154,7 +154,7 @@ class Registry:
 
     def load_disk(self) -> None:
         for p in sorted(UNITS.rglob("*.md")):
-            if p.name == ".gitkeep":
+            if p.name in {".gitkeep", "README.md"}:
                 continue
             text = p.read_text(encoding="utf-8")
             fm = yaml.safe_load(text[4:].split("\n---\n", 1)[0])
@@ -459,7 +459,7 @@ def build_package(meta: dict, kus_new: list[dict], kus_merged: list[str], dangli
                 "written_to": f"03-knowledge/units/{TYPE_DIR[ku['t']]}/{ku['slug']}.md",
                 "relations_count": len([r for r in ku.get("rel", []) if len(r) > 2 and r[2] is not None]),
                 "knowledge_match": {
-                    "status": "merged_existing" if merged else "novel",
+                    "status": "existing_target" if merged else "novel",
                     "target_refs": [f"03-knowledge/units/{TYPE_DIR[ku['t']]}/{ku['slug']}.md"] if merged else [],
                     "searched": ["03-knowledge/units"],
                 },

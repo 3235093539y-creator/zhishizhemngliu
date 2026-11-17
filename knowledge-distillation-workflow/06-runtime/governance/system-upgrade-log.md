@@ -89,3 +89,13 @@
 - **同步**：`units/_index.json`（institution 31、symbol 7）、`existing-ku-registry.json`、`translation-index.yml`（151 条）、health/backlog/graph/导航/manifest。
 - **验证**：253 个 KU；type/目录不匹配 0；字段契约错误 0；完整层级 253/253；`audit_content_quality` 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/hierarchy-review-2026-11-13.md`。
+
+## v7.5 知识蒸馏 Batch D1：ch01 / ch09 / ch17（2026-11-17）
+
+- **范围**：3 章、1273 行原文、57 个 source block、31 个语义单元、90 条候选；生成 3 个 compact-v4 处理包。
+- **写回**：67 个新 KU、23 个既有 KU 合并；KU 总数 253→320；关系 529→1135（显式 345）。
+- **去重**：`great-exhibition-1851` 与既有 `1851-crystal-palace-exhibition` 同指，合并而非新建。
+- **外部证据**：Wikipedia EN 120 目标，36 条 strong 证据 apply 为 `partially_verified`/L1；84 条弱匹配/无页面阻断；Wikidata 超时停止。
+- **工具**：新增 `05-scripts/apply_unit_candidates.py`；修复 `build_chapters_batch.py` 的 README 跳过与 `existing_target` 状态、`audit_relation_consistency.py` 的 17 类目录、`audit_unverified_queue.py` 的 README 跳过。
+- **验证**：3/3 处理包通过；字段错误 0；层级 320/320；内容质量 0；关系 broken/invalid/missing inverse 0；pre-commit 0。
+- **报告**：`04-processing/reports/distill-batch-01.md`。

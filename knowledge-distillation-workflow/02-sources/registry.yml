@@ -1,5 +1,27 @@
 version: 1
-sources: []
-# 来源登记脚手架：从各来源 README / _catalog.md 补登。
-# 每条建议字段：path / url / independence_group / status / added_date
-# 不伪造来源条目；空列表表示尚未登记。
+sources:
+  - path: 02-sources/2020-margolin-whd1-ch01-prehistory/ch01-prehistory.md
+    doc_id: 2020-margolin-whd1-ch01-prehistory
+    citation: "维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。"
+    sha256: "ac0c7a54711eb145aeacab29074b2bcc030ee9de9f499261800f5fb289f42923"
+    language: zh
+    independence_group: book_2020-margolin-whd1
+    status: ingested
+    added_date: "2026-11-17"
+  - path: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    citation: "维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。"
+    sha256: "d9580435900bb58fd675be7f4064490db8f2edfd0ae4e88011c1d1bfcdc18ae2"
+    language: zh
+    independence_group: book_2020-margolin-whd1
+    status: ingested
+    added_date: "2026-11-17"
+  - path: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    citation: "维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。"
+    sha256: "3cff661a9b0452bb80fd30198d814867cc9b5496a47b77de90329270cde3918c"
+    language: zh
+    independence_group: book_2020-margolin-whd1
+    status: ingested
+    added_date: "2026-11-17"
+# 来源登记：Batch D1 三章已登记；其余来源待补。

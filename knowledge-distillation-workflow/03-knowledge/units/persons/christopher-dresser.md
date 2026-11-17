@@ -1,0 +1,99 @@
+---
+title: 克里斯托弗·德雷瑟（Christopher Dresser）
+name_en: Christopher Dresser
+type: person
+sub_type: designer
+tags:
+- 金属器皿
+- 日本主义
+- 工业设计先驱
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 111-127）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+created: '2026-11-17'
+updated: 2026-11-17
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-17
+review_due: '2027-11-17'
+version: 2
+evidence_status: partially_verified
+primary_domain: world-design-history
+primary_dimension: C
+primary_theme: C.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/industrial-production-and-craft.md
+  role: key_person
+relations:
+- target: persons/gottfried-semper.md
+  relation_type: influenced_by
+  note: 森佩尔设计学校的学生
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: publications/grammar-of-ornament.md
+  relation_type: associated_work
+  note: 为《装饰法则》绘制植物和花卉图谱
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: places/japan.md
+  relation_type: associated_work
+  note: 1876年作为英国政府代表出访日本并深受其设计影响
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: movements/modernism.md
+  relation_type: predecessor_of
+  note: 其金属与玻璃制品让人联想到20世纪20年代现代主义形式
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Christopher Dresser
+language_original: en
+name_zh: 克里斯托弗·德雷瑟
+translation_status: source_established
+verification_level: L1
+---
+
+## 描述
+
+英国设计师（1834—1904），13岁入伦敦老艺术学校，以绘画技艺结合植物学著称，被称为'艺术界的植物学家'，获耶拿大学荣誉博士学位。1862年出版《装饰艺术》。19世纪七八十年代为休金和希思、詹姆斯·迪克森等公司设计玻璃与电镀金属器具，1876年作为英国政府代表出访日本；常被誉为现代风格鼻祖，但本章认为其作品是森佩尔与琼斯设计思想及个人功能—形式思考的产物。
+
+## 核心内容
+
+- **dates**: 1834—1904
+- **works**: 电镀茶具（1880）、敞口葡萄酒壶（1879—1881）、《装饰艺术》（1862）
+- **nickname**: 艺术界的植物学家
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: C
+- primary_theme: C.1
+- role_in_theme: key_person
+- topic_memberships: topics/industrial-production-and-craft.md（key_person）
+- scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [戈特弗里德·森佩尔（Gottfried Semper）](../persons/gottfried-semper.md)（受影响于：森佩尔设计学校的学生）
+- [《装饰法则》（The Grammar of Ornament）](../publications/grammar-of-ornament.md)（相关作品：为《装饰法则》绘制植物和花卉图谱）
+- [日本（Japan）](../places/japan.md)（相关作品：1876年作为英国政府代表出访日本并深受其设计影响）
+- [现代主义（Modernism）](../movements/modernism.md)（先于：其金属与玻璃制品让人联想到20世纪20年代现代主义形式）
+
+## 验证状态
+
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Christopher_Dresser
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

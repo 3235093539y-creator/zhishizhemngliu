@@ -2,7 +2,7 @@
 title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
 name_en: Nikolaus Pevsner
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史早期叙述
 sources:
@@ -20,14 +20,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/preface.md
     chapter_id: preface
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 254-258）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -46,7 +53,7 @@ name_original: Nikolaus Pevsner
 language_original: en
 name_zh: 尼古拉斯·佩夫斯纳
 aliases:
-- "尼古劳斯·佩夫斯纳"
+- 尼古劳斯·佩夫斯纳
 translation_status: source_established
 ---
 ## 描述
@@ -65,8 +72,7 @@ translation_status: source_established
 - primary_theme: A.1
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》](../publications/pioneers-of-the-modern-movement.md)（作者：作者）
@@ -81,3 +87,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

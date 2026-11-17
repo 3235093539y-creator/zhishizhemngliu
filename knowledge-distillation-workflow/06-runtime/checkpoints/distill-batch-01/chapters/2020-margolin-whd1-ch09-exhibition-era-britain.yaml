@@ -1,0 +1,1027 @@
+meta:
+  doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+  volume: 1
+  chapter_no: 9
+  chapter_zh: 第9章 博览会时代：英国
+  pkg_file: ch09-exhibition-era-britain.md
+  file_prefix: ch09
+  translation_issues:
+  - 第9行句末'法国和'明显截断，疑为源文件转换丢字，该句（19世纪中期英国经济竞争对手的完整表述）不完整。
+  - 范尼·麦克兰的英文名正文作'Fanny Mclan'，但第327行参考文献论文题作'Fanny McIan'，规范名为 Fanny McIan，正文拼写疑误。
+  - 第131行'理查德·特维辛克思（Richard Trevithiks）'规范拼写为 Richard Trevithick（特里维西克），译名与拼写均疑误。
+  - 第131行链传动自行车发明者'J. J. 拉尔森（J. J. Larson）'，通行史料作 H. J. Lawson（劳森），人名疑误。
+  - 第144行图注'安全浸游者'应为'安全漫游者'（Rover Safety），与第131行正文译名不一致，系OCR/排版误字。
+  - 德雷瑟1862年著作正文第117行作《装饰艺术》（The Art of Decoration），第272行参考文献作 The Art of Decorative Design，同书异名（两版本题名真实存在差异，但译文未说明）。
+  - 第183—225行夹入《伦敦新闻画报》创刊号英文社论的大段OCR乱文，且第224行图注'1842年5月14日'与报头OCR文字'MAY 11, 1842'日期不一（报头实为 week ending Saturday, May 14, 1842）。
+  debt:
+  - 威治伍德、博尔顿、戴斯、瑞德格瑞福、霍斯利、贝尔、麦克兰、明顿公司、比威克、皮克林、沃克、凯恩、贝格斯塔夫兄弟、哈迪、米莱斯等次要人物与公司未单独建档，史实已压缩进语义单元。
+  - 普金《尖顶或基督教建筑的真正原理》（1841）、德雷瑟《装饰艺术》（1862）与《现代装饰品》（1886）、女子设计学校等实体未单独建 KU。
+  - 登记表中 1851-crystal-palace-exhibition 与 great-exhibition-1851 两个 slug 指向同一事件，本章统一合并至 great-exhibition-1851。
+  acceptance_note: 已通读全文332行并逐块核对行号；末块以 null 收束至文末。
+blocks:
+- - 1
+  - 章题与简介：英国工业霸主地位与1851年世博会缘起
+- - 13
+  - 1835—1836年特选委员会与设计学校
+- - 25
+  - 费列克斯·萨默利的艺术产品公司
+- - 43
+  - A.W.N.普金与哥特风格的复兴
+- - 59
+  - 水晶宫展览
+- - 79
+  - 水晶宫展览之后：南肯辛顿博物馆与设计教育改组
+- - 89
+  - 戈特弗里德·森佩尔的理论
+- - 97
+  - 欧文·琼斯与《装饰法则》
+- - 109
+  - 克里斯托弗·德雷瑟的艺术
+- - 129
+  - 自行车革命
+- - 148
+  - 造船与武器
+- - 163
+  - 大众传媒的成长：印刷、字体与画报
+- - 181
+  - 广告业与海报艺术
+- - 250
+  - 参考文献与文献综述
+- - 262
+  - 著作
+- - null
+  - 著作章节与论文
+semantic_units:
+- id: su-1
+  blocks:
+  - ch09-b01
+  summary: 1851年5月万国工业博览会在伦敦水晶宫开幕，水晶宫由造园师约瑟夫·帕克斯顿设计，以玻璃和钢铁建成，其名字源于《Punch》杂志编辑的讽刺评论。当时英国是世界领先的工业强国，消耗世界三分之二的煤、半数铁、多半钢材、约半数棉布和四成五金，1840年蒸汽动力消耗已占世界三分之一，但以燃煤造成严重空气污染为代价。英国工程师乔治·史蒂芬孙与布鲁内尔为多国建造了当地第一条铁路；19世纪中期美国持续缩小与英国制造业的差距。博览会由设计改革者策划，领头人是官员亨利·科尔与维多利亚女王的丈夫阿尔伯特亲王，他们将世博会视为把英国产品推入世界市场的渠道。
+  uncertainty: ''
+- id: su-2
+  blocks:
+  - ch09-b02
+  summary: 1835年英国政府因法国出口产品的威胁成立艺术与制造特选委员会，用'设计'一词表述宗旨，希望在民众特别是制造业群体中传播艺术知识和设计原则；其背景是18世纪中叶行会没落后制造商抛弃质量保证、片面追求产量，唯威治伍德与博尔顿等例外。委员会最重要的成就是创办以培养设计师（而非艺术家）为目的的设计学校：1837年第一所设计学校在伦敦开班，威廉·戴斯强调装饰设计；1843年政府下设女子设计学校开学，校长范尼·麦克兰任职至1857年；1842至1852年间共21家公办分校在曼彻斯特、伯明翰等城市创立，学生包括夜校工人及子弟，女生常遭歧视。'装饰规则'概念在如何区分'装饰品艺术'与传统室内艺术的辩论中产生。
+  uncertainty: ''
+- id: su-3
+  blocks:
+  - ch09-b03
+  summary: 公务员出身的设计改革者亨利·科尔（1808—1882）被委任重启设计学校计划。他化名费列克斯·萨默利创作带知名艺术家插图的幼儿图书，并推出由约翰·考克特·霍斯利插图的第一张圣诞贺卡；1846年为艺术协会竞赛设计素白骨瓷茶具并说服明顿公司生产，销售理想。1847年他创建英国最早的设计公司之一萨默利艺术产品公司，联合戴斯、瑞德格瑞福、贝尔等学院派艺术家与顶尖制造商生产日用器物，1849年前一直在艺术协会展览上展出；公司崇尚简约设计，反对混搭埃及、哥特、文艺复兴、巴洛克、洛可可风格的花哨产品，瑞德格瑞福主张装饰应是产品结构的一部分。
+  uncertainty: ''
+- id: su-4
+  blocks:
+  - ch09-b04
+  summary: 建筑师普金（1812—1852）主张哥特风格整体回归，认为其形式蕴藏精神内涵，强调建筑结构、装饰应丰富结构而非单纯装饰；1835年加入天主教，设计大量弥撒仪式用具。1836年出版蚀刻版画集《对照》对比中世纪城镇与现代工业城市；1841年《尖顶或基督教建筑的真正原理》主张以中世纪形式为当代建筑与装饰艺术的源泉，其材料诚实、形式与目的一致等原则获拉斯金、伊斯特莱克和威廉·莫里斯支持。他还与约翰·哈德曼合伙办金属工艺品厂、与克瑞斯合作墙纸与家具，并与查尔斯·巴里合作设计哥特复兴风格的议会大厦（1837年始建、1860年完工），负责正面哥特装潢与上议院室内装修。他对装饰与结构整体关系的强调比哥特复兴主张本身影响更深远。
+  uncertainty: ''
+- id: su-5
+  blocks:
+  - ch09-b05
+  - ch09-b06
+  summary: 1848年科尔受托撰写设计学校报告指出改革迫在眉睫；1849年创办《设计与制造学报》，瑞德格瑞福任主编，杂志倡导扭转历史折中主义的美学、主张平面化图案，普金与拉斯金供稿，但批评普金的哥特风格不适合现代产品。同年科尔倡议举办年度国家展览，经阿尔伯特亲王与艺术协会扩大为世界规模；帕克斯顿以铁与玻璃方案设计水晶宫，九个月内在海德公园建成。展览约有14,000名参展商（半数来自外国）、十万多件展品；展品多呈维多利亚式过度装饰与蹩脚仿古，同时使欧洲首次关注固特异橡胶、柯尔特左轮手枪、麦克尔米克收割机等美国制造体系产品。展后科尔与阿尔伯特亲王购地南肯辛顿，建成产品博物馆（1857年改称南肯辛顿博物馆），以展示历代优秀产品改善制造与公众品位；到1864年艺术学校达90所、学生约16,000名，但制造商拒绝设计教育创新，课程陷于精确仿制。
+  uncertainty: ''
+- id: su-6
+  blocks:
+  - ch09-b07
+  - ch09-b08
+  summary: 德国建筑师、理论家森佩尔（1803—1879）1849年因革命活动被驱离德国，在伦敦参与《设计与制造学报》撰稿并负责水晶宫世博会四国场馆事务，后被科尔聘为艺术学校教师。1852年出版《科学、工业与艺术》，批评水晶宫风格杂乱，区分机器应用的正确与错误方法，主张风格应由功能所需基本原型演化而来、设计教育应扎根车间，并建议以装饰艺术博物馆提升公众品位——这很可能促成科尔建立产品博物馆；1855年离英赴苏黎世联邦理工学院任建筑系主任。建筑师欧文·琼斯（1809—1874）1856年出版《装饰法则》，收112幅彩色石版图版、逾2,400幅装饰案例与37项设计原则，主张装饰源自建筑、应建立在几何结构基础上，拒绝以国家或文化划分装饰等级，推崇对自然造物法则的观察而非复制古代风格；该书被视为从复古主义过渡到现代设计的重要著作。
+  uncertainty: ''
+- id: su-7
+  blocks:
+  - ch09-b09
+  summary: 克里斯托弗·德雷瑟（1834—1904）13岁入伦敦老艺术学校，以绘画技艺与植物学结合著称，被称为'艺术界的植物学家'，为《装饰法则》绘制植物图谱，1862年出版《装饰艺术》。他的装饰观念与森佩尔、琼斯相通，反对普金、拉斯金认为特定时代装饰不可超越的原教旨主义。19世纪七八十年代他为休金和希思公司、詹姆斯·迪克森公司等设计玻璃与电镀金属器具，常被誉为现代风格鼻祖；1876年作为英国政府代表出访日本，深受日本艺术影响，还为历史陶器公司设计'上海''波斯'品牌盘子。本章认为其作品不是新设计风格的先驱，而是森佩尔、琼斯设计思想与其自身功能—形式思考的产物。
+  uncertainty: ''
+- id: su-8
+  blocks:
+  - ch09-b10
+  - ch09-b11
+  summary: 继蒸汽机之后影响世界交通的重大发明是现代自行车原型'漫游者'：约翰·斯塔里1876年申请第一辆三轮车专利，针对高轮车安全隐患改进出'便士法辛车'；1885年考文垂的斯塔里与萨顿公司推出前后轮相似、链传动的'安全漫游者'自行车，1888年贝尔法斯特的邓禄普发明充气轮胎。造船方面，受布鲁内尔蒸汽船鼓舞，1850—1880年英国蒸汽船舶吨位增加16倍；泰晤士钢铁与造船公司（1857年成立）建造了1860年铁甲舰'勇士号'、1863年'牛头人号'和1890年'绝伦号'，并承接丹麦、俄国、日本（含日本第一艘战列舰'敷岛号'，1898年下水）等海外订单。W.G.阿姆斯特朗公司1847年成立，1859年生产出后膛装填野战加农炮，为美国内战南北双方等世界各国供应军火。这些产业服务于维持殖民帝国的海上力量。
+  uncertainty: ''
+- id: su-9
+  blocks:
+  - ch09-b12
+  - ch09-b13
+  summary: 工业革命推动英国印刷业变革：斯坦霍普印刷机与柯尼希蒸汽印刷机提升产能，消费文化与教育普及带动报纸、期刊、海报需求。1850年后字体铸造师热衷新奇装饰字体，如卡斯隆铸造厂1881年的纹章体；威廉·皮克林在1840年代策动卡斯隆古体字复兴。《泰晤士报》领跑报纸业但排版保守；《伦敦新闻画报》1842年创刊，是伦敦第一份带插图周刊，深入运用木刻印版技术并派驻艺术家赴世界各地采集新闻；大规模插画出版催生木刻雕版流水线，并引出'艺术总监'新职位——1848年已有出版商以该职位名招聘全职员工，怀亚特的《十九世纪工业艺术》（1851—1853年分部出版，收录水晶宫展品彩版）是艺术总监统筹全程的典型案例。广告业方面，墙面大型海报、剧场海报发展灵活；弗雷德里克·沃克为《白衣女郎》绘制的海报（1871）是首份皇家学院艺术家创作的海报；皮尔斯肥皂购买米莱斯画作《泡泡》添加文字作广告；贝格斯塔夫兄弟1894—1899年间以剪贴色形创立简约海报风格（如1895年朗特里可可海报），预示下个世纪海报的简洁趋势。
+  uncertainty: ''
+- id: su-10
+  blocks:
+  - ch09-b14
+  - ch09-b15
+  - ch09-b16
+  summary: 文献综述指出：波耶《从哥特式复兴到功能形式》与佩夫斯纳的《现代设计的先驱们》《高质量的维多利亚时期设计》等是维多利亚设计研究的经典与必备文献；奥尔巴赫、佩伯里克对世博会与设计界持更深入批评态度；贝尔《设计学校》与佩夫斯纳《前期和当代艺术学院》审视早期英国设计教育；哈伦、帕斯、斯坦顿分别有德雷瑟与普金的专题研究；格雷《十九世纪装饰型字型》、梅格斯《平面设计史》及莱瑟恩1993年关于艺术总监的论文覆盖排版与商业艺术；麦肯德里克等《消费社会的诞生》与理查德《维多利亚时期英国的商品文化》讨论英国消费社会萌芽。
+  uncertainty: ''
+kus:
+- t: event
+  slug: 1851-crystal-palace-exhibition
+  title: 1851 年万国工业博览会（Great Exhibition 1851）
+  en: Great Exhibition 1851
+  src:
+  - - 7
+    - 11
+  - - 71
+    - 81
+  rel:
+  - - crystal-palace
+    - located_at
+    - 博览会在帕克斯顿设计的水晶宫举行
+  - - henry-cole
+    - associated_person
+    - 科尔是展览委员会首要推动人
+  - - worlds-fair
+    - instantiates
+    - 第一届世界博览会
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  dim: D
+  theme: D.1
+  role: evidence_event
+- t: work
+  slug: crystal-palace
+  title: 水晶宫（Crystal Palace）
+  en: Crystal Palace
+  src:
+  - - 7
+    - 7
+  - - 66
+    - 71
+  rel:
+  - - 1851-crystal-palace-exhibition
+    - host_of
+    - 水晶宫是1851年万国工业博览会主场馆
+  - - joseph-paxton
+    - created_by
+    - 由造园师帕克斯顿以铁与玻璃预制构件设计
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  dim: D
+  theme: D.1
+  role: representative_work
+- t: term
+  slug: worlds-fair
+  title: 世界博览会（World's fair）
+  en: World's fair
+  src:
+  - - 7
+    - 15
+  rel:
+  - - 1851-crystal-palace-exhibition
+    - exemplified_by
+    - 1851年万国工业博览会是第一届世界博览会
+  - - industrial-revolution
+    - associated_work
+    - 世博会是工业时代国家展示产品的机制
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+- t: person
+  slug: henry-cole
+  title: 亨利·科尔（Henry Cole）
+  en: Henry Cole
+  src:
+  - - 11
+    - 11
+  - - 27
+    - 41
+  - - 61
+    - 87
+  rel:
+  - - summerlys-art-manufactures
+    - creator_of
+    - 1847年创建萨默利艺术产品公司
+  - - journal-of-design-and-manufactures
+    - creator_of
+    - 1849年创办《设计与制造学报》
+  - - 1851-crystal-palace-exhibition
+    - associated_person
+    - 展览委员会首要推动人，展后声望巩固
+  - - kensington-museum
+    - creator_of
+    - 建成产品博物馆，1857年改称南肯辛顿博物馆
+  - - gottfried-semper
+    - associated_person
+    - 雇用森佩尔任教并吸收其博物馆主张
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  dim: A
+  theme: A.1
+  role: key_person
+- t: institution
+  slug: kensington-museum
+  title: 肯辛顿博物馆（Kensington Museum）
+  en: Kensington Museum
+  src:
+  - - 83
+    - 85
+  rel:
+  - - henry-cole
+    - created_by
+    - 科尔在展后购地南肯辛顿建成产品博物馆，1857年改称南肯辛顿博物馆
+  - - 1851-crystal-palace-exhibition
+    - derived_from
+    - 以水晶宫展览盈利与改革计划为背景建立
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  dim: A
+  theme: A.1
+  role: key_institution
+- t: publication
+  slug: grammar-of-ornament
+  title: 《装饰法则》（The Grammar of Ornament）
+  en: The Grammar of Ornament
+  src:
+  - - 99
+    - 107
+  rel:
+  - - owen-jones
+    - authored_by
+    - 欧文·琼斯1856年出版
+  - - christopher-dresser
+    - associated_person
+    - 德雷瑟为该书绘制植物与花卉图谱
+  - - grammar-of-ornament-principle
+    - contains
+    - 书中提出37项设计原则与装饰法则
+  topics:
+  - - design-definition-boundary
+    - representative_work
+  dim: B
+  theme: B.1
+  role: representative_work
+- t: person
+  slug: john-ruskin
+  title: 约翰·拉斯金（John Ruskin）
+  en: John Ruskin
+  src:
+  - - 53
+    - 53
+  - - 61
+    - 61
+  rel:
+  - - a-w-n-pugin
+    - influenced_by
+    - 拉斯金支持普金提出的设计原则
+  - - journal-of-design-and-manufactures
+    - associated_work
+    - 曾为该杂志供稿，参与英国设计评论传统
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: key_person
+- t: term
+  slug: industrial-revolution
+  title: 工业革命（Industrial Revolution）
+  en: Industrial Revolution
+  src:
+  - - 7
+    - 9
+  - - 165
+    - 165
+  rel:
+  - - united-kingdom
+    - occurred_at
+    - 19世纪中期英国是世界领先的工业强国
+  - - mass-production
+    - associated_work
+    - 先进科技与机械设备将资源转化为产品
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  dim: C
+  theme: C.1
+  role: historical_context
+- t: place
+  slug: united-kingdom
+  title: 英国（United Kingdom）
+  en: United Kingdom
+  src:
+  - - 7
+    - 11
+  - - 150
+    - 154
+  rel:
+  - - industrial-revolution
+    - host_of
+    - 1851年前后英国消耗世界三分之二的煤、半数的铁
+  - - 1851-crystal-palace-exhibition
+    - host_of
+    - 万国工业博览会举办国
+  topics:
+  - - industrial-production-and-craft
+    - geographical_context
+  dim: C
+  theme: C.1
+  role: geographical_context
+- t: person
+  slug: nikolaus-pevsner
+  title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  en: Nikolaus Pevsner
+  src:
+  - - 254
+    - 258
+  rel:
+  - - pioneers-of-the-modern-movement
+    - author_of
+    - 《现代设计的先驱们》记叙从首届世博会到德国早期现代建筑的历史
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  dim: A
+  theme: A.1
+  role: key_person
+- t: institution
+  slug: bauhaus
+  title: 包豪斯（Bauhaus）
+  en: Bauhaus
+  src:
+  - - 105
+    - 105
+  rel:
+  - - owen-jones
+    - influenced_by
+    - 格罗皮乌斯在包豪斯创建宣言中赞同琼斯'装饰源自建筑'的观点
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  dim: A
+  theme: A.1
+  role: historical_context
+- t: person
+  slug: william-morris
+  title: 威廉·莫里斯（William Morris）
+  en: William Morris
+  src:
+  - - 53
+    - 53
+  - - 171
+    - 171
+  rel:
+  - - a-w-n-pugin
+    - influenced_by
+    - 莫里斯支持普金《真正原理》中的设计原则
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: historical_context
+- t: person
+  slug: a-w-n-pugin
+  title: A.W.N.普金（Augustus Welby Northmore Pugin）
+  en: Augustus Welby Northmore Pugin
+  sub: architect
+  desc: 英国建筑师（1812—1852），哥特复兴设计的中坚人物。1835年加入天主教，主张哥特风格的整体回归，认为其形式蕴藏精神内涵；强调建筑结构的重要性，主张装饰应丰富结构而非单纯附加。1836年出版《对照》，1841年出版《尖顶或基督教建筑的真正原理》；与查尔斯·巴里合作设计议会大厦，负责哥特式正面装潢与上议院室内装修，并与哈德曼、克瑞斯合伙经营金属工艺与装潢业务。
+  core:
+  - - dates
+    - 1812—1852
+  - - works
+    - 《对照》、《尖顶或基督教建筑的真正原理》、议会大厦内部装饰
+  - - principle
+    - 装饰应丰富结构，材料诚实，形式与目的一致
+  tags:
+  - 哥特复兴
+  - 设计理论
+  - 建筑
+  src:
+  - - 45
+    - 57
+  - - 73
+    - 75
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: key_person
+  rel:
+  - - contrasts-pugin
+    - author_of
+    - 1836年出版蚀刻版画集《对照》
+  - - houses-of-parliament
+    - associated_work
+    - 与巴里合作设计议会大厦的哥特式装潢与上议院室内
+  - - john-ruskin
+    - influenced
+    - 其设计原则获拉斯金支持
+  - - journal-of-design-and-manufactures
+    - associated_work
+    - 为该杂志供稿，但其哥特风格遭杂志批评
+  - - william-morris
+    - influenced
+    - 其原则得到莫里斯等同代及后世评论家支持
+  su:
+  - su-4
+  - su-5
+- t: person
+  slug: joseph-paxton
+  title: 约瑟夫·帕克斯顿（Joseph Paxton）
+  en: Joseph Paxton
+  sub: architect
+  desc: 英国造园师（1801—1865），曾设计温室。在1851年万国工业博览会委员会方案遭广泛质疑后，他基于温室设计经验提出铁与玻璃预制构件建筑方案并得以实施，水晶宫历时九个月在海德公园建成。
+  core:
+  - - dates
+    - 1801—1865
+  - - works
+    - 水晶宫
+  tags:
+  - 展览建筑
+  - 预制建造
+  src:
+  - - 11
+    - 11
+  - - 66
+    - 71
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  dim: D
+  theme: D.1
+  role: key_person
+  rel:
+  - - crystal-palace
+    - creator_of
+    - 设计1851年世博会主场馆水晶宫
+  - - 1851-crystal-palace-exhibition
+    - associated_person
+    - 其方案在委员会方案遭质疑后被采纳
+  su:
+  - su-1
+  - su-5
+- t: person
+  slug: gottfried-semper
+  title: 戈特弗里德·森佩尔（Gottfried Semper）
+  en: Gottfried Semper
+  sub: architect
+  desc: 德国建筑师与理论家（1803—1879），1849年因参与革命活动被驱离德国流亡伦敦。在《设计与制造学报》发表文章，负责水晶宫世博会中加拿大、丹麦、埃及和瑞典场馆事务，后被科尔聘为艺术学校教师。1852年出版《科学、工业与艺术》，主张区分机器应用的正确与错误方法、风格由功能原型演化而来、设计教育扎根车间；1855年离开英国赴苏黎世联邦理工学院任建筑系主任。
+  core:
+  - - dates
+    - 1803—1879
+  - - works
+    - 《科学、工业与艺术》（1852）
+  - - theory
+    - 形式由功能、时间、产地与风俗决定
+  tags:
+  - 设计理论
+  - 建筑
+  - 流亡者
+  src:
+  - - 91
+    - 95
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: key_person
+  rel:
+  - - wissenschaft-industrie-und-kunst
+    - author_of
+    - 1852年以德语出版
+  - - henry-cole
+    - associated_person
+    - 科尔圈中好友，被聘为艺术学校教师
+  - - christopher-dresser
+    - influenced
+    - 德雷瑟是森佩尔设计学校的学生
+  - - kensington-museum
+    - associated_institution
+    - 其建立装饰艺术博物馆提升公众品位的建议可能促成产品博物馆
+  su:
+  - su-6
+- t: person
+  slug: owen-jones
+  title: 欧文·琼斯（Owen Jones）
+  en: Owen Jones
+  sub: architect
+  desc: 英国建筑师、设计师与理论家（1809—1874），科尔圈中好友。早年合著《阿尔汉布拉宫的平面、立面、截面与细节》。1856年出版《装饰法则》，收112幅彩色石版图版、逾2,400幅装饰案例与37项设计原则，主张装饰源自建筑、应建立在几何结构之上、反对复古混搭，是第一位从太平洋岛屿原住民装饰中发现价值的学者。
+  core:
+  - - dates
+    - 1809—1874
+  - - works
+    - 《装饰法则》（1856）
+  - - principle
+    - 装饰应适宜、合乎比例、和谐，建立在几何结构基础上
+  tags:
+  - 装饰理论
+  - 彩色印刷
+  - 设计教育
+  src:
+  - - 99
+    - 107
+  topics:
+  - - design-definition-boundary
+    - key_person
+  dim: B
+  theme: B.1
+  role: key_person
+  rel:
+  - - grammar-of-ornament
+    - author_of
+    - 1856年出版《装饰法则》
+  - - henry-cole
+    - associated_person
+    - 科尔圈中好友，受聘任教
+  - - bauhaus
+    - influenced
+    - 格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张
+  - - christopher-dresser
+    - associated_person
+    - 德雷瑟为《装饰法则》绘制植物图谱
+  su:
+  - su-6
+- t: person
+  slug: christopher-dresser
+  title: 克里斯托弗·德雷瑟（Christopher Dresser）
+  en: Christopher Dresser
+  sub: designer
+  desc: 英国设计师（1834—1904），13岁入伦敦老艺术学校，以绘画技艺结合植物学著称，被称为'艺术界的植物学家'，获耶拿大学荣誉博士学位。1862年出版《装饰艺术》。19世纪七八十年代为休金和希思、詹姆斯·迪克森等公司设计玻璃与电镀金属器具，1876年作为英国政府代表出访日本；常被誉为现代风格鼻祖，但本章认为其作品是森佩尔与琼斯设计思想及个人功能—形式思考的产物。
+  core:
+  - - dates
+    - 1834—1904
+  - - works
+    - 电镀茶具（1880）、敞口葡萄酒壶（1879—1881）、《装饰艺术》（1862）
+  - - nickname
+    - 艺术界的植物学家
+  tags:
+  - 金属器皿
+  - 日本主义
+  - 工业设计先驱
+  src:
+  - - 111
+    - 127
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - gottfried-semper
+    - influenced_by
+    - 森佩尔设计学校的学生
+  - - grammar-of-ornament
+    - associated_work
+    - 为《装饰法则》绘制植物和花卉图谱
+  - - japan
+    - associated_work
+    - 1876年作为英国政府代表出访日本并深受其设计影响
+  - - modernism
+    - predecessor_of
+    - 其金属与玻璃制品让人联想到20世纪20年代现代主义形式
+  su:
+  - su-7
+- t: institution
+  slug: select-committee-on-arts-and-manufactures
+  title: 艺术与制造特选委员会（Select Committee on Arts and Manufactures）
+  en: Select Committee on Arts and Manufactures
+  sub: government_body
+  desc: 英国政府1835年因法国出口产品威胁而成立的委员会，宗旨是'在本国民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法'。其调查与建议最重要的成就是促成以培养设计师为目的的设计学校体系：1837年伦敦首校开班，1842至1852年间21家公办分校在曼彻斯特、伯明翰等工业城市创立。
+  core:
+  - - founded
+    - '1835'
+  - - outcome
+    - 英国公办设计学校体系的建立
+  tags:
+  - 设计教育
+  - 设计改革
+  - 英国政府
+  src:
+  - - 15
+    - 23
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  dim: A
+  theme: A.1
+  role: key_institution
+  rel:
+  - - henry-cole
+    - successor_of
+    - 科尔后来被委任重启并改组设计学校计划
+  - - united-kingdom
+    - located_at
+    - 英国政府为应对法国出口竞争而设
+  su:
+  - su-2
+- t: institution
+  slug: summerlys-art-manufactures
+  title: 萨默利艺术产品公司（Summerly's Art Manufactures）
+  en: Summerly's Art Manufactures
+  sub: design_firm
+  desc: 1847年亨利·科尔以其化名费列克斯·萨默利创建的英国最早的设计公司之一，目标是重扬'将最好的艺术与日常用具结合起来'的传统。科尔作为中间人联合戴斯、瑞德格瑞福、贝尔等学院派艺术家与明顿等顶尖制造商，生产茶具、花瓶、银质洗礼杯具等日用器物，1849年前一直在艺术协会展览上展出。
+  core:
+  - - founded
+    - '1847'
+  - - founder
+    - 亨利·科尔
+  - - approach
+    - 艺术家与顶尖制造商联合，崇尚简约设计
+  tags:
+  - 设计公司
+  - 艺术制造
+  - 设计改革
+  src:
+  - - 35
+    - 41
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  dim: C
+  theme: C.1
+  role: key_institution
+  rel:
+  - - henry-cole
+    - created_by
+    - 科尔1847年创建
+  - - a-w-n-pugin
+    - overlaps_with
+    - 与普金同样主张重新重视设计质量以对抗仿古产品
+  su:
+  - su-3
+- t: publication
+  slug: journal-of-design-and-manufactures
+  title: 《设计与制造学报》（Journal of Design and Manufactures）
+  en: Journal of Design and Manufactures
+  sub: journal
+  desc: 亨利·科尔1849年创办的设计杂志，理查德·瑞德格瑞福任主编，发行三年。杂志倡导扭转英国产品历史折中主义与视觉夸张混乱的美学，主张装饰重要性仅次于被装饰对象、以平面化图案替换浮雕样式；普金与拉斯金等作者供稿，为英国萌芽中的设计评论传统做出贡献，但批评普金的哥特风格不适合现代产品。
+  core:
+  - - founded
+    - '1849'
+  - - editor
+    - 理查德·瑞德格瑞福
+  - - run
+    - 三年
+  tags:
+  - 设计杂志
+  - 设计批评
+  - 装饰理论
+  src:
+  - - 61
+    - 69
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  dim: D
+  theme: D.1
+  role: representative_work
+  rel:
+  - - henry-cole
+    - created_by
+    - 科尔1849年创办
+  - - gottfried-semper
+    - associated_person
+    - 森佩尔曾在该刊发表文章
+  - - a-w-n-pugin
+    - has_subject
+    - 杂志批评普金的哥特风格不适合现代产品
+  su:
+  - su-5
+- t: publication
+  slug: contrasts-pugin
+  title: 《对照》（Contrasts）
+  en: Contrasts
+  sub: monograph
+  desc: 普金1836年出版的蚀刻版画合集，通过并置图像将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池的缺陷与中世纪作品的优势进行对比，是其哥特复兴主张的图像化宣言。
+  core:
+  - - date
+    - '1836'
+  - - author
+    - A.W.N.普金
+  - - form
+    - 蚀刻版画对比集
+  tags:
+  - 哥特复兴
+  - 设计批评
+  - 版画集
+  src:
+  - - 45
+    - 53
+  topics:
+  - - design-definition-boundary
+    - representative_work
+  dim: B
+  theme: B.1
+  role: representative_work
+  rel:
+  - - a-w-n-pugin
+    - authored_by
+    - 普金1836年出版
+  - - industrial-revolution
+    - has_subject
+    - 书中对比中世纪城镇与现代工业城市的优劣
+  su:
+  - su-4
+- t: publication
+  slug: wissenschaft-industrie-und-kunst
+  title: 《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+  en: Wissenschaft, Industrie und Kunst
+  sub: monograph
+  desc: 森佩尔1852年在伦敦用德语出版的小书，可能源于阿尔伯特亲王加强技师培训的要求。书中批评水晶宫世博会各种风格的杂乱混合，主张风格的来源不是历史而应由产品功能所需的基本原型演化而来，并将时间、产地与当地风俗归入形式的决定要素；建议以收藏各时期作品的装饰艺术博物馆提升公众品位。
+  core:
+  - - date
+    - '1852'
+  - - author
+    - 戈特弗里德·森佩尔
+  - - language
+    - 德语
+  tags:
+  - 设计理论
+  - 世博会批评
+  src:
+  - - 91
+    - 93
+  topics:
+  - - design-definition-boundary
+    - representative_work
+  dim: B
+  theme: B.1
+  role: representative_work
+  rel:
+  - - gottfried-semper
+    - authored_by
+    - 森佩尔1852年出版
+  - - 1851-crystal-palace-exhibition
+    - has_subject
+    - 书中批评水晶宫世博会的风格混杂
+  - - kensington-museum
+    - associated_work
+    - 其博物馆主张可能促成南肯辛顿产品博物馆的建立
+  su:
+  - su-6
+- t: work
+  slug: houses-of-parliament
+  title: 议会大厦（Houses of Parliament）
+  en: Houses of Parliament
+  sub: architecture
+  desc: 伦敦的英国议会大厦，哥特复兴风格，1837年始建、1860年完工。查尔斯·巴里爵士与普金合作设计，普金很可能负责建筑正面的哥特式装潢与上议院室内装修，从华丽宝座到彩色玻璃窗细节丰富，其内饰风格的统一依靠大量工匠协同合作完成。
+  core:
+  - - dates
+    - 1837—1860
+  - - designers
+    - 查尔斯·巴里、A.W.N.普金
+  - - style
+    - 哥特复兴
+  tags:
+  - 哥特复兴
+  - 建筑
+  - 伦敦
+  src:
+  - - 57
+    - 57
+  topics:
+  - - design-definition-boundary
+    - representative_work
+  dim: B
+  theme: B.1
+  role: representative_work
+  rel:
+  - - a-w-n-pugin
+    - created_by
+    - 普金负责哥特式装潢与上议院室内装修
+  - - united-kingdom
+    - located_at
+    - 伦敦
+  su:
+  - su-4
+- t: work
+  slug: rover-safety-bicycle
+  title: “安全漫游者”自行车（Rover Safety bicycle）
+  en: Rover Safety bicycle
+  sub: vehicle
+  desc: 考文垂的斯塔里与萨顿公司1885年推出的自行车，约翰·肯普·斯塔里设计，取代了前轮巨大的'便士法辛车'。代表性特点是前后相似的轮子、靠背座椅、车把与连接前后轮的链传动，是现代自行车的原型；后续改进包括轻质车架与1888年邓禄普发明的充气轮胎。
+  core:
+  - - date
+    - '1885'
+  - - designer
+    - 约翰·肯普·斯塔里
+  - - manufacturer
+    - 斯塔里与萨顿公司（考文垂）
+  tags:
+  - 自行车
+  - 交通工具
+  - 工业设计
+  src:
+  - - 131
+    - 146
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  dim: C
+  theme: C.1
+  role: representative_work
+  rel:
+  - - john-kemp-starley
+    - created_by
+    - 由斯塔里设计
+  - - mass-production
+    - instantiates
+    - 自行车革命是19世纪晚期英国批量制造消费品的代表
+  su:
+  - su-8
+- t: person
+  slug: john-kemp-starley
+  title: 约翰·肯普·斯塔里（John Kemp Starley）
+  en: John Kemp Starley
+  sub: inventor
+  desc: 英国自行车设计者（1854—1901），'漫游者'自行车设计者。其叔约翰·斯塔里是纺织机械制造商，1876年申请第一辆三轮车专利；他针对高轮车的安全隐患持续改进，1885年推出'安全漫游者'，确立现代自行车的基本构型。
+  core:
+  - - dates
+    - 1854—1901
+  - - works
+    - “安全漫游者”自行车（1885）
+  tags:
+  - 自行车
+  - 发明家
+  src:
+  - - 131
+    - 131
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  dim: C
+  theme: C.1
+  role: key_person
+  rel:
+  - - rover-safety-bicycle
+    - creator_of
+    - 设计'安全漫游者'自行车
+  su:
+  - su-8
+- t: institution
+  slug: thames-ironworks
+  title: 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）
+  en: Thames Ironworks and Ship Building Company
+  sub: manufacturer
+  desc: 1857年成立的英国最大造船厂之一，设计建造商用船只与皇家海军新式战船，包括1860年铁身三桅舰'勇士号'、1863年'牛头人号'与1890年装配111吨重炮的'绝伦号'，并承接丹麦、希腊、葡萄牙、俄罗斯、西班牙、奥斯曼帝国及日本海军订单，1898年为日本建造其第一艘战列舰'敷岛号'。船厂组织类似大型工厂，由车间、铸造厂、设计办公室等部门协同。
+  core:
+  - - founded
+    - '1857'
+  - - products
+    - 勇士号、牛头人号、绝伦号、敷岛号
+  - - organization
+    - 分部门协同的大型工厂式船厂
+  tags:
+  - 造船
+  - 军舰
+  - 海军
+  src:
+  - - 150
+    - 154
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  dim: C
+  theme: C.1
+  role: key_institution
+  rel:
+  - - w-g-armstrong-company
+    - associated_institution
+    - 同为英国军备与造船业的竞争者
+  - - first-world-war
+    - predecessor_of
+    - '''绝伦号''的16.25英寸炮直到一战结束前都是英国战船最大口径火炮'
+  su:
+  - su-8
+- t: institution
+  slug: w-g-armstrong-company
+  title: W.G.阿姆斯特朗公司（W. G. Armstrong）
+  en: W. G. Armstrong
+  sub: manufacturer
+  desc: 1847年成立的英国机械制造企业，原为液压机器厂，受英国军队委托改进火炮。1859年成功生产后膛装填野战加农炮，世界各处军队竞相购买，美国内战期间为南北双方供应军火；19世纪90年代将海军舰船纳入军备产品线，以弹道与抛射剂研究闻名。
+  core:
+  - - founded
+    - '1847'
+  - - products
+    - 后膛装填野战加农炮、来复枪、战船火炮
+  tags:
+  - 军备
+  - 火炮
+  - 机械制造
+  src:
+  - - 156
+    - 161
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  dim: C
+  theme: C.1
+  role: key_institution
+  rel:
+  - - thames-ironworks
+    - associated_institution
+    - 泰晤士钢铁公司在造船军备领域的竞争对手
+  su:
+  - su-8
+- t: publication
+  slug: illustrated-london-news
+  title: 《伦敦新闻画报》（The Illustrated London News）
+  en: The Illustrated London News
+  sub: newspaper
+  desc: 1842年创刊的伦敦第一份带插图周刊，采用激进的大规模发行方法，首次深入运用木刻印版与木刻活字技术印制多幅图片与文字。初期以英国社会生活为主，后演变为派艺术家赴世界各地采集新闻，成为研究19世纪伦敦人审视自己、观察世界的重要视觉档案，也是大西洋两岸图片新闻业的标杆。
+  core:
+  - - founded
+    - '1842'
+  - - significance
+    - 伦敦第一份带插图周刊
+  - - technique
+    - 木刻印版与木刻活字
+  tags:
+  - 画报
+  - 插图新闻
+  - 木刻印刷
+  src:
+  - - 173
+    - 177
+  - - 183
+    - 226
+  topics:
+  - - print-and-exhibition-culture
+    - key_institution
+  dim: D
+  theme: D.1
+  role: key_institution
+  rel:
+  - - industrial-art-of-the-nineteenth-century
+    - associated_work
+    - 同属催生艺术总监职位的大规模插画出版业
+  - - printing-technology
+    - uses_procedure
+    - 深入运用木刻印版与木刻活字技术
+  su:
+  - su-9
+- t: publication
+  slug: industrial-art-of-the-nineteenth-century
+  title: 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）
+  en: The Industrial Art of the Nineteenth Century
+  sub: catalogue
+  desc: 马修·迪格比·怀亚特编辑的两卷本作品集，1851—1853年分部出版，收录水晶宫博览会产品的彩色雕版图片。20名艺术家在博览会上绘制展品，由平版印刷工转印石版付印，怀亚特统筹绘图、印刷、排版全流程；成为评估1851年博览会展品的无价宝库，也是艺术总监统筹大规模插画图书的典型案例。
+  core:
+  - - dates
+    - 1851—1853
+  - - editor
+    - 马修·迪格比·怀亚特
+  - - subject
+    - 水晶宫博览会展品图录
+  tags:
+  - 展览图录
+  - 彩色印刷
+  - 艺术总监
+  src:
+  - - 179
+    - 179
+  topics:
+  - - print-and-exhibition-culture
+    - representative_work
+  dim: D
+  theme: D.1
+  role: representative_work
+  rel:
+  - - 1851-crystal-palace-exhibition
+    - has_subject
+    - 收录1851年水晶宫博览会展品图片
+  - - art-director
+    - instantiates
+    - 怀亚特统筹全流程是该职位的早期实例
+  su:
+  - su-9
+- t: term
+  slug: art-director
+  title: 艺术总监（Art director）
+  en: Art director
+  sub: profession
+  desc: 19世纪中期英国大规模插画出版业催生的新职位，负责监督指导出版社图片准备乃至整个出版流程。早在1848年就有一位匿名英国出版商以'艺术总监'职位名招聘全职员工；相当数量杂志另设'艺术编辑'一职，其具体职责尚不清楚。这一角色在下一个世纪成为出版流程中不可或缺的部分。
+  core:
+  - - first_recorded
+    - 1848年英国出版商招聘广告
+  - - context
+    - 大规模发行的插画图书与每周画报
+  tags:
+  - 出版业
+  - 职业史
+  - 插画
+  src:
+  - - 177
+    - 179
+  - - 260
+    - 260
+  topics:
+  - - print-and-exhibition-culture
+    - term_anchor
+  dim: D
+  theme: D.1
+  role: term_anchor
+  rel:
+  - - illustrated-london-news
+    - associated_institution
+    - 每周画报的出版催生了艺术总监职位
+  - - industrial-art-of-the-nineteenth-century
+    - exemplified_by
+    - 怀亚特统筹该书全流程是早期实例
+  su:
+  - su-9

@@ -1,44 +1,71 @@
 ---
-title: "工业革命（Industrial Revolution）"
-name_en: "Industrial Revolution"
+title: 工业革命（Industrial Revolution）
+name_en: Industrial Revolution
 type: period
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: C
-secondary_dimensions: [E]
+secondary_dimensions:
+- E
 primary_theme: C.1
-secondary_themes: [E.1]
+secondary_themes:
+- E.1
 role_in_theme: historical_context
 topic_memberships:
-  - topic: topics/production-organization-and-standardization.md
-    role: historical_context
-    primary: true
-  - topic: topics/design-under-political-economy.md
-    role: historical_context
-    primary: false
-hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
-sub_type: "era"
+- topic: topics/production-organization-and-standardization.md
+  role: historical_context
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: historical_context
+  primary: false
+- topic: topics/industrial-production-and-craft.md
+  role: historical_context
+hierarchy_scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+sub_type: era
 tags:
-- "event vs period / proces"
-- "边界例举"
-- "第8章"
+- event vs period / proces
+- 边界例举
+- 第8章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第8章。"
-    location: "第8章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch8
-      chapter_id: ch8
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第8章。
+  location: 第8章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch8
+    chapter_id: ch8
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 7-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 165-165）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations:
+- target: places/united-kingdom.md
+  relation_type: occurred_at
+  note: 19世纪中期英国是世界领先的工业强国
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: terms/mass-production.md
+  relation_type: associated_work
+  note: 先进科技与机械设备将资源转化为产品
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 ---
 
 ## 描述
@@ -58,13 +85,13 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/production-organization-and-standardization.md（historical_context）；topics/design-under-political-economy.md（historical_context）
 - role_in_theme: historical_context
+- topic_memberships: topics/production-organization-and-standardization.md（historical_context）；topics/design-under-political-economy.md（historical_context）；topics/industrial-production-and-craft.md（historical_context）
 - scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
-
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [英国（United Kingdom）](../places/united-kingdom.md)（发生于：19世纪中期英国是世界领先的工业强国）
+- [批量生产（mass production）](../terms/mass-production.md)（相关作品：先进科技与机械设备将资源转化为产品）
 
 ## 验证状态
 
@@ -76,3 +103,4 @@ evidence_status: source_backed
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第8章。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

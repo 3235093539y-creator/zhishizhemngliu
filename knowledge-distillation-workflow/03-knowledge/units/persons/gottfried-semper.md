@@ -1,0 +1,99 @@
+---
+title: 戈特弗里德·森佩尔（Gottfried Semper）
+name_en: Gottfried Semper
+type: person
+sub_type: architect
+tags:
+- 设计理论
+- 建筑
+- 流亡者
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 91-95）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
+created: '2026-11-17'
+updated: 2026-11-17
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-17
+review_due: '2027-11-17'
+version: 2
+evidence_status: partially_verified
+primary_domain: world-design-history
+primary_dimension: B
+primary_theme: B.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/design-definition-boundary.md
+  role: key_person
+relations:
+- target: publications/wissenschaft-industrie-und-kunst.md
+  relation_type: author_of
+  note: 1852年以德语出版
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/henry-cole.md
+  relation_type: associated_person
+  note: 科尔圈中好友，被聘为艺术学校教师
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: persons/christopher-dresser.md
+  relation_type: influenced
+  note: 德雷瑟是森佩尔设计学校的学生
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: institutions/kensington-museum.md
+  relation_type: associated_institution
+  note: 其建立装饰艺术博物馆提升公众品位的建议可能促成产品博物馆
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Gottfried Semper
+language_original: en
+name_zh: 戈特弗里德·森佩尔
+translation_status: source_established
+verification_level: L1
+---
+
+## 描述
+
+德国建筑师与理论家（1803—1879），1849年因参与革命活动被驱离德国流亡伦敦。在《设计与制造学报》发表文章，负责水晶宫世博会中加拿大、丹麦、埃及和瑞典场馆事务，后被科尔聘为艺术学校教师。1852年出版《科学、工业与艺术》，主张区分机器应用的正确与错误方法、风格由功能原型演化而来、设计教育扎根车间；1855年离开英国赴苏黎世联邦理工学院任建筑系主任。
+
+## 核心内容
+
+- **dates**: 1803—1879
+- **works**: 《科学、工业与艺术》（1852）
+- **theory**: 形式由功能、时间、产地与风俗决定
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: B
+- primary_theme: B.1
+- role_in_theme: key_person
+- topic_memberships: topics/design-definition-boundary.md（key_person）
+- scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）](../publications/wissenschaft-industrie-und-kunst.md)（作者：1852年以德语出版）
+- [亨利·科尔（Henry Cole）](../persons/henry-cole.md)（相关人物：科尔圈中好友，被聘为艺术学校教师）
+- [克里斯托弗·德雷瑟（Christopher Dresser）](../persons/christopher-dresser.md)（影响：德雷瑟是森佩尔设计学校的学生）
+- [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（相关机构：其建立装饰艺术博物馆提升公众品位的建议可能促成产品博物馆）
+
+## 验证状态
+
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Gottfried_Semper
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

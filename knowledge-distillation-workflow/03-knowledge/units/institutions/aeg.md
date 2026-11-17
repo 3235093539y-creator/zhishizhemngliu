@@ -2,7 +2,7 @@
 title: 德国通用电气公司（AEG）
 name_en: AEG (Allgemeine Elektricitäts-Gesellschaft)
 type: institution
-sub_type: "manufacturer"
+sub_type: manufacturer
 tags:
 - 电器工业
 - 工业设计
@@ -21,14 +21,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 151-184）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,11 +44,17 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 relations:
 - target: persons/peter-behrens.md
   relation_type: associated_person
   note: 战前设计指导
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: institutions/deutscher-werkbund.md
+  relation_type: associated_institution
+  note: 其设计实践被视为制造联盟理念的最大典范
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: AEG
 language_original: en
@@ -65,12 +78,12 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-under-political-economy.md（key_institution）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [彼得·贝伦斯（Peter Behrens）](../persons/peter-behrens.md)（相关人物：战前设计指导）
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：其设计实践被视为制造联盟理念的最大典范）
 
 ## 验证状态
 
@@ -83,3 +96,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。

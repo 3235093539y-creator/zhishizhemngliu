@@ -2,7 +2,7 @@
 title: 刘易斯·芒福德（Lewis Mumford）
 name_en: Lewis Mumford
 type: person
-sub_type: "theorist"
+sub_type: theorist
 tags:
 - 技术与文明
 - 世界视角
@@ -14,14 +14,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。
+  location: 第1章 史前时代（行 15-15）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch01-prehistory
+    source_file: 02-sources/2020-margolin-whd1-ch01-prehistory/ch01-prehistory.md
+    chapter_id: ch01-prehistory
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -30,17 +37,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/margolin-global-design-history-project.md
   role: supporting_source
+- topic: topics/design-history-institutionalization.md
+  role: key_person
 relations:
 - target: publications/technics-and-civilization.md
   relation_type: author_of
   note: 作者
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: publications/the-transformations-of-man.md
+  relation_type: author_of
+  note: 本章引其《人类进化过程》中对文明与文化的界定
+  evidence: 来源：第1章 史前时代（2020-margolin-whd1-ch01-prehistory）
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Lewis Mumford
 language_original: en
 name_zh: 刘易斯·芒福德
 aliases:
-- "芒福德"
+- 芒福德
 translation_status: source_established
 ---
 ## 描述
@@ -58,12 +71,12 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_person
-- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）；topics/design-history-institutionalization.md（key_person）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《技术与文明》（Technics and Civilization）](../publications/technics-and-civilization.md)（作者：作者）
+- [《人类进化过程》（The Transformations of Man）](../publications/the-transformations-of-man.md)（作者：本章引其《人类进化过程》中对文明与文化的界定）
 
 ## 验证状态
 
@@ -75,3 +88,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。

@@ -120,6 +120,12 @@
   "name_en": "Meiji Restoration"
  },
  {
+  "path": "events/newark-modern-german-applied-arts-exhibition.md",
+  "type": "event",
+  "title": "纽瓦克“现代德国实用艺术”展（Modern German Applied Arts, Newark 1912）",
+  "name_en": "Modern German Applied Arts exhibition, Newark Museum"
+ },
+ {
   "path": "events/second-world-war.md",
   "type": "event",
   "title": "第二次世界大战（Second World War）",
@@ -202,6 +208,12 @@
   "type": "institution",
   "title": "达达俱乐部（Dada Club）",
   "name_en": "Dada Club"
+ },
+ {
+  "path": "institutions/design-and-industries-association.md",
+  "type": "institution",
+  "title": "设计与产业协会（Design and Industries Association）",
+  "name_en": "Design and Industries Association"
  },
  {
   "path": "institutions/design-history-forum.md",
@@ -306,10 +318,34 @@
   "name_en": "The New Frankfurt"
  },
  {
+  "path": "institutions/olivetti.md",
+  "type": "institution",
+  "title": "奥利维蒂公司（Olivetti）",
+  "name_en": "Olivetti & Company"
+ },
+ {
   "path": "institutions/peoples-commissariat-of-enlightenment.md",
   "type": "institution",
   "title": "人民教育委员会（People's Commissariat of Enlightenment）",
   "name_en": "People's Commissariat of Enlightenment"
+ },
+ {
+  "path": "institutions/select-committee-on-arts-and-manufactures.md",
+  "type": "institution",
+  "title": "艺术与制造特选委员会（Select Committee on Arts and Manufactures）",
+  "name_en": "Select Committee on Arts and Manufactures"
+ },
+ {
+  "path": "institutions/summerlys-art-manufactures.md",
+  "type": "institution",
+  "title": "萨默利艺术产品公司（Summerly's Art Manufactures）",
+  "name_en": "Summerly's Art Manufactures"
+ },
+ {
+  "path": "institutions/thames-ironworks.md",
+  "type": "institution",
+  "title": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）",
+  "name_en": "Thames Ironworks and Ship Building Company"
  },
  {
   "path": "institutions/thonet.md",
@@ -334,6 +370,12 @@
   "type": "institution",
   "title": "维也纳分离派（Vienna Secession）",
   "name_en": "Vienna Secession"
+ },
+ {
+  "path": "institutions/w-g-armstrong-company.md",
+  "type": "institution",
+  "title": "W.G.阿姆斯特朗公司（W. G. Armstrong）",
+  "name_en": "W. G. Armstrong"
  },
  {
   "path": "movements/art-nouveau.md",
@@ -426,6 +468,12 @@
   "name_en": "War communism"
  },
  {
+  "path": "persons/a-w-n-pugin.md",
+  "type": "person",
+  "title": "A.W.N.普金（Augustus Welby Northmore Pugin）",
+  "name_en": "Augustus Welby Northmore Pugin"
+ },
+ {
   "path": "persons/adolf-hitler.md",
   "type": "person",
   "title": "阿道夫·希特勒（Adolf Hitler）",
@@ -438,16 +486,52 @@
   "name_en": "Benito Mussolini"
  },
  {
+  "path": "persons/camillo-olivetti.md",
+  "type": "person",
+  "title": "卡米约·奥利维蒂（Camillo Olivetti）",
+  "name_en": "Camillo Olivetti"
+ },
+ {
+  "path": "persons/christian-jurgensen-thomsen.md",
+  "type": "person",
+  "title": "克里斯蒂安·于尔根森·汤姆森（Christian Jürgensen Thomsen）",
+  "name_en": "Christian Jürgensen Thomsen"
+ },
+ {
+  "path": "persons/christopher-dresser.md",
+  "type": "person",
+  "title": "克里斯托弗·德雷瑟（Christopher Dresser）",
+  "name_en": "Christopher Dresser"
+ },
+ {
+  "path": "persons/christopher-stringer.md",
+  "type": "person",
+  "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+  "name_en": "Christopher Stringer"
+ },
+ {
   "path": "persons/clive-dilnot.md",
   "type": "person",
   "title": "克莱夫·迪尔洛特（Clive Dilnot）",
   "name_en": "Clive Dilnot"
  },
  {
+  "path": "persons/daniel-wilson.md",
+  "type": "person",
+  "title": "丹尼尔·威尔逊（Daniel Wilson）",
+  "name_en": "Daniel Wilson"
+ },
+ {
   "path": "persons/edmund-rumpler.md",
   "type": "person",
   "title": "爱德蒙·仑普勒（Edmund Rumpler）",
   "name_en": "Edmund Rumpler"
+ },
+ {
+  "path": "persons/edward-johnston.md",
+  "type": "person",
+  "title": "爱德华·约翰斯顿（Edward Johnston）",
+  "name_en": "Edward Johnston"
  },
  {
   "path": "persons/el-lissitzky.md",
@@ -472,6 +556,30 @@
   "type": "person",
   "title": "弗朗西斯科·弗朗哥（Francisco Franco）",
   "name_en": "Francisco Franco"
+ },
+ {
+  "path": "persons/frank-pick.md",
+  "type": "person",
+  "title": "弗兰克·皮克（Frank Pick）",
+  "name_en": "Frank Pick"
+ },
+ {
+  "path": "persons/frederick-taylor.md",
+  "type": "person",
+  "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
+  "name_en": "Frederick Winslow Taylor"
+ },
+ {
+  "path": "persons/gottfried-semper.md",
+  "type": "person",
+  "title": "戈特弗里德·森佩尔（Gottfried Semper）",
+  "name_en": "Gottfried Semper"
+ },
+ {
+  "path": "persons/gottlieb-daimler.md",
+  "type": "person",
+  "title": "戈特利布·戴姆勒（Gottlieb Daimler）",
+  "name_en": "Gottlieb Daimler"
  },
  {
   "path": "persons/grete-schutte-lihotzky.md",
@@ -504,10 +612,28 @@
   "name_en": "Henry Cole"
  },
  {
+  "path": "persons/henry-ford.md",
+  "type": "person",
+  "title": "亨利·福特（Henry Ford）",
+  "name_en": "Henry Ford"
+ },
+ {
+  "path": "persons/henry-van-de-velde.md",
+  "type": "person",
+  "title": "亨利·凡·德·维尔德（Henry van de Velde）",
+  "name_en": "Henry van de Velde"
+ },
+ {
   "path": "persons/herbert-bayer.md",
   "type": "person",
   "title": "赫伯特·拜耳（Herbert Bayer）",
   "name_en": "Herbert Bayer"
+ },
+ {
+  "path": "persons/hermann-muthesius.md",
+  "type": "person",
+  "title": "赫尔曼·穆特修斯（Hermann Muthesius）",
+  "name_en": "Hermann Muthesius"
  },
  {
   "path": "persons/jan-tschichold.md",
@@ -534,10 +660,28 @@
   "name_en": "John Heskett"
  },
  {
+  "path": "persons/john-kemp-starley.md",
+  "type": "person",
+  "title": "约翰·肯普·斯塔里（John Kemp Starley）",
+  "name_en": "John Kemp Starley"
+ },
+ {
   "path": "persons/john-ruskin.md",
   "type": "person",
   "title": "约翰·拉斯金（John Ruskin）",
   "name_en": "John Ruskin"
+ },
+ {
+  "path": "persons/joseph-paxton.md",
+  "type": "person",
+  "title": "约瑟夫·帕克斯顿（Joseph Paxton）",
+  "name_en": "Joseph Paxton"
+ },
+ {
+  "path": "persons/karl-benz.md",
+  "type": "person",
+  "title": "卡尔·本茨（Karl Benz）",
+  "name_en": "Karl Benz"
  },
  {
   "path": "persons/king-minos.md",
@@ -564,6 +708,12 @@
   "name_en": "László Moholy-Nagy"
  },
  {
+  "path": "persons/le-corbusier.md",
+  "type": "person",
+  "title": "勒·柯布西耶（Le Corbusier）",
+  "name_en": "Le Corbusier"
+ },
+ {
   "path": "persons/lewis-mumford.md",
   "type": "person",
   "title": "刘易斯·芒福德（Lewis Mumford）",
@@ -576,10 +726,34 @@
   "name_en": "Li Yanzu"
  },
  {
+  "path": "persons/louis-leakey.md",
+  "type": "person",
+  "title": "路易斯·利基（Louis Leakey）",
+  "name_en": "Louis Leakey"
+ },
+ {
+  "path": "persons/lucian-bernhard.md",
+  "type": "person",
+  "title": "卢西恩·伯恩哈德（Lucian Bernhard）",
+  "name_en": "Lucian Bernhard"
+ },
+ {
   "path": "persons/marcel-breuer.md",
   "type": "person",
   "title": "马塞尔·布劳耶（Marcel Breuer）",
   "name_en": "Marcel Breuer"
+ },
+ {
+  "path": "persons/marek-kohn.md",
+  "type": "person",
+  "title": "马雷克·科恩（Marek Kohn）",
+  "name_en": "Marek Kohn"
+ },
+ {
+  "path": "persons/maria-montessori.md",
+  "type": "person",
+  "title": "玛丽亚·蒙台梭利（Maria Montessori）",
+  "name_en": "Maria Montessori"
  },
  {
   "path": "persons/marianne-brandt.md",
@@ -598,6 +772,18 @@
   "type": "person",
   "title": "尼古拉斯·佩夫斯纳（Nikolaus Pevsner）",
   "name_en": "Nikolaus Pevsner"
+ },
+ {
+  "path": "persons/owen-jones.md",
+  "type": "person",
+  "title": "欧文·琼斯（Owen Jones）",
+  "name_en": "Owen Jones"
+ },
+ {
+  "path": "persons/paul-poiret.md",
+  "type": "person",
+  "title": "保罗·波烈（Paul Poiret）",
+  "name_en": "Paul Poiret"
  },
  {
   "path": "persons/paul-renner.md",
@@ -628,6 +814,12 @@
   "type": "person",
   "title": "齐格弗里德·吉迪恩（Siegfried Giedion）",
   "name_en": "Siegfried Giedion"
+ },
+ {
+  "path": "persons/steven-mithen.md",
+  "type": "person",
+  "title": "史蒂芬·米森（Steven Mithen）",
+  "name_en": "Steven Mithen"
  },
  {
   "path": "persons/victor-margolin.md",
@@ -670,6 +862,24 @@
   "type": "person",
   "title": "伍德罗·威尔逊（Woodrow Wilson）",
   "name_en": "Woodrow Wilson"
+ },
+ {
+  "path": "persons/wright-brothers.md",
+  "type": "person",
+  "title": "莱特兄弟（Wilbur and Orville Wright）",
+  "name_en": "Wilbur and Orville Wright"
+ },
+ {
+  "path": "places/altamira.md",
+  "type": "place",
+  "title": "阿尔塔米拉（Altamira）",
+  "name_en": "Altamira"
+ },
+ {
+  "path": "places/auditorium-cave.md",
+  "type": "place",
+  "title": "中央邦礼堂洞穴（Auditorium Cave, Madhya Pradesh）",
+  "name_en": "Auditorium Cave, Madhya Pradesh"
  },
  {
   "path": "places/austria.md",
@@ -762,6 +972,12 @@
   "name_en": "Japan"
  },
  {
+  "path": "places/lascaux.md",
+  "type": "place",
+  "title": "拉斯科（Lascaux）",
+  "name_en": "Lascaux"
+ },
+ {
   "path": "places/mesopotamia.md",
   "type": "place",
   "title": "美索不达米亚（Mesopotamia）",
@@ -790,6 +1006,12 @@
   "type": "place",
   "title": "挪威（Norway）",
   "name_en": "Norway"
+ },
+ {
+  "path": "places/olduvai-gorge.md",
+  "type": "place",
+  "title": "奥杜韦峡谷（Olduvai Gorge）",
+  "name_en": "Olduvai Gorge"
  },
  {
   "path": "places/poland.md",
@@ -924,6 +1146,12 @@
   "name_en": "Letterpress printing"
  },
  {
+  "path": "procedures/levallois-technique.md",
+  "type": "procedure",
+  "title": "勒瓦卢瓦技术（Levallois technique）",
+  "name_en": "Levallois technique"
+ },
+ {
   "path": "procedures/lithography.md",
   "type": "procedure",
   "title": "平版印刷（Lithography）",
@@ -952,6 +1180,12 @@
   "type": "procedure",
   "title": "印刷（Printing）",
   "name_en": "Printing"
+ },
+ {
+  "path": "procedures/scientific-management.md",
+  "type": "procedure",
+  "title": "科学管理（Scientific management）",
+  "name_en": "Scientific management"
  },
  {
   "path": "procedures/screen-printing.md",
@@ -1014,6 +1248,24 @@
   "name_en": "Civilization and Capitalism, 15th-18th Centuries"
  },
  {
+  "path": "publications/contrasts-pugin.md",
+  "type": "publication",
+  "title": "《对照》（Contrasts）",
+  "name_en": "Contrasts"
+ },
+ {
+  "path": "publications/das-englische-haus.md",
+  "type": "publication",
+  "title": "《英国之家》（Das Englische Haus）",
+  "name_en": "Das Englische Haus"
+ },
+ {
+  "path": "publications/das-plakat.md",
+  "type": "publication",
+  "title": "《海报》（Das Plakat）",
+  "name_en": "Das Plakat"
+ },
+ {
   "path": "publications/dawes-plan-1924.md",
   "type": "publication",
   "title": "道威斯计划（Dawes Plan 1924）",
@@ -1074,6 +1326,18 @@
   "name_en": "History of Design: Decorative Arts and Material Culture 1400-2000"
  },
  {
+  "path": "publications/illustrated-london-news.md",
+  "type": "publication",
+  "title": "《伦敦新闻画报》（The Illustrated London News）",
+  "name_en": "The Illustrated London News"
+ },
+ {
+  "path": "publications/industrial-art-of-the-nineteenth-century.md",
+  "type": "publication",
+  "title": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）",
+  "name_en": "The Industrial Art of the Nineteenth Century"
+ },
+ {
   "path": "publications/industrial-design.md",
   "type": "publication",
   "title": "《工业设计》（Industrial Design）",
@@ -1084,6 +1348,12 @@
   "type": "publication",
   "title": "《20世纪的设计与文化导论》（Introduction to Design and Culture in the 20th Century）",
   "name_en": "Introduction to Design and Culture in the 20th Century"
+ },
+ {
+  "path": "publications/journal-of-design-and-manufactures.md",
+  "type": "publication",
+  "title": "《设计与制造学报》（Journal of Design and Manufactures）",
+  "name_en": "Journal of Design and Manufactures"
  },
  {
   "path": "publications/journal-of-design-history.md",
@@ -1146,10 +1416,22 @@
   "name_en": "The State of Design History"
  },
  {
+  "path": "publications/the-transformations-of-man.md",
+  "type": "publication",
+  "title": "《人类进化过程》（The Transformations of Man）",
+  "name_en": "The Transformations of Man"
+ },
+ {
   "path": "publications/treaty-of-nanking.md",
   "type": "publication",
   "title": "《南京条约》（Treaty of Nanking）",
   "name_en": "Treaty of Nanking"
+ },
+ {
+  "path": "publications/wissenschaft-industrie-und-kunst.md",
+  "type": "publication",
+  "title": "《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）",
+  "name_en": "Wissenschaft, Industrie und Kunst"
  },
  {
   "path": "publications/world-history-of-design.md",
@@ -1224,6 +1506,24 @@
   "name_en": "Tiger Balm"
  },
  {
+  "path": "terms/acheulean.md",
+  "type": "term",
+  "title": "阿舍利工具（Acheulean）",
+  "name_en": "Acheulean"
+ },
+ {
+  "path": "terms/art-director.md",
+  "type": "term",
+  "title": "艺术总监（Art director）",
+  "name_en": "Art director"
+ },
+ {
+  "path": "terms/aurignacian.md",
+  "type": "term",
+  "title": "奥瑞纳文化（Aurignacian）",
+  "name_en": "Aurignacian"
+ },
+ {
   "path": "terms/automobile.md",
   "type": "term",
   "title": "汽车（Automobile）",
@@ -1246,6 +1546,12 @@
   "type": "term",
   "title": "殖民主义（colonialism）",
   "name_en": "Colonialism"
+ },
+ {
+  "path": "terms/composite-tool.md",
+  "type": "term",
+  "title": "复合工具（Composite tool）",
+  "name_en": "Composite tool"
  },
  {
   "path": "terms/craftsman.md",
@@ -1326,10 +1632,22 @@
   "name_en": "Mass Production"
  },
  {
+  "path": "terms/microlith.md",
+  "type": "term",
+  "title": "细石器（Microlith）",
+  "name_en": "Microlith"
+ },
+ {
   "path": "terms/modernity.md",
   "type": "term",
   "title": "现代性（modernity）",
   "name_en": "Modernity"
+ },
+ {
+  "path": "terms/mousterian.md",
+  "type": "term",
+  "title": "莫斯特类型（Mousterian）",
+  "name_en": "Mousterian"
  },
  {
   "path": "terms/new-life-movement.md",
@@ -1342,6 +1660,18 @@
   "type": "term",
   "title": "新版式（Die Neue Typographie）",
   "name_en": "New Typography"
+ },
+ {
+  "path": "terms/oldowan.md",
+  "type": "term",
+  "title": "奥杜韦文化（Oldowan）",
+  "name_en": "Oldowan"
+ },
+ {
+  "path": "terms/out-of-africa-theory.md",
+  "type": "term",
+  "title": "走出非洲理论（Out of Africa theory）",
+  "name_en": "Out of Africa theory"
  },
  {
   "path": "terms/pharaoh.md",
@@ -1392,16 +1722,40 @@
   "name_en": "Rationalization"
  },
  {
+  "path": "terms/sachplakat.md",
+  "type": "term",
+  "title": "适当的海报派（Sachplakat）",
+  "name_en": "Sachplakat"
+ },
+ {
+  "path": "terms/sickle.md",
+  "type": "term",
+  "title": "镰刀（Sickle）",
+  "name_en": "Sickle"
+ },
+ {
   "path": "terms/standardization.md",
   "type": "term",
   "title": "标准化（Standardization）",
   "name_en": "Standardization"
  },
  {
+  "path": "terms/stone-age.md",
+  "type": "term",
+  "title": "石器时代（Stone Age）",
+  "name_en": "Stone Age"
+ },
+ {
   "path": "terms/sumerians.md",
   "type": "term",
   "title": "苏美尔人（Sumerians）",
   "name_en": "Sumerians"
+ },
+ {
+  "path": "terms/three-age-system.md",
+  "type": "term",
+  "title": "三时代系统（Three-age system）",
+  "name_en": "Three-age system"
  },
  {
   "path": "terms/trireme.md",
@@ -1476,16 +1830,46 @@
   "name_en": "Haus am Horn"
  },
  {
+  "path": "works/holmegaard-bow.md",
+  "type": "work",
+  "title": "候姆皋弓（Holmgaard bow）",
+  "name_en": "Holmegaard bow"
+ },
+ {
+  "path": "works/houses-of-parliament.md",
+  "type": "work",
+  "title": "议会大厦（Houses of Parliament）",
+  "name_en": "Houses of Parliament"
+ },
+ {
   "path": "works/jedermann-sein-eigner-fussball-cover.md",
   "type": "work",
   "title": "《人人足球》封面（Jedermann sein eigner Fussball cover）",
   "name_en": "Jedermann sein eigner Fussball cover"
  },
  {
+  "path": "works/johnston-railway-type.md",
+  "type": "work",
+  "title": "铁路体（Johnston's Railway type）",
+  "name_en": "Johnston's Railway type"
+ },
+ {
+  "path": "works/jomon-pottery.md",
+  "type": "work",
+  "title": "绳文陶罐（Jomon pottery）",
+  "name_en": "Jomon pottery"
+ },
+ {
   "path": "works/kandem-lamp.md",
   "type": "work",
   "title": "康登床头灯（Kandem Lamp）",
   "name_en": "Kandem Bedside Lamp"
+ },
+ {
+  "path": "works/montessori-materials.md",
+  "type": "work",
+  "title": "蒙台梭利教具（Montessori materials）",
+  "name_en": "Montessori materials"
  },
  {
   "path": "works/new-york-crystal-palace.md",
@@ -1500,6 +1884,18 @@
   "name_en": "Parthenon"
  },
  {
+  "path": "works/priester-match-poster.md",
+  "type": "work",
+  "title": "普里斯特火柴海报（Priester Matches poster）",
+  "name_en": "Priester Matches poster"
+ },
+ {
+  "path": "works/rover-safety-bicycle.md",
+  "type": "work",
+  "title": "“安全漫游者”自行车（Rover Safety bicycle）",
+  "name_en": "Rover Safety bicycle"
+ },
+ {
   "path": "works/tiger-balm-hexagonal-tin.md",
   "type": "work",
   "title": "虎标万金油六角金属罐及纸盒（Tiger Balm hexagonal tin）",
@@ -1510,6 +1906,12 @@
   "type": "work",
   "title": "瓦西里椅（Wassily Chair）",
   "name_en": "Wassily Chair"
+ },
+ {
+  "path": "works/wright-flyer.md",
+  "type": "work",
+  "title": "莱特飞行者一号（Wright Flyer）",
+  "name_en": "Wright Flyer"
  },
  {
   "path": "works/xie-zhiguang-meili-cigarette-ad.md",

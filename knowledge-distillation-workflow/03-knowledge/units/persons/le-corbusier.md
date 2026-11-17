@@ -1,0 +1,82 @@
+---
+title: 勒·柯布西耶（Le Corbusier）
+name_en: Le Corbusier
+type: person
+sub_type: architect
+tags:
+- 现代建筑
+- 法国设计
+sources:
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+  location: 第17章 欧美现代设计（行 291-315）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch17-euro-american-modern
+    source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
+    chapter_id: ch17-euro-american-modern
+    chunk_id: null
+created: '2026-11-17'
+updated: 2026-11-17
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-17
+review_due: '2027-11-17'
+version: 2
+evidence_status: partially_verified
+primary_domain: world-design-history
+primary_dimension: D
+primary_theme: D.1
+role_in_theme: key_person
+topic_memberships:
+- topic: topics/print-and-exhibition-culture.md
+  role: key_person
+relations:
+- target: institutions/deutscher-werkbund.md
+  relation_type: influenced_by
+  note: 1912年著书肯定制造联盟代表的德国实用艺术新方向
+  evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+name_original: Le Corbusier
+language_original: en
+name_zh: 勒·柯布西耶
+translation_status: source_established
+verification_level: L1
+---
+
+## 描述
+
+瑞士出生的建筑师（本名查尔斯·让娜雷），在法国积极介绍现代建筑与设计原则。1912年出版《德国的装饰艺术运动》，批评法国装饰艺术“不管格拉塞，不管拉斯金，不管莫里斯”，并称赞其在德国观察到的实用艺术新方向；1917年定居巴黎，进行建筑实践并建工作室生产现代家具，把法国建筑与设计进一步推向现代。
+
+## 核心内容
+
+- **dates**: 1887—1965
+- **works**: 《德国的装饰艺术运动》（1912）
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: D
+- primary_theme: D.1
+- role_in_theme: key_person
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（受影响于：1912年著书肯定制造联盟代表的德国实用艺术新方向）
+
+## 验证状态
+
+- **证据状态**: partially_verified
+- **验证层级**: L1
+- **验证平台**: Wikipedia EN
+- **匹配质量**: strong
+- **验证日期**: 2026-11-17
+- **证据范围**: entity_identity_only
+- **来源URL**: https://en.wikipedia.org/wiki/Le_Corbusier
+- **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.
+
+
+## 参考文献
+
+1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。

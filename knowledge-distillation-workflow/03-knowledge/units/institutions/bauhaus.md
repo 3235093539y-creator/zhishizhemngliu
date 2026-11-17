@@ -2,7 +2,7 @@
 title: 包豪斯（Bauhaus）
 name_en: Bauhaus
 type: institution
-sub_type: "design_school"
+sub_type: design_school
 tags:
 - 包豪斯
 - 现代设计教育
@@ -22,14 +22,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+  location: 第9章 博览会时代：英国（行 105-105）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch09-exhibition-era-britain
+    source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
+    chapter_id: ch09-exhibition-era-britain
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,6 +44,8 @@ primary_theme: E.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_institution
+- topic: topics/design-history-institutionalization.md
   role: key_institution
 relations:
 - target: places/weimar.md
@@ -59,6 +68,10 @@ relations:
   relation_type: associated_institution
   note: 格罗皮乌斯、陶特等核心成员均为联盟成员
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: persons/owen-jones.md
+  relation_type: influenced_by
+  note: 格罗皮乌斯在包豪斯创建宣言中赞同琼斯'装饰源自建筑'的观点
+  evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Bauhaus
 language_original: en
@@ -84,9 +97,8 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-under-political-economy.md（key_institution）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [魏玛（Weimar）](../places/weimar.md)（位于：1919—1925年校址）
@@ -94,6 +106,7 @@ translation_status: source_established
 - [柏林（Berlin）](../places/berlin.md)（位于：1932年迁柏林电话工厂，1933年8月关闭）
 - [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（主办：1923年主办校展）
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：格罗皮乌斯、陶特等核心成员均为联盟成员）
+- [欧文·琼斯（Owen Jones）](../persons/owen-jones.md)（受影响于：格罗皮乌斯在包豪斯创建宣言中赞同琼斯'装饰源自建筑'的观点）
 
 ## 验证状态
 
@@ -106,3 +119,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。

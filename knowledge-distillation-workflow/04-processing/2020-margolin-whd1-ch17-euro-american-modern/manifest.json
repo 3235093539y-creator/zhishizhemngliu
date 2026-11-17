@@ -1,0 +1,81 @@
+{
+  "doc_id": "2020-margolin-whd1-ch17-euro-american-modern",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md",
+      "sha256": "sha256:3cff661a9b0452bb80fd30198d814867cc9b5496a47b77de90329270cde3918c"
+    }
+  ],
+  "input_fingerprint": "sha256:ed0164565a1bf111bb1cf6a4c2a69e431145c8371c89913c063c09f670d9f226",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 26,
+    "source_blocks_reviewed": 26,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 829,
+    "scope_lines_reviewed": 829
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "Claude",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:ed0164565a1bf111bb1cf6a4c2a69e431145c8371c89913c063c09f670d9f226",
+    "omission_count": 0,
+    "acceptance_boundary": "以已裁决章节 YAML 的 blocks/semantic_units/kus 为语义先验，完成 role、字段、去重、关系目标与覆盖校验后写回；未从零逐行复读原文，机械覆盖与语义先验边界见本包。"
+  },
+  "outputs": {
+    "units_written": [
+      "persons/karl-benz.md",
+      "persons/gottlieb-daimler.md",
+      "persons/henry-ford.md",
+      "persons/wright-brothers.md",
+      "works/wright-flyer.md",
+      "persons/hermann-muthesius.md",
+      "publications/das-englische-haus.md",
+      "persons/henry-van-de-velde.md",
+      "publications/das-plakat.md",
+      "persons/lucian-bernhard.md",
+      "terms/sachplakat.md",
+      "works/priester-match-poster.md",
+      "persons/frederick-taylor.md",
+      "procedures/scientific-management.md",
+      "events/newark-modern-german-applied-arts-exhibition.md",
+      "persons/frank-pick.md",
+      "persons/edward-johnston.md",
+      "works/johnston-railway-type.md",
+      "institutions/design-and-industries-association.md",
+      "persons/paul-poiret.md",
+      "persons/le-corbusier.md",
+      "persons/maria-montessori.md",
+      "works/montessori-materials.md",
+      "persons/camillo-olivetti.md",
+      "institutions/olivetti.md"
+    ],
+    "enriched_units": [
+      "ford-model-t",
+      "deutscher-werkbund",
+      "aeg",
+      "peter-behrens",
+      "london-underground"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:21bf861e2632cd130bc4a14035ddd9ef7abca94fa7af0eaa4c8e5359aa9dcf2e",
+    "semantic-units.jsonl": "sha256:1e498f9365334bdeab214ac712bb9c8d84b662ad6ac96903484a6c4b9ec2f574",
+    "candidate-ledger.jsonl": "sha256:d7f88d17869d0f6dbc44389044fd9c46d1df1fbb38ae57f155c69a37e7e4b48e",
+    "summary.md": "sha256:abf49ec5ed2dbefb6ed82085c8a23ff816492c6417a9d920f50e0d013cf13ff8"
+  }
+}

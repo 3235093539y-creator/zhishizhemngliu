@@ -123,7 +123,9 @@ def normalize_source_count(value: object) -> int | None:
 
 def collect(paths: list[Path] | None = None) -> list[Unit]:
     units: list[Unit] = []
-    candidates = paths if paths is not None else sorted(UNITS.rglob("*.md"))
+    candidates = paths if paths is not None else sorted(
+        p for p in UNITS.rglob("*.md") if p.name != "README.md"
+    )
     connected: set[str] = set()
     if RELATION_INDEX.is_file():
         relation_rows = yaml.safe_load(RELATION_INDEX.read_text(encoding="utf-8")) or []

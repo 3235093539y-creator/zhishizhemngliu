@@ -1,0 +1,26 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2020-margolin-whd1-ch01-prehistory",
+      "records": 30,
+      "new": 24,
+      "merged": 6,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch09-exhibition-era-britain",
+      "records": 30,
+      "new": 18,
+      "merged": 12,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-margolin-whd1-ch17-euro-american-modern",
+      "records": 30,
+      "new": 25,
+      "merged": 5,
+      "dangling": []
+    }
+  ]
+}

@@ -40,6 +40,7 @@
       "Bash(python 05-scripts/hierarchy_stress_test.py *)",
       "Bash(python 05-scripts/migrate_ku_fields.py *)",
       "Bash(python 05-scripts/apply_hierarchy_assignments.py *)",
+      "Bash(python 05-scripts/apply_unit_candidates.py *)",
       "Bash(python 05-scripts/run_sync_closure.py *)",
       "Bash(git push *)"
     ],
