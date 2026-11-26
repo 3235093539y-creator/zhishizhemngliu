@@ -10,6 +10,8 @@ tags:
 - 第28章
 - person
 - other
+- 设计美学（Aesthetics）
+- architect
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
   location: 第26章 斯堪的纳维亚（行 193-193）
@@ -39,14 +41,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 60-60）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -122,3 +131,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+5. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。

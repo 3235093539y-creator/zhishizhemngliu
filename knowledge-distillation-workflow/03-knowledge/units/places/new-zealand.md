@@ -21,6 +21,9 @@ tags:
 - 待人工统一口径
 - 边界例举
 - 第37章
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- place
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
   location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
@@ -36,14 +39,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
     chapter_id: ch31-commonwealth
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 105-105）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 disambiguation: place / polity
 relations:
@@ -94,3 +105,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+3. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。

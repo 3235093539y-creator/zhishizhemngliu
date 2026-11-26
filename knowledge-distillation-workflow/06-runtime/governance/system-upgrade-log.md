@@ -156,3 +156,12 @@
 - **外部证据**：Wikipedia EN 120 目标，40 条 strong apply；109 个 KU 为 `partially_verified`/L1。
 - **验证**：3/3 处理包 valid；字段错误 0；层级 6,628/6,628；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计 333 项（标题格式/跨类型/重复标题债务）。
 - **报告**：`04-processing/reports/distill-batch-06.md`。
+
+## v8.2 知识蒸馏 Batch D7：其余五篇设计史文献（2026-11-26）
+
+- **范围**：2010 Cross、2013 Lees-Maffei & Huppatz、2016 Lees-Maffei、2016 Palmer & Dodson、2017 Lees-Maffei；1,010 条正文候选。
+- **写回**：711 新建、298 合并；KU 总数 6,628→7,339；关系 13,215→14,339。
+- **来源**：五篇原文复制到 `02-sources/`，registry 累计 43 条；参考文献作者/书目不建卡。
+- **外部证据**：Wikipedia EN 120 目标，47 条 strong apply；110 个 KU 为 `partially_verified`/L1。
+- **验证**：5/5 处理包 valid；字段错误 0；层级 7,339/7,339；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计 395 标题格式 + 59 跨类型 + 4 重复标题。
+- **报告**：`04-processing/reports/distill-batch-07.md`。

@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 sub_type: artist_group
 tags:
@@ -25,6 +27,9 @@ tags:
 - institution
 - Vienna Secession、Secession、分离派
 - Vienna Secession
+- 设计美学（Aesthetics）
+- movement
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第12章。
   location: 第12章（分析文档 §15.1/§15.2；原文定位待补）
@@ -68,14 +73,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
     chapter_id: ch18-avant-garde
     chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 57-57）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 ---
 
@@ -97,7 +109,7 @@ evidence_status: source_backed
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_institution
-- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -118,3 +130,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
 5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
 6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+7. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。

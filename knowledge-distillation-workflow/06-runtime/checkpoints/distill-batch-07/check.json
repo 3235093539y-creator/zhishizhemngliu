@@ -1,0 +1,40 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2010-cross-developing-design-as-a-discipline",
+      "records": 207,
+      "new": 155,
+      "merged": 52,
+      "dangling": []
+    },
+    {
+      "doc_id": "2013-lees-maffei-huppatz-why-design-history",
+      "records": 410,
+      "new": 330,
+      "merged": 80,
+      "dangling": []
+    },
+    {
+      "doc_id": "2016-lees-maffei-design-history-state-of-the-art",
+      "records": 109,
+      "new": 79,
+      "merged": 30,
+      "dangling": []
+    },
+    {
+      "doc_id": "2016-palmer-dodson-aesthetics",
+      "records": 204,
+      "new": 137,
+      "merged": 67,
+      "dangling": []
+    },
+    {
+      "doc_id": "2017-lees-maffei-design-history-at-40",
+      "records": 80,
+      "new": 64,
+      "merged": 16,
+      "dangling": []
+    }
+  ]
+}

@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/industrial-production-and-craft.md
   role: geographical_context
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
 hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 sub_type: country
 tags:
@@ -22,6 +24,9 @@ tags:
 - 边界例举
 - 第2章
 - 第35章
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- place
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
   location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
@@ -72,14 +77,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 107-109）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: places/jingdezhen.md
@@ -118,7 +131,7 @@ relations:
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: geographical_context
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -140,3 +153,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
 6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
 7. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+8. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。

@@ -304,3 +304,43 @@ sources:
   independence_group: paper_2009-lees-maffei-production-consumption-mediation
   status: ingested
   added_date: '2026-11-26'
+- path: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+  doc_id: 2010-cross-developing-design-as-a-discipline
+  citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.'
+  sha256: a8d4dd90d811f73af0baa1e4343544591fcd9aba3bdcf957a52821de9ae941e3
+  language: en
+  independence_group: paper_2010-cross-developing-design-as-a-discipline
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+  doc_id: 2016-palmer-dodson-aesthetics
+  citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).'
+  sha256: 6f5839ebc64ad3eb71c04cee9078cc70db22e8cd2d163e4122dced63cf797936
+  language: en
+  independence_group: paper_2016-palmer-dodson-aesthetics
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+  doc_id: 2016-lees-maffei-design-history-state-of-the-art
+  citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.'
+  sha256: 9c2f02d9ee8b1cc2a4fddaabc64a853dd4f0710df78dcf29e6e5e0f0e3180803
+  language: en
+  independence_group: paper_2016-lees-maffei-design-history-state-of-the-art
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+  doc_id: 2013-lees-maffei-huppatz-why-design-history
+  citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).
+  sha256: 126c863dead6223ec1d0809902efab9bd9e99464593c79bbe2f80625588c5743
+  language: en
+  independence_group: paper_2013-lees-maffei-huppatz-why-design-history
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+  doc_id: 2017-lees-maffei-design-history-at-40
+  citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).'
+  sha256: c9e02e11d8e17090c73eecd4b528e86272555c303ae5405cea0c4f2f3922deed
+  language: en
+  independence_group: paper_2017-lees-maffei-design-history-at-40
+  status: ingested
+  added_date: '2026-11-26'

@@ -11,6 +11,10 @@ tags:
 - 第14章
 - 第16章
 - 第28章
+- 设计美学（Aesthetics）
+- designer
+- institution
+- company
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 5-5）
@@ -138,14 +142,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 57-57）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 70-70）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 94-94）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 18
+source_count: 21
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 11
+version: 13
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -160,6 +185,8 @@ topic_memberships:
   role: key_person
 - topic: topics/design-definition-boundary.md
   role: historical_context
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 relations:
 - target: persons/john-ruskin.md
   relation_type: influenced_by
@@ -232,7 +259,7 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-definition-boundary.md（key_person）；topics/industrial-production-and-craft.md（key_person）；topics/design-definition-boundary.md（historical_context）
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-definition-boundary.md（key_person）；topics/industrial-production-and-craft.md（key_person）；topics/design-definition-boundary.md（historical_context）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -269,3 +296,4 @@ translation_status: source_established
 16. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
 17. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
 18. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+21. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。

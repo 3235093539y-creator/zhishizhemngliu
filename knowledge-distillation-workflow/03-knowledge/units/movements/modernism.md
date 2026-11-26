@@ -30,6 +30,9 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
 - design_movement
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- 设计美学（Aesthetics）
+- 设计史四十年导论（Introduction to Design History at 40）
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -101,14 +104,44 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 27-27）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 35-35）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 62-62）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 31-31）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 14
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 9
 evidence_status: source_backed
 relations:
 - target: institutions/union-des-artistes-modernes.md
@@ -176,3 +209,6 @@ relations:
 6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
 8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 10. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+12. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+13. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+14. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。

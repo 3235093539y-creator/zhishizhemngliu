@@ -7,6 +7,9 @@ tags:
 - 香港
 - 出口制造
 - 月份牌
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- place
+- region
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
   location: 第34章 亚洲：印度、缅甸及其他地区（行 10-10）
@@ -22,14 +25,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
     chapter_id: ch34-asia-india-burma
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 107-107）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -37,6 +48,8 @@ primary_theme: D.1
 role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: geographical_context
+- topic: topics/design-under-political-economy.md
   role: geographical_context
 relations:
 - target: places/united-kingdom.md
@@ -72,9 +85,8 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: geographical_context
-- topic_memberships: topics/print-and-exhibition-culture.md（geographical_context）
+- topic_memberships: topics/print-and-exhibition-culture.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [英国（United Kingdom）](../places/united-kingdom.md)（统治者为：英国统治期间延续创业历史）
@@ -91,3 +103,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+3. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。

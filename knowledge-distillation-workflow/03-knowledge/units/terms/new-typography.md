@@ -7,6 +7,9 @@ tags:
 - 版式设计
 - 先锋派
 - 无衬线
+- 设计史四十年导论（Introduction to Design History at 40）
+- movement
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 166-166）
@@ -64,14 +67,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 31-31）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 33-33）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -79,6 +96,8 @@ primary_theme: D.1
 role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
 - target: persons/laszlo-moholy-nagy.md
@@ -136,7 +155,7 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）
+- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -163,3 +182,4 @@ translation_status: source_established
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
 8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+10. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。

@@ -2,9 +2,12 @@
 title: 巴德研究中心（Bard Graduate Center）
 name_en: Bard Graduate Center
 type: institution
-sub_type: "research_body"
+sub_type: research_body
 tags:
 - 设计史研究
+- 设计史：学科现状（Design History：The State of the Art）
+- institution
+- research_body
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 31-31）
@@ -13,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 97-97）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -28,6 +38,8 @@ primary_theme: A.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
+  role: key_institution
+- topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations: []
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -51,9 +63,8 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-history-institutionalization.md（key_institution）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
@@ -68,3 +79,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。

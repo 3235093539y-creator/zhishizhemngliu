@@ -2,10 +2,20 @@
 title: 《工业设计》（Industrial Design）
 name_en: Industrial Design
 type: publication
-sub_type: "textbook"
+sub_type: textbook
 tags:
 - 教材
 - 工业设计史
+- 把设计发展为一门学科（Developing Design as a Discipline）
+- term
+- profession
+- period
+- era，候选
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- publication
+- monograph
+- discipline
+- 设计美学（Aesthetics）
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 31-31）
@@ -14,14 +24,75 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 77-77）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 85-85）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 25-25）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 213-213）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 89-89）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 91-91）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 95-95）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 55-55）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 9
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -30,6 +101,12 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: source_publication
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: historical_context
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: persons/john-heskett.md
   relation_type: authored_by
@@ -59,9 +136,8 @@ name_zh: 《工业设计》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/design-history-institutionalization.md（source_publication）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（source_publication）；topics/industrial-production-and-craft.md（term_anchor）；topics/industrial-production-and-craft.md（historical_context）；topics/print-and-exhibition-culture.md（key_publication）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [约翰·赫斯克特（John Heskett）](../persons/john-heskett.md)（作者为：作者）
@@ -77,3 +153,6 @@ name_zh: 《工业设计》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+3. Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。
+5. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+9. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。

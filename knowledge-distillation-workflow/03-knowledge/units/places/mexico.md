@@ -34,7 +34,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-26
 review_due: '2027-11-11'
-version: 7
+version: 8
 evidence_status: partially_verified
 disambiguation: "place / polity"
 verification_level: L1

@@ -2,9 +2,12 @@
 title: 巴塞罗那（Barcelona）
 name_en: Barcelona
 type: place
-sub_type: "city"
+sub_type: city
 tags:
 - 地理上下文
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- place
+- city
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-33）
@@ -13,14 +16,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 87-87）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -28,6 +39,8 @@ primary_theme: A.1
 role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
+  role: geographical_context
+- topic: topics/design-under-political-economy.md
   role: geographical_context
 relations: []
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -48,9 +61,8 @@ hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: geographical_context
-- topic_memberships: topics/design-history-institutionalization.md（geographical_context）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
@@ -65,3 +77,4 @@ hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。

@@ -1,0 +1,6391 @@
+meta:
+  doc_id: 2016-palmer-dodson-aesthetics
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 设计美学（Aesthetics）
+  pkg_file: 2016-palmer-dodson-aesthetics.md
+  file_prefix: paper
+  citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).'
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 20
+  - Clifford, James. The Predicament of Cult
+- - 40
+  - McKendrick, Neil, John Brewer, and J. H.
+- - 52
+  - 'Stevens, Anthony. Archetype Revisited: A'
+- - 60
+  - '## History and Theory'
+- - 80
+  - 第 61 行起
+- - 97
+  - 第 81 行起
+- - 100
+  - '## BIBLIOGRAPHY'
+- - 120
+  - 第 101 行起
+- - 140
+  - 第 121 行起
+- - 160
+  - 第 141 行起
+- - null
+  - 第 161 行起
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: '自动压缩：Clifford, James. The Predicament of Cult；McKendrick, Neil, John Brewer, and J. H.。Clifford, James. The Predicament of Culture: Twentieth-Century Ethnography, Literature, and Art. Cambridge, Mass.: Harva'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: '自动压缩：Stevens, Anthony. Archetype Revisited: A；## History and Theory。Stevens, Anthony. Archetype Revisited: An Updated Natural History of the Self. London: Routledge, 2002.  Whitford, Frank'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: 自动压缩：第 61 行起；第 81 行起。 The uncompromising formalism of the high modernists at the Bauhaus school in Germany was adapted in turn by those who s
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: '自动压缩：## BIBLIOGRAPHY；第 101 行起。## BIBLIOGRAPHY  Adamson, Glenn, Giorgio Riello, and Sarah Teasley, eds. Global Design History. Abingdon, U.K.: Routledg'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - paper-b09
+  - paper-b10
+  summary: '自动压缩：第 121 行起；第 141 行起。 Frank, Isabelle, ed. The Theory of Decorative Art: An Anthology of European and American Writings, 1750–1940. New Haven'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - paper-b11
+  summary: '自动压缩：第 161 行起。 Venturi, Robert, Denise Scott-Brown, and Steven Izenour. Learning from Las Vegas: The Forgotten Symbolism of Architectu'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: william-morris
+  title: 威廉·莫里斯（William Morris）
+  en: William Morris
+  sub: designer
+  desc: 英国设计师、社会主义者，工艺美术运动代表；其公司另见 institution
+  core:
+  - - 原文别名
+    - Morris, William; William Morris
+  - - 报告判定
+    - person（designer / theorist）
+  - - 来源
+    - 正文 L57, L70；See also L94
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - designer
+  src:
+  - - 57
+    - 57
+  - - 70
+    - 70
+  - - 94
+    - 94
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: walter-gropius
+  title: 沃尔特·格罗皮乌斯（Walter Gropius）
+  en: Walter Gropius
+  sub: architect
+  desc: 包豪斯校长、现代主义建筑师
+  core:
+  - - 原文别名
+    - Gropius
+  - - 报告判定
+    - person（architect / educator）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - architect
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: raymond-loewy
+  title: 雷蒙德·罗维（Raymond Loewy）
+  en: Raymond Loewy
+  sub: industrial_designer
+  desc: 美国工业设计师、顾问设计师，以 styling/restyling 著称
+  core:
+  - - 原文别名
+    - Loewy; Raymond Loewy
+  - - 报告判定
+    - person（industrial_designer）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - industrial_designer
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: alvar-aalto
+  title: 阿尔瓦·阿尔托（Alvar Aalto）
+  en: Alvar Aalto
+  sub: architect
+  desc: 芬兰建筑师/设计师；茶推车设计者
+  core:
+  - - 原文别名
+    - Aalto Alvar
+  - - 报告判定
+    - person（architect / designer）
+  - - 来源
+    - 正文 L60（图注）
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - architect
+  src:
+  - - 60
+    - 60
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: charles-eames
+  title: 查尔斯·伊姆斯（Charles Eames）
+  en: Charles Eames
+  sub: designer
+  desc: 美国设计师；躺椅设计者之一
+  core:
+  - - 原文别名
+    - Charles Eames
+  - - 报告判定
+    - person（designer）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - designer
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ray-eames
+  title: 雷·伊姆斯（Ray Eames）
+  en: Ray Eames
+  sub: designer
+  desc: 美国设计师；躺椅设计者之一
+  core:
+  - - 原文别名
+    - Ray Eames
+  - - 报告判定
+    - person（designer）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - designer
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: carl-jacob-jucker
+  title: 卡尔·雅各布·尤克尔（Carl Jacob Jucker）
+  en: Carl Jacob Jucker
+  sub: designer
+  desc: 包豪斯灯具（Bauhaus-Light）设计者
+  core:
+  - - 原文别名
+    - Jucker; Carl Jacob Fucker（OCR）
+  - - 报告判定
+    - person（designer）
+  - - 来源
+    - 正文 L70；参考文献 L114
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - designer
+  src:
+  - - 70
+    - 70
+  - - 114
+    - 114
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: wilhelm-wagenfeld
+  title: 威廉·瓦根费尔德（Wilhelm Wagenfeld）
+  en: Wilhelm Wagenfeld
+  sub: designer
+  desc: 包豪斯灯具设计者
+  core:
+  - - 原文别名
+    - Wagenfeld
+  - - 报告判定
+    - person（designer）
+  - - 来源
+    - 正文 L70；参考文献 L114
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - designer
+  src:
+  - - 70
+    - 70
+  - - 114
+    - 114
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nikolaus-pevsner
+  title: 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  en: Nikolaus Pevsner
+  sub: theorist
+  desc: 设计史家；《现代设计先驱》作者，其"good design"价值判断影响深远
+  core:
+  - - 原文别名
+    - Pevsner
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L57, L70；参考文献 L31, L156
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 57
+    - 57
+  - - 70
+    - 70
+  - - 31
+    - 31
+  - - 156
+    - 156
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: daniel-miller
+  title: 丹尼尔·米勒（Daniel Miller）
+  en: Daniel Miller
+  sub: anthropologist
+  desc: 人类学家；批评设计史为"伪艺术史"
+  core:
+  - - 原文别名
+    - Miller; Daniel Miller
+  - - 报告判定
+    - person（anthropologist）
+  - - 来源
+    - 正文 L70；参考文献 L152
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - anthropologist
+  src:
+  - - 70
+    - 70
+  - - 152
+    - 152
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: john-a-walker
+  title: 约翰·A·沃克（John A. Walker）
+  en: John A. Walker
+  sub: theorist
+  desc: 设计史家；论收藏家鉴赏态度与手工艺
+  core:
+  - - 原文别名
+    - Walker; John A. Walker
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L55, L70；参考文献 L164
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 55
+    - 55
+  - - 70
+    - 70
+  - - 164
+    - 164
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: josiah-wedgwood
+  title: 乔赛亚·韦奇伍德（Josiah Wedgwood）
+  en: Josiah Wedgwood
+  sub: entrepreneur
+  desc: 陶艺家/企业家；以营销与皇家赞助推广产品
+  core:
+  - - 原文别名
+    - Wedgwood
+  - - 报告判定
+    - person（entrepreneur / ceramicist）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - entrepreneur
+  src:
+  - - 74
+    - 74
+  dim: E
+  theme: E.1
+  role: key_person
+  topics:
+  - - design-under-political-economy
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: robert-adam
+  title: 罗伯特·亚当（Robert Adam）
+  en: Robert Adam
+  sub: architect
+  desc: 建筑师、室内设计师
+  core:
+  - - 原文别名
+    - Robert Adam and his brothers
+  - - 报告判定
+    - person（architect / interior_designer）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - architect
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: francois-boucher
+  title: 弗朗索瓦·布歇（François Boucher）
+  en: François Boucher
+  sub: artist
+  desc: 画家；作为"绘画"对照例
+  core:
+  - - 原文别名
+    - Boucher
+  - - 报告判定
+    - person（artist）
+  - - 来源
+    - 正文 L72
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - artist
+  src:
+  - - 72
+    - 72
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: roland-barthes
+  title: 罗兰·巴特（Roland Barthes）
+  en: Roland Barthes
+  sub: theorist
+  desc: 结构主义/后结构主义理论家；"读者式/作者式"文本
+  core:
+  - - 原文别名
+    - Barthes; Barthes, Roland
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L78；See also L94
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 78
+    - 78
+  - - 94
+    - 94
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: michel-foucault
+  title: 米歇尔·福柯（Michel Foucault）
+  en: Michel Foucault
+  sub: philosopher
+  desc: 哲学家；影响设计史接受理论模型
+  core:
+  - - 原文别名
+    - Foucault
+  - - 报告判定
+    - person（philosopher）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - philosopher
+  src:
+  - - 78
+    - 78
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: bruno-latour
+  title: 布鲁诺·拉图尔（Bruno Latour）
+  en: Bruno Latour
+  sub: theorist
+  desc: 行动者网络理论（ANT）推广者
+  core:
+  - - 原文别名
+    - Latour; Bruno Latour
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 86
+    - 86
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kjetil-fallan
+  title: 谢蒂尔·法伦（Kjetil Fallan）
+  en: Kjetil Fallan
+  sub: theorist
+  desc: 设计史家；将 ANT 引入设计史
+  core:
+  - - 原文别名
+    - Fallan; Kjetil Fallan
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L76, L86；参考文献 L118
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 76
+    - 76
+  - - 86
+    - 86
+  - - 118
+    - 118
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: igor-kopytoff
+  title: 伊戈尔·科普托夫（Igor Kopytoff）
+  en: Igor Kopytoff
+  sub: anthropologist
+  desc: 人类学家；"物的传记"方法
+  core:
+  - - 原文别名
+    - Kopytoff
+  - - 报告判定
+    - person（anthropologist）
+  - - 来源
+    - 正文 L86；参考文献 L140
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - anthropologist
+  src:
+  - - 86
+    - 86
+  - - 140
+    - 140
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: robert-venturi
+  title: 罗伯特·文丘里（Robert Venturi）
+  en: Robert Venturi
+  sub: architect
+  desc: 建筑师/理论家；《向拉斯维加斯学习》第一作者
+  core:
+  - - 原文别名
+    - Venturi; Venturi et al.
+  - - 报告判定
+    - person（architect / theorist）
+  - - 来源
+    - 正文 L82；参考文献 L162
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - architect
+  src:
+  - - 82
+    - 82
+  - - 162
+    - 162
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: immanuel-kant
+  title: 伊曼努尔·康德（Immanuel Kant）
+  en: Immanuel Kant
+  sub: philosopher
+  desc: 哲学家；美学与感官之关联
+  core:
+  - - 原文别名
+    - Kant; Kant, Immanuel
+  - - 报告判定
+    - person（philosopher）
+  - - 来源
+    - 正文 L57；See also L94
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - philosopher
+  src:
+  - - 57
+    - 57
+  - - 94
+    - 94
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: paul-greenhalgh
+  title: 保罗·格林哈尔（Paul Greenhalgh）
+  en: Paul Greenhalgh
+  sub: theorist
+  desc: 设计史家；论新艺术的多地域形态
+  core:
+  - - 原文别名
+    - Greenhalgh; Paul Greenhalgh
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L57；参考文献 L126
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 57
+    - 57
+  - - 126
+    - 126
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nicolas-p-maffei
+  title: 尼古拉斯·P·马费伊（Nicolas P. Maffei）
+  en: Nicolas P. Maffei
+  sub: theorist
+  desc: 设计史家；论装饰艺术的多元影响
+  core:
+  - - 原文别名
+    - Maffei; Nicolas P. Maffei
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L57；参考文献 L148
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 57
+    - 57
+  - - 148
+    - 148
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: d-j
+  title: D. J. 哈帕茨（D. J. Huppatz）
+  en: D. J
+  sub: theorist
+  desc: 设计史家
+  core:
+  - - 原文别名
+    - Huppatz; D. J. Huppatz
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L55；参考文献 L134, L136
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 55
+    - 55
+  - - 134
+    - 134
+  - - 136
+    - 136
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: grace-lees-maffei
+  title: 格蕾丝·李斯-马费伊（Grace Lees-Maffei）
+  en: Grace Lees-Maffei
+  sub: theorist
+  desc: 设计史家；DESTRUCTION OF ART 条目作者（L166 署名）
+  core:
+  - - 原文别名
+    - Lees-Maffei; Grace Lees-Maffei
+  - - 报告判定
+    - person（theorist / historian）
+  - - 来源
+    - 正文 L55, L70, L72；参考文献 L136, L142, L144, L146；署名 L166
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 55
+    - 55
+  - - 70
+    - 70
+  - - 72
+    - 72
+  - - 136
+    - 136
+  - - 142
+    - 142
+  - - 144
+    - 144
+  - - 146
+    - 146
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jerry-palmer
+  title: 杰里·帕尔默（Jerry Palmer）
+  en: Jerry Palmer
+  sub: theorist
+  desc: Aesthetics / History and Theory 条目作者（L51 署名）；《设计与美学》编者
+  core:
+  - - 原文别名
+    - Palmer; Jerry Palmer
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L51, L68；参考文献 L29
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 51
+    - 51
+  - - 68
+    - 68
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: mo-dodson
+  title: 莫·多德森（Mo Dodson）
+  en: Mo Dodson
+  sub: theorist
+  desc: Aesthetics / History and Theory 条目作者（L51 署名）；《设计与美学》编者
+  core:
+  - - 原文别名
+    - Dodson; Mo Dodson
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L51, L68；参考文献 L29
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - theorist
+  src:
+  - - 51
+    - 51
+  - - 68
+    - 68
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: martin-warnke
+  title: 马丁·瓦尔恩克（Martin Warnke）
+  en: Martin Warnke
+  sub: art_historian
+  desc: 艺术史家；区分"自下/自上"的破坏圣像
+  core:
+  - - 原文别名
+    - Warnke; Martin Warnke
+  - - 报告判定
+    - person（art_historian）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - art_historian
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pope-julius-ii
+  title: 教皇尤利乌斯二世（Pope Julius II）
+  en: Pope Julius II
+  sub: politician
+  desc: 教皇；下令拆旧圣彼得建新堂
+  core:
+  - - 原文别名
+    - Julius II
+  - - 报告判定
+    - person（politician / patron）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - politician
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: constantine
+  title: 君士坦丁大帝（Constantine）
+  en: Constantine
+  sub: politician
+  desc: 罗马皇帝；旧圣彼得大教堂建造者
+  core:
+  - - 原文别名
+    - the emperor Constantine
+  - - 报告判定
+    - person（politician / patron）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - politician
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: akhenaten
+  title: 阿肯那顿（Akhenaten）
+  en: Akhenaten
+  sub: politician
+  desc: 埃及法老；推行一神教，其像与都城后被毁
+  core:
+  - - 原文别名
+    - Akhenaten
+  - - 报告判定
+    - person（politician）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - politician
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: domitian
+  title: 图密善（Domitian）
+  en: Domitian
+  sub: politician
+  desc: 罗马皇帝；受 damnatio memoriae
+  core:
+  - - 原文别名
+    - Domitian
+  - - 报告判定
+    - person（politician）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - person
+  - politician
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: bauhaus
+  title: 包豪斯（Bauhaus）
+  en: Bauhaus
+  sub: design_school
+  desc: 德国设计学校，现代主义形式主义代表
+  core:
+  - - 原文别名
+    - the Bauhaus school; Bauhaus in Germany
+  - - 报告判定
+    - institution（design_school）
+  - - 来源
+    - 正文 L62, L70, L72
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - design_school
+  src:
+  - - 62
+    - 62
+  - - 70
+    - 70
+  - - 72
+    - 72
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: william-morris
+  title: 威廉·莫里斯公司（William Morris & Co.）
+  en: William Morris
+  sub: company
+  desc: 莫里斯主持的装饰艺术公司/工坊
+  core:
+  - - 原文别名
+    - William Morris & Co.
+  - - 报告判定
+    - institution（company / design_firm）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - company
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: artec-finland
+  title: 阿尔泰克芬兰（Artec Finland）
+  en: Artec Finland
+  sub: company
+  desc: 芬兰家具/设计制造公司，阿尔托茶推车委托方
+  core:
+  - - 原文别名
+    - Artec Finland
+  - - 报告判定
+    - institution（company / manufacturer）
+  - - 来源
+    - 正文 L60（图注）
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - company
+  src:
+  - - 60
+    - 60
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: geffrye-museum
+  title: 杰弗瑞博物馆（Geffrye Museum）
+  en: Geffrye Museum
+  sub: museum
+  desc: 伦敦家居陈设博物馆，以线性房间展示风格变迁
+  core:
+  - - 原文别名
+    - Geffrye Museum
+  - - 报告判定
+    - institution（museum）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - museum
+  src:
+  - - 70
+    - 70
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: royal-mail
+  title: 英国皇家邮政（Royal Mail）
+  en: Royal Mail
+  sub: company
+  desc: 英国邮政机构，发行工业设计主题邮票
+  core:
+  - - 原文别名
+    - Royal Mail
+  - - 报告判定
+    - institution（company / government_body）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - company
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: u-s-postal-service
+  title: 美国邮政署（U.S. Postal Service）
+  en: U.S. Postal Service
+  sub: government_body
+  desc: 美国邮政机构，同上
+  core:
+  - - 原文别名
+    - U.S. Postal Service
+  - - 报告判定
+    - institution（government_body）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - government_body
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: canada-post
+  title: 加拿大邮政（Canada Post）
+  en: Canada Post
+  sub: company
+  desc: 加拿大邮政机构，同上
+  core:
+  - - 原文别名
+    - Canada Post
+  - - 报告判定
+    - institution（company / government_body）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - institution
+  - company
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: britain
+  title: 英国（Britain / United Kingdom）
+  en: Britain
+  sub: country
+  desc: 国家/地区（地理与学术地理）
+  core:
+  - - 原文别名
+    - Britain; United Kingdom; British
+  - - 报告判定
+    - place（country / region）
+  - - 来源
+    - 正文 L57, L62, L72, L78
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - country
+  src:
+  - - 57
+    - 57
+  - - 62
+    - 62
+  - - 72
+    - 72
+  - - 78
+    - 78
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-states
+  title: 美国（United States）
+  en: United States
+  sub: country
+  desc: 国家（地理）
+  core:
+  - - 原文别名
+    - United States; America; U.S.
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L57, L62
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - country
+  src:
+  - - 57
+    - 57
+  - - 62
+    - 62
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: germany
+  title: 德国（Germany）
+  en: Germany
+  sub: country
+  desc: 国家（地理）
+  core:
+  - - 原文别名
+    - Germany; German
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - country
+  src:
+  - - 62
+    - 62
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: europe
+  title: 欧洲（Europe）
+  en: Europe
+  sub: region
+  desc: 区域
+  core:
+  - - 原文别名
+    - Europe
+  - - 报告判定
+    - place（region）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - region
+  src:
+  - - 57
+    - 57
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: france
+  title: 法国（France）
+  en: France
+  sub: country
+  desc: 国家（地理）
+  core:
+  - - 原文别名
+    - France; French
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L78, L176
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - country
+  src:
+  - - 78
+    - 78
+  - - 176
+    - 176
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: london
+  title: 伦敦（London）
+  en: London
+  sub: city
+  desc: 城市；杰弗瑞博物馆所在
+  core:
+  - - 原文别名
+    - London
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - city
+  src:
+  - - 70
+    - 70
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: rome
+  title: 罗马（Rome）
+  en: Rome
+  sub: city
+  desc: 城市；圣彼得大教堂所在
+  core:
+  - - 原文别名
+    - Rome
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - city
+  src:
+  - - 172
+    - 172
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: rheims
+  title: 兰斯（Rheims）
+  en: Rheims
+  sub: city
+  desc: 法国城市；兰斯大教堂所在
+  core:
+  - - 原文别名
+    - Rheims, France
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - city
+  src:
+  - - 176
+    - 176
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: finland
+  title: 芬兰（Finland）
+  en: Finland
+  sub: country
+  desc: 国家（地理）
+  core:
+  - - 原文别名
+    - Finland
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L60
+  tags:
+  - 设计美学（Aesthetics）
+  - place
+  - country
+  src:
+  - - 60
+    - 60
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: tea-trolley
+  title: 阿尔托茶推车（Tea trolley）
+  en: Tea trolley
+  sub: furniture
+  desc: 层压木茶推车，1936 年为 Artec Finland 设计
+  core:
+  - - 原文别名
+    - Tea trolley (laminated wood)
+  - - 报告判定
+    - work（furniture）
+  - - 来源
+    - 正文 L60（图注）
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - furniture
+  src:
+  - - 60
+    - 60
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: eames-lounge-chair
+  title: 伊姆斯躺椅（Eames Lounge Chair）
+  en: Eames Lounge Chair
+  sub: furniture
+  desc: 查尔斯与雷·伊姆斯设计的标志性座椅
+  core:
+  - - 原文别名
+    - '"Lounge Chair"'
+  - - 报告判定
+    - work（furniture）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - furniture
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: bauhaus-light
+  title: 包豪斯灯（Bauhaus-Light）
+  en: Bauhaus-Light
+  sub: product
+  desc: 尤克尔与瓦根费尔德设计的包豪斯灯具
+  core:
+  - - 原文别名
+    - Bauhaus-Light
+  - - 报告判定
+    - work（product）
+  - - 来源
+    - 正文 L70；参考文献 L114
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - product
+  src:
+  - - 70
+    - 70
+  - - 114
+    - 114
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: wedgwood-s-copy-of-the-portland-vase
+  title: 韦奇伍德仿波特兰花瓶（Wedgwood's copy of the Portland vase）
+  en: Wedgwood's copy of the Portland vase
+  sub: vessel
+  desc: 韦奇伍德仿制的波特兰花瓶，置于陈列室供购票观看
+  core:
+  - - 原文别名
+    - Portland vase; his copy of the Portland vase
+  - - 报告判定
+    - work（vessel / glass）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - vessel
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: new-saint-peter-s-basilica
+  title: 新圣彼得大教堂（New Saint Peter's Basilica）
+  en: New Saint Peter's Basilica
+  sub: architecture
+  desc: 罗马，16 世纪，尤利乌斯二世兴建
+  core:
+  - - 原文别名
+    - new Saint Peter's Basilica
+  - - 报告判定
+    - work（architecture）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - architecture
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: old-saint-peter-s-basilica
+  title: 旧圣彼得大教堂（Old Saint Peter's Basilica）
+  en: Old Saint Peter's Basilica
+  sub: architecture
+  desc: 罗马，君士坦丁 4 世纪建，后被拆
+  core:
+  - - 原文别名
+    - old Saint Peter's Basilica
+  - - 报告判定
+    - work（architecture）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - architecture
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: rheims-cathedral
+  title: 兰斯大教堂（Rheims Cathedral）
+  en: Rheims Cathedral
+  sub: architecture
+  desc: 法国兰斯大教堂，一战中被轰炸
+  core:
+  - - 原文别名
+    - the cathedral in Rheims
+  - - 报告判定
+    - work（architecture）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - work
+  - architecture
+  src:
+  - - 176
+    - 176
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: birth-of-a-consumer-society
+  title: 《消费社会的诞生》（The Birth of a Consumer Society）
+  en: Birth of a Consumer Society
+  sub: monograph
+  desc: 麦克肯德里克等合著
+  core:
+  - - 原文别名
+    - McKendrick, Brewer, and Plumb 1982 / 1983
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L21, L150；正文 L74 引注
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 21
+    - 21
+  - - 150
+    - 150
+  - - 74
+    - 74
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: arts-and-crafts-movement
+  title: 《工艺美术运动》（The Arts and Crafts Movement）
+  en: Arts and Crafts Movement
+  sub: monograph
+  desc: 内勒著
+  core:
+  - - 原文别名
+    - Naylor 1971
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L25；正文 L57 引注
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 25
+    - 25
+  - - 57
+    - 57
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-and-aesthetics
+  title: 《设计与美学》（Design and Aesthetics）
+  en: Design and Aesthetics
+  sub: monograph
+  desc: 帕尔默、多德森编，本条所在文集
+  core:
+  - - 原文别名
+    - Palmer and Dodson 1996
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L29；正文 L68
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 29
+    - 29
+  - - 68
+    - 68
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: pioneers-of-modern-design
+  title: 《现代设计先驱》（Pioneers of Modern Design）
+  en: Pioneers of Modern Design
+  sub: monograph
+  desc: 佩夫斯纳著；从莫里斯到格罗皮乌斯
+  core:
+  - - 原文别名
+    - Pevsner [1936] 1991 / 2005
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L31, L156；正文 L57, L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 31
+    - 31
+  - - 156
+    - 156
+  - - 57
+    - 57
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: global-design-history
+  title: 《全球设计史》（Global Design History）
+  en: Global Design History
+  sub: monograph
+  desc: 亚当森、里埃洛、蒂斯利编
+  core:
+  - - 原文别名
+    - Adamson, Riello, and Teasley 2011
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L100；正文 L90
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 100
+    - 100
+  - - 90
+    - 90
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: view-from-the-interior
+  title: 《来自内部的视角：女性主义、女性与设计》（A View from the Interior）
+  en: View from the Interior
+  sub: monograph
+  desc: 阿特菲尔德、柯克姆编
+  core:
+  - - 原文别名
+    - Attfield and Kirkham 1989
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L102；正文 L80
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 102
+    - 102
+  - - 80
+    - 80
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: in-good-shape
+  title: 《形状良好：1900–1960 年工业产品的风格》（In Good Shape）
+  en: In Good Shape
+  sub: monograph
+  desc: 贝利著，塑造"好设计"正典
+  core:
+  - - 原文别名
+    - Bayley 1979
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L104；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 104
+    - 104
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: made-in-patriarchy
+  title: 〈父权制制造——重做〉（"Made in Patriarchy—A Reworking"）
+  en: Made in Patriarchy
+  sub: article
+  desc: 巴克利论文，收入《设计与女性主义》
+  core:
+  - - 原文别名
+    - Buckley 1999
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L106；正文 L84
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 106
+    - 106
+  - - 84
+    - 84
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: object-reader
+  title: 《物读本》（The Object Reader）
+  en: Object Reader
+  sub: monograph
+  desc: 坎德林、吉恩斯编
+  core:
+  - - 原文别名
+    - Candlin and Guins 2009
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L108；正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 108
+    - 108
+  - - 86
+    - 86
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: towards-post-modernism
+  title: 《走向后现代主义：1851 年以来的装饰艺术与设计》（Towards Post-modernism）
+  en: Towards Post-modernism
+  sub: monograph
+  desc: 柯林斯著
+  core:
+  - - 原文别名
+    - Collins 1987
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L110；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 110
+    - 110
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: meanings-of-modern-design
+  title: 《现代设计的含义》（The Meanings of Modern Design）
+  en: Meanings of Modern Design
+  sub: monograph
+  desc: 多默著，论"高雅设计"
+  core:
+  - - 原文别名
+    - Dormer 1990
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L112；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 112
+    - 112
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: bauhaus-light-2
+  title: 《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）
+  en: Bauhaus-Light
+  sub: monograph
+  desc: 德罗斯特著
+  core:
+  - - 原文别名
+    - Droste 1997
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L114；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 114
+    - 114
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: eames-lounge-chair-2
+  title: 《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair）
+  en: Eames Lounge Chair
+  sub: monograph
+  desc: 艾德尔伯格等合著
+  core:
+  - - 原文别名
+    - Eidelberg et al. 2006
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L116；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 116
+    - 116
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history
+  title: '《设计史：理解理论与方法》（Design History: Understanding Theory and Method）'
+  en: Design History
+  sub: monograph
+  desc: 法伦著
+  core:
+  - - 原文别名
+    - Fallan 2010
+  - - 报告判定
+    - publication（monograph / textbook）
+  - - 来源
+    - 参考文献 L118；正文 L76, L86
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 118
+    - 118
+  - - 76
+    - 76
+  - - 86
+    - 86
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: anti-aesthetic
+  title: 《反美学：后现代文化论文集》（The Anti-Aesthetic）
+  en: Anti-Aesthetic
+  sub: monograph
+  desc: 福斯特编
+  core:
+  - - 原文别名
+    - Foster 1983
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L120；正文 L84
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 120
+    - 120
+  - - 84
+    - 84
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: theory-of-decorative-art
+  title: 《装饰艺术理论：1750–1940 年欧美文选》（The Theory of Decorative Art）
+  en: Theory of Decorative Art
+  sub: monograph
+  desc: 弗兰克编
+  core:
+  - - 原文别名
+    - Frank 2000
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L122；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 122
+    - 122
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-futuring
+  title: 《设计未来：可持续性、伦理与新实践》（Design Futuring）
+  en: Design Futuring
+  sub: monograph
+  desc: 弗莱著
+  core:
+  - - 原文别名
+    - Fry 2008
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L124；正文 L66
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 124
+    - 124
+  - - 66
+    - 66
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: art-nouveau
+  title: 《新艺术 1890–1920》（Art Nouveau, 1890–1920）
+  en: Art Nouveau
+  sub: monograph
+  desc: 格林哈尔编
+  core:
+  - - 原文别名
+    - Greenhalgh 2000
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L126；正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 126
+    - 126
+  - - 57
+    - 57
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: retro
+  title: '《复古：复兴的文化》（Retro: The Culture of Revival）'
+  en: Retro
+  sub: monograph
+  desc: 古菲著
+  core:
+  - - 原文别名
+    - Guffey 2006
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L128；正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 128
+    - 128
+  - - 64
+    - 64
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-culture-reader
+  title: 《设计文化读本》（The Design Culture Reader）
+  en: Design Culture Reader
+  sub: monograph
+  desc: 海摩尔编
+  core:
+  - - 原文别名
+    - Highmore 2009
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L130；正文 L88
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 130
+    - 130
+  - - 88
+    - 88
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: new-cultural-history
+  title: 《新文化史》（The New Cultural History）
+  en: New Cultural History
+  sub: monograph
+  desc: 亨特编
+  core:
+  - - 原文别名
+    - Hunt 1989
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L132；正文 L76
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 132
+    - 132
+  - - 76
+    - 76
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cave
+  title: '〈洞穴：书写设计史〉（"The Cave: Writing Design History"）'
+  en: Cave
+  sub: article
+  desc: 哈帕茨论文，刊《创意实践写作杂志》3(2)
+  core:
+  - - 原文别名
+    - Huppatz 2010
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L134；正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 134
+    - 134
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: why-design-history
+  title: 〈设计史何为？多国视角下的领域现状与目的〉（"Why Design History?"）
+  en: Why Design History
+  sub: article
+  desc: 论文，刊《艺术与人文高等教育》12(3)
+  core:
+  - - 原文别名
+    - Huppatz and Lees-Maffei 2013
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L136；正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 136
+    - 136
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: postmodernism
+  title: 《后现代主义，或晚期资本主义的文化逻辑》（Postmodernism…）
+  en: Postmodernism
+  sub: monograph
+  desc: 詹姆逊著
+  core:
+  - - 原文别名
+    - Jameson 1991
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L138；正文 L84
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 138
+    - 138
+  - - 84
+    - 84
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cultural-biography-of-things
+  title: 〈物的文化传记：作为过程的商品化〉（"The Cultural Biography of Things"）
+  en: Cultural Biography of Things
+  sub: article
+  desc: 科普托夫论文，收入《物的社会生命》
+  core:
+  - - 原文别名
+    - Kopytoff 1986
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L140；正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 140
+    - 140
+  - - 86
+    - 86
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: production-consumption-mediation-paradigm
+  title: 〈生产—消费—中介范式〉（"The Production-Consumption-Mediation Paradigm"）
+  en: Production-Consumption-Mediation Paradigm
+  sub: article
+  desc: 论文，刊《设计史杂志》22(4)
+  core:
+  - - 原文别名
+    - Lees-Maffei 2009
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L142；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 142
+    - 142
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: iconic-designs
+  title: 《标志性设计：50 件物的 50 个故事》（Iconic Designs）
+  en: Iconic Designs
+  sub: monograph
+  desc: 李斯-马费伊编
+  core:
+  - - 原文别名
+    - Lees-Maffei 2014
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L144；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 144
+    - 144
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-reader
+  title: 《设计史读本》（The Design History Reader）
+  en: Design History Reader
+  sub: monograph
+  desc: 李斯-马费伊、豪兹编
+  core:
+  - - 原文别名
+    - Lees-Maffei and Houze 2010
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L146；正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 146
+    - 146
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: search-for-an-american-design-aesthetic
+  title: 〈美国设计美学的追寻：从装饰艺术到流线型〉（"The Search for an American Design Aesthetic"）
+  en: Search for an American Design Aesthetic
+  sub: article
+  desc: 马费伊论文，收入《装饰艺术 1910–1939》
+  core:
+  - - 原文别名
+    - Maffei 2003
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L148；正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - article
+  src:
+  - - 148
+    - 148
+  - - 57
+    - 57
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: material-culture-and-mass-consumption
+  title: 《物质文化与大众消费》（Material Culture and Mass Consumption）
+  en: Material Culture and Mass Consumption
+  sub: monograph
+  desc: 米勒著
+  core:
+  - - 原文别名
+    - Miller 1987
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L152；正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 152
+    - 152
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: bauhaus-reassessed
+  title: 《包豪斯再评估：来源与设计理论》（The Bauhaus Reassessed）
+  en: Bauhaus Reassessed
+  sub: monograph
+  desc: 内勒著
+  core:
+  - - 原文别名
+    - Naylor 1985
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L154；正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 154
+    - 154
+  - - 57
+    - 57
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: from-matt-black-to-memphis
+  title: 《从哑光黑到孟菲斯再回来：〈蓝图〉杂志文选》（From Matt Black to Memphis…）
+  en: From Matt Black to Memphis
+  sub: monograph
+  desc: 苏季奇编，1980 年代设计评论文选
+  core:
+  - - 原文别名
+    - Sudjic 1989
+  - - 报告判定
+    - publication（monograph / anthology）
+  - - 来源
+    - 参考文献 L158；正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 158
+    - 158
+  - - 64
+    - 64
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sustainable-design-reader
+  title: 《可持续设计读本》（The Sustainable Design Reader）
+  en: Sustainable Design Reader
+  sub: monograph
+  desc: 汤金怀斯、洛佩斯编
+  core:
+  - - 原文别名
+    - Tonkinwise and Lopes 2014
+  - - 报告判定
+    - publication（monograph / edited volume）
+  - - 来源
+    - 参考文献 L160；正文 L90
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 160
+    - 160
+  - - 90
+    - 90
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: learning-from-las-vegas
+  title: 《向拉斯维加斯学习》（Learning from Las Vegas）
+  en: Learning from Las Vegas
+  sub: monograph
+  desc: 文丘里等合著，反现代主义设计教条
+  core:
+  - - 原文别名
+    - Venturi, Scott-Brown, and Izenour [1972] 1977
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L162；正文 L82
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 162
+    - 162
+  - - 82
+    - 82
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-and-the-history-of-design
+  title: 《设计史与设计的历史》（Design History and the History of Design）
+  en: Design History and the History of Design
+  sub: monograph
+  desc: 沃克著
+  core:
+  - - 原文别名
+    - Walker 1989
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L164；正文 L55, L70
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - monograph
+  src:
+  - - 164
+    - 164
+  - - 55
+    - 55
+  - - 70
+    - 70
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: coldstream-reports
+  title: 《科尔德斯特里姆报告》（Coldstream reports, 1960 & 1970）
+  en: Coldstream reports
+  sub: report
+  desc: 规定艺术与设计荣誉学位须含写作成分的教育报告
+  core:
+  - - 原文别名
+    - the Coldstream reports of 1960 and 1970
+  - - 报告判定
+    - publication（report）
+  - - 来源
+    - 正文 L72
+  tags:
+  - 设计美学（Aesthetics）
+  - publication
+  - report
+  src:
+  - - 72
+    - 72
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: aesthetics
+  title: 美学（aesthetics）
+  en: aesthetics
+  sub: concept
+  desc: 学科/概念；本文核心范畴
+  core:
+  - - 原文别名
+    - aesthetics; aesthetic
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55, L57, L88
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  - - 57
+    - 57
+  - - 88
+    - 88
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-history
+  title: 设计史（design history）
+  en: design history
+  sub: concept
+  desc: 学科/研究领域
+  core:
+  - - 原文别名
+    - design history
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design
+  title: 设计（design）
+  en: design
+  sub: concept
+  desc: 广义概念：意图/计划
+  core:
+  - - 原文别名
+    - design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55, L68
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  - - 68
+    - 68
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-research
+  title: 设计研究（design research）
+  en: design research
+  sub: concept
+  desc: 跨学科推动设计实践的领域
+  core:
+  - - 原文别名
+    - design research
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-studies-2
+  title: 设计学（design studies）
+  en: design studies
+  sub: concept
+  desc: 与设计史相邻的领域
+  core:
+  - - 原文别名
+    - design studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: material-culture-studies
+  title: 物质文化研究（material culture studies）
+  en: material culture studies
+  sub: concept
+  desc: 跨学科领域
+  core:
+  - - 原文别名
+    - material culture studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55, L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-anthropology
+  title: 设计人类学（design anthropology）
+  en: design anthropology
+  sub: concept
+  desc: 设计—人类学交叉领域
+  core:
+  - - 原文别名
+    - design anthropology
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cultural-studies
+  title: 文化研究（cultural studies）
+  en: cultural studies
+  sub: concept
+  desc: 英国学术领域
+  core:
+  - - 原文别名
+    - cultural studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55, L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: popular-culture-studies
+  title: 流行文化研究（popular culture studies）
+  en: popular culture studies
+  sub: concept
+  desc: 美国学术领域
+  core:
+  - - 原文别名
+    - popular culture studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55, L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: folklore-studies
+  title: 民俗研究（folklore studies）
+  en: folklore studies
+  sub: concept
+  desc: 美国学术领域
+  core:
+  - - 原文别名
+    - folklore studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: decorative-art
+  title: 装饰艺术（decorative art）
+  en: decorative art
+  sub: concept
+  desc: 类别名
+  core:
+  - - 原文别名
+    - decorative art; decorative arts
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: high-design
+  title: 高雅设计（high design）
+  en: high design
+  sub: concept
+  desc: 受推崇的"名作"设计概念
+  core:
+  - - 原文别名
+    - high design; design with a capital "D"
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: art-for-art-s-sake
+  title: 为艺术而艺术（art for art's sake）
+  en: art for art's sake
+  sub: principle
+  desc: 唯美主义原则
+  core:
+  - - 原文别名
+    - art for art's sake
+  - - 报告判定
+    - term（principle）
+  - - 来源
+    - 正文 L57, L176
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - principle
+  src:
+  - - 57
+    - 57
+  - - 176
+    - 176
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: fitness-for-purpose
+  title: 适用（fitness for purpose）
+  en: fitness for purpose
+  sub: principle
+  desc: 工艺美术运动原则
+  core:
+  - - 原文别名
+    - fitness for purpose
+  - - 报告判定
+    - term（principle）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - principle
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: truth-to-materials
+  title: 忠于材料（truth to materials）
+  en: truth to materials
+  sub: principle
+  desc: 工艺美术运动原则
+  core:
+  - - 原文别名
+    - truth to materials
+  - - 报告判定
+    - term（principle）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - principle
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: form-follows-function
+  title: 形式追随功能（form follows function）
+  en: form follows function
+  sub: principle
+  desc: 现代主义设计原则
+  core:
+  - - 原文别名
+    - form follows function; form did not follow function
+  - - 报告判定
+    - term（principle）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - principle
+  src:
+  - - 62
+    - 62
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: styling
+  title: 造型设计（styling）
+  en: styling
+  sub: concept
+  desc: 以形式掩盖功能的做法/概念
+  core:
+  - - 原文别名
+    - styling; restyling
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 62
+    - 62
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumer-society
+  title: 消费社会（consumer society）
+  en: consumer society
+  sub: concept
+  desc: 现代社会形态概念
+  core:
+  - - 原文别名
+    - consumer societies
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: sustainability
+  title: 可持续性（sustainability）
+  en: sustainability
+  sub: concept
+  desc: 设计史新兴议题
+  core:
+  - - 原文别名
+    - sustainability
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L66, L90
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 66
+    - 66
+  - - 90
+    - 90
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: globalization
+  title: 全球化（globalization）
+  en: globalization
+  sub: process
+  desc: 长期结构过程/议题
+  core:
+  - - 原文别名
+    - globalization
+  - - 报告判定
+    - term（process / concept）
+  - - 来源
+    - 正文 L90
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - process
+  src:
+  - - 90
+    - 90
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: industrialization
+  title: 工业化（industrialization）
+  en: industrialization
+  sub: process
+  desc: 长期过程
+  core:
+  - - 原文别名
+    - industrialization; period of industrialization
+  - - 报告判定
+    - term（process）
+  - - 来源
+    - 正文 L90
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - process
+  src:
+  - - 90
+    - 90
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: commodification
+  title: 商品化（commodification）
+  en: commodification
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - commodification; commoditization
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L84
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 84
+    - 84
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: commodity
+  title: 商品（commodity）
+  en: commodity
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - commodity; goods
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L84
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 84
+    - 84
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: taste
+  title: 品味（taste）
+  en: taste
+  sub: concept
+  desc: 美学/鉴赏范畴
+  core:
+  - - 原文别名
+    - taste
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L57, L88, L178
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 57
+    - 57
+  - - 88
+    - 88
+  - - 178
+    - 178
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: beauty
+  title: 美（beauty）
+  en: beauty
+  sub: concept
+  desc: 美学范畴
+  core:
+  - - 原文别名
+    - beauty
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L57, L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 57
+    - 57
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: connoisseurship
+  title: 鉴赏 / 鉴定（connoisseurship）
+  en: connoisseurship
+  sub: concept
+  desc: 收藏与鉴定态度
+  core:
+  - - 原文别名
+    - connoisseurship
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: value-judgment
+  title: 价值判断（value judgment）
+  en: value judgment
+  sub: concept
+  desc: 设计史方法论概念
+  core:
+  - - 原文别名
+    - value judgments
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L70, L88
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  - - 88
+    - 88
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: craftsmanship
+  title: 工艺（craftsmanship）
+  en: craftsmanship
+  sub: concept
+  desc: 手工艺概念
+  core:
+  - - 原文别名
+    - craftsmanship
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: artist-craftsperson
+  title: 艺术家-手工艺者（artist-craftsperson）
+  en: artist-craftsperson
+  sub: role
+  desc: 角色名
+  core:
+  - - 原文别名
+    - Artist-craftpersons
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L70
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - role
+  src:
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: marxism
+  title: 马克思主义（Marxism）
+  en: Marxism
+  sub: ideology
+  desc: 意识形态/理论
+  core:
+  - - 原文别名
+    - Marxism
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - ideology
+  src:
+  - - 78
+    - 78
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: structuralism
+  title: 结构主义（structuralism）
+  en: structuralism
+  sub: concept
+  desc: 思潮/方法
+  core:
+  - - 原文别名
+    - structuralist
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: poststructuralism
+  title: 后结构主义（poststructuralism）
+  en: poststructuralism
+  sub: concept
+  desc: 思潮/方法
+  core:
+  - - 原文别名
+    - poststructuralist
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L78, L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 78
+    - 78
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: reception-theory
+  title: 接受理论（reception theory）
+  en: reception theory
+  sub: concept
+  desc: 理论
+  core:
+  - - 原文别名
+    - reception theory
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: actor-network-theory
+  title: 行动者网络理论（Actor Network Theory）
+  en: Actor Network Theory
+  sub: concept
+  desc: 理论（ANT）
+  core:
+  - - 原文别名
+    - Actor Network Theory
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: thing-theory
+  title: 物理论（Thing Theory）
+  en: Thing Theory
+  sub: concept
+  desc: 理论
+  core:
+  - - 原文别名
+    - Thing Theory
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: biography-of-things
+  title: 物的传记（biography of things）
+  en: biography of things
+  sub: concept
+  desc: 研究方法/概念
+  core:
+  - - 原文别名
+    - biography-of-things approach
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: remix-culture
+  title: 混合文化（remix culture）
+  en: remix culture
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - remix culture
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: mediation
+  title: 中介（mediation）
+  en: mediation
+  sub: concept
+  desc: 设计史概念：生产—消费之间的中介
+  core:
+  - - 原文别名
+    - mediation
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: feminism
+  title: 女性主义（feminism）
+  en: feminism
+  sub: ideology
+  desc: 思潮
+  core:
+  - - 原文别名
+    - feminism; second-wave feminism
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L80
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - ideology
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: everyday
+  title: 日常生活（the everyday）
+  en: everyday
+  sub: concept
+  desc: 分析范畴
+  core:
+  - - 原文别名
+    - the everyday; everyday life
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L88
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 88
+    - 88
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: working-class
+  title: 工人阶级（working class）
+  en: working class
+  sub: social_class
+  desc: 社会阶层
+  core:
+  - - 原文别名
+    - working classes; working-class culture
+  - - 报告判定
+    - term（social_class）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - social_class
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: aristocracy
+  title: 贵族（aristocracy）
+  en: aristocracy
+  sub: social_class
+  desc: 社会阶层
+  core:
+  - - 原文别名
+    - aristocracy; nobility
+  - - 报告判定
+    - term（social_class）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - social_class
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: papacy
+  title: 教宗职位（papacy）
+  en: papacy
+  sub: role
+  desc: 教宗之职位/制度
+  core:
+  - - 原文别名
+    - papacy
+  - - 报告判定
+    - term（role / institution_concept）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - role
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: monotheism
+  title: 一神教（monotheism）
+  en: monotheism
+  sub: religion
+  desc: 宗教概念
+  core:
+  - - 原文别名
+    - monotheistic religion
+  - - 报告判定
+    - term（religion）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - religion
+  src:
+  - - 174
+    - 174
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: polytheism
+  title: 多神教（polytheism）
+  en: polytheism
+  sub: religion
+  desc: 宗教概念
+  core:
+  - - 原文别名
+    - traditional polytheism
+  - - 报告判定
+    - term（religion）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - religion
+  src:
+  - - 174
+    - 174
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: damnatio-memoriae
+  title: 记忆抹除（damnatio memoriae）
+  en: damnatio memoriae
+  sub: concept
+  desc: 罗马公权力记忆惩罚制度
+  core:
+  - - 原文别名
+    - damnatio memoriae
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: iconoclasm
+  title: 破坏圣像（iconoclasm）
+  en: iconoclasm
+  sub: concept
+  desc: 概念/行为
+  core:
+  - - 原文别名
+    - iconoclasm; iconoclasms
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L170, L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 170
+    - 170
+  - - 172
+    - 172
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: iconoclast
+  title: 破坏圣像者（iconoclast）
+  en: iconoclast
+  sub: role
+  desc: 角色名
+  core:
+  - - 原文别名
+    - iconoclasts; iconoclasts "from below/above"
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - role
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: vandal
+  title: 破坏者 / 汪达尔人（vandal）
+  en: vandal
+  sub: role
+  desc: 角色/贬称
+  core:
+  - - 原文别名
+    - vandals
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - role
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: degenerate-art
+  title: 堕落艺术（degenerate art）
+  en: degenerate art
+  sub: concept
+  desc: 纳粹艺术标签/概念
+  core:
+  - - 原文别名
+    - '"degenerate" art'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 176
+    - 176
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: regime-change
+  title: 政权更迭（regime change）
+  en: regime change
+  sub: concept
+  desc: 政治概念
+  core:
+  - - 原文别名
+    - regime change
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 172
+    - 172
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: symbols-of-power
+  title: 权力象征（symbols of power）
+  en: symbols of power
+  sub: symbol_type
+  desc: 符号类型（泛称）
+  core:
+  - - 原文别名
+    - symbols of power
+  - - 报告判定
+    - term（symbol_type）
+  - - 来源
+    - 正文 L172
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - symbol_type
+  src:
+  - - 172
+    - 172
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: historical-architecture
+  title: 历史建筑（historical architecture）
+  en: historical architecture
+  sub: building_type
+  desc: 建筑类型
+  core:
+  - - 原文别名
+    - historical architecture
+  - - 报告判定
+    - term（building_type）
+  - - 来源
+    - 正文 L180
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - building_type
+  src:
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: monument
+  title: 纪念碑（monument）
+  en: monument
+  sub: building_type
+  desc: 建筑/纪念物类型
+  core:
+  - - 原文别名
+    - monuments
+  - - 报告判定
+    - term（building_type）
+  - - 来源
+    - 正文 L178, L180
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - building_type
+  src:
+  - - 178
+    - 178
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: industrial-design
+  title: 工业设计（industrial design）
+  en: industrial design
+  sub: profession
+  desc: 设计门类/职业
+  core:
+  - - 原文别名
+    - industrial design
+  - - 报告判定
+    - term（profession）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - profession
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: graphic-design
+  title: 平面设计（graphic design）
+  en: graphic design
+  sub: profession
+  desc: 设计门类/职业
+  core:
+  - - 原文别名
+    - graphic design; graphic designers
+  - - 报告判定
+    - term（profession）
+  - - 来源
+    - 正文 L55, L66
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - profession
+  src:
+  - - 55
+    - 55
+  - - 66
+    - 66
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: interior-design
+  title: 室内设计（interior design）
+  en: interior design
+  sub: profession
+  desc: 设计门类
+  core:
+  - - 原文别名
+    - interior design
+  - - 报告判定
+    - term（profession）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - profession
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: history-of-dress
+  title: 服装史（history of dress）
+  en: history of dress
+  sub: concept
+  desc: 设计史子领域
+  core:
+  - - 原文别名
+    - history of dress
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: typography
+  title: 字体排印（typography）
+  en: typography
+  sub: technology
+  desc: 技术/门类
+  core:
+  - - 原文别名
+    - typographic nuances
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L66
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - technology
+  src:
+  - - 66
+    - 66
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: poster
+  title: 海报（poster）
+  en: poster
+  sub: poster_type
+  desc: 类型名
+  core:
+  - - 原文别名
+    - posters
+  - - 报告判定
+    - term（poster_type）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - poster_type
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: advertisement
+  title: 广告（advertisement）
+  en: advertisement
+  sub: concept
+  desc: 类型名
+  core:
+  - - 原文别名
+    - advertisements
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: packaging
+  title: 包装（packaging）
+  en: packaging
+  sub: concept
+  desc: 类型名
+  core:
+  - - 原文别名
+    - packaging
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: surface-pattern-design
+  title: 表面图案设计（surface pattern design）
+  en: surface pattern design
+  sub: design_process
+  desc: 以简化装饰母题替代自然主义深度的设计流程
+  core:
+  - - 原文别名
+    - surface pattern design
+  - - 报告判定
+    - procedure（design_process）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - design_process
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: handcrafting
+  title: 手工制作（handcrafting）
+  en: handcrafting
+  sub: craft
+  desc: 手工艺制作方法
+  core:
+  - - 原文别名
+    - hand crafting methods
+  - - 报告判定
+    - procedure（craft）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - craft
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: design-for-mass-production
+  title: 批量生产设计（design for mass production）
+  en: design for mass production
+  sub: production_system
+  desc: 将手工艺原则转用于批量生产的流程
+  core:
+  - - 原文别名
+    - design for mass production
+  - - 报告判定
+    - procedure（production_system）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - production_system
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: mass-production
+  title: 大批量生产（mass production）
+  en: mass production
+  sub: production_system
+  desc: 生产体系/流程
+  core:
+  - - 原文别名
+    - mass production; mass-produced
+  - - 报告判定
+    - procedure（production_system）
+  - - 来源
+    - 正文 L57, L62
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - production_system
+  src:
+  - - 57
+    - 57
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: styling-and-restyling
+  title: 造型与再造型（styling and restyling）
+  en: styling and restyling
+  sub: design_method
+  desc: 以造型包装产品的方法
+  core:
+  - - 原文别名
+    - styling; restyling products
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - design_method
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: marketing-techniques
+  title: 营销手法（marketing techniques）
+  en: marketing techniques
+  sub: management_method
+  desc: 韦奇伍德式产品推广方法
+  core:
+  - - 原文别名
+    - marketing techniques
+  - - 报告判定
+    - procedure（management_method）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - management_method
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: royal-patronage
+  title: 皇家赞助（royal patronage）
+  en: royal patronage
+  sub: management_method
+  desc: 借王室背书促销的方式
+  core:
+  - - 原文别名
+    - royal patronage
+  - - 报告判定
+    - procedure（management_method）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - management_method
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: publicity-stunts
+  title: 宣传噱头（publicity stunts）
+  en: publicity stunts
+  sub: management_method
+  desc: 发售陈列室门票等造势手法
+  core:
+  - - 原文别名
+    - publicity stunts
+  - - 报告判定
+    - procedure（management_method）
+  - - 来源
+    - 正文 L74
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - management_method
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: sustainable-production-processes
+  title: 可持续生产过程（sustainable production processes）
+  en: sustainable production processes
+  sub: production_system
+  desc: 面向可持续的生产流程
+  core:
+  - - 原文别名
+    - sustainable production processes
+  - - 报告判定
+    - procedure（production_system）
+  - - 来源
+    - 正文 L66
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - production_system
+  src:
+  - - 66
+    - 66
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: sustainable-consumption-practices
+  title: 可持续消费实践（sustainable consumption practices）
+  en: sustainable consumption practices
+  sub: design_method
+  desc: 引导消费者采纳的实践
+  core:
+  - - 原文别名
+    - sustainable consumption practices
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L66
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - design_method
+  src:
+  - - 66
+    - 66
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: close-reading
+  title: 细读（close reading）
+  en: close reading
+  sub: design_method
+  desc: 巴特式文本/文化细读方法
+  core:
+  - - 原文别名
+    - close readings
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - design_method
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: biography-of-things-approach
+  title: 物的传记方法（biography-of-things approach）
+  en: biography-of-things approach
+  sub: design_method
+  desc: 追溯物之生命史的研究流程
+  core:
+  - - 原文别名
+    - biography-of-things approach
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L86
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - design_method
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: symbolic-meaning-alteration-techniques
+  title: 象征意义改造手法（symbolic-meaning alteration techniques）
+  en: symbolic-meaning alteration techniques
+  sub: administrative
+  desc: 法国革命者改造作品象征意义的系列做法
+  core:
+  - - 原文别名
+    - renaming; rededication; replacement of inscriptions; removal of works
+  - - 报告判定
+    - procedure（administrative）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - procedure
+  - administrative
+  src:
+  - - 176
+    - 176
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: french-revolution
+  title: 法国大革命（French Revolution）
+  en: French Revolution
+  sub: revolution
+  desc: 1789 年起的革命，伴随大规模艺术破坏与象征改造
+  core:
+  - - 原文别名
+    - French Revolution; French revolutionaries
+  - - 报告判定
+    - event（revolution）
+  - - 来源
+    - 正文 L174, L176
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - revolution
+  src:
+  - - 174
+    - 174
+  - - 176
+    - 176
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: world-war-i
+  title: 第一次世界大战（World War I）
+  en: World War I
+  sub: war
+  desc: 1914–1918 年战争；兰斯大教堂被炸
+  core:
+  - - 原文别名
+    - World War I; one of the two conflicts
+  - - 报告判定
+    - event（war）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - war
+  src:
+  - - 176
+    - 176
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: world-war-ii
+  title: 第二次世界大战（World War II）
+  en: World War II
+  sub: war
+  desc: 1939–1945 年战争；"堕落艺术"被焚
+  core:
+  - - 原文别名
+    - World War II
+  - - 报告判定
+    - event（war）
+  - - 来源
+    - 正文 L176
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - war
+  src:
+  - - 176
+    - 176
+  dim: E
+  theme: E.1
+  role: evidence_event
+  topics:
+  - - design-under-political-economy
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: festival-of-britain
+  title: 1951 年不列颠节（Festival of Britain, 1951）
+  en: Festival of Britain
+  sub: exhibition
+  desc: 英国战后节庆博览会，"Festival style" 由来
+  core:
+  - - 原文别名
+    - the 1951 Festival of Britain
+  - - 报告判定
+    - event（exhibition）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - exhibition
+  src:
+  - - 62
+    - 62
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: protestant-reformation
+  title: 新教宗教改革（Protestant Reformation）
+  en: Protestant Reformation
+  sub: other
+  desc: 16 世纪宗教改革，破坏圣像名例
+  core:
+  - - 原文别名
+    - Protestant Reformation
+  - - 报告判定
+    - event（other）/ movement
+  - - 来源
+    - 正文 L170
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - other
+  src:
+  - - 170
+    - 170
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: destruction-of-communist-era-monuments-after
+  title: 1989 年后共产主义时期纪念物拆除（destruction of Communist-era monuments after 1989）
+  en: destruction of Communist-era monuments after
+  sub: other
+  desc: 1989 年后东欧大规模拆除纪念物
+  core:
+  - - 原文别名
+    - large-scale destruction of Communist-era monuments after 1989
+  - - 报告判定
+    - event（other）
+  - - 来源
+    - 正文 L178
+  tags:
+  - 设计美学（Aesthetics）
+  - event
+  - other
+  src:
+  - - 178
+    - 178
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: industrial-revolution
+  title: 工业革命（industrial revolution）
+  en: industrial revolution
+  sub: era
+  desc: 设计史研究对象的分期起点
+  core:
+  - - 原文别名
+    - industrial revolution
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - era
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: byzantine-period
+  title: 拜占庭时期（Byzantine period）
+  en: Byzantine period
+  sub: era
+  desc: 破坏圣像名例所属时期
+  core:
+  - - 原文别名
+    - Byzantine period
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L170
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - era
+  src:
+  - - 170
+    - 170
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: early-modern-period
+  title: 近代早期（Early Modern period）
+  en: Early Modern period
+  sub: era
+  desc: 破坏艺术合法性的历史阶段
+  core:
+  - - 原文别名
+    - Early Modern period
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - era
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: antiquity
+  title: 古代（Antiquity）
+  en: Antiquity
+  sub: era
+  desc: 自古至近代早期的长时段
+  core:
+  - - 原文别名
+    - Antiquity
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L174
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - era
+  src:
+  - - 174
+    - 174
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: nineteenth-century
+  title: 19 世纪（nineteenth century）
+  en: nineteenth century
+  sub: era
+  desc: 世纪分期
+  core:
+  - - 原文别名
+    - nineteenth-century Britain
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - era
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the
+  title: 1930 年代（1930s）（the）
+  en: the
+  sub: other
+  desc: 十年期；美国顾问设计师兴起
+  core:
+  - - 原文别名
+    - the 1930s
+  - - 报告判定
+    - period（other）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - other
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the
+  title: 1980 年代（1980s）（the）
+  en: the
+  sub: other
+  desc: 十年期；设计文选所记
+  core:
+  - - 原文别名
+    - the 1980s
+  - - 报告判定
+    - period（other）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - other
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the
+  title: 1990 年代（1990s）（the）
+  en: the
+  sub: other
+  desc: 十年期；转向极简设计
+  core:
+  - - 原文别名
+    - the 1990s
+  - - 报告判定
+    - period（other）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - other
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: early-twenty-first-century
+  title: 21 世纪初（early twenty-first century）
+  en: early twenty-first century
+  sub: other
+  desc: 时期；折衷与复古消费
+  core:
+  - - 原文别名
+    - early twenty-first century
+  - - 报告判定
+    - period（other）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - period
+  - other
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: arts-and-crafts-movement
+  title: 工艺美术运动（Arts and Crafts Movement）
+  en: Arts and Crafts Movement
+  sub: design_movement
+  desc: 19 世纪英国设计运动
+  core:
+  - - 原文别名
+    - Arts and Crafts Movement; Arts and Crafts Movement designers
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L57, L70
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 57
+    - 57
+  - - 70
+    - 70
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: aesthetic-movement
+  title: 唯美主义运动（aesthetic movement）
+  en: aesthetic movement
+  sub: design_movement
+  desc: 19 世纪英国"为艺术而艺术"运动
+  core:
+  - - 原文别名
+    - the aesthetic movement
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: art-nouveau
+  title: 新艺术运动（Art Nouveau）
+  en: Art Nouveau
+  sub: design_movement
+  desc: 19 世纪末装饰设计运动
+  core:
+  - - 原文别名
+    - Art Nouveau
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: jugendstil
+  title: 青年风格（Jugendstil）
+  en: Jugendstil
+  sub: style
+  desc: 新艺术的德国变体
+  core:
+  - - 原文别名
+    - Jugendstil
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: vienna-secession
+  title: 维也纳分离派（Vienna Secession）
+  en: Vienna Secession
+  sub: style
+  desc: 新艺术的维也纳分支（此处作风格/流派）
+  core:
+  - - 原文别名
+    - Vienna Secession
+  - - 报告判定
+    - movement（style / school_of_thought）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: art-deco
+  title: 装饰艺术（Art Deco）
+  en: Art Deco
+  sub: style
+  desc: 20 世纪装饰风格
+  core:
+  - - 原文别名
+    - Art Deco
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modern-movement
+  title: 现代运动（Modern Movement）
+  en: Modern Movement
+  sub: design_movement
+  desc: 20 世纪现代主义建筑/设计运动
+  core:
+  - - 原文别名
+    - Modern Movement
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modernism
+  title: 现代主义（modernism）
+  en: modernism
+  sub: design_movement
+  desc: 20 世纪设计主导思潮
+  core:
+  - - 原文别名
+    - modernism; high modernists
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: postmodernism
+  title: 后现代主义（postmodernism）
+  en: postmodernism
+  sub: design_movement
+  desc: 20 世纪后期设计/文化思潮
+  core:
+  - - 原文别名
+    - postmodernism; post-modernism
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L64, L82, L84
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - design_movement
+  src:
+  - - 64
+    - 64
+  - - 82
+    - 82
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: neoclassicism
+  title: 新古典主义（neoclassicism）
+  en: neoclassicism
+  sub: style
+  desc: 18–19 世纪风格
+  core:
+  - - 原文别名
+    - neoclassicism; neoclassical
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L57, L74
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: gothic
+  title: 哥特式 / 哥特复兴（Gothic / Gothic revival）
+  en: Gothic
+  sub: style
+  desc: 风格及复兴
+  core:
+  - - 原文别名
+    - Gothic; Gothick; Gothic revival; neo-Gothic
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: victorian-eclecticism
+  title: 维多利亚折衷主义（Victorian eclecticism）
+  en: Victorian eclecticism
+  sub: style
+  desc: 19 世纪风格混合
+  core:
+  - - 原文别名
+    - Victorian eclecticism
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: minimalist-design
+  title: 极简主义设计（minimalist design）
+  en: minimalist design
+  sub: style
+  desc: 1990 年代风格转向
+  core:
+  - - 原文别名
+    - minimalist design; Minimalism
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: retro-2
+  title: 复古风格（retro）
+  en: retro
+  sub: style
+  desc: 当代复兴/怀旧风格
+  core:
+  - - 原文别名
+    - '"retro" styles'
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: moderne
+  title: 现代风格 / 好莱坞风格 / 节庆风格（moderne / Hollywood style / Festival style）
+  en: moderne
+  sub: style
+  desc: 英国流行的现代主义变体群
+  core:
+  - - 原文别名
+    - moderne; Hollywood style; Festival style
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L62
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - style
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: frankfurt-school
+  title: 法兰克福学派（Frankfurt School）
+  en: Frankfurt School
+  sub: school_of_thought
+  desc: 批判理论学派
+  core:
+  - - 原文别名
+    - the Frankfurt School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - school_of_thought
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: birmingham-school
+  title: 伯明翰学派（Birmingham School）
+  en: Birmingham School
+  sub: school_of_thought
+  desc: 英国文化研究学派
+  core:
+  - - 原文别名
+    - the Birmingham School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - school_of_thought
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: annales-school
+  title: 年鉴学派（Annales School）
+  en: Annales School
+  sub: school_of_thought
+  desc: 法国史学学派
+  core:
+  - - 原文别名
+    - the Annales School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L78
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - school_of_thought
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: new-art-history
+  title: 新艺术史（new art history）
+  en: new art history
+  sub: school_of_thought
+  desc: 艺术史学术思潮
+  core:
+  - - 原文别名
+    - new art history
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L76
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - school_of_thought
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: new-cultural-history-2
+  title: 新文化史（new cultural history）
+  en: new cultural history
+  sub: school_of_thought
+  desc: 史学思潮
+  core:
+  - - 原文别名
+    - new cultural history
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L76
+  tags:
+  - 设计美学（Aesthetics）
+  - movement
+  - school_of_thought
+  src:
+  - - 76
+    - 76
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: catalogue
+  title: 目录（catalogue）
+  en: catalogue
+  sub: catalogue
+  desc: 厂商与零售商产品目录体裁
+  core:
+  - - 原文别名
+    - manufacturers' and retailers' catalogues
+  - - 报告判定
+    - genre（catalogue）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计美学（Aesthetics）
+  - genre
+  - catalogue
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: anthology
+  title: 文选 / 选集（anthology）
+  en: anthology
+  sub: anthology
+  desc: 汇编文章之书体裁
+  core:
+  - - 原文别名
+    - anthology; an anthology of design journalism
+  - - 报告判定
+    - genre（anthology）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - genre
+  - anthology
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: design-journalism
+  title: 设计新闻 / 评论（design journalism）
+  en: design journalism
+  sub: other
+  desc: 设计评论写作体裁
+  core:
+  - - 原文别名
+    - design journalism
+  - - 报告判定
+    - genre（other）
+  - - 来源
+    - 正文 L64
+  tags:
+  - 设计美学（Aesthetics）
+  - genre
+  - other
+  src:
+  - - 64
+    - 64
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

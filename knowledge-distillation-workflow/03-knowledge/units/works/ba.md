@@ -7,6 +7,9 @@ tags:
 - 第37章
 - work
 - Breda Ba.88 Lince (Lynx)
+- 设计史四十年导论（Introduction to Design History at 40）
+- term
+- qualification
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
   location: 第37章 二战时期（1939—1945）（行 94-94）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 37-37）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,6 +41,8 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
@@ -55,9 +67,8 @@ aircraft
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_work
-- topic_memberships: topics/industrial-production-and-craft.md（key_work）
+- topic_memberships: topics/industrial-production-and-craft.md（key_work）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -72,3 +83,4 @@ aircraft
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+2. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。

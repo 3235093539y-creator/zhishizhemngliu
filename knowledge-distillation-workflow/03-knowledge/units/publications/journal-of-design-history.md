@@ -9,6 +9,9 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - publication
 - journal
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- 设计史：学科现状（Design History：The State of the Art）
+- 设计史四十年导论（Introduction to Design History at 40）
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-35）
@@ -38,14 +41,94 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 23-23）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 35-35）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 99-99）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 91-91）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 129-129）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 147-147）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 175-175）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 181-181）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 11-11）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 17-17）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
+  location: 设计史四十年导论（Introduction to Design History at 40）（行 51-51）
+  evidence_ref:
+    doc_id: 2017-lees-maffei-design-history-at-40
+    source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
+    chapter_id: 2017-lees-maffei-design-history-at-40
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 15
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -104,3 +187,6 @@ name_zh: 《设计史学报》
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+7. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+12. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
+15. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。

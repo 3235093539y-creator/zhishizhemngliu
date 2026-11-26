@@ -24,5 +24,6 @@
 | `distill-batch-04.md` | ch11–ch16 全候选批次 | 1890 新 KU，652 条暂缓，22 条 L1 外部证据 |
 | `distill-batch-05.md` | 剩余 9 章全候选批次 | 3245 新 KU，1301 条暂缓，Wikipedia 超时 |
 | `distill-batch-06.md` | 三篇设计研究文献蒸馏 | 505 正文候选，461 新 KU，40 条 L1 外部证据 |
+| `distill-batch-07.md` | 其余五篇设计史文献蒸馏 | 1010 正文候选，711 新 KU，47 条 L1 外部证据 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

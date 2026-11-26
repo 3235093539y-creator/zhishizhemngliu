@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T12:50:03",
+  "timestamp": "2026-11-26T13:25:17",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 6628,
+    "total_units": 7339,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,33 +30,33 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 6628,
-    "complete_assignments": 6628,
+    "total_units": 7339,
+    "complete_assignments": 7339,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "6628/6628",
-      "primary_dimension": "6628/6628",
-      "primary_theme": "6628/6628",
-      "topic_memberships": "6628/6628"
+      "primary_domain": "7339/7339",
+      "primary_dimension": "7339/7339",
+      "primary_theme": "7339/7339",
+      "topic_memberships": "7339/7339"
     }
   },
   "counts_by_type": {
-    "persons": 1597,
-    "institutions": 983,
-    "places": 770,
-    "polities": 576,
-    "works": 335,
-    "publications": 855,
-    "terms": 705,
-    "procedures": 214,
-    "events": 225,
+    "persons": 1732,
+    "institutions": 1080,
+    "places": 819,
+    "polities": 580,
+    "works": 348,
+    "publications": 1027,
+    "terms": 835,
+    "procedures": 242,
+    "events": 269,
     "carriers": 4,
     "devices": 137,
-    "periods": 35,
-    "movements": 159,
-    "genres": 13,
+    "periods": 50,
+    "movements": 170,
+    "genres": 22,
     "symbols": 9,
-    "series": 9,
+    "series": 13,
     "infrastructures": 2
   },
   "required_field_missing": {
@@ -188,6 +188,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/athens.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/auckland.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/auditorium-cave.md",
         "field": "modern_name"
       },
@@ -197,6 +205,26 @@
       },
       {
         "file": "03-knowledge/units/places/birmingham.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bologna.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/brazil.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/brisbane.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bristol.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/britain.md",
         "field": "modern_name"
       },
       {
@@ -3084,6 +3112,54 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/continental-europe.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/delaware.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/delft.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/east-asia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/edinburgh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/england.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/europe.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/finland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/gothenburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/greece.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/helsinki.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hertfordshire.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/hong-kong.md",
         "field": "modern_name"
       },
@@ -3092,7 +3168,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/ireland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/istanbul.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/italy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/izmir.md",
         "field": "modern_name"
       },
       {
@@ -3100,7 +3188,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/korea.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/lascaux.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/latin-america.md",
         "field": "modern_name"
       },
       {
@@ -3108,7 +3204,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/lisbon.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/london.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/manchester.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/melbourne.md",
         "field": "modern_name"
       },
       {
@@ -3120,6 +3228,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/new-york.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/nigeria.md",
         "field": "modern_name"
       },
@@ -3128,7 +3240,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/oslo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/otago.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/palestine.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/palo-alto.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/paris.md",
         "field": "modern_name"
       },
       {
@@ -3136,7 +3264,55 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/portugal.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/rennes.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/rheims.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/rome.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sao-paulo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/scandinavia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/spain.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sweden.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/switzerland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sydney.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/syria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/syros.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/taiwan.md",
         "field": "modern_name"
       },
       {
@@ -3152,11 +3328,31 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/uppsala.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/uruguay.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/usa.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/venezuela.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/venice.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/western-europe.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/winterthur.md",
         "field": "modern_name"
       }
     ],
@@ -3165,120 +3361,120 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 745
+    "warning_count": 794
   },
   "type_body_coverage": {
     "person": {
-      "total": 1597,
+      "total": 1732,
       "coverage": {
-        "birth_death": "1/1597",
-        "nationality": "1/1597",
-        "occupation": "36/1597",
-        "contribution_scope": "25/1597",
-        "representative_works": "4/1597",
-        "associated_institutions": "0/1597"
+        "birth_death": "1/1732",
+        "nationality": "1/1732",
+        "occupation": "36/1732",
+        "contribution_scope": "25/1732",
+        "representative_works": "4/1732",
+        "associated_institutions": "0/1732"
       }
     },
     "institution": {
-      "total": 983,
+      "total": 1080,
       "coverage": {
-        "official_name": "0/983",
-        "institution_type": "20/983",
-        "location": "4/983",
-        "active_period": "4/983",
-        "parent_institution": "0/983",
-        "collections": "1/983"
+        "official_name": "0/1080",
+        "institution_type": "20/1080",
+        "location": "4/1080",
+        "active_period": "4/1080",
+        "parent_institution": "0/1080",
+        "collections": "1/1080"
       }
     },
     "place": {
-      "total": 770,
+      "total": 819,
       "coverage": {
-        "modern_name": "7/770",
-        "historical_names": "0/770",
-        "coordinates": "0/770",
-        "spatial_scope": "7/770",
-        "administrative_context": "0/770",
-        "related_events": "0/770"
+        "modern_name": "7/819",
+        "historical_names": "0/819",
+        "coordinates": "0/819",
+        "spatial_scope": "7/819",
+        "administrative_context": "0/819",
+        "related_events": "0/819"
       }
     },
     "polity": {
-      "total": 576,
+      "total": 580,
       "coverage": {
-        "polity_type": "2/576",
-        "period_active": "2/576",
-        "capital": "1/576",
-        "territory": "1/576",
-        "government_form": "1/576",
-        "sovereignty": "0/576",
-        "ruling_house": "0/576",
-        "predecessor": "0/576",
-        "successor": "0/576",
-        "related_peoples": "0/576",
-        "related_places": "0/576",
-        "related_events": "0/576"
+        "polity_type": "2/580",
+        "period_active": "2/580",
+        "capital": "1/580",
+        "territory": "1/580",
+        "government_form": "1/580",
+        "sovereignty": "0/580",
+        "ruling_house": "0/580",
+        "predecessor": "0/580",
+        "successor": "0/580",
+        "related_peoples": "0/580",
+        "related_places": "0/580",
+        "related_events": "0/580"
       }
     },
     "work": {
-      "total": 335,
+      "total": 348,
       "coverage": {
-        "title_original": "0/335",
-        "creator": "11/335",
-        "year": "0/335",
-        "medium": "0/335",
-        "format": "0/335",
-        "collection": "0/335",
-        "image_assets": "0/335",
-        "visual_features": "0/335"
+        "title_original": "0/348",
+        "creator": "11/348",
+        "year": "0/348",
+        "medium": "0/348",
+        "format": "0/348",
+        "collection": "0/348",
+        "image_assets": "0/348",
+        "visual_features": "0/348"
       }
     },
     "publication": {
-      "total": 855,
+      "total": 1027,
       "coverage": {
-        "title_original": "1/855",
-        "author": "25/855",
-        "publication_year": "6/855",
-        "publisher": "10/855",
-        "doi": "0/855",
-        "isbn": "0/855",
-        "worldcat": "0/855",
-        "archive_url": "0/855",
-        "edition": "0/855"
+        "title_original": "1/1027",
+        "author": "25/1027",
+        "publication_year": "6/1027",
+        "publisher": "10/1027",
+        "doi": "0/1027",
+        "isbn": "0/1027",
+        "worldcat": "0/1027",
+        "archive_url": "0/1027",
+        "edition": "0/1027"
       }
     },
     "term": {
-      "total": 705,
+      "total": 835,
       "coverage": {
-        "term_original": "11/705",
-        "name_zh": "11/705",
-        "definition": "12/705",
-        "scope_note": "1/705",
-        "broader_terms": "0/705",
-        "narrower_terms": "0/705",
-        "related_terms": "2/705"
+        "term_original": "11/835",
+        "name_zh": "11/835",
+        "definition": "12/835",
+        "scope_note": "1/835",
+        "broader_terms": "0/835",
+        "narrower_terms": "0/835",
+        "related_terms": "2/835"
       }
     },
     "procedure": {
-      "total": 214,
+      "total": 242,
       "coverage": {
-        "action_name": "0/214",
-        "steps": "0/214",
-        "inputs": "0/214",
-        "outputs": "0/214",
-        "constraints": "0/214",
-        "example_works": "0/214",
-        "historical_context": "0/214"
+        "action_name": "0/242",
+        "steps": "0/242",
+        "inputs": "0/242",
+        "outputs": "0/242",
+        "constraints": "0/242",
+        "example_works": "0/242",
+        "historical_context": "0/242"
       }
     },
     "event": {
-      "total": 225,
+      "total": 269,
       "coverage": {
-        "date": "15/225",
-        "location": "8/225",
-        "participants": "1/225",
-        "cause": "1/225",
-        "result": "11/225",
-        "associated_works": "0/225",
-        "source_basis": "0/225"
+        "date": "15/269",
+        "location": "8/269",
+        "participants": "1/269",
+        "cause": "1/269",
+        "result": "11/269",
+        "associated_works": "0/269",
+        "source_basis": "0/269"
       }
     },
     "carrier": {
@@ -3302,32 +3498,32 @@
       }
     },
     "period": {
-      "total": 35,
+      "total": 50,
       "coverage": {
-        "period_type": "0/35",
-        "start_year": "0/35",
-        "end_year": "0/35",
-        "region": "0/35",
-        "related_events": "0/35"
+        "period_type": "0/50",
+        "start_year": "0/50",
+        "end_year": "0/50",
+        "region": "0/50",
+        "related_events": "0/50"
       }
     },
     "movement": {
-      "total": 159,
+      "total": 170,
       "coverage": {
-        "movement_type": "0/159",
-        "period_active": "0/159",
-        "key_persons": "0/159",
-        "key_works": "0/159",
-        "key_publications": "0/159"
+        "movement_type": "0/170",
+        "period_active": "0/170",
+        "key_persons": "0/170",
+        "key_works": "0/170",
+        "key_publications": "0/170"
       }
     },
     "genre": {
-      "total": 13,
+      "total": 22,
       "coverage": {
-        "genre_type": "0/13",
-        "medium": "0/13",
-        "typical_length": "0/13",
-        "examples": "0/13"
+        "genre_type": "0/22",
+        "medium": "0/22",
+        "typical_length": "0/22",
+        "examples": "0/22"
       }
     },
     "symbol": {
@@ -3341,13 +3537,13 @@
       }
     },
     "series": {
-      "total": 9,
+      "total": 13,
       "coverage": {
-        "series_type": "0/9",
-        "start_year": "0/9",
-        "end_year": "0/9",
-        "organizer": "0/9",
-        "editions": "0/9"
+        "series_type": "0/13",
+        "start_year": "0/13",
+        "end_year": "0/13",
+        "organizer": "0/13",
+        "editions": "0/13"
       }
     },
     "infrastructure": {
@@ -7096,6 +7292,7 @@
       "periods/ch36-period-649.md"
     ],
     "paper-period": [
+      "periods/paper-period-078.md",
       "periods/paper-period-289.md",
       "periods/paper-period-290.md"
     ],
@@ -7250,7 +7447,7 @@
   "disambiguation": {
     "duplicate_basenames": 140,
     "duplicates_with_disambiguation": 0,
-    "duplicates_without_disambiguation": 3591
+    "duplicates_without_disambiguation": 3592
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
@@ -7274,9 +7471,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 6626,
+    "sources_with_evidence_ref": 7337,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 6524,
+    "evidence_ref_resolvable": 7235,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -7314,7 +7511,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 42,
+    "total_chapters": 47,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -7324,7 +7521,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 42,
+    "total_chapters": 47,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -7333,11 +7530,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 42,
+    "total_packages": 47,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 42,
+    "accepted_with_findings": 47,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -7362,6 +7559,46 @@
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:e76f0432878e13732aec7d4d78d6ba83c2b709fc01e8eae2b62ee7682d3f6f42",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2010-cross-developing-design-as-a-discipline",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:0994544108226e0efb521f7b8d083ac0eb28661176035a85edd611fcdc50c536",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2013-lees-maffei-huppatz-why-design-history",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:e4a700f9f10409f1fba02869cf7217cf2c4d70c21fdf366b8fc7c531bdcdc386",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2016-lees-maffei-design-history-state-of-the-art",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:3ed55bdfaad85e9e95536b9c6d7824bac35e2551fa19af1d9be10ad01a63a566",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2016-palmer-dodson-aesthetics",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:ed3ade846b5d3dd63853fbf60f94a96f64829a4b005c1e03051183f8b50b7ef0",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2017-lees-maffei-design-history-at-40",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:7c8332466cba2b7c23233633233c7d2db2a4bd4961ac30ae3961de607e91336c",
         "omission_count": 0,
         "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
       },
@@ -7692,54 +7929,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1597,
+      "total": 1732,
       "coverage": {
-        "name_original": "1597/1597",
-        "language_original": "1596/1597",
-        "name_zh": "1597/1597",
-        "translation_status": "1596/1597"
+        "name_original": "1732/1732",
+        "language_original": "1731/1732",
+        "name_zh": "1732/1732",
+        "translation_status": "1731/1732"
       }
     },
     "institutions": {
-      "total": 983,
+      "total": 1080,
       "coverage": {
-        "name_original": "972/983",
-        "language_original": "972/983",
-        "name_zh": "972/983",
-        "translation_status": "972/983"
+        "name_original": "1069/1080",
+        "language_original": "1069/1080",
+        "name_zh": "1069/1080",
+        "translation_status": "1069/1080"
       }
     },
     "works": {
-      "total": 335,
+      "total": 348,
       "coverage": {
-        "title_original": "326/335",
-        "language_original": "326/335",
-        "name_zh": "326/335"
+        "title_original": "339/348",
+        "language_original": "339/348",
+        "name_zh": "339/348"
       }
     },
     "publications": {
-      "total": 855,
+      "total": 1027,
       "coverage": {
-        "title_original": "847/855",
-        "language_original": "847/855",
-        "name_zh": "847/855"
+        "title_original": "1019/1027",
+        "language_original": "1019/1027",
+        "name_zh": "1019/1027"
       }
     },
     "terms": {
-      "total": 705,
+      "total": 835,
       "coverage": {
-        "term_original": "685/705",
-        "language_original": "0/705",
-        "name_zh": "685/705",
-        "translation_status": "685/705"
+        "term_original": "815/835",
+        "language_original": "0/835",
+        "name_zh": "815/835",
+        "translation_status": "815/835"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 4475,
-    "indexed": 4475,
-    "declared_total": 4475,
+    "expected": 5022,
+    "indexed": 5022,
+    "declared_total": 5022,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -7747,9 +7984,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 13215,
+    "relation_index_total": 14339,
     "explicit_relation_count": 1344,
-    "inferred_relation_count": 11871,
+    "inferred_relation_count": 12995,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -7808,52 +8045,52 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 6628,
+    "total_units": 7339,
     "source_count_distribution": {
-      "multi_source": 633,
-      "single_source": 5993,
+      "multi_source": 1049,
+      "single_source": 6288,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 6622
+      "medium": 7333
     },
     "consensus_distribution": {
-      "tentative": 6628
+      "tentative": 7339
     },
     "evidence_status_distribution": {
-      "partially_verified": 109,
-      "source_backed": 6514,
+      "partially_verified": 110,
+      "source_backed": 7224,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1065,
+      "count": 1239,
       "sample": [
         "persons/king-minos.md",
+        "publications/a-c-2.md",
+        "publications/a-c.md",
         "publications/a-h.md",
         "publications/abou-naddara.md",
+        "publications/aesthetics-of-design.md",
+        "publications/aesthetics-of-imagination-in-design.md",
         "publications/age-of-homespun.md",
+        "publications/american-design-adventure.md",
+        "publications/american-design-ethic.md",
+        "publications/american-plastic.md",
         "publications/analysing-design-activity.md",
+        "publications/anti-aesthetic.md",
+        "publications/architects-journal.md",
+        "publications/architecture-machine.md",
+        "publications/artifacts-and-the-american-past.md",
+        "publications/arts-and-humanities-in-higher-education.md",
         "publications/as-aventuras-de-nho-quim.md",
         "publications/as-aventuras-de-ze-caipora.md",
         "publications/as-long-as-it-s-pink.md",
+        "publications/at-home-with-the-georgians.md",
+        "publications/authority-of-everyday-objects.md",
+        "publications/automated-architect.md",
         "publications/avant-garde-design-and-the-law.md",
-        "publications/berhanena-salam.md",
-        "publications/better-legs.md",
-        "publications/beyond-the-object-in-design.md",
-        "publications/beyond-the-pale.md",
-        "publications/birth-of-a-consumer-society.md",
-        "publications/buy-this-book.md",
-        "publications/cabriao.md",
-        "publications/captains-of-consciousness.md",
-        "publications/ch08-publication-244.md",
-        "publications/ch08-publication-245.md",
-        "publications/ch08-publication-246.md",
-        "publications/ch08-publication-247.md",
-        "publications/ch08-publication-248.md",
-        "publications/ch08-publication-253.md",
-        "publications/ch08-publication-254.md",
-        "publications/ch08-publication-255.md"
+        "publications/bauhaus-light-2.md"
       ]
     },
     "candidate_debt": {
@@ -7879,8 +8116,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 5993,
-      "tentative_units": 6628,
+      "single_source_units": 6288,
+      "tentative_units": 7339,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -7893,9 +8130,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 289,
+    "title_format_issues": 395,
     "duplicate_titles": 4,
-    "cross_type_same_name": 40,
+    "cross_type_same_name": 59,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -7903,7 +8140,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 6628,
-    "total_findings": 333
+    "total_files": 7339,
+    "total_findings": 458
   }
 }

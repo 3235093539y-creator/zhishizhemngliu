@@ -7,6 +7,7 @@ tags:
 - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
 - person
 - theorist
+- 把设计发展为一门学科（Developing Design as a Discipline）
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 63-63）
@@ -22,14 +23,35 @@ sources:
     source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
     chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
     chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 103-103）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 299-299）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 301-301）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +59,8 @@ primary_theme: C.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -63,9 +87,8 @@ translation_status: source_established
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_person
-- topic_memberships: topics/industrial-production-and-craft.md（key_person）
+- topic_memberships: topics/industrial-production-and-craft.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -80,3 +103,4 @@ translation_status: source_established
 ## 参考文献
 
 1. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
+5. Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。

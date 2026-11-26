@@ -2,10 +2,16 @@
 title: 《全球设计史》（Global Design History）
 name_en: Global Design History
 type: publication
-sub_type: "edited_volume"
+sub_type: edited_volume
 tags:
 - 全球史
 - 设计史
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- publication
+- monograph
+- 设计史：学科现状（Design History：The State of the Art）
+- anthology → monograph
+- 设计美学（Aesthetics）
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 59-59）
@@ -14,14 +20,58 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 35-35）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 119-119）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 121-121）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 97-97）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 100-100）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 90-90）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 7
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -30,6 +80,8 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/margolin-global-design-history-project.md
   role: supporting_source
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: publications/world-history-of-design.md
   relation_type: cited_by
@@ -55,9 +107,8 @@ name_zh: 《全球设计史》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）；topics/print-and-exhibition-culture.md（key_publication）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（被引证：《世界设计史》总论引证其为全球视角翻开新的一页）
@@ -72,3 +123,6 @@ name_zh: 《全球设计史》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+3. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+5. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
+7. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。

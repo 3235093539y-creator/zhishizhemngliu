@@ -15,13 +15,13 @@ sources:
     chapter_id: ch01-prehistory
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: 2026-11-26
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: 2026-11-17
+last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: C
@@ -75,7 +75,7 @@ verification_level: L1
 - **验证层级**: L1
 - **验证平台**: Wikipedia EN
 - **匹配质量**: strong
-- **验证日期**: 2026-11-17
+- **验证日期**: 2026-11-26
 - **证据范围**: term_existence
 - **来源URL**: https://en.wikipedia.org/wiki/Mousterian
 - **说明**: Wikipedia identity/existence verification only; contribution claims still rely on source literature.

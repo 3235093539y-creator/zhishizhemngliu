@@ -2,10 +2,13 @@
 title: 《世界设计史》（World History of Design）
 name_en: World History of Design
 type: publication
-sub_type: "monograph"
+sub_type: monograph
 tags:
 - 世界设计史
 - 全球史
+- 设计史：学科现状（Design History：The State of the Art）
+- publication
+- monograph
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），主编序与作者序。
   location: 主编序与作者序（行 41-47）
@@ -21,14 +24,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/toc.md
     chapter_id: toc
     chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 187-187）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 97-97）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,6 +56,8 @@ topic_memberships:
   role: source_publication
 - topic: topics/chinese-reception-of-global-design-history.md
   role: source_publication
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: institutions/jiangsu-phoenix-fine-arts-publishing.md
   relation_type: published_by
@@ -76,9 +95,8 @@ name_zh: 《世界设计史》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/margolin-global-design-history-project.md（source_publication）；topics/chinese-reception-of-global-design-history.md（source_publication）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/margolin-global-design-history-project.md（source_publication）；topics/chinese-reception-of-global-design-history.md（source_publication）；topics/print-and-exhibition-culture.md（key_publication）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [江苏凤凰美术出版社](../institutions/jiangsu-phoenix-fine-arts-publishing.md)（出版方：中译本出版方）
@@ -95,3 +113,4 @@ name_zh: 《世界设计史》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。

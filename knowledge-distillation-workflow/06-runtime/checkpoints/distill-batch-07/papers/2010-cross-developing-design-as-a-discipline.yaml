@@ -1,0 +1,6665 @@
+meta:
+  doc_id: 2010-cross-developing-design-as-a-discipline
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 把设计发展为一门学科（Developing Design as a Discipline）
+  pkg_file: 2010-cross-developing-design-as-a-discipline.md
+  file_prefix: paper
+  citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.'
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 6
+  - '# Developing Design as a Discipline'
+- - 12
+  - '## Abstract'
+- - 22
+  - '## Prologue'
+- - 56
+  - '## 1. Design Computing'
+- - 62
+  - '## I concluded that'
+- - 92
+  - '## 2. Design Methodology'
+- - 120
+  - '## 3. Design Epistemology'
+- - 146
+  - '## 4. Design Cognition'
+- - 176
+  - '## Figure 3'
+- - 188
+  - '## Epilogue'
+- - null
+  - '## References'
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: 自动压缩：# Developing Design as a Discipline；## Abstract。# Developing Design as a Discipline  Nigel Cross
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: 自动压缩：## Prologue；## 1. Design Computing。## Prologue  In my senior years at school I studied mathematics and physics, and I was intending to be an engineer (thin
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: 自动压缩：## I concluded that；## 2. Design Methodology。## I concluded that  [R]esearch in artificial intelligence should always address the question, 'What are we learning fro
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: 自动压缩：## 3. Design Epistemology；## 4. Design Cognition。## 3. Design Epistemology  As well as the establishment of the Open University, the 1970s saw another important, widenin
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - paper-b09
+  - paper-b10
+  summary: 自动压缩：## Figure 3；## Epilogue。## Figure 3  A model of the co-evolution of problem and solution in design. Designers start by exploring the problem spa
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - paper-b11
+  summary: '自动压缩：## References。## References  Alexander, C. 1964. Notes on the Synthesis of Form. Harvard University Press: Cambridge, MA, USA.'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: nigel-cross
+  title: 奈杰尔·克罗斯（Nigel Cross）
+  en: Nigel Cross
+  sub: design researcher
+  desc: 设计研究者，本文作者；设计计算→方法论→认识论→认知
+  core:
+  - - 原文别名
+    - Nigel Cross；Cross, N.；Cross；"my"
+  - - 报告判定
+    - person（design researcher / theorist）
+  - - 来源
+    - 正文 L3, L9, L19-L21, L173-L175
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 3
+    - 3
+  - - 9
+    - 9
+  - - 19
+    - 21
+  - - 173
+    - 175
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: christopher-alexander
+  title: 克里斯托弗·亚历山大（Christopher Alexander）
+  en: Christopher Alexander
+  sub: architect
+  desc: 建筑师、设计理论家；"形式综合"方法作者
+  core:
+  - - 原文别名
+    - Alexander, C.；Alexander
+  - - 报告判定
+    - person（architect / theorist）
+  - - 来源
+    - 正文 L19, L73；参考文献 L191
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - architect
+  src:
+  - - 19
+    - 19
+  - - 73
+    - 73
+  - - 191
+    - 191
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: j-christopher-jones
+  title: 克里斯托弗·琼斯（J. Christopher Jones）
+  en: J. Christopher Jones
+  sub: design methodologist
+  desc: 设计方法论先驱，克罗斯导师、OU 同僚
+  core:
+  - - 原文别名
+    - Chris Jones；Jones, J. C.；J. Christopher Jones
+  - - 报告判定
+    - person（design methodologist）
+  - - 来源
+    - 正文 L19, L39, L65, L69, L71, L73
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design methodologist
+  src:
+  - - 19
+    - 19
+  - - 39
+    - 39
+  - - 65
+    - 65
+  - - 69
+    - 69
+  - - 71
+    - 71
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: sutherland
+  title: 萨瑟兰（Sutherland）
+  en: Sutherland
+  sub: inventor，低置信
+  desc: Sketchpad 交互系统开发者
+  core:
+  - - 原文别名
+    - Sutherland's 'Sketchpad'
+  - - 报告判定
+    - person（inventor，低置信）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - inventor，低置信
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nicholas-negroponte
+  title: 尼古拉斯·尼葛洛庞帝（Nicholas Negroponte）
+  en: Nicholas Negroponte
+  sub: architect
+  desc: 建筑师/计算机研究者，"建筑机器"提出者
+  core:
+  - - 原文别名
+    - Negroponte
+  - - 报告判定
+    - person（architect / researcher）
+  - - 来源
+    - 正文 L39；参考文献 L293
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - architect
+  src:
+  - - 39
+    - 39
+  - - 293
+    - 293
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: john-s-gero
+  title: 约翰·格罗（John S. Gero）
+  en: John S. Gero
+  sub: design computing scholar
+  desc: 设计计算学者；1998 悉尼工作坊邀请人
+  core:
+  - - 原文别名
+    - John Gero；Gero, J. S.
+  - - 报告判定
+    - person（design computing scholar）
+  - - 来源
+    - 正文 L53, L115；参考文献 L271
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design computing scholar
+  src:
+  - - 53
+    - 53
+  - - 115
+    - 115
+  - - 271
+    - 271
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: herbert-simon
+  title: 赫伯特·西蒙（Herbert Simon）
+  en: Herbert Simon
+  sub: theorist
+  desc: 经济学家/认知科学家，《人工物的科学》作者
+  core:
+  - - 原文别名
+    - Simon, H. A.
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L91；参考文献 L303
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - theorist
+  src:
+  - - 91
+    - 91
+  - - 303
+    - 303
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: bruce-archer
+  title: 布鲁斯·阿彻（Bruce Archer）
+  en: Bruce Archer
+  sub: design educator
+  desc: 设计教育先驱，RCA 设计研究系/设计教育单位创办者
+  core:
+  - - 原文别名
+    - Archer, L. B.；Bruce Archer
+  - - 报告判定
+    - person（design educator）
+  - - 来源
+    - 正文 L95-L99, L181；参考文献 L195, L197, L199
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design educator
+  src:
+  - - 95
+    - 99
+  - - 181
+    - 181
+  - - 195
+    - 195
+  - - 197
+    - 197
+  - - 199
+    - 199
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: anita-clayburn-cross
+  title: 安妮塔·克莱伯恩·克罗斯（Anita Clayburn Cross）
+  en: Anita Clayburn Cross
+  sub: educator
+  desc: 教育学者，克罗斯之妻，RCA 与 Archer 共事
+  core:
+  - - 原文别名
+    - Cross, A. C.；Anita；Clayburn Cross
+  - - 报告判定
+    - person（educator）
+  - - 来源
+    - 正文 L99, L115；参考文献 L203, L205, L257
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - educator
+  src:
+  - - 99
+    - 99
+  - - 115
+    - 115
+  - - 203
+    - 203
+  - - 205
+    - 205
+  - - 257
+    - 257
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gerald-nadler
+  title: 杰拉尔德·纳德勒（Gerald Nadler）
+  en: Gerald Nadler
+  sub: theorist
+  desc: 规划与设计理论家
+  core:
+  - - 原文别名
+    - Nadler, G.
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L99；参考文献 L291
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - theorist
+  src:
+  - - 99
+    - 99
+  - - 291
+    - 291
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: donald-schon
+  title: 唐纳德·舍恩（Donald Schön）
+  en: Donald Schön
+  sub: theorist
+  desc: 反思性实践理论提出者
+  core:
+  - - 原文别名
+    - Schön, D.；Donald Schön
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L103；参考文献 L299, L301
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - theorist
+  src:
+  - - 103
+    - 103
+  - - 299
+    - 299
+  - - 301
+    - 301
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: howard-gardner
+  title: 霍华德·加德纳（Howard Gardner）
+  en: Howard Gardner
+  sub: psychologist
+  desc: 心理学家，多元智能理论提出者
+  core:
+  - - 原文别名
+    - Gardner；Gardener（参考文献误拼）
+  - - 报告判定
+    - person（psychologist）
+  - - 来源
+    - 正文 L107, L109, L113；参考文献 L269
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - psychologist
+  src:
+  - - 107
+    - 107
+  - - 109
+    - 109
+  - - 113
+    - 113
+  - - 269
+    - 269
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: norbert-roozenburg
+  title: 诺伯特·鲁曾堡（Norbert Roozenburg）
+  en: Norbert Roozenburg
+  sub: design methodologist
+  desc: 设计方法论者，代尔夫特同事
+  core:
+  - - 原文别名
+    - Norbert；Roozenburg, N.
+  - - 报告判定
+    - person（design methodologist）
+  - - 来源
+    - 正文 L123, L125；参考文献 L259, L261, L297
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design methodologist
+  src:
+  - - 123
+    - 123
+  - - 125
+    - 125
+  - - 259
+    - 259
+  - - 261
+    - 261
+  - - 297
+    - 297
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kees-dorst
+  title: 基斯·多斯特（Kees Dorst）
+  en: Kees Dorst
+  sub: design researcher
+  desc: 设计研究者，代尔夫特博士生，协同演化论文合作者
+  core:
+  - - 原文别名
+    - Kees；Dorst, K.
+  - - 报告判定
+    - person（design researcher）
+  - - 来源
+    - 正文 L127, L135；参考文献 L255, L259, L267
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 127
+    - 127
+  - - 135
+    - 135
+  - - 255
+    - 255
+  - - 259
+    - 259
+  - - 267
+    - 267
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: henri-christiaans
+  title: 亨里·克里斯蒂安斯（Henri Christiaans）
+  en: Henri Christiaans
+  sub: design researcher
+  desc: 设计研究者，协议研究博士
+  core:
+  - - 原文别名
+    - Henri；Christiaans, H.
+  - - 报告判定
+    - person（design researcher）
+  - - 来源
+    - 正文 L127；参考文献 L255
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 127
+    - 127
+  - - 255
+    - 255
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: david-radcliffe
+  title: 戴维·拉德克利夫（David Radcliffe）
+  en: David Radcliffe
+  sub: engineering educator
+  desc: 工程教育研究者，昆士兰大学
+  core:
+  - - 原文别名
+    - David Radcliffe
+  - - 报告判定
+    - person（engineering educator）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - engineering educator
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: scott-minneman
+  title: 斯科特·明尼曼（Scott Minneman）
+  en: Scott Minneman
+  sub: researcher
+  desc: 施乐 PARC 研究者，实验主持
+  core:
+  - - 原文别名
+    - Scott Minneman
+  - - 报告判定
+    - person（researcher）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - researcher
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: larry-leifer
+  title: 拉里·莱弗（Larry Leifer）
+  en: Larry Leifer
+  sub: engineering design researcher
+  desc: 斯坦福工程设计组负责人
+  core:
+  - - 原文别名
+    - Larry Leifer
+  - - 报告判定
+    - person（engineering design researcher）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - engineering design researcher
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: steve-harrison
+  title: 史蒂夫·哈里森（Steve Harrison）
+  en: Steve Harrison
+  sub: researcher
+  desc: 施乐 PARC 研究者，实验合作者
+  core:
+  - - 原文别名
+    - Steve Harrison
+  - - 报告判定
+    - person（researcher）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - researcher
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: victor-scheinman
+  title: 维克托·沙因曼（Victor Scheinman）
+  en: Victor Scheinman
+  sub: engineering designer
+  desc: 工程设计师，协议研究被试、卓越设计师案例
+  core:
+  - - 原文别名
+    - Victor Scheinman；Scheinman
+  - - 报告判定
+    - person（engineering designer）
+  - - 来源
+    - 正文 L127, L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - engineering designer
+  src:
+  - - 127
+    - 127
+  - - 153
+    - 153
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: omer-akin
+  title: 厄梅尔·阿金（Ömer Akin）
+  en: Ömer Akin
+  sub: design computing scholar
+  desc: 卡内基梅隆大学，1996 伊斯坦布尔工作坊组织者
+  core:
+  - - 原文别名
+    - Ömer Akin；Akin
+  - - 报告判定
+    - person（design computing scholar）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design computing scholar
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gabi-goldschmidt
+  title: 加比·戈尔德施密特（Gabi Goldschmidt）
+  en: Gabi Goldschmidt
+  sub: design researcher
+  desc: 设计研究者，DTRS 命名者之一
+  core:
+  - - 原文别名
+    - Gabi Goldschmidt；Goldschmidt, G.
+  - - 报告判定
+    - person（design researcher）
+  - - 来源
+    - 正文 L129, L115；参考文献 L277
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 129
+    - 129
+  - - 115
+    - 115
+  - - 277
+    - 277
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: william-porter
+  title: 威廉·波特（William Porter）
+  en: William Porter
+  sub: design researcher
+  desc: 设计研究者，DTRS 命名者之一
+  core:
+  - - 原文别名
+    - William Porter
+  - - 报告判定
+    - person（design researcher）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ernest-edmonds
+  title: 欧内斯特·埃德蒙兹（Ernest Edmonds）
+  en: Ernest Edmonds
+  sub: researcher
+  desc: 计算与创造力研究者，2003 悉尼 DTRS 承办人
+  core:
+  - - 原文别名
+    - Ernest Edmonds
+  - - 报告判定
+    - person（researcher）
+  - - 来源
+    - 正文 L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - researcher
+  src:
+  - - 163
+    - 163
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gordon-murray
+  title: 戈登·默里（Gordon Murray）
+  en: Gordon Murray
+  sub: vehicle designer
+  desc: 一级方程式赛车设计师
+  core:
+  - - 原文别名
+    - Gordon Murray
+  - - 报告判定
+    - person（vehicle designer）
+  - - 来源
+    - 正文 L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - vehicle designer
+  src:
+  - - 153
+    - 153
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kenneth-grange
+  title: 肯尼思·格兰奇（Kenneth Grange）
+  en: Kenneth Grange
+  sub: industrial designer
+  desc: 工业产品设计师
+  core:
+  - - 原文别名
+    - Kenneth Grange
+  - - 报告判定
+    - person（industrial designer）
+  - - 来源
+    - 正文 L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - industrial designer
+  src:
+  - - 153
+    - 153
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: louis-hellman
+  title: 路易斯·赫尔曼（Louis Hellman）
+  en: Louis Hellman
+  sub: artist
+  desc: 漫画家，图 1 作者
+  core:
+  - - 原文别名
+    - Louis Hellman
+  - - 报告判定
+    - person（artist / cartoonist）
+  - - 来源
+    - 正文 L41-L43
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - artist
+  src:
+  - - 41
+    - 43
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: robin-roy
+  title: 罗宾·罗伊（Robin Roy）
+  en: Robin Roy
+  sub: design educator
+  desc: 设计教育者，琼斯旧学生，OU 同事
+  core:
+  - - 原文别名
+    - Robin Roy；Roy, R.
+  - - 报告判定
+    - person（design educator）
+  - - 来源
+    - 正文 L69；参考文献 L263
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design educator
+  src:
+  - - 69
+    - 69
+  - - 263
+    - 263
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: reg-talbot
+  title: 雷格·塔尔博特（Reg Talbot）
+  en: Reg Talbot
+  sub: design researcher
+  desc: 设计研究者，1971 会议组织者
+  core:
+  - - 原文别名
+    - Reg Talbot
+  - - 报告判定
+    - person（design researcher）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - person
+  - design researcher
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: open-university
+  title: 开放大学（The Open University）
+  en: Open University
+  sub: university
+  desc: 英国远程大学，克罗斯长期任职
+  core:
+  - - 原文别名
+    - Open University；UK Open University；OU
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L5, L65, L95, L179-L181
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 5
+    - 5
+  - - 65
+    - 65
+  - - 95
+    - 95
+  - - 179
+    - 181
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: school-of-engineering-and-innovation
+  title: 工程与创新学院（School of Engineering and Innovation）
+  en: School of Engineering and Innovation
+  sub: school/department
+  desc: 作者署名单位，OU 下属学院
+  core:
+  - - 原文别名
+    - —
+  - - 报告判定
+    - institution（school/department）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - school/department
+  src:
+  - - 5
+    - 5
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-discipline
+  title: 开放大学"设计学"（Design Discipline）
+  en: Design Discipline
+  sub: design_department
+  desc: 系级教学单位，后更名
+  core:
+  - - 原文别名
+    - Design Discipline；Department of Design and Innovation
+  - - 报告判定
+    - institution（design_department）
+  - - 来源
+    - 正文 L67, L181
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - design_department
+  src:
+  - - 67
+    - 67
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: bristol-college-of-science-and-technology
+  title: 布里斯托科学与技术学院（Bristol College of Science and Technology）
+  en: Bristol College of Science and Technology
+  sub: college
+  desc: 克罗斯本科起始院校，后升格
+  core:
+  - - 原文别名
+    - Bristol College of Science and Technology
+  - - 报告判定
+    - institution（college）
+  - - 来源
+    - 正文 L15
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - college
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: bath-university-of-technology
+  title: 巴斯技术大学（Bath University of Technology）
+  en: Bath University of Technology
+  sub: university
+  desc: 1965-66 升格后的大学
+  core:
+  - - 原文别名
+    - Bath University of Technology
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: umist
+  title: 曼彻斯特科技大学（UMIST）
+  en: UMIST
+  sub: university
+  desc: 克罗斯硕士课程所在
+  core:
+  - - 原文别名
+    - University of Manchester Institute of Science and Technology；UMIST
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-edinburgh
+  title: 爱丁堡大学（University of Edinburgh）
+  en: University of Edinburgh
+  sub: university
+  desc: 人工智能研究中心所在
+  core:
+  - - 原文别名
+    - Edinburgh University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L45
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 45
+    - 45
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-research-society
+  title: 设计研究学会（Design Research Society）
+  en: Design Research Society
+  sub: association
+  desc: 设计研究学术团体，会议与期刊推动者
+  core:
+  - - 原文别名
+    - DRS
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L39, L71, L99, L179
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - association
+  src:
+  - - 39
+    - 39
+  - - 71
+    - 71
+  - - 99
+    - 99
+  - - 179
+    - 179
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-society
+  title: 设计学会（The Design Society）
+  en: Design Society
+  sub: association
+  desc: 设计科学国际学会
+  core:
+  - - 原文别名
+    - The Design Society
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L87, L179
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - association
+  src:
+  - - 87
+    - 87
+  - - 179
+    - 179
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: workshop-design-konstruction
+  title: 设计建构工作坊（Workshop Design Konstruction）
+  en: Workshop Design Konstruction
+  sub: association
+  desc: 德语区设计科学团体
+  core:
+  - - 原文别名
+    - WDK; Konstruktion（德语正字待核）
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - association
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: international-society-for-design-science
+  title: 国际设计科学学会（The International Society for Design Science）
+  en: International Society for Design Science
+  sub: association
+  desc: 设计科学学会
+  core:
+  - - 原文别名
+    - International Society for Design Science
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - association
+  src:
+  - - 87
+    - 87
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: royal-college-of-art
+  title: 皇家艺术学院（Royal College of Art）
+  en: Royal College of Art
+  sub: school
+  desc: 伦敦艺术院校，设计教育研究重镇
+  core:
+  - - 原文别名
+    - Royal College of Art；RCA
+  - - 报告判定
+    - institution（school）
+  - - 来源
+    - 正文 L97, L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - school
+  src:
+  - - 97
+    - 97
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: rca
+  title: RCA 设计研究系（Design Research Department）
+  en: RCA
+  sub: research_body
+  desc: 阿彻主持的研究部门
+  core:
+  - - 原文别名
+    - Design Research Department
+  - - 报告判定
+    - institution（research_body）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - research_body
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: rca-2
+  title: RCA 设计教育单位（Design Education Unit）
+  en: RCA
+  sub: research_body
+  desc: 阿彻新设单位
+  core:
+  - - 原文别名
+    - Design Education Unit
+  - - 报告判定
+    - institution（research_body）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - research_body
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: delft-university-of-technology
+  title: 代尔夫特理工大学（Delft University of Technology）
+  en: Delft University of Technology
+  sub: university
+  desc: 荷兰工科大学，克罗斯 1990 起任教
+  core:
+  - - 原文别名
+    - Delft University of Technology
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L123, L181
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 123
+    - 123
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: faculty-of-industrial-design-engineering
+  title: 工业设计工程学院（Faculty of Industrial Design Engineering）
+  en: Faculty of Industrial Design Engineering
+  sub: faculty
+  desc: 代尔夫特下属学院，工作坊资助方
+  core:
+  - - 原文别名
+    - Faculty of Industrial Design Engineering
+  - - 报告判定
+    - institution（faculty）
+  - - 来源
+    - 正文 L123, L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - faculty
+  src:
+  - - 123
+    - 123
+  - - 127
+    - 127
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: stanford-university
+  title: 斯坦福大学（Stanford University）
+  en: Stanford University
+  sub: university
+  desc: 莱弗工程设计组所在
+  core:
+  - - 原文别名
+    - Stanford University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: xerox-parc
+  title: 施乐帕洛阿尔托研究中心（Xerox PARC）
+  en: Xerox PARC
+  sub: research_body
+  desc: 企业研究机构，1994 实验场地
+  core:
+  - - 原文别名
+    - Xerox Palo Alto Research Center；Xerox PARC
+  - - 报告判定
+    - institution（research_body）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - research_body
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: ideo
+  title: IDEO 设计顾问公司（IDEO）
+  en: IDEO
+  sub: design_firm
+  desc: 产品设计顾问公司，被试团队来源
+  core:
+  - - 原文别名
+    - IDEO design consultancy
+  - - 报告判定
+    - institution（design_firm）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - design_firm
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: carnegie-mellon-university
+  title: 卡内基梅隆大学（Carnegie Mellon University）
+  en: Carnegie Mellon University
+  sub: university
+  desc: 阿金所在
+  core:
+  - - 原文别名
+    - Carnegie Mellon University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: mit
+  title: 麻省理工学院（MIT）
+  en: MIT
+  sub: university
+  desc: 1999 年 DTRS 会议东道
+  core:
+  - - 原文别名
+    - MIT
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-sydney
+  title: 悉尼大学（University of Sydney）
+  en: University of Sydney
+  sub: university
+  desc: 1998 年设计计算 30 年工作坊东道
+  core:
+  - - 原文别名
+    - University of Sydney
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L53
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-technology
+  title: 悉尼科技大学（University of Technology, Sydney）
+  en: University of Technology
+  sub: university
+  desc: 2003 年 DTRS 东道
+  core:
+  - - 原文别名
+    - University of Technology, Sydney
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 163
+    - 163
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-queensland
+  title: 昆士兰大学（University of Queensland）
+  en: University of Queensland
+  sub: university
+  desc: 拉德克利夫所在
+  core:
+  - - 原文别名
+    - University of Queensland
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - university
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: asme
+  title: 美国机械工程师学会（ASME）
+  en: ASME
+  sub: association
+  desc: 1992 设计方法论会议主办方
+  core:
+  - - 原文别名
+    - ASME
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - institution
+  - association
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-kingdom
+  title: 英国（United Kingdom）
+  en: United Kingdom
+  sub: country
+  desc: 地理区域；多机构与事件所在国
+  core:
+  - - 原文别名
+    - UK；Britain；the UK
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L5, L19, L67, L95, L179
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 5
+    - 5
+  - - 19
+    - 19
+  - - 67
+    - 67
+  - - 95
+    - 95
+  - - 179
+    - 179
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: bristol
+  title: 布里斯托（Bristol）
+  en: Bristol
+  sub: city
+  desc: 城市，两所建筑学院所在
+  core:
+  - - 原文别名
+    - Bristol
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 19
+    - 19
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: manchester
+  title: 曼彻斯特（Manchester）
+  en: Manchester
+  sub: city
+  desc: 城市，UMIST/大学所在
+  core:
+  - - 原文别名
+    - Manchester
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L19, L211
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 19
+    - 19
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: milton-keynes
+  title: 米尔顿凯恩斯（Milton Keynes）
+  en: Milton Keynes
+  sub: city
+  desc: 开放大学所在地
+  core:
+  - - 原文别名
+    - Milton Keynes
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L5, L263
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 5
+    - 5
+  - - 263
+    - 263
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: london
+  title: 伦敦（London）
+  en: London
+  sub: city
+  desc: RCA 所在；多出版社所在地
+  core:
+  - - 原文别名
+    - London
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L97；参考文献多处
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 97
+    - 97
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: edinburgh
+  title: 爱丁堡（Edinburgh）
+  en: Edinburgh
+  sub: city
+  desc: 大学与 AI 中心所在
+  core:
+  - - 原文别名
+    - Edinburgh
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L45
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 45
+    - 45
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: delft
+  title: 代尔夫特（Delft）
+  en: Delft
+  sub: city
+  desc: 工作坊与大学所在
+  core:
+  - - 原文别名
+    - Delft
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L125, L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 125
+    - 125
+  - - 127
+    - 127
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: palo-alto
+  title: 帕洛阿尔托（Palo Alto）
+  en: Palo Alto
+  sub: city
+  desc: 施乐 PARC、斯坦福、IDEO 所在
+  core:
+  - - 原文别名
+    - Palo Alto
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 127
+    - 127
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: sydney
+  title: 悉尼（Sydney）
+  en: Sydney
+  sub: city
+  desc: 两次工作坊/会议所在
+  core:
+  - - 原文别名
+    - Sydney
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L53, L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 53
+    - 53
+  - - 163
+    - 163
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: istanbul
+  title: 伊斯坦布尔（Istanbul）
+  en: Istanbul
+  sub: city
+  desc: 1996 工作坊所在
+  core:
+  - - 原文别名
+    - Istanbul
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - city
+  src:
+  - - 129
+    - 129
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: denmark
+  title: 丹麦（Denmark）
+  en: Denmark
+  sub: country
+  desc: 2016 第 11 届 DTRS 所在国
+  core:
+  - - 原文别名
+    - Denmark
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 129
+    - 129
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: germany
+  title: 德国（Germany）
+  en: Germany
+  sub: country
+  desc: 工作坊参与者来源国
+  core:
+  - - 原文别名
+    - Germany
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L125
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: usa
+  title: 美国（USA）
+  en: USA
+  sub: country
+  desc: 工作坊参与者与会议来源国
+  core:
+  - - 原文别名
+    - USA；the USA
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L125, L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 125
+    - 125
+  - - 127
+    - 127
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: netherlands
+  title: 荷兰（Netherlands）
+  en: Netherlands
+  sub: country
+  desc: 工作坊参与者来源国
+  core:
+  - - 原文别名
+    - The Netherlands
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L125
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: australia
+  title: 澳大利亚（Australia）
+  en: Australia
+  sub: country
+  desc: 两次会议所在国
+  core:
+  - - 原文别名
+    - Australia
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L53, L127, L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - place
+  - country
+  src:
+  - - 53
+    - 53
+  - - 127
+    - 127
+  - - 163
+    - 163
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: polity
+  slug: uk-government
+  title: 英国政府／联合王国（UK government）
+  en: UK government
+  sub: nation_state
+  desc: 作为资助方出现的政权整体
+  core:
+  - - 原文别名
+    - the UK government
+  - - 报告判定
+    - polity（nation_state）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - polity
+  - nation_state
+  src:
+  - - 97
+    - 97
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: sketchpad
+  title: 速写板（Sketchpad）
+  en: Sketchpad
+  sub: sub_type 待登记：software
+  desc: 早期交互式设计系统（软件，1963）
+  core:
+  - - 原文别名
+    - Sutherland's 'Sketchpad' interactive system
+  - - 报告判定
+    - work（sub_type 待登记：software）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - work
+  - sub_type 待登记：software
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: louis-hellman-cartoon
+  title: 赫尔曼漫画（Louis Hellman cartoon, Figure 1）
+  en: Louis Hellman cartoon
+  sub: graphic
+  desc: 讽刺计算机对建筑设计影响的漫画
+  core:
+  - - 原文别名
+    - Figure 1；A cartoon by Louis Hellman
+  - - 报告判定
+    - work（graphic / image）
+  - - 来源
+    - 正文 L41-L43
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - work
+  - graphic
+  src:
+  - - 41
+    - 43
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: notes-on-the-synthesis-of-form
+  title: 《形式综合论》（Notes on the Synthesis of Form）
+  en: Notes on the Synthesis of Form
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Alexander 1964
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L191；正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 191
+    - 191
+  - - 19
+    - 19
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: exploring-the-neurological-basis-of-design-cognition-using-brain-imaging
+  title: 阿莱克修等 2009 脑成像论文（Exploring the neurological basis of design cognition using brain imaging'）
+  en: Exploring the neurological basis of design cognition using brain imaging'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Exploring the neurological basis of design cognition using brain imaging'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L193；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 193
+    - 193
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: systematic-method-for-designers
+  title: 《设计师的系统方法》（Systematic Method for Designers）
+  en: Systematic Method for Designers
+  sub: monograph
+  desc: 专著/方法手册
+  core:
+  - - 原文别名
+    - Archer 1965
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L195；正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 195
+    - 195
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-in-general-education
+  title: 《普通教育中的设计》（Design in General Education）
+  en: Design in General Education
+  sub: report
+  desc: 研究报告
+  core:
+  - - 原文别名
+    - Archer 1979a
+  - - 报告判定
+    - publication（report）
+  - - 来源
+    - 参考文献 L197；正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - report
+  src:
+  - - 197
+    - 197
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: whatever-became-of-design-methodology
+  title: 《设计方法论何去何从？三个 R》（'Whatever became of design methodology? The three Rs'）
+  en: Whatever became of design methodology
+  sub: article
+  desc: 期刊论文（1976 演讲改写）
+  core:
+  - - 原文别名
+    - Archer 1979b；'The Three Rs' speech
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L199；正文 L97, L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 199
+    - 199
+  - - 97
+    - 97
+  - - 99
+    - 99
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designing-engineers
+  title: 《设计工程师》（Designing Engineers）
+  en: Designing Engineers
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Bucciarelli 1994
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L201；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 201
+    - 201
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: a-c
+  title: 克罗斯 A. C. 1984 论文
+  en: A. C
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Towards an understanding of the intrinsic values of design education'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L203；正文 L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 203
+    - 203
+  - - 99
+    - 99
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: a-c-2
+  title: 克罗斯 A. C. 1986 论文
+  en: A. C
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Design Intelligence: the use of codes and language systems in design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L205；正文 L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 205
+    - 205
+  - - 99
+    - 99
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: impact-of-computers-on-the-architectural-design-process
+  title: 克罗斯 1972a 论文（Impact of computers on the architectural design process'）
+  en: Impact of computers on the architectural design process'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Impact of computers on the architectural design process'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L207；正文 L39, L43
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 207
+    - 207
+  - - 39
+    - 39
+  - - 43
+    - 43
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-participation
+  title: 《设计参与》（Design Participation）
+  en: Design Participation
+  sub: monograph
+  desc: 会议论文集（编著）
+  core:
+  - - 原文别名
+    - Cross (ed.) 1972b
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L209；正文 L39
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 209
+    - 209
+  - - 39
+    - 39
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: human-and-machine-roles-in-computer-aided-design
+  title: 《计算机辅助设计中人与机器的角色》（Human and Machine Roles in Computer Aided Design）
+  en: Human and Machine Roles in Computer Aided Design
+  sub: other：thesis，待登记
+  desc: 博士论文
+  core:
+  - - 原文别名
+    - PhD Thesis；Cross 1974
+  - - 报告判定
+    - publication（other：thesis，待登记）
+  - - 来源
+    - 参考文献 L211；正文 L45
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - other：thesis，待登记
+  src:
+  - - 211
+    - 211
+  - - 45
+    - 45
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: automated-architect
+  title: 《自动化建筑师》（The Automated Architect）
+  en: Automated Architect
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Cross 1977a
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L213；正文 L47
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 213
+    - 213
+  - - 47
+    - 47
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: problems-of-computer-aided-design
+  title: 克罗斯 1977b 论文（Problems of computer aided design'）
+  en: Problems of computer aided design'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Problems of computer aided design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L215；正文 L49
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 215
+    - 215
+  - - 49
+    - 49
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designerly-ways-of-knowing
+  title: 克罗斯 1982 论文（Designerly ways of knowing'）
+  en: Designerly ways of knowing'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Designerly ways of knowing'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L217；正文 L99, L101
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 99
+    - 99
+  - - 101
+    - 101
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: developments-in-design-methodology
+  title: 《设计方法论的发展》（Developments in Design Methodology）
+  en: Developments in Design Methodology
+  sub: monograph
+  desc: 文选/编著
+  core:
+  - - 原文别名
+    - Cross (ed.) 1984
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L219；正文 L71
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 219
+    - 219
+  - - 71
+    - 71
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: engineering-design-methods
+  title: 《工程设计方法》（Engineering Design Methods）
+  en: Engineering Design Methods
+  sub: monograph
+  desc: 专著（含 1989 初版与 2008 第 4 版）
+  core:
+  - - 原文别名
+    - Cross 1989；Cross 2008 (4th ed.)
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L221, L247；正文 L75
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 221
+    - 221
+  - - 247
+    - 247
+  - - 75
+    - 75
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: nature-and-nurture-of-design-ability
+  title: 克罗斯 1990 论文（nature and nurture of design ability'）
+  en: nature and nurture of design ability'
+  sub: article
+  desc: 期刊论文（就职演讲改写）
+  core:
+  - - 原文别名
+    - '''The nature and nurture of design ability'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L223；正文 L105
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 223
+    - 223
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: science-and-design-methodology
+  title: 克罗斯 1993 论文（Science and design methodology）
+  en: Science and design methodology
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Science and design methodology: a review'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L225；正文 L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 225
+    - 225
+  - - 85
+    - 85
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: descriptive-models-of-creative-design
+  title: 克罗斯 1997 论文（Descriptive models of creative design）
+  en: Descriptive models of creative design
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Descriptive models of creative design: application to an example'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L227-L229；正文 L131
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 227
+    - 229
+  - - 131
+    - 131
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: natural-intelligence-in-design
+  title: 克罗斯 1999 论文（Natural intelligence in design'）
+  en: Natural intelligence in design'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Natural intelligence in design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L231；正文 L61
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 231
+    - 231
+  - - 61
+    - 61
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: can-a-machine-design
+  title: 克罗斯 2001a 论文（Can a machine design）
+  en: Can a machine design
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Can a machine design?'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L233；正文 L53-L59
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 233
+    - 233
+  - - 53
+    - 59
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-cognition
+  title: 克罗斯 2001b 章节（Design Cognition）
+  en: Design Cognition
+  sub: article
+  desc: 书中章节
+  core:
+  - - 原文别名
+    - '''Design Cognition: results from protocol and other empirical studies of design activity'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L235；正文 L159
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 235
+    - 235
+  - - 159
+    - 159
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designerly-ways-of-knowing
+  title: 克罗斯 2001c 论文（Designerly ways of knowing）
+  en: Designerly ways of knowing
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Designerly ways of knowing: design discipline versus design science'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L237；正文 L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 237
+    - 237
+  - - 119
+    - 119
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: creative-cognition-in-design
+  title: 克罗斯 2002 章节（Creative Cognition in Design）
+  en: Creative Cognition in Design
+  sub: article
+  desc: 会议论文/章节
+  core:
+  - - 原文别名
+    - '''Creative Cognition in Design: processes of exceptional designers'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L239；正文 L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 239
+    - 239
+  - - 153
+    - 153
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: expertise-in-design
+  title: 克罗斯 2004 论文（Expertise in design）
+  en: Expertise in design
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Expertise in design: An overview'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L241；正文 L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 241
+    - 241
+  - - 163
+    - 163
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designerly-ways-of-knowing
+  title: 《设计师式认知方式》（Designerly Ways of Knowing）
+  en: Designerly Ways of Knowing
+  sub: monograph
+  desc: 专著（同名两版/两出版社）
+  core:
+  - - 原文别名
+    - Cross 2006（Springer）；Cross 2007（Birkhauser）
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L243, L245；正文 L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 243
+    - 243
+  - - 245
+    - 245
+  - - 119
+    - 119
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-thinking
+  title: 《设计思维：理解设计师如何思考与工作》（Design Thinking）
+  en: Design Thinking
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Cross 2011
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L249；正文 L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 249
+    - 249
+  - - 163
+    - 163
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: brief-history-of-the-design-thinking-research-symposia-series
+  title: 克罗斯 2018a 论文（brief history of the Design Thinking Research Symposia series'）
+  en: brief history of the Design Thinking Research Symposia series'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''A brief history of the Design Thinking Research Symposia series'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L251；正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 251
+    - 251
+  - - 129
+    - 129
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: expertise-in-professional-design
+  title: 克罗斯 2018b 章节（Expertise in Professional Design'）
+  en: Expertise in Professional Design'
+  sub: article
+  desc: 手册章节
+  core:
+  - - 原文别名
+    - '''Expertise in Professional Design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L253；正文 L165
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 253
+    - 253
+  - - 165
+    - 165
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: analysing-design-activity
+  title: 《分析设计活动》（Analysing Design Activity）
+  en: Analysing Design Activity
+  sub: monograph
+  desc: 会议论文集（编著）
+  core:
+  - - 原文别名
+    - Cross, Christiaans and Dorst (eds.) 1996
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L255；正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 255
+    - 255
+  - - 127
+    - 127
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: expertise-in-engineering-design
+  title: 克罗斯与克莱伯恩·克罗斯 1998 论文（Expertise in engineering design'）
+  en: Expertise in engineering design'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Expertise in engineering design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L257；正文 L115, L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 257
+    - 257
+  - - 115
+    - 115
+  - - 153
+    - 153
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: research-in-design-thinking
+  title: 《设计思维研究》（Research in Design Thinking）
+  en: Research in Design Thinking
+  sub: monograph
+  desc: 会议论文集（编著）
+  core:
+  - - 原文别名
+    - Cross, Dorst and Roozenburg (eds.) 1992
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L259；正文 L125
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 259
+    - 259
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: modelling-the-design-process-in-engineering-and-in-architecture
+  title: 克罗斯与鲁曾堡 1992 论文（Modelling the design process in engineering and in architecture'）
+  en: Modelling the design process in engineering and in architecture'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Modelling the design process in engineering and in architecture'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L261；正文 L77
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 261
+    - 261
+  - - 77
+    - 77
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-methods-manual
+  title: 《设计方法手册》（Design Methods Manual）
+  en: Design Methods Manual
+  sub: technical_manual
+  desc: 教材/手册
+  core:
+  - - 原文别名
+    - Cross and Roy 1975
+  - - 报告判定
+    - publication（technical_manual）
+  - - 来源
+    - 参考文献 L263；正文 L69
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - technical_manual
+  src:
+  - - 263
+    - 263
+  - - 69
+    - 69
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: language-of-design
+  title: 《设计的语言》（The Language of Design）
+  en: Language of Design
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Dong 2009
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L265；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 265
+    - 265
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: creativity-in-the-design-process
+  title: 多斯特与克罗斯 2001 论文（Creativity in the design process）
+  en: Creativity in the design process
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Creativity in the design process: co-evolution of problem-solution'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L267；正文 L115, L135
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 267
+    - 267
+  - - 115
+    - 115
+  - - 135
+    - 135
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: frames-of-mind
+  title: 《心智的框架》（Frames of Mind）
+  en: Frames of Mind
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Gardener 1983
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L269；正文 L107
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 269
+    - 269
+  - - 107
+    - 107
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-prototypes
+  title: 格罗 1990 论文（Design prototypes）
+  en: Design prototypes
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Design prototypes: A knowledge representation schema for design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L271；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 271
+    - 271
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sketches-of-thought
+  title: 《思想的速写》（Sketches of Thought）
+  en: Sketches of Thought
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Goel 1995
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L273；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 273
+    - 273
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: role-of-the-right-prefrontal-cortex-in-ill-structured-planning
+  title: 戈埃尔与格拉夫曼 2000 论文（Role of the right prefrontal cortex in ill-structured planning'）
+  en: Role of the right prefrontal cortex in ill-structured planning'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Role of the right prefrontal cortex in ill-structured planning'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L275；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 275
+    - 275
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: dialectics-of-sketching
+  title: 戈尔德施密特 1991 论文（dialectics of sketching'）
+  en: dialectics of sketching'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''The dialectics of sketching'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L277；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 277
+    - 277
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-methods
+  title: '《设计方法：人类未来的种子》（Design Methods: Seeds of Human Futures）'
+  en: Design Methods
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Jones 1970；Design Methods
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L279；正文 L69
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 279
+    - 279
+  - - 69
+    - 69
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: conference-on-design-methods
+  title: 《设计方法会议录》（Conference on Design Methods）
+  en: Conference on Design Methods
+  sub: monograph
+  desc: 会议论文集
+  core:
+  - - 原文别名
+    - Jones and Thornley (eds.) 1963
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L281；正文 L17
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 281
+    - 281
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: how-designers-think
+  title: 《设计师如何思考》（How Designers Think）
+  en: How Designers Think
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Lawson 1980
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L283；正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 283
+    - 283
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-in-mind
+  title: 《心中的设计》（Design in Mind）
+  en: Design in Mind
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Lawson 1994
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L285；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 285
+    - 285
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-expertise
+  title: 《设计专长》（Design Expertise）
+  en: Design Expertise
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Lawson and Dorst 2009
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L287；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 287
+    - 287
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: modeling-design-exploration-as-co-evolution
+  title: 马希尔与潘 1996 论文（Modeling design exploration as co-evolution'）
+  en: Modeling design exploration as co-evolution'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Modeling design exploration as co-evolution'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L289；正文 L135
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 289
+    - 289
+  - - 135
+    - 135
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: timeline-theory-of-planning-and-design
+  title: 纳德勒 1980 论文（timeline theory of planning and design'）
+  en: timeline theory of planning and design'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''A timeline theory of planning and design'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L291；正文 L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 291
+    - 291
+  - - 99
+    - 99
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: architecture-machine
+  title: 《建筑机器》（The Architecture Machine）
+  en: Architecture Machine
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Negroponte 1970
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L293；正文 L39
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 293
+    - 293
+  - - 39
+    - 39
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: special-issue-on-drawings-and-the-design-process
+  title: 珀塞尔编 1998 专号（Special Issue on Drawings and the Design Process）
+  en: Special Issue on Drawings and the Design Process
+  sub: periodical
+  desc: 期刊专号
+  core:
+  - - 原文别名
+    - Special Issue on Drawings and the Design Process
+  - - 报告判定
+    - publication（periodical）
+  - - 来源
+    - 参考文献 L295；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - periodical
+  src:
+  - - 295
+    - 295
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: product-design
+  title: '《产品设计：基础与方法》（Product Design: Fundamentals and Methods）'
+  en: Product Design
+  sub: monograph
+  desc: 专著（英译）
+  core:
+  - - 原文别名
+    - Roozenburg and Eekels 1995
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L297；正文 L123
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 297
+    - 297
+  - - 123
+    - 123
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: reflective-practitioner
+  title: 《反思性实践者》（The Reflective Practitioner）
+  en: Reflective Practitioner
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Schön 1983
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L299；正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 299
+    - 299
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: kinds-of-seeing-and-their-functions-in-designing
+  title: 舍恩与威金斯 1992 论文（Kinds of seeing and their functions in designing'）
+  en: Kinds of seeing and their functions in designing'
+  sub: article
+  desc: 期刊论文
+  core:
+  - - 原文别名
+    - '''Kinds of seeing and their functions in designing'''
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L301；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - article
+  src:
+  - - 301
+    - 301
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sciences-of-the-artificial
+  title: 《人工物的科学》（The Sciences of the Artificial）
+  en: Sciences of the Artificial
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Simon 1969
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L303；正文 L91
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 303
+    - 303
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cognitive-artifacts-of-designing
+  title: 《设计的认知人工物》（The Cognitive Artifacts of Designing）
+  en: Cognitive Artifacts of Designing
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Visser 2006
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L305；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 305
+    - 305
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: produktontwerpen
+  title: '《产品设计：结构与方​​法》（Produktontwerpen: Structuur en Methoden）'
+  en: Produktontwerpen
+  sub: monograph
+  desc: 专著（荷文原著）
+  core:
+  - - 原文别名
+    - Roozenburg
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L123
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 123
+    - 123
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cambridge-handbook-of-expertise-and-expert-performance
+  title: 《专长与专家表现剑桥手册》（Cambridge Handbook of Expertise and Expert Performance, 2nd ed.）
+  en: Cambridge Handbook of Expertise and Expert Performance
+  sub: reference_work
+  desc: 参考书/手册
+  core:
+  - - 原文别名
+    - Cambridge Handbook of Expertise and Expert Performance
+  - - 报告判定
+    - publication（reference_work）
+  - - 来源
+    - 正文 L165；参考文献 L253
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - reference_work
+  src:
+  - - 165
+    - 165
+  - - 253
+    - 253
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-knowing-and-learning
+  title: '《设计认知与学习：设计教育中的认知》（Design Knowing and Learning: Cognition in Design Education）'
+  en: Design Knowing and Learning
+  sub: monograph
+  desc: 编著
+  core:
+  - - 原文别名
+    - Eastman, McCracken and Newstatter (eds.)
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L235；正文 L115
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 235
+    - 235
+  - - 115
+    - 115
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: creativity-and-cognition
+  title: 《创造力与认知》（Creativity and Cognition）
+  en: Creativity and Cognition
+  sub: monograph
+  desc: 会议论文集
+  core:
+  - - 原文别名
+    - Hewett and Kavanagh (eds.)
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L239；正文 L153
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - monograph
+  src:
+  - - 239
+    - 239
+  - - 153
+    - 153
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-studies-2
+  title: 《设计研究》（Design Studies）
+  en: Design Studies
+  sub: journal
+  desc: 学术期刊（1979 创刊，克罗斯任编辑）
+  core:
+  - - 原文别名
+    - Design Studies；a journal of design research
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L99, L181；参考文献多处
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - journal
+  src:
+  - - 99
+    - 99
+  - - 181
+    - 181
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: architects-journal
+  title: 《建筑师杂志》（Architects Journal）
+  en: Architects Journal
+  sub: periodical
+  desc: 期刊
+  core:
+  - - 原文别名
+    - The Architect's Journal；Architects Journal
+  - - 报告判定
+    - publication（periodical）
+  - - 来源
+    - 正文 L43；参考文献 L207
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - periodical
+  src:
+  - - 43
+    - 43
+  - - 207
+    - 207
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: riba
+  title: 《RIBA 杂志》（RIBA Journal）
+  en: RIBA
+  sub: journal
+  desc: 期刊
+  core:
+  - - 原文别名
+    - Journal of the Royal Institute of British Architects
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L49；参考文献 L215
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - publication
+  - journal
+  src:
+  - - 49
+    - 49
+  - - 215
+    - 215
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-computing
+  title: 设计计算（design computing）
+  en: design computing
+  sub: concept
+  desc: 研究领域/概念
+  core:
+  - - 原文别名
+    - design computing
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L23, L53, L61
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 23
+    - 23
+  - - 53
+    - 53
+  - - 61
+    - 61
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: computer-aided-design
+  title: 计算机辅助设计（computer aided design）
+  en: computer aided design
+  sub: technology
+  desc: 技术/概念
+  core:
+  - - 原文别名
+    - CAD；computer aided design
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L9, L25, L39, L45, L47
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - technology
+  src:
+  - - 9
+    - 9
+  - - 25
+    - 25
+  - - 39
+    - 39
+  - - 45
+    - 45
+  - - 47
+    - 47
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-methodology
+  title: 设计方法论（design methodology）
+  en: design methodology
+  sub: concept
+  desc: 学科概念
+  core:
+  - - 原文别名
+    - design methodology
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L63, L73, L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 63
+    - 63
+  - - 73
+    - 73
+  - - 85
+    - 85
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-epistemology
+  title: 设计认识论（design epistemology）
+  en: design epistemology
+  sub: concept
+  desc: 学科概念
+  core:
+  - - 原文别名
+    - design epistemology
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L93, L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 93
+    - 93
+  - - 119
+    - 119
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-cognition-2
+  title: 设计认知（design cognition）
+  en: design cognition
+  sub: concept
+  desc: 学科概念
+  core:
+  - - 原文别名
+    - design cognition
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L121, L161
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 121
+    - 121
+  - - 161
+    - 161
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-research
+  title: 设计研究（design research）
+  en: design research
+  sub: concept
+  desc: 领域概念
+  core:
+  - - 原文别名
+    - design research；the field
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L71, L179, L183
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 71
+    - 71
+  - - 179
+    - 179
+  - - 183
+    - 183
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-method-2
+  title: 设计方法（design methods）
+  en: design methods
+  sub: concept
+  desc: 方法体系/概念
+  core:
+  - - 原文别名
+    - design methods
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L17, L69, L75
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 17
+    - 17
+  - - 69
+    - 69
+  - - 75
+    - 75
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: designerly-ways-of-knowing
+  title: 设计师式认知方式（designerly ways of knowing）
+  en: designerly ways of knowing
+  sub: concept
+  desc: 核心概念
+  core:
+  - - 原文别名
+    - designerly ways of knowing
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L99, L101, L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 99
+    - 99
+  - - 101
+    - 101
+  - - 119
+    - 119
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-as-a-discipline
+  title: 设计作为一门学科（design as a discipline）
+  en: design as a discipline
+  sub: concept
+  desc: 核心命题/概念
+  core:
+  - - 原文别名
+    - design as a discipline；design discipline
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L67, L99, L101, L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 67
+    - 67
+  - - 99
+    - 99
+  - - 101
+    - 101
+  - - 119
+    - 119
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-science
+  title: 设计科学（design science）
+  en: design science
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design science
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L85, L87, L89
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 85
+    - 85
+  - - 87
+    - 87
+  - - 89
+    - 89
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: science-of-design
+  title: 设计的科学（science of design）
+  en: science of design
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - a science of design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L85, L89, L91, L119
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 85
+    - 85
+  - - 89
+    - 89
+  - - 91
+    - 91
+  - - 119
+    - 119
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: scientific-design
+  title: 科学化设计（scientific design）
+  en: scientific design
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - scientific design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L85, L87
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 85
+    - 85
+  - - 87
+    - 87
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-ability
+  title: 设计能力（design ability）
+  en: design ability
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design ability
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L105, L117
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  - - 117
+    - 117
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-intelligence
+  title: 设计智能（design intelligence）
+  en: design intelligence
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design intelligence
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L99, L105, L109, L115, L117
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 99
+    - 99
+  - - 105
+    - 105
+  - - 109
+    - 109
+  - - 115
+    - 115
+  - - 117
+    - 117
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-thinking
+  title: 设计思维（design thinking）
+  en: design thinking
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design thinking
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L21, L119, L129, L187
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 21
+    - 21
+  - - 119
+    - 119
+  - - 129
+    - 129
+  - - 187
+    - 187
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: co-evolution
+  title: 问题与解的协同演化（co-evolution）
+  en: co-evolution
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - co-evolution of problem and solution
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L9, L135, L137
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 9
+    - 9
+  - - 135
+    - 135
+  - - 137
+    - 137
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: creative-leap
+  title: 创造性跳跃（creative leap）
+  en: creative leap
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - creative leap
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L131
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 131
+    - 131
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: creative-bridge
+  title: 创造性桥梁（creative bridge）
+  en: creative bridge
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - creative bridge；bridging structure
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L131-L133
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 131
+    - 133
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: reflective-practice
+  title: 反思性实践（reflective practice）
+  en: reflective practice
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - reflective practice
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: reflection-in-action
+  title: 行动中反思（reflection-in-action）
+  en: reflection-in-action
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - reflection-in-action
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: knowing-in-practice
+  title: 实践中认知／默会知识（knowing-in-practice）
+  en: knowing-in-practice
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - knowing-in-practice；tacit；kind of knowing
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: technical-rationality
+  title: 技术理性（technical rationality）
+  en: technical rationality
+  sub: ideology
+  desc: 概念/意识形态
+  core:
+  - - 原文别名
+    - technical rationality
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L103
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - ideology
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: multiple-intelligences
+  title: 多元智能（multiple intelligences）
+  en: multiple intelligences
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - multiple intelligences；forms of intelligence
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L107-L113
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 107
+    - 113
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-expertise-2
+  title: 设计专长（design expertise）
+  en: design expertise
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design expertise；expertise in design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L151-L153, L163-L167
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 151
+    - 153
+  - - 163
+    - 167
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: turing-test
+  title: 图灵测试（Turing Test）
+  en: Turing Test
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - Turing Test
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 25
+    - 25
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: artificial-intelligence
+  title: 人工智能（artificial intelligence）
+  en: artificial intelligence
+  sub: technology
+  desc: 技术/领域
+  core:
+  - - 原文别名
+    - AI；artificial intelligence
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L25, L45, L55-L59
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - technology
+  src:
+  - - 25
+    - 25
+  - - 45
+    - 45
+  - - 55
+    - 59
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: expert-systems
+  title: 专家系统（expert systems）
+  en: expert systems
+  sub: technology
+  desc: 技术概念
+  core:
+  - - 原文别名
+    - expert systems
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - technology
+  src:
+  - - 27
+    - 27
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: databases
+  title: 数据库（databases）
+  en: databases
+  sub: technology
+  desc: 技术概念
+  core:
+  - - 原文别名
+    - databases
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - technology
+  src:
+  - - 27
+    - 27
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: human-computer-interaction
+  title: 人机交互（human-computer interaction）
+  en: human-computer interaction
+  sub: concept
+  desc: 领域概念
+  core:
+  - - 原文别名
+    - human-computer interaction design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 25
+    - 25
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-participation-2
+  title: 设计参与（design participation）
+  en: design participation
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - Design Participation
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 39
+    - 39
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-education
+  title: 设计教育（design education）
+  en: design education
+  sub: concept
+  desc: 领域概念
+  core:
+  - - 原文别名
+    - design education
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L67, L95-L99, L185
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 67
+    - 67
+  - - 95
+    - 99
+  - - 185
+    - 185
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: industrial-design
+  title: 工业设计（industrial design）
+  en: industrial design
+  sub: profession
+  desc: 专业/领域
+  core:
+  - - 原文别名
+    - industrial design
+  - - 报告判定
+    - term（profession）
+  - - 来源
+    - 正文 L77, L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - profession
+  src:
+  - - 77
+    - 77
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: engineering-design
+  title: 工程设计（engineering design）
+  en: engineering design
+  sub: profession
+  desc: 专业/领域
+  core:
+  - - 原文别名
+    - engineering design
+  - - 报告判定
+    - term（profession）
+  - - 来源
+    - 正文 L19, L77
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - profession
+  src:
+  - - 19
+    - 19
+  - - 77
+    - 77
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: architecture
+  title: 建筑学（architecture）
+  en: architecture
+  sub: discipline
+  desc: 学科/专业
+  core:
+  - - 原文别名
+    - architecture；architectural design
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L19, L37, L61
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - discipline
+  src:
+  - - 19
+    - 19
+  - - 37
+    - 37
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: problem-space
+  title: 问题空间／解空间（problem space / solution space）
+  en: problem space
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - PS；SS；problem space；solution space
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L135, L141-L149
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 135
+    - 135
+  - - 141
+    - 149
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: problem-framing
+  title: 问题框定／问题界定（problem framing / problem scoping）
+  en: problem framing
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - problem scoping；problem frame
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L153, L167
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 153
+    - 153
+  - - 167
+    - 167
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: abductive
+  title: 溯因／并置思维（abductive / appositional thinking）
+  en: abductive
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - abductive；appositional
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L105, L137
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  - - 137
+    - 137
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: praxiology
+  title: 实践学（praxiology）
+  en: praxiology
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - praxiology
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L173
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 173
+    - 173
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: invisible-college
+  title: 无形学院（invisible college）
+  en: invisible college
+  sub: concept
+  desc: 概念（学术共同体隐喻）
+  core:
+  - - 原文别名
+    - invisible college
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 129
+    - 129
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: third-area-of-education
+  title: '"第三教育领域"（third area of education）'
+  en: third area of education
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - a third area of education
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L97, L101
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 97
+    - 97
+  - - 101
+    - 101
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: touch-stone-theory
+  title: 试金石理论（touch-stone theory）
+  en: touch-stone theory
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - touch-stone theory
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L101
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 101
+    - 101
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cad
+  title: 参数化 CAD 建模（parametric CAD modelling）
+  en: CAD
+  sub: technology
+  desc: 技术概念
+  core:
+  - - 原文别名
+    - parametric CAD modelling
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - technology
+  src:
+  - - 37
+    - 37
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-brief
+  title: 设计任务书（design brief）
+  en: design brief
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - design brief
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27, L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  - - 127
+    - 127
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: ill-defined-problems
+  title: 不良定义问题（ill-defined problems）
+  en: ill-defined problems
+  sub: concept
+  desc: 概念
+  core:
+  - - 原文别名
+    - ill-defined problems
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L105, L169
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  - - 169
+    - 169
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: protocol-analysis
+  title: 协议分析（protocol analysis）
+  en: protocol analysis
+  sub: design_method
+  desc: 设计认知研究方法
+  core:
+  - - 原文别名
+    - protocol studies；protocol analysis
+  - - 报告判定
+    - procedure（design_method / research method）
+  - - 来源
+    - 正文 L115, L127, L159
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 115
+    - 115
+  - - 127
+    - 127
+  - - 159
+    - 159
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: wizard-of-oz-method
+  title: 绿野仙踪法（Wizard of Oz method）
+  en: Wizard of Oz method
+  sub: design_method
+  desc: 人机交互模拟研究法
+  core:
+  - - 原文别名
+    - '''Wizard of Oz'' research method'
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: cad-2
+  title: 人扮计算机的 CAD 模拟法
+  en: CAD
+  sub: design_method
+  desc: 实验模拟流程
+  core:
+  - - 原文别名
+    - simulations … getting human beings to pretend to be the computers
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L25-L33
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 25
+    - 33
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: synthesis-of-form
+  title: 形式综合法（synthesis of form）
+  en: synthesis of form
+  sub: design_method
+  desc: 设计方法（需求陈述与关联）
+  core:
+  - - 原文别名
+    - Alexander's method for 'the synthesis of form'
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: least-circulation-cost-layout
+  title: 最小交通成本布局法（least circulation cost' layout）
+  en: least circulation cost' layout
+  sub: design_method
+  desc: 计算机辅助平面布局算法/流程
+  core:
+  - - 原文别名
+    - '''least circulation cost'' layout；floorplan-layout programs'
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L19
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: figure
+  title: 八方法设计过程框架（Figure 2 模型）
+  en: Figure
+  sub: design_process
+  desc: 问题寻找—解生成的过程框架
+  core:
+  - - 原文别名
+    - the sequence of eight methods；inner loop
+  - - 报告判定
+    - procedure（design_process）
+  - - 来源
+    - 正文 L77-L81
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_process
+  src:
+  - - 77
+    - 81
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: tv
+  title: 远程设计教学（TV/radio/print）
+  en: TV
+  sub: administrative
+  desc: 远程教学流程
+  core:
+  - - 原文别名
+    - conducting design education at a distance
+  - - 报告判定
+    - procedure（administrative / educational）
+  - - 来源
+    - 正文 L67
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - administrative
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: video-record-experiments
+  title: 视频记录设计实验（video-record experiments）
+  en: video-record experiments
+  sub: design_method
+  desc: 数据采集流程
+  core:
+  - - 原文别名
+    - video-record experiments
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: archer
+  title: 系统设计方法（Archer）
+  en: Archer
+  sub: design_method
+  desc: 系统化设计方法
+  core:
+  - - 原文别名
+    - Systematic Method for Designers
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 参考文献 L195；正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - procedure
+  - design_method
+  src:
+  - - 195
+    - 195
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: conference-on-design-methods
+  title: 1962 年设计方法会议（Conference on Design Methods）
+  en: Conference on Design Methods
+  sub: conference
+  desc: 设计方法运动起点会议
+  core:
+  - - 原文别名
+    - 1962 Conference on Design Methods
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L17, L71
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 17
+    - 17
+  - - 71
+    - 71
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: design-participation-3
+  title: 1971 年"设计参与"国际会议（Design Participation）
+  en: Design Participation
+  sub: conference
+  desc: DRS 首届国际会议，克罗斯等组织
+  core:
+  - - 原文别名
+    - Design Participation；first international conference of the Design Research Society
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: paper-event-190
+  title: 1976 年"三个 R"演讲（paper-event-190）
+  en: paper-event-190
+  sub: lecture，候选
+  desc: 阿彻演讲
+  core:
+  - - 原文别名
+    - a 1976 speech on 'The Three Rs'
+  - - 报告判定
+    - event（lecture，候选）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - lecture，候选
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: launched-in
+  title: 《设计研究》创刊（launched in）
+  en: launched in
+  sub: publication_event
+  desc: 期刊创办
+  core:
+  - - 原文别名
+    - launched in 1979 as Design Studies
+  - - 报告判定
+    - event（publication_event）
+  - - 来源
+    - 正文 L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - publication_event
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: workshop-on-research-in-design-thinking
+  title: 1991 年代尔夫特"设计思维研究"工作坊（workshop on 'Research in Design Thinking'）
+  en: workshop on 'Research in Design Thinking'
+  sub: conference
+  desc: 约 12 人国际工作坊
+  core:
+  - - 原文别名
+    - workshop on 'Research in Design Thinking'；held in Delft in May 1991
+  - - 报告判定
+    - event（conference / workshop）
+  - - 来源
+    - 正文 L125
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 125
+    - 125
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: asme-2
+  title: 1992 年 ASME 设计方法论会议
+  en: ASME
+  sub: conference
+  desc: 美国会议，多斯特等报告
+  core:
+  - - 原文别名
+    - ASME Design Methodology conference in the USA in 1992
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: delft-protocols-workshop
+  title: 1994 年代尔夫特协议工作坊（Delft Protocols Workshop）
+  en: Delft Protocols Workshop
+  sub: conference
+  desc: 视频记录实验与研讨
+  core:
+  - - 原文别名
+    - Delft Protocols Workshop；January 1994 at Xerox PARC
+  - - 报告判定
+    - event（conference / workshop）
+  - - 来源
+    - 正文 L127
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: istanbul-in
+  title: 1996 年伊斯坦布尔"设计的描述模型"工作坊（Istanbul in）
+  en: Istanbul in
+  sub: conference
+  desc: 阿金组织
+  core:
+  - - 原文别名
+    - Istanbul in 1996 on 'Descriptive Models of Design'
+  - - 报告判定
+    - event（conference / workshop）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: international-workshop-celebrating
+  title: 1998 年悉尼"设计计算 30 年"工作坊（international workshop celebrating）
+  en: international workshop celebrating
+  sub: conference
+  desc: 格罗邀请
+  core:
+  - - 原文别名
+    - international workshop celebrating 30 years of design computing
+  - - 报告判定
+    - event（conference / workshop）
+  - - 来源
+    - 正文 L53
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: mit-2
+  title: 1999 年 MIT 设计思维研究会议
+  en: MIT
+  sub: conference
+  desc: DTRS 命名会议
+  core:
+  - - 原文别名
+    - the next meeting, at MIT in 1999
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: dtrs
+  title: 2003 年悉尼科技大学 DTRS
+  en: DTRS
+  sub: conference
+  desc: 专长主题会议
+  core:
+  - - 原文别名
+    - DTRS at the University of Technology, Sydney
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L163
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 163
+    - 163
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: dtrs-2
+  title: 2016 年丹麦第 11 届 DTRS
+  en: DTRS
+  sub: conference
+  desc: 25 周年会议
+  core:
+  - - 原文别名
+    - The eleventh Design Thinking Research Symposium, held in Denmark in 2016
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L129
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - event
+  - conference
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: pre-industrial-design
+  title: 前工业设计时代（pre-industrial design）
+  en: pre-industrial design
+  sub: era
+  desc: 工艺导向的设计时期
+  core:
+  - - 原文别名
+    - pre-industrial design
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - period
+  - era
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: industrial-design
+  title: 工业设计时代（industrial design）
+  en: industrial design
+  sub: era，候选
+  desc: 工业化设计时期
+  core:
+  - - 原文别名
+    - industrial design（时期义）
+  - - 报告判定
+    - period（era，候选）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - period
+  - era，候选
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: postindustrial-design
+  title: 后工业设计时代（postindustrial design）
+  en: postindustrial design
+  sub: era，候选
+  desc: 后工业设计时期
+  core:
+  - - 原文别名
+    - postindustrial design
+  - - 报告判定
+    - period（era，候选）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - period
+  - era，候选
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modern-movement
+  title: 现代运动（modern movement）
+  en: modern movement
+  sub: design_movement
+  desc: 1920 年代设计中的现代主义潮流
+  core:
+  - - 原文别名
+    - the modern movement of design
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - movement
+  - design_movement
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: design-methods-movement
+  title: 设计方法运动（design methods movement）
+  en: design methods movement
+  sub: design_movement
+  desc: 1960 年代设计方法思潮
+  core:
+  - - 原文别名
+    - the design methods movement of the 1960s
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - movement
+  - design_movement
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: design-thinking-research-symposia
+  title: 设计思维研究研讨会系列（Design Thinking Research Symposia）
+  en: Design Thinking Research Symposia
+  sub: event_series
+  desc: 1991 起延续的国际会议系列
+  core:
+  - - 原文别名
+    - DTRS；the series of Design Thinking Research Symposia
+  - - 报告判定
+    - series（event_series）
+  - - 来源
+    - 正文 L125, L129, L163；参考文献 L251
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - series
+  - event_series
+  src:
+  - - 125
+    - 125
+  - - 129
+    - 129
+  - - 163
+    - 163
+  - - 251
+    - 251
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: iced
+  title: ICED 会议系列
+  en: ICED
+  sub: event_series
+  desc: 工程设计国际会议系列
+  core:
+  - - 原文别名
+    - the ICED conferences
+  - - 报告判定
+    - series（event_series）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - series
+  - event_series
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: series-of-articles-on-the-theme-of-design-as-a-discipline
+  title: 《设计研究》"设计作为一门学科"文章系列（series of articles on the theme of 'Design as a Discipline'）
+  en: series of articles on the theme of 'Design as a Discipline'
+  sub: publication_series
+  desc: 期刊主题文章系列
+  core:
+  - - 原文别名
+    - a series of articles on the theme of 'Design as a Discipline'
+  - - 报告判定
+    - series（publication_series）
+  - - 来源
+    - 正文 L99
+  tags:
+  - 把设计发展为一门学科（Developing Design as a Discipline）
+  - series
+  - publication_series
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

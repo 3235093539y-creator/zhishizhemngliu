@@ -1,0 +1,2572 @@
+meta:
+  doc_id: 2017-lees-maffei-design-history-at-40
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 设计史四十年导论（Introduction to Design History at 40）
+  pkg_file: 2017-lees-maffei-design-history-at-40.md
+  file_prefix: paper
+  citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).'
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 8
+  - '![](images/ea30d71162d13959371be4a8f6a1f'
+- - 14
+  - '## Abstract'
+- - 18
+  - '## Celebrating Design History at 40, and'
+- - 40
+  - '## New Approaches to Design History'
+- - 44
+  - '## Conclusion'
+- - 48
+  - '## Acknowledgements'
+- - 58
+  - '## References'
+- - null
+  - '## Contact'
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: 自动压缩：![](images/ea30d71162d13959371be4a8f6a1f；## Abstract。![](images/ea30d71162d13959371be4a8f6a1f78e87ac49d37e8c1e9e74533222a8114ab9.jpg)  Writing Visual Culture
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: '自动压缩：## Celebrating Design History at 40, and；## New Approaches to Design History。## Celebrating Design History at 40, and the Journal of Design History at 30  In 2017, the Design History Society (DHS) '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: 自动压缩：## Conclusion；## Acknowledgements。## Conclusion  We are continuously constructing design history, as we continue to research and write about the history o
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: '自动压缩：## References；## Contact。## References  Meroz, Joana and Javier Gimeno-Martínez. 2016. Introduction: Beyond Dutch Design: Material Culture in the'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: grace-lees-maffei
+  title: 格蕾丝·李斯-马费伊（Grace Lees-Maffei）
+  en: Grace Lees-Maffei
+  sub: 作者
+  desc: 本篇作者，赫特福德大学设计史教授；策划并召集 DHS 年会“四十周年专题单元”
+  core:
+  - - 原文别名
+    - Grace Lees-Maffei；g.lees-maffei@herts.ac.uk
+  - - 报告判定
+    - person（作者 / 召集人 / 学者）
+  - - 来源
+    - 正文 L7；L11；L47；L61-L73
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 作者
+  src:
+  - - 7
+    - 7
+  - - 11
+    - 11
+  - - 47
+    - 47
+  - - 61
+    - 73
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kjetil-fallan
+  title: 谢蒂尔·法伦（Kjetil Fallan）
+  en: Kjetil Fallan
+  sub: 学者
+  desc: 奥斯陆大学学者，2017 年 DHS 年会“Making and Unmaking the Environment”召集人
+  core:
+  - - 原文别名
+    - Kjetil Fallan；Prof Kjetil Fallan
+  - - 报告判定
+    - person（学者 / 会议召集人）
+  - - 来源
+    - 正文 L11；L17；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 47
+    - 47
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ben-highmore
+  title: 本·海莫尔（Ben Highmore）
+  en: Ben Highmore
+  sub: 学者
+  desc: 萨塞克斯大学教授，撰文讨论设计史与文化研究、鉴赏力
+  core:
+  - - 原文别名
+    - Ben Highmore；Professor Ben Highmore
+  - - 报告判定
+    - person（学者 / 理论家）
+  - - 来源
+    - 正文 L13；L21
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 21
+    - 21
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: s-ren-rosenbak
+  title: 瑟伦·罗森巴克（Søren Rosenbak）
+  en: Søren Rosenbak
+  sub: 学者
+  desc: 瑞典于默奥设计学院（于默奥大学）研究者，主持 “Design Research Failures” 项目
+  core:
+  - - 原文别名
+    - Søren Rosenbak
+  - - 报告判定
+    - person（学者 / 设计师-研究者）
+  - - 来源
+    - 正文 L13；L23
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 23
+    - 23
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: joana-ozorio-de-almeida-meroz
+  title: 若阿娜·奥佐里奥·德·阿尔梅达·梅罗兹（Joana Ozorio de Almeida Meroz）
+  en: Joana Ozorio de Almeida Meroz
+  sub: 学者
+  desc: 荷兰莱顿大学学者，研究荷兰设计的跨国物质政治
+  core:
+  - - 原文别名
+    - Joana Meroz；Joana Ozorio de Almeida Meroz
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L13；L27；L29；参考文献 L51
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 27
+    - 27
+  - - 29
+    - 29
+  - - 51
+    - 51
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: trond-klevgaard
+  title: 特龙·克莱夫高（Trond Klevgaard）
+  en: Trond Klevgaard
+  sub: 学者
+  desc: 挪威韦斯特达尔斯奥斯陆艺术、传播与技术学院学者，研究斯堪的纳维亚新文字设计
+  core:
+  - - 原文别名
+    - Trond Klevgaard
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L13；L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 31
+    - 31
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: fredie-flore
+  title: 弗雷迪·弗洛雷（Fredie Floré）
+  en: Fredie Floré
+  sub: 学者
+  desc: 比利时鲁汶大学学者，呼吁在比利时发展设计史
+  core:
+  - - 原文别名
+    - Fredie Floré；Dr Fredie Floré
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L13；L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 35
+    - 35
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: javier-gimeno-martinez
+  title: 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez）
+  en: Javier Gimeno Martínez
+  sub: 学者
+  desc: 阿姆斯特丹自由大学学者；与 Meroz 合著、与 Floré 联合撰文
+  core:
+  - - 原文别名
+    - Javier Gimeno Martínez；Javier Gimeno-Martínez
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L13；L35；L39；参考文献 L51
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 35
+    - 35
+  - - 39
+    - 39
+  - - 51
+    - 51
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: meret-ernst
+  title: 梅雷特·恩斯特（Meret Ernst）
+  en: Meret Ernst
+  sub: 学者
+  desc: HGK FHNW（瑞士）学者，讨论瑞士应用科学大学的设计史教学
+  core:
+  - - 原文别名
+    - Meret Ernst
+  - - 报告判定
+    - person（学者 / 教育者）
+  - - 来源
+    - 正文 L13；L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 35
+    - 35
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: sorcha-o-brien
+  title: 索尔查·奥布莱恩（Sorcha O'Brien）
+  en: Sorcha O'Brien
+  sub: 学者
+  desc: 金斯顿大学学者，研究爱尔兰设计史与国家叙事
+  core:
+  - - 原文别名
+    - Sorcha O'Brien；Dr Sorcha O'Brien
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L13；L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 13
+    - 13
+  - - 39
+    - 39
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: holger-strom
+  title: 霍尔格·斯特罗姆（Holger Strom）
+  en: Holger Strom
+  sub: 设计师
+  desc: 丹麦设计师，1973 年为基尔肯尼设计工坊设计 IQ 台灯
+  core:
+  - - 原文别名
+    - Holger Strom; Strøm（待核）
+  - - 报告判定
+    - person（设计师）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 设计师
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: henry-petroski
+  title: 亨利·彼得罗斯基（Henry Petroski）
+  en: Henry Petroski
+  sub: 学者
+  desc: 工程与设计失败研究作者，正文引其两部著作
+  core:
+  - - 原文别名
+    - Henry Petroski
+  - - 报告判定
+    - person（学者 / 工程师-作者）
+  - - 来源
+    - 正文 L23；L25；参考文献 L53；L55
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 23
+    - 23
+  - - 25
+    - 25
+  - - 53
+    - 53
+  - - 55
+    - 55
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: fernando-dominguez-rubio
+  title: 费尔南多·多明格斯·鲁维奥（Fernando Domínguez Rubio）
+  en: Fernando Domínguez Rubio
+  sub: 学者
+  desc: 社会学者，“object position（物位）”概念提出者
+  core:
+  - - 原文别名
+    - Fernando Domínguez Rubio；Rubio
+  - - 报告判定
+    - person（学者）
+  - - 来源
+    - 正文 L27；参考文献 L57
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 学者
+  src:
+  - - 27
+    - 27
+  - - 57
+    - 57
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: katharine-collins
+  title: 凯瑟琳·柯林斯（Katharine Collins）
+  en: Katharine Collins
+  sub: 致谢，低显著度
+  desc: 赫特福德大学同事，致谢名单
+  core:
+  - - 原文别名
+    - Katharine Collins
+  - - 报告判定
+    - person（致谢，低显著度）
+  - - 来源
+    - 正文 L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 致谢，低显著度
+  src:
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: caroline-munklinde
+  title: 卡罗琳·蒙克林德（Caroline Munklinde）
+  en: Caroline Munklinde
+  sub: 致谢，低显著度
+  desc: 赫特福德大学同事，致谢名单
+  core:
+  - - 原文别名
+    - Caroline Munklinde
+  - - 报告判定
+    - person（致谢，低显著度）
+  - - 来源
+    - 正文 L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - person
+  - 致谢，低显著度
+  src:
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-history-society
+  title: 设计史学会（Design History Society）
+  en: Design History Society
+  sub: association
+  desc: 英国设计史学术团体，1977 年成立，2017 年四十周年；拥有期刊与年会
+  core:
+  - - 原文别名
+    - Design History Society；DHS；the Society
+  - - 报告判定
+    - institution（association / learned society）
+  - - 来源
+    - 正文 L11；L17；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - association
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-hertfordshire
+  title: 赫特福德大学（University of Hertfordshire）
+  en: University of Hertfordshire
+  sub: university
+  desc: 作者所属大学
+  core:
+  - - 原文别名
+    - University of Hertfordshire
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L7；L47；L61-L73
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 7
+    - 7
+  - - 47
+    - 47
+  - - 61
+    - 73
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-oslo
+  title: 奥斯陆大学（University of Oslo）
+  en: University of Oslo
+  sub: university
+  desc: 2017 年 DHS 年会主办地/主办机构
+  core:
+  - - 原文别名
+    - University of Oslo
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L11；L17；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-sussex
+  title: 萨塞克斯大学（University of Sussex）
+  en: University of Sussex
+  sub: university
+  desc: Ben Highmore 所属大学
+  core:
+  - - 原文别名
+    - University of Sussex
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L21
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: umea-institute-of-design
+  title: 于默奥设计学院（Umeå Institute of Design）
+  en: Umeå Institute of Design
+  sub: design_school
+  desc: 于默奥大学下属设计学院，Rosenbak 所属
+  core:
+  - - 原文别名
+    - Umeå Institute of Design
+  - - 报告判定
+    - institution（design_school）
+  - - 来源
+    - 正文 L23
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - design_school
+  src:
+  - - 23
+    - 23
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: umea-university
+  title: 于默奥大学（Umeå University）
+  en: Umeå University
+  sub: university
+  desc: 瑞典大学，设计学院母体
+  core:
+  - - 原文别名
+    - Umeå University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L23
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 23
+    - 23
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: leiden-university
+  title: 莱顿大学（Leiden University）
+  en: Leiden University
+  sub: university
+  desc: Meroz 所属大学
+  core:
+  - - 原文别名
+    - Leiden University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: westerdals-oslo-school-of-arts
+  title: 韦斯特达尔斯奥斯陆艺术、传播与技术学院（Westerdals Oslo School of Arts, Communication and Technology）
+  en: Westerdals Oslo School of Arts
+  sub: design_school
+  desc: 挪威艺术与传播学院，Klevgaard 所属
+  core:
+  - - 原文别名
+    - Westerdals Oslo School of Arts, Communication and Technology
+  - - 报告判定
+    - institution（design_school / university college）
+  - - 来源
+    - 正文 L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - design_school
+  src:
+  - - 31
+    - 31
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-leuven
+  title: 鲁汶大学（University of Leuven）
+  en: University of Leuven
+  sub: university
+  desc: Floré 所属大学
+  core:
+  - - 原文别名
+    - University of Leuven；KU Leuven
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: vrije-universiteit-amsterdam
+  title: 阿姆斯特丹自由大学（Vrije Universiteit Amsterdam）
+  en: Vrije Universiteit Amsterdam
+  sub: university
+  desc: Gimeno Martínez 所属大学
+  core:
+  - - 原文别名
+    - Vrije Universiteit Amsterdam
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: hgk-fhnw
+  title: HGK FHNW（FHNW 艺术与设计学院）
+  en: HGK FHNW
+  sub: design_school
+  desc: 瑞士西北应用科学与艺术大学（FHNW）下属艺术设计学院，Ernst 所属
+  core:
+  - - 原文别名
+    - HGK FHNW
+  - - 报告判定
+    - institution（design_school）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - design_school
+  src:
+  - - 35
+    - 35
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: kingston-university
+  title: 金斯顿大学（Kingston University）
+  en: Kingston University
+  sub: university
+  desc: O'Brien 所属大学
+  core:
+  - - 原文别名
+    - Kingston University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: kilkenny-design-workshops
+  title: 基尔肯尼设计工坊（Kilkenny Design Workshops）
+  en: Kilkenny Design Workshops
+  sub: workshop_studio
+  desc: 爱尔兰国有工艺/设计工坊，1973 年委托 Strom 设计 IQ 台灯
+  core:
+  - - 原文别名
+    - Kilkenny Design Workshops
+  - - 报告判定
+    - institution（workshop_studio / design_firm）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - workshop_studio
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: swiss-federal-institutes-of-technology
+  title: 瑞士联邦理工学院（Swiss Federal Institutes of Technology）
+  en: Swiss Federal Institutes of Technology
+  sub: university
+  desc: 瑞士联邦高教机构（ETH Domain），文中指其无设计学教席
+  core:
+  - - 原文别名
+    - Swiss Federal Institutes of Technology
+  - - 报告判定
+    - institution（university / federal institute）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - institution
+  - university
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: england
+  title: 英格兰（England）
+  en: England
+  sub: country
+  desc: DHS 1977 年成立地
+  core:
+  - - 原文别名
+    - England
+  - - 报告判定
+    - place（country / region）
+  - - 来源
+    - 正文 L11
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 11
+    - 11
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: norway
+  title: 挪威（Norway）
+  en: Norway
+  sub: country
+  desc: 2017 年 DHS 年会国别
+  core:
+  - - 原文别名
+    - Norway
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L17
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 17
+    - 17
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: oslo
+  title: 奥斯陆（Oslo）
+  en: Oslo
+  sub: city
+  desc: 2017 年 DHS 年会城市
+  core:
+  - - 原文别名
+    - Oslo
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L11；L17；L23；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - city
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 23
+    - 23
+  - - 47
+    - 47
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: netherlands
+  title: 荷兰（Netherlands）
+  en: Netherlands
+  sub: country
+  desc: Meroz 研究对象国、Fam 洗衣机设计地
+  core:
+  - - 原文别名
+    - Netherlands；the Netherlands
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L27；L29；L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 27
+    - 27
+  - - 29
+    - 29
+  - - 39
+    - 39
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: belgium
+  title: 比利时（Belgium）
+  en: Belgium
+  sub: country
+  desc: Floré 等讨论设计史建制之国
+  core:
+  - - 原文别名
+    - Belgium
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 35
+    - 35
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: switzerland
+  title: 瑞士（Switzerland）
+  en: Switzerland
+  sub: country
+  desc: Ernst 讨论设计史教育之国
+  core:
+  - - 原文别名
+    - Switzerland
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L35；L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 35
+    - 35
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: sweden
+  title: 瑞典（Sweden）
+  en: Sweden
+  sub: country
+  desc: Rosenbak 所在国
+  core:
+  - - 原文别名
+    - Sweden
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L23
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 23
+    - 23
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: ireland
+  title: 爱尔兰（Ireland）
+  en: Ireland
+  sub: country
+  desc: O'Brien 研究之国，Fam 洗衣机销售地
+  core:
+  - - 原文别名
+    - Ireland；Irish
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 39
+    - 39
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-kingdom
+  title: 英国（United Kingdom）
+  en: United Kingdom
+  sub: country
+  desc: Highmore 所属国别缩写
+  core:
+  - - 原文别名
+    - UK
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L21
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - country
+  src:
+  - - 21
+    - 21
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: scandinavia
+  title: 斯堪的纳维亚（Scandinavia）
+  en: Scandinavia
+  sub: region
+  desc: Klevgaard 研究区域；IQ 台灯被纳入其设计正典
+  core:
+  - - 原文别名
+    - Scandinavia；Scandinavian
+  - - 报告判定
+    - place（region）
+  - - 来源
+    - 正文 L31；L33；L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - region
+  src:
+  - - 31
+    - 31
+  - - 33
+    - 33
+  - - 39
+    - 39
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: hertfordshire
+  title: 赫特福德郡/哈特菲尔德（Hertfordshire / Hatfield）
+  en: Hertfordshire
+  sub: county
+  desc: 作者通信地址所在地
+  core:
+  - - 原文别名
+    - Hertfordshire；Hatfield；Hertfordshire AL10 9AB
+  - - 报告判定
+    - place（county / town，元数据）
+  - - 来源
+    - 正文 L69-L71
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - place
+  - county
+  src:
+  - - 69
+    - 71
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: polity
+  slug: european-union
+  title: 欧盟（European Union）
+  en: European Union
+  sub: federation
+  desc: 博洛尼亚改革 2011 年前在全欧建立标准化教育体系的行为主体
+  core:
+  - - 原文别名
+    - EU
+  - - 报告判定
+    - polity（federation / supranational union）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - polity
+  - federation
+  src:
+  - - 37
+    - 37
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: polity
+  slug: netherlands
+  title: 荷兰（Netherlands，作政权）
+  en: Netherlands
+  sub: nation_state
+  desc: 1980 年代末将工业设计指定为荷兰设计代表的国家行为体
+  core:
+  - - 原文别名
+    - Dutch government；the Dutch government
+  - - 报告判定
+    - polity（nation_state / government）
+  - - 来源
+    - 正文 L29
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - polity
+  - nation_state
+  src:
+  - - 29
+    - 29
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: iq
+  title: IQ 台灯（IQ Lamp）
+  en: IQ
+  sub: product
+  desc: 1973 年 Holger Strom 为基尔肯尼设计工坊设计的灯具，被列入爱尔兰与斯堪的纳维亚双重正典
+  core:
+  - - 原文别名
+    - IQ Lamp
+  - - 报告判定
+    - work（product / lighting）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - work
+  - product
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: fam
+  title: Fam 洗衣机（Fam washing machine）
+  en: Fam
+  sub: appliance
+  desc: 1950 年代荷兰设计、在爱尔兰制造销售的家电，属“扩展领域”案例
+  core:
+  - - 原文别名
+    - Fam washing machine
+  - - 报告判定
+    - work（appliance）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - work
+  - appliance
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: journal-of-design-history
+  title: 《设计史杂志》（Journal of Design History）
+  en: Journal of Design History
+  sub: journal
+  desc: DHS 会刊，2017 年出满第 30 卷
+  core:
+  - - 原文别名
+    - Journal of Design History；the Journal；the Society's journal
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L11；L17；参考文献 L51
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - publication
+  - journal
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 51
+    - 51
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: writing-visual-culture
+  title: 《书写视觉文化》（Writing Visual Culture）
+  en: Writing Visual Culture
+  sub: periodical
+  desc: 本卷导论所在连续出版物，第 8 卷收录本组 7 篇论文
+  core:
+  - - 原文别名
+    - Writing Visual Culture；WVC；Volume 8
+  - - 报告判定
+    - publication（periodical / journal）
+  - - 来源
+    - 正文 L11；L13；L43；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - publication
+  - periodical
+  src:
+  - - 11
+    - 11
+  - - 13
+    - 13
+  - - 43
+    - 43
+  - - 47
+    - 47
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: petroski
+  title: 彼得罗斯基 1992 年专著（Petroski 1992）
+  en: Petroski
+  sub: monograph
+  desc: 伦敦 Vintage Books 出版
+  core:
+  - - 原文别名
+    - 'To Engineer is Human: The Role of Failure in Successful Design'
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L25；参考文献 L53
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - publication
+  - monograph
+  src:
+  - - 25
+    - 25
+  - - 53
+    - 53
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: petroski-2
+  title: 彼得罗斯基 2006 年专著（Petroski 2006）
+  en: Petroski
+  sub: monograph
+  desc: 普林斯顿大学出版社出版
+  core:
+  - - 原文别名
+    - 'Success through Failure: The Paradox of Design'
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L25；参考文献 L55
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - publication
+  - monograph
+  src:
+  - - 25
+    - 25
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: meroz
+  title: 梅罗兹博士论文（Meroz, PhD thesis）
+  en: Meroz
+  sub: monograph
+  desc: 未出版博士论文，论证荷兰工业设计的物质政治
+  core:
+  - - 原文别名
+    - 'Transnational Material Politics: Constructions of Dutch Design, 1970-2012'
+  - - 报告判定
+    - publication（monograph / thesis）
+  - - 来源
+    - 正文 L29
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - publication
+  - monograph
+  src:
+  - - 29
+    - 29
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-history
+  title: 设计史（design history）
+  en: design history
+  sub: discipline
+  desc: 学科/研究领域名
+  core:
+  - - 原文别名
+    - design history；the subject；the field
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L11；L13；L43
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - discipline
+  src:
+  - - 11
+    - 11
+  - - 13
+    - 13
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-research
+  title: 设计研究（design research）
+  en: design research
+  sub: discipline
+  desc: 与设计史相邻的学科领域
+  core:
+  - - 原文别名
+    - design research；design studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L13；L23
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - discipline
+  src:
+  - - 13
+    - 13
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cultural-studies
+  title: 文化研究（cultural studies）
+  en: cultural studies
+  sub: discipline
+  desc: 相邻学科
+  core:
+  - - 原文别名
+    - cultural studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L13；L21
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - discipline
+  src:
+  - - 13
+    - 13
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: connoisseurship
+  title: 鉴赏力/鉴赏学（connoisseurship）
+  en: connoisseurship
+  sub: concept
+  desc: 源自艺术史与装饰艺术的研究能力/方法概念
+  core:
+  - - 原文别名
+    - connoisseurship
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L21
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 21
+    - 21
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: object-position
+  title: 物位（object position）
+  en: object position
+  sub: concept
+  desc: 鲁维奥术语：物被隔离为“设计物”后取得的位置
+  core:
+  - - 原文别名
+    - object position；elevated 'object position'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: expanded-domain
+  title: 扩展领域（expanded domain）
+  en: expanded domain
+  sub: concept
+  desc: Meroz 与 Gimeno Martínez 提出的荷兰设计实践扩展概念
+  core:
+  - - 原文别名
+    - '''expanded domain'''
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 39
+    - 39
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: national-design-canon
+  title: 国家设计正典（national design canon）
+  en: national design canon
+  sub: concept
+  desc: 民族国家设计经典序列
+  core:
+  - - 原文别名
+    - national design canon；national design canons；national canon
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27；L29；L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  - - 29
+    - 29
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: centre-and-periphery
+  title: 中心与边缘（centre and periphery）
+  en: centre and periphery
+  sub: concept
+  desc: 分析地理—权力关系的理论工具
+  core:
+  - - 原文别名
+    - centre and periphery；notions of centre and periphery
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: networks
+  title: 网络（networks）
+  en: networks
+  sub: concept
+  desc: 克莱夫高所用理论工具
+  core:
+  - - 原文别名
+    - networks
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L31；L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  - - 37
+    - 37
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: domestication
+  title: 驯化（domestication）
+  en: domestication
+  sub: concept
+  desc: 理论工具：外来形式被本地改造
+  core:
+  - - 原文别名
+    - domestication
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: rhizome
+  title: 根茎（rhizome）
+  en: rhizome
+  sub: concept
+  desc: 德勒兹式理论工具
+  core:
+  - - 原文别名
+    - rhizome
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: hyphenated-identities
+  title: 连字符身份（hyphenated identities）
+  en: hyphenated identities
+  sub: concept
+  desc: O'Brien 提出的混合国族身份概念
+  core:
+  - - 原文别名
+    - hyphenated identities；Dutch-Irish
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 39
+    - 39
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: post-anthropocentric
+  title: 后人类中心（post-anthropocentric）
+  en: post-anthropocentric
+  sub: concept
+  desc: Meroz 主张的政治观转向
+  core:
+  - - 原文别名
+    - post-anthropocentric
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: national-identity
+  title: 国家认同/民族身份（national identity）
+  en: national identity
+  sub: concept
+  desc: 设计史核心议题
+  core:
+  - - 原文别名
+    - national identity；national identities
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27；L39；L43
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 27
+    - 27
+  - - 39
+    - 39
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: vocational-education
+  title: 职业教育（vocational education）
+  en: vocational education
+  sub: concept
+  desc: 瑞士 19 世纪末至 1995 年的教育体制
+  core:
+  - - 原文别名
+    - vocational education；vocational training
+  - - 报告判定
+    - term（concept / education）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - concept
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: universities-of-applied-sciences
+  title: 应用科学大学（Universities of Applied Sciences）
+  en: Universities of Applied Sciences
+  sub: institution_type
+  desc: 瑞士新型高教机构类型
+  core:
+  - - 原文别名
+    - Universities of Applied Sciences；UAS
+  - - 报告判定
+    - term（institution_type）
+  - - 来源
+    - 正文 L35；L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - institution_type
+  src:
+  - - 35
+    - 35
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: ba
+  title: 学士（BA）
+  en: BA
+  sub: qualification
+  desc: 学位层级
+  core:
+  - - 原文别名
+    - BA；three years for a BA
+  - - 报告判定
+    - term（qualification）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - qualification
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-historiography
+  title: 设计史学（design historiography）
+  en: design historiography
+  sub: discipline
+  desc: 设计史书写/研究的方法与领域
+  core:
+  - - 原文别名
+    - design historiography；historiography；historiographic efforts
+  - - 报告判定
+    - term（discipline / method）
+  - - 来源
+    - 正文 L29；L35；L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - term
+  - discipline
+  src:
+  - - 29
+    - 29
+  - - 35
+    - 35
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: double-blind-peer-review
+  title: 双盲同行评审（double-blind peer review）
+  en: double-blind peer review
+  sub: review
+  desc: 本卷论文的遴选流程
+  core:
+  - - 原文别名
+    - double-blind peer review
+  - - 报告判定
+    - procedure（review / editorial）
+  - - 来源
+    - 正文 L17
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - procedure
+  - review
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: open-call-for-papers
+  title: 公开征稿（open call for papers）
+  en: open call for papers
+  sub: editorial
+  desc: 为周年单元征集新作的程序
+  core:
+  - - 原文别名
+    - open call for papers；call for new work
+  - - 报告判定
+    - procedure（editorial / call）
+  - - 来源
+    - 正文 L17
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - procedure
+  - editorial
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: design-history-society
+  title: 设计史学会成立（Design History Society）
+  en: Design History Society
+  sub: founding
+  desc: 学会创立，单一节点
+  core:
+  - - 原文别名
+    - Design History Society, founded in England in 1977；DHS celebrated its 40th anniversary
+  - - 报告判定
+    - event（founding）
+  - - 来源
+    - 正文 L11；L17
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - event
+  - founding
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: th-anniversary
+  title: 设计史学会四十周年（th anniversary）
+  en: th anniversary
+  sub: anniversary
+  desc: 2017 年学会成立四十周年纪念
+  core:
+  - - 原文别名
+    - 40th anniversary；$40^{th}$ anniversary
+  - - 报告判定
+    - event（anniversary）
+  - - 来源
+    - 正文 L11；L17；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - event
+  - anniversary
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: making-and-unmaking-the-environment
+  title: “制造与拆解环境”会议（Making and Unmaking the Environment）
+  en: Making and Unmaking the Environment
+  sub: conference
+  desc: 2017 年 9 月 7–9 日于奥斯陆大学举行，Kjetil Fallan 召集，含三个 panel、九篇报告
+  core:
+  - - 原文别名
+    - Making and Unmaking the Environment；the Society's annual conference
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L11；L17；L47
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - event
+  - conference
+  src:
+  - - 11
+    - 11
+  - - 17
+    - 17
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: period-of-vocational-education-was-ended-by-law
+  title: 瑞士终止职业教育法令（period of vocational education ... was ended by law）
+  en: period of vocational education ... was ended by law
+  sub: legal_change
+  desc: 以法律终止传统工艺学校职业教育体制
+  core:
+  - - 原文别名
+    - the period of vocational education ... was ended by law (1995)
+  - - 报告判定
+    - event（legal_change / policy_launch）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - event
+  - legal_change
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: bologna-reform-of
+  title: 博洛尼亚改革（Bologna reform of）
+  en: Bologna reform of
+  sub: policy_reform
+  desc: 建立标准化高等教育体系的政策改革
+  core:
+  - - 原文别名
+    - Bologna reform of 1999；standardized education system ... established across the EU by 2011
+  - - 报告判定
+    - event（policy_reform）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - event
+  - policy_reform
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: late
+  title: 19 世纪末（late 19th century）
+  en: late
+  sub: era
+  desc: 瑞士传统工艺学校职业教育起始期
+  core:
+  - - 原文别名
+    - towards the end of the 19th century
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L37
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - period
+  - era
+  src:
+  - - 37
+    - 37
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: in-the
+  title: 1950 年代（1950s）（in the）
+  en: in the
+  sub: decade
+  desc: Fam 洗衣机在荷兰设计年代
+  core:
+  - - 原文别名
+    - in the 1950s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L39
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - period
+  - decade
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: late-2
+  title: 1980 年代末（late 1980s）
+  en: late
+  sub: decade
+  desc: 荷兰政府将工业设计定为代表设计的时点
+  core:
+  - - 原文别名
+    - in the late 1980s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L29
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - period
+  - decade
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: paper-period-078
+  title: 1970–2012
+  en: paper-period-078
+  sub: date_range
+  desc: 梅罗兹博士论文考察时段（荷兰设计建构）
+  core:
+  - - 原文别名
+    - 1970-2012
+  - - 报告判定
+    - period（date_range）
+  - - 来源
+    - 正文 L29
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - period
+  - date_range
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: new-typography
+  title: 新文字设计（New Typography）
+  en: New Typography
+  sub: style
+  desc: 1920–30 年代现代主义文字设计潮流，克莱夫高研究其在斯堪的纳维亚的本土化
+  core:
+  - - 原文别名
+    - New Typography
+  - - 报告判定
+    - movement（style / avant_garde）
+  - - 来源
+    - 正文 L31；L33
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - movement
+  - style
+  src:
+  - - 31
+    - 31
+  - - 33
+    - 33
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modernism
+  title: 现代主义（modernism）
+  en: modernism
+  sub: design_movement
+  desc: 设计中的现代主义思潮，在各地域被协商与改编
+  core:
+  - - 原文别名
+    - modernism；modernism in design
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L31
+  tags:
+  - 设计史四十年导论（Introduction to Design History at 40）
+  - movement
+  - design_movement
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

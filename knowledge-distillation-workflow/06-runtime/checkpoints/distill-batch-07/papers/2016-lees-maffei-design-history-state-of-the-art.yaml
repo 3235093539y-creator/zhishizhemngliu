@@ -1,0 +1,3557 @@
+meta:
+  doc_id: 2016-lees-maffei-design-history-state-of-the-art
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 设计史：学科现状（Design History：The State of the Art）
+  pkg_file: 2016-lees-maffei-design-history-state-of-the-art.md
+  file_prefix: paper
+  citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.'
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 44
+  - '# caa.reviews'
+- - 48
+  - '## Introduction'
+- - 58
+  - '## Out of Art History? The Development o'
+- - 64
+  - '## Search'
+- - 88
+  - '## APPLY NOW!'
+- - 98
+  - '## Surveying Design History'
+- - 108
+  - '## Current Directions in Design History'
+- - 116
+  - '## Conclusion: Design History Futures'
+- - null
+  - '## End Notes'
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: 自动压缩：# caa.reviews；## Introduction。# caa.reviews  Critical reviews of books, exhibitions, and projects in all areas and periods of art history and visual s
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: 自动压缩：## Out of Art History? The Development o；## Search。## Out of Art History? The Development of Design History  Some people understand design history as an offshoot of art hi
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: 自动压缩：## APPLY NOW!；## Surveying Design History。## APPLY NOW!  for American Art International
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: '自动压缩：## Current Directions in Design History；## Conclusion: Design History Futures。## Current Directions in Design History  The large inclusive survey texts and anthologies that have characterized design'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - paper-b09
+  summary: '自动压缩：## End Notes。## End Notes  Adamson, Glenn. 2010. The Craft Reader. Oxford: Berg.'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: grace-lees-maffei
+  title: 格雷斯·李斯-马菲（Grace Lees-Maffei）
+  en: Grace Lees-Maffei
+  sub: author
+  desc: 本文作者、设计史学者，赫特福德大学创意艺术学院设计史 Reader；提出"生产—消费—中介"范式
+  core:
+  - - 原文别名
+    - Grace Lees-Maffe（OCR）; Lees-Maffei; "my own work"
+  - - 报告判定
+    - person（author / theorist）
+  - - 来源
+    - 正文 L41, L55, L83, L85, L91, L115
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - author
+  src:
+  - - 41
+    - 41
+  - - 55
+    - 55
+  - - 83
+    - 83
+  - - 85
+    - 85
+  - - 91
+    - 91
+  - - 115
+    - 115
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kjetil-fallan
+  title: 凯蒂尔·法伦（Kjetil Fallan）
+  en: Kjetil Fallan
+  sub: theorist
+  desc: '奥斯陆大学学者；《Design History: Understanding Theory and Method》作者'
+  core:
+  - - 原文别名
+    - Fallan
+  - - 报告判定
+    - person（theorist / educator）
+  - - 来源
+    - 正文 L85, L91, L97；参考文献 L141, L143
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 85
+    - 85
+  - - 91
+    - 91
+  - - 97
+    - 97
+  - - 141
+    - 141
+  - - 143
+    - 143
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: rebecca-houze
+  title: 丽贝卡·豪兹（Rebecca Houze）
+  en: Rebecca Houze
+  sub: theorist
+  desc: 北伊利诺伊大学学者；《The Design History Reader》合编者
+  core:
+  - - 原文别名
+    - Houze
+  - - 报告判定
+    - person（theorist / educator）
+  - - 来源
+    - 正文 L85, L93；参考文献 L159, L177
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 85
+    - 85
+  - - 93
+    - 93
+  - - 159
+    - 159
+  - - 177
+    - 177
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: daniel-huppatz
+  title: 丹尼尔·胡帕茨（Daniel Huppatz）
+  en: Daniel Huppatz
+  sub: theorist
+  desc: '斯威本科技大学学者；四卷本《Design: Critical and Primary Sources》编者'
+  core:
+  - - 原文别名
+    - Huppatz; Daniel J. Huppatz
+  - - 报告判定
+    - person（theorist / educator）
+  - - 来源
+    - 正文 L85, L95；参考文献 L161, L163
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 85
+    - 85
+  - - 95
+    - 95
+  - - 161
+    - 161
+  - - 163
+    - 163
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nicolas-p-maffei
+  title: 尼古拉·P·马菲（Nicolas P. Maffei）
+  en: Nicolas P. Maffei
+  sub: theorist
+  desc: 诺里奇艺术大学学者；作者配偶（"spouse"）
+  core:
+  - - 原文别名
+    - Nicolas P. Maffei
+  - - 报告判定
+    - person（theorist / educator）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 85
+    - 85
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: anne-puetz
+  title: 安妮·普茨（Anne Puetz）
+  en: Anne Puetz
+  sub: educator
+  desc: 考陶尔德艺术学院；2011 年会议召集人之一
+  core:
+  - - 原文别名
+    - Anne Puetz
+  - - 报告判定
+    - person（educator / curator）
+  - - 来源
+    - 正文 L53
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - educator
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: glenn-adamson
+  title: 格伦·亚当森（Glenn Adamson）
+  en: Glenn Adamson
+  sub: theorist
+  desc: 时任 V&A；2011 年会议召集人、《The Craft Reader》编者、《Global Design History》合编者
+  core:
+  - - 原文别名
+    - Glenn Adamson
+  - - 报告判定
+    - person（theorist / curator）
+  - - 来源
+    - 正文 L53, L97；参考文献 L119, L121
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 53
+    - 53
+  - - 97
+    - 97
+  - - 119
+    - 119
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: victor-margolin
+  title: 维克多·马戈林（Victor Margolin）
+  en: Victor Margolin
+  sub: theorist
+  desc: 设计史/设计研究学者；提出"design issues"；《World History of Design》作者
+  core:
+  - - 原文别名
+    - Margolin
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L83, L97, L105；参考文献 L183, L185, L187
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 83
+    - 83
+  - - 97
+    - 97
+  - - 105
+    - 105
+  - - 183
+    - 183
+  - - 185
+    - 185
+  - - 187
+    - 187
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: guy-julier
+  title: 盖伊·朱利尔（Guy Julier）
+  en: Guy Julier
+  sub: theorist
+  desc: 提出"design culture"概念
+  core:
+  - - 原文别名
+    - Guy Julier
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L83；参考文献 L165
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 83
+    - 83
+  - - 165
+    - 165
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: victor-papanek
+  title: 维克多·帕帕奈克（Victor Papanek）
+  en: Victor Papanek
+  sub: designer
+  desc: 奥地利裔设计师、设计教育家；可持续设计思想先驱
+  core:
+  - - 原文别名
+    - Victor Papanek; 1923–1998
+  - - 报告判定
+    - person（designer / educator）
+  - - 来源
+    - 正文 L103；参考文献 L189, L191, L193
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - designer
+  src:
+  - - 103
+    - 103
+  - - 189
+    - 189
+  - - 191
+    - 191
+  - - 193
+    - 193
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: francesca-zampollo
+  title: 弗朗切斯卡·赞波洛（Francesca Zampollo）
+  en: Francesca Zampollo
+  sub: theorist
+  desc: 2009 年在伦敦创立国际食物设计学会；《International Journal of Food Design》创刊主编
+  core:
+  - - 原文别名
+    - Francesca Zampollo
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L105；参考文献 L201, L203
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 105
+    - 105
+  - - 201
+    - 201
+  - - 203
+    - 203
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: victoria-broackes
+  title: 维多利亚·布罗克斯（Victoria Broackes）
+  en: Victoria Broackes
+  sub: curator
+  desc: V&A 戏剧与表演策展人；"David Bowie Is"策展人
+  core:
+  - - 原文别名
+    - Victoria Broackes
+  - - 报告判定
+    - person（curator）
+  - - 来源
+    - 正文 L107
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - curator
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: geoffrey-marsh
+  title: 杰弗里·马什（Geoffrey Marsh）
+  en: Geoffrey Marsh
+  sub: curator
+  desc: V&A 戏剧与表演策展人；"David Bowie Is"策展人
+  core:
+  - - 原文别名
+    - Geoffrey Marsh
+  - - 报告判定
+    - person（curator）
+  - - 来源
+    - 正文 L107
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - curator
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: giorgio-riello
+  title: 乔治·里耶洛（Giorgio Riello）
+  en: Giorgio Riello
+  sub: theorist
+  desc: 《Global Design History》合编者
+  core:
+  - - 原文别名
+    - Giorgio Riello
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L97；参考文献 L121
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 97
+    - 97
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: sarah-teasley
+  title: 莎拉·蒂斯利（Sarah Teasley）
+  en: Sarah Teasley
+  sub: theorist
+  desc: 《Global Design History》合编者
+  core:
+  - - 原文别名
+    - Sarah Teasley
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L97；参考文献 L121
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 97
+    - 97
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pat-kirkham
+  title: 帕特·柯克汉姆（Pat Kirkham）
+  en: Pat Kirkham
+  sub: theorist
+  desc: '《History of Design: Decorative Arts and Material Culture, 1400–2000》合著者'
+  core:
+  - - 原文别名
+    - Pat Kirkham
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L97；参考文献 L173
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 97
+    - 97
+  - - 173
+    - 173
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: susan-weber
+  title: 苏珊·韦伯（Susan Weber）
+  en: Susan Weber
+  sub: educator
+  desc: 同上合著者；巴德研究生院项目
+  core:
+  - - 原文别名
+    - Susan Weber
+  - - 报告判定
+    - person（educator / theorist）
+  - - 来源
+    - 正文 L97；参考文献 L173
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - educator
+  src:
+  - - 97
+    - 97
+  - - 173
+    - 173
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: hazel-clark
+  title: 黑兹尔·克拉克（Hazel Clark）
+  en: Hazel Clark
+  sub: theorist
+  desc: 2009 年《Journal of Design History》专号合编者
+  core:
+  - - 原文别名
+    - Hazel Clark
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L91；参考文献 L129, L131
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 91
+    - 91
+  - - 129
+    - 129
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: david-brody
+  title: 大卫·布罗迪（David Brody）
+  en: David Brody
+  sub: theorist
+  desc: 同上合编者
+  core:
+  - - 原文别名
+    - David Brody
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L91；参考文献 L129, L131
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 91
+    - 91
+  - - 129
+    - 129
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: clive-dilnot
+  title: 克莱夫·迪尔诺特（Clive Dilnot）
+  en: Clive Dilnot
+  sub: theorist
+  desc: 1984 年两篇《The State of Design History》作者，奠定领域定义阶段
+  core:
+  - - 原文别名
+    - Clive Dilnot
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L91, L111；参考文献 L135, L137
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 91
+    - 91
+  - - 111
+    - 111
+  - - 135
+    - 135
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: alison-clarke
+  title: 艾莉森·克拉克（Alison Clarke）
+  en: Alison Clarke
+  sub: theorist
+  desc: 推广"设计民族志"（design ethnography）
+  core:
+  - - 原文别名
+    - Alison Clarke; Alison J. Clarke
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L83；参考文献 L133
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - person
+  - theorist
+  src:
+  - - 83
+    - 83
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: college-art-association
+  title: 美国大学艺术协会（College Art Association, CAA）
+  en: College Art Association
+  sub: association
+  desc: 主办 caa.reviews 的学术组织
+  core:
+  - - 原文别名
+    - College Art Association
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L39, L207
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - association
+  src:
+  - - 39
+    - 39
+  - - 207
+    - 207
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: association-of-art-historians
+  title: 艺术史学家协会（Association of Art Historians）
+  en: Association of Art Historians
+  sub: association
+  desc: 1977 年会议主办方，设计史于此独立
+  core:
+  - - 原文别名
+    - Association of Art Historians
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L51
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - association
+  src:
+  - - 51
+    - 51
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-history-society
+  title: 设计史学会（Design History Society）
+  en: Design History Society
+  sub: association
+  desc: 英国设计史学术组织
+  core:
+  - - 原文别名
+    - Design History Society
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L51
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - association
+  src:
+  - - 51
+    - 51
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: courtauld-institute-of-art
+  title: 考陶尔德艺术学院（Courtauld Institute of Art）
+  en: Courtauld Institute of Art
+  sub: school
+  desc: 伦敦艺术史教研机构
+  core:
+  - - 原文别名
+    - Courtauld Institute of Art; London's Courtauld Institute of Art
+  - - 报告判定
+    - institution（school）
+  - - 来源
+    - 正文 L53
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - school
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: victoria-and-albert-museum
+  title: 维多利亚与艾尔伯特博物馆（Victoria and Albert Museum, V&A）
+  en: Victoria and Albert Museum
+  sub: museum
+  desc: 伦敦博物馆机构
+  core:
+  - - 原文别名
+    - Victoria and Albert Museum; the museum
+  - - 报告判定
+    - institution（museum）
+  - - 来源
+    - 正文 L53, L107
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - museum
+  src:
+  - - 53
+    - 53
+  - - 107
+    - 107
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-oslo
+  title: 奥斯陆大学（University of Oslo）
+  en: University of Oslo
+  sub: university
+  desc: 挪威大学
+  core:
+  - - 原文别名
+    - University of Oslo
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L85, L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 85
+    - 85
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: northern-illinois-university
+  title: 北伊利诺伊大学（Northern Illinois University）
+  en: Northern Illinois University
+  sub: university
+  desc: 美国大学
+  core:
+  - - 原文别名
+    - Northern Illinois University
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: swinburne-university-of-technology
+  title: 斯威本科技大学（Swinburne University of Technology）
+  en: Swinburne University of Technology
+  sub: university
+  desc: 澳大利亚大学
+  core:
+  - - 原文别名
+    - Swinburne University of Technology, Melbourne
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: norwich-university-of-the-arts
+  title: 诺里奇艺术大学（Norwich University of the Arts）
+  en: Norwich University of the Arts
+  sub: university
+  desc: 英国艺术大学
+  core:
+  - - 原文别名
+    - Norwich University of the Arts
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: university-of-hertfordshire
+  title: 赫特福德大学（University of Hertfordshire）
+  en: University of Hertfordshire
+  sub: university
+  desc: 英国大学；作者所属
+  core:
+  - - 原文别名
+    - University of Hertfordshire; School of Creative Arts
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L115
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: bard-graduate-center
+  title: 巴德研究生院（Bard Graduate Center）
+  en: Bard Graduate Center
+  sub: research_body
+  desc: '"Decorative Arts, Design History, Material Culture"项目所在'
+  core:
+  - - 原文别名
+    - Bard Graduate Center
+  - - 报告判定
+    - institution（research_body / university）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - research_body
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: vrije-universiteit-amsterdam
+  title: 阿姆斯特丹自由大学（Vrije Universiteit Amsterdam）
+  en: Vrije Universiteit Amsterdam
+  sub: university
+  desc: 荷兰大学；设 MA Design Cultures
+  core:
+  - - 原文别名
+    - Vrije Universiteit, Amsterdam
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - university
+  src:
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: international-food-design-society
+  title: 国际食物设计学会（International Food Design Society）
+  en: International Food Design Society
+  sub: association
+  desc: 2009 年伦敦成立的食物设计学术组织
+  core:
+  - - 原文别名
+    - International Food Design Society
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - institution
+  - association
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: london
+  title: 伦敦（London）
+  en: London
+  sub: city
+  desc: 英国首都；考陶尔德、IFDS 成立地
+  core:
+  - - 原文别名
+    - London
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L53, L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - city
+  src:
+  - - 53
+    - 53
+  - - 105
+    - 105
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-kingdom
+  title: 英国（United Kingdom）
+  en: United Kingdom
+  sub: country
+  desc: 设计史建制化发源地（1977）
+  core:
+  - - 原文别名
+    - United Kingdom; UK
+  - - 报告判定
+    - place（country / region）
+  - - 来源
+    - 正文 L51, L85, L87
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - country
+  src:
+  - - 51
+    - 51
+  - - 85
+    - 85
+  - - 87
+    - 87
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-states
+  title: 美国（United States）
+  en: United States
+  sub: country
+  desc: 设计史多设于艺术史系
+  core:
+  - - 原文别名
+    - United States; USA
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L51, L85, L87, L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - country
+  src:
+  - - 51
+    - 51
+  - - 85
+    - 85
+  - - 87
+    - 87
+  - - 97
+    - 97
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: western-europe
+  title: 西欧（Western Europe）
+  en: Western Europe
+  sub: region
+  desc: 区域
+  core:
+  - - 原文别名
+    - Western Europe
+  - - 报告判定
+    - place（region）
+  - - 来源
+    - 正文 L87, L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - region
+  src:
+  - - 87
+    - 87
+  - - 97
+    - 97
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: east-asia
+  title: 东亚（East Asia）
+  en: East Asia
+  sub: region
+  desc: 区域
+  core:
+  - - 原文别名
+    - East Asia
+  - - 报告判定
+    - place（region）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - region
+  src:
+  - - 87
+    - 87
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: australia
+  title: 澳大利亚（墨尔本）（Australia / Melbourne）
+  en: Australia
+  sub: country
+  desc: 国家/城市；斯威本科技大学所在
+  core:
+  - - 原文别名
+    - Melbourne, Australia
+  - - 报告判定
+    - place（country / city）
+  - - 来源
+    - 正文 L85
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - place
+  - country
+  src:
+  - - 85
+    - 85
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: craft-reader
+  title: 《工艺读本》（The Craft Reader）
+  en: Craft Reader
+  sub: anthology → monograph
+  desc: 格伦·亚当森编文集
+  core:
+  - - 原文别名
+    - Adamson 2010
+  - - 报告判定
+    - publication（anthology → monograph）
+  - - 来源
+    - 参考文献 L119；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology → monograph
+  src:
+  - - 119
+    - 119
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: global-design-history
+  title: 《全球设计史》（Global Design History）
+  en: Global Design History
+  sub: anthology → monograph
+  desc: 亚当森、里耶洛、蒂斯利编
+  core:
+  - - 原文别名
+    - Adamson, Riello, and Teasley 2011
+  - - 报告判定
+    - publication（anthology → monograph）
+  - - 来源
+    - 参考文献 L121；正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology → monograph
+  src:
+  - - 121
+    - 121
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: graphic-design-theory
+  title: '《平面设计理论：领域读本》（Graphic Design Theory: Readings from the Field）'
+  en: Graphic Design Theory
+  sub: anthology
+  desc: 海伦·阿姆斯特朗编
+  core:
+  - - 原文别名
+    - Armstrong 2009
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L123；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 123
+    - 123
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: from-bauhaus-to-ecohaus
+  title: 《从包豪斯到生态屋：生态设计史》（From Bauhaus to Ecohaus）
+  en: From Bauhaus to Ecohaus
+  sub: monograph
+  desc: 佩德·安克尔著
+  core:
+  - - 原文别名
+    - Anker 2010
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L125；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 125
+    - 125
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: object-reader
+  title: 《物读本》（The Object Reader）
+  en: Object Reader
+  sub: anthology
+  desc: 坎德林、古因斯编
+  core:
+  - - 原文别名
+    - Candlin and Guins 2009
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L127；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 127
+    - 127
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: current-state-of-design-history
+  title: 《设计史的现状》（"The Current State of Design History"）
+  en: Current State of Design History
+  sub: article
+  desc: 《Journal of Design History》22:4 专号导言
+  core:
+  - - 原文别名
+    - Clark and Brody 2009a
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L129；正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 129
+    - 129
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-studies-2
+  title: '《设计研究读本》（Design Studies: A Reader）'
+  en: Design Studies
+  sub: anthology
+  desc: 克拉克、布罗迪编
+  core:
+  - - 原文别名
+    - Clark and Brody 2009b
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L131；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 131
+    - 131
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-anthropology
+  title: 《设计人类学》（Design Anthropology）
+  en: Design Anthropology
+  sub: anthology
+  desc: 艾莉森·克拉克编
+  core:
+  - - 原文别名
+    - Clarke 2010
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L133；正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 133
+    - 133
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: state-of-design-history-part-i
+  title: '《设计史的现状（上）：绘制领域》（"The State of Design History Part I: Mapping the Field"）'
+  en: State of Design History Part I
+  sub: article
+  desc: 《Design Issues》1:1 论文
+  core:
+  - - 原文别名
+    - Dilnot 1984a
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L135；正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 135
+    - 135
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: state-of-design-history-part-ii
+  title: 《设计史的现状（下）：问题与可能》（"The State of Design History Part II"）
+  en: State of Design History Part II
+  sub: article
+  desc: 《Design Issues》1:2 论文
+  core:
+  - - 原文别名
+    - Dilnot 1984b
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L137；正文 L111
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 137
+    - 137
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: bloomsbury-encyclopedia-of-design
+  title: 《布鲁姆斯伯里设计百科》（The Bloomsbury Encyclopedia of Design）
+  en: Bloomsbury Encyclopedia of Design
+  sub: reference_work
+  desc: 克莱夫·爱德华兹编，最详尽设计百科
+  core:
+  - - 原文别名
+    - Edwards 2015
+  - - 报告判定
+    - publication（reference_work）
+  - - 来源
+    - 参考文献 L139；正文 L95
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - reference_work
+  src:
+  - - 139
+    - 139
+  - - 95
+    - 95
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history
+  title: '《设计史：理解理论与方法》（Design History: Understanding Theory and Method）'
+  en: Design History
+  sub: textbook
+  desc: 法伦教材
+  core:
+  - - 原文别名
+    - Fallan 2010
+  - - 报告判定
+    - publication（textbook）
+  - - 来源
+    - 参考文献 L141；正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - textbook
+  src:
+  - - 141
+    - 141
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designing-worlds
+  title: 《设计世界：全球化时代的国别设计史》（Designing Worlds）
+  en: Designing Worlds
+  sub: anthology
+  desc: 法伦、李斯-马菲编
+  core:
+  - - 原文别名
+    - Fallan and Lees-Maffei 2016
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L143；正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 143
+    - 143
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-objects-and-the-museum
+  title: 《设计物与博物馆》（Design Objects and the Museum）
+  en: Design Objects and the Museum
+  sub: anthology
+  desc: 法雷利、韦德尔编
+  core:
+  - - 原文别名
+    - Farrelly and Weddell 2016
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L145；正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 145
+    - 145
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-criticism-and-critical-design
+  title: 《帕帕奈克著作中的设计批评与批判性设计》（"Design Criticism and Critical Design..."）
+  en: Design Criticism and Critical Design
+  sub: article
+  desc: 《Journal of Design History》23:1 论文
+  core:
+  - - 原文别名
+    - Fiender and Geisler 2010
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L147；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 147
+    - 147
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: aesthetics-of-imagination-in-design
+  title: 《设计中想象的美学》（The Aesthetics of Imagination in Design）
+  en: Aesthetics of Imagination in Design
+  sub: monograph
+  desc: 福尔克曼著
+  core:
+  - - 原文别名
+    - Folkmann 2013
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L149；正文 L55
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 149
+    - 149
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: aesthetics-of-design
+  title: 《设计的美学》（The Aesthetics of Design）
+  en: Aesthetics of Design
+  sub: monograph
+  desc: 福西著
+  core:
+  - - 原文别名
+    - Forsey 2013
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L151；正文 L55
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 151
+    - 151
+  - - 55
+    - 55
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-futuring
+  title: 《设计未来》（Design Futuring）
+  en: Design Futuring
+  sub: monograph
+  desc: 弗莱著
+  core:
+  - - 原文别名
+    - Fry 2008
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L153；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 153
+    - 153
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-activism
+  title: 《设计行动主义》（Design Activism）
+  en: Design Activism
+  sub: monograph
+  desc: 富阿德-卢克著
+  core:
+  - - 原文别名
+    - Fuad-Luke 2009
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L155；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 155
+    - 155
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-culture-reader
+  title: 《设计文化读本》（The Design Culture Reader）
+  en: Design Culture Reader
+  sub: anthology
+  desc: 海默编
+  core:
+  - - 原文别名
+    - Highmore 2009
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L157；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 157
+    - 157
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: why-design-history
+  title: 《为什么是设计史？》（"Why Design History? A Multi-National Perspective..."）
+  en: Why Design History
+  sub: article
+  desc: 《Arts and Humanities in Higher Education》12:3 论文
+  core:
+  - - 原文别名
+    - Huppatz and Lees-Maffei 2013
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L161；正文 L51, L87
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 161
+    - 161
+  - - 51
+    - 51
+  - - 87
+    - 87
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design
+  title: '《设计：关键与原典》（Design: Critical and Primary Sources）'
+  en: Design
+  sub: anthology
+  desc: 四卷本，全文收录而非节选
+  core:
+  - - 原文别名
+    - Huppatz 2016
+  - - 报告判定
+    - publication（anthology / monograph）
+  - - 来源
+    - 参考文献 L163；正文 L95
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 163
+    - 163
+  - - 95
+    - 95
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: culture-of-design
+  title: 《设计文化》（The Culture of Design）
+  en: Culture of Design
+  sub: monograph
+  desc: 朱利尔著
+  core:
+  - - 原文别名
+    - Julier 2000
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L165；正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 165
+    - 165
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sustainable-design
+  title: '《可持续设计：主要概念简评》（"Sustainable Design: A Brief Appraisal..."）'
+  en: Sustainable Design
+  sub: article
+  desc: 《Sustainable Development》20:3 论文
+  core:
+  - - 原文别名
+    - Keitsch 2012
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L167；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 167
+    - 167
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: rethinking-design-thinking
+  title: '《重思设计思维（上）》（"Rethinking Design Thinking: Part I"）'
+  en: Rethinking Design Thinking
+  sub: article
+  desc: 《Design and Culture》3:3 论文
+  core:
+  - - 原文别名
+    - Kimbell 2011
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L169；正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 169
+    - 169
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: rethinking-design-thinking-2
+  title: '《重思设计思维（下）》（"Rethinking Design Thinking: Part II"）'
+  en: Rethinking Design Thinking
+  sub: article
+  desc: 《Design and Culture》4:2 论文
+  core:
+  - - 原文别名
+    - Kimbell 2012
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L171；正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 171
+    - 171
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: history-of-the-decorative-arts-and-design
+  title: 《装饰艺术与设计史 1400–2000》（A History of the Decorative Arts and Design 1400–2000）
+  en: History of the Decorative Arts and Design
+  sub: textbook
+  desc: 柯克汉姆、韦伯著教材
+  core:
+  - - 原文别名
+    - Kirkham and Weber 2013
+  - - 报告判定
+    - publication（textbook）
+  - - 来源
+    - 参考文献 L173；正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - textbook
+  src:
+  - - 173
+    - 173
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: production-consumption-mediation-paradigm
+  title: 《生产—消费—中介范式》（"The Production-Consumption-Mediation Paradigm"）
+  en: Production-Consumption-Mediation Paradigm
+  sub: article
+  desc: 《Journal of Design History》22:4 论文
+  core:
+  - - 原文别名
+    - Lees-Maffei 2009
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L175；正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 175
+    - 175
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-reader
+  title: 《设计史读本》（The Design History Reader）
+  en: Design History Reader
+  sub: anthology
+  desc: 李斯-马菲、豪兹编
+  core:
+  - - 原文别名
+    - Lees-Maffei and Houze 2010
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L177；正文 L93, L159
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 177
+    - 177
+  - - 93
+    - 93
+  - - 159
+    - 159
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design
+  title: 《设计、生态、技术：史学史回顾》（"Design, Ecology, Technology..."）
+  en: Design
+  sub: article
+  desc: 《Journal of Design History》6:3 论文
+  core:
+  - - 原文别名
+    - Madge 1993
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L181；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 181
+    - 181
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-or-design-studies
+  title: 《设计史还是设计研究：题材与方法》（"Design History or Design Studies..."）
+  en: Design History or Design Studies
+  sub: article
+  desc: 《Design Studies》13:2 论文
+  core:
+  - - 原文别名
+    - Margolin 1992
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L183；正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 183
+    - 183
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-studies-and-food-studies
+  title: 《设计研究与食物研究：平行与交汇》（"Design Studies and Food Studies..."）
+  en: Design Studies and Food Studies
+  sub: article
+  desc: 《Design and Culture》5:3 论文
+  core:
+  - - 原文别名
+    - Margolin 2013
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L185；正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 185
+    - 185
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: world-history-of-design
+  title: 《世界设计史》（World History of Design）
+  en: World History of Design
+  sub: monograph
+  desc: 马戈林著，时空跨度最广
+  core:
+  - - 原文别名
+    - Margolin 2015
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L187；正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-for-the-real-world
+  title: 《为真实世界而设计》（Design for the Real World）
+  en: Design for the Real World
+  sub: monograph
+  desc: 帕帕奈克著
+  core:
+  - - 原文别名
+    - Papanek 1971
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L189；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 189
+    - 189
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-for-human-scale
+  title: 《为人性尺度而设计》（Design for Human Scale）
+  en: Design for Human Scale
+  sub: monograph
+  desc: 帕帕奈克著
+  core:
+  - - 原文别名
+    - Papanek 1983
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L191；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 191
+    - 191
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: green-imperative
+  title: 《绿色律令》（The Green Imperative）
+  en: Green Imperative
+  sub: monograph
+  desc: 帕帕奈克著
+  core:
+  - - 原文别名
+    - Papanek 1995
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 参考文献 L193；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - monograph
+  src:
+  - - 193
+    - 193
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sustainability-s-prehistories
+  title: 《可持续性的史前史》（"Sustainability's Prehistories..."）
+  en: Sustainability's Prehistories
+  sub: article
+  desc: 《Design and Culture》4:3 论文
+  core:
+  - - 原文别名
+    - Pyla 2012
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L195；正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 195
+    - 195
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: fashion-reader
+  title: 《时尚读本》（The Fashion Reader）
+  en: Fashion Reader
+  sub: anthology
+  desc: 韦尔特斯、利勒顿编
+  core:
+  - - 原文别名
+    - Welters and Lillethun 2007
+  - - 报告判定
+    - publication（anthology）
+  - - 来源
+    - 参考文献 L197；正文 L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - anthology
+  src:
+  - - 197
+    - 197
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designing-design-history
+  title: 《设计设计史：从佩夫斯纳到后现代主义》（"Designing Design History..."）
+  en: Designing Design History
+  sub: article
+  desc: 《Working Papers in Communication Research》论文
+  core:
+  - - 原文别名
+    - Woodham 2001
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L199；正文 L51
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 199
+    - 199
+  - - 51
+    - 51
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: food-and-design
+  title: 《食物与设计：空间、地方与体验》（"Food and Design..."）
+  en: Food and Design
+  sub: article
+  desc: 《Hospitality and Society》3:3 论文
+  core:
+  - - 原文别名
+    - Zampollo 2013
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L201；正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 201
+    - 201
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: welcome-to-food-design
+  title: 《欢迎来到食物设计》（"Welcome to Food Design"）
+  en: Welcome to Food Design
+  sub: article
+  desc: 《International Journal of Food Design》1:1 论文
+  core:
+  - - 原文别名
+    - Zampollo 2016
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 参考文献 L203；正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - article
+  src:
+  - - 203
+    - 203
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: caa-reviews
+  title: caa.reviews
+  en: caa.reviews
+  sub: journal
+  desc: CAA 主办的书评/展览评论在线刊物，本文载体
+  core:
+  - - 原文别名
+    - caa.reviews
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L1, L43, L111, L205
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - journal
+  src:
+  - - 1
+    - 1
+  - - 43
+    - 43
+  - - 111
+    - 111
+  - - 205
+    - 205
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: journal-of-design-history
+  title: 《设计史期刊》（Journal of Design History）
+  en: Journal of Design History
+  sub: journal
+  desc: 设计史核心期刊；2009 年 22:4 为"当前现状"专号
+  core:
+  - - 原文别名
+    - Journal of Design History
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L91, L129, L147, L175, L181
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - journal
+  src:
+  - - 91
+    - 91
+  - - 129
+    - 129
+  - - 147
+    - 147
+  - - 175
+    - 175
+  - - 181
+    - 181
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: international-journal-of-food-design
+  title: 《国际食物设计期刊》（International Journal of Food Design）
+  en: International Journal of Food Design
+  sub: journal
+  desc: 赞波洛创刊主编的期刊
+  core:
+  - - 原文别名
+    - International Journal of Food Design
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L105；参考文献 L203
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - publication
+  - journal
+  src:
+  - - 105
+    - 105
+  - - 203
+    - 203
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design
+  title: 设计（design）
+  en: design
+  sub: concept
+  desc: 一词多义：计划/设计活动/设计产物
+  core:
+  - - 原文别名
+    - design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L47
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-studies-2
+  title: 设计研究（design studies）
+  en: design studies
+  sub: concept
+  desc: 关注设计实践的（准）社会科学领域
+  core:
+  - - 原文别名
+    - design studies
+  - - 报告判定
+    - term（concept / field）
+  - - 来源
+    - 正文 L83, L103, L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 83
+    - 83
+  - - 103
+    - 103
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-culture
+  title: 设计文化（design culture / design cultures）
+  en: design culture
+  sub: concept
+  desc: 朱利尔提出的替代框架，统合理与实践
+  core:
+  - - 原文别名
+    - design culture; design cultures
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-issues
+  title: 设计议题（design issues）
+  en: design issues
+  sub: concept
+  desc: 马戈林 1991 提出、比"设计史"更具包容性的术语
+  core:
+  - - 原文别名
+    - '"design issues"'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: production-consumption-mediation-paradigm
+  title: 生产—消费—中介范式（Production-Consumption-Mediation Paradigm）
+  en: Production-Consumption-Mediation Paradigm
+  sub: model
+  desc: 李斯-马菲提出的三方向分析框架
+  core:
+  - - 原文别名
+    - Production-Consumption-Mediation Paradigm
+  - - 报告判定
+    - term（model / concept）
+  - - 来源
+    - 正文 L91
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - model
+  src:
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: mediation
+  title: 中介（mediation）
+  en: mediation
+  sub: concept
+  desc: 设计史术语：设计师/制造商与消费者/使用者之间的话语
+  core:
+  - - 原文别名
+    - mediation
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: material-culture
+  title: 物质文化（material culture）
+  en: material culture
+  sub: concept
+  desc: 跨学科研究领域/方法
+  core:
+  - - 原文别名
+    - material culture; material culture studies
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L83, L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 83
+    - 83
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-ethnography
+  title: 设计民族志（design ethnography）
+  en: design ethnography
+  sub: method
+  desc: 克拉克推广的设计—人类学结合方法
+  core:
+  - - 原文别名
+    - design ethnography
+  - - 报告判定
+    - term（method）/ procedure（边界）
+  - - 来源
+    - 正文 L83
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - method
+  src:
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: interdisciplinarity
+  title: 跨学科性（interdisciplinarity）
+  en: interdisciplinarity
+  sub: concept
+  desc: 设计史的内在属性
+  core:
+  - - 原文别名
+    - interdisciplinarity
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L51, L93
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 51
+    - 51
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: sustainable-design-2
+  title: 可持续设计 / 可持续性（sustainable design / sustainability）
+  en: sustainable design
+  sub: concept
+  desc: 设计史新兴研究方向
+  core:
+  - - 原文别名
+    - sustainable design; sustainability
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L103
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: food-design
+  title: 食物设计（food design）
+  en: food design
+  sub: concept
+  desc: 赞波洛宽泛定义的新兴领域
+  core:
+  - - 原文别名
+    - food design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: performance
+  title: 表演 / 表演性（performance / performativity）
+  en: performance
+  sub: concept
+  desc: 设计史新兴关注方向
+  core:
+  - - 原文别名
+    - performance; performativity
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L107
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: globalization
+  title: 全球化（globalization）
+  en: globalization
+  sub: process
+  desc: 设计史研究的结构性议题
+  core:
+  - - 原文别名
+    - globalization; globalization imperative
+  - - 报告判定
+    - term（process / concept）
+  - - 来源
+    - 正文 L97, L101
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - process
+  src:
+  - - 97
+    - 97
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: national-identity
+  title: 国家认同 / 国别研究（national identity / national studies）
+  en: national identity
+  sub: concept
+  desc: 分析范畴
+  core:
+  - - 原文别名
+    - national identities; national studies
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: aesthetics
+  title: 美学（aesthetics）
+  en: aesthetics
+  sub: concept
+  desc: 设计史长期回避的范畴
+  core:
+  - - 原文别名
+    - aesthetics
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: conceptual-design
+  title: 概念设计（conceptual design）
+  en: conceptual design
+  sub: concept
+  desc: 与艺术同类、诉诸反思的设计类型
+  core:
+  - - 原文别名
+    - concepetual design（OCR）
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L51
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - term
+  - concept
+  src:
+  - - 51
+    - 51
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: conference-of-the-association-of-art-historians-in
+  title: 1977 年艺术史学家协会会议（conference of the Association of Art Historians in）
+  en: conference of the Association of Art Historians in
+  sub: conference
+  desc: 设计史脱离艺术史成为独立领域的关键会议
+  core:
+  - - 原文别名
+    - conference of the Association of Art Historians in 1977
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L51
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - event
+  - conference
+  src:
+  - - 51
+    - 51
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: at-cross-purposes
+  title: 2011 年考陶尔德"At Cross Purposes?"会议
+  en: At Cross Purposes
+  sub: conference
+  desc: 普茨、亚当森召集的艺术史与设计史对话会议
+  core:
+  - - 原文别名
+    - '"At Cross Purposes? When Art History Meets Design History"'
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L53
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - event
+  - conference
+  src:
+  - - 53
+    - 53
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: david-bowie-is
+  title: 2013 年 V&A"David Bowie Is"展览
+  en: David Bowie Is
+  sub: exhibition
+  desc: 破纪录展览，由布罗克斯、马什策展
+  core:
+  - - 原文别名
+    - David Bowie Is
+  - - 报告判定
+    - event（exhibition）
+  - - 来源
+    - 正文 L107
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - event
+  - exhibition
+  src:
+  - - 107
+    - 107
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: international-food-design-society-was-founded-in-london-in
+  title: 2009 年国际食物设计学会成立（International Food Design Society was founded in London in）
+  en: International Food Design Society was founded in London in
+  sub: founding
+  desc: 赞波洛创会
+  core:
+  - - 原文别名
+    - International Food Design Society was founded in London in 2009
+  - - 报告判定
+    - event（founding）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - event
+  - founding
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: monograph
+  title: 专著（monograph）
+  en: monograph
+  sub: monograph
+  desc: 衡量领域健康度的出版类型
+  core:
+  - - 原文别名
+    - monographs
+  - - 报告判定
+    - genre（monograph）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - genre
+  - monograph
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: textbook
+  title: 教材（textbook）
+  en: textbook
+  sub: textbook
+  desc: 同上
+  core:
+  - - 原文别名
+    - textbooks
+  - - 报告判定
+    - genre（textbook）
+  - - 来源
+    - 正文 L87, L91, L97
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - genre
+  - textbook
+  src:
+  - - 87
+    - 87
+  - - 91
+    - 91
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: anthology
+  title: 文集 / 读本（anthology / reader）
+  en: anthology
+  sub: anthology
+  desc: 2009–10 年集中涌现的出版类型
+  core:
+  - - 原文别名
+    - anthologies; readers
+  - - 报告判定
+    - genre（anthology）
+  - - 来源
+    - 正文 L87, L91, L93, L95
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - genre
+  - anthology
+  src:
+  - - 87
+    - 87
+  - - 91
+    - 91
+  - - 93
+    - 93
+  - - 95
+    - 95
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: encyclopedia
+  title: 百科全书（encyclopedia）
+  en: encyclopedia
+  sub: encyclopedia
+  desc: 大型参考书体裁
+  core:
+  - - 原文别名
+    - encyclopedia
+  - - 报告判定
+    - genre（encyclopedia / reference_work）
+  - - 来源
+    - 正文 L95
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - genre
+  - encyclopedia
+  src:
+  - - 95
+    - 95
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: survey-text
+  title: 综述性调查文本（survey text）
+  en: survey text
+  sub: survey
+  desc: 概述领域现状的著作体裁
+  core:
+  - - 原文别名
+    - survey texts
+  - - 报告判定
+    - genre（survey）
+  - - 来源
+    - 正文 L89, L91, L101
+  tags:
+  - 设计史：学科现状（Design History：The State of the Art）
+  - genre
+  - survey
+  src:
+  - - 89
+    - 89
+  - - 91
+    - 91
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

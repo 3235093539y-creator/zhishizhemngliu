@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-26 12:50
+> Snapshot: 2026-11-26 13:25
 > Structural health: 93/130
-> Knowledge units: 6628
+> Knowledge units: 7339
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -27,7 +27,7 @@ No active items.
 | P1-TRANSLATION-PUBLICATIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: publications.language_original | 8 missing | open |
 | P1-TRANSLATION-PUBLICATIONS-NAME_ZH | translation field coverage incomplete: publications.name_zh | 8 missing | open |
 | P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 20 missing | open |
-| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 705 missing | open |
+| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 835 missing | open |
 | P1-TRANSLATION-TERMS-NAME_ZH | translation field coverage incomplete: terms.name_zh | 20 missing | open |
 | P1-TRANSLATION-TERMS-TRANSLATION_STATUS | translation field coverage incomplete: terms.translation_status | 20 missing | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 6 findings | open |
@@ -37,24 +37,24 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 289 findings | open |
+| P2-CONTENT-TITLE | title format issue | 395 findings | open |
 | P2-CONTENT-DUP | duplicate title | 4 findings | open |
-| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 40 findings | open |
+| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 59 findings | open |
 | P2-RUNTIME-EPHEMERAL | ephemeral runtime residue remains | 1 files | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 5993 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 6628 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 6288 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 7339 | research_debt |
 | RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 1065 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 1239 | candidate_opportunity |
 
 ## Completed mechanical signals
 
