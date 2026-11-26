@@ -2,7 +2,7 @@
 title: 汉阳纺织公司（ch36-institution-302）
 name_en: ch36-institution-302
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

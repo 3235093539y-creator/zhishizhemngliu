@@ -2,7 +2,7 @@
 title: 坎特伯雷艺术学院（ch14-institution-207）
 name_en: ch14-institution-207
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

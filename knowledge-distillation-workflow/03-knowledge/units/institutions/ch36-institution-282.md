@@ -2,7 +2,7 @@
 title: 三洋铁路公司（ch36-institution-282）
 name_en: ch36-institution-282
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

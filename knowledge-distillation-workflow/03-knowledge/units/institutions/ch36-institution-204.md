@@ -2,7 +2,7 @@
 title: 东京艺术学校（ch36-institution-204）
 name_en: ch36-institution-204
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

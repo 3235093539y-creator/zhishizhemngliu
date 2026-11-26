@@ -2,7 +2,7 @@
 title: 东京高等工艺美院（ch36-institution-201）
 name_en: ch36-institution-201
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

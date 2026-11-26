@@ -2,7 +2,7 @@
 title: Arusu
 name_en: Arusu
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

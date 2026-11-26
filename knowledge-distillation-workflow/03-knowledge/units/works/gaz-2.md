@@ -1,6 +1,6 @@
 ---
 title: GAZ-64
-name_en: GAZ
+name_en: "GAZ-64"
 type: work
 sub_type: GAZ-64、GAZR-1
 tags:

@@ -2,7 +2,7 @@
 title: 阿德莱德陶瓷和排水管工厂（ch14-institution-158）
 name_en: ch14-institution-158
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

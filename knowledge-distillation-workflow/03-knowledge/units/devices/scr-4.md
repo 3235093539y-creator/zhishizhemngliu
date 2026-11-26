@@ -1,6 +1,6 @@
 ---
 title: SCR-300 手提无线电话机
-name_en: SCR
+name_en: "SCR-300"
 type: device
 sub_type: machine
 tags:

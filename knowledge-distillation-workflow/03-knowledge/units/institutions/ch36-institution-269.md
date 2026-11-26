@@ -2,7 +2,7 @@
 title: 久保田公司（ch36-institution-269）
 name_en: ch36-institution-269
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

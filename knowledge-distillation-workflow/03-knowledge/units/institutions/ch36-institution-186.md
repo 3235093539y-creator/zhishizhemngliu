@@ -2,7 +2,7 @@
 title: 国内促进委员会（ch36-institution-186）
 name_en: ch36-institution-186
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

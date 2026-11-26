@@ -42,13 +42,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -65,17 +65,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: sustainable design
 name_zh: 可持续设计
 translation_status: source_established
+aliases:
+- 可持续设计 / 可持续性（sustainable design / sustainability）
+- sustainable design
 ---
 
 ## 描述
 
-设计史新议题
+设计史新兴研究方向
 
 ## 核心内容
 
 - **原文别名**: sustainable design；sustainability
 - **报告判定**: term（concept）
 - **来源**: 正文 L33, L45
+- **原文别名**: sustainable design；sustainability
+- **报告判定**: term（concept）
+- **来源**: 正文 L33, L45
+- **原文别名**: sustainable design; sustainability
+- **来源**: 正文 L103
 
 ## 在层级体系中的位置
 

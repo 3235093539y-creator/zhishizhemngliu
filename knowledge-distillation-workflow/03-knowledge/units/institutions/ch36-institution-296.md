@@ -2,7 +2,7 @@
 title: 汉阳电力公司（ch36-institution-296）
 name_en: ch36-institution-296
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

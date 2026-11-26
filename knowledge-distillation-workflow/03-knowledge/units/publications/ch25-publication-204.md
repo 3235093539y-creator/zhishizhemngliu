@@ -2,7 +2,7 @@
 title: 《现代版式设计》（ch25-publication-204）
 name_en: ch25-publication-204
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

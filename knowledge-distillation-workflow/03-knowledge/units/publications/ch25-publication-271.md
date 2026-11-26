@@ -2,7 +2,7 @@
 title: 《应用美术》（ch25-publication-271）
 name_en: ch25-publication-271
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

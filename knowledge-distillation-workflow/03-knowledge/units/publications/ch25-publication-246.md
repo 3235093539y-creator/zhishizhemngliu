@@ -2,7 +2,7 @@
 title: 《胃里的刀》（ch25-publication-246）
 name_en: ch25-publication-246
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

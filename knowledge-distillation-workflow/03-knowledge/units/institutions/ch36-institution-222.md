@@ -2,7 +2,7 @@
 title: 商业艺术所（ch36-institution-222）
 name_en: ch36-institution-222
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

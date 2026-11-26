@@ -2,7 +2,7 @@
 title: 白山贸易公司（ch36-institution-301）
 name_en: ch36-institution-301
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

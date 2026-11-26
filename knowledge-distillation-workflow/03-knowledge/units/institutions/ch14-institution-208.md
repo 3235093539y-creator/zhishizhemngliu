@@ -2,7 +2,7 @@
 title: 埃兰艺术与设计学院（ch14-institution-208）
 name_en: ch14-institution-208
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

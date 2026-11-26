@@ -7,6 +7,7 @@ tags:
 - 第19章
 - person
 - other
+- 第37章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
   location: 第19章 第一次世界大战（1914—1918）（行 67-67）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
     chapter_id: ch19-world-war-one
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 175-175）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,26 @@ name_original: Lord Beaverbrook
 language_original: en
 name_zh: 比弗布鲁克勋爵
 translation_status: source_established
+aliases:
+- 比弗布鲁克勋爵（Beaverbrook）
+- Beaverbrook
 ---
 
 ## 描述
 
-加拿大报业大亨，英国信息部负责人
+加拿大裔报业大亨、飞机生产部长
 
 ## 核心内容
 
 - **原文别名**: Lord Beaverbrook，1879—1954
 - **报告判定**: person；新增
 - **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Lord Beaverbrook，1879—1954
+- **报告判定**: person；新增
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Beaverbrook、Lord Beaverbrook
+- **报告判定**: person；跨章复用（第19章）
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

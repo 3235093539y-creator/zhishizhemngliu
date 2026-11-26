@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-26
-# total: 14339
-# sources: {'inferred_by_rule': 12995, 'explicit': 1344}
+# total: 14289
+# sources: {'inferred_by_rule': 12945, 'explicit': 1344}
 
 - source: persons/a-a-balkema.md
   source_type: person
@@ -1797,28 +1797,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/alfredo-zalce.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/alison-clarke.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/alison-clarke.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -4024,28 +4002,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/beaverbrook.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/beaverbrook.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/beitz.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -5180,28 +5136,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/bruno-mathsson.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/bruno-matthson.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/bruno-matthson.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -8400,28 +8334,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/charles-coiner.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/charles-coiner.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/charles-cressent.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -10045,28 +9957,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/cyrus-mccormick-jr.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/cyrus-mccormick.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/cyrus-mccormick.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -13982,28 +13872,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/ferdinand-braudel.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/ferdinand-braudel.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/ferdinand-porsche.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -15371,7 +15239,7 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/frederick-taylor.md
+- source: persons/frederick-winslow-taylor.md
   source_type: person
   target: procedures/scientific-management.md
   target_type: procedure
@@ -15384,28 +15252,6 @@
   confidence: medium
   relation_source: explicit
   bidirectional_required: true
-  review_status: auto_validated
-- source: persons/frederick-taylor.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/frederick-taylor.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
   review_status: auto_validated
 - source: persons/frederick-winslow-taylor.md
   source_type: person
@@ -19997,28 +19843,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/henry.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/herbert-a-simon.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/herbert-a-simon.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -25303,28 +25127,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/jones.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/jones.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/jose-batlle-y-ordonez.md
   source_type: person
   target: places/uruguay.md
@@ -27026,28 +26828,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/katsushika-hokusai.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/kawai-kanjir.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/kawai-kanjir.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -31315,28 +31095,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/meikle.md
-  source_type: person
-  target: structure/themes/a1-writing-global-design-history.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/meikle.md
-  source_type: person
-  target: structure/topics/design-history-institutionalization.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/melvin-webber.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -35042,6 +34800,20 @@
   review_status: auto_validated
 - source: persons/philip-b-meggs.md
   source_type: person
+  target: publications/a-history-of-graphic-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 作者
+  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+  evidence_ref: null
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/philip-b-meggs.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -35076,42 +34848,6 @@
 - source: persons/philip-johnson.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/philip-meggs.md
-  source_type: person
-  target: publications/a-history-of-graphic-design.md
-  target_type: publication
-  relation_type: author_of
-  inverse_relation_type: null
-  note: 作者
-  evidence: 来源：总论（2020-margolin-whd1-frontmatter）
-  evidence_ref: null
-  claim_id: null
-  confidence: medium
-  relation_source: explicit
-  bidirectional_required: true
-  review_status: auto_validated
-- source: persons/philip-meggs.md
-  source_type: person
-  target: structure/themes/a1-writing-global-design-history.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/philip-meggs.md
-  source_type: person
-  target: structure/topics/design-history-institutionalization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_person'
@@ -35955,28 +35691,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: persons/queen-victoria.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/r-buckminster-fuller.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/r-buckminster-fuller.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -42584,28 +42298,6 @@
 - source: persons/wadsworth-a-parker.md
   source_type: person
   target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/walker.md
-  source_type: person
-  target: structure/themes/a1-writing-global-design-history.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/walker.md
-  source_type: person
-  target: structure/topics/design-history-institutionalization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_person'
@@ -58051,28 +57743,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: institutions/du-pont.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/du-pont.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: institutions/dunbar-company.md
   source_type: institution
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -61318,28 +60988,6 @@
 - source: institutions/institut-d-egypte.md
   source_type: institution
   target: structure/topics/design-history-institutionalization.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/international-committee-for-design-history-and-design-studies.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/international-committee-for-design-history-and-design-studies.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
@@ -107749,7 +107397,7 @@
   review_status: auto_validated
 - source: publications/a-history-of-graphic-design.md
   source_type: publication
-  target: persons/philip-meggs.md
+  target: persons/philip-b-meggs.md
   target_type: person
   relation_type: authored_by
   inverse_relation_type: null
@@ -123144,28 +122792,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/corporate-literature.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/corporate-literature.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/craftsman.md
   source_type: term
   target: persons/exekias.md
@@ -123389,28 +123015,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/cultural-studies-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/cultural-studies-2.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/culture-concept.md
   source_type: term
   target: structure/themes/b1-design-boundary-and-ontology.md
@@ -123461,28 +123065,6 @@
 - source: terms/culture-of-design.md
   source_type: term
   target: structure/topics/design-definition-boundary.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/culture.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/culture.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -124587,28 +124169,6 @@
 - source: terms/designer.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/designerly-ways-of-knowing-2.md
-  source_type: term
-  target: structure/themes/b1-design-boundary-and-ontology.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/designerly-ways-of-knowing-2.md
-  source_type: term
-  target: structure/topics/design-definition-boundary.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -126912,28 +126472,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/magazine.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/magazine.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/manufacturer.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -126996,28 +126534,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/mapuche.md
-  source_type: term
-  target: structure/topics/design-definition-boundary.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/marxism.md
-  source_type: term
-  target: structure/themes/b1-design-boundary-and-ontology.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/marxism.md
   source_type: term
   target: structure/topics/design-definition-boundary.md
   target_type: topic
@@ -128216,28 +127732,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/newspaper.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/newspaper.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/niste.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -129243,28 +128737,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/poster.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/poststructuralism.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/poststructuralism.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -131014,28 +130486,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/sustainability.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/sustainable-design-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/sustainable-design-2.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -137492,7 +136942,7 @@
   review_status: auto_validated
 - source: procedures/scientific-management.md
   source_type: procedure
-  target: persons/frederick-taylor.md
+  target: persons/frederick-winslow-taylor.md
   target_type: person
   relation_type: introduced_by
   inverse_relation_type: null
@@ -155973,7 +155423,7 @@
   review_status: auto_validated
 - source: procedures/scientific-management.md
   source_type: procedure
-  target: persons/frederick-taylor.md
+  target: persons/frederick-winslow-taylor.md
   target_type: person
   relation_type: created_by
   inverse_relation_type: creator_of
@@ -162761,7 +162211,7 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: persons/frederick-taylor.md
+- source: persons/frederick-winslow-taylor.md
   source_type: person
   target: procedures/scientific-management.md
   target_type: procedure

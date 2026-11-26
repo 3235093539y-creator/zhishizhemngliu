@@ -2,7 +2,7 @@
 title: 日本教育合作协会（ch36-institution-220）
 name_en: ch36-institution-220
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

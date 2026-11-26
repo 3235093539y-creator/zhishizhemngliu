@@ -1,6 +1,6 @@
 ---
 title: MXY-7 自杀式攻击机
-name_en: MXY
+name_en: "MXY-7"
 type: device
 sub_type: vehicle
 tags:

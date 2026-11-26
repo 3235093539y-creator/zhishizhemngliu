@@ -1,6 +1,6 @@
 ---
 title: 克罗斯 A. C. 1984 论文
-name_en: A. C
+name_en: "Cross A. C. 1984 paper"
 type: publication
 sub_type: article
 tags:

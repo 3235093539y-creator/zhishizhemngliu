@@ -1,6 +1,6 @@
 ---
 title: SCR-720 机载雷达
-name_en: SCR
+name_en: "SCR-720"
 type: work
 sub_type: SCR720
 tags:

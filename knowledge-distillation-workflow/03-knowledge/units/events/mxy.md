@@ -1,6 +1,6 @@
 ---
 title: MXY-7 服役
-name_en: MXY
+name_en: "MXY-7 service entry"
 type: event
 sub_type: other
 tags:

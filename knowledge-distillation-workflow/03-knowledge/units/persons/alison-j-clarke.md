@@ -7,6 +7,8 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - person
 - other
+- 设计史：学科现状（Design History：The State of the Art）
+- theorist
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 115-115）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 83-83）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
+- citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
+  location: 设计史：学科现状（Design History：The State of the Art）（行 133-133）
+  evidence_ref:
+    doc_id: 2016-lees-maffei-design-history-state-of-the-art
+    source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
+    chapter_id: 2016-lees-maffei-design-history-state-of-the-art
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,17 +54,26 @@ name_original: Alison J. Clarke
 language_original: en
 name_zh: 艾莉森·J·克拉克
 translation_status: source_established
+aliases:
+- 艾莉森·克拉克（Alison Clarke）
+- Alison Clarke
 ---
 
 ## 描述
 
-设计史与人类学者
+推广"设计民族志"（design ethnography）
 
 ## 核心内容
 
 - **原文别名**: A. Clarke
 - **报告判定**: person
 - **来源**: 正文 L115
+- **原文别名**: A. Clarke
+- **报告判定**: person
+- **来源**: 正文 L115
+- **原文别名**: Alison Clarke; Alison J. Clarke
+- **报告判定**: person（theorist）
+- **来源**: 正文 L83；参考文献 L133
 
 ## 在层级体系中的位置
 

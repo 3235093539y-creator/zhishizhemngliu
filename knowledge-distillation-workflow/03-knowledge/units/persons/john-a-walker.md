@@ -2,13 +2,14 @@
 title: 约翰·A·沃克（John A. Walker）
 name_en: John A. Walker
 type: person
-sub_type: 正文核心
+sub_type: scholar
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - person
 - 正文核心
 - 设计美学（Aesthetics）
 - theorist
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 15-17）
@@ -52,14 +53,38 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 19-19）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 27-27）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 303-303）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 9
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -77,17 +102,26 @@ name_original: John A. Walker
 language_original: en
 name_zh: 约翰·A·沃克
 translation_status: source_established
+aliases:
+- 约翰·A. 沃克（John A. Walker）
+- Walker
 ---
 
 ## 描述
 
-英国设计史学者；“生产—消费模型”提出者
+设计史学者；区分“设计的历史/设计史”，提出“生产—消费”模型
 
 ## 核心内容
 
 - **原文别名**: J. A. Walker; Walker
 - **报告判定**: person（正文核心）
 - **来源**: 正文 L15-L17、L21-L25、L87-L91
+- **原文别名**: J. A. Walker; Walker
+- **报告判定**: person（正文核心）
+- **来源**: 正文 L15-L17、L21-L25、L87-L91
+- **原文别名**: Walker；J. A. Walker；Walker, J. A.
+- **报告判定**: person（theorist）
+- **来源**: 正文 L19, L27；参考文献 L303
 
 ## 在层级体系中的位置
 

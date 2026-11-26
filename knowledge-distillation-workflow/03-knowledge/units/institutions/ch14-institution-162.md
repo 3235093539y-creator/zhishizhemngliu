@@ -2,7 +2,7 @@
 title: 恒心玻璃制品厂（ch14-institution-162）
 name_en: ch14-institution-162
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -2,7 +2,7 @@
 title: 卡派制靴厂（ch14-institution-212）
 name_en: ch14-institution-212
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -1,6 +1,6 @@
 ---
 title: 道格拉斯 DC-3 飞机
-name_en: DC
+name_en: "Douglas DC-3"
 type: device
 sub_type: vehicle
 tags:

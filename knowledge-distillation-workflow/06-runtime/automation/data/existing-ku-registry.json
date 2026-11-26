@@ -669,7 +669,7 @@
   "path": "devices/dc-2.md",
   "type": "device",
   "title": "道格拉斯 DC-3 飞机",
-  "name_en": "DC"
+  "name_en": "Douglas DC-3"
  },
  {
   "path": "devices/dh.md",
@@ -699,13 +699,13 @@
   "path": "devices/la-2.md",
   "type": "device",
   "title": "La-7 战斗机",
-  "name_en": "La"
+  "name_en": "La-7"
  },
  {
   "path": "devices/la.md",
   "type": "device",
   "title": "La-5 战斗机",
-  "name_en": "La"
+  "name_en": "La-5"
  },
  {
   "path": "devices/lcpl.md",
@@ -741,19 +741,19 @@
   "path": "devices/mig-2.md",
   "type": "device",
   "title": "MIG-3 战斗机",
-  "name_en": "MIG"
+  "name_en": "MiG-3"
  },
  {
   "path": "devices/mig.md",
   "type": "device",
   "title": "MIG-1 战斗机",
-  "name_en": "MIG"
+  "name_en": "MiG-1"
  },
  {
   "path": "devices/mxy-2.md",
   "type": "device",
   "title": "MXY-7 自杀式攻击机",
-  "name_en": "MXY"
+  "name_en": "MXY-7"
  },
  {
   "path": "devices/pe.md",
@@ -795,19 +795,19 @@
   "path": "devices/scr-3.md",
   "type": "device",
   "title": "SCR-536 报话机",
-  "name_en": "SCR"
+  "name_en": "SCR-536"
  },
  {
   "path": "devices/scr-4.md",
   "type": "device",
   "title": "SCR-300 手提无线电话机",
-  "name_en": "SCR"
+  "name_en": "SCR-300"
  },
  {
   "path": "devices/scr-5.md",
   "type": "device",
   "title": "SCR-625 地雷探测器",
-  "name_en": "SCR"
+  "name_en": "SCR-625"
  },
  {
   "path": "devices/su.md",
@@ -819,13 +819,13 @@
   "path": "devices/tb-2.md",
   "type": "device",
   "title": "TB-3 轰炸机",
-  "name_en": "TB"
+  "name_en": "TB-3"
  },
  {
   "path": "devices/tb.md",
   "type": "device",
   "title": "TB-1 轰炸机",
-  "name_en": "TB"
+  "name_en": "TB-1"
  },
  {
   "path": "devices/television-set.md",
@@ -2229,7 +2229,7 @@
   "path": "events/me-2.md",
   "type": "event",
   "title": "Me-262 样机制造",
-  "name_en": "Me"
+  "name_en": "Me 262 prototype manufacture"
  },
  {
   "path": "events/meiji-restoration.md",
@@ -2253,7 +2253,7 @@
   "path": "events/mxy.md",
   "type": "event",
   "title": "MXY-7 服役",
-  "name_en": "MXY"
+  "name_en": "MXY-7 service entry"
  },
  {
   "path": "events/ndrc-2.md",
@@ -5682,12 +5682,6 @@
   "name_en": "Dresdner Werkstätten"
  },
  {
-  "path": "institutions/du-pont.md",
-  "type": "institution",
-  "title": "杜邦公司（Du Pont）",
-  "name_en": "Du Pont"
- },
- {
   "path": "institutions/dunbar-company.md",
   "type": "institution",
   "title": "邓巴公司（Dunbar Company）",
@@ -6442,12 +6436,6 @@
   "type": "institution",
   "title": "埃及学院（Institut d'Égypte）",
   "name_en": "Institut d'Égypte"
- },
- {
-  "path": "institutions/international-committee-for-design-history-and-design-studies.md",
-  "type": "institution",
-  "title": "国际设计史与设计研究委员会（International Committee for Design History and Design Studies）",
-  "name_en": "International Committee for Design History and Design Studies"
  },
  {
   "path": "institutions/international-food-design-society.md",
@@ -10794,12 +10782,6 @@
   "name_en": "Alfredo Zalce"
  },
  {
-  "path": "persons/alison-clarke.md",
-  "type": "person",
-  "title": "艾莉森·克拉克（Alison Clarke）",
-  "name_en": "Alison Clarke"
- },
- {
   "path": "persons/alison-j-clarke.md",
   "type": "person",
   "title": "艾莉森·J·克拉克（Alison J. Clarke）",
@@ -11250,12 +11232,6 @@
   "name_en": "Beatrice Shilling"
  },
  {
-  "path": "persons/beaverbrook.md",
-  "type": "person",
-  "title": "比弗布鲁克勋爵（Beaverbrook）",
-  "name_en": "Beaverbrook"
- },
- {
   "path": "persons/beitz.md",
   "type": "person",
   "title": "W. 拜茨（W. Beitz）",
@@ -11518,12 +11494,6 @@
   "type": "person",
   "title": "布鲁诺·马森（Bruno Mathsson）",
   "name_en": "Bruno Mathsson"
- },
- {
-  "path": "persons/bruno-matthson.md",
-  "type": "person",
-  "title": "布鲁诺·马特森（Bruno Matthson）",
-  "name_en": "Bruno Matthson"
  },
  {
   "path": "persons/bruno-paul.md",
@@ -12342,12 +12312,6 @@
   "name_en": "Charles C. Dawson"
  },
  {
-  "path": "persons/charles-coiner.md",
-  "type": "person",
-  "title": "查尔斯·科纳（Charles Coiner）",
-  "name_en": "Charles Coiner"
- },
- {
   "path": "persons/charles-cressent.md",
   "type": "person",
   "title": "查尔斯·克里桑（Charles Cressent）",
@@ -12700,12 +12664,6 @@
   "type": "person",
   "title": "小赛勒斯·麦考密克（Cyrus McCormick Jr）",
   "name_en": "Cyrus McCormick Jr"
- },
- {
-  "path": "persons/cyrus-mccormick.md",
-  "type": "person",
-  "title": "赛勒斯·麦考密克（Cyrus McCormick）",
-  "name_en": "Cyrus McCormick"
  },
  {
   "path": "persons/d-j-huppatz.md",
@@ -13578,12 +13536,6 @@
   "name_en": "Feng Zikai"
  },
  {
-  "path": "persons/ferdinand-braudel.md",
-  "type": "person",
-  "title": "费尔南·布罗代尔（Ferdinand Braudel）",
-  "name_en": "Ferdinand Braudel"
- },
- {
   "path": "persons/ferdinand-porsche.md",
   "type": "person",
   "title": "费迪南·保时捷（Ferdinand Porsche）",
@@ -13900,12 +13852,6 @@
   "type": "person",
   "title": "弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener）",
   "name_en": "Frederick Sproston Challener"
- },
- {
-  "path": "persons/frederick-taylor.md",
-  "type": "person",
-  "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
-  "name_en": "Frederick Winslow Taylor"
  },
  {
   "path": "persons/frederick-winslow-taylor.md",
@@ -14920,12 +14866,6 @@
   "type": "person",
   "title": "亨利·阿诺德（Henry）",
   "name_en": "Henry"
- },
- {
-  "path": "persons/herbert-a-simon.md",
-  "type": "person",
-  "title": "赫伯特·西蒙（Herbert A Simon）",
-  "name_en": "Herbert A Simon"
  },
  {
   "path": "persons/herbert-bayer.md",
@@ -16128,12 +16068,6 @@
   "name_en": "Jonathan Woodham"
  },
  {
-  "path": "persons/jones.md",
-  "type": "person",
-  "title": "J. 克里斯托弗·琼斯（J. Christopher Jones）",
-  "name_en": "Jones"
- },
- {
   "path": "persons/jose-batlle-y-ordonez.md",
   "type": "person",
   "title": "何塞·巴特列·奥多涅斯（José Batlle y Ordóñez）",
@@ -16540,12 +16474,6 @@
   "type": "person",
   "title": "葛饰北斋（Katsushika Hokusai）",
   "name_en": "Katsushika Hokusai"
- },
- {
-  "path": "persons/kawai-kanjir.md",
-  "type": "person",
-  "title": "河井宽次郎（Kawai Kanjir）",
-  "name_en": "Kawai Kanjir"
  },
  {
   "path": "persons/kawai-kanjiro.md",
@@ -17520,12 +17448,6 @@
   "name_en": "Meiji"
  },
  {
-  "path": "persons/meikle.md",
-  "type": "person",
-  "title": "杰弗里·L. 米克尔（Jeffrey L. Meikle）",
-  "name_en": "Meikle"
- },
- {
   "path": "persons/melvin-webber.md",
   "type": "person",
   "title": "梅尔文·韦伯（Melvin Webber）",
@@ -18408,12 +18330,6 @@
   "name_en": "Philip Johnson"
  },
  {
-  "path": "persons/philip-meggs.md",
-  "type": "person",
-  "title": "菲利普·梅格斯（Philip Meggs）",
-  "name_en": "Philip Meggs"
- },
- {
   "path": "persons/philip-webb.md",
   "type": "person",
   "title": "菲利普·韦伯（Philip Webb）",
@@ -18586,12 +18502,6 @@
   "type": "person",
   "title": "维多利亚女王（Queen Victoria）",
   "name_en": "Queen Victoria"
- },
- {
-  "path": "persons/r-buckminster-fuller.md",
-  "type": "person",
-  "title": "R. 巴克敏斯特·富勒（R. Buckminster Fuller）",
-  "name_en": "R. Buckminster Fuller"
  },
  {
   "path": "persons/r-j-dippy.md",
@@ -20164,12 +20074,6 @@
   "type": "person",
   "title": "沃兹沃思·A.帕克（Wadsworth A. Parker）",
   "name_en": "Wadsworth A. Parker"
- },
- {
-  "path": "persons/walker.md",
-  "type": "person",
-  "title": "约翰·A. 沃克（John A. Walker）",
-  "name_en": "Walker"
  },
  {
   "path": "persons/wallace-k-harrison.md",
@@ -30645,13 +30549,13 @@
   "path": "publications/a-c-2.md",
   "type": "publication",
   "title": "克罗斯 A. C. 1986 论文",
-  "name_en": "A. C"
+  "name_en": "Cross A. C. 1986 paper"
  },
  {
   "path": "publications/a-c.md",
   "type": "publication",
   "title": "克罗斯 A. C. 1984 论文",
-  "name_en": "A. C"
+  "name_en": "Cross A. C. 1984 paper"
  },
  {
   "path": "publications/a-h.md",
@@ -35685,7 +35589,7 @@
   "path": "publications/hp-2.md",
   "type": "publication",
   "title": "《75 HP》",
-  "name_en": "HP"
+  "name_en": "75 HP"
  },
  {
   "path": "publications/human-and-machine-roles-in-computer-aided-design.md",
@@ -36478,12 +36382,6 @@
   "type": "publication",
   "title": "《可持续设计读本》（The Sustainable Design Reader）",
   "name_en": "Sustainable Design Reader"
- },
- {
-  "path": "publications/system-of-objects-2.md",
-  "type": "publication",
-  "title": "《物体系》（“The System of Objects”节译）",
-  "name_en": "System of Objects"
  },
  {
   "path": "publications/system-of-objects.md",
@@ -40182,12 +40080,6 @@
   "name_en": "continental philosophy"
  },
  {
-  "path": "terms/corporate-literature.md",
-  "type": "term",
-  "title": "企业文献（corporate literature）",
-  "name_en": "corporate literature"
- },
- {
   "path": "terms/craftsman.md",
   "type": "term",
   "title": "工匠（Craftsman）",
@@ -40242,12 +40134,6 @@
   "name_en": "cultural intermediaries"
  },
  {
-  "path": "terms/cultural-studies-2.md",
-  "type": "term",
-  "title": "文化研究（cultural studies）",
-  "name_en": "cultural studies"
- },
- {
   "path": "terms/culture-concept.md",
   "type": "term",
   "title": "文化（Culture）",
@@ -40258,12 +40144,6 @@
   "type": "term",
   "title": "设计文化（culture of design）",
   "name_en": "Culture of Design"
- },
- {
-  "path": "terms/culture.md",
-  "type": "term",
-  "title": "culture / civilization 结构节点",
-  "name_en": "culture"
  },
  {
   "path": "terms/cuneiform.md",
@@ -40522,12 +40402,6 @@
   "type": "term",
   "title": "设计师（designer）",
   "name_en": "designer"
- },
- {
-  "path": "terms/designerly-ways-of-knowing-2.md",
-  "type": "term",
-  "title": "设计师式的认知（designerly ways of knowing）",
-  "name_en": "designerly ways of knowing"
  },
  {
   "path": "terms/designerly-ways-of-knowing.md",
@@ -40992,12 +40866,6 @@
   "name_en": "machine for living"
  },
  {
-  "path": "terms/magazine.md",
-  "type": "term",
-  "title": "杂志（magazine）",
-  "name_en": "magazine"
- },
- {
   "path": "terms/manufacturer.md",
   "type": "term",
   "title": "制造商（manufacturer）",
@@ -41008,12 +40876,6 @@
   "type": "term",
   "title": "马普切人（Mapuche）",
   "name_en": "Mapuche"
- },
- {
-  "path": "terms/marxism.md",
-  "type": "term",
-  "title": "马克思主义（Marxism）",
-  "name_en": "Marxism"
  },
  {
   "path": "terms/maschinenmobel.md",
@@ -41196,12 +41058,6 @@
   "name_en": "New Typography"
  },
  {
-  "path": "terms/newspaper.md",
-  "type": "term",
-  "title": "报纸（newspaper）",
-  "name_en": "newspaper"
- },
- {
   "path": "terms/niste.md",
   "type": "term",
   "title": "家具工人（ébéniste）",
@@ -41380,12 +41236,6 @@
   "type": "term",
   "title": "海报（Poster）",
   "name_en": "Poster"
- },
- {
-  "path": "terms/poststructuralism.md",
-  "type": "term",
-  "title": "后结构主义（poststructuralism）",
-  "name_en": "poststructuralism"
  },
  {
   "path": "terms/practical-reasoning.md",
@@ -41710,12 +41560,6 @@
   "type": "term",
   "title": "可持续性（sustainability）",
   "name_en": "sustainability"
- },
- {
-  "path": "terms/sustainable-design-2.md",
-  "type": "term",
-  "title": "可持续设计 / 可持续性（sustainable design / sustainability）",
-  "name_en": "sustainable design"
  },
  {
   "path": "terms/sustainable-design.md",
@@ -43365,7 +43209,7 @@
   "path": "works/dc.md",
   "type": "work",
   "title": "道格拉斯 DC-2",
-  "name_en": "DC"
+  "name_en": "Douglas DC-2"
  },
  {
   "path": "works/design-for-living.md",
@@ -43455,13 +43299,13 @@
   "path": "works/gaz-2.md",
   "type": "work",
   "title": "GAZ-64",
-  "name_en": "GAZ"
+  "name_en": "GAZ-64"
  },
  {
   "path": "works/gaz-3.md",
   "type": "work",
   "title": "GAZ-67",
-  "name_en": "GAZ"
+  "name_en": "GAZ-67"
  },
  {
   "path": "works/gee.md",
@@ -43515,7 +43359,7 @@
   "path": "works/hp.md",
   "type": "work",
   "title": "《75 HP》封面",
-  "name_en": "HP"
+  "name_en": "75 HP cover"
  },
  {
   "path": "works/hvitrask.md",
@@ -43599,13 +43443,13 @@
   "path": "works/ki-2.md",
   "type": "work",
   "title": "川崎 Ki-48",
-  "name_en": "Ki"
+  "name_en": "Kawasaki Ki-48"
  },
  {
   "path": "works/ki.md",
   "type": "work",
   "title": "川崎 Ki-45 屠龙",
-  "name_en": "Ki"
+  "name_en": "Kawasaki Ki-45"
  },
  {
   "path": "works/l-h-o-o-q.md",
@@ -43641,7 +43485,7 @@
   "path": "works/me.md",
   "type": "work",
   "title": "梅塞施密特 Me-262",
-  "name_en": "Me"
+  "name_en": "Messerschmitt Me 262"
  },
  {
   "path": "works/metropolitaines.md",
@@ -43779,7 +43623,7 @@
   "path": "works/rea-2.md",
   "type": "work",
   "title": "比尔 REA 农村电气化招贴",
-  "name_en": "REA"
+  "name_en": "Beall REA rural electrification poster"
  },
  {
   "path": "works/red-house.md",
@@ -43821,13 +43665,13 @@
   "path": "works/scr-2.md",
   "type": "work",
   "title": "SCR-584 雷达",
-  "name_en": "SCR"
+  "name_en": "SCR-584"
  },
  {
   "path": "works/scr.md",
   "type": "work",
   "title": "SCR-720 机载雷达",
-  "name_en": "SCR"
+  "name_en": "SCR-720"
  },
  {
   "path": "works/self-aligning-ball-bearing.md",
@@ -43851,13 +43695,13 @@
   "path": "works/sm-2.md",
   "type": "work",
   "title": "SM93",
-  "name_en": "SM"
+  "name_en": "SM.93"
  },
  {
   "path": "works/sm.md",
   "type": "work",
   "title": "SM79 鹧鹰",
-  "name_en": "SM"
+  "name_en": "SM.79"
  },
  {
   "path": "works/snail-room.md",

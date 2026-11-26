@@ -2,7 +2,7 @@
 title: 《海报与新绘画》（ch25-publication-256）
 name_en: ch25-publication-256
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

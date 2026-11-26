@@ -2,7 +2,7 @@
 title: 野口（ch36-institution-262）
 name_en: ch36-institution-262
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

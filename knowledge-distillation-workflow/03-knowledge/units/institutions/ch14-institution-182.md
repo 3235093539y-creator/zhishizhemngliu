@@ -2,7 +2,7 @@
 title: 悉尼技术学院（ch14-institution-182）
 name_en: ch14-institution-182
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -2,7 +2,7 @@
 title: 火山牌肥皂公司（ch14-institution-213）
 name_en: ch14-institution-213
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

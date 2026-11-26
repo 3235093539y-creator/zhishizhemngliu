@@ -2,7 +2,7 @@
 title: 大产汽车（ch36-institution-271）
 name_en: ch36-institution-271
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

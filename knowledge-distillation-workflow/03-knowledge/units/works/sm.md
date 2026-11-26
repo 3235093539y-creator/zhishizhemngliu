@@ -1,6 +1,6 @@
 ---
 title: SM79 鹧鹰
-name_en: SM
+name_en: "SM.79"
 type: work
 sub_type: Savoia-Marchetti SM 79 Sparviero
 tags:

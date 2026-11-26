@@ -1,6 +1,6 @@
 ---
 title: 梅塞施密特 Me-262
-name_en: Me
+name_en: "Messerschmitt Me 262"
 type: work
 sub_type: Messerschmitt Me-262、ME-262
 tags:

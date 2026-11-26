@@ -2,7 +2,7 @@
 title: 《小型艺术》（ch25-publication-197）
 name_en: ch25-publication-197
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

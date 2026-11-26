@@ -1,6 +1,6 @@
 ---
 title: GAZ-67
-name_en: GAZ
+name_en: "GAZ-67"
 type: work
 sub_type: GAZ-67
 tags:

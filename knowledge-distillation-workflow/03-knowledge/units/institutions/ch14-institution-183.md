@@ -2,7 +2,7 @@
 title: 朗塞斯顿技术学院（ch14-institution-183）
 name_en: ch14-institution-183
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

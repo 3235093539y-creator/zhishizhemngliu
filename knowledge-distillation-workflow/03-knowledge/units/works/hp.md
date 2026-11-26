@@ -1,6 +1,6 @@
 ---
 title: 《75 HP》封面
-name_en: HP
+name_en: "75 HP cover"
 type: work
 sub_type: periodical_issue
 tags:

@@ -1,6 +1,6 @@
 ---
 title: SM93
-name_en: SM
+name_en: "SM.93"
 type: work
 sub_type: SM93
 tags:

@@ -1,6 +1,6 @@
 ---
 title: La-5 战斗机
-name_en: La
+name_en: "La-5"
 type: device
 sub_type: vehicle
 tags:

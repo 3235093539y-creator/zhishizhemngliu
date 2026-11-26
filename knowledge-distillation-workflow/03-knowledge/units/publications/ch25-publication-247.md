@@ -2,7 +2,7 @@
 title: 《地球左边》（ch25-publication-247）
 name_en: ch25-publication-247
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

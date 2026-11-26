@@ -15,14 +15,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 385-385）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +45,25 @@ name_original: Cyrus McCormick Jr
 language_original: en
 name_zh: 小赛勒斯·麦考密克
 translation_status: source_established
+aliases:
+- 赛勒斯·麦考密克（Cyrus McCormick）
+- Cyrus McCormick
 ---
 
 ## 描述
 
-国际收割机公司创办人
+美国收割机发明家
 
 ## 核心内容
 
 - **原文别名**: Cyrus McCormick Jr.
 - **报告判定**: person
 - **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Cyrus McCormick Jr.
+- **报告判定**: person
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Cyrus McCormick、麦考密克、麦克尔米克
+- **报告判定**: person；跨章复用第 8 章（第 8 章作“赛勒斯·麦克尔米克”）
 
 ## 在层级体系中的位置
 

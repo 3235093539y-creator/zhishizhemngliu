@@ -2,7 +2,7 @@
 title: 横须贺海军航空技术厂（ch36-institution-274）
 name_en: ch36-institution-274
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

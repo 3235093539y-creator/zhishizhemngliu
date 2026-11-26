@@ -2,7 +2,7 @@
 title: 莫斯科国立第一纺织品印花厂（ch20-institution-024）
 name_en: ch20-institution-024
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第20章
 - institution

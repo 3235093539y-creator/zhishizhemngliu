@@ -2,7 +2,7 @@
 title: 钟路纺织公司（ch36-institution-299）
 name_en: ch36-institution-299
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

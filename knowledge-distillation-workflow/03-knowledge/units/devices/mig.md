@@ -1,6 +1,6 @@
 ---
 title: MIG-1 战斗机
-name_en: MIG
+name_en: "MiG-1"
 type: device
 sub_type: vehicle
 tags:

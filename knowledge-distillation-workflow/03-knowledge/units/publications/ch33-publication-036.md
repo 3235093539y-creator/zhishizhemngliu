@@ -2,7 +2,7 @@
 title: 《非洲艺术与手工艺：在学校的发展》（ch33-publication-036）
 name_en: ch33-publication-036
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

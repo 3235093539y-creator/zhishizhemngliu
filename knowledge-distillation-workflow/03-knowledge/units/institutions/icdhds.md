@@ -2,10 +2,13 @@
 title: 国际设计史与设计研究委员会（ICDHDS）
 name_en: International Committee for Design History and Design Studies
 type: institution
-sub_type: "international_body"
+sub_type: international_body
 tags:
 - 学科建制
 - 国际化
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- institution
+- international_body
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-33）
@@ -14,14 +17,30 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 33-33）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 103-103）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -36,6 +55,10 @@ name_original: ICDHDS
 language_original: en
 name_zh: 国际设计史与设计研究委员会
 translation_status: source_established
+uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+aliases:
+- 国际设计史与设计研究委员会（International Committee for Design History and Design Studies）
+- International Committee for Design History and Design Studies
 ---
 
 ## 描述
@@ -46,6 +69,11 @@ translation_status: source_established
 
 - **institution_type**: 国际学术组织
 - **active_period**: 1999—
+- **institution_type**: 国际学术组织
+- **active_period**: 1999—
+- **原文别名**: ICDHS
+- **报告判定**: institution（international_body / association）
+- **来源**: 正文 L33, L103
 
 ## 在层级体系中的位置
 

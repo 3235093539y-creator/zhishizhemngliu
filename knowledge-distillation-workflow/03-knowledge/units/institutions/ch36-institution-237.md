@@ -2,7 +2,7 @@
 title: 寿屋（ch36-institution-237）
 name_en: ch36-institution-237
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

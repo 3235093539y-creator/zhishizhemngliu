@@ -2,7 +2,7 @@
 title: 国内产品促进委员会（ch36-institution-183）
 name_en: ch36-institution-183
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

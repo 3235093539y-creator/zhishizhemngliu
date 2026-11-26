@@ -2,7 +2,7 @@
 title: 东京燃气公司（ch36-institution-286）
 name_en: ch36-institution-286
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

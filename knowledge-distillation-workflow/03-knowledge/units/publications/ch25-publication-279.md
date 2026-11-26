@@ -2,7 +2,7 @@
 title: 《多彩周》（ch25-publication-279）
 name_en: ch25-publication-279
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

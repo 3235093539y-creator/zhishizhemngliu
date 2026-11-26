@@ -39,7 +39,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
-- target: persons/frederick-taylor.md
+- target: persons/frederick-winslow-taylor.md
   relation_type: introduced_by
   note: 泰勒系统提出并推广
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
@@ -70,7 +70,7 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 ## 相关知识元
 
-- [弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）](../persons/frederick-taylor.md)（提出者：泰勒系统提出并推广）
+- [弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）](../persons/frederick-winslow-taylor.md)（提出者：泰勒系统提出并推广）
 - [批量生产（mass production）](../terms/mass-production.md)（方法用于：为批量生产与流水线提供管理基础）
 
 ## 验证状态

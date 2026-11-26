@@ -2,7 +2,7 @@
 title: 日本政府铁路（ch36-institution-283）
 name_en: ch36-institution-283
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

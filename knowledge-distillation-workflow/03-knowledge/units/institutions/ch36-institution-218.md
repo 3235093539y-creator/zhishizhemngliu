@@ -2,7 +2,7 @@
 title: 日本社会民主党（ch36-institution-218）
 name_en: ch36-institution-218
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

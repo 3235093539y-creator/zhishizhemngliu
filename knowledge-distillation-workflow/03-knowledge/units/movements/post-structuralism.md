@@ -7,6 +7,9 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
 - school_of_thought
+- 设计美学（Aesthetics）
+- term
+- concept
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 17-17）
@@ -22,14 +25,28 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 78-78）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 86-86）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,17 +58,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+term_original: poststructuralism
+name_zh: 后结构主义
+translation_status: source_established
+aliases:
+- 后结构主义（poststructuralism）
+- poststructuralism
 ---
 
 ## 描述
 
-理论学派
+思潮/方法
 
 ## 核心内容
 
 - **原文别名**: Post-Structuralist school
 - **报告判定**: movement（school_of_thought）
 - **来源**: 正文 L17、L101
+- **原文别名**: Post-Structuralist school
+- **报告判定**: movement（school_of_thought）
+- **来源**: 正文 L17、L101
+- **原文别名**: poststructuralist
+- **报告判定**: term（concept）
+- **来源**: 正文 L78, L86
 
 ## 在层级体系中的位置
 

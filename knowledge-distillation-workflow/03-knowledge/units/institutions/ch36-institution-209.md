@@ -2,7 +2,7 @@
 title: 东京大学（ch36-institution-209）
 name_en: ch36-institution-209
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -1,6 +1,6 @@
 ---
 title: 川崎 Ki-48
-name_en: Ki
+name_en: "Kawasaki Ki-48"
 type: work
 sub_type: Ki-48
 tags:

@@ -1,0 +1,2304 @@
+{
+  "summary": {
+    "A": 20,
+    "B": 6,
+    "C": 34,
+    "D": 34
+  },
+  "groups": [
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "du-pont",
+          "type": "institution",
+          "title": "杜邦公司（Du Pont）",
+          "name_en": "Du Pont",
+          "aliases": [],
+          "path": "institutions/du-pont.md"
+        },
+        {
+          "slug": "dupont",
+          "type": "institution",
+          "title": "杜邦公司（DuPont）",
+          "name_en": "DuPont",
+          "aliases": [],
+          "path": "institutions/dupont.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "icdhds",
+          "type": "institution",
+          "title": "国际设计史与设计研究委员会（ICDHDS）",
+          "name_en": "International Committee for Design History and Design Studies",
+          "aliases": [],
+          "path": "institutions/icdhds.md"
+        },
+        {
+          "slug": "international-committee-for-design-history-and-design-studies",
+          "type": "institution",
+          "title": "国际设计史与设计研究委员会（International Committee for Design History and Design Studies）",
+          "name_en": "International Committee for Design History and Design Studies",
+          "aliases": [],
+          "path": "institutions/international-committee-for-design-history-and-design-studies.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "frederick-taylor",
+          "type": "person",
+          "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
+          "name_en": "Frederick Winslow Taylor",
+          "aliases": [],
+          "path": "persons/frederick-taylor.md"
+        },
+        {
+          "slug": "frederick-winslow-taylor",
+          "type": "person",
+          "title": "泰勒（Frederick Winslow Taylor）",
+          "name_en": "Frederick Winslow Taylor",
+          "aliases": [],
+          "path": "persons/frederick-winslow-taylor.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "alison-clarke",
+          "type": "person",
+          "title": "艾莉森·克拉克（Alison Clarke）",
+          "name_en": "Alison Clarke",
+          "aliases": [],
+          "path": "persons/alison-clarke.md"
+        },
+        {
+          "slug": "alison-j-clarke",
+          "type": "person",
+          "title": "艾莉森·J·克拉克（Alison J. Clarke）",
+          "name_en": "Alison J. Clarke",
+          "aliases": [],
+          "path": "persons/alison-j-clarke.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "ferdinand-braudel",
+          "type": "person",
+          "title": "费尔南·布罗代尔（Ferdinand Braudel）",
+          "name_en": "Ferdinand Braudel",
+          "aliases": [],
+          "path": "persons/ferdinand-braudel.md"
+        },
+        {
+          "slug": "fernand-braudel",
+          "type": "person",
+          "title": "费尔南·布罗代尔（Fernand Braudel）",
+          "name_en": "Fernand Braudel",
+          "aliases": [
+            "布罗代尔"
+          ],
+          "path": "persons/fernand-braudel.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "herbert-a-simon",
+          "type": "person",
+          "title": "赫伯特·西蒙（Herbert A Simon）",
+          "name_en": "Herbert A Simon",
+          "aliases": [],
+          "path": "persons/herbert-a-simon.md"
+        },
+        {
+          "slug": "herbert-simon",
+          "type": "person",
+          "title": "赫伯特·西蒙（Herbert Simon）",
+          "name_en": "Herbert Simon",
+          "aliases": [],
+          "path": "persons/herbert-simon.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "j-christopher-jones",
+          "type": "person",
+          "title": "克里斯托弗·琼斯（J. Christopher Jones）",
+          "name_en": "J. Christopher Jones",
+          "aliases": [],
+          "path": "persons/j-christopher-jones.md"
+        },
+        {
+          "slug": "jones",
+          "type": "person",
+          "title": "J. 克里斯托弗·琼斯（J. Christopher Jones）",
+          "name_en": "Jones",
+          "aliases": [],
+          "path": "persons/jones.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "jeffrey-l-meikle",
+          "type": "person",
+          "title": "杰弗里·L·米克尔（Jeffrey L. Meikle）",
+          "name_en": "Jeffrey L. Meikle",
+          "aliases": [],
+          "path": "persons/jeffrey-l-meikle.md"
+        },
+        {
+          "slug": "meikle",
+          "type": "person",
+          "title": "杰弗里·L. 米克尔（Jeffrey L. Meikle）",
+          "name_en": "Meikle",
+          "aliases": [],
+          "path": "persons/meikle.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "john-a-walker",
+          "type": "person",
+          "title": "约翰·A·沃克（John A. Walker）",
+          "name_en": "John A. Walker",
+          "aliases": [],
+          "path": "persons/john-a-walker.md"
+        },
+        {
+          "slug": "walker",
+          "type": "person",
+          "title": "约翰·A. 沃克（John A. Walker）",
+          "name_en": "Walker",
+          "aliases": [],
+          "path": "persons/walker.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "philip-b-meggs",
+          "type": "person",
+          "title": "菲利普·B. 梅格斯（Philip B. Meggs）",
+          "name_en": "Philip B. Meggs",
+          "aliases": [],
+          "path": "persons/philip-b-meggs.md"
+        },
+        {
+          "slug": "philip-meggs",
+          "type": "person",
+          "title": "菲利普·梅格斯（Philip Meggs）",
+          "name_en": "Philip Meggs",
+          "aliases": [
+            "菲利普·梅格思"
+          ],
+          "path": "persons/philip-meggs.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "bruno-mathsson",
+          "type": "person",
+          "title": "布鲁诺·马森（Bruno Mathsson）",
+          "name_en": "Bruno Mathsson",
+          "aliases": [],
+          "path": "persons/bruno-mathsson.md"
+        },
+        {
+          "slug": "bruno-matthson",
+          "type": "person",
+          "title": "布鲁诺·马特森（Bruno Matthson）",
+          "name_en": "Bruno Matthson",
+          "aliases": [],
+          "path": "persons/bruno-matthson.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "buckminster-fuller",
+          "type": "person",
+          "title": "巴克明斯特·富勒（Buckminster Fuller）",
+          "name_en": "Buckminster Fuller",
+          "aliases": [],
+          "path": "persons/buckminster-fuller.md"
+        },
+        {
+          "slug": "r-buckminster-fuller",
+          "type": "person",
+          "title": "R. 巴克敏斯特·富勒（R. Buckminster Fuller）",
+          "name_en": "R. Buckminster Fuller",
+          "aliases": [],
+          "path": "persons/r-buckminster-fuller.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "charles-coiner",
+          "type": "person",
+          "title": "查尔斯·科纳（Charles Coiner）",
+          "name_en": "Charles Coiner",
+          "aliases": [],
+          "path": "persons/charles-coiner.md"
+        },
+        {
+          "slug": "charles-t-coiner",
+          "type": "person",
+          "title": "查尔斯·T.科恩（Charles T. Coiner）",
+          "name_en": "Charles T. Coiner",
+          "aliases": [],
+          "path": "persons/charles-t-coiner.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "cyrus-mccormick-jr",
+          "type": "person",
+          "title": "小赛勒斯·麦考密克（Cyrus McCormick Jr）",
+          "name_en": "Cyrus McCormick Jr",
+          "aliases": [],
+          "path": "persons/cyrus-mccormick-jr.md"
+        },
+        {
+          "slug": "cyrus-mccormick",
+          "type": "person",
+          "title": "赛勒斯·麦考密克（Cyrus McCormick）",
+          "name_en": "Cyrus McCormick",
+          "aliases": [],
+          "path": "persons/cyrus-mccormick.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "kawai-kanjir",
+          "type": "person",
+          "title": "河井宽次郎（Kawai Kanjir）",
+          "name_en": "Kawai Kanjir",
+          "aliases": [],
+          "path": "persons/kawai-kanjir.md"
+        },
+        {
+          "slug": "kawai-kanjiro",
+          "type": "person",
+          "title": "河井宽次郎（Kawai Kanjiro）",
+          "name_en": "Kawai Kanjiro",
+          "aliases": [],
+          "path": "persons/kawai-kanjiro.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "beaverbrook",
+          "type": "person",
+          "title": "比弗布鲁克勋爵（Beaverbrook）",
+          "name_en": "Beaverbrook",
+          "aliases": [],
+          "path": "persons/beaverbrook.md"
+        },
+        {
+          "slug": "lord-beaverbrook",
+          "type": "person",
+          "title": "比弗布鲁克勋爵（Lord Beaverbrook）",
+          "name_en": "Lord Beaverbrook",
+          "aliases": [],
+          "path": "persons/lord-beaverbrook.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "designerly-ways-of-knowing",
+          "type": "term",
+          "title": "设计师式的认知方式（designerly ways of knowing）",
+          "name_en": "designerly ways of knowing",
+          "aliases": [],
+          "path": "terms/designerly-ways-of-knowing.md"
+        },
+        {
+          "slug": "designerly-ways-of-knowing-2",
+          "type": "term",
+          "title": "设计师式的认知（designerly ways of knowing）",
+          "name_en": "designerly ways of knowing",
+          "aliases": [],
+          "path": "terms/designerly-ways-of-knowing-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "sustainable-design",
+          "type": "term",
+          "title": "可持续设计（sustainable design）",
+          "name_en": "sustainable design",
+          "aliases": [],
+          "path": "terms/sustainable-design.md"
+        },
+        {
+          "slug": "sustainable-design-2",
+          "type": "term",
+          "title": "可持续设计 / 可持续性（sustainable design / sustainability）",
+          "name_en": "sustainable design",
+          "aliases": [],
+          "path": "terms/sustainable-design-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "culture-concept",
+          "type": "term",
+          "title": "文化（Culture）",
+          "name_en": "Culture",
+          "aliases": [],
+          "path": "terms/culture-concept.md"
+        },
+        {
+          "slug": "culture",
+          "type": "term",
+          "title": "culture / civilization 结构节点",
+          "name_en": "culture",
+          "aliases": [],
+          "path": "terms/culture.md"
+        }
+      ]
+    },
+    {
+      "tier": "A",
+      "reason": "人工白名单：同类型同义实体",
+      "action": "建议合并",
+      "items": [
+        {
+          "slug": "system-of-objects",
+          "type": "publication",
+          "title": "《物体系》（The System of Objects / Le Système des objets）",
+          "name_en": "System of Objects",
+          "aliases": [],
+          "path": "publications/system-of-objects.md"
+        },
+        {
+          "slug": "system-of-objects-2",
+          "type": "publication",
+          "title": "《物体系》（“The System of Objects”节译）",
+          "name_en": "System of Objects",
+          "aliases": [],
+          "path": "publications/system-of-objects-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "术语概念，宜保留 genre 或统一为 term",
+      "action": "建议合并为 genre",
+      "items": [
+        {
+          "slug": "corporate-literature-2",
+          "type": "genre",
+          "title": "企业文献（corporate literature）",
+          "name_en": "corporate literature",
+          "aliases": [],
+          "path": "genres/corporate-literature-2.md"
+        },
+        {
+          "slug": "corporate-literature",
+          "type": "term",
+          "title": "企业文献（corporate literature）",
+          "name_en": "corporate literature",
+          "aliases": [],
+          "path": "terms/corporate-literature.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "体裁 vs 术语，宜保留 genre",
+      "action": "建议合并为 genre",
+      "items": [
+        {
+          "slug": "magazine-2",
+          "type": "genre",
+          "title": "杂志/定期刊物（magazine）",
+          "name_en": "magazine",
+          "aliases": [],
+          "path": "genres/magazine-2.md"
+        },
+        {
+          "slug": "magazine",
+          "type": "term",
+          "title": "杂志（magazine）",
+          "name_en": "magazine",
+          "aliases": [],
+          "path": "terms/magazine.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "体裁 vs 术语，宜保留 genre",
+      "action": "建议合并为 genre",
+      "items": [
+        {
+          "slug": "newspaper-2",
+          "type": "genre",
+          "title": "报纸（newspaper）",
+          "name_en": "newspaper",
+          "aliases": [],
+          "path": "genres/newspaper-2.md"
+        },
+        {
+          "slug": "newspaper",
+          "type": "term",
+          "title": "报纸（newspaper）",
+          "name_en": "newspaper",
+          "aliases": [],
+          "path": "terms/newspaper.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "学派/思潮，宜保留 movement",
+      "action": "建议合并为 movement",
+      "items": [
+        {
+          "slug": "cultural-studies-3",
+          "type": "movement",
+          "title": "文化研究（cultural studies）",
+          "name_en": "cultural studies",
+          "aliases": [],
+          "path": "movements/cultural-studies-3.md"
+        },
+        {
+          "slug": "cultural-studies-2",
+          "type": "term",
+          "title": "文化研究（cultural studies）",
+          "name_en": "cultural studies",
+          "aliases": [],
+          "path": "terms/cultural-studies-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "思潮，宜保留 movement",
+      "action": "建议合并为 movement",
+      "items": [
+        {
+          "slug": "marxism-2",
+          "type": "movement",
+          "title": "马克思主义（Marxism）",
+          "name_en": "Marxism",
+          "aliases": [],
+          "path": "movements/marxism-2.md"
+        },
+        {
+          "slug": "marxism",
+          "type": "term",
+          "title": "马克思主义（Marxism）",
+          "name_en": "Marxism",
+          "aliases": [],
+          "path": "terms/marxism.md"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "reason": "同一思潮，movement 与 term 各一条",
+      "action": "建议合并为 movement",
+      "items": [
+        {
+          "slug": "post-structuralism",
+          "type": "movement",
+          "title": "后结构主义（post-structuralism）",
+          "name_en": "post-structuralism",
+          "aliases": [],
+          "path": "movements/post-structuralism.md"
+        },
+        {
+          "slug": "poststructuralism",
+          "type": "term",
+          "title": "后结构主义（poststructuralism）",
+          "name_en": "poststructuralism",
+          "aliases": [],
+          "path": "terms/poststructuralism.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 1992 年会议",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "asme",
+          "type": "institution",
+          "title": "美国机械工程师学会（ASME）",
+          "name_en": "ASME",
+          "aliases": [],
+          "path": "institutions/asme.md"
+        },
+        {
+          "slug": "asme-2",
+          "type": "event",
+          "title": "1992 年 ASME 设计方法论会议",
+          "name_en": "ASME",
+          "aliases": [],
+          "path": "events/asme-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 第一次展览",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "audac",
+          "type": "institution",
+          "title": "美国装饰艺术和手工艺联合会（AUDAC）",
+          "name_en": "AUDAC",
+          "aliases": [],
+          "path": "institutions/audac.md"
+        },
+        {
+          "slug": "audac-2",
+          "type": "event",
+          "title": "AUDAC 第一次展览",
+          "name_en": "AUDAC",
+          "aliases": [],
+          "path": "events/audac-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "dmwd",
+          "type": "institution",
+          "title": "海军部杂项武器发展董事局（DMWD）",
+          "name_en": "DMWD",
+          "aliases": [],
+          "path": "institutions/dmwd.md"
+        },
+        {
+          "slug": "dmwd-2",
+          "type": "event",
+          "title": "DMWD 成立",
+          "name_en": "DMWD",
+          "aliases": [],
+          "path": "events/dmwd-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "会议系列 vs 单届会议",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "icdhs",
+          "type": "event",
+          "title": "ICDHS 首届会议",
+          "name_en": "ICDHS",
+          "aliases": [],
+          "path": "events/icdhs.md"
+        },
+        {
+          "slug": "icdhs-2",
+          "type": "event",
+          "title": "ICDHS 第八届圣保罗会议",
+          "name_en": "ICDHS",
+          "aliases": [],
+          "path": "events/icdhs-2.md"
+        },
+        {
+          "slug": "icdhs-3",
+          "type": "series",
+          "title": "ICDHS 会议系列",
+          "name_en": "ICDHS",
+          "aliases": [],
+          "path": "series/icdhs-3.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "不同年份的两届会议",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "dtrs",
+          "type": "event",
+          "title": "2003 年悉尼科技大学 DTRS",
+          "name_en": "DTRS",
+          "aliases": [],
+          "path": "events/dtrs.md"
+        },
+        {
+          "slug": "dtrs-2",
+          "type": "event",
+          "title": "2016 年丹麦第 11 届 DTRS",
+          "name_en": "DTRS",
+          "aliases": [],
+          "path": "events/dtrs-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 建立/关闭事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "vkhutemas",
+          "type": "institution",
+          "title": "莫斯科高等艺术暨技术学院（Vkhutemas）",
+          "name_en": "Vkhutemas",
+          "aliases": [],
+          "path": "institutions/vkhutemas.md"
+        },
+        {
+          "slug": "vkhutemas-2",
+          "type": "event",
+          "title": "Vkhutemas 建立法令",
+          "name_en": "Vkhutemas",
+          "aliases": [],
+          "path": "events/vkhutemas-2.md"
+        },
+        {
+          "slug": "vkhutemas-3",
+          "type": "event",
+          "title": "Vkhutemas 关闭",
+          "name_en": "Vkhutemas",
+          "aliases": [],
+          "path": "events/vkhutemas-3.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "osrd",
+          "type": "institution",
+          "title": "科学研究与发展局（OSRD）",
+          "name_en": "OSRD",
+          "aliases": [],
+          "path": "institutions/osrd.md"
+        },
+        {
+          "slug": "osrd-2",
+          "type": "event",
+          "title": "OSRD 成立",
+          "name_en": "OSRD",
+          "aliases": [],
+          "path": "events/osrd-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "ndrc",
+          "type": "institution",
+          "title": "国家发展改革委员会（NDRC）",
+          "name_en": "NDRC",
+          "aliases": [],
+          "path": "institutions/ndrc.md"
+        },
+        {
+          "slug": "ndrc-2",
+          "type": "event",
+          "title": "NDRC 成立",
+          "name_en": "NDRC",
+          "aliases": [],
+          "path": "events/ndrc-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "svomas",
+          "type": "institution",
+          "title": "第一和第二自由艺术工作室（SVOMAS）",
+          "name_en": "SVOMAS",
+          "aliases": [],
+          "path": "institutions/svomas.md"
+        },
+        {
+          "slug": "svomas-2",
+          "type": "event",
+          "title": "SVOMAS 成立",
+          "name_en": "SVOMAS",
+          "aliases": [],
+          "path": "events/svomas-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 失去支持事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "wpa",
+          "type": "institution",
+          "title": "公共事业振兴署（WPA）",
+          "name_en": "WPA",
+          "aliases": [],
+          "path": "institutions/wpa.md"
+        },
+        {
+          "slug": "wpa-2",
+          "type": "event",
+          "title": "设计实验室失去 WPA 支持",
+          "name_en": "WPA",
+          "aliases": [],
+          "path": "events/wpa-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "大学 vs 1999 年会议",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "mit",
+          "type": "institution",
+          "title": "麻省理工学院（MIT）",
+          "name_en": "MIT",
+          "aliases": [],
+          "path": "institutions/mit.md"
+        },
+        {
+          "slug": "mit-2",
+          "type": "event",
+          "title": "1999 年 MIT 设计思维研究会议",
+          "name_en": "MIT",
+          "aliases": [],
+          "path": "events/mit-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "ais",
+          "type": "institution",
+          "title": "AIS/Design",
+          "name_en": "AIS",
+          "aliases": [],
+          "path": "institutions/ais.md"
+        },
+        {
+          "slug": "ais-2",
+          "type": "event",
+          "title": "AIS/Design 成立",
+          "name_en": "AIS",
+          "aliases": [],
+          "path": "events/ais-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "机构 vs 成立事件",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "design-history-workshop-japan",
+          "type": "institution",
+          "title": "日本设计史研究会（Design History Workshop Japan）",
+          "name_en": "Design History Workshop Japan",
+          "aliases": [],
+          "path": "institutions/design-history-workshop-japan.md"
+        },
+        {
+          "slug": "design-history-workshop-japan-2",
+          "type": "event",
+          "title": "日本设计史研究会成立（Design History Workshop Japan）",
+          "name_en": "Design History Workshop Japan",
+          "aliases": [],
+          "path": "events/design-history-workshop-japan-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "人物 vs 出版集团",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "conde-nast",
+          "type": "person",
+          "title": "康泰·纳仕（Condé Nast）",
+          "name_en": "Condé Nast",
+          "aliases": [],
+          "path": "persons/conde-nast.md"
+        },
+        {
+          "slug": "conde-nast-2",
+          "type": "institution",
+          "title": "康泰纳仕出版集团（Condé Nast）",
+          "name_en": "Condé Nast",
+          "aliases": [],
+          "path": "institutions/conde-nast-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "人物 vs 工程公司",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "henry-kaiser",
+          "type": "person",
+          "title": "亨利·凯泽（Henry Kaiser）",
+          "name_en": "Henry Kaiser",
+          "aliases": [],
+          "path": "persons/henry-kaiser.md"
+        },
+        {
+          "slug": "henry-kaiser-2",
+          "type": "institution",
+          "title": "亨利·凯泽工程公司（Henry Kaiser）",
+          "name_en": "Henry Kaiser",
+          "aliases": [],
+          "path": "institutions/henry-kaiser-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "灯具 vs 专著",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "bauhaus-light",
+          "type": "work",
+          "title": "包豪斯灯（Bauhaus-Light）",
+          "name_en": "Bauhaus-Light",
+          "aliases": [],
+          "path": "works/bauhaus-light.md"
+        },
+        {
+          "slug": "bauhaus-light-2",
+          "type": "publication",
+          "title": "《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）",
+          "name_en": "Bauhaus-Light",
+          "aliases": [],
+          "path": "publications/bauhaus-light-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "椅子 vs 专著",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "eames-lounge-chair",
+          "type": "work",
+          "title": "伊姆斯躺椅（Eames Lounge Chair）",
+          "name_en": "Eames Lounge Chair",
+          "aliases": [],
+          "path": "works/eames-lounge-chair.md"
+        },
+        {
+          "slug": "eames-lounge-chair-2",
+          "type": "publication",
+          "title": "《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair）",
+          "name_en": "Eames Lounge Chair",
+          "aliases": [],
+          "path": "publications/eames-lounge-chair-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "品牌/符号 vs 专著",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "tupperware",
+          "type": "publication",
+          "title": "《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）",
+          "name_en": "Tupperware",
+          "aliases": [],
+          "path": "publications/tupperware.md"
+        },
+        {
+          "slug": "tupperware-2",
+          "type": "symbol",
+          "title": "特百惠（Tupperware）",
+          "name_en": "Tupperware",
+          "aliases": [],
+          "path": "symbols/tupperware-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "出版物 vs 概念",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "design-science",
+          "type": "publication",
+          "title": "《Design Science》",
+          "name_en": "Design Science",
+          "aliases": [],
+          "path": "publications/design-science.md"
+        },
+        {
+          "slug": "design-science-2",
+          "type": "term",
+          "title": "设计科学（design science）",
+          "name_en": "design science",
+          "aliases": [],
+          "path": "terms/design-science-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "期刊 vs 系列论文",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "design-studies",
+          "type": "publication",
+          "title": "《Design Studies》",
+          "name_en": "Design Studies",
+          "aliases": [],
+          "path": "publications/design-studies.md"
+        },
+        {
+          "slug": "design-studies-2",
+          "type": "series",
+          "title": "《Design Studies》“设计作为学科”系列论文",
+          "name_en": "Design Studies",
+          "aliases": [],
+          "path": "series/design-studies-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "Part I vs Part II",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "state-of-design-history",
+          "type": "publication",
+          "title": "〈The State of Design History, Part I: Mapping the Field〉",
+          "name_en": "State of Design History",
+          "aliases": [],
+          "path": "publications/state-of-design-history.md"
+        },
+        {
+          "slug": "state-of-design-history-2",
+          "type": "publication",
+          "title": "〈The State of Design History, Part II: Problems and Possibilities〉",
+          "name_en": "State of Design History",
+          "aliases": [],
+          "path": "publications/state-of-design-history-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "Part I vs Part II",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "rethinking-design-thinking",
+          "type": "publication",
+          "title": "《重思设计思维（上）》（\"Rethinking Design Thinking: Part I\"）",
+          "name_en": "Rethinking Design Thinking",
+          "aliases": [],
+          "path": "publications/rethinking-design-thinking.md"
+        },
+        {
+          "slug": "rethinking-design-thinking-2",
+          "type": "publication",
+          "title": "《重思设计思维（下）》（\"Rethinking Design Thinking: Part II\"）",
+          "name_en": "Rethinking Design Thinking",
+          "aliases": [],
+          "path": "publications/rethinking-design-thinking-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "1992 vs 2006 两部专著",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "petroski",
+          "type": "publication",
+          "title": "彼得罗斯基 1992 年专著（Petroski 1992）",
+          "name_en": "Petroski",
+          "aliases": [],
+          "path": "publications/petroski.md"
+        },
+        {
+          "slug": "petroski-2",
+          "type": "publication",
+          "title": "彼得罗斯基 2006 年专著（Petroski 2006）",
+          "name_en": "Petroski",
+          "aliases": [],
+          "path": "publications/petroski-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "1984 vs 1986 两篇论文",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "a-c",
+          "type": "publication",
+          "title": "克罗斯 A. C. 1984 论文",
+          "name_en": "A. C",
+          "aliases": [],
+          "path": "publications/a-c.md"
+        },
+        {
+          "slug": "a-c-2",
+          "type": "publication",
+          "title": "克罗斯 A. C. 1986 论文",
+          "name_en": "A. C",
+          "aliases": [],
+          "path": "publications/a-c-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "DC-2 vs DC-3 两种机型",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "dc",
+          "type": "work",
+          "title": "道格拉斯 DC-2",
+          "name_en": "DC",
+          "aliases": [],
+          "path": "works/dc.md"
+        },
+        {
+          "slug": "dc-2",
+          "type": "device",
+          "title": "道格拉斯 DC-3 飞机",
+          "name_en": "DC",
+          "aliases": [],
+          "path": "devices/dc-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "SCR-300/536/584/625/720 不同设备",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "scr",
+          "type": "work",
+          "title": "SCR-720 机载雷达",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "works/scr.md"
+        },
+        {
+          "slug": "scr-2",
+          "type": "work",
+          "title": "SCR-584 雷达",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "works/scr-2.md"
+        },
+        {
+          "slug": "scr-3",
+          "type": "device",
+          "title": "SCR-536 报话机",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-3.md"
+        },
+        {
+          "slug": "scr-4",
+          "type": "device",
+          "title": "SCR-300 手提无线电话机",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-4.md"
+        },
+        {
+          "slug": "scr-5",
+          "type": "device",
+          "title": "SCR-625 地雷探测器",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-5.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "MIG-1 vs MIG-3",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "mig",
+          "type": "device",
+          "title": "MIG-1 战斗机",
+          "name_en": "MIG",
+          "aliases": [],
+          "path": "devices/mig.md"
+        },
+        {
+          "slug": "mig-2",
+          "type": "device",
+          "title": "MIG-3 战斗机",
+          "name_en": "MIG",
+          "aliases": [],
+          "path": "devices/mig-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "La-5 vs La-7",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "la",
+          "type": "device",
+          "title": "La-5 战斗机",
+          "name_en": "La",
+          "aliases": [],
+          "path": "devices/la.md"
+        },
+        {
+          "slug": "la-2",
+          "type": "device",
+          "title": "La-7 战斗机",
+          "name_en": "La",
+          "aliases": [],
+          "path": "devices/la-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "TB-1 vs TB-3",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "tb",
+          "type": "device",
+          "title": "TB-1 轰炸机",
+          "name_en": "TB",
+          "aliases": [],
+          "path": "devices/tb.md"
+        },
+        {
+          "slug": "tb-2",
+          "type": "device",
+          "title": "TB-3 轰炸机",
+          "name_en": "TB",
+          "aliases": [],
+          "path": "devices/tb-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "Ki-45 vs Ki-48",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "ki",
+          "type": "work",
+          "title": "川崎 Ki-45 屠龙",
+          "name_en": "Ki",
+          "aliases": [],
+          "path": "works/ki.md"
+        },
+        {
+          "slug": "ki-2",
+          "type": "work",
+          "title": "川崎 Ki-48",
+          "name_en": "Ki",
+          "aliases": [],
+          "path": "works/ki-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "SM79 vs SM93",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "sm",
+          "type": "work",
+          "title": "SM79 鹧鹰",
+          "name_en": "SM",
+          "aliases": [],
+          "path": "works/sm.md"
+        },
+        {
+          "slug": "sm-2",
+          "type": "work",
+          "title": "SM93",
+          "name_en": "SM",
+          "aliases": [],
+          "path": "works/sm-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "现代主义 vs 加泰罗尼亚 Modernisme",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "modernism",
+          "type": "movement",
+          "title": "现代主义（Modernism）",
+          "name_en": "Modernism",
+          "aliases": [],
+          "path": "movements/modernism.md"
+        },
+        {
+          "slug": "modernisme",
+          "type": "movement",
+          "title": "现代主义（Modernisme）",
+          "name_en": "Modernisme",
+          "aliases": [],
+          "path": "movements/modernisme.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "两个不同 Francis，需人工核对",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "fran-2",
+          "type": "person",
+          "title": "弗朗西斯·迪多（Fran）",
+          "name_en": "Fran",
+          "aliases": [],
+          "path": "persons/fran-2.md"
+        },
+        {
+          "slug": "fran-3",
+          "type": "person",
+          "title": "弗朗西斯·安布鲁瓦兹·迪多（Fran）",
+          "name_en": "Fran",
+          "aliases": [],
+          "path": "persons/fran-3.md"
+        }
+      ]
+    },
+    {
+      "tier": "C",
+      "reason": "19 世纪末 vs 1980 年代末",
+      "action": "保留区分",
+      "items": [
+        {
+          "slug": "late",
+          "type": "period",
+          "title": "19 世纪末（late 19th century）",
+          "name_en": "late",
+          "aliases": [],
+          "path": "periods/late.md"
+        },
+        {
+          "slug": "late-2",
+          "type": "period",
+          "title": "1980 年代末（late 1980s）",
+          "name_en": "late",
+          "aliases": [],
+          "path": "periods/late-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：A. C",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "a-c-2",
+          "type": "publication",
+          "title": "克罗斯 A. C. 1986 论文",
+          "name_en": "A. C",
+          "aliases": [],
+          "path": "publications/a-c-2.md"
+        },
+        {
+          "slug": "a-c",
+          "type": "publication",
+          "title": "克罗斯 A. C. 1984 论文",
+          "name_en": "A. C",
+          "aliases": [],
+          "path": "publications/a-c.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：AIS",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "ais-2",
+          "type": "event",
+          "title": "AIS/Design 成立",
+          "name_en": "AIS",
+          "aliases": [],
+          "path": "events/ais-2.md"
+        },
+        {
+          "slug": "ais",
+          "type": "institution",
+          "title": "AIS/Design",
+          "name_en": "AIS",
+          "aliases": [],
+          "path": "institutions/ais.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：ASME",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "asme-2",
+          "type": "event",
+          "title": "1992 年 ASME 设计方法论会议",
+          "name_en": "ASME",
+          "aliases": [],
+          "path": "events/asme-2.md"
+        },
+        {
+          "slug": "asme",
+          "type": "institution",
+          "title": "美国机械工程师学会（ASME）",
+          "name_en": "ASME",
+          "aliases": [],
+          "path": "institutions/asme.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：CAD",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "cad-2",
+          "type": "procedure",
+          "title": "人扮计算机的 CAD 模拟法",
+          "name_en": "CAD",
+          "aliases": [],
+          "path": "procedures/cad-2.md"
+        },
+        {
+          "slug": "cad",
+          "type": "term",
+          "title": "参数化 CAD 建模（parametric CAD modelling）",
+          "name_en": "CAD",
+          "aliases": [],
+          "path": "terms/cad.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：Culture",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "culture-concept",
+          "type": "term",
+          "title": "文化（Culture）",
+          "name_en": "Culture",
+          "aliases": [],
+          "path": "terms/culture-concept.md"
+        },
+        {
+          "slug": "culture",
+          "type": "term",
+          "title": "culture / civilization 结构节点",
+          "name_en": "culture",
+          "aliases": [],
+          "path": "terms/culture.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：DC",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "dc-2",
+          "type": "device",
+          "title": "道格拉斯 DC-3 飞机",
+          "name_en": "DC",
+          "aliases": [],
+          "path": "devices/dc-2.md"
+        },
+        {
+          "slug": "dc",
+          "type": "work",
+          "title": "道格拉斯 DC-2",
+          "name_en": "DC",
+          "aliases": [],
+          "path": "works/dc.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：Design",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "design-2",
+          "type": "event",
+          "title": "Design+Research 研讨会（Design+Research Symposium）",
+          "name_en": "Design",
+          "aliases": [],
+          "path": "events/design-2.md"
+        },
+        {
+          "slug": "design-3",
+          "type": "event",
+          "title": "设计研究学会 1980 年会议（Design:Science:Method）",
+          "name_en": "Design",
+          "aliases": [],
+          "path": "events/design-3.md"
+        },
+        {
+          "slug": "design",
+          "type": "publication",
+          "title": "《Design:Science:Method》",
+          "name_en": "Design",
+          "aliases": [],
+          "path": "publications/design.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：DMWD",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "dmwd-2",
+          "type": "event",
+          "title": "DMWD 成立",
+          "name_en": "DMWD",
+          "aliases": [],
+          "path": "events/dmwd-2.md"
+        },
+        {
+          "slug": "dmwd",
+          "type": "institution",
+          "title": "海军部杂项武器发展董事局（DMWD）",
+          "name_en": "DMWD",
+          "aliases": [],
+          "path": "institutions/dmwd.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：DTRS",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "dtrs-2",
+          "type": "event",
+          "title": "2016 年丹麦第 11 届 DTRS",
+          "name_en": "DTRS",
+          "aliases": [],
+          "path": "events/dtrs-2.md"
+        },
+        {
+          "slug": "dtrs",
+          "type": "event",
+          "title": "2003 年悉尼科技大学 DTRS",
+          "name_en": "DTRS",
+          "aliases": [],
+          "path": "events/dtrs.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：Fran",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "fran-2",
+          "type": "person",
+          "title": "弗朗西斯·迪多（Fran）",
+          "name_en": "Fran",
+          "aliases": [],
+          "path": "persons/fran-2.md"
+        },
+        {
+          "slug": "fran-3",
+          "type": "person",
+          "title": "弗朗西斯·安布鲁瓦兹·迪多（Fran）",
+          "name_en": "Fran",
+          "aliases": [],
+          "path": "persons/fran-3.md"
+        },
+        {
+          "slug": "fran",
+          "type": "person",
+          "title": "弗朗索瓦·布歇（Fran）",
+          "name_en": "Fran",
+          "aliases": [],
+          "path": "persons/fran.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：GAZ",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "gaz",
+          "type": "institution",
+          "title": "高尔基汽车厂（GAZ）",
+          "name_en": "GAZ",
+          "aliases": [],
+          "path": "institutions/gaz.md"
+        },
+        {
+          "slug": "gaz-2",
+          "type": "work",
+          "title": "GAZ-64",
+          "name_en": "GAZ",
+          "aliases": [],
+          "path": "works/gaz-2.md"
+        },
+        {
+          "slug": "gaz-3",
+          "type": "work",
+          "title": "GAZ-67",
+          "name_en": "GAZ",
+          "aliases": [],
+          "path": "works/gaz-3.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：HP",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "hp-2",
+          "type": "publication",
+          "title": "《75 HP》",
+          "name_en": "HP",
+          "aliases": [],
+          "path": "publications/hp-2.md"
+        },
+        {
+          "slug": "hp",
+          "type": "work",
+          "title": "《75 HP》封面",
+          "name_en": "HP",
+          "aliases": [],
+          "path": "works/hp.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：IBM",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "ibm",
+          "type": "institution",
+          "title": "IBM",
+          "name_en": "IBM",
+          "aliases": [],
+          "path": "institutions/ibm.md"
+        },
+        {
+          "slug": "ibm-2",
+          "type": "term",
+          "title": "institution（IBM）",
+          "name_en": "IBM",
+          "aliases": [],
+          "path": "terms/ibm-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：Ki",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "ki-2",
+          "type": "work",
+          "title": "川崎 Ki-48",
+          "name_en": "Ki",
+          "aliases": [],
+          "path": "works/ki-2.md"
+        },
+        {
+          "slug": "ki",
+          "type": "work",
+          "title": "川崎 Ki-45 屠龙",
+          "name_en": "Ki",
+          "aliases": [],
+          "path": "works/ki.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：La",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "la-2",
+          "type": "device",
+          "title": "La-7 战斗机",
+          "name_en": "La",
+          "aliases": [],
+          "path": "devices/la-2.md"
+        },
+        {
+          "slug": "la",
+          "type": "device",
+          "title": "La-5 战斗机",
+          "name_en": "La",
+          "aliases": [],
+          "path": "devices/la.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：late",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "late-2",
+          "type": "period",
+          "title": "1980 年代末（late 1980s）",
+          "name_en": "late",
+          "aliases": [],
+          "path": "periods/late-2.md"
+        },
+        {
+          "slug": "late",
+          "type": "period",
+          "title": "19 世纪末（late 19th century）",
+          "name_en": "late",
+          "aliases": [],
+          "path": "periods/late.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：LEAR",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "lear-2",
+          "type": "event",
+          "title": "LEAR 解散",
+          "name_en": "LEAR",
+          "aliases": [],
+          "path": "events/lear-2.md"
+        },
+        {
+          "slug": "lear",
+          "type": "event",
+          "title": "LEAR 成立",
+          "name_en": "LEAR",
+          "aliases": [],
+          "path": "events/lear.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：LM",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "lm",
+          "type": "institution",
+          "title": "“LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”",
+          "name_en": "LM",
+          "aliases": [],
+          "path": "institutions/lm.md"
+        },
+        {
+          "slug": "lm-2",
+          "type": "polity",
+          "title": "电影（“LM”）",
+          "name_en": "LM",
+          "aliases": [],
+          "path": "polities/lm-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：Me",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "me-2",
+          "type": "event",
+          "title": "Me-262 样机制造",
+          "name_en": "Me",
+          "aliases": [],
+          "path": "events/me-2.md"
+        },
+        {
+          "slug": "me",
+          "type": "work",
+          "title": "梅塞施密特 Me-262",
+          "name_en": "Me",
+          "aliases": [],
+          "path": "works/me.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：MIG",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "mig-2",
+          "type": "device",
+          "title": "MIG-3 战斗机",
+          "name_en": "MIG",
+          "aliases": [],
+          "path": "devices/mig-2.md"
+        },
+        {
+          "slug": "mig",
+          "type": "device",
+          "title": "MIG-1 战斗机",
+          "name_en": "MIG",
+          "aliases": [],
+          "path": "devices/mig.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：MIT",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "mit-2",
+          "type": "event",
+          "title": "1999 年 MIT 设计思维研究会议",
+          "name_en": "MIT",
+          "aliases": [],
+          "path": "events/mit-2.md"
+        },
+        {
+          "slug": "mit",
+          "type": "institution",
+          "title": "麻省理工学院（MIT）",
+          "name_en": "MIT",
+          "aliases": [],
+          "path": "institutions/mit.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：MXY",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "mxy-2",
+          "type": "device",
+          "title": "MXY-7 自杀式攻击机",
+          "name_en": "MXY",
+          "aliases": [],
+          "path": "devices/mxy-2.md"
+        },
+        {
+          "slug": "mxy",
+          "type": "event",
+          "title": "MXY-7 服役",
+          "name_en": "MXY",
+          "aliases": [],
+          "path": "events/mxy.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：NDRC",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "ndrc-2",
+          "type": "event",
+          "title": "NDRC 成立",
+          "name_en": "NDRC",
+          "aliases": [],
+          "path": "events/ndrc-2.md"
+        },
+        {
+          "slug": "ndrc",
+          "type": "institution",
+          "title": "国家发展改革委员会（NDRC）",
+          "name_en": "NDRC",
+          "aliases": [],
+          "path": "institutions/ndrc.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：OSRD",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "osrd-2",
+          "type": "event",
+          "title": "OSRD 成立",
+          "name_en": "OSRD",
+          "aliases": [],
+          "path": "events/osrd-2.md"
+        },
+        {
+          "slug": "osrd",
+          "type": "institution",
+          "title": "科学研究与发展局（OSRD）",
+          "name_en": "OSRD",
+          "aliases": [],
+          "path": "institutions/osrd.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：RCA",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "rca-2",
+          "type": "institution",
+          "title": "RCA 设计教育单位（Design Education Unit）",
+          "name_en": "RCA",
+          "aliases": [],
+          "path": "institutions/rca-2.md"
+        },
+        {
+          "slug": "rca",
+          "type": "institution",
+          "title": "RCA 设计研究系（Design Research Department）",
+          "name_en": "RCA",
+          "aliases": [],
+          "path": "institutions/rca.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：REA",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "rea",
+          "type": "institution",
+          "title": "农村电气化管理局（REA）",
+          "name_en": "REA",
+          "aliases": [],
+          "path": "institutions/rea.md"
+        },
+        {
+          "slug": "rea-2",
+          "type": "work",
+          "title": "比尔 REA 农村电气化招贴",
+          "name_en": "REA",
+          "aliases": [],
+          "path": "works/rea-2.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：SCR",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "scr-3",
+          "type": "device",
+          "title": "SCR-536 报话机",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-3.md"
+        },
+        {
+          "slug": "scr-4",
+          "type": "device",
+          "title": "SCR-300 手提无线电话机",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-4.md"
+        },
+        {
+          "slug": "scr-5",
+          "type": "device",
+          "title": "SCR-625 地雷探测器",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "devices/scr-5.md"
+        },
+        {
+          "slug": "scr-2",
+          "type": "work",
+          "title": "SCR-584 雷达",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "works/scr-2.md"
+        },
+        {
+          "slug": "scr",
+          "type": "work",
+          "title": "SCR-720 机载雷达",
+          "name_en": "SCR",
+          "aliases": [],
+          "path": "works/scr.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：SM",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "sm-2",
+          "type": "work",
+          "title": "SM93",
+          "name_en": "SM",
+          "aliases": [],
+          "path": "works/sm-2.md"
+        },
+        {
+          "slug": "sm",
+          "type": "work",
+          "title": "SM79 鹧鹰",
+          "name_en": "SM",
+          "aliases": [],
+          "path": "works/sm.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：TB",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "tb-2",
+          "type": "device",
+          "title": "TB-3 轰炸机",
+          "name_en": "TB",
+          "aliases": [],
+          "path": "devices/tb-2.md"
+        },
+        {
+          "slug": "tb",
+          "type": "device",
+          "title": "TB-1 轰炸机",
+          "name_en": "TB",
+          "aliases": [],
+          "path": "devices/tb.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：term",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "term-6",
+          "type": "institution",
+          "title": "“政府印刷所”（term）",
+          "name_en": "term",
+          "aliases": [],
+          "path": "institutions/term-6.md"
+        },
+        {
+          "slug": "term",
+          "type": "person",
+          "title": "塞尔维亚民族主义者（term）",
+          "name_en": "term",
+          "aliases": [],
+          "path": "persons/term.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：the",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "the-2",
+          "type": "period",
+          "title": "1960 年代（1960s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the-2.md"
+        },
+        {
+          "slug": "the-3",
+          "type": "period",
+          "title": "1970 年代（1970s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the-3.md"
+        },
+        {
+          "slug": "the-4",
+          "type": "period",
+          "title": "1980 年代（1980s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the-4.md"
+        },
+        {
+          "slug": "the-5",
+          "type": "period",
+          "title": "1990 年代（1990s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the-5.md"
+        },
+        {
+          "slug": "the-6",
+          "type": "period",
+          "title": "2000 年代（2000s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the-6.md"
+        },
+        {
+          "slug": "the",
+          "type": "period",
+          "title": "1920 年代（1920s）（the）",
+          "name_en": "the",
+          "aliases": [],
+          "path": "periods/the.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：TNCA",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "tnca-2",
+          "type": "event",
+          "title": "TNCA 首批飞机出厂",
+          "name_en": "TNCA",
+          "aliases": [],
+          "path": "events/tnca-2.md"
+        },
+        {
+          "slug": "tnca-3",
+          "type": "event",
+          "title": "TNCA 关闭",
+          "name_en": "TNCA",
+          "aliases": [],
+          "path": "events/tnca-3.md"
+        },
+        {
+          "slug": "tnca",
+          "type": "event",
+          "title": "TNCA 成立",
+          "name_en": "TNCA",
+          "aliases": [],
+          "path": "events/tnca.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：West",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "west-2",
+          "type": "event",
+          "title": "《West 86th St》创刊/改版",
+          "name_en": "West",
+          "aliases": [],
+          "path": "events/west-2.md"
+        },
+        {
+          "slug": "west",
+          "type": "publication",
+          "title": "《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》",
+          "name_en": "West",
+          "aliases": [],
+          "path": "publications/west.md"
+        }
+      ]
+    },
+    {
+      "tier": "D",
+      "reason": "name_en 截断/过短：WPA",
+      "action": "修正 name_en，不合并",
+      "items": [
+        {
+          "slug": "wpa-2",
+          "type": "event",
+          "title": "设计实验室失去 WPA 支持",
+          "name_en": "WPA",
+          "aliases": [],
+          "path": "events/wpa-2.md"
+        },
+        {
+          "slug": "wpa",
+          "type": "institution",
+          "title": "公共事业振兴署（WPA）",
+          "name_en": "WPA",
+          "aliases": [],
+          "path": "institutions/wpa.md"
+        }
+      ]
+    }
+  ]
+}

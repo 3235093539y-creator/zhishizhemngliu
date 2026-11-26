@@ -2,7 +2,7 @@
 title: 澳大拉西亚殖民银行（ch14-institution-177）
 name_en: ch14-institution-177
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -2,7 +2,7 @@
 title: 三菱造船（ch36-institution-255）
 name_en: ch36-institution-255
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -112,13 +112,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -135,17 +135,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: designerly ways of knowing
 name_zh: 设计师式的认知方式
 translation_status: source_established
+aliases:
+- 设计师式的认知（designerly ways of knowing）
+- designerly ways of knowing
 ---
 
 ## 描述
 
-全文核心概念：设计领域特有的“所知、认知方式、探究方式”
+设计自身特有的认知、思维与行动方式，本文核心概念
 
 ## 核心内容
 
 - **原文别名**: designerly ways of knowing
 - **报告判定**: term（concept）
 - **来源**: 正文 L9, L109-L111, L151, L191
+- **原文别名**: designerly ways of knowing
+- **报告判定**: term（concept）
+- **来源**: 正文 L9, L109-L111, L151, L191
+- **原文别名**: 'designerly' ways of knowing
+- **来源**: 正文 L71
 
 ## 在层级体系中的位置
 

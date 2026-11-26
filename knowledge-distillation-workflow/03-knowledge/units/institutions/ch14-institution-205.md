@@ -2,7 +2,7 @@
 title: 奥塔哥艺术学校（ch14-institution-205）
 name_en: ch14-institution-205
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

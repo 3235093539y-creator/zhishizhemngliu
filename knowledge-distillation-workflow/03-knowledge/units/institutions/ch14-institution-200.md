@@ -2,7 +2,7 @@
 title: 纽顿陶瓷厂（ch14-institution-200）
 name_en: ch14-institution-200
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

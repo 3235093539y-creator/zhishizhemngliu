@@ -2,7 +2,7 @@
 title: 贸易部（ch36-institution-181）
 name_en: ch36-institution-181
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: 中央评论（ch36-institution-251）
 name_en: ch36-institution-251
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

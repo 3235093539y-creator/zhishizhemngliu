@@ -2,7 +2,7 @@
 title: 木工设计院（ch36-institution-188）
 name_en: ch36-institution-188
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

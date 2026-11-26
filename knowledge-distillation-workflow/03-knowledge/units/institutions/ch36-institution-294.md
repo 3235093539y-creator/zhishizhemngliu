@@ -2,7 +2,7 @@
 title: 台湾商会（ch36-institution-294）
 name_en: ch36-institution-294
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: 孟买设计学院（ch14-institution-190）
 name_en: ch14-institution-190
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

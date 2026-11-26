@@ -2,7 +2,7 @@
 title: 桑泽设计研究所（ch36-institution-207）
 name_en: ch36-institution-207
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

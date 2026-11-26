@@ -2,7 +2,7 @@
 title: 阳光工作室（ch36-institution-223）
 name_en: ch36-institution-223
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -1,6 +1,6 @@
 ---
 title: 道格拉斯 DC-2
-name_en: DC
+name_en: "Douglas DC-2"
 type: work
 sub_type: aircraft
 tags:

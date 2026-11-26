@@ -2,7 +2,7 @@
 title: 《未来主义诗歌的第一个波兰年鉴》（ch25-publication-245）
 name_en: ch25-publication-245
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

@@ -1,6 +1,6 @@
 ---
 title: 川崎 Ki-45 屠龙
-name_en: Ki
+name_en: "Kawasaki Ki-45"
 type: work
 sub_type: Ki-45、屠龙
 tags:

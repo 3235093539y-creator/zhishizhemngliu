@@ -2,10 +2,13 @@
 title: 费尔南·布罗代尔（Fernand Braudel）
 name_en: Fernand Braudel
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 年鉴学派
 - 方法论
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- person
+- historian
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 61-63）
@@ -21,14 +24,22 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/preface.md
     chapter_id: preface
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 39-39）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -47,8 +58,11 @@ name_original: Fernand Braudel
 language_original: en
 name_zh: 费尔南·布罗代尔
 aliases:
-- "布罗代尔"
+- 布罗代尔
+- 费尔南·布罗代尔（Ferdinand Braudel）
+- Ferdinand Braudel
 translation_status: source_established
+uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 ---
 ## 描述
 
@@ -58,6 +72,11 @@ translation_status: source_established
 
 - **occupation**: 历史学家（年鉴学派）
 - **contribution_scope**: 长时段与日常生活物质文化史
+- **occupation**: 历史学家（年鉴学派）
+- **contribution_scope**: 长时段与日常生活物质文化史
+- **原文别名**: Ferdinand Braudel；Braudel
+- **报告判定**: person（historian）
+- **来源**: 正文 L39
 
 ## 在层级体系中的位置
 

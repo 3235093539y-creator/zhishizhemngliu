@@ -2,7 +2,7 @@
 title: 美国莱诺公司（ch14-institution-133）
 name_en: ch14-institution-133
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

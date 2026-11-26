@@ -1,6 +1,6 @@
 ---
 title: SCR-625 地雷探测器
-name_en: SCR
+name_en: "SCR-625"
 type: device
 sub_type: machine
 tags:

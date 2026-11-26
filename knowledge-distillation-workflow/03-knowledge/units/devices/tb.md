@@ -1,6 +1,6 @@
 ---
 title: TB-1 轰炸机
-name_en: TB
+name_en: "TB-1"
 type: device
 sub_type: vehicle
 tags:

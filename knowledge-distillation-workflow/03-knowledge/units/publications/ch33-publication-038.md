@@ -2,7 +2,7 @@
 title: 《谈论我的祖国》（ch33-publication-038）
 name_en: ch33-publication-038
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

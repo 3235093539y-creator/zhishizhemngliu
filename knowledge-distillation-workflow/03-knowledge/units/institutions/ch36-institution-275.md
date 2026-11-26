@@ -2,7 +2,7 @@
 title: 日本航空运输所（ch36-institution-275）
 name_en: ch36-institution-275
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: 汽车产业调查委员会（ch36-institution-185）
 name_en: ch36-institution-185
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: Umlindi we Nyanga
 name_en: Umlindi we Nyanga
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

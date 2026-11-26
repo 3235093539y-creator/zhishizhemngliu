@@ -1,5 +1,5 @@
 generated: '2026-11-26'
-total: 5022
+total: 4996
 index:
 - slug: persons/a-a-balkema
   type: persons
@@ -390,12 +390,6 @@ index:
   name_en: Alfredo Zalce
   title: 阿尔弗雷多·扎尔斯（Alfredo Zalce）
   name_original: Alfredo Zalce
-  language_original: en
-- slug: persons/alison-clarke
-  type: persons
-  name_en: Alison Clarke
-  title: 艾莉森·克拉克（Alison Clarke）
-  name_original: Alison Clarke
   language_original: en
 - slug: persons/alison-j-clarke
   type: persons
@@ -847,12 +841,6 @@ index:
   title: 比阿特丽斯·希林（Beatrice Shilling）
   name_original: Beatrice Shilling
   language_original: en
-- slug: persons/beaverbrook
-  type: persons
-  name_en: Beaverbrook
-  title: 比弗布鲁克勋爵（Beaverbrook）
-  name_original: Beaverbrook
-  language_original: en
 - slug: persons/beitz
   type: persons
   name_en: Beitz
@@ -1116,12 +1104,6 @@ index:
   name_en: Bruno Mathsson
   title: 布鲁诺·马森（Bruno Mathsson）
   name_original: Bruno Mathsson
-  language_original: en
-- slug: persons/bruno-matthson
-  type: persons
-  name_en: Bruno Matthson
-  title: 布鲁诺·马特森（Bruno Matthson）
-  name_original: Bruno Matthson
   language_original: en
 - slug: persons/bruno-paul
   type: persons
@@ -1939,12 +1921,6 @@ index:
   title: 查尔斯·C.道森（Charles C. Dawson）
   name_original: Charles C. Dawson
   language_original: en
-- slug: persons/charles-coiner
-  type: persons
-  name_en: Charles Coiner
-  title: 查尔斯·科纳（Charles Coiner）
-  name_original: Charles Coiner
-  language_original: en
 - slug: persons/charles-cressent
   type: persons
   name_en: Charles Cressent
@@ -2298,12 +2274,6 @@ index:
   name_en: Cyrus McCormick Jr
   title: 小赛勒斯·麦考密克（Cyrus McCormick Jr）
   name_original: Cyrus McCormick Jr
-  language_original: en
-- slug: persons/cyrus-mccormick
-  type: persons
-  name_en: Cyrus McCormick
-  title: 赛勒斯·麦考密克（Cyrus McCormick）
-  name_original: Cyrus McCormick
   language_original: en
 - slug: persons/d-j-huppatz
   type: persons
@@ -3175,12 +3145,6 @@ index:
   title: 丰子恺（Feng Zikai）
   name_original: 丰子恺
   language_original: zh
-- slug: persons/ferdinand-braudel
-  type: persons
-  name_en: Ferdinand Braudel
-  title: 费尔南·布罗代尔（Ferdinand Braudel）
-  name_original: Ferdinand Braudel
-  language_original: en
 - slug: persons/ferdinand-porsche
   type: persons
   name_en: Ferdinand Porsche
@@ -3498,12 +3462,6 @@ index:
   name_en: Frederick Sproston Challener
   title: 弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener）
   name_original: Frederick Sproston Challener
-  language_original: en
-- slug: persons/frederick-taylor
-  type: persons
-  name_en: Frederick Winslow Taylor
-  title: 弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）
-  name_original: Frederick Winslow Taylor
   language_original: en
 - slug: persons/frederick-winslow-taylor
   type: persons
@@ -4518,12 +4476,6 @@ index:
   name_en: Henry
   title: 亨利·阿诺德（Henry）
   name_original: Henry
-  language_original: en
-- slug: persons/herbert-a-simon
-  type: persons
-  name_en: Herbert A Simon
-  title: 赫伯特·西蒙（Herbert A Simon）
-  name_original: Herbert A Simon
   language_original: en
 - slug: persons/herbert-bayer
   type: persons
@@ -5725,12 +5677,6 @@ index:
   title: 乔纳森·伍德姆（Jonathan Woodham）
   name_original: Jonathan Woodham
   language_original: en
-- slug: persons/jones
-  type: persons
-  name_en: Jones
-  title: J. 克里斯托弗·琼斯（J. Christopher Jones）
-  name_original: J. Christopher Jones
-  language_original: en
 - slug: persons/jose-batlle-y-ordonez
   type: persons
   name_en: José Batlle y Ordóñez
@@ -6138,12 +6084,6 @@ index:
   name_en: Katsushika Hokusai
   title: 葛饰北斋（Katsushika Hokusai）
   name_original: Katsushika Hokusai
-  language_original: en
-- slug: persons/kawai-kanjir
-  type: persons
-  name_en: Kawai Kanjir
-  title: 河井宽次郎（Kawai Kanjir）
-  name_original: Kawai Kanjir
   language_original: en
 - slug: persons/kawai-kanjiro
   type: persons
@@ -7117,12 +7057,6 @@ index:
   title: 明治天皇（Meiji）
   name_original: Meiji
   language_original: en
-- slug: persons/meikle
-  type: persons
-  name_en: Meikle
-  title: 杰弗里·L. 米克尔（Jeffrey L. Meikle）
-  name_original: Jeffrey L. Meikle
-  language_original: en
 - slug: persons/melvin-webber
   type: persons
   name_en: Melvin Webber
@@ -8005,12 +7939,6 @@ index:
   title: 菲利普·约翰逊（Philip Johnson）
   name_original: Philip Johnson
   language_original: en
-- slug: persons/philip-meggs
-  type: persons
-  name_en: Philip Meggs
-  title: 菲利普·梅格斯（Philip Meggs）
-  name_original: Philip Meggs
-  language_original: en
 - slug: persons/philip-webb
   type: persons
   name_en: Philip Webb
@@ -8184,12 +8112,6 @@ index:
   name_en: Queen Victoria
   title: 维多利亚女王（Queen Victoria）
   name_original: Queen Victoria
-  language_original: en
-- slug: persons/r-buckminster-fuller
-  type: persons
-  name_en: R. Buckminster Fuller
-  title: R. 巴克敏斯特·富勒（R. Buckminster Fuller）
-  name_original: R. Buckminster Fuller
   language_original: en
 - slug: persons/r-j-dippy
   type: persons
@@ -9762,12 +9684,6 @@ index:
   name_en: Wadsworth A. Parker
   title: 沃兹沃思·A.帕克（Wadsworth A. Parker）
   name_original: Wadsworth A. Parker
-  language_original: en
-- slug: persons/walker
-  type: persons
-  name_en: Walker
-  title: 约翰·A. 沃克（John A. Walker）
-  name_original: John A. Walker
   language_original: en
 - slug: persons/wallace-k-harrison
   type: persons
@@ -13639,12 +13555,6 @@ index:
   title: 大陆哲学（continental philosophy）
   name_original: continental philosophy
   language_original: ''
-- slug: terms/corporate-literature
-  type: terms
-  name_en: corporate literature
-  title: 企业文献（corporate literature）
-  name_original: corporate literature
-  language_original: ''
 - slug: terms/craftsman
   type: terms
   name_en: Craftsman
@@ -13699,29 +13609,17 @@ index:
   title: 文化中介人（cultural intermediaries）
   name_original: cultural intermediaries
   language_original: ''
-- slug: terms/cultural-studies-2
-  type: terms
-  name_en: cultural studies
-  title: 文化研究（cultural studies）
-  name_original: cultural studies
-  language_original: ''
 - slug: terms/culture-concept
   type: terms
-  name_en: '"Culture"'
-  title: '"文化（Culture）"'
-  name_original: ''
+  name_en: Culture
+  title: 文化（Culture）
+  name_original: culture
   language_original: ''
 - slug: terms/culture-of-design
   type: terms
   name_en: Culture of Design
   title: 设计文化（culture of design）
   name_original: culture of design
-  language_original: ''
-- slug: terms/culture
-  type: terms
-  name_en: culture
-  title: culture / civilization 结构节点
-  name_original: culture
   language_original: ''
 - slug: terms/cuneiform
   type: terms
@@ -13980,12 +13878,6 @@ index:
   name_en: designer
   title: 设计师（designer）
   name_original: designer
-  language_original: ''
-- slug: terms/designerly-ways-of-knowing-2
-  type: terms
-  name_en: designerly ways of knowing
-  title: 设计师式的认知（designerly ways of knowing）
-  name_original: designerly ways of knowing
   language_original: ''
 - slug: terms/designerly-ways-of-knowing
   type: terms
@@ -14449,12 +14341,6 @@ index:
   title: 居住的机器（machine for living）
   name_original: machine for living
   language_original: ''
-- slug: terms/magazine
-  type: terms
-  name_en: magazine
-  title: 杂志（magazine）
-  name_original: magazine
-  language_original: ''
 - slug: terms/manufacturer
   type: terms
   name_en: manufacturer
@@ -14466,12 +14352,6 @@ index:
   name_en: Mapuche
   title: 马普切人（Mapuche）
   name_original: Mapuche
-  language_original: ''
-- slug: terms/marxism
-  type: terms
-  name_en: Marxism
-  title: 马克思主义（Marxism）
-  name_original: Marxism
   language_original: ''
 - slug: terms/maschinenmobel
   type: terms
@@ -14653,12 +14533,6 @@ index:
   title: 新版式（Die Neue Typographie）
   name_original: Die Neue Typographie
   language_original: ''
-- slug: terms/newspaper
-  type: terms
-  name_en: newspaper
-  title: 报纸（newspaper）
-  name_original: newspaper
-  language_original: ''
 - slug: terms/niste
   type: terms
   name_en: niste
@@ -14838,12 +14712,6 @@ index:
   name_en: Poster
   title: 海报（Poster）
   name_original: ''
-  language_original: ''
-- slug: terms/poststructuralism
-  type: terms
-  name_en: poststructuralism
-  title: 后结构主义（poststructuralism）
-  name_original: poststructuralism
   language_original: ''
 - slug: terms/practical-reasoning
   type: terms
@@ -15169,12 +15037,6 @@ index:
   title: 可持续性（sustainability）
   name_original: sustainability
   language_original: ''
-- slug: terms/sustainable-design-2
-  type: terms
-  name_en: sustainable design
-  title: 可持续设计 / 可持续性（sustainable design / sustainability）
-  name_original: sustainable design / sustainability
-  language_original: ''
 - slug: terms/sustainable-design
   type: terms
   name_en: sustainable design
@@ -15405,13 +15267,13 @@ index:
   language_original: ''
 - slug: publications/a-c-2
   type: publications
-  name_en: A. C
+  name_en: '"Cross A. C. 1986 paper"'
   title: 克罗斯 A. C. 1986 论文
   name_original: A. C
   language_original: en
 - slug: publications/a-c
   type: publications
-  name_en: A. C
+  name_en: '"Cross A. C. 1984 paper"'
   title: 克罗斯 A. C. 1984 论文
   name_original: A. C
   language_original: en
@@ -20445,7 +20307,7 @@ index:
   language_original: en
 - slug: publications/hp-2
   type: publications
-  name_en: HP
+  name_en: '"75 HP"'
   title: 《75 HP》
   name_original: HP
   language_original: en
@@ -21240,12 +21102,6 @@ index:
   name_en: Sustainable Design Reader
   title: 《可持续设计读本》（The Sustainable Design Reader）
   name_original: The Sustainable Design Reader
-  language_original: en
-- slug: publications/system-of-objects-2
-  type: publications
-  name_en: System of Objects
-  title: 《物体系》（“The System of Objects”节译）
-  name_original: “The System of Objects”节译
   language_original: en
 - slug: publications/system-of-objects
   type: publications
@@ -22983,7 +22839,7 @@ index:
   language_original: en
 - slug: works/dc
   type: works
-  name_en: DC
+  name_en: '"Douglas DC-2"'
   title: 道格拉斯 DC-2
   name_original: DC
   language_original: en
@@ -23073,13 +22929,13 @@ index:
   language_original: en
 - slug: works/gaz-2
   type: works
-  name_en: GAZ
+  name_en: '"GAZ-64"'
   title: GAZ-64
   name_original: GAZ
   language_original: en
 - slug: works/gaz-3
   type: works
-  name_en: GAZ
+  name_en: '"GAZ-67"'
   title: GAZ-67
   name_original: GAZ
   language_original: en
@@ -23133,7 +22989,7 @@ index:
   language_original: en
 - slug: works/hp
   type: works
-  name_en: HP
+  name_en: '"75 HP cover"'
   title: 《75 HP》封面
   name_original: HP
   language_original: en
@@ -23217,13 +23073,13 @@ index:
   language_original: en
 - slug: works/ki-2
   type: works
-  name_en: Ki
+  name_en: '"Kawasaki Ki-48"'
   title: 川崎 Ki-48
   name_original: Ki
   language_original: en
 - slug: works/ki
   type: works
-  name_en: Ki
+  name_en: '"Kawasaki Ki-45"'
   title: 川崎 Ki-45 屠龙
   name_original: Ki
   language_original: en
@@ -23259,7 +23115,7 @@ index:
   language_original: en
 - slug: works/me
   type: works
-  name_en: Me
+  name_en: '"Messerschmitt Me 262"'
   title: 梅塞施密特 Me-262
   name_original: Me
   language_original: en
@@ -23397,7 +23253,7 @@ index:
   language_original: en
 - slug: works/rea-2
   type: works
-  name_en: REA
+  name_en: '"Beall REA rural electrification poster"'
   title: 比尔 REA 农村电气化招贴
   name_original: REA
   language_original: en
@@ -23439,13 +23295,13 @@ index:
   language_original: en
 - slug: works/scr-2
   type: works
-  name_en: SCR
+  name_en: '"SCR-584"'
   title: SCR-584 雷达
   name_original: SCR
   language_original: en
 - slug: works/scr
   type: works
-  name_en: SCR
+  name_en: '"SCR-720"'
   title: SCR-720 机载雷达
   name_original: SCR
   language_original: en
@@ -23469,13 +23325,13 @@ index:
   language_original: en
 - slug: works/sm-2
   type: works
-  name_en: SM
+  name_en: '"SM.93"'
   title: SM93
   name_original: SM
   language_original: en
 - slug: works/sm
   type: works
-  name_en: SM
+  name_en: '"SM.79"'
   title: SM79 鹧鹰
   name_original: SM
   language_original: en
@@ -26731,12 +26587,6 @@ index:
   title: 德累斯顿工作室（Dresdner Werkstätten）
   name_original: Dresdner Werkstätten
   language_original: en
-- slug: institutions/du-pont
-  type: institutions
-  name_en: Du Pont
-  title: 杜邦公司（Du Pont）
-  name_original: Du Pont
-  language_original: en
 - slug: institutions/dunbar-company
   type: institutions
   name_en: Dunbar Company
@@ -27492,12 +27342,6 @@ index:
   name_en: Institut d'Égypte
   title: 埃及学院（Institut d'Égypte）
   name_original: Institut d'Égypte
-  language_original: en
-- slug: institutions/international-committee-for-design-history-and-design-studies
-  type: institutions
-  name_en: International Committee for Design History and Design Studies
-  title: 国际设计史与设计研究委员会（International Committee for Design History and Design Studies）
-  name_original: International Committee for Design History and Design Studies
   language_original: en
 - slug: institutions/international-food-design-society
   type: institutions

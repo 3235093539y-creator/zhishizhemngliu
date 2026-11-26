@@ -2,7 +2,7 @@
 title: 殖民地工业委员会（ch14-institution-199）
 name_en: ch14-institution-199
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

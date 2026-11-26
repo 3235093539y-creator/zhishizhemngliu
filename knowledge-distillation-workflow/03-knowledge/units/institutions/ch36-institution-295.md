@@ -2,7 +2,7 @@
 title: 南亚手工艺品协会（ch36-institution-295）
 name_en: ch36-institution-295
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

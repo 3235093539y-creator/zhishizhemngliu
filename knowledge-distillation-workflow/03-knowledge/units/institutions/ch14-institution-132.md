@@ -2,7 +2,7 @@
 title: 莱诺铸排机公司（ch14-institution-132）
 name_en: ch14-institution-132
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

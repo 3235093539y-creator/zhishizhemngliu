@@ -1,6 +1,6 @@
 ---
 title: MIG-3 战斗机
-name_en: MIG
+name_en: "MiG-3"
 type: device
 sub_type: vehicle
 tags:

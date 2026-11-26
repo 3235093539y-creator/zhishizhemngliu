@@ -7,6 +7,7 @@ tags:
 - 第28章
 - person
 - other
+- 第37章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
   location: 第28章 美国（1917—1941）（行 743-743）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 841-841）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,26 @@ name_original: Charles T. Coiner
 language_original: en
 name_zh: 查尔斯·T.科恩
 translation_status: source_established
+aliases:
+- 查尔斯·科纳（Charles Coiner）
+- Charles Coiner
 ---
 
 ## 描述
 
-美国广告美术总监
+广告艺术总监、N.W.艾尔父子公司
 
 ## 核心内容
 
 - **原文别名**: Charles T. Coiner
 - **报告判定**: person
 - **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Charles T. Coiner
+- **报告判定**: person
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Charles Coiner、卡洛斯·科纳
+- **报告判定**: person；新增；原文两种译名
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

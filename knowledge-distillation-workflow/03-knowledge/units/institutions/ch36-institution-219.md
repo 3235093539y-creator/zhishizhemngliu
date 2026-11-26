@@ -2,7 +2,7 @@
 title: 日本共产党（ch36-institution-219）
 name_en: ch36-institution-219
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

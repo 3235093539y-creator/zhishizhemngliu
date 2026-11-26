@@ -2,7 +2,7 @@
 title: 华生百货公司（ch36-institution-196）
 name_en: ch36-institution-196
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

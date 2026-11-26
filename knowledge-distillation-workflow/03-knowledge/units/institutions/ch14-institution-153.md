@@ -2,7 +2,7 @@
 title: 卡里左克（ch14-institution-153）
 name_en: ch14-institution-153
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

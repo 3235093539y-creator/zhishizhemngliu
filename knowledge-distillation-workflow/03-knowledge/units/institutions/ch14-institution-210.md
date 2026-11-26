@@ -2,7 +2,7 @@
 title: 伦敦皇家艺术学院（ch14-institution-210）
 name_en: ch14-institution-210
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

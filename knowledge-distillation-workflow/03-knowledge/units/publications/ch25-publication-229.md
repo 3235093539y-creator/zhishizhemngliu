@@ -2,7 +2,7 @@
 title: 《维也纳的海报艺术》（ch25-publication-229）
 name_en: ch25-publication-229
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

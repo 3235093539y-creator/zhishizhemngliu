@@ -2,7 +2,7 @@
 title: 《尼亚萨时报》（ch33-publication-062）
 name_en: ch33-publication-062
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

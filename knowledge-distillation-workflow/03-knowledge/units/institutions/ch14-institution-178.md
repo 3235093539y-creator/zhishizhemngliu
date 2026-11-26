@@ -2,7 +2,7 @@
 title: 艾伦和怀斯利（ch14-institution-178）
 name_en: ch14-institution-178
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

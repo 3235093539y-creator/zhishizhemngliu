@@ -2,7 +2,7 @@
 title: 南澳艺术学校（ch14-institution-186）
 name_en: ch14-institution-186
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

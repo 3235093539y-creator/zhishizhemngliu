@@ -2,7 +2,7 @@
 title: 布拉迈尔·杨海报工作室（ch14-institution-176）
 name_en: ch14-institution-176
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

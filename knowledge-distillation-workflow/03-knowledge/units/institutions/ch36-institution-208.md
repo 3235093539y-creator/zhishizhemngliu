@@ -2,7 +2,7 @@
 title: 京都技术大学（ch36-institution-208）
 name_en: ch36-institution-208
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

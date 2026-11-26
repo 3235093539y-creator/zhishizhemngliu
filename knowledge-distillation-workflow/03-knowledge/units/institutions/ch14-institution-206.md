@@ -2,7 +2,7 @@
 title: 皇家教育委员会（ch14-institution-206）
 name_en: ch14-institution-206
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

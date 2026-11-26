@@ -2,7 +2,7 @@
 title: 多伦多收割机割草机公司（ch14-institution-119）
 name_en: ch14-institution-119
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

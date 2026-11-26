@@ -2,7 +2,7 @@
 title: 《手工艺品回顾》（ch25-publication-230）
 name_en: ch25-publication-230
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

@@ -2,7 +2,7 @@
 title: 东京美术学院（ch36-institution-203）
 name_en: ch36-institution-203
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

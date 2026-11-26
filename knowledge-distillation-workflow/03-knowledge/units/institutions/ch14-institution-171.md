@@ -2,7 +2,7 @@
 title: 工业和技术博物馆（ch14-institution-171）
 name_en: ch14-institution-171
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

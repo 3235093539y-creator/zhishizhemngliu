@@ -2,7 +2,7 @@
 title: 国际航空公司（ch36-institution-277）
 name_en: ch36-institution-277
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

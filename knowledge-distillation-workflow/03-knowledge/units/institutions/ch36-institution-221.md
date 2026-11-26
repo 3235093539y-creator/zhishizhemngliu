@@ -2,7 +2,7 @@
 title: 韩国进步党（ch36-institution-221）
 name_en: ch36-institution-221
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

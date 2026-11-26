@@ -2,7 +2,7 @@
 title: 《La Démocratie du Sénégal》
 name_en: La Démocratie du Sénégal
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

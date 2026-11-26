@@ -2,7 +2,7 @@
 title: 七人帮（ch36-institution-215）
 name_en: ch36-institution-215
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

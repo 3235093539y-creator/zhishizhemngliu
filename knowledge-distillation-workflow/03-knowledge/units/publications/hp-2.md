@@ -1,8 +1,8 @@
 ---
 title: 《75 HP》
-name_en: HP
+name_en: "75 HP"
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

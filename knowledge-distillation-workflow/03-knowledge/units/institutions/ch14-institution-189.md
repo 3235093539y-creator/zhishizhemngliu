@@ -2,7 +2,7 @@
 title: 布里斯班技术学院（ch14-institution-189）
 name_en: ch14-institution-189
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -2,7 +2,7 @@
 title: 林顿艺术学院（ch14-institution-188）
 name_en: ch14-institution-188
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

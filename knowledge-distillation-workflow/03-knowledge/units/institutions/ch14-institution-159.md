@@ -2,7 +2,7 @@
 title: 诺思科特陶瓷厂（ch14-institution-159）
 name_en: ch14-institution-159
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

@@ -2,7 +2,7 @@
 title: 商业艺术家协会（ch36-institution-216）
 name_en: ch36-institution-216
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

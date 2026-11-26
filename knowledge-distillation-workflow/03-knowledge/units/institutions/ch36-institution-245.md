@@ -2,7 +2,7 @@
 title: 芝浦汽车公司（ch36-institution-245）
 name_en: ch36-institution-245
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: 霍巴特技术学院（ch14-institution-184）
 name_en: ch14-institution-184
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

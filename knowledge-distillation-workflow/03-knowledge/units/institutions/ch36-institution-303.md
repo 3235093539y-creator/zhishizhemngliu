@@ -2,7 +2,7 @@
 title: 空心袜业（ch36-institution-303）
 name_en: ch36-institution-303
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

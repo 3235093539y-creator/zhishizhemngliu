@@ -1,23 +1,23 @@
 {
   "generated": "2026-11-26",
-  "total": 7339,
+  "total": 7313,
   "counts_by_type": {
     "carrier": 4,
     "device": 137,
     "event": 269,
     "genre": 22,
     "infrastructure": 2,
-    "institution": 1080,
+    "institution": 1078,
     "movement": 170,
     "period": 50,
-    "person": 1732,
+    "person": 1718,
     "place": 819,
     "polity": 580,
     "procedure": 242,
-    "publication": 1027,
+    "publication": 1026,
     "series": 13,
     "symbol": 9,
-    "term": 835,
+    "term": 826,
     "work": 348
   },
   "items": [
@@ -5704,12 +5704,6 @@
       "title": "德累斯顿工作室（Dresdner Werkstätten）"
     },
     {
-      "slug": "du-pont",
-      "path": "units/institutions/du-pont.md",
-      "type": "institution",
-      "title": "杜邦公司（Du Pont）"
-    },
-    {
       "slug": "dunbar-company",
       "path": "units/institutions/dunbar-company.md",
       "type": "institution",
@@ -6464,12 +6458,6 @@
       "path": "units/institutions/institut-d-egypte.md",
       "type": "institution",
       "title": "埃及学院（Institut d'Égypte）"
-    },
-    {
-      "slug": "international-committee-for-design-history-and-design-studies",
-      "path": "units/institutions/international-committee-for-design-history-and-design-studies.md",
-      "type": "institution",
-      "title": "国际设计史与设计研究委员会（International Committee for Design History and Design Studies）"
     },
     {
       "slug": "international-food-design-society",
@@ -10816,12 +10804,6 @@
       "title": "阿尔弗雷多·扎尔斯（Alfredo Zalce）"
     },
     {
-      "slug": "alison-clarke",
-      "path": "units/persons/alison-clarke.md",
-      "type": "person",
-      "title": "艾莉森·克拉克（Alison Clarke）"
-    },
-    {
       "slug": "alison-j-clarke",
       "path": "units/persons/alison-j-clarke.md",
       "type": "person",
@@ -11272,12 +11254,6 @@
       "title": "比阿特丽斯·希林（Beatrice Shilling）"
     },
     {
-      "slug": "beaverbrook",
-      "path": "units/persons/beaverbrook.md",
-      "type": "person",
-      "title": "比弗布鲁克勋爵（Beaverbrook）"
-    },
-    {
       "slug": "beitz",
       "path": "units/persons/beitz.md",
       "type": "person",
@@ -11540,12 +11516,6 @@
       "path": "units/persons/bruno-mathsson.md",
       "type": "person",
       "title": "布鲁诺·马森（Bruno Mathsson）"
-    },
-    {
-      "slug": "bruno-matthson",
-      "path": "units/persons/bruno-matthson.md",
-      "type": "person",
-      "title": "布鲁诺·马特森（Bruno Matthson）"
     },
     {
       "slug": "bruno-paul",
@@ -12364,12 +12334,6 @@
       "title": "查尔斯·C.道森（Charles C. Dawson）"
     },
     {
-      "slug": "charles-coiner",
-      "path": "units/persons/charles-coiner.md",
-      "type": "person",
-      "title": "查尔斯·科纳（Charles Coiner）"
-    },
-    {
       "slug": "charles-cressent",
       "path": "units/persons/charles-cressent.md",
       "type": "person",
@@ -12722,12 +12686,6 @@
       "path": "units/persons/cyrus-mccormick-jr.md",
       "type": "person",
       "title": "小赛勒斯·麦考密克（Cyrus McCormick Jr）"
-    },
-    {
-      "slug": "cyrus-mccormick",
-      "path": "units/persons/cyrus-mccormick.md",
-      "type": "person",
-      "title": "赛勒斯·麦考密克（Cyrus McCormick）"
     },
     {
       "slug": "d-j-huppatz",
@@ -13600,12 +13558,6 @@
       "title": "丰子恺（Feng Zikai）"
     },
     {
-      "slug": "ferdinand-braudel",
-      "path": "units/persons/ferdinand-braudel.md",
-      "type": "person",
-      "title": "费尔南·布罗代尔（Ferdinand Braudel）"
-    },
-    {
       "slug": "ferdinand-porsche",
       "path": "units/persons/ferdinand-porsche.md",
       "type": "person",
@@ -13922,12 +13874,6 @@
       "path": "units/persons/frederick-sproston-challener.md",
       "type": "person",
       "title": "弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener）"
-    },
-    {
-      "slug": "frederick-taylor",
-      "path": "units/persons/frederick-taylor.md",
-      "type": "person",
-      "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）"
     },
     {
       "slug": "frederick-winslow-taylor",
@@ -14942,12 +14888,6 @@
       "path": "units/persons/henry.md",
       "type": "person",
       "title": "亨利·阿诺德（Henry）"
-    },
-    {
-      "slug": "herbert-a-simon",
-      "path": "units/persons/herbert-a-simon.md",
-      "type": "person",
-      "title": "赫伯特·西蒙（Herbert A Simon）"
     },
     {
       "slug": "herbert-bayer",
@@ -16150,12 +16090,6 @@
       "title": "乔纳森·伍德姆（Jonathan Woodham）"
     },
     {
-      "slug": "jones",
-      "path": "units/persons/jones.md",
-      "type": "person",
-      "title": "J. 克里斯托弗·琼斯（J. Christopher Jones）"
-    },
-    {
       "slug": "jose-batlle-y-ordonez",
       "path": "units/persons/jose-batlle-y-ordonez.md",
       "type": "person",
@@ -16562,12 +16496,6 @@
       "path": "units/persons/katsushika-hokusai.md",
       "type": "person",
       "title": "葛饰北斋（Katsushika Hokusai）"
-    },
-    {
-      "slug": "kawai-kanjir",
-      "path": "units/persons/kawai-kanjir.md",
-      "type": "person",
-      "title": "河井宽次郎（Kawai Kanjir）"
     },
     {
       "slug": "kawai-kanjiro",
@@ -17542,12 +17470,6 @@
       "title": "明治天皇（Meiji）"
     },
     {
-      "slug": "meikle",
-      "path": "units/persons/meikle.md",
-      "type": "person",
-      "title": "杰弗里·L. 米克尔（Jeffrey L. Meikle）"
-    },
-    {
       "slug": "melvin-webber",
       "path": "units/persons/melvin-webber.md",
       "type": "person",
@@ -18430,12 +18352,6 @@
       "title": "菲利普·约翰逊（Philip Johnson）"
     },
     {
-      "slug": "philip-meggs",
-      "path": "units/persons/philip-meggs.md",
-      "type": "person",
-      "title": "菲利普·梅格斯（Philip Meggs）"
-    },
-    {
       "slug": "philip-webb",
       "path": "units/persons/philip-webb.md",
       "type": "person",
@@ -18608,12 +18524,6 @@
       "path": "units/persons/queen-victoria.md",
       "type": "person",
       "title": "维多利亚女王（Queen Victoria）"
-    },
-    {
-      "slug": "r-buckminster-fuller",
-      "path": "units/persons/r-buckminster-fuller.md",
-      "type": "person",
-      "title": "R. 巴克敏斯特·富勒（R. Buckminster Fuller）"
     },
     {
       "slug": "r-j-dippy",
@@ -20186,12 +20096,6 @@
       "path": "units/persons/wadsworth-a-parker.md",
       "type": "person",
       "title": "沃兹沃思·A.帕克（Wadsworth A. Parker）"
-    },
-    {
-      "slug": "walker",
-      "path": "units/persons/walker.md",
-      "type": "person",
-      "title": "约翰·A. 沃克（John A. Walker）"
     },
     {
       "slug": "wallace-k-harrison",
@@ -36502,12 +36406,6 @@
       "title": "《可持续设计读本》（The Sustainable Design Reader）"
     },
     {
-      "slug": "system-of-objects-2",
-      "path": "units/publications/system-of-objects-2.md",
-      "type": "publication",
-      "title": "《物体系》（“The System of Objects”节译）"
-    },
-    {
       "slug": "system-of-objects",
       "path": "units/publications/system-of-objects.md",
       "type": "publication",
@@ -40204,12 +40102,6 @@
       "title": "大陆哲学（continental philosophy）"
     },
     {
-      "slug": "corporate-literature",
-      "path": "units/terms/corporate-literature.md",
-      "type": "term",
-      "title": "企业文献（corporate literature）"
-    },
-    {
       "slug": "craftsman",
       "path": "units/terms/craftsman.md",
       "type": "term",
@@ -40264,12 +40156,6 @@
       "title": "文化中介人（cultural intermediaries）"
     },
     {
-      "slug": "cultural-studies-2",
-      "path": "units/terms/cultural-studies-2.md",
-      "type": "term",
-      "title": "文化研究（cultural studies）"
-    },
-    {
       "slug": "culture-concept",
       "path": "units/terms/culture-concept.md",
       "type": "term",
@@ -40280,12 +40166,6 @@
       "path": "units/terms/culture-of-design.md",
       "type": "term",
       "title": "设计文化（culture of design）"
-    },
-    {
-      "slug": "culture",
-      "path": "units/terms/culture.md",
-      "type": "term",
-      "title": "culture / civilization 结构节点"
     },
     {
       "slug": "cuneiform",
@@ -40544,12 +40424,6 @@
       "path": "units/terms/designer.md",
       "type": "term",
       "title": "设计师（designer）"
-    },
-    {
-      "slug": "designerly-ways-of-knowing-2",
-      "path": "units/terms/designerly-ways-of-knowing-2.md",
-      "type": "term",
-      "title": "设计师式的认知（designerly ways of knowing）"
     },
     {
       "slug": "designerly-ways-of-knowing",
@@ -41014,12 +40888,6 @@
       "title": "居住的机器（machine for living）"
     },
     {
-      "slug": "magazine",
-      "path": "units/terms/magazine.md",
-      "type": "term",
-      "title": "杂志（magazine）"
-    },
-    {
       "slug": "manufacturer",
       "path": "units/terms/manufacturer.md",
       "type": "term",
@@ -41030,12 +40898,6 @@
       "path": "units/terms/mapuche.md",
       "type": "term",
       "title": "马普切人（Mapuche）"
-    },
-    {
-      "slug": "marxism",
-      "path": "units/terms/marxism.md",
-      "type": "term",
-      "title": "马克思主义（Marxism）"
     },
     {
       "slug": "maschinenmobel",
@@ -41218,12 +41080,6 @@
       "title": "新版式（Die Neue Typographie）"
     },
     {
-      "slug": "newspaper",
-      "path": "units/terms/newspaper.md",
-      "type": "term",
-      "title": "报纸（newspaper）"
-    },
-    {
       "slug": "niste",
       "path": "units/terms/niste.md",
       "type": "term",
@@ -41402,12 +41258,6 @@
       "path": "units/terms/poster.md",
       "type": "term",
       "title": "海报（Poster）"
-    },
-    {
-      "slug": "poststructuralism",
-      "path": "units/terms/poststructuralism.md",
-      "type": "term",
-      "title": "后结构主义（poststructuralism）"
     },
     {
       "slug": "practical-reasoning",
@@ -41732,12 +41582,6 @@
       "path": "units/terms/sustainability.md",
       "type": "term",
       "title": "可持续性（sustainability）"
-    },
-    {
-      "slug": "sustainable-design-2",
-      "path": "units/terms/sustainable-design-2.md",
-      "type": "term",
-      "title": "可持续设计 / 可持续性（sustainable design / sustainability）"
     },
     {
       "slug": "sustainable-design",

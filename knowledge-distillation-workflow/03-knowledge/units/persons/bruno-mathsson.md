@@ -7,6 +7,9 @@ tags:
 - 家具
 - 曲木
 - 瑞典
+- 第36章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
   location: 第26章 斯堪的纳维亚（行 80-82）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 71-71）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,6 +51,10 @@ name_original: Bruno Mathsson
 language_original: en
 name_zh: 布鲁诺·马森
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 布鲁诺·马特森（Bruno Matthson）
+- Bruno Matthson
 ---
 
 ## 描述
@@ -52,6 +66,12 @@ translation_status: source_established
 - **dates**: 1907—1988
 - **works**: Eva椅(1934)
 - **materials**: 弯曲压层木、网状织物
+- **dates**: 1907—1988
+- **works**: Eva椅(1934)
+- **materials**: 弯曲压层木、网状织物
+- **原文别名**: Bruno Matthson（原文拼写）
+- **报告判定**: person（designer）
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

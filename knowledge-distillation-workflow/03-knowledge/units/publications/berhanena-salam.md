@@ -2,7 +2,7 @@
 title: 《Berhanena Salam》周刊
 name_en: Berhanena Salam
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

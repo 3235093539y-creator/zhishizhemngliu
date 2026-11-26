@@ -2,7 +2,7 @@
 title: 无产阶级文学艺术联盟（ch36-institution-217）
 name_en: ch36-institution-217
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

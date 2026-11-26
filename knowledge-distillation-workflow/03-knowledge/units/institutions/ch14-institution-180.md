@@ -2,7 +2,7 @@
 title: 格雷齐尔肉类出口公司（ch14-institution-180）
 name_en: ch14-institution-180
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

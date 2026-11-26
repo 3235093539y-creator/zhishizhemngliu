@@ -1,6 +1,6 @@
 ---
 title: 比尔 REA 农村电气化招贴
-name_en: REA
+name_en: "Beall REA rural electrification poster"
 type: work
 sub_type: poster
 tags:

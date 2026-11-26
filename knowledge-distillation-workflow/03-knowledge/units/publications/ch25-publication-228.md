@@ -2,7 +2,7 @@
 title: 《燃烧的树丛》（ch25-publication-228）
 name_en: ch25-publication-228
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

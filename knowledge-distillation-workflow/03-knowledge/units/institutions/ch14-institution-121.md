@@ -2,7 +2,7 @@
 title: 维里蒂耕犁公司（ch14-institution-121）
 name_en: ch14-institution-121
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

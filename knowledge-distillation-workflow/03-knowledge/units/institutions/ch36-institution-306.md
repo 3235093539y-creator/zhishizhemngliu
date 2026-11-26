@@ -2,7 +2,7 @@
 title: 木浦橡胶制品公司（ch36-institution-306）
 name_en: ch36-institution-306
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

@@ -2,7 +2,7 @@
 title: 商工部评议委员会（ch36-institution-184）
 name_en: ch36-institution-184
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

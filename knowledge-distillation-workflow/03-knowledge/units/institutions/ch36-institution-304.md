@@ -2,7 +2,7 @@
 title: 萨贡袜业（ch36-institution-304）
 name_en: ch36-institution-304
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

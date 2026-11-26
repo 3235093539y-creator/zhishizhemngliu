@@ -2,7 +2,7 @@
 title: 农林部（ch36-institution-179）
 name_en: ch36-institution-179
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

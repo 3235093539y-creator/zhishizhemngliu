@@ -2,7 +2,7 @@
 title: 金瑞沙（ch36-institution-224）
 name_en: ch36-institution-224
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

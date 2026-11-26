@@ -2,7 +2,7 @@
 title: 《朝向元素性字体》（ch25-publication-257）
 name_en: ch25-publication-257
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

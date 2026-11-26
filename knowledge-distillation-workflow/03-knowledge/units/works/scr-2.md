@@ -1,6 +1,6 @@
 ---
 title: SCR-584 雷达
-name_en: SCR
+name_en: "SCR-584"
 type: work
 sub_type: SCR-584
 tags:

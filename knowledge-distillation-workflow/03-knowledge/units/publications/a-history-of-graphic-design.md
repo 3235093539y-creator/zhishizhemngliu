@@ -31,7 +31,7 @@ topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: source_publication
 relations:
-- target: persons/philip-meggs.md
+- target: persons/philip-b-meggs.md
   relation_type: authored_by
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
@@ -66,7 +66,7 @@ verification_level: L1
 
 ## 相关知识元
 
-- [菲利普·梅格斯（Philip Meggs）](../persons/philip-meggs.md)（作者为：作者）
+- [菲利普·梅格斯（Philip Meggs）](../persons/philip-b-meggs.md)（作者为：作者）
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（交叠于：总论同段列举的学科教材群）
 
 ## 验证状态

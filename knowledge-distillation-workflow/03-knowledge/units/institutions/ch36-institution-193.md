@@ -2,7 +2,7 @@
 title: 民间艺术工会（ch36-institution-193）
 name_en: ch36-institution-193
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

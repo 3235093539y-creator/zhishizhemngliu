@@ -2,7 +2,7 @@
 title: 皇家工艺协会（ch36-institution-189）
 name_en: ch36-institution-189
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

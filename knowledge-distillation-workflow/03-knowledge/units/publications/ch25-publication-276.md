@@ -2,7 +2,7 @@
 title: 《红旗》（ch25-publication-276）
 name_en: ch25-publication-276
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第25章
 - publication

@@ -2,7 +2,7 @@
 title: 松竹摄影工作室（ch36-institution-226）
 name_en: ch36-institution-226
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

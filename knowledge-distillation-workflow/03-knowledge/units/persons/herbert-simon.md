@@ -8,6 +8,7 @@ tags:
 - person
 - theorist
 - 把设计发展为一门学科（Developing Design as a Discipline）
+- 设计师式的认知方式（Designerly Ways of Knowing）
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 15-15）
@@ -51,14 +52,35 @@ sources:
     source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
+  location: 设计师式的认知方式（Designerly Ways of Knowing）（行 123-123）
+  evidence_ref:
+    doc_id: 1982-cross-designerly-ways-of-knowing
+    source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
+    chapter_id: 1982-cross-designerly-ways-of-knowing
+    chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
+  location: 设计师式的认知方式（Designerly Ways of Knowing）（行 135-135）
+  evidence_ref:
+    doc_id: 1982-cross-designerly-ways-of-knowing
+    source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
+    chapter_id: 1982-cross-designerly-ways-of-knowing
+    chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
+  location: 设计师式的认知方式（Designerly Ways of Knowing）（行 249-249）
+  evidence_ref:
+    doc_id: 1982-cross-designerly-ways-of-knowing
+    source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
+    chapter_id: 1982-cross-designerly-ways-of-knowing
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 9
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -76,17 +98,25 @@ name_original: Herbert Simon
 language_original: en
 name_zh: 赫伯特·西蒙
 translation_status: source_established
+aliases:
+- 赫伯特·西蒙（Herbert A Simon）
+- Herbert A Simon
 ---
 
 ## 描述
 
-提出“人工科学”与“设计之科学”，本文重点讨论对象
+人工科学，提出“满意化”
 
 ## 核心内容
 
 - **原文别名**: Simon, H A
 - **报告判定**: person（theorist）
 - **来源**: 正文 L15, L33, L65；参考文献 L83
+- **原文别名**: Simon, H A
+- **报告判定**: person（theorist）
+- **来源**: 正文 L15, L33, L65；参考文献 L83
+- **原文别名**: Herbert A Simon；Simon, H A
+- **来源**: 正文 L123, L135；参考文献 L249
 
 ## 在层级体系中的位置
 

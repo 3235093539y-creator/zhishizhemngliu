@@ -2,7 +2,7 @@
 title: 花王肥皂广告部门（ch36-institution-199）
 name_en: ch36-institution-199
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第36章
 - institution

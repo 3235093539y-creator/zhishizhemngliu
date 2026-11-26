@@ -2,7 +2,7 @@
 title: 《塞拉利昂周刊》（ch33-publication-056）
 name_en: ch33-publication-056
 type: publication
-sub_type: —
+sub_type: other
 tags:
 - 第33章
 - publication

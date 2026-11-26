@@ -2,7 +2,7 @@
 title: 本土工业和生产发展协会（ch14-institution-198）
 name_en: ch14-institution-198
 type: institution
-sub_type: —
+sub_type: other
 tags:
 - 第14章
 - institution

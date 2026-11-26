@@ -1,6 +1,6 @@
 ---
 title: SCR-536 报话机
-name_en: SCR
+name_en: "SCR-536"
 type: device
 sub_type: machine
 tags:
