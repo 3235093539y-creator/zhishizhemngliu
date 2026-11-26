@@ -1,23 +1,24 @@
 {
-  "generated": "2026-11-17",
-  "total": 6167,
+  "generated": "2026-11-26",
+  "total": 6628,
   "counts_by_type": {
     "carrier": 4,
-    "device": 135,
-    "event": 214,
+    "device": 137,
+    "event": 225,
+    "genre": 13,
     "infrastructure": 2,
-    "institution": 969,
-    "movement": 145,
-    "period": 20,
-    "person": 1469,
-    "place": 764,
+    "institution": 983,
+    "movement": 159,
+    "period": 35,
+    "person": 1597,
+    "place": 770,
     "polity": 576,
-    "procedure": 198,
-    "publication": 731,
-    "series": 4,
-    "symbol": 7,
-    "term": 599,
-    "work": 330
+    "procedure": 214,
+    "publication": 855,
+    "series": 9,
+    "symbol": 9,
+    "term": 705,
+    "work": 335
   },
   "items": [
     {
@@ -807,6 +808,12 @@
       "title": "印刷机（Printing press）"
     },
     {
+      "slug": "radio-set",
+      "path": "units/devices/radio-set.md",
+      "type": "device",
+      "title": "收音机（radio set）"
+    },
+    {
       "slug": "scr-3",
       "path": "units/devices/scr-3.md",
       "type": "device",
@@ -841,6 +848,12 @@
       "path": "units/devices/tb.md",
       "type": "device",
       "title": "TB-1 轰炸机"
+    },
+    {
+      "slug": "television-set",
+      "path": "units/devices/television-set.md",
+      "type": "device",
+      "title": "电视机（television set）"
     },
     {
       "slug": "teotihuacan-clay-molds",
@@ -895,6 +908,12 @@
       "path": "units/events/ant.md",
       "type": "event",
       "title": "ANT-1 完工"
+    },
+    {
+      "slug": "association-of-art-historians-conference",
+      "path": "units/events/association-of-art-historians-conference.md",
+      "type": "event",
+      "title": "1977 年艺术史学家协会会议（Association of Art Historians conference, 1977）"
     },
     {
       "slug": "audac-2",
@@ -1893,6 +1912,12 @@
       "title": "希特勒上台（ch37-event-992）"
     },
     {
+      "slug": "chicago-world-s-fair",
+      "path": "units/events/chicago-world-s-fair.md",
+      "type": "event",
+      "title": "芝加哥世界博览会（Chicago World’s Fair）"
+    },
+    {
       "slug": "cnna",
       "path": "units/events/cnna.md",
       "type": "event",
@@ -1905,10 +1930,34 @@
       "title": "1910年哥伦比亚独立百年博览会（Exposición del Centenario）"
     },
     {
+      "slug": "conference-on-design-methods-2",
+      "path": "units/events/conference-on-design-methods-2.md",
+      "type": "event",
+      "title": "设计方法会议（Conference on Design Methods）"
+    },
+    {
       "slug": "dapp",
       "path": "units/events/dapp.md",
       "type": "event",
       "title": "DAPP 成立"
+    },
+    {
+      "slug": "design-2",
+      "path": "units/events/design-2.md",
+      "type": "event",
+      "title": "Design+Research 研讨会（Design+Research Symposium）"
+    },
+    {
+      "slug": "design-3",
+      "path": "units/events/design-3.md",
+      "type": "event",
+      "title": "设计研究学会 1980 年会议（Design:Science:Method）"
+    },
+    {
+      "slug": "design-method-3",
+      "path": "units/events/design-method-3.md",
+      "type": "event",
+      "title": "“The Design Method”会议"
     },
     {
       "slug": "dip",
@@ -1959,6 +2008,12 @@
       "title": "「无装饰的形式」展（Form ohne Ornament 1924）"
     },
     {
+      "slug": "founding-of-the-design-history-society",
+      "path": "units/events/founding-of-the-design-history-society.md",
+      "type": "event",
+      "title": "设计史学会成立（Founding of the Design History Society, 1977）"
+    },
+    {
       "slug": "izmir-international-fair",
       "path": "units/events/izmir-international-fair.md",
       "type": "event",
@@ -1987,6 +2042,12 @@
       "path": "units/events/levant-fair.md",
       "type": "event",
       "title": "列万特展览会（Levant Fair）"
+    },
+    {
+      "slug": "margolin-s",
+      "path": "units/events/margolin-s.md",
+      "type": "event",
+      "title": "马戈林 1992 年批评发表（Margolin’s 1992 critique）"
     },
     {
       "slug": "may-fourth-movement",
@@ -2049,6 +2110,12 @@
       "title": "1940年葡萄牙世界博览会（Portuguese World Exhibition 1940）"
     },
     {
+      "slug": "publication-of-forty-s",
+      "path": "units/events/publication-of-forty-s.md",
+      "type": "event",
+      "title": "《欲望之物》出版（publication of Forty’s）"
+    },
+    {
       "slug": "rsfsr",
       "path": "units/events/rsfsr.md",
       "type": "event",
@@ -2103,6 +2170,12 @@
       "title": "TNCA 成立"
     },
     {
+      "slug": "transatlantic-debate",
+      "path": "units/events/transatlantic-debate.md",
+      "type": "event",
+      "title": "跨大西洋论争（Transatlantic Debate, 1984–）"
+    },
+    {
       "slug": "treaty-of-versailles-signing",
       "path": "units/events/treaty-of-versailles-signing.md",
       "type": "event",
@@ -2127,6 +2200,12 @@
       "title": "Vkhutemas 关闭"
     },
     {
+      "slug": "walker-s-book-appeared",
+      "path": "units/events/walker-s-book-appeared.md",
+      "type": "event",
+      "title": "《设计史与设计史书写》出版（Walker’s book appeared）"
+    },
+    {
       "slug": "weissenhof-exhibition-1927",
       "path": "units/events/weissenhof-exhibition-1927.md",
       "type": "event",
@@ -2137,6 +2216,84 @@
       "path": "units/events/wpa-2.md",
       "type": "event",
       "title": "设计实验室失去 WPA 支持"
+    },
+    {
+      "slug": "advice-book",
+      "path": "units/genres/advice-book.md",
+      "type": "genre",
+      "title": "建议书（advice book）"
+    },
+    {
+      "slug": "corporate-literature-2",
+      "path": "units/genres/corporate-literature-2.md",
+      "type": "genre",
+      "title": "企业文献（corporate literature）"
+    },
+    {
+      "slug": "exhibition-catalogue",
+      "path": "units/genres/exhibition-catalogue.md",
+      "type": "genre",
+      "title": "展览图录（exhibition catalogue）"
+    },
+    {
+      "slug": "journal",
+      "path": "units/genres/journal.md",
+      "type": "genre",
+      "title": "学术期刊（journal）"
+    },
+    {
+      "slug": "magazine-2",
+      "path": "units/genres/magazine-2.md",
+      "type": "genre",
+      "title": "杂志/定期刊物（magazine）"
+    },
+    {
+      "slug": "monograph",
+      "path": "units/genres/monograph.md",
+      "type": "genre",
+      "title": "专著（monograph）"
+    },
+    {
+      "slug": "newspaper-2",
+      "path": "units/genres/newspaper-2.md",
+      "type": "genre",
+      "title": "报纸（newspaper）"
+    },
+    {
+      "slug": "paper",
+      "path": "units/genres/paper.md",
+      "type": "genre",
+      "title": "学术论文（paper）"
+    },
+    {
+      "slug": "report-to-government",
+      "path": "units/genres/report-to-government.md",
+      "type": "genre",
+      "title": "政府报告（report to government）"
+    },
+    {
+      "slug": "report",
+      "path": "units/genres/report.md",
+      "type": "genre",
+      "title": "研究报告（report）"
+    },
+    {
+      "slug": "special-issue",
+      "path": "units/genres/special-issue.md",
+      "type": "genre",
+      "title": "特刊/专号（special issue）"
+    },
+    {
+      "slug": "student-writing-collection",
+      "path": "units/genres/student-writing-collection.md",
+      "type": "genre",
+      "title": "学生写作文集（student writing collection）"
+    },
+    {
+      "slug": "teaching-materials",
+      "path": "units/genres/teaching-materials.md",
+      "type": "genre",
+      "title": "教材/教学材料（teaching materials）"
     },
     {
       "slug": "canadian-pacific-line",
@@ -2185,6 +2342,12 @@
       "path": "units/institutions/aeg.md",
       "type": "institution",
       "title": "德国通用电气公司（AEG）"
+    },
+    {
+      "slug": "ahrb",
+      "path": "units/institutions/ahrb.md",
+      "type": "institution",
+      "title": "AHRB 家居室内研究中心（AHRB Centre for the Study of the Domestic Interior）"
     },
     {
       "slug": "aichi",
@@ -2343,6 +2506,12 @@
       "title": "为工业发展应用艺术协会（Associación Para el Fomento de las Artes Aplicadas a la Industria）"
     },
     {
+      "slug": "association-of-art-historians",
+      "path": "units/institutions/association-of-art-historians.md",
+      "type": "institution",
+      "title": "艺术史学家协会（Association of Art Historians）"
+    },
+    {
       "slug": "atf",
       "path": "units/institutions/atf.md",
       "type": "institution",
@@ -2491,6 +2660,12 @@
       "path": "units/institutions/bijutsu-gakko.md",
       "type": "institution",
       "title": "东京美术学校（Bijutsu Gakko）"
+    },
+    {
+      "slug": "birmingham-centre-for-contemporary-cultural-studies",
+      "path": "units/institutions/birmingham-centre-for-contemporary-cultural-studies.md",
+      "type": "institution",
+      "title": "伯明翰当代文化研究中心（Birmingham Centre for Contemporary Cultural Studies）"
     },
     {
       "slug": "black-mountain-college",
@@ -4797,6 +4972,12 @@
       "title": "康泰纳仕出版集团（Condé Nast）"
     },
     {
+      "slug": "conservative-party",
+      "path": "units/institutions/conservative-party.md",
+      "type": "institution",
+      "title": "保守党（Conservative Party）"
+    },
+    {
       "slug": "consumers-union",
       "path": "units/institutions/consumers-union.md",
       "type": "institution",
@@ -4827,6 +5008,12 @@
       "title": "康宁玻璃公司（Corning Glass Works）"
     },
     {
+      "slug": "corning",
+      "path": "units/institutions/corning.md",
+      "type": "institution",
+      "title": "康宁公司（Corning）"
+    },
+    {
       "slug": "corporacion-de-fomento-de-la-produccion",
       "path": "units/institutions/corporacion-de-fomento-de-la-produccion.md",
       "type": "institution",
@@ -4843,6 +5030,12 @@
       "path": "units/institutions/council-for-art-and-industry.md",
       "type": "institution",
       "title": "艺术与工业委员会（Council for Art and Industry）"
+    },
+    {
+      "slug": "council-of-industrial-design",
+      "path": "units/institutions/council-of-industrial-design.md",
+      "type": "institution",
+      "title": "工业设计委员会（Council of Industrial Design）"
     },
     {
       "slug": "cowan-pottery",
@@ -4935,6 +5128,12 @@
       "title": "设计与产业协会（Design and Industries Association）"
     },
     {
+      "slug": "design-discipline",
+      "path": "units/institutions/design-discipline.md",
+      "type": "institution",
+      "title": "设计学科（Design Discipline）"
+    },
+    {
       "slug": "design-group",
       "path": "units/institutions/design-group.md",
       "type": "institution",
@@ -4957,6 +5156,12 @@
       "path": "units/institutions/design-laboratory.md",
       "type": "institution",
       "title": "设计实验室（Design Laboratory）"
+    },
+    {
+      "slug": "design-research-society",
+      "path": "units/institutions/design-research-society.md",
+      "type": "institution",
+      "title": "设计研究学会（Design Research Society）"
     },
     {
       "slug": "design-research-unit",
@@ -5727,6 +5932,12 @@
       "title": "万国收割机公司（International Harvester）"
     },
     {
+      "slug": "international-society-for-design-science",
+      "path": "units/institutions/international-society-for-design-science.md",
+      "type": "institution",
+      "title": "国际设计科学学会（The International Society for Design Science）"
+    },
+    {
       "slug": "iraa",
       "path": "units/institutions/iraa.md",
       "type": "institution",
@@ -6019,6 +6230,12 @@
       "path": "units/institutions/la-maison-moderne.md",
       "type": "institution",
       "title": "现代之家（La Maison Moderne）"
+    },
+    {
+      "slug": "la-pavoni",
+      "path": "units/institutions/la-pavoni.md",
+      "type": "institution",
+      "title": "拉帕沃尼公司（La Pavoni）"
     },
     {
       "slug": "la-scala",
@@ -6711,6 +6928,12 @@
       "title": "欧宝（Opel）"
     },
     {
+      "slug": "open-university",
+      "path": "units/institutions/open-university.md",
+      "type": "institution",
+      "title": "开放大学（Open University）"
+    },
+    {
       "slug": "oriental-carpet-company",
       "path": "units/institutions/oriental-carpet-company.md",
       "type": "institution",
@@ -6853,6 +7076,12 @@
       "path": "units/institutions/place.md",
       "type": "institution",
       "title": "女神游乐厅（place）"
+    },
+    {
+      "slug": "politecnico-di-milano",
+      "path": "units/institutions/politecnico-di-milano.md",
+      "type": "institution",
+      "title": "米兰理工大学（Politecnico di Milano）"
     },
     {
       "slug": "polity-2",
@@ -7005,6 +7234,12 @@
       "title": "雷明顿兰德公司（Remington Rand）"
     },
     {
+      "slug": "republican-party",
+      "path": "units/institutions/republican-party.md",
+      "type": "institution",
+      "title": "共和党（Republican Party）"
+    },
+    {
       "slug": "rex",
       "path": "units/institutions/rex.md",
       "type": "institution",
@@ -7045,6 +7280,12 @@
       "path": "units/institutions/royal-canadian-academy.md",
       "type": "institution",
       "title": "加拿大皇家美术学院（Royal Canadian Academy）"
+    },
+    {
+      "slug": "royal-college-of-art",
+      "path": "units/institutions/royal-college-of-art.md",
+      "type": "institution",
+      "title": "皇家艺术学院（Royal College of Art）"
     },
     {
       "slug": "royal-doulton",
@@ -7995,6 +8236,12 @@
       "title": "柏林达达（Berlin Dada）"
     },
     {
+      "slug": "birmingham-school",
+      "path": "units/movements/birmingham-school.md",
+      "type": "movement",
+      "title": "伯明翰学派（Birmingham School）"
+    },
+    {
       "slug": "ch08-movement-461",
       "path": "units/movements/ch08-movement-461.md",
       "type": "movement",
@@ -8727,6 +8974,12 @@
       "title": "立体主义（Cubism）"
     },
     {
+      "slug": "cultural-studies-3",
+      "path": "units/movements/cultural-studies-3.md",
+      "type": "movement",
+      "title": "文化研究（cultural studies）"
+    },
+    {
       "slug": "dada",
       "path": "units/movements/dada.md",
       "type": "movement",
@@ -8739,10 +8992,52 @@
       "title": "风格派（De Stijl）"
     },
     {
+      "slug": "design-education-movement",
+      "path": "units/movements/design-education-movement.md",
+      "type": "movement",
+      "title": "设计教育运动（design education movement）"
+    },
+    {
+      "slug": "design-methods-movement",
+      "path": "units/movements/design-methods-movement.md",
+      "type": "movement",
+      "title": "设计方法运动（design methods movement）"
+    },
+    {
+      "slug": "design-research-movement",
+      "path": "units/movements/design-research-movement.md",
+      "type": "movement",
+      "title": "设计研究运动（design research movement）"
+    },
+    {
+      "slug": "design-science-movement",
+      "path": "units/movements/design-science-movement.md",
+      "type": "movement",
+      "title": "设计科学运动（design science movement）"
+    },
+    {
       "slug": "fauvism",
       "path": "units/movements/fauvism.md",
       "type": "movement",
       "title": "野兽派（Fauvism）"
+    },
+    {
+      "slug": "feminism",
+      "path": "units/movements/feminism.md",
+      "type": "movement",
+      "title": "女性主义（feminism）"
+    },
+    {
+      "slug": "frankfurt-school",
+      "path": "units/movements/frankfurt-school.md",
+      "type": "movement",
+      "title": "法兰克福学派（Frankfurt School）"
+    },
+    {
+      "slug": "functionalism",
+      "path": "units/movements/functionalism.md",
+      "type": "movement",
+      "title": "功能主义（functionalism）"
     },
     {
       "slug": "jugendstil",
@@ -8751,10 +9046,22 @@
       "title": "青年风格（Jugendstil）"
     },
     {
+      "slug": "marxism-2",
+      "path": "units/movements/marxism-2.md",
+      "type": "movement",
+      "title": "马克思主义（Marxism）"
+    },
+    {
       "slug": "mission-style",
       "path": "units/movements/mission-style.md",
       "type": "movement",
       "title": "传教士风格（Mission style）"
+    },
+    {
+      "slug": "modern-movement",
+      "path": "units/movements/modern-movement.md",
+      "type": "movement",
+      "title": "现代主义运动（Modern Movement）"
     },
     {
       "slug": "modernism",
@@ -8799,6 +9106,18 @@
       "title": "俄耳甫斯主义（Orphism）"
     },
     {
+      "slug": "post-structuralism",
+      "path": "units/movements/post-structuralism.md",
+      "type": "movement",
+      "title": "后结构主义（post-structuralism）"
+    },
+    {
+      "slug": "postmodernism",
+      "path": "units/movements/postmodernism.md",
+      "type": "movement",
+      "title": "后现代主义（postmodernism）"
+    },
+    {
       "slug": "russian-futurism",
       "path": "units/movements/russian-futurism.md",
       "type": "movement",
@@ -8821,6 +9140,12 @@
       "path": "units/movements/streamlined-design.md",
       "type": "movement",
       "title": "流线型设计（streamlining）"
+    },
+    {
+      "slug": "structuralism",
+      "path": "units/movements/structuralism.md",
+      "type": "movement",
+      "title": "结构主义（structuralism）"
     },
     {
       "slug": "vorticism",
@@ -8937,6 +9262,12 @@
       "title": "战后时期（ch36-period-649）"
     },
     {
+      "slug": "designer-decade",
+      "path": "units/periods/designer-decade.md",
+      "type": "period",
+      "title": "设计师的十年（designer decade）"
+    },
+    {
       "slug": "industrial-revolution",
       "path": "units/periods/industrial-revolution.md",
       "type": "period",
@@ -8947,6 +9278,90 @@
       "path": "units/periods/interwar-period.md",
       "type": "period",
       "title": "两次世界大战间期（Interwar period）"
+    },
+    {
+      "slug": "machine-age",
+      "path": "units/periods/machine-age.md",
+      "type": "period",
+      "title": "机器时代（Machine Age）"
+    },
+    {
+      "slug": "nineties",
+      "path": "units/periods/nineties.md",
+      "type": "period",
+      "title": "1990 年代（1990s）（nineties）"
+    },
+    {
+      "slug": "paper-period-289",
+      "path": "units/periods/paper-period-289.md",
+      "type": "period",
+      "title": "1970 年代（1970s）（paper-period-289）"
+    },
+    {
+      "slug": "paper-period-290",
+      "path": "units/periods/paper-period-290.md",
+      "type": "period",
+      "title": "1980 年代（1980s）（paper-period-290）"
+    },
+    {
+      "slug": "post-war-period",
+      "path": "units/periods/post-war-period.md",
+      "type": "period",
+      "title": "战后时期（post-war period）"
+    },
+    {
+      "slug": "seventeenth-and-eighteenth-centuries",
+      "path": "units/periods/seventeenth-and-eighteenth-centuries.md",
+      "type": "period",
+      "title": "十七、十八世纪（seventeenth and eighteenth centuries）"
+    },
+    {
+      "slug": "th-century",
+      "path": "units/periods/th-century.md",
+      "type": "period",
+      "title": "20 世纪（20th century）"
+    },
+    {
+      "slug": "the-2",
+      "path": "units/periods/the-2.md",
+      "type": "period",
+      "title": "1960 年代（1960s）（the）"
+    },
+    {
+      "slug": "the-3",
+      "path": "units/periods/the-3.md",
+      "type": "period",
+      "title": "1970 年代（1970s）（the）"
+    },
+    {
+      "slug": "the-4",
+      "path": "units/periods/the-4.md",
+      "type": "period",
+      "title": "1980 年代（1980s）（the）"
+    },
+    {
+      "slug": "the-5",
+      "path": "units/periods/the-5.md",
+      "type": "period",
+      "title": "1990 年代（1990s）（the）"
+    },
+    {
+      "slug": "the-6",
+      "path": "units/periods/the-6.md",
+      "type": "period",
+      "title": "2000 年代（2000s）（the）"
+    },
+    {
+      "slug": "the",
+      "path": "units/periods/the.md",
+      "type": "period",
+      "title": "1920 年代（1920s）（the）"
+    },
+    {
+      "slug": "twentieth-century",
+      "path": "units/periods/twentieth-century.md",
+      "type": "period",
+      "title": "二十世纪（twentieth century）"
     },
     {
       "slug": "war-communism",
@@ -9051,10 +9466,28 @@
       "title": "阿道夫·希特勒（Adolf Hitler）"
     },
     {
+      "slug": "adrian-forty",
+      "path": "units/persons/adrian-forty.md",
+      "type": "person",
+      "title": "阿德里安·福蒂（Adrian Forty）"
+    },
+    {
+      "slug": "adrian-leaman",
+      "path": "units/persons/adrian-leaman.md",
+      "type": "person",
+      "title": "阿德里安·利曼（Adrian Leaman）"
+    },
+    {
       "slug": "adriano-olivetti",
       "path": "units/persons/adriano-olivetti.md",
       "type": "person",
       "title": "阿德里亚诺·奥利维蒂（Adriano Olivetti）"
+    },
+    {
+      "slug": "agnes-garrett",
+      "path": "units/persons/agnes-garrett.md",
+      "type": "person",
+      "title": "阿格尼斯·加勒特（Agnes Garrett）"
     },
     {
       "slug": "ahmad-zaki",
@@ -9067,6 +9500,12 @@
       "path": "units/persons/aino-aalto.md",
       "type": "person",
       "title": "艾诺·阿尔托（Aino Aalto）"
+    },
+    {
+      "slug": "akin",
+      "path": "units/persons/akin.md",
+      "type": "person",
+      "title": "Ö. 阿金（Ö. Akin）"
     },
     {
       "slug": "al-jazari",
@@ -9303,6 +9742,12 @@
       "title": "阿尔弗雷多·扎尔斯（Alfredo Zalce）"
     },
     {
+      "slug": "alison-j-clarke",
+      "path": "units/persons/alison-j-clarke.md",
+      "type": "person",
+      "title": "艾莉森·J·克拉克（Alison J. Clarke）"
+    },
+    {
       "slug": "alois-senefelder",
       "path": "units/persons/alois-senefelder.md",
       "type": "person",
@@ -9393,6 +9838,12 @@
       "title": "安德烈·图波列夫（Andrei Tupolev）"
     },
     {
+      "slug": "andrew-blake",
+      "path": "units/persons/andrew-blake.md",
+      "type": "person",
+      "title": "安德鲁·布莱克（Andrew Blake）"
+    },
+    {
       "slug": "andrew-jackson-higgins",
       "path": "units/persons/andrew-jackson-higgins.md",
       "type": "person",
@@ -9417,10 +9868,22 @@
       "title": "恩格尔·布拉克（Ángel Bracho）"
     },
     {
+      "slug": "angela-mcrobbie",
+      "path": "units/persons/angela-mcrobbie.md",
+      "type": "person",
+      "title": "安吉拉·麦克罗比（Angela McRobbie）"
+    },
+    {
       "slug": "angelo-agostini",
       "path": "units/persons/angelo-agostini.md",
       "type": "person",
       "title": "安吉洛·阿格斯蒂尼（Ángelo Agostini）"
+    },
+    {
+      "slug": "anita-cross",
+      "path": "units/persons/anita-cross.md",
+      "type": "person",
+      "title": "安妮塔·克罗斯（Anita Cross）"
     },
     {
       "slug": "ann-lee",
@@ -9663,10 +10126,28 @@
       "title": "巴努·穆萨兄弟（Banu Musa brothers）"
     },
     {
+      "slug": "barbara-usherwood",
+      "path": "units/persons/barbara-usherwood.md",
+      "type": "person",
+      "title": "芭芭拉·厄舍伍德（Barbara Usherwood）"
+    },
+    {
       "slug": "barnes-neville-wallis",
       "path": "units/persons/barnes-neville-wallis.md",
       "type": "person",
       "title": "巴恩斯·沃利斯（Barnes Neville Wallis）"
+    },
+    {
+      "slug": "baron-isherwood",
+      "path": "units/persons/baron-isherwood.md",
+      "type": "person",
+      "title": "巴伦·伊舍伍德（Baron Isherwood）"
+    },
+    {
+      "slug": "barry-richards",
+      "path": "units/persons/barry-richards.md",
+      "type": "person",
+      "title": "巴里·理查兹（Barry Richards）"
     },
     {
       "slug": "beatrice-shilling",
@@ -9681,10 +10162,22 @@
       "title": "比弗布鲁克勋爵（Beaverbrook）"
     },
     {
+      "slug": "beitz",
+      "path": "units/persons/beitz.md",
+      "type": "person",
+      "title": "W. 拜茨（W. Beitz）"
+    },
+    {
       "slug": "belle-kogan",
       "path": "units/persons/belle-kogan.md",
       "type": "person",
       "title": "贝尔·科根（Belle Kogan）"
+    },
+    {
+      "slug": "ben-fine",
+      "path": "units/persons/ben-fine.md",
+      "type": "person",
+      "title": "本·法恩（Ben Fine）"
     },
     {
       "slug": "ben-nicholson",
@@ -9813,6 +10306,12 @@
       "title": "比尔·多诺凡（Bill Donovan）"
     },
     {
+      "slug": "bill-hillier",
+      "path": "units/persons/bill-hillier.md",
+      "type": "person",
+      "title": "比尔·希利尔（Bill Hillier）"
+    },
+    {
       "slug": "bill-mitchell",
       "path": "units/persons/bill-mitchell.md",
       "type": "person",
@@ -9867,6 +10366,12 @@
       "title": "布鲁克斯·史蒂文斯（Brooks Stevens）"
     },
     {
+      "slug": "bruce-archer",
+      "path": "units/persons/bruce-archer.md",
+      "type": "person",
+      "title": "布鲁斯·阿彻（Bruce Archer）"
+    },
+    {
       "slug": "bruce-bairnsfather",
       "path": "units/persons/bruce-bairnsfather.md",
       "type": "person",
@@ -9883,6 +10388,12 @@
       "path": "units/persons/bruce-talbert.md",
       "type": "person",
       "title": "布鲁斯·塔尔伯特（Bruce Talbert）"
+    },
+    {
+      "slug": "bruner",
+      "path": "units/persons/bruner.md",
+      "type": "person",
+      "title": "杰罗姆·布鲁纳（Bruner）"
     },
     {
       "slug": "bruno-mathsson",
@@ -9909,6 +10420,12 @@
       "title": "布鲁诺·陶特（Bruno Taut）"
     },
     {
+      "slug": "bryan-lawson",
+      "path": "units/persons/bryan-lawson.md",
+      "type": "person",
+      "title": "布赖恩·劳森（Bryan Lawson）"
+    },
+    {
       "slug": "buckminster-fuller",
       "path": "units/persons/buckminster-fuller.md",
       "type": "person",
@@ -9931,6 +10448,12 @@
       "path": "units/persons/c-e-kenneth-mees.md",
       "type": "person",
       "title": "C.E.肯尼思·梅斯（C.E. Kenneth Mees）"
+    },
+    {
+      "slug": "c-s-peirce",
+      "path": "units/persons/c-s-peirce.md",
+      "type": "person",
+      "title": "查尔斯·桑德斯·皮尔士（C S Peirce）"
     },
     {
       "slug": "c-w-jefferys",
@@ -10863,6 +11386,18 @@
       "title": "克里斯丁·弗雷德雷克（Christine Frederick）"
     },
     {
+      "slug": "christopher-alexander",
+      "path": "units/persons/christopher-alexander.md",
+      "type": "person",
+      "title": "克里斯托弗·亚历山大（Christopher Alexander）"
+    },
+    {
+      "slug": "christopher-breward",
+      "path": "units/persons/christopher-breward.md",
+      "type": "person",
+      "title": "克里斯托弗·布儒瓦（Christopher Breward）"
+    },
+    {
       "slug": "christopher-dresser",
       "path": "units/persons/christopher-dresser.md",
       "type": "person",
@@ -10935,10 +11470,22 @@
       "title": "克莱夫·迪尔洛特（Clive Dilnot）"
     },
     {
+      "slug": "clive-edwards",
+      "path": "units/persons/clive-edwards.md",
+      "type": "person",
+      "title": "克莱夫·爱德华兹（Clive Edwards）"
+    },
+    {
       "slug": "coles-phillips",
       "path": "units/persons/coles-phillips.md",
       "type": "person",
       "title": "科尔斯·菲利普斯（Coles Phillips）"
+    },
+    {
+      "slug": "colin-campbell",
+      "path": "units/persons/colin-campbell.md",
+      "type": "person",
+      "title": "科林·坎贝尔（Colin Campbell）"
     },
     {
       "slug": "conde-nast",
@@ -11025,6 +11572,12 @@
       "title": "丹尼尔·彭汉（Daniel Burnham）"
     },
     {
+      "slug": "daniel-miller",
+      "path": "units/persons/daniel-miller.md",
+      "type": "person",
+      "title": "丹尼尔·米勒（Daniel Miller）"
+    },
+    {
       "slug": "daniel-white-2",
       "path": "units/persons/daniel-white-2.md",
       "type": "person",
@@ -11097,6 +11650,12 @@
       "title": "戴维·麦克尼克尔（David McNicholl）"
     },
     {
+      "slug": "david-raizman",
+      "path": "units/persons/david-raizman.md",
+      "type": "person",
+      "title": "大卫·雷兹曼（David Raizman）"
+    },
+    {
       "slug": "david-rowley",
       "path": "units/persons/david-rowley.md",
       "type": "person",
@@ -11121,6 +11680,18 @@
       "title": "戴维·W.肯德尔（David W. Kendall）"
     },
     {
+      "slug": "de-vries",
+      "path": "units/persons/de-vries.md",
+      "type": "person",
+      "title": "M. 德弗里斯（M. de Vries）"
+    },
+    {
+      "slug": "deborah-ryan",
+      "path": "units/persons/deborah-ryan.md",
+      "type": "person",
+      "title": "黛博拉·瑞安（Deborah Ryan）"
+    },
+    {
       "slug": "dementy-shmarinov",
       "path": "units/persons/dementy-shmarinov.md",
       "type": "person",
@@ -11131,6 +11702,12 @@
       "path": "units/persons/dennis-puleston.md",
       "type": "person",
       "title": "丹尼斯·普利斯顿（Dennis Puleston）"
+    },
+    {
+      "slug": "deyan-sudjic",
+      "path": "units/persons/deyan-sudjic.md",
+      "type": "person",
+      "title": "德扬·苏吉奇（Deyan Sudjic）"
     },
     {
       "slug": "diaz-de-leony-white",
@@ -11145,10 +11722,22 @@
       "title": "迪克·埃尔弗斯（Dick Elffers）"
     },
     {
+      "slug": "dick-hebdige",
+      "path": "units/persons/dick-hebdige.md",
+      "type": "person",
+      "title": "迪克·赫布迪奇（Dick Hebdige）"
+    },
+    {
       "slug": "dmitri-vinogradov",
       "path": "units/persons/dmitri-vinogradov.md",
       "type": "person",
       "title": "德米特里·维诺格拉多夫（Dmitri Vinogradov）"
+    },
+    {
+      "slug": "dolores-hayden",
+      "path": "units/persons/dolores-hayden.md",
+      "type": "person",
+      "title": "多洛雷斯·海登（Dolores Hayden）"
     },
     {
       "slug": "domon-ken",
@@ -11197,6 +11786,12 @@
       "path": "units/persons/donald-nelson.md",
       "type": "person",
       "title": "唐纳德·纳尔逊（Donald Nelson）"
+    },
+    {
+      "slug": "donald-schon",
+      "path": "units/persons/donald-schon.md",
+      "type": "person",
+      "title": "唐纳德·舍恩（Donald Schön）"
     },
     {
       "slug": "dorothea-lange",
@@ -11433,6 +12028,12 @@
       "title": "埃格蒙特·阿伦斯（Egmont Arens）"
     },
     {
+      "slug": "egon-guba",
+      "path": "units/persons/egon-guba.md",
+      "type": "person",
+      "title": "埃贡·古巴（Egon Guba）"
+    },
+    {
       "slug": "eileen-boris",
       "path": "units/persons/eileen-boris.md",
       "type": "person",
@@ -11511,10 +12112,22 @@
       "title": "艾伦·盖茨·斯塔尔（Ellen Gates Starr）"
     },
     {
+      "slug": "ellen-leopold",
+      "path": "units/persons/ellen-leopold.md",
+      "type": "person",
+      "title": "埃伦·利奥波德（Ellen Leopold）"
+    },
+    {
       "slug": "ellen-manderfield",
       "path": "units/persons/ellen-manderfield.md",
       "type": "person",
       "title": "艾伦·曼德菲尔德（Ellen Manderfield）"
+    },
+    {
+      "slug": "ellen-mazur-thomson",
+      "path": "units/persons/ellen-mazur-thomson.md",
+      "type": "person",
+      "title": "艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）"
     },
     {
       "slug": "elmer-adler",
@@ -11527,6 +12140,12 @@
       "path": "units/persons/elmer-davis.md",
       "type": "person",
       "title": "艾莫尔·戴维斯（Elmer Davis）"
+    },
+    {
+      "slug": "elsie-de-wolfe",
+      "path": "units/persons/elsie-de-wolfe.md",
+      "type": "person",
+      "title": "埃尔西·德·沃尔夫（Elsie de Wolfe）"
     },
     {
       "slug": "ely-jacques-kahn",
@@ -11551,6 +12170,12 @@
       "path": "units/persons/emiliano-zapata.md",
       "type": "person",
       "title": "艾米里亚诺·萨帕塔（Emiliano Zapata）"
+    },
+    {
+      "slug": "emma-ferry",
+      "path": "units/persons/emma-ferry.md",
+      "type": "person",
+      "title": "艾玛·费里（Emma Ferry）"
     },
     {
       "slug": "enid-marx",
@@ -11767,6 +12392,12 @@
       "path": "units/persons/frances-waite-geddes.md",
       "type": "person",
       "title": "弗朗西斯·怀特·盖迪斯（Frances Waite Geddes）"
+    },
+    {
+      "slug": "francesca-berry",
+      "path": "units/persons/francesca-berry.md",
+      "type": "person",
+      "title": "弗朗西斯卡·贝里（Francesca Berry）"
     },
     {
       "slug": "francis-barraud",
@@ -12087,6 +12718,12 @@
       "title": "小加德纳·考尔斯（Gardner Cowles Jr）"
     },
     {
+      "slug": "gasparski",
+      "path": "units/persons/gasparski.md",
+      "type": "person",
+      "title": "W. 加斯帕尔斯基（W. Gasparski）"
+    },
+    {
       "slug": "gene-federico",
       "path": "units/persons/gene-federico.md",
       "type": "person",
@@ -12291,6 +12928,12 @@
       "title": "乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats）"
     },
     {
+      "slug": "gerald-nadler",
+      "path": "units/persons/gerald-nadler.md",
+      "type": "person",
+      "title": "杰拉尔德·纳德勒（Gerald Nadler）"
+    },
+    {
       "slug": "geraud-de-la-garde",
       "path": "units/persons/geraud-de-la-garde.md",
       "type": "person",
@@ -12325,6 +12968,18 @@
       "path": "units/persons/gilbert-rohde.md",
       "type": "person",
       "title": "吉尔伯特·罗德（Gilbert Rohde）"
+    },
+    {
+      "slug": "gilbert-ryle",
+      "path": "units/persons/gilbert-ryle.md",
+      "type": "person",
+      "title": "吉尔伯特·赖尔（Gilbert Ryle）"
+    },
+    {
+      "slug": "gillian-naylor",
+      "path": "units/persons/gillian-naylor.md",
+      "type": "person",
+      "title": "吉莉安·奈勒（Gillian Naylor）"
     },
     {
       "slug": "gino-boccasile",
@@ -12363,6 +13018,18 @@
       "title": "格伦·高仪（Glenn Grohe）"
     },
     {
+      "slug": "glynn",
+      "path": "units/persons/glynn.md",
+      "type": "person",
+      "title": "S. 格林（S. Glynn）"
+    },
+    {
+      "slug": "goldschmidt",
+      "path": "units/persons/goldschmidt.md",
+      "type": "person",
+      "title": "G. 戈德施密特（G. Goldschmidt）"
+    },
+    {
       "slug": "gordon-buehrig",
       "path": "units/persons/gordon-buehrig.md",
       "type": "person",
@@ -12399,6 +13066,12 @@
       "title": "戈特利布·戴姆勒（Gottlieb Daimler）"
     },
     {
+      "slug": "grace-lees-maffei",
+      "path": "units/persons/grace-lees-maffei.md",
+      "type": "person",
+      "title": "格雷斯·李斯-马费伊（Grace Lees-Maffei）"
+    },
+    {
       "slug": "grafton-tyler-brown",
       "path": "units/persons/grafton-tyler-brown.md",
       "type": "person",
@@ -12409,6 +13082,18 @@
       "path": "units/persons/graham-sutherland.md",
       "type": "person",
       "title": "格雷厄姆·萨瑟兰（Graham Sutherland）"
+    },
+    {
+      "slug": "grant-mccracken",
+      "path": "units/persons/grant-mccracken.md",
+      "type": "person",
+      "title": "格兰特·麦克拉肯（Grant McCracken）"
+    },
+    {
+      "slug": "grant",
+      "path": "units/persons/grant.md",
+      "type": "person",
+      "title": "D. 格兰特（D. Grant）"
     },
     {
       "slug": "gregor-paulsson",
@@ -12463,6 +13148,12 @@
       "path": "units/persons/gustave-herter.md",
       "type": "person",
       "title": "古斯塔夫·赫特（Gustave Herter）"
+    },
+    {
+      "slug": "guy-debord",
+      "path": "units/persons/guy-debord.md",
+      "type": "person",
+      "title": "居伊·德波（Guy Debord）"
     },
     {
       "slug": "guy-julier",
@@ -12609,6 +13300,12 @@
       "title": "汉斯·施伟策（Hans Schweitzer）"
     },
     {
+      "slug": "hansen",
+      "path": "units/persons/hansen.md",
+      "type": "person",
+      "title": "F. 汉森（F. Hansen）"
+    },
+    {
       "slug": "hara-hiromu",
       "path": "units/persons/hara-hiromu.md",
       "type": "person",
@@ -12649,6 +13346,12 @@
       "path": "units/persons/harriet-beecher-stowe.md",
       "type": "person",
       "title": "哈丽叶特·比切·斯托（Harriet Beecher Stowe）"
+    },
+    {
+      "slug": "harrison",
+      "path": "units/persons/harrison.md",
+      "type": "person",
+      "title": "安德鲁·哈里森（Harrison）"
     },
     {
       "slug": "harry-bertoia",
@@ -12721,6 +13424,12 @@
       "path": "units/persons/hayashi-tatsuo.md",
       "type": "person",
       "title": "林达夫（Hayashi Tatsuo）"
+    },
+    {
+      "slug": "hayden-white",
+      "path": "units/persons/hayden-white.md",
+      "type": "person",
+      "title": "海登·怀特（Hayden White）"
     },
     {
       "slug": "hector-guimard",
@@ -12855,6 +13564,12 @@
       "title": "亨利·阿诺德（Henry）"
     },
     {
+      "slug": "herbert-a-simon",
+      "path": "units/persons/herbert-a-simon.md",
+      "type": "person",
+      "title": "赫伯特·西蒙（Herbert A Simon）"
+    },
+    {
       "slug": "herbert-bayer",
       "path": "units/persons/herbert-bayer.md",
       "type": "person",
@@ -12895,6 +13610,12 @@
       "path": "units/persons/herbert-read.md",
       "type": "person",
       "title": "赫博特·瑞德（Herbert Read）"
+    },
+    {
+      "slug": "herbert-simon",
+      "path": "units/persons/herbert-simon.md",
+      "type": "person",
+      "title": "赫伯特·西蒙（Herbert Simon）"
     },
     {
       "slug": "herbert-stone",
@@ -12999,6 +13720,12 @@
       "title": "堀野正雄（Horino Masao）"
     },
     {
+      "slug": "horst-rittel",
+      "path": "units/persons/horst-rittel.md",
+      "type": "person",
+      "title": "霍斯特·里特尔（Horst Rittel）"
+    },
+    {
       "slug": "howard-aiken",
       "path": "units/persons/howard-aiken.md",
       "type": "person",
@@ -13053,6 +13780,12 @@
       "title": "雨果·容克斯（Hugo Junkers）"
     },
     {
+      "slug": "iain-macrury",
+      "path": "units/persons/iain-macrury.md",
+      "type": "person",
+      "title": "伊恩·麦克鲁里（Iain MacRury）"
+    },
+    {
       "slug": "ibn-muqlah",
       "path": "units/persons/ibn-muqlah.md",
       "type": "person",
@@ -13089,6 +13822,12 @@
       "title": "伊格纳西奥·甘布里多（Ignacio Cumplido）"
     },
     {
+      "slug": "igor-kopytoff",
+      "path": "units/persons/igor-kopytoff.md",
+      "type": "person",
+      "title": "伊戈尔·科皮托夫（Igor Kopytoff）"
+    },
+    {
       "slug": "igor-sikorsky",
       "path": "units/persons/igor-sikorsky.md",
       "type": "person",
@@ -13105,6 +13844,12 @@
       "path": "units/persons/ilonka-karasz.md",
       "type": "person",
       "title": "伊隆卡·卡拉兹（Ilonka Karasz）"
+    },
+    {
+      "slug": "imre-lakatos",
+      "path": "units/persons/imre-lakatos.md",
+      "type": "person",
+      "title": "伊姆雷·拉卡托斯（Imre Lakatos）"
     },
     {
       "slug": "ingalls-kimball",
@@ -13203,10 +13948,22 @@
       "title": "J.C. 莱恩德克（J.C. Leyendecker）"
     },
     {
+      "slug": "j-c",
+      "path": "units/persons/j-c.md",
+      "type": "person",
+      "title": "J C 琼斯"
+    },
+    {
       "slug": "j-d-kelly",
       "path": "units/persons/j-d-kelly.md",
       "type": "person",
       "title": "J.D.凯利（J.D. Kelly）"
+    },
+    {
+      "slug": "j-e",
+      "path": "units/persons/j-e.md",
+      "type": "person",
+      "title": "J E 麦克佩克"
     },
     {
       "slug": "j-edward-hamilton",
@@ -13225,6 +13982,12 @@
       "path": "units/persons/j-george-stickley.md",
       "type": "person",
       "title": "J.乔治·斯蒂克利（J. George Stickley）"
+    },
+    {
+      "slug": "j-h-plumb",
+      "path": "units/persons/j-h-plumb.md",
+      "type": "person",
+      "title": "J·H·普拉姆（J. H. Plumb）"
     },
     {
       "slug": "j-howard-miller",
@@ -13479,10 +14242,22 @@
       "title": "简·阿德里安·梅西耶（Jean Adrian Mercier）"
     },
     {
+      "slug": "jean-baudrillard",
+      "path": "units/persons/jean-baudrillard.md",
+      "type": "person",
+      "title": "让·鲍德里亚（Jean Baudrillard）"
+    },
+    {
       "slug": "jean-carlu",
       "path": "units/persons/jean-carlu.md",
       "type": "person",
       "title": "让·卡吕（Jean Carlu）"
+    },
+    {
+      "slug": "jean-christophe-agnew",
+      "path": "units/persons/jean-christophe-agnew.md",
+      "type": "person",
+      "title": "让-克里斯托夫·阿格纽（Jean-Christophe Agnew）"
     },
     {
       "slug": "jean-demachy",
@@ -13515,6 +14290,12 @@
       "title": "让·泰龙（Jean Talon）"
     },
     {
+      "slug": "jeffrey-l-meikle",
+      "path": "units/persons/jeffrey-l-meikle.md",
+      "type": "person",
+      "title": "杰弗里·L·米克尔（Jeffrey L. Meikle）"
+    },
+    {
       "slug": "jeffrey-meikle",
       "path": "units/persons/jeffrey-meikle.md",
       "type": "person",
@@ -13527,10 +14308,34 @@
       "title": "J.E.H. 麦克唐纳（J.E.H. MacDonald）"
     },
     {
+      "slug": "jennifer-scanlon",
+      "path": "units/persons/jennifer-scanlon.md",
+      "type": "person",
+      "title": "珍妮弗·斯坎伦（Jennifer Scanlon）"
+    },
+    {
+      "slug": "jenny-tobias",
+      "path": "units/persons/jenny-tobias.md",
+      "type": "person",
+      "title": "珍妮·托拜厄斯（Jenny Tobias）"
+    },
+    {
+      "slug": "jeremy-aynsley",
+      "path": "units/persons/jeremy-aynsley.md",
+      "type": "person",
+      "title": "杰里米·安斯利（Jeremy Aynsley）"
+    },
+    {
       "slug": "jethro-wood",
       "path": "units/persons/jethro-wood.md",
       "type": "person",
       "title": "杰斯罗·伍德（Jethro Wood）"
+    },
+    {
+      "slug": "jill-seddon",
+      "path": "units/persons/jill-seddon.md",
+      "type": "person",
+      "title": "吉尔·塞登（Jill Seddon）"
     },
     {
       "slug": "joao-vi",
@@ -13593,6 +14398,12 @@
       "title": "约翰·A.麦克唐纳（John A. MacDonald）"
     },
     {
+      "slug": "john-a-walker",
+      "path": "units/persons/john-a-walker.md",
+      "type": "person",
+      "title": "约翰·A·沃克（John A. Walker）"
+    },
+    {
       "slug": "john-allanson",
       "path": "units/persons/john-allanson.md",
       "type": "person",
@@ -13639,6 +14450,12 @@
       "path": "units/persons/john-bengough.md",
       "type": "person",
       "title": "约翰·本戈（John Bengough）"
+    },
+    {
+      "slug": "john-brewer",
+      "path": "units/persons/john-brewer.md",
+      "type": "person",
+      "title": "约翰·布鲁尔（John Brewer）"
     },
     {
       "slug": "john-calvin-moss",
@@ -13821,6 +14638,12 @@
       "title": "约翰·萨廷（John Sartain）"
     },
     {
+      "slug": "john-thackara",
+      "path": "units/persons/john-thackara.md",
+      "type": "person",
+      "title": "约翰·萨克雷（John Thackara）"
+    },
+    {
       "slug": "john-tjaarda",
       "path": "units/persons/john-tjaarda.md",
       "type": "person",
@@ -13855,6 +14678,18 @@
       "path": "units/persons/jonathan-goble.md",
       "type": "person",
       "title": "乔纳森·戈布尔（Jonathan Goble）"
+    },
+    {
+      "slug": "jonathan-woodham",
+      "path": "units/persons/jonathan-woodham.md",
+      "type": "person",
+      "title": "乔纳森·伍德姆（Jonathan Woodham）"
+    },
+    {
+      "slug": "jones",
+      "path": "units/persons/jones.md",
+      "type": "person",
+      "title": "J. 克里斯托弗·琼斯（J. Christopher Jones）"
     },
     {
       "slug": "jose-batlle-y-ordonez",
@@ -14055,6 +14890,18 @@
       "title": "胡安·维森特·戈麦斯（Juan Vicente Gómez）"
     },
     {
+      "slug": "judith-williamson",
+      "path": "units/persons/judith-williamson.md",
+      "type": "person",
+      "title": "朱迪思·威廉森（Judith Williamson）"
+    },
+    {
+      "slug": "judy-attfield",
+      "path": "units/persons/judy-attfield.md",
+      "type": "person",
+      "title": "朱迪·阿特菲尔德（Judy Attfield）"
+    },
+    {
       "slug": "jules-cheret",
       "path": "units/persons/jules-cheret.md",
       "type": "person",
@@ -14089,6 +14936,12 @@
       "path": "units/persons/julius-mihalik.md",
       "type": "person",
       "title": "尤利乌斯·米哈立克（Julius Mihalik）"
+    },
+    {
+      "slug": "jurgen-habermas",
+      "path": "units/persons/jurgen-habermas.md",
+      "type": "person",
+      "title": "尤尔根·哈贝马斯（Jürgen Habermas）"
     },
     {
       "slug": "justice-mahadev-govind-ranade",
@@ -14137,6 +14990,12 @@
       "path": "units/persons/kandinsky.md",
       "type": "person",
       "title": "康丁斯基（Kandinsky）"
+    },
+    {
+      "slug": "karen-harvey",
+      "path": "units/persons/karen-harvey.md",
+      "type": "person",
+      "title": "卡伦·哈维（Karen Harvey）"
     },
     {
       "slug": "karl-benz",
@@ -14193,6 +15052,12 @@
       "title": "坂田俊雄（Kataoka Toshiro）"
     },
     {
+      "slug": "kate-forde",
+      "path": "units/persons/kate-forde.md",
+      "type": "person",
+      "title": "凯特·福德（Kate Forde）"
+    },
+    {
       "slug": "kathe-kollwitz",
       "path": "units/persons/kathe-kollwitz.md",
       "type": "person",
@@ -14233,6 +15098,12 @@
       "path": "units/persons/kawai-kanjiro.md",
       "type": "person",
       "title": "河井宽次郎（Kawai Kanjiro）"
+    },
+    {
+      "slug": "keith-negus",
+      "path": "units/persons/keith-negus.md",
+      "type": "person",
+      "title": "基思·内格斯（Keith Negus）"
     },
     {
       "slug": "keller-strem",
@@ -14397,6 +15268,12 @@
       "title": "关蕙农（Kwan Wai Nung）"
     },
     {
+      "slug": "l-j",
+      "path": "units/persons/l-j.md",
+      "type": "person",
+      "title": "L J 马奇"
+    },
+    {
       "slug": "ladislav-sutnar",
       "path": "units/persons/ladislav-sutnar.md",
       "type": "person",
@@ -14425,6 +15302,12 @@
       "path": "units/persons/laura-fry.md",
       "type": "person",
       "title": "劳拉·弗莱（Laura Fry）"
+    },
+    {
+      "slug": "laurel-thatcher-ulrich",
+      "path": "units/persons/laurel-thatcher-ulrich.md",
+      "type": "person",
+      "title": "劳雷尔·撒切尔·乌尔里希（Laurel Thatcher Ulrich）"
     },
     {
       "slug": "lavochkin",
@@ -14577,6 +15460,12 @@
       "title": "利文斯顿·“跳”·霍普金斯（Livingston）"
     },
     {
+      "slug": "liz-mcfall",
+      "path": "units/persons/liz-mcfall.md",
+      "type": "person",
+      "title": "莉兹·麦克福尔（Liz McFall）"
+    },
+    {
       "slug": "loja-saarinen",
       "path": "units/persons/loja-saarinen.md",
       "type": "person",
@@ -14611,6 +15500,12 @@
       "path": "units/persons/lord-northcliffe.md",
       "type": "person",
       "title": "洛德·诺斯克利夫（Lord Northcliffe）"
+    },
+    {
+      "slug": "lord-reilly",
+      "path": "units/persons/lord-reilly.md",
+      "type": "person",
+      "title": "赖利勋爵（Lord Reilly）"
     },
     {
       "slug": "louis-braille",
@@ -14737,6 +15632,12 @@
       "path": "units/persons/lurelle-guild.md",
       "type": "person",
       "title": "卢瑞利·吉尔德（Lurelle Guild）"
+    },
+    {
+      "slug": "m-j",
+      "path": "units/persons/m-j.md",
+      "type": "person",
+      "title": "M J 弗伦奇"
     },
     {
       "slug": "m-v-dhurandhar",
@@ -14949,6 +15850,24 @@
       "title": "马丁·鲍曼（Martin Bormann）"
     },
     {
+      "slug": "martin-daunton",
+      "path": "units/persons/martin-daunton.md",
+      "type": "person",
+      "title": "马丁·道顿（Martin Daunton）"
+    },
+    {
+      "slug": "mary-douglas",
+      "path": "units/persons/mary-douglas.md",
+      "type": "person",
+      "title": "玛丽·道格拉斯（Mary Douglas）"
+    },
+    {
+      "slug": "mary-guyatt",
+      "path": "units/persons/mary-guyatt.md",
+      "type": "person",
+      "title": "玛丽·盖亚特（Mary Guyatt）"
+    },
+    {
       "slug": "mary-jean-smith-madigan",
       "path": "units/persons/mary-jean-smith-madigan.md",
       "type": "person",
@@ -14959,6 +15878,12 @@
       "path": "units/persons/mary-wright.md",
       "type": "person",
       "title": "玛丽·赖特（Mary Wright）"
+    },
+    {
+      "slug": "masterman",
+      "path": "units/persons/masterman.md",
+      "type": "person",
+      "title": "马斯特曼（Masterman）"
     },
     {
       "slug": "mathew-boulton",
@@ -14989,6 +15914,12 @@
       "path": "units/persons/matthew-digby-wyatt.md",
       "type": "person",
       "title": "马修·迪格比·怀特（Matthew Digby Wyatt）"
+    },
+    {
+      "slug": "matthew-hilton",
+      "path": "units/persons/matthew-hilton.md",
+      "type": "person",
+      "title": "马修·希尔顿（Matthew Hilton）"
     },
     {
       "slug": "matthew-liebowitz",
@@ -15075,10 +16006,22 @@
       "title": "明治天皇（Meiji）"
     },
     {
+      "slug": "melvin-webber",
+      "path": "units/persons/melvin-webber.md",
+      "type": "person",
+      "title": "梅尔文·韦伯（Melvin Webber）"
+    },
+    {
       "slug": "merle-armitage",
       "path": "units/persons/merle-armitage.md",
       "type": "person",
       "title": "梅尔·阿米蒂奇（Merle Armitage）"
+    },
+    {
+      "slug": "mica-nava",
+      "path": "units/persons/mica-nava.md",
+      "type": "person",
+      "title": "米卡·纳瓦（Mica Nava）"
     },
     {
       "slug": "michael-ettema",
@@ -15093,10 +16036,22 @@
       "title": "迈克尔·法拉第（Michael Faraday）"
     },
     {
+      "slug": "michel-foucault",
+      "path": "units/persons/michel-foucault.md",
+      "type": "person",
+      "title": "米歇尔·福柯（Michel Foucault）"
+    },
+    {
       "slug": "michel-jacquot",
       "path": "units/persons/michel-jacquot.md",
       "type": "person",
       "title": "米歇尔·贾科特（Michel Jacquot）"
+    },
+    {
+      "slug": "michelle-jones",
+      "path": "units/persons/michelle-jones.md",
+      "type": "person",
+      "title": "米歇尔·琼斯（Michelle Jones）"
     },
     {
       "slug": "mies-van-der-rohe",
@@ -15195,6 +16150,12 @@
       "title": "莫霍利-纳吉（Moholy-Nagy）"
     },
     {
+      "slug": "monica-obniski",
+      "path": "units/persons/monica-obniski.md",
+      "type": "person",
+      "title": "莫妮卡·奥布尼斯基（Monica Obniski）"
+    },
+    {
       "slug": "monroe-wheeler",
       "path": "units/persons/monroe-wheeler.md",
       "type": "person",
@@ -15235,6 +16196,12 @@
       "path": "units/persons/mustafa-kemal-ataturk.md",
       "type": "person",
       "title": "穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）"
+    },
+    {
+      "slug": "n-whitehead",
+      "path": "units/persons/n-whitehead.md",
+      "type": "person",
+      "title": "阿尔弗雷德·诺思·怀特黑德（N Whitehead）"
     },
     {
       "slug": "naito-haruji",
@@ -15297,6 +16264,12 @@
       "title": "纳扎尔·费奥多罗维奇（Nazar Fyodorovich）"
     },
     {
+      "slug": "neil-mckendrick",
+      "path": "units/persons/neil-mckendrick.md",
+      "type": "person",
+      "title": "尼尔·麦克肯德里克（Neil McKendrick）"
+    },
+    {
       "slug": "nelson-rockefeller",
       "path": "units/persons/nelson-rockefeller.md",
       "type": "person",
@@ -15343,6 +16316,18 @@
       "path": "units/persons/nicolas-musabiki.md",
       "type": "person",
       "title": "尼古拉斯·穆萨卡比（Nicolas Musabiki）"
+    },
+    {
+      "slug": "nigel-cross",
+      "path": "units/persons/nigel-cross.md",
+      "type": "person",
+      "title": "奈杰尔·克罗斯（Nigel Cross）"
+    },
+    {
+      "slug": "nigel-whiteley",
+      "path": "units/persons/nigel-whiteley.md",
+      "type": "person",
+      "title": "奈杰尔·怀特利（Nigel Whiteley）"
     },
     {
       "slug": "nikola-tesla",
@@ -15567,6 +16552,12 @@
       "title": "欧文·M.斯克尔顿（Owen M. Skelton）"
     },
     {
+      "slug": "p-h",
+      "path": "units/persons/p-h.md",
+      "type": "person",
+      "title": "P H 莱文"
+    },
+    {
       "slug": "p-m-s-blackett",
       "path": "units/persons/p-m-s-blackett.md",
       "type": "person",
@@ -15591,6 +16582,12 @@
       "title": "巴勃罗·奥希金斯（Pablo O'Higgins）"
     },
     {
+      "slug": "pahl",
+      "path": "units/persons/pahl.md",
+      "type": "person",
+      "title": "G. 帕尔（G. Pahl）"
+    },
+    {
       "slug": "panchanan-karmakar",
       "path": "units/persons/panchanan-karmakar.md",
       "type": "person",
@@ -15601,6 +16598,12 @@
       "path": "units/persons/pat-keely.md",
       "type": "person",
       "title": "帕特·凯利（Pat Keely）"
+    },
+    {
+      "slug": "pat-kirkham",
+      "path": "units/persons/pat-kirkham.md",
+      "type": "person",
+      "title": "帕特·柯克汉姆（Pat Kirkham）"
     },
     {
       "slug": "patrick-henry-reason",
@@ -15621,6 +16624,12 @@
       "title": "保罗·杜梅（Paul Doumer）"
     },
     {
+      "slug": "paul-du-gay",
+      "path": "units/persons/paul-du-gay.md",
+      "type": "person",
+      "title": "保罗·杜盖（Paul du Gay）"
+    },
+    {
       "slug": "paul-fitts",
       "path": "units/persons/paul-fitts.md",
       "type": "person",
@@ -15637,6 +16646,12 @@
       "path": "units/persons/paul-george-lawler.md",
       "type": "person",
       "title": "保罗·乔治·劳勒（Paul George Lawler）"
+    },
+    {
+      "slug": "paul-jobling",
+      "path": "units/persons/paul-jobling.md",
+      "type": "person",
+      "title": "保罗·乔布林（Paul Jobling）"
     },
     {
       "slug": "paul-johnson",
@@ -15777,6 +16792,12 @@
       "title": "菲尔·巴顿（Phil Patton）"
     },
     {
+      "slug": "philip-johnson",
+      "path": "units/persons/philip-johnson.md",
+      "type": "person",
+      "title": "菲利普·约翰逊（Philip Johnson）"
+    },
+    {
       "slug": "philip-meggs",
       "path": "units/persons/philip-meggs.md",
       "type": "person",
@@ -15825,10 +16846,22 @@
       "title": "拜占庭的菲隆（Philon of Byzantium）"
     },
     {
+      "slug": "piaget",
+      "path": "units/persons/piaget.md",
+      "type": "person",
+      "title": "让·皮亚杰（Piaget）"
+    },
+    {
       "slug": "picasso",
       "path": "units/persons/picasso.md",
       "type": "person",
       "title": "毕加索（Picasso）"
+    },
+    {
+      "slug": "pierre-bourdieu",
+      "path": "units/persons/pierre-bourdieu.md",
+      "type": "person",
+      "title": "皮埃尔·布迪厄（Pierre Bourdieu）"
     },
     {
       "slug": "pierre-jeanneret",
@@ -15891,6 +16924,12 @@
       "title": "波尔弗里·克雷洛夫（Porfiry Krylov）"
     },
     {
+      "slug": "porter",
+      "path": "units/persons/porter.md",
+      "type": "person",
+      "title": "W. 波特（W. Porter）"
+    },
+    {
       "slug": "poul-henningsen",
       "path": "units/persons/poul-henningsen.md",
       "type": "person",
@@ -15901,6 +16940,12 @@
       "path": "units/persons/pramathanath-bose.md",
       "type": "person",
       "title": "帕拉马森纳·博斯（Pramathanath Bose）"
+    },
+    {
+      "slug": "pugh",
+      "path": "units/persons/pugh.md",
+      "type": "person",
+      "title": "S. 皮尤（S. Pugh）"
     },
     {
       "slug": "qian-juntao",
@@ -15943,6 +16988,12 @@
       "path": "units/persons/r-m-wanzer.md",
       "type": "person",
       "title": "R.M.万纳（R.M. Wanzer）"
+    },
+    {
+      "slug": "r-s-peters",
+      "path": "units/persons/r-s-peters.md",
+      "type": "person",
+      "title": "理查德·彼得斯（R S Peters）"
     },
     {
       "slug": "rafael-mendes-de-carvalho",
@@ -16041,6 +17092,12 @@
       "title": "雷蒙德·索尼耶（Raymond Saulnier）"
     },
     {
+      "slug": "regina-lee-blaszczyk",
+      "path": "units/persons/regina-lee-blaszczyk.md",
+      "type": "person",
+      "title": "雷吉娜·李·布拉什奇克（Regina Lee Blaszczyk）"
+    },
+    {
       "slug": "reginald-guy-cowan",
       "path": "units/persons/reginald-guy-cowan.md",
       "type": "person",
@@ -16077,10 +17134,22 @@
       "title": "鲁本·黑利（Reuben Haley）"
     },
     {
+      "slug": "reyner-banham",
+      "path": "units/persons/reyner-banham.md",
+      "type": "person",
+      "title": "雷纳·班纳姆（Reyner Banham）"
+    },
+    {
       "slug": "reza-shah",
       "path": "units/persons/reza-shah.md",
       "type": "person",
       "title": "礼萨·沙·巴列维（Reza Shah Pahlavi）"
+    },
+    {
+      "slug": "rhoda-garrett",
+      "path": "units/persons/rhoda-garrett.md",
+      "type": "person",
+      "title": "罗达·加勒特（Rhoda Garrett）"
     },
     {
       "slug": "richard-arkwright",
@@ -16117,6 +17186,12 @@
       "path": "units/persons/richard-hoe.md",
       "type": "person",
       "title": "理查德·霍（Richard Hoe）"
+    },
+    {
+      "slug": "richard-hoggart",
+      "path": "units/persons/richard-hoggart.md",
+      "type": "person",
+      "title": "理查德·霍加特（Richard Hoggart）"
     },
     {
       "slug": "richard-jordan-gatling",
@@ -16299,6 +17374,12 @@
       "title": "罗杰·库里亚德（Roger Couillard）"
     },
     {
+      "slug": "roland-barthes",
+      "path": "units/persons/roland-barthes.md",
+      "type": "person",
+      "title": "罗兰·巴特（Roland Barthes）"
+    },
+    {
       "slug": "roland-hugon",
       "path": "units/persons/roland-hugon.md",
       "type": "person",
@@ -16327,6 +17408,12 @@
       "path": "units/persons/rowena-reed.md",
       "type": "person",
       "title": "罗威娜·里德（Rowena Reed）"
+    },
+    {
+      "slug": "roy-porter",
+      "path": "units/persons/roy-porter.md",
+      "type": "person",
+      "title": "罗伊·波特（Roy Porter）"
     },
     {
       "slug": "roy-sheldon",
@@ -16387,6 +17474,12 @@
       "path": "units/persons/ruth-schwarz-cowan.md",
       "type": "person",
       "title": "露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）"
+    },
+    {
+      "slug": "s-a",
+      "path": "units/persons/s-a.md",
+      "type": "person",
+      "title": "S A 格雷戈里"
     },
     {
       "slug": "sakakura-junzo",
@@ -16477,6 +17570,12 @@
       "path": "units/persons/sawa-reika.md",
       "type": "person",
       "title": "泽令花（Sawa Reika）"
+    },
+    {
+      "slug": "sean-nixon",
+      "path": "units/persons/sean-nixon.md",
+      "type": "person",
+      "title": "肖恩·尼克松（Sean Nixon）"
     },
     {
       "slug": "sen-rikyu",
@@ -16599,6 +17698,12 @@
       "title": "斯坦利·莫里森（Stanley Morison）"
     },
     {
+      "slug": "stephen-bayley",
+      "path": "units/persons/stephen-bayley.md",
+      "type": "person",
+      "title": "斯蒂芬·贝利（Stephen Bayley）"
+    },
+    {
       "slug": "stephen-tallents",
       "path": "units/persons/stephen-tallents.md",
       "type": "person",
@@ -16617,10 +17722,28 @@
       "title": "史蒂芬·米森（Steven Mithen）"
     },
     {
+      "slug": "strzalecki",
+      "path": "units/persons/strzalecki.md",
+      "type": "person",
+      "title": "A. 斯特扎莱茨基（A. Strzalecki）"
+    },
+    {
       "slug": "stuart-chase",
       "path": "units/persons/stuart-chase.md",
       "type": "person",
       "title": "斯图尔特·蔡斯（Stuart Chase）"
+    },
+    {
+      "slug": "stuart-ewen",
+      "path": "units/persons/stuart-ewen.md",
+      "type": "person",
+      "title": "斯图亚特·尤恩（Stuart Ewen）"
+    },
+    {
+      "slug": "stuart-hall",
+      "path": "units/persons/stuart-hall.md",
+      "type": "person",
+      "title": "斯图亚特·霍尔（Stuart Hall）"
     },
     {
       "slug": "stuart-macrae",
@@ -16651,6 +17774,12 @@
       "path": "units/persons/susan-carter.md",
       "type": "person",
       "title": "苏珊·卡特（Susan Carter）"
+    },
+    {
+      "slug": "susan-sellers",
+      "path": "units/persons/susan-sellers.md",
+      "type": "person",
+      "title": "苏珊·塞勒斯（Susan Sellers）"
     },
     {
       "slug": "suzuki-harunobu",
@@ -16719,6 +17848,12 @@
       "title": "竹由川（Takei Katsuo）"
     },
     {
+      "slug": "tanya-harrod",
+      "path": "units/persons/tanya-harrod.md",
+      "type": "person",
+      "title": "坦娅·哈罗德（Tanya Harrod）"
+    },
+    {
       "slug": "tao-yuanqing",
       "path": "units/persons/tao-yuanqing.md",
       "type": "person",
@@ -16729,6 +17864,12 @@
       "path": "units/persons/term.md",
       "type": "person",
       "title": "塞尔维亚民族主义者（term）"
+    },
+    {
+      "slug": "terry-smith",
+      "path": "units/persons/terry-smith.md",
+      "type": "person",
+      "title": "特里·史密斯（Terry Smith）"
     },
     {
       "slug": "tetsuomi",
@@ -16833,6 +17974,12 @@
       "title": "托马斯·英斯基普（Thomas Inskip）"
     },
     {
+      "slug": "thomas-kuhn",
+      "path": "units/persons/thomas-kuhn.md",
+      "type": "person",
+      "title": "托马斯·库恩（Thomas Kuhn）"
+    },
+    {
       "slug": "thomas-livingstone-mitchell",
       "path": "units/persons/thomas-livingstone-mitchell.md",
       "type": "person",
@@ -16893,6 +18040,12 @@
       "title": "亨利·蒂泽德（Tizard）"
     },
     {
+      "slug": "tjalve",
+      "path": "units/persons/tjalve.md",
+      "type": "person",
+      "title": "E. 查尔维（E. Tjalve）"
+    },
+    {
       "slug": "tobias-moss",
       "path": "units/persons/tobias-moss.md",
       "type": "person",
@@ -16927,6 +18080,12 @@
       "path": "units/persons/tommy-flowers.md",
       "type": "person",
       "title": "汤米·弗劳斯（Tommy Flowers）"
+    },
+    {
+      "slug": "tony-fry",
+      "path": "units/persons/tony-fry.md",
+      "type": "person",
+      "title": "托尼·弗莱（Tony Fry）"
     },
     {
       "slug": "tsuda-shinobu",
@@ -17079,6 +18238,12 @@
       "title": "维塔利·格拉乔夫（Vitaly Grachev）"
     },
     {
+      "slug": "viviana-narotsky",
+      "path": "units/persons/viviana-narotsky.md",
+      "type": "person",
+      "title": "维维安娜·纳罗茨基（Viviana Narotsky）"
+    },
+    {
       "slug": "vladimir-denisovsky",
       "path": "units/persons/vladimir-denisovsky.md",
       "type": "person",
@@ -17095,6 +18260,12 @@
       "path": "units/persons/vladimir-gorbunov.md",
       "type": "person",
       "title": "弗拉基米尔·戈尔博诺夫（Vladimir Gorbunov）"
+    },
+    {
+      "slug": "vladimir-hubka",
+      "path": "units/persons/vladimir-hubka.md",
+      "type": "person",
+      "title": "弗拉基米尔·胡布卡（Vladimir Hubka）"
     },
     {
       "slug": "vladimir-lenin",
@@ -17143,6 +18314,12 @@
       "path": "units/persons/w-e-b-dubois.md",
       "type": "person",
       "title": "W.E.B.杜波依斯（W.E.B. DuBois）"
+    },
+    {
+      "slug": "w-e",
+      "path": "units/persons/w-e.md",
+      "type": "person",
+      "title": "W. E. 埃德尔（W. E. Eder）"
     },
     {
       "slug": "w-j-linton",
@@ -17203,6 +18380,12 @@
       "path": "units/persons/walter-baermann.md",
       "type": "person",
       "title": "沃尔特·贝尔曼（Walter Baermann）"
+    },
+    {
+      "slug": "walter-benjamin",
+      "path": "units/persons/walter-benjamin.md",
+      "type": "person",
+      "title": "瓦尔特·本雅明（Walter Benjamin）"
     },
     {
       "slug": "walter-chrysler",
@@ -17815,6 +18998,12 @@
       "path": "units/places/berlin.md",
       "type": "place",
       "title": "柏林（Berlin）"
+    },
+    {
+      "slug": "birmingham",
+      "path": "units/places/birmingham.md",
+      "type": "place",
+      "title": "伯明翰（Birmingham）"
     },
     {
       "slug": "canada",
@@ -22215,6 +23404,12 @@
       "title": "伊朗（Iran）"
     },
     {
+      "slug": "italy",
+      "path": "units/places/italy.md",
+      "type": "place",
+      "title": "意大利（Italy）"
+    },
+    {
       "slug": "japan",
       "path": "units/places/japan.md",
       "type": "place",
@@ -22239,6 +23434,12 @@
       "title": "黎巴嫩（Lebanon）"
     },
     {
+      "slug": "london",
+      "path": "units/places/london.md",
+      "type": "place",
+      "title": "伦敦（London）"
+    },
+    {
       "slug": "mesopotamia",
       "path": "units/places/mesopotamia.md",
       "type": "place",
@@ -22249,6 +23450,18 @@
       "path": "units/places/mexico.md",
       "type": "place",
       "title": "墨西哥（Mexico）"
+    },
+    {
+      "slug": "milan",
+      "path": "units/places/milan.md",
+      "type": "place",
+      "title": "米兰（Milan）"
+    },
+    {
+      "slug": "milton-keynes",
+      "path": "units/places/milton-keynes.md",
+      "type": "place",
+      "title": "米尔顿凯恩斯（Milton Keynes）"
     },
     {
       "slug": "netherlands",
@@ -22321,6 +23534,12 @@
       "path": "units/places/turkey.md",
       "type": "place",
       "title": "土耳其（Turkey）"
+    },
+    {
+      "slug": "uk",
+      "path": "units/places/uk.md",
+      "type": "place",
+      "title": "英国（UK）"
     },
     {
       "slug": "united-kingdom",
@@ -25809,6 +27028,18 @@
       "title": "魏玛共和国（Weimar Republic）"
     },
     {
+      "slug": "advertising-and-marketing",
+      "path": "units/procedures/advertising-and-marketing.md",
+      "type": "procedure",
+      "title": "广告与营销（advertising and marketing）"
+    },
+    {
+      "slug": "apprenticeship",
+      "path": "units/procedures/apprenticeship.md",
+      "type": "procedure",
+      "title": "学徒制学习（apprenticeship）"
+    },
+    {
       "slug": "bronze-piece-mold-casting",
       "path": "units/procedures/bronze-piece-mold-casting.md",
       "type": "procedure",
@@ -26847,10 +28078,52 @@
       "title": "宣传（ch37-procedure-967）"
     },
     {
+      "slug": "close-reading",
+      "path": "units/procedures/close-reading.md",
+      "type": "procedure",
+      "title": "细读（close reading）"
+    },
+    {
+      "slug": "connoisseurship-practice",
+      "path": "units/procedures/connoisseurship-practice.md",
+      "type": "procedure",
+      "title": "鉴赏/鉴定操作（connoisseurship practice）"
+    },
+    {
+      "slug": "craft-copying",
+      "path": "units/procedures/craft-copying.md",
+      "type": "procedure",
+      "title": "工艺设计的复制过程（craft copying）"
+    },
+    {
       "slug": "cuneiform-writing",
       "path": "units/procedures/cuneiform-writing.md",
       "type": "procedure",
       "title": "楔形文字书写（Cuneiform writing）"
+    },
+    {
+      "slug": "design-method-2",
+      "path": "units/procedures/design-method-2.md",
+      "type": "procedure",
+      "title": "设计方法（design method）"
+    },
+    {
+      "slug": "design-process",
+      "path": "units/procedures/design-process.md",
+      "type": "procedure",
+      "title": "设计过程（design process）"
+    },
+    {
+      "slug": "designing",
+      "path": "units/procedures/designing.md",
+      "type": "procedure",
+      "title": "设计过程 / 设计行为（designing）"
+    },
+    {
+      "slug": "ethnographic-techniques",
+      "path": "units/procedures/ethnographic-techniques.md",
+      "type": "procedure",
+      "title": "民族志方法（ethnographic techniques）"
     },
     {
       "slug": "exhibition-design",
@@ -26913,6 +28186,24 @@
       "title": "平版印刷（Lithography）"
     },
     {
+      "slug": "management-decision-making-techniques",
+      "path": "units/procedures/management-decision-making-techniques.md",
+      "type": "procedure",
+      "title": "管理决策技术（management decision-making techniques）"
+    },
+    {
+      "slug": "manufacture",
+      "path": "units/procedures/manufacture.md",
+      "type": "procedure",
+      "title": "制造/生产（manufacture）"
+    },
+    {
+      "slug": "modelling-2",
+      "path": "units/procedures/modelling-2.md",
+      "type": "procedure",
+      "title": "建模 / 模式生成 / 综合（modelling）"
+    },
+    {
       "slug": "modular-production",
       "path": "units/procedures/modular-production.md",
       "type": "procedure",
@@ -26923,6 +28214,12 @@
       "path": "units/procedures/movable-type-printing.md",
       "type": "procedure",
       "title": "活字印刷术（Movable type printing）"
+    },
+    {
+      "slug": "object-based-analysis",
+      "path": "units/procedures/object-based-analysis.md",
+      "type": "procedure",
+      "title": "基于对象的分析（object-based analysis）"
     },
     {
       "slug": "packaging-design",
@@ -26973,6 +28270,12 @@
       "title": "标准化生产（Standardized production）"
     },
     {
+      "slug": "systematic-design",
+      "path": "units/procedures/systematic-design.md",
+      "type": "procedure",
+      "title": "系统化设计（systematic design）"
+    },
+    {
       "slug": "type-design",
       "path": "units/procedures/type-design.md",
       "type": "procedure",
@@ -26985,6 +28288,12 @@
       "title": "夹层玻璃技法（verre doublé）"
     },
     {
+      "slug": "video-oral-history",
+      "path": "units/procedures/video-oral-history.md",
+      "type": "procedure",
+      "title": "影像口述史（video oral history）"
+    },
+    {
       "slug": "wheel-throwing",
       "path": "units/procedures/wheel-throwing.md",
       "type": "procedure",
@@ -26995,6 +28304,12 @@
       "path": "units/procedures/woodblock-printing.md",
       "type": "procedure",
       "title": "雕版印刷（Woodblock printing）"
+    },
+    {
+      "slug": "workshop-design-konstruction",
+      "path": "units/procedures/workshop-design-konstruction.md",
+      "type": "procedure",
+      "title": "设计构造工坊体系（Workshop Design Konstruction, WDK）"
     },
     {
       "slug": "a-h",
@@ -27021,10 +28336,22 @@
       "title": "《接受》宣言（Acceptera）"
     },
     {
+      "slug": "age-of-homespun",
+      "path": "units/publications/age-of-homespun.md",
+      "type": "publication",
+      "title": "《家纺时代》（The Age of Homespun）"
+    },
+    {
       "slug": "al-hilal",
       "path": "units/publications/al-hilal.md",
       "type": "publication",
       "title": "《新月》（Al-Hilal）"
+    },
+    {
+      "slug": "analysing-design-activity",
+      "path": "units/publications/analysing-design-activity.md",
+      "type": "publication",
+      "title": "《Analysing Design Activity》"
     },
     {
       "slug": "arbeiter-illustrierte-zeitung",
@@ -27043,6 +28370,18 @@
       "path": "units/publications/as-aventuras-de-ze-caipora.md",
       "type": "publication",
       "title": "As Aventuras de Zê Caipora"
+    },
+    {
+      "slug": "as-long-as-it-s-pink",
+      "path": "units/publications/as-long-as-it-s-pink.md",
+      "type": "publication",
+      "title": "《只要它是粉色》（As Long As It’s Pink）"
+    },
+    {
+      "slug": "avant-garde-design-and-the-law",
+      "path": "units/publications/avant-garde-design-and-the-law.md",
+      "type": "publication",
+      "title": "《先锋设计与法律：悬臂椅诉讼》（“Avant-Garde Design and the Law”）"
     },
     {
       "slug": "bauhaus-manifest-1919",
@@ -27069,6 +28408,30 @@
       "title": "《柏林画报》（Berliner Illustrirte Zeitung）"
     },
     {
+      "slug": "better-legs",
+      "path": "units/publications/better-legs.md",
+      "type": "publication",
+      "title": "《更好的腿：一战英国退伍军人的假肢》（“Better Legs”）"
+    },
+    {
+      "slug": "beyond-the-object-in-design",
+      "path": "units/publications/beyond-the-object-in-design.md",
+      "type": "publication",
+      "title": "《超越设计中的物》（“Beyond the Object in Design”）"
+    },
+    {
+      "slug": "beyond-the-pale",
+      "path": "units/publications/beyond-the-pale.md",
+      "type": "publication",
+      "title": "《书评：超越苍白》（“Beyond the pale”）"
+    },
+    {
+      "slug": "birth-of-a-consumer-society",
+      "path": "units/publications/birth-of-a-consumer-society.md",
+      "type": "publication",
+      "title": "《消费者社会的诞生》（The Birth of a Consumer Society）"
+    },
+    {
       "slug": "book-of-ingenuous-devices",
       "path": "units/publications/book-of-ingenuous-devices.md",
       "type": "publication",
@@ -27087,10 +28450,22 @@
       "title": "《死亡之书》（Book of the Dead）"
     },
     {
+      "slug": "buy-this-book",
+      "path": "units/publications/buy-this-book.md",
+      "type": "publication",
+      "title": "《买这本书》（Buy This Book）"
+    },
+    {
       "slug": "cabriao",
       "path": "units/publications/cabriao.md",
       "type": "publication",
       "title": "Cabrião"
+    },
+    {
+      "slug": "captains-of-consciousness",
+      "path": "units/publications/captains-of-consciousness.md",
+      "type": "publication",
+      "title": "《意识的总管》（Captains of Consciousness）"
     },
     {
       "slug": "caras-y-caretas",
@@ -30981,10 +32356,88 @@
       "title": "《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th-18th Centuries）"
     },
     {
+      "slug": "coming-up-for-air",
+      "path": "units/publications/coming-up-for-air.md",
+      "type": "publication",
+      "title": "《浮出水面：历史视角中的消费文化》（“Coming up for air”）"
+    },
+    {
+      "slug": "conceptual-design-for-engineers",
+      "path": "units/publications/conceptual-design-for-engineers.md",
+      "type": "publication",
+      "title": "《Conceptual Design for Engineers》"
+    },
+    {
+      "slug": "conference-on-design-methods",
+      "path": "units/publications/conference-on-design-methods.md",
+      "type": "publication",
+      "title": "《Conference on Design Methods》"
+    },
+    {
+      "slug": "consumer-society",
+      "path": "units/publications/consumer-society.md",
+      "type": "publication",
+      "title": "《消费社会》（The Consumer Society: Myths and Structures）"
+    },
+    {
+      "slug": "consumption-and-the-world-of-goods",
+      "path": "units/publications/consumption-and-the-world-of-goods.md",
+      "type": "publication",
+      "title": "《消费与物之世界》（Consumption and the World of Goods）"
+    },
+    {
+      "slug": "consumption",
+      "path": "units/publications/consumption.md",
+      "type": "publication",
+      "title": "《消费、接受、趣味》（“Consumption, Reception, Taste”）"
+    },
+    {
       "slug": "contrasts-pugin",
       "path": "units/publications/contrasts-pugin.md",
       "type": "publication",
       "title": "《对照》（Contrasts）"
+    },
+    {
+      "slug": "contributions-to-design-science",
+      "path": "units/publications/contributions-to-design-science.md",
+      "type": "publication",
+      "title": "《Contributions to Design Science: Praxeological Perspective》"
+    },
+    {
+      "slug": "cult-objects",
+      "path": "units/publications/cult-objects.md",
+      "type": "publication",
+      "title": "《邪典物》（Cult Objects）"
+    },
+    {
+      "slug": "cultural-biography-of-things",
+      "path": "units/publications/cultural-biography-of-things.md",
+      "type": "publication",
+      "title": "《物的文化传记》（“The Cultural Biography of Things”）"
+    },
+    {
+      "slug": "cultural-studies",
+      "path": "units/publications/cultural-studies.md",
+      "type": "publication",
+      "title": "《文化研究》（Cultural Studies）"
+    },
+    {
+      "slug": "culture-and-consumption-2",
+      "path": "units/publications/culture-and-consumption-2.md",
+      "type": "publication",
+      "title": "《文化与消费：商品文化意义结构运动的理论说明》（“Culture and Consumption: A Theoretical Account...”）"
+    },
+    {
+      "slug": "culture-and-consumption",
+      "path": "units/publications/culture-and-consumption.md",
+      "type": "publication",
+      "title": "《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities）"
+    },
+    {
+      "slug": "culture-of-fashion",
+      "path": "units/publications/culture-of-fashion.md",
+      "type": "publication",
+      "title": "《时尚文化》（The Culture of Fashion）"
     },
     {
       "slug": "das-englische-haus",
@@ -31011,16 +32464,142 @@
       "title": "《风格》（De Stijl magazine）"
     },
     {
+      "slug": "decoding-advertisements",
+      "path": "units/publications/decoding-advertisements.md",
+      "type": "publication",
+      "title": "《解码广告》（Decoding Advertisements）"
+    },
+    {
+      "slug": "decorators-may-be-compared-to-doctors",
+      "path": "units/publications/decorators-may-be-compared-to-doctors.md",
+      "type": "publication",
+      "title": "《“装饰师可比作医生”》（“Decorators May be Compared to Doctors”）"
+    },
+    {
+      "slug": "descriptive-models-of-design-activity",
+      "path": "units/publications/descriptive-models-of-design-activity.md",
+      "type": "publication",
+      "title": "《Descriptive Models of Design Activity》"
+    },
+    {
+      "slug": "design-after-modernism",
+      "path": "units/publications/design-after-modernism.md",
+      "type": "publication",
+      "title": "《现代主义之后的设计：超越物》（Design after Modernism: Beyond the Object）"
+    },
+    {
+      "slug": "design-and-the-domestic-persuader",
+      "path": "units/publications/design-and-the-domestic-persuader.md",
+      "type": "publication",
+      "title": "《设计与家庭劝说者》（“Design and the Domestic Persuader”）"
+    },
+    {
+      "slug": "design-and-the-modern-magazine-2",
+      "path": "units/publications/design-and-the-modern-magazine-2.md",
+      "type": "publication",
+      "title": "《导言》（Design and the Modern Magazine）"
+    },
+    {
+      "slug": "design-and-the-modern-magazine",
+      "path": "units/publications/design-and-the-modern-magazine.md",
+      "type": "publication",
+      "title": "《设计与现代杂志》（Design and the Modern Magazine）"
+    },
+    {
       "slug": "design-discourse",
       "path": "units/publications/design-discourse.md",
       "type": "publication",
       "title": "《设计论述》（Design Discourse）"
     },
     {
+      "slug": "design-history-and-the-history-of-design",
+      "path": "units/publications/design-history-and-the-history-of-design.md",
+      "type": "publication",
+      "title": "《设计史与设计史书写》（Design History and the History of Design）"
+    },
+    {
+      "slug": "design-history-australia",
+      "path": "units/publications/design-history-australia.md",
+      "type": "publication",
+      "title": "《澳大利亚设计史》（Design History Australia）"
+    },
+    {
+      "slug": "design-history-or-design-studies",
+      "path": "units/publications/design-history-or-design-studies.md",
+      "type": "publication",
+      "title": "《设计史还是设计研究？》（“Design History or Design Studies?”）"
+    },
+    {
+      "slug": "design-in-general-education",
+      "path": "units/publications/design-in-general-education.md",
+      "type": "publication",
+      "title": "《Design in general education》"
+    },
+    {
       "slug": "design-issues",
       "path": "units/publications/design-issues.md",
       "type": "publication",
       "title": "《设计问题》（Design Issues）"
+    },
+    {
+      "slug": "design-journal",
+      "path": "units/publications/design-journal.md",
+      "type": "publication",
+      "title": "《Design Journal》"
+    },
+    {
+      "slug": "design-method-and-scientific-method",
+      "path": "units/publications/design-method-and-scientific-method.md",
+      "type": "publication",
+      "title": "《Design Method and Scientific Method》"
+    },
+    {
+      "slug": "design-method",
+      "path": "units/publications/design-method.md",
+      "type": "publication",
+      "title": "《The Design Method》"
+    },
+    {
+      "slug": "design-methodology-and-design-methods",
+      "path": "units/publications/design-methodology-and-design-methods.md",
+      "type": "publication",
+      "title": "《Design Methodology and Design Methods》"
+    },
+    {
+      "slug": "design-methodology-and-relationships-with-science",
+      "path": "units/publications/design-methodology-and-relationships-with-science.md",
+      "type": "publication",
+      "title": "《Design Methodology and Relationships with Science》"
+    },
+    {
+      "slug": "design-science",
+      "path": "units/publications/design-science.md",
+      "type": "publication",
+      "title": "《Design Science》"
+    },
+    {
+      "slug": "design-studies",
+      "path": "units/publications/design-studies.md",
+      "type": "publication",
+      "title": "《Design Studies》"
+    },
+    {
+      "slug": "design",
+      "path": "units/publications/design.md",
+      "type": "publication",
+      "title": "《Design:Science:Method》"
+    },
+    {
+      "slug": "designers-and-design-goods",
+      "path": "units/publications/designers-and-design-goods.md",
+      "type": "publication",
+      "title": "《设计师与设计物：恰当的研究对象？》（“Designers and Design Goods: the Proper Objects of Study?”）"
+    },
+    {
+      "slug": "developments-in-design-methodology",
+      "path": "units/publications/developments-in-design-methodology.md",
+      "type": "publication",
+      "title": "《Developments in Design Methodology》"
     },
     {
       "slug": "diabo-coxo",
@@ -31041,6 +32620,18 @@
       "title": "《新版式》（Die Neue Typographie 1928）"
     },
     {
+      "slug": "dilemmas-in-a-general-theory-of-planning",
+      "path": "units/publications/dilemmas-in-a-general-theory-of-planning.md",
+      "type": "publication",
+      "title": "《Dilemmas in a General Theory of Planning》"
+    },
+    {
+      "slug": "distinction",
+      "path": "units/publications/distinction.md",
+      "type": "publication",
+      "title": "《区分》（Distinction）"
+    },
+    {
       "slug": "dp",
       "path": "units/publications/dp.md",
       "type": "publication",
@@ -31053,10 +32644,46 @@
       "title": "《梦溪笔谈》（Dream Pool Essays）"
     },
     {
+      "slug": "ecstasy-of-communication",
+      "path": "units/publications/ecstasy-of-communication.md",
+      "type": "publication",
+      "title": "《交流的狂喜》（“The Ecstasy of Communication”）"
+    },
+    {
+      "slug": "encoding",
+      "path": "units/publications/encoding.md",
+      "type": "publication",
+      "title": "《编码，解码》（“Encoding, Decoding”）"
+    },
+    {
+      "slug": "engineering-design-methods",
+      "path": "units/publications/engineering-design-methods.md",
+      "type": "publication",
+      "title": "《Engineering Design Methods》"
+    },
+    {
+      "slug": "engineering-design",
+      "path": "units/publications/engineering-design.md",
+      "type": "publication",
+      "title": "《Engineering Design》"
+    },
+    {
       "slug": "estridentista",
       "path": "units/publications/estridentista.md",
       "type": "publication",
       "title": "《Estridentista 运动》"
+    },
+    {
+      "slug": "exhibiting-modernity-through-the-lens-of-tradition",
+      "path": "units/publications/exhibiting-modernity-through-the-lens-of-tradition.md",
+      "type": "publication",
+      "title": "《通过传统之镜展示现代性》（“Exhibiting Modernity through the Lens of Tradition”）"
+    },
+    {
+      "slug": "feminism-and-youth-culture",
+      "path": "units/publications/feminism-and-youth-culture.md",
+      "type": "publication",
+      "title": "《女性主义与青年文化》（Feminism and Youth Culture）"
     },
     {
       "slug": "five-year-plan",
@@ -31095,10 +32722,22 @@
       "title": "《装饰法则》（The Grammar of Ornament）"
     },
     {
+      "slug": "grand-domestic-revolution",
+      "path": "units/publications/grand-domestic-revolution.md",
+      "type": "publication",
+      "title": "《家庭大革命》（The Grand Domestic Revolution）"
+    },
+    {
       "slug": "gutenberg-bible",
       "path": "units/publications/gutenberg-bible.md",
       "type": "publication",
       "title": "古腾堡《圣经》（Gutenberg Bible）"
+    },
+    {
+      "slug": "hiding-in-the-light",
+      "path": "units/publications/hiding-in-the-light.md",
+      "type": "publication",
+      "title": "《藏在光中》（Hiding in the Light）"
     },
     {
       "slug": "historia-general-sahagun",
@@ -31107,16 +32746,52 @@
       "title": "《新西班牙风物通志》（Historia General de las Cosas de Nueva España）"
     },
     {
+      "slug": "history-and-material-culture",
+      "path": "units/publications/history-and-material-culture.md",
+      "type": "publication",
+      "title": "《历史与物质文化》（History and Material Culture）"
+    },
+    {
+      "slug": "history-beyond-the-text",
+      "path": "units/publications/history-beyond-the-text.md",
+      "type": "publication",
+      "title": "《超越文本的历史》（History Beyond the Text）"
+    },
+    {
+      "slug": "history-from-things",
+      "path": "units/publications/history-from-things.md",
+      "type": "publication",
+      "title": "《从物看历史》（History from Things: Essays on Material Culture）"
+    },
+    {
       "slug": "history-of-design-1400-2000",
       "path": "units/publications/history-of-design-1400-2000.md",
       "type": "publication",
       "title": "《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）"
     },
     {
+      "slug": "history-of-modern-design",
+      "path": "units/publications/history-of-modern-design.md",
+      "type": "publication",
+      "title": "《现代设计史》（History of Modern Design）"
+    },
+    {
       "slug": "hobby-horse",
       "path": "units/publications/hobby-horse.md",
       "type": "publication",
       "title": "《木马》（Hobby Horse）"
+    },
+    {
+      "slug": "house-in-good-taste",
+      "path": "units/publications/house-in-good-taste.md",
+      "type": "publication",
+      "title": "《好品味之家》（The House in Good Taste）"
+    },
+    {
+      "slug": "how-my-thoughts-about-design-methods-have-changed-during-the-years",
+      "path": "units/publications/how-my-thoughts-about-design-methods-have-changed-during-the-years.md",
+      "type": "publication",
+      "title": "《How My Thoughts About Design Methods Have Changed During the Years》"
     },
     {
       "slug": "hp-2",
@@ -31131,10 +32806,40 @@
       "title": "《寻爱绮梦》（Hypnerotomachia Poliphili）"
     },
     {
+      "slug": "ideal-home-through-the-twentieth-century",
+      "path": "units/publications/ideal-home-through-the-twentieth-century.md",
+      "type": "publication",
+      "title": "《二十世纪理想家居》（The Ideal Home Through the Twentieth Century）"
+    },
+    {
+      "slug": "illuminations",
+      "path": "units/publications/illuminations.md",
+      "type": "publication",
+      "title": "《启示》（Illuminations）"
+    },
+    {
       "slug": "illustrated-london-news",
       "path": "units/publications/illustrated-london-news.md",
       "type": "publication",
       "title": "《伦敦新闻画报》（The Illustrated London News）"
+    },
+    {
+      "slug": "image-music-text",
+      "path": "units/publications/image-music-text.md",
+      "type": "publication",
+      "title": "《图像—音乐—文本》（Image-Music-Text）"
+    },
+    {
+      "slug": "imagining-consumers",
+      "path": "units/publications/imagining-consumers.md",
+      "type": "publication",
+      "title": "《想象消费者》（Imagining Consumers）"
+    },
+    {
+      "slug": "in-good-shape",
+      "path": "units/publications/in-good-shape.md",
+      "type": "publication",
+      "title": "《形态良好》（In Good Shape）"
     },
     {
       "slug": "industrial-art-of-the-nineteenth-century",
@@ -31147,6 +32852,12 @@
       "path": "units/publications/industrial-design.md",
       "type": "publication",
       "title": "《工业设计》（Industrial Design）"
+    },
+    {
+      "slug": "introduction-to-design-and-culture-2",
+      "path": "units/publications/introduction-to-design-and-culture-2.md",
+      "type": "publication",
+      "title": "《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present）"
     },
     {
       "slug": "introduction-to-design-and-culture",
@@ -31173,6 +32884,18 @@
       "title": "《设计史学报》（Journal of Design History）"
     },
     {
+      "slug": "journal-of-design-management",
+      "path": "units/publications/journal-of-design-management.md",
+      "type": "publication",
+      "title": "《Journal of Design Management》"
+    },
+    {
+      "slug": "journal-of-engineering-design",
+      "path": "units/publications/journal-of-engineering-design.md",
+      "type": "publication",
+      "title": "《Journal of Engineering Design》"
+    },
+    {
       "slug": "kaogongji",
       "path": "units/publications/kaogongji.md",
       "type": "publication",
@@ -31183,6 +32906,12 @@
       "path": "units/publications/kelmscott-chaucer.md",
       "type": "publication",
       "title": "《杰弗雷·乔叟作品集》凯尔姆斯哥特版（The Works of Geoffrey Chaucer, Kelmscott Press）"
+    },
+    {
+      "slug": "konstruktionswissenschaft",
+      "path": "units/publications/konstruktionswissenschaft.md",
+      "type": "publication",
+      "title": "《Konstruktionswissenschaft》"
     },
     {
       "slug": "koran",
@@ -31203,6 +32932,18 @@
       "title": "《La Démocratie du Sénégal》"
     },
     {
+      "slug": "languages-of-design",
+      "path": "units/publications/languages-of-design.md",
+      "type": "publication",
+      "title": "《Languages of Design》"
+    },
+    {
+      "slug": "learning-from-things",
+      "path": "units/publications/learning-from-things.md",
+      "type": "publication",
+      "title": "《向物学习》（Learning From Things）"
+    },
+    {
       "slug": "lef",
       "path": "units/publications/lef.md",
       "type": "publication",
@@ -31215,10 +32956,40 @@
       "title": "MA"
     },
     {
+      "slug": "machine-art",
+      "path": "units/publications/machine-art.md",
+      "type": "publication",
+      "title": "《机械艺术》（Machine Art）"
+    },
+    {
       "slug": "macunaima",
       "path": "units/publications/macunaima.md",
       "type": "publication",
       "title": "《Macunaíma》"
+    },
+    {
+      "slug": "make-room-for-tv",
+      "path": "units/publications/make-room-for-tv.md",
+      "type": "publication",
+      "title": "《为电视腾出空间》（Make Room for TV）"
+    },
+    {
+      "slug": "making-the-modern",
+      "path": "units/publications/making-the-modern.md",
+      "type": "publication",
+      "title": "《塑造现代》（Making the Modern: Industry, Art and Design in America）"
+    },
+    {
+      "slug": "material-culture-and-the-study-of-everyday-life",
+      "path": "units/publications/material-culture-and-the-study-of-everyday-life.md",
+      "type": "publication",
+      "title": "《物质文化与日常生活研究》（Material Culture and the Study of Everyday Life）"
+    },
+    {
+      "slug": "meaning-manufacture-and-movement-in-the-world-of-goods",
+      "path": "units/publications/meaning-manufacture-and-movement-in-the-world-of-goods.md",
+      "type": "publication",
+      "title": "《商品世界中的意义制造与流动》（“Meaning Manufacture and Movement in the World of Goods”）"
     },
     {
       "slug": "mechanike-syntaxis",
@@ -31239,10 +33010,40 @@
       "title": "《墨茨》杂志（Merz）"
     },
     {
+      "slug": "modern-period-room",
+      "path": "units/publications/modern-period-room.md",
+      "type": "publication",
+      "title": "《现代时期房间》（The Modern Period Room）"
+    },
+    {
+      "slug": "more-work-for-mother",
+      "path": "units/publications/more-work-for-mother.md",
+      "type": "publication",
+      "title": "《为母更忙》（More Work for Mother）"
+    },
+    {
+      "slug": "mythologies",
+      "path": "units/publications/mythologies.md",
+      "type": "publication",
+      "title": "《神话学》（Mythologies）"
+    },
+    {
+      "slug": "natural-intelligence-in-design",
+      "path": "units/publications/natural-intelligence-in-design.md",
+      "type": "publication",
+      "title": "《Natural Intelligence in Design》"
+    },
+    {
       "slug": "new-youth",
       "path": "units/publications/new-youth.md",
       "type": "publication",
       "title": "《新青年》（New Youth）"
+    },
+    {
+      "slug": "notes-on-the-synthesis-of-form",
+      "path": "units/publications/notes-on-the-synthesis-of-form.md",
+      "type": "publication",
+      "title": "《Notes on the Synthesis of Form》"
     },
     {
       "slug": "o-figaro",
@@ -31263,10 +33064,52 @@
       "title": "O Tico-Tico"
     },
     {
+      "slug": "object-as-image",
+      "path": "units/publications/object-as-image.md",
+      "type": "publication",
+      "title": "《物作为图像：意大利踏板摩托车循环》（“Object as Image: the Italian Scooter Cycle”）"
+    },
+    {
+      "slug": "objects-of-desire",
+      "path": "units/publications/objects-of-desire.md",
+      "type": "publication",
+      "title": "《欲望之物》（Objects of Desire: Design and Society since 1750）"
+    },
+    {
+      "slug": "order-of-things",
+      "path": "units/publications/order-of-things.md",
+      "type": "publication",
+      "title": "《词与物》（The Order of Things）"
+    },
+    {
+      "slug": "paradigm-dialog",
+      "path": "units/publications/paradigm-dialog.md",
+      "type": "publication",
+      "title": "《范式对话》（The Paradigm Dialog）"
+    },
+    {
+      "slug": "pioneers-of-modern-design",
+      "path": "units/publications/pioneers-of-modern-design.md",
+      "type": "publication",
+      "title": "《现代设计的先驱者》（Pioneers of Modern Design）"
+    },
+    {
       "slug": "pioneers-of-the-modern-movement",
       "path": "units/publications/pioneers-of-the-modern-movement.md",
       "type": "publication",
       "title": "《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）"
+    },
+    {
+      "slug": "politics-of-consumption-2",
+      "path": "units/publications/politics-of-consumption-2.md",
+      "type": "publication",
+      "title": "《导言》（The Politics of Consumption）"
+    },
+    {
+      "slug": "politics-of-consumption",
+      "path": "units/publications/politics-of-consumption.md",
+      "type": "publication",
+      "title": "《消费的政治》（The Politics of Consumption）"
     },
     {
       "slug": "primer-nueva-coronica",
@@ -31275,16 +33118,136 @@
       "title": "《新历史与好政府》（El primer nueva corónica y buen gobierno）"
     },
     {
+      "slug": "principles-of-engineering-design",
+      "path": "units/publications/principles-of-engineering-design.md",
+      "type": "publication",
+      "title": "《Principles of Engineering Design》"
+    },
+    {
+      "slug": "public-sphere",
+      "path": "units/publications/public-sphere.md",
+      "type": "publication",
+      "title": "《公共领域》（“The Public Sphere”）"
+    },
+    {
+      "slug": "publishing-the-modern-home",
+      "path": "units/publications/publishing-the-modern-home.md",
+      "type": "publication",
+      "title": "《出版现代家居》（Publishing the Modern Home: Magazines and the Domestic Interior 1870-1965）"
+    },
+    {
+      "slug": "pure-modernism",
+      "path": "units/publications/pure-modernism.md",
+      "type": "publication",
+      "title": "《纯粹现代主义公司》（“Pure Modernism, Inc.”）"
+    },
+    {
+      "slug": "reflective-practitioner",
+      "path": "units/publications/reflective-practitioner.md",
+      "type": "publication",
+      "title": "《The Reflective Practitioner》"
+    },
+    {
+      "slug": "research-in-design-thinking",
+      "path": "units/publications/research-in-design-thinking.md",
+      "type": "publication",
+      "title": "《Research in Design Thinking》"
+    },
+    {
+      "slug": "research-in-engineering-design",
+      "path": "units/publications/research-in-engineering-design.md",
+      "type": "publication",
+      "title": "《Research in Engineering Design》"
+    },
+    {
+      "slug": "resistance-through-rituals",
+      "path": "units/publications/resistance-through-rituals.md",
+      "type": "publication",
+      "title": "《通过仪式抵抗》（Resistance through Rituals）"
+    },
+    {
+      "slug": "romantic-ethic-and-the-spirit-of-modern-consumerism",
+      "path": "units/publications/romantic-ethic-and-the-spirit-of-modern-consumerism.md",
+      "type": "publication",
+      "title": "《浪漫伦理与现代消费主义精神》（The Romantic Ethic and the Spirit of Modern Consumerism）"
+    },
+    {
+      "slug": "science-and-perception-as-design",
+      "path": "units/publications/science-and-perception-as-design.md",
+      "type": "publication",
+      "title": "《Science and Perception as Design》"
+    },
+    {
+      "slug": "sciences-of-the-artificial",
+      "path": "units/publications/sciences-of-the-artificial.md",
+      "type": "publication",
+      "title": "《The Sciences of the Artificial》"
+    },
+    {
+      "slug": "scientific-approach-to-engineering-design",
+      "path": "units/publications/scientific-approach-to-engineering-design.md",
+      "type": "publication",
+      "title": "《A Scientific Approach to Engineering Design》"
+    },
+    {
+      "slug": "seeing-is-believing",
+      "path": "units/publications/seeing-is-believing.md",
+      "type": "publication",
+      "title": "《眼见为实：中国平面设计师影像口述史反思》（“Seeing is Believing”）"
+    },
+    {
       "slug": "shanghai-sketch",
       "path": "units/publications/shanghai-sketch.md",
       "type": "publication",
       "title": "《上海漫画》（Shanghai Sketch）"
     },
     {
+      "slug": "short-course-in-industrial-design",
+      "path": "units/publications/short-course-in-industrial-design.md",
+      "type": "publication",
+      "title": "《A Short Course in Industrial Design》"
+    },
+    {
+      "slug": "society-of-the-spectacle",
+      "path": "units/publications/society-of-the-spectacle.md",
+      "type": "publication",
+      "title": "《景观社会》（The Society of the Spectacle）"
+    },
+    {
+      "slug": "state-of-the-art-in-design-methods",
+      "path": "units/publications/state-of-the-art-in-design-methods.md",
+      "type": "publication",
+      "title": "《The State of the Art in Design Methods》"
+    },
+    {
       "slug": "stones-of-venice",
       "path": "units/publications/stones-of-venice.md",
       "type": "publication",
       "title": "《威尼斯之石》（The Stones of Venice）"
+    },
+    {
+      "slug": "subculture",
+      "path": "units/publications/subculture.md",
+      "type": "publication",
+      "title": "《亚文化：风格的意义》（Subculture: the Meanings of Style）"
+    },
+    {
+      "slug": "suggestions-for-house-decoration",
+      "path": "units/publications/suggestions-for-house-decoration.md",
+      "type": "publication",
+      "title": "《房屋装饰建议》（Suggestions for House Decoration）"
+    },
+    {
+      "slug": "system-of-objects-2",
+      "path": "units/publications/system-of-objects-2.md",
+      "type": "publication",
+      "title": "《物体系》（“The System of Objects”节译）"
+    },
+    {
+      "slug": "system-of-objects",
+      "path": "units/publications/system-of-objects.md",
+      "type": "publication",
+      "title": "《物体系》（The System of Objects / Le Système des objets）"
     },
     {
       "slug": "tale-of-genji",
@@ -31297,6 +33260,12 @@
       "path": "units/publications/technics-and-civilization.md",
       "type": "publication",
       "title": "《技术与文明》（Technics and Civilization）"
+    },
+    {
+      "slug": "th-design-thinking-research-symposium",
+      "path": "units/publications/th-design-thinking-research-symposium.md",
+      "type": "publication",
+      "title": "《4th Design Thinking Research Symposium》"
     },
     {
       "slug": "the-culture-of-design",
@@ -31329,10 +33298,46 @@
       "title": "《人类进化过程》（The Transformations of Man）"
     },
     {
+      "slug": "theory-and-design-in-the-first-machine-age",
+      "path": "units/publications/theory-and-design-in-the-first-machine-age.md",
+      "type": "publication",
+      "title": "《第一机器时代的理论与设计》（Theory and Design in the First Machine Age）"
+    },
+    {
+      "slug": "total-design",
+      "path": "units/publications/total-design.md",
+      "type": "publication",
+      "title": "《Total Design: Integrated Methods for Successful Product Engineering》"
+    },
+    {
+      "slug": "towards-a-collective-construction",
+      "path": "units/publications/towards-a-collective-construction.md",
+      "type": "publication",
+      "title": "《Towards a Collective Construction》"
+    },
+    {
       "slug": "treaty-of-nanking",
       "path": "units/publications/treaty-of-nanking.md",
       "type": "publication",
       "title": "《南京条约》（Treaty of Nanking）"
+    },
+    {
+      "slug": "truth-to-materials",
+      "path": "units/publications/truth-to-materials.md",
+      "type": "publication",
+      "title": "《忠于材料：现代主义与美国电视新闻设计》（“Truth to Materials”）"
+    },
+    {
+      "slug": "tupperware",
+      "path": "units/publications/tupperware.md",
+      "type": "publication",
+      "title": "《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）"
+    },
+    {
+      "slug": "twentieth-century-design",
+      "path": "units/publications/twentieth-century-design.md",
+      "type": "publication",
+      "title": "《二十世纪设计》（Twentieth Century Design）"
     },
     {
       "slug": "umlindi-we-nyanga",
@@ -31347,6 +33352,12 @@
       "title": "《给未来者言》（Unto This Last）"
     },
     {
+      "slug": "uses-of-literacy",
+      "path": "units/publications/uses-of-literacy.md",
+      "type": "publication",
+      "title": "《识字之用》（The Uses of Literacy）"
+    },
+    {
       "slug": "ussr-in-construction",
       "path": "units/publications/ussr-in-construction.md",
       "type": "publication",
@@ -31359,10 +33370,34 @@
       "title": "《USSR》／《建设中的苏联》"
     },
     {
+      "slug": "view-from-the-interior",
+      "path": "units/publications/view-from-the-interior.md",
+      "type": "publication",
+      "title": "《内部视角》（A View from the Interior）"
+    },
+    {
       "slug": "walkabout",
       "path": "units/publications/walkabout.md",
       "type": "publication",
       "title": "《徒步旅行》（Walkabout）"
+    },
+    {
+      "slug": "wedgwood-slave-medallion",
+      "path": "units/publications/wedgwood-slave-medallion.md",
+      "type": "publication",
+      "title": "《韦奇伍德奴隶徽章》（“The Wedgwood Slave Medallion”）"
+    },
+    {
+      "slug": "what-about-the-old-cultural-intermediaries",
+      "path": "units/publications/what-about-the-old-cultural-intermediaries.md",
+      "type": "publication",
+      "title": "《旧文化中介人何如？》（“What about the Old Cultural Intermediaries?”）"
+    },
+    {
+      "slug": "who-needs-cultural-intermediaries",
+      "path": "units/publications/who-needs-cultural-intermediaries.md",
+      "type": "publication",
+      "title": "《谁需要文化中介人？》（“Who Needs Cultural Intermediaries?”）"
     },
     {
       "slug": "wissenschaft-industrie-und-kunst",
@@ -31371,16 +33406,70 @@
       "title": "《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）"
     },
     {
+      "slug": "work-of-art-in-the-age-of-mechanical-reproduction",
+      "path": "units/publications/work-of-art-in-the-age-of-mechanical-reproduction.md",
+      "type": "publication",
+      "title": "《机械复制时代的艺术作品》（“The Work of Art in the Age of Mechanical Reproduction”）"
+    },
+    {
+      "slug": "work-of-cultural-intermediaries",
+      "path": "units/publications/work-of-cultural-intermediaries.md",
+      "type": "publication",
+      "title": "《文化中介人的工作与生产消费之间的持久距离》（“The Work of Cultural Intermediaries...”）"
+    },
+    {
       "slug": "world-history-of-design",
       "path": "units/publications/world-history-of-design.md",
       "type": "publication",
       "title": "《世界设计史》（World History of Design）"
     },
     {
+      "slug": "world-of-consumption",
+      "path": "units/publications/world-of-consumption.md",
+      "type": "publication",
+      "title": "《消费的世界》（The World of Consumption）"
+    },
+    {
+      "slug": "world-of-goods",
+      "path": "units/publications/world-of-goods.md",
+      "type": "publication",
+      "title": "《物之世界》（The World of Goods）"
+    },
+    {
       "slug": "wujing-zongyao",
       "path": "units/publications/wujing-zongyao.md",
       "type": "publication",
       "title": "《武经总要》（Wujing Zongyao）"
+    },
+    {
+      "slug": "design-history-society-annual-conference",
+      "path": "units/series/design-history-society-annual-conference.md",
+      "type": "series",
+      "title": "设计史学会年会（Design History Society Annual Conference）"
+    },
+    {
+      "slug": "design-studies-2",
+      "path": "units/series/design-studies-2.md",
+      "type": "series",
+      "title": "《Design Studies》“设计作为学科”系列论文"
+    },
+    {
+      "slug": "design-thinking-research-symposium",
+      "path": "units/series/design-thinking-research-symposium.md",
+      "type": "series",
+      "title": "设计思维研究研讨会系列（Design Thinking Research Symposium）"
+    },
+    {
+      "slug": "iced",
+      "path": "units/series/iced.md",
+      "type": "series",
+      "title": "国际工程设计会议系列（ICED）"
+    },
+    {
+      "slug": "ideal-home-exhibition",
+      "path": "units/series/ideal-home-exhibition.md",
+      "type": "series",
+      "title": "理想家居展（Ideal Home Exhibition）"
     },
     {
       "slug": "japanese-expansionism-1931-1941",
@@ -31405,6 +33494,12 @@
       "path": "units/series/worlds-fair.md",
       "type": "series",
       "title": "世界博览会（World's fair）"
+    },
+    {
+      "slug": "big-ben",
+      "path": "units/symbols/big-ben.md",
+      "type": "symbol",
+      "title": "大本钟（Big Ben）"
     },
     {
       "slug": "domus-nova",
@@ -31449,10 +33544,28 @@
       "title": "虎标万金油（Tiger Balm）"
     },
     {
+      "slug": "tupperware-2",
+      "path": "units/symbols/tupperware-2.md",
+      "type": "symbol",
+      "title": "特百惠（Tupperware）"
+    },
+    {
+      "slug": "abductive-reasoning",
+      "path": "units/terms/abductive-reasoning.md",
+      "type": "term",
+      "title": "溯因推理（abductive reasoning）"
+    },
+    {
       "slug": "acheulean",
       "path": "units/terms/acheulean.md",
       "type": "term",
       "title": "阿舍利工具（Acheulean）"
+    },
+    {
+      "slug": "advice-literature",
+      "path": "units/terms/advice-literature.md",
+      "type": "term",
+      "title": "建议文献（advice literature）"
     },
     {
       "slug": "albarello",
@@ -31465,6 +33578,12 @@
       "path": "units/terms/amsterdam-school.md",
       "type": "term",
       "title": "阿姆斯特丹学派（Amsterdam School）"
+    },
+    {
+      "slug": "anthropology",
+      "path": "units/terms/anthropology.md",
+      "type": "term",
+      "title": "人类学（anthropology）"
     },
     {
       "slug": "arabic-script",
@@ -31489,6 +33608,12 @@
       "path": "units/terms/art-director.md",
       "type": "term",
       "title": "艺术总监（Art director）"
+    },
+    {
+      "slug": "artificial",
+      "path": "units/terms/artificial.md",
+      "type": "term",
+      "title": "人工物/人工世界（the artificial / artificial world）"
     },
     {
       "slug": "aurignacian",
@@ -31531,6 +33656,18 @@
       "path": "units/terms/calavera.md",
       "type": "term",
       "title": "骷髅（calavera）、科里多（corrido）、美人画"
+    },
+    {
+      "slug": "canonisation",
+      "path": "units/terms/canonisation.md",
+      "type": "term",
+      "title": "经典化（canonisation）"
+    },
+    {
+      "slug": "cantilever-chair",
+      "path": "units/terms/cantilever-chair.md",
+      "type": "term",
+      "title": "悬臂椅（cantilever chair）"
     },
     {
       "slug": "carolingian-minuscule",
@@ -34449,16 +36586,112 @@
       "title": "殖民主义（colonialism）"
     },
     {
+      "slug": "common-object",
+      "path": "units/terms/common-object.md",
+      "type": "term",
+      "title": "普通物（the common object）"
+    },
+    {
       "slug": "composite-tool",
       "path": "units/terms/composite-tool.md",
       "type": "term",
       "title": "复合工具（Composite tool）"
     },
     {
+      "slug": "concrete",
+      "path": "units/terms/concrete.md",
+      "type": "term",
+      "title": "具体/图像与形式/符号认知模式（concrete）"
+    },
+    {
+      "slug": "connoisseurship",
+      "path": "units/terms/connoisseurship.md",
+      "type": "term",
+      "title": "鉴赏力（connoisseurship）"
+    },
+    {
+      "slug": "constructive-diagrams",
+      "path": "units/terms/constructive-diagrams.md",
+      "type": "term",
+      "title": "建构性图解（constructive diagrams）"
+    },
+    {
+      "slug": "constructivism",
+      "path": "units/terms/constructivism.md",
+      "type": "term",
+      "title": "建构主义（constructivism）"
+    },
+    {
+      "slug": "consumer-society-2",
+      "path": "units/terms/consumer-society-2.md",
+      "type": "term",
+      "title": "消费社会（consumer society）"
+    },
+    {
+      "slug": "consumer",
+      "path": "units/terms/consumer.md",
+      "type": "term",
+      "title": "消费者（consumer）"
+    },
+    {
+      "slug": "consumerism",
+      "path": "units/terms/consumerism.md",
+      "type": "term",
+      "title": "消费主义（consumerism）"
+    },
+    {
+      "slug": "consumption-2",
+      "path": "units/terms/consumption-2.md",
+      "type": "term",
+      "title": "消费（consumption）"
+    },
+    {
+      "slug": "consumption-turn",
+      "path": "units/terms/consumption-turn.md",
+      "type": "term",
+      "title": "消费转向（consumption turn）"
+    },
+    {
+      "slug": "corporate-literature",
+      "path": "units/terms/corporate-literature.md",
+      "type": "term",
+      "title": "企业文献（corporate literature）"
+    },
+    {
       "slug": "craftsman",
       "path": "units/terms/craftsman.md",
       "type": "term",
       "title": "工匠（Craftsman）"
+    },
+    {
+      "slug": "critical-thinking",
+      "path": "units/terms/critical-thinking.md",
+      "type": "term",
+      "title": "批判性思维（critical thinking）"
+    },
+    {
+      "slug": "cult-object",
+      "path": "units/terms/cult-object.md",
+      "type": "term",
+      "title": "邪典物（cult object）"
+    },
+    {
+      "slug": "cultural-biography-of-things-2",
+      "path": "units/terms/cultural-biography-of-things-2.md",
+      "type": "term",
+      "title": "物的文化传记（cultural biography of things）"
+    },
+    {
+      "slug": "cultural-intermediaries",
+      "path": "units/terms/cultural-intermediaries.md",
+      "type": "term",
+      "title": "文化中介人（cultural intermediaries）"
+    },
+    {
+      "slug": "cultural-studies-2",
+      "path": "units/terms/cultural-studies-2.md",
+      "type": "term",
+      "title": "文化研究（cultural studies）"
     },
     {
       "slug": "culture-concept",
@@ -34497,10 +36730,118 @@
       "title": "大马士革钢（Damascus steel）"
     },
     {
+      "slug": "decision-theory",
+      "path": "units/terms/decision-theory.md",
+      "type": "term",
+      "title": "决策理论（decision theory）"
+    },
+    {
       "slug": "decorative-arts",
       "path": "units/terms/decorative-arts.md",
       "type": "term",
       "title": "装饰艺术（decorative arts，门类）"
+    },
+    {
+      "slug": "design-and-gender",
+      "path": "units/terms/design-and-gender.md",
+      "type": "term",
+      "title": "设计与社会性别（design and gender）"
+    },
+    {
+      "slug": "design-as-a-discipline",
+      "path": "units/terms/design-as-a-discipline.md",
+      "type": "term",
+      "title": "设计作为学科（design as a discipline）"
+    },
+    {
+      "slug": "design-as-culture",
+      "path": "units/terms/design-as-culture.md",
+      "type": "term",
+      "title": "设计作为文化（design as culture）"
+    },
+    {
+      "slug": "design-as-economy",
+      "path": "units/terms/design-as-economy.md",
+      "type": "term",
+      "title": "设计作为经济（design as economy）"
+    },
+    {
+      "slug": "design-codes",
+      "path": "units/terms/design-codes.md",
+      "type": "term",
+      "title": "设计代码（design codes）"
+    },
+    {
+      "slug": "design-historian",
+      "path": "units/terms/design-historian.md",
+      "type": "term",
+      "title": "设计史家（design historian）"
+    },
+    {
+      "slug": "design-history",
+      "path": "units/terms/design-history.md",
+      "type": "term",
+      "title": "设计史（design history）"
+    },
+    {
+      "slug": "design-methodology",
+      "path": "units/terms/design-methodology.md",
+      "type": "term",
+      "title": "设计方法论（design methodology）"
+    },
+    {
+      "slug": "design-object",
+      "path": "units/terms/design-object.md",
+      "type": "term",
+      "title": "设计对象（design object）"
+    },
+    {
+      "slug": "design-research",
+      "path": "units/terms/design-research.md",
+      "type": "term",
+      "title": "设计研究（design research）"
+    },
+    {
+      "slug": "design-science-2",
+      "path": "units/terms/design-science-2.md",
+      "type": "term",
+      "title": "设计科学（design science）"
+    },
+    {
+      "slug": "design-science-revolution",
+      "path": "units/terms/design-science-revolution.md",
+      "type": "term",
+      "title": "设计科学革命（design science revolution）"
+    },
+    {
+      "slug": "design-thinking",
+      "path": "units/terms/design-thinking.md",
+      "type": "term",
+      "title": "设计思维（design thinking）"
+    },
+    {
+      "slug": "design-with-a-capital-d",
+      "path": "units/terms/design-with-a-capital-d.md",
+      "type": "term",
+      "title": "大写 D 的设计（Design with a capital D）"
+    },
+    {
+      "slug": "designer",
+      "path": "units/terms/designer.md",
+      "type": "term",
+      "title": "设计师（designer）"
+    },
+    {
+      "slug": "designerly-ways-of-knowing-2",
+      "path": "units/terms/designerly-ways-of-knowing-2.md",
+      "type": "term",
+      "title": "设计师式的认知（designerly ways of knowing）"
+    },
+    {
+      "slug": "designerly-ways-of-knowing",
+      "path": "units/terms/designerly-ways-of-knowing.md",
+      "type": "term",
+      "title": "设计师式的认知方式（designerly ways of knowing）"
     },
     {
       "slug": "ding-vessel",
@@ -34509,10 +36850,28 @@
       "title": "鼎（Ding）"
     },
     {
+      "slug": "educational-criteria",
+      "path": "units/terms/educational-criteria.md",
+      "type": "term",
+      "title": "教育准则（educational criteria）"
+    },
+    {
+      "slug": "encoding-2",
+      "path": "units/terms/encoding-2.md",
+      "type": "term",
+      "title": "编码/解码（encoding/decoding）"
+    },
+    {
       "slug": "eosin",
       "path": "units/terms/eosin.md",
       "type": "term",
       "title": "伊红釉（eosin）"
+    },
+    {
+      "slug": "epistemology-of-design",
+      "path": "units/terms/epistemology-of-design.md",
+      "type": "term",
+      "title": "设计认识论（epistemology of design）"
     },
     {
       "slug": "etruscans",
@@ -34545,6 +36904,12 @@
       "title": "未来主义（Futurism）"
     },
     {
+      "slug": "general-education",
+      "path": "units/terms/general-education.md",
+      "type": "term",
+      "title": "通识教育 / 专业教育（general education）"
+    },
+    {
       "slug": "german-modern-design",
       "path": "units/terms/german-modern-design.md",
       "type": "term",
@@ -34555,6 +36920,18 @@
       "path": "units/terms/gesamtkunstwerk.md",
       "type": "term",
       "title": "整体艺术（Gesamtkunstwerk）"
+    },
+    {
+      "slug": "globalisation",
+      "path": "units/terms/globalisation.md",
+      "type": "term",
+      "title": "全球化（globalisation）"
+    },
+    {
+      "slug": "good-design",
+      "path": "units/terms/good-design.md",
+      "type": "term",
+      "title": "好设计（good design）"
     },
     {
       "slug": "gothic",
@@ -34599,6 +36976,12 @@
       "title": "象形文字（Hieroglyphs）"
     },
     {
+      "slug": "historiography-of-design-history",
+      "path": "units/terms/historiography-of-design-history.md",
+      "type": "term",
+      "title": "设计史书写（historiography of design history）"
+    },
+    {
       "slug": "homo-habilis",
       "path": "units/terms/homo-habilis.md",
       "type": "term",
@@ -34623,10 +37006,28 @@
       "title": "institution（IBM）"
     },
     {
+      "slug": "ill-defined",
+      "path": "units/terms/ill-defined.md",
+      "type": "term",
+      "title": "不良定义 / 劣构 / 棘手问题（ill-defined）"
+    },
+    {
       "slug": "institution",
       "path": "units/terms/institution.md",
       "type": "term",
       "title": "institution"
+    },
+    {
+      "slug": "interdisciplinarity",
+      "path": "units/terms/interdisciplinarity.md",
+      "type": "term",
+      "title": "跨学科性（interdisciplinarity）"
+    },
+    {
+      "slug": "intrinsic-aims",
+      "path": "units/terms/intrinsic-aims.md",
+      "type": "term",
+      "title": "内在价值 / 工具价值（intrinsic aims）"
     },
     {
       "slug": "iznik-tile",
@@ -34659,6 +37060,12 @@
       "title": "克里斯莫斯椅（Klismos）"
     },
     {
+      "slug": "knowing-how",
+      "path": "units/terms/knowing-how.md",
+      "type": "term",
+      "title": "知道如何 / 知道什么（knowing how）"
+    },
+    {
       "slug": "kufic",
       "path": "units/terms/kufic.md",
       "type": "term",
@@ -34675,6 +37082,12 @@
       "path": "units/terms/libelli.md",
       "type": "term",
       "title": "罗马海报（libelli）"
+    },
+    {
+      "slug": "lifecycle-of-the-object",
+      "path": "units/terms/lifecycle-of-the-object.md",
+      "type": "term",
+      "title": "物的生命周期（lifecycle of the object）"
     },
     {
       "slug": "lowercase-design",
@@ -34695,10 +37108,34 @@
       "title": "机器美学（machine aesthetic）"
     },
     {
+      "slug": "machine-for-living",
+      "path": "units/terms/machine-for-living.md",
+      "type": "term",
+      "title": "居住的机器（machine for living）"
+    },
+    {
+      "slug": "magazine",
+      "path": "units/terms/magazine.md",
+      "type": "term",
+      "title": "杂志（magazine）"
+    },
+    {
+      "slug": "manufacturer",
+      "path": "units/terms/manufacturer.md",
+      "type": "term",
+      "title": "制造商（manufacturer）"
+    },
+    {
       "slug": "mapuche",
       "path": "units/terms/mapuche.md",
       "type": "term",
       "title": "马普切人（Mapuche）"
+    },
+    {
+      "slug": "marxism",
+      "path": "units/terms/marxism.md",
+      "type": "term",
+      "title": "马克思主义（Marxism）"
     },
     {
       "slug": "maschinenmobel",
@@ -34713,16 +37150,64 @@
       "title": "批量生产（mass production）"
     },
     {
+      "slug": "material-culture-studies",
+      "path": "units/terms/material-culture-studies.md",
+      "type": "term",
+      "title": "物质文化研究（material culture studies）"
+    },
+    {
+      "slug": "material-culture",
+      "path": "units/terms/material-culture.md",
+      "type": "term",
+      "title": "物质文化（material culture）"
+    },
+    {
+      "slug": "materials",
+      "path": "units/terms/materials.md",
+      "type": "term",
+      "title": "材料/技术方法（materials/techniques approach）"
+    },
+    {
       "slug": "maya-script",
       "path": "units/terms/maya-script.md",
       "type": "term",
       "title": "玛雅象形文字（Maya hieroglyphic script）"
     },
     {
+      "slug": "mediating-channels",
+      "path": "units/terms/mediating-channels.md",
+      "type": "term",
+      "title": "中介渠道（mediating channels）"
+    },
+    {
+      "slug": "mediation",
+      "path": "units/terms/mediation.md",
+      "type": "term",
+      "title": "中介（mediation）"
+    },
+    {
       "slug": "menuisier",
       "path": "units/terms/menuisier.md",
       "type": "term",
       "title": "细木工（menuisier）"
+    },
+    {
+      "slug": "meta-discourse",
+      "path": "units/terms/meta-discourse.md",
+      "type": "term",
+      "title": "元话语（meta-discourse）"
+    },
+    {
+      "slug": "metaphoric-appreciation",
+      "path": "units/terms/metaphoric-appreciation.md",
+      "type": "term",
+      "title": "隐喻式鉴赏（metaphoric appreciation）"
+    },
+    {
+      "slug": "methodology",
+      "path": "units/terms/methodology.md",
+      "type": "term",
+      "title": "方法论（methodology）"
     },
     {
       "slug": "microlith",
@@ -34743,10 +37228,22 @@
       "title": "简单家具（mobile povero）"
     },
     {
+      "slug": "modelling",
+      "path": "units/terms/modelling.md",
+      "type": "term",
+      "title": "建模（modelling）"
+    },
+    {
       "slug": "modernity",
       "path": "units/terms/modernity.md",
       "type": "term",
       "title": "现代性（modernity）"
+    },
+    {
+      "slug": "motor-scooter",
+      "path": "units/terms/motor-scooter.md",
+      "type": "term",
+      "title": "踏板摩托车（motor scooter）"
     },
     {
       "slug": "mousterian",
@@ -34779,10 +37276,22 @@
       "title": "新版式（Die Neue Typographie）"
     },
     {
+      "slug": "newspaper",
+      "path": "units/terms/newspaper.md",
+      "type": "term",
+      "title": "报纸（newspaper）"
+    },
+    {
       "slug": "niste",
       "path": "units/terms/niste.md",
       "type": "term",
       "title": "家具工人（ébéniste）"
+    },
+    {
+      "slug": "nomadism",
+      "path": "units/terms/nomadism.md",
+      "type": "term",
+      "title": "学科游牧（nomadism）"
     },
     {
       "slug": "noten",
@@ -34797,6 +37306,24 @@
       "title": "「20世纪艺术运动」（Novecento）"
     },
     {
+      "slug": "numeracy",
+      "path": "units/terms/numeracy.md",
+      "type": "term",
+      "title": "数理能力 / 读写能力 / 图形能力（numeracy）"
+    },
+    {
+      "slug": "object-in-space",
+      "path": "units/terms/object-in-space.md",
+      "type": "term",
+      "title": "空间中的物（the object in space）"
+    },
+    {
+      "slug": "object-languages",
+      "path": "units/terms/object-languages.md",
+      "type": "term",
+      "title": "对象语言 / 行动语言 / 认知地图（object languages）"
+    },
+    {
       "slug": "obraje",
       "path": "units/terms/obraje.md",
       "type": "term",
@@ -34807,6 +37334,12 @@
       "path": "units/terms/oldowan.md",
       "type": "term",
       "title": "奥杜韦文化（Oldowan）"
+    },
+    {
+      "slug": "operations-research",
+      "path": "units/terms/operations-research.md",
+      "type": "term",
+      "title": "运筹学（operations research）"
     },
     {
       "slug": "oracle-bone-script",
@@ -34825,6 +37358,18 @@
       "path": "units/terms/out-of-africa-theory.md",
       "type": "term",
       "title": "走出非洲理论（Out of Africa theory）"
+    },
+    {
+      "slug": "paradigm",
+      "path": "units/terms/paradigm.md",
+      "type": "term",
+      "title": "范式（paradigm）"
+    },
+    {
+      "slug": "pattern-language",
+      "path": "units/terms/pattern-language.md",
+      "type": "term",
+      "title": "模式语言（pattern language）"
     },
     {
       "slug": "pharaoh",
@@ -34851,16 +37396,64 @@
       "title": "蒙太奇（photomontage）"
     },
     {
+      "slug": "positivism",
+      "path": "units/terms/positivism.md",
+      "type": "term",
+      "title": "实证主义（positivism）"
+    },
+    {
       "slug": "poster",
       "path": "units/terms/poster.md",
       "type": "term",
       "title": "海报（Poster）"
     },
     {
+      "slug": "primary-generator",
+      "path": "units/terms/primary-generator.md",
+      "type": "term",
+      "title": "原始生成器（primary generator）"
+    },
+    {
       "slug": "printing-technology",
       "path": "units/terms/printing-technology.md",
       "type": "term",
       "title": "印刷术（Printing technology）"
+    },
+    {
+      "slug": "problem-focused",
+      "path": "units/terms/problem-focused.md",
+      "type": "term",
+      "title": "问题聚焦 / 解决方案聚焦策略（problem-focused）"
+    },
+    {
+      "slug": "producer",
+      "path": "units/terms/producer.md",
+      "type": "term",
+      "title": "生产者（producer）"
+    },
+    {
+      "slug": "production-consumption-mediation-paradigm",
+      "path": "units/terms/production-consumption-mediation-paradigm.md",
+      "type": "term",
+      "title": "生产—消费—中介范式（Production-Consumption-Mediation Paradigm）"
+    },
+    {
+      "slug": "production-consumption-model",
+      "path": "units/terms/production-consumption-model.md",
+      "type": "term",
+      "title": "生产—消费模型（Production-consumption model）"
+    },
+    {
+      "slug": "production-sphere",
+      "path": "units/terms/production-sphere.md",
+      "type": "term",
+      "title": "生产领域/消费领域（production sphere / consumption sphere）"
+    },
+    {
+      "slug": "production",
+      "path": "units/terms/production.md",
+      "type": "term",
+      "title": "生产（production）"
     },
     {
       "slug": "proto-design",
@@ -34873,6 +37466,12 @@
       "path": "units/terms/proun.md",
       "type": "term",
       "title": "Proun"
+    },
+    {
+      "slug": "public-sphere-2",
+      "path": "units/terms/public-sphere-2.md",
+      "type": "term",
+      "title": "公共领域（public sphere）"
     },
     {
       "slug": "qing-dynasty",
@@ -34893,6 +37492,12 @@
       "title": "结绳记事（Quipu）"
     },
     {
+      "slug": "radio",
+      "path": "units/terms/radio.md",
+      "type": "term",
+      "title": "广播（radio）"
+    },
+    {
       "slug": "raku-ware",
       "path": "units/terms/raku-ware.md",
       "type": "term",
@@ -34903,6 +37508,24 @@
       "path": "units/terms/rationalization.md",
       "type": "term",
       "title": "合理化（Rationalization）"
+    },
+    {
+      "slug": "readerly",
+      "path": "units/terms/readerly.md",
+      "type": "term",
+      "title": "读者式/作者式（readerly/writerly）"
+    },
+    {
+      "slug": "reflective-practice",
+      "path": "units/terms/reflective-practice.md",
+      "type": "term",
+      "title": "反思性实践（reflective practice）"
+    },
+    {
+      "slug": "research-programme",
+      "path": "units/terms/research-programme.md",
+      "type": "term",
+      "title": "研究纲领（research programme）"
     },
     {
       "slug": "roman-alphabet",
@@ -34929,16 +37552,46 @@
       "title": "适当的海报派（Sachplakat）"
     },
     {
+      "slug": "satisficing",
+      "path": "units/terms/satisficing.md",
+      "type": "term",
+      "title": "满意化（satisficing）"
+    },
+    {
       "slug": "saz-style",
       "path": "units/terms/saz-style.md",
       "type": "term",
       "title": "萨兹风格（Saz style）"
     },
     {
+      "slug": "science-of-design",
+      "path": "units/terms/science-of-design.md",
+      "type": "term",
+      "title": "设计之科学（science of design）"
+    },
+    {
+      "slug": "scientific-design",
+      "path": "units/terms/scientific-design.md",
+      "type": "term",
+      "title": "科学的设计（scientific design）"
+    },
+    {
+      "slug": "scientific-method",
+      "path": "units/terms/scientific-method.md",
+      "type": "term",
+      "title": "科学方法 / 设计方法（scientific method）"
+    },
+    {
       "slug": "secession",
       "path": "units/terms/secession.md",
       "type": "term",
       "title": "分离派（Secession，运动/学派义）"
+    },
+    {
+      "slug": "semiotics",
+      "path": "units/terms/semiotics.md",
+      "type": "term",
+      "title": "符号学（semiotics）"
     },
     {
       "slug": "seven-arts",
@@ -34959,16 +37612,34 @@
       "title": "镰刀（Sickle）"
     },
     {
+      "slug": "social-and-economic-history",
+      "path": "units/terms/social-and-economic-history.md",
+      "type": "term",
+      "title": "社会经济史（social and economic history）"
+    },
+    {
       "slug": "socialist-realism",
       "path": "units/terms/socialist-realism.md",
       "type": "term",
       "title": "社会主义现实主义（Socialist Realism）"
     },
     {
+      "slug": "stage-theories",
+      "path": "units/terms/stage-theories.md",
+      "type": "term",
+      "title": "阶段理论（stage theories）"
+    },
+    {
       "slug": "standardization",
       "path": "units/terms/standardization.md",
       "type": "term",
       "title": "标准化（Standardization）"
+    },
+    {
+      "slug": "stiletto-heel",
+      "path": "units/terms/stiletto-heel.md",
+      "type": "term",
+      "title": "细高跟鞋（stiletto heel）"
     },
     {
       "slug": "stone-age",
@@ -34987,6 +37658,48 @@
       "path": "units/terms/swadeshi.md",
       "type": "term",
       "title": "斯瓦黛西（swadeshi）、抵制英货运动、手工艺复兴"
+    },
+    {
+      "slug": "synchronic",
+      "path": "units/terms/synchronic.md",
+      "type": "term",
+      "title": "共时/历时（synchronic/diachronic）"
+    },
+    {
+      "slug": "systems-of-provision",
+      "path": "units/terms/systems-of-provision.md",
+      "type": "term",
+      "title": "供给系统（systems of provision）"
+    },
+    {
+      "slug": "tacit-knowledge",
+      "path": "units/terms/tacit-knowledge.md",
+      "type": "term",
+      "title": "隐性知识（tacit knowledge）"
+    },
+    {
+      "slug": "tame-problems",
+      "path": "units/terms/tame-problems.md",
+      "type": "term",
+      "title": "驯服问题（tame problems）"
+    },
+    {
+      "slug": "technical-rationality",
+      "path": "units/terms/technical-rationality.md",
+      "type": "term",
+      "title": "技术理性（technical rationality）"
+    },
+    {
+      "slug": "television",
+      "path": "units/terms/television.md",
+      "type": "term",
+      "title": "电视（television）"
+    },
+    {
+      "slug": "third-area",
+      "path": "units/terms/third-area.md",
+      "type": "term",
+      "title": "第三领域 / 第三种文化（third area）"
     },
     {
       "slug": "three-age-system",
@@ -35013,6 +37726,12 @@
       "title": "图格拉（Tughra）"
     },
     {
+      "slug": "typological-approach",
+      "path": "units/terms/typological-approach.md",
+      "type": "term",
+      "title": "类型学方法（typological approach）"
+    },
+    {
       "slug": "ubaid-period",
       "path": "units/terms/ubaid-period.md",
       "type": "term",
@@ -35029,6 +37748,24 @@
       "path": "units/terms/uruk-period.md",
       "type": "term",
       "title": "乌鲁克文化（Uruk）"
+    },
+    {
+      "slug": "user",
+      "path": "units/terms/user.md",
+      "type": "term",
+      "title": "使用者（user）"
+    },
+    {
+      "slug": "wicked-problems",
+      "path": "units/terms/wicked-problems.md",
+      "type": "term",
+      "title": "棘手问题（wicked problems）"
+    },
+    {
+      "slug": "wissenschaft",
+      "path": "units/terms/wissenschaft.md",
+      "type": "term",
+      "title": "科学学 / 技术学（Wissenschaft）"
     },
     {
       "slug": "yuefenpai",
@@ -35161,6 +37898,12 @@
       "path": "units/works/bifur.md",
       "type": "work",
       "title": "毕弗体（Bifur）"
+    },
+    {
+      "slug": "big-ben-alarm-clock",
+      "path": "units/works/big-ben-alarm-clock.md",
+      "type": "work",
+      "title": "大本钟闹钟（Big Ben alarm clock）"
     },
     {
       "slug": "bistro",
@@ -36453,6 +39196,12 @@
       "title": "道格拉斯 DC-2"
     },
     {
+      "slug": "design-for-living",
+      "path": "units/works/design-for-living.md",
+      "type": "work",
+      "title": "罗德“Design for Living”室内（Gilbert Rohde’s Design for Living Interior）"
+    },
+    {
       "slug": "doryphoros",
       "path": "units/works/doryphoros.md",
       "type": "work",
@@ -36535,6 +39284,12 @@
       "path": "units/works/gee.md",
       "type": "work",
       "title": "GEE 无线电导航系统"
+    },
+    {
+      "slug": "gio-ponti-coffee-machine-for-la-pavoni",
+      "path": "units/works/gio-ponti-coffee-machine-for-la-pavoni.md",
+      "type": "work",
+      "title": "庞蒂拉帕沃尼咖啡机（Gio Ponti coffee machine for La Pavoni, 1949）"
     },
     {
       "slug": "gundestrup-cauldron",
@@ -36855,6 +39610,12 @@
       "title": "SCR-720 机载雷达"
     },
     {
+      "slug": "self-aligning-ball-bearing",
+      "path": "units/works/self-aligning-ball-bearing.md",
+      "type": "work",
+      "title": "自动调心球轴承（Self-aligning ball bearing）"
+    },
+    {
       "slug": "sitzmachine",
       "path": "units/works/sitzmachine.md",
       "type": "work",
@@ -36991,6 +39752,12 @@
       "path": "units/works/water-mill.md",
       "type": "work",
       "title": "直轮水磨（Vertical water mill）"
+    },
+    {
+      "slug": "wedgwood-s-slave-medallion",
+      "path": "units/works/wedgwood-s-slave-medallion.md",
+      "type": "work",
+      "title": "韦奇伍德奴隶徽章（Wedgwood’s Slave Medallion）"
     },
     {
       "slug": "willow-tea-rooms",

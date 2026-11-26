@@ -186,7 +186,7 @@ class Registry:
 # ---------------------------------------------------------------- frontmatter / body render
 
 def ku_sources(ku: dict, meta: dict) -> list[dict]:
-    cit = CITATIONS[meta["volume"]]
+    cit = meta.get("citation") or CITATIONS[meta["volume"]]
     zh = meta["chapter_zh"]
     out = []
     for (l1, l2) in ku.get("src", []):
@@ -241,7 +241,7 @@ def hierarchy_section(fm: dict) -> list[str]:
 
 
 def render_new_unit(ku: dict, meta: dict, reg: Registry, dangling: list) -> str:
-    cit = CITATIONS[meta["volume"]]
+    cit = meta.get("citation") or CITATIONS[meta["volume"]]
     zh = meta["chapter_zh"]
     title = norm_title(ku)
     sources = ku_sources(ku, meta)
@@ -371,7 +371,7 @@ def merge_unit(slug: str, ku: dict, meta: dict, reg: Registry, dangling: list) -
             body = body.replace("\n## 验证状态", block + "\n\n## 验证状态", 1)
 
     # body: reference line
-    cit = CITATIONS[meta["volume"]]
+    cit = meta.get("citation") or CITATIONS[meta["volume"]]
     zh = meta["chapter_zh"]
     ref = f"{cit}，{zh}。"
     if ref not in body:
@@ -508,7 +508,7 @@ def build_package(meta: dict, kus_new: list[dict], kus_merged: list[str], dangli
     input_fp = "sha256:" + hashlib.sha256(
         json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
 
-    cit = CITATIONS[meta["volume"]]
+    cit = meta.get("citation") or CITATIONS[meta["volume"]]
     zh = meta["chapter_zh"]
     summary_lines = [
         f"# {meta['doc_id']} 蒸馏总结", "",

@@ -2,10 +2,13 @@
 title: 《设计史学报》（Journal of Design History）
 name_en: Journal of Design History
 type: publication
-sub_type: "journal"
+sub_type: journal
 tags:
 - 期刊
 - 设计史
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- publication
+- journal
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-35）
@@ -14,14 +17,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 99-99）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 215-215）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 323-323）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -30,6 +54,8 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: source_publication
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: institutions/design-history-society.md
   relation_type: published_by
@@ -60,9 +86,8 @@ name_zh: 《设计史学报》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/design-history-institutionalization.md（source_publication）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（source_publication）；topics/print-and-exhibition-culture.md（key_publication）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [设计史学会（Design History Society）](../institutions/design-history-society.md)（出版方：设计史学会持续出版）
@@ -78,3 +103,4 @@ name_zh: 《设计史学报》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

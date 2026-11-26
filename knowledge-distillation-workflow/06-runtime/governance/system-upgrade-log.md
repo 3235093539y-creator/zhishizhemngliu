@@ -146,3 +146,13 @@
 - **外部证据**：Wikipedia collector 在 120 目标批次超时，本批未写回证据；仍为 partially_verified 104。
 - **验证**：9/9 处理包 valid；字段错误 0；层级 6,167/6,167；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计剩 244 title_format + 23 cross_type。
 - **报告**：`04-processing/reports/distill-batch-05.md`。
+
+## v8.1 知识蒸馏 Batch D6：三篇设计研究文献（2026-11-26）
+
+- **范围**：Designerly Ways of Knowing（1982）、设计学科与设计科学（2001）、生产—消费—中介范式（2009）；505 条正文候选。
+- **写回**：461 新建、44 合并；KU 总数 6,167→6,628；关系 12,536→13,215。
+- **来源**：三篇原文复制到 `02-sources/`，registry 累计 38 条；参考文献作者/书目不建卡。
+- **工具**：新增 `05-scripts/build_paper_from_classification.py`；`build_chapters_batch.py` 支持 `meta.citation` 覆盖。
+- **外部证据**：Wikipedia EN 120 目标，40 条 strong apply；109 个 KU 为 `partially_verified`/L1。
+- **验证**：3/3 处理包 valid；字段错误 0；层级 6,628/6,628；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计 333 项（标题格式/跨类型/重复标题债务）。
+- **报告**：`04-processing/reports/distill-batch-06.md`。

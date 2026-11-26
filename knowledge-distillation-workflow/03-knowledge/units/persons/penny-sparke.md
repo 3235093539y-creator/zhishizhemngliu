@@ -2,9 +2,12 @@
 title: 潘尼·斯帕克（Penny Sparke）
 name_en: Penny Sparke
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史教材
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 31-31）
@@ -13,14 +16,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 43-43）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 83-83）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 193-193）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,7 +63,7 @@ name_original: Penny Sparke
 language_original: en
 name_zh: 潘尼·斯帕克
 aliases:
-- "佩妮·斯帕克"
+- 佩妮·斯帕克
 translation_status: source_established
 ---
 ## 描述
@@ -58,8 +82,7 @@ translation_status: source_established
 - primary_theme: A.1
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（作者：作者）
@@ -74,3 +97,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

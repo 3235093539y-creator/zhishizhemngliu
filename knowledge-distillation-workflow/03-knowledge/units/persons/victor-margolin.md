@@ -2,11 +2,14 @@
 title: 维克多·马格林（Victor Margolin）
 name_en: Victor Margolin
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史
 - 世界设计史
 - 设计问题
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），主编序与作者序。
   location: 主编序与作者序（行 13-36）
@@ -29,14 +32,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 73-79）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -77,7 +87,7 @@ name_original: Victor Margolin
 language_original: en
 name_zh: 维克多·马格林
 aliases:
-- "马格林"
+- 马格林
 translation_status: source_established
 ---
 ## 描述
@@ -100,8 +110,7 @@ translation_status: source_established
 - primary_theme: A.1
 - role_in_theme: key_person
 - topic_memberships: topics/margolin-global-design-history-project.md（key_person）；topics/design-history-institutionalization.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（作者：本书作者）
@@ -121,3 +130,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

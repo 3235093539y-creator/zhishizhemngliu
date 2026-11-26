@@ -1,5 +1,5 @@
-generated: '2026-11-17'
-total: 4098
+generated: '2026-11-26'
+total: 4475
 index:
 - slug: persons/a-a-balkema
   type: persons
@@ -97,11 +97,29 @@ index:
   title: 阿道夫·希特勒（Adolf Hitler）
   name_original: Adolf Hitler
   language_original: en
+- slug: persons/adrian-forty
+  type: persons
+  name_en: Adrian Forty
+  title: 阿德里安·福蒂（Adrian Forty）
+  name_original: Adrian Forty
+  language_original: en
+- slug: persons/adrian-leaman
+  type: persons
+  name_en: Adrian Leaman
+  title: 阿德里安·利曼（Adrian Leaman）
+  name_original: Adrian Leaman
+  language_original: en
 - slug: persons/adriano-olivetti
   type: persons
   name_en: Adriano Olivetti
   title: 阿德里亚诺·奥利维蒂（Adriano Olivetti）
   name_original: Adriano Olivetti
+  language_original: en
+- slug: persons/agnes-garrett
+  type: persons
+  name_en: Agnes Garrett
+  title: 阿格尼斯·加勒特（Agnes Garrett）
+  name_original: Agnes Garrett
   language_original: en
 - slug: persons/ahmad-zaki
   type: persons
@@ -114,6 +132,12 @@ index:
   name_en: Aino Aalto
   title: 艾诺·阿尔托（Aino Aalto）
   name_original: Aino Aalto
+  language_original: en
+- slug: persons/akin
+  type: persons
+  name_en: Akin
+  title: Ö. 阿金（Ö. Akin）
+  name_original: Ö. Akin
   language_original: en
 - slug: persons/al-jazari
   type: persons
@@ -349,6 +373,12 @@ index:
   title: 阿尔弗雷多·扎尔斯（Alfredo Zalce）
   name_original: Alfredo Zalce
   language_original: en
+- slug: persons/alison-j-clarke
+  type: persons
+  name_en: Alison J. Clarke
+  title: 艾莉森·J·克拉克（Alison J. Clarke）
+  name_original: Alison J. Clarke
+  language_original: en
 - slug: persons/alois-senefelder
   type: persons
   name_en: Alois Senefelder
@@ -439,6 +469,12 @@ index:
   title: 安德烈·图波列夫（Andrei Tupolev）
   name_original: Andrei Tupolev
   language_original: en
+- slug: persons/andrew-blake
+  type: persons
+  name_en: Andrew Blake
+  title: 安德鲁·布莱克（Andrew Blake）
+  name_original: Andrew Blake
+  language_original: en
 - slug: persons/andrew-jackson-higgins
   type: persons
   name_en: Andrew Jackson Higgins
@@ -463,11 +499,23 @@ index:
   title: 恩格尔·布拉克（Ángel Bracho）
   name_original: Ángel Bracho
   language_original: en
+- slug: persons/angela-mcrobbie
+  type: persons
+  name_en: Angela McRobbie
+  title: 安吉拉·麦克罗比（Angela McRobbie）
+  name_original: Angela McRobbie
+  language_original: en
 - slug: persons/angelo-agostini
   type: persons
   name_en: Ángelo Agostini
   title: 安吉洛·阿格斯蒂尼（Ángelo Agostini）
   name_original: Ángelo Agostini
+  language_original: en
+- slug: persons/anita-cross
+  type: persons
+  name_en: Anita Cross
+  title: 安妮塔·克罗斯（Anita Cross）
+  name_original: Anita Cross
   language_original: en
 - slug: persons/ann-lee
   type: persons
@@ -709,11 +757,29 @@ index:
   title: 巴努·穆萨兄弟（Banu Musa brothers）
   name_original: Banu Musa brothers
   language_original: en
+- slug: persons/barbara-usherwood
+  type: persons
+  name_en: Barbara Usherwood
+  title: 芭芭拉·厄舍伍德（Barbara Usherwood）
+  name_original: Barbara Usherwood
+  language_original: en
 - slug: persons/barnes-neville-wallis
   type: persons
   name_en: Barnes Neville Wallis
   title: 巴恩斯·沃利斯（Barnes Neville Wallis）
   name_original: Barnes Neville Wallis
+  language_original: en
+- slug: persons/baron-isherwood
+  type: persons
+  name_en: Baron Isherwood
+  title: 巴伦·伊舍伍德（Baron Isherwood）
+  name_original: Baron Isherwood
+  language_original: en
+- slug: persons/barry-richards
+  type: persons
+  name_en: Barry Richards
+  title: 巴里·理查兹（Barry Richards）
+  name_original: Barry Richards
   language_original: en
 - slug: persons/beatrice-shilling
   type: persons
@@ -727,11 +793,23 @@ index:
   title: 比弗布鲁克勋爵（Beaverbrook）
   name_original: Beaverbrook
   language_original: en
+- slug: persons/beitz
+  type: persons
+  name_en: Beitz
+  title: W. 拜茨（W. Beitz）
+  name_original: W. Beitz
+  language_original: en
 - slug: persons/belle-kogan
   type: persons
   name_en: Belle Kogan
   title: 贝尔·科根（Belle Kogan）
   name_original: Belle Kogan
+  language_original: en
+- slug: persons/ben-fine
+  type: persons
+  name_en: Ben Fine
+  title: 本·法恩（Ben Fine）
+  name_original: Ben Fine
   language_original: en
 - slug: persons/ben-nicholson
   type: persons
@@ -859,6 +937,12 @@ index:
   title: 比尔·多诺凡（Bill Donovan）
   name_original: Bill Donovan
   language_original: en
+- slug: persons/bill-hillier
+  type: persons
+  name_en: Bill Hillier
+  title: 比尔·希利尔（Bill Hillier）
+  name_original: Bill Hillier
+  language_original: en
 - slug: persons/bill-mitchell
   type: persons
   name_en: Bill Mitchell
@@ -913,6 +997,12 @@ index:
   title: 布鲁克斯·史蒂文斯（Brooks Stevens）
   name_original: Brooks Stevens
   language_original: en
+- slug: persons/bruce-archer
+  type: persons
+  name_en: Bruce Archer
+  title: 布鲁斯·阿彻（Bruce Archer）
+  name_original: Bruce Archer
+  language_original: en
 - slug: persons/bruce-bairnsfather
   type: persons
   name_en: Bruce Bairnsfather
@@ -930,6 +1020,12 @@ index:
   name_en: Bruce Talbert
   title: 布鲁斯·塔尔伯特（Bruce Talbert）
   name_original: Bruce Talbert
+  language_original: en
+- slug: persons/bruner
+  type: persons
+  name_en: Bruner
+  title: 杰罗姆·布鲁纳（Bruner）
+  name_original: Bruner
   language_original: en
 - slug: persons/bruno-mathsson
   type: persons
@@ -955,6 +1051,12 @@ index:
   title: 布鲁诺·陶特（Bruno Taut）
   name_original: Bruno Taut
   language_original: en
+- slug: persons/bryan-lawson
+  type: persons
+  name_en: Bryan Lawson
+  title: 布赖恩·劳森（Bryan Lawson）
+  name_original: Bryan Lawson
+  language_original: en
 - slug: persons/buckminster-fuller
   type: persons
   name_en: Buckminster Fuller
@@ -978,6 +1080,12 @@ index:
   name_en: C.E. Kenneth Mees
   title: C.E.肯尼思·梅斯（C.E. Kenneth Mees）
   name_original: C.E. Kenneth Mees
+  language_original: en
+- slug: persons/c-s-peirce
+  type: persons
+  name_en: C S Peirce
+  title: 查尔斯·桑德斯·皮尔士（C S Peirce）
+  name_original: C S Peirce
   language_original: en
 - slug: persons/c-w-jefferys
   type: persons
@@ -1909,6 +2017,18 @@ index:
   title: 克里斯丁·弗雷德雷克（Christine Frederick）
   name_original: Christine Frederick
   language_original: en
+- slug: persons/christopher-alexander
+  type: persons
+  name_en: Christopher Alexander
+  title: 克里斯托弗·亚历山大（Christopher Alexander）
+  name_original: Christopher Alexander
+  language_original: en
+- slug: persons/christopher-breward
+  type: persons
+  name_en: Christopher Breward
+  title: 克里斯托弗·布儒瓦（Christopher Breward）
+  name_original: Christopher Breward
+  language_original: en
 - slug: persons/christopher-dresser
   type: persons
   name_en: Christopher Dresser
@@ -1981,11 +2101,23 @@ index:
   title: 克莱夫·迪尔洛特（Clive Dilnot）
   name_original: Clive Dilnot
   language_original: en
+- slug: persons/clive-edwards
+  type: persons
+  name_en: Clive Edwards
+  title: 克莱夫·爱德华兹（Clive Edwards）
+  name_original: Clive Edwards
+  language_original: en
 - slug: persons/coles-phillips
   type: persons
   name_en: Coles Phillips
   title: 科尔斯·菲利普斯（Coles Phillips）
   name_original: Coles Phillips
+  language_original: en
+- slug: persons/colin-campbell
+  type: persons
+  name_en: Colin Campbell
+  title: 科林·坎贝尔（Colin Campbell）
+  name_original: Colin Campbell
   language_original: en
 - slug: persons/conde-nast
   type: persons
@@ -2071,6 +2203,12 @@ index:
   title: 丹尼尔·彭汉（Daniel Burnham）
   name_original: Daniel Burnham
   language_original: en
+- slug: persons/daniel-miller
+  type: persons
+  name_en: Daniel Miller
+  title: 丹尼尔·米勒（Daniel Miller）
+  name_original: Daniel Miller
+  language_original: en
 - slug: persons/daniel-white-2
   type: persons
   name_en: Daniel White
@@ -2143,6 +2281,12 @@ index:
   title: 戴维·麦克尼克尔（David McNicholl）
   name_original: David McNicholl
   language_original: en
+- slug: persons/david-raizman
+  type: persons
+  name_en: David Raizman
+  title: 大卫·雷兹曼（David Raizman）
+  name_original: David Raizman
+  language_original: en
 - slug: persons/david-rowley
   type: persons
   name_en: David Rowley
@@ -2167,6 +2311,18 @@ index:
   title: 戴维·W.肯德尔（David W. Kendall）
   name_original: David W. Kendall
   language_original: en
+- slug: persons/de-vries
+  type: persons
+  name_en: de Vries
+  title: M. 德弗里斯（M. de Vries）
+  name_original: M. de Vries
+  language_original: en
+- slug: persons/deborah-ryan
+  type: persons
+  name_en: Deborah Ryan
+  title: 黛博拉·瑞安（Deborah Ryan）
+  name_original: Deborah Ryan
+  language_original: en
 - slug: persons/dementy-shmarinov
   type: persons
   name_en: Dementy Shmarinov
@@ -2178,6 +2334,12 @@ index:
   name_en: Dennis Puleston
   title: 丹尼斯·普利斯顿（Dennis Puleston）
   name_original: Dennis Puleston
+  language_original: en
+- slug: persons/deyan-sudjic
+  type: persons
+  name_en: Deyan Sudjic
+  title: 德扬·苏吉奇（Deyan Sudjic）
+  name_original: Deyan Sudjic
   language_original: en
 - slug: persons/diaz-de-leony-white
   type: persons
@@ -2191,11 +2353,23 @@ index:
   title: 迪克·埃尔弗斯（Dick Elffers）
   name_original: Dick Elffers
   language_original: en
+- slug: persons/dick-hebdige
+  type: persons
+  name_en: Dick Hebdige
+  title: 迪克·赫布迪奇（Dick Hebdige）
+  name_original: Dick Hebdige
+  language_original: en
 - slug: persons/dmitri-vinogradov
   type: persons
   name_en: Dmitri Vinogradov
   title: 德米特里·维诺格拉多夫（Dmitri Vinogradov）
   name_original: Dmitri Vinogradov
+  language_original: en
+- slug: persons/dolores-hayden
+  type: persons
+  name_en: Dolores Hayden
+  title: 多洛雷斯·海登（Dolores Hayden）
+  name_original: Dolores Hayden
   language_original: en
 - slug: persons/domon-ken
   type: persons
@@ -2244,6 +2418,12 @@ index:
   name_en: Donald Nelson
   title: 唐纳德·纳尔逊（Donald Nelson）
   name_original: Donald Nelson
+  language_original: en
+- slug: persons/donald-schon
+  type: persons
+  name_en: Donald Schön
+  title: 唐纳德·舍恩（Donald Schön）
+  name_original: Donald Schön
   language_original: en
 - slug: persons/dorothea-lange
   type: persons
@@ -2479,6 +2659,12 @@ index:
   title: 埃格蒙特·阿伦斯（Egmont Arens）
   name_original: Egmont Arens
   language_original: en
+- slug: persons/egon-guba
+  type: persons
+  name_en: Egon Guba
+  title: 埃贡·古巴（Egon Guba）
+  name_original: Egon Guba
+  language_original: en
 - slug: persons/eileen-boris
   type: persons
   name_en: Eileen Boris
@@ -2557,11 +2743,23 @@ index:
   title: 艾伦·盖茨·斯塔尔（Ellen Gates Starr）
   name_original: Ellen Gates Starr
   language_original: en
+- slug: persons/ellen-leopold
+  type: persons
+  name_en: Ellen Leopold
+  title: 埃伦·利奥波德（Ellen Leopold）
+  name_original: Ellen Leopold
+  language_original: en
 - slug: persons/ellen-manderfield
   type: persons
   name_en: Ellen Manderfield
   title: 艾伦·曼德菲尔德（Ellen Manderfield）
   name_original: Ellen Manderfield
+  language_original: en
+- slug: persons/ellen-mazur-thomson
+  type: persons
+  name_en: Ellen Mazur Thomson
+  title: 艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）
+  name_original: Ellen Mazur Thomson
   language_original: en
 - slug: persons/elmer-adler
   type: persons
@@ -2574,6 +2772,12 @@ index:
   name_en: Elmer Davis
   title: 艾莫尔·戴维斯（Elmer Davis）
   name_original: Elmer Davis
+  language_original: en
+- slug: persons/elsie-de-wolfe
+  type: persons
+  name_en: Elsie de Wolfe
+  title: 埃尔西·德·沃尔夫（Elsie de Wolfe）
+  name_original: Elsie de Wolfe
   language_original: en
 - slug: persons/ely-jacques-kahn
   type: persons
@@ -2598,6 +2802,12 @@ index:
   name_en: Emiliano Zapata
   title: 艾米里亚诺·萨帕塔（Emiliano Zapata）
   name_original: Emiliano Zapata
+  language_original: en
+- slug: persons/emma-ferry
+  type: persons
+  name_en: Emma Ferry
+  title: 艾玛·费里（Emma Ferry）
+  name_original: Emma Ferry
   language_original: en
 - slug: persons/enid-marx
   type: persons
@@ -2814,6 +3024,12 @@ index:
   name_en: Frances Waite Geddes
   title: 弗朗西斯·怀特·盖迪斯（Frances Waite Geddes）
   name_original: Frances Waite Geddes
+  language_original: en
+- slug: persons/francesca-berry
+  type: persons
+  name_en: Francesca Berry
+  title: 弗朗西斯卡·贝里（Francesca Berry）
+  name_original: Francesca Berry
   language_original: en
 - slug: persons/francis-barraud
   type: persons
@@ -3133,6 +3349,12 @@ index:
   title: 小加德纳·考尔斯（Gardner Cowles Jr）
   name_original: Gardner Cowles Jr
   language_original: en
+- slug: persons/gasparski
+  type: persons
+  name_en: Gasparski
+  title: W. 加斯帕尔斯基（W. Gasparski）
+  name_original: W. Gasparski
+  language_original: en
 - slug: persons/gene-federico
   type: persons
   name_en: Gene Federico
@@ -3337,6 +3559,12 @@ index:
   title: 乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats）
   name_original: Georges-Édouard Desbarats
   language_original: en
+- slug: persons/gerald-nadler
+  type: persons
+  name_en: Gerald Nadler
+  title: 杰拉尔德·纳德勒（Gerald Nadler）
+  name_original: Gerald Nadler
+  language_original: en
 - slug: persons/geraud-de-la-garde
   type: persons
   name_en: Géraud de la Garde
@@ -3372,6 +3600,18 @@ index:
   name_en: Gilbert Rohde
   title: 吉尔伯特·罗德（Gilbert Rohde）
   name_original: Gilbert Rohde
+  language_original: en
+- slug: persons/gilbert-ryle
+  type: persons
+  name_en: Gilbert Ryle
+  title: 吉尔伯特·赖尔（Gilbert Ryle）
+  name_original: Gilbert Ryle
+  language_original: en
+- slug: persons/gillian-naylor
+  type: persons
+  name_en: Gillian Naylor
+  title: 吉莉安·奈勒（Gillian Naylor）
+  name_original: Gillian Naylor
   language_original: en
 - slug: persons/gino-boccasile
   type: persons
@@ -3409,6 +3649,18 @@ index:
   title: 格伦·高仪（Glenn Grohe）
   name_original: Glenn Grohe
   language_original: en
+- slug: persons/glynn
+  type: persons
+  name_en: Glynn
+  title: S. 格林（S. Glynn）
+  name_original: S. Glynn
+  language_original: en
+- slug: persons/goldschmidt
+  type: persons
+  name_en: Goldschmidt
+  title: G. 戈德施密特（G. Goldschmidt）
+  name_original: G. Goldschmidt
+  language_original: en
 - slug: persons/gordon-buehrig
   type: persons
   name_en: Gordon Buehrig
@@ -3445,6 +3697,12 @@ index:
   title: 戈特利布·戴姆勒（Gottlieb Daimler）
   name_original: Gottlieb Daimler
   language_original: en
+- slug: persons/grace-lees-maffei
+  type: persons
+  name_en: Grace Lees-Maffei
+  title: 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  name_original: Grace Lees-Maffei
+  language_original: en
 - slug: persons/grafton-tyler-brown
   type: persons
   name_en: Grafton Tyler Brown
@@ -3456,6 +3714,18 @@ index:
   name_en: Graham Sutherland
   title: 格雷厄姆·萨瑟兰（Graham Sutherland）
   name_original: Graham Sutherland
+  language_original: en
+- slug: persons/grant-mccracken
+  type: persons
+  name_en: Grant McCracken
+  title: 格兰特·麦克拉肯（Grant McCracken）
+  name_original: Grant McCracken
+  language_original: en
+- slug: persons/grant
+  type: persons
+  name_en: Grant
+  title: D. 格兰特（D. Grant）
+  name_original: D. Grant
   language_original: en
 - slug: persons/gregor-paulsson
   type: persons
@@ -3510,6 +3780,12 @@ index:
   name_en: Gustave Herter
   title: 古斯塔夫·赫特（Gustave Herter）
   name_original: Gustave Herter
+  language_original: en
+- slug: persons/guy-debord
+  type: persons
+  name_en: Guy Debord
+  title: 居伊·德波（Guy Debord）
+  name_original: Guy Debord
   language_original: en
 - slug: persons/guy-julier
   type: persons
@@ -3655,6 +3931,12 @@ index:
   title: 汉斯·施伟策（Hans Schweitzer）
   name_original: Hans Schweitzer
   language_original: en
+- slug: persons/hansen
+  type: persons
+  name_en: Hansen
+  title: F. 汉森（F. Hansen）
+  name_original: F. Hansen
+  language_original: en
 - slug: persons/hara-hiromu
   type: persons
   name_en: Hara Hiromu
@@ -3696,6 +3978,12 @@ index:
   name_en: Harriet Beecher Stowe
   title: 哈丽叶特·比切·斯托（Harriet Beecher Stowe）
   name_original: Harriet Beecher Stowe
+  language_original: en
+- slug: persons/harrison
+  type: persons
+  name_en: Harrison
+  title: 安德鲁·哈里森（Harrison）
+  name_original: Harrison
   language_original: en
 - slug: persons/harry-bertoia
   type: persons
@@ -3768,6 +4056,12 @@ index:
   name_en: Hayashi Tatsuo
   title: 林达夫（Hayashi Tatsuo）
   name_original: Hayashi Tatsuo
+  language_original: en
+- slug: persons/hayden-white
+  type: persons
+  name_en: Hayden White
+  title: 海登·怀特（Hayden White）
+  name_original: Hayden White
   language_original: en
 - slug: persons/hector-guimard
   type: persons
@@ -3901,6 +4195,12 @@ index:
   title: 亨利·阿诺德（Henry）
   name_original: Henry
   language_original: en
+- slug: persons/herbert-a-simon
+  type: persons
+  name_en: Herbert A Simon
+  title: 赫伯特·西蒙（Herbert A Simon）
+  name_original: Herbert A Simon
+  language_original: en
 - slug: persons/herbert-bayer
   type: persons
   name_en: Herbert Bayer
@@ -3942,6 +4242,12 @@ index:
   name_en: Herbert Read
   title: 赫博特·瑞德（Herbert Read）
   name_original: Herbert Read
+  language_original: en
+- slug: persons/herbert-simon
+  type: persons
+  name_en: Herbert Simon
+  title: 赫伯特·西蒙（Herbert Simon）
+  name_original: Herbert Simon
   language_original: en
 - slug: persons/herbert-stone
   type: persons
@@ -4045,6 +4351,12 @@ index:
   title: 堀野正雄（Horino Masao）
   name_original: Horino Masao
   language_original: en
+- slug: persons/horst-rittel
+  type: persons
+  name_en: Horst Rittel
+  title: 霍斯特·里特尔（Horst Rittel）
+  name_original: Horst Rittel
+  language_original: en
 - slug: persons/howard-aiken
   type: persons
   name_en: Howard Aiken
@@ -4099,6 +4411,12 @@ index:
   title: 雨果·容克斯（Hugo Junkers）
   name_original: Hugo Junkers
   language_original: en
+- slug: persons/iain-macrury
+  type: persons
+  name_en: Iain MacRury
+  title: 伊恩·麦克鲁里（Iain MacRury）
+  name_original: Iain MacRury
+  language_original: en
 - slug: persons/ibn-muqlah
   type: persons
   name_en: Ibn Muqlah
@@ -4135,6 +4453,12 @@ index:
   title: 伊格纳西奥·甘布里多（Ignacio Cumplido）
   name_original: Ignacio Cumplido
   language_original: en
+- slug: persons/igor-kopytoff
+  type: persons
+  name_en: Igor Kopytoff
+  title: 伊戈尔·科皮托夫（Igor Kopytoff）
+  name_original: Igor Kopytoff
+  language_original: en
 - slug: persons/igor-sikorsky
   type: persons
   name_en: Igor Sikorsky
@@ -4152,6 +4476,12 @@ index:
   name_en: Ilonka Karasz
   title: 伊隆卡·卡拉兹（Ilonka Karasz）
   name_original: Ilonka Karasz
+  language_original: en
+- slug: persons/imre-lakatos
+  type: persons
+  name_en: Imre Lakatos
+  title: 伊姆雷·拉卡托斯（Imre Lakatos）
+  name_original: Imre Lakatos
   language_original: en
 - slug: persons/ingalls-kimball
   type: persons
@@ -4249,11 +4579,23 @@ index:
   title: J.C. 莱恩德克（J.C. Leyendecker）
   name_original: J.C. Leyendecker
   language_original: en
+- slug: persons/j-c
+  type: persons
+  name_en: J C
+  title: J C 琼斯
+  name_original: J C
+  language_original: en
 - slug: persons/j-d-kelly
   type: persons
   name_en: J.D. Kelly
   title: J.D.凯利（J.D. Kelly）
   name_original: J.D. Kelly
+  language_original: en
+- slug: persons/j-e
+  type: persons
+  name_en: J E
+  title: J E 麦克佩克
+  name_original: J E
   language_original: en
 - slug: persons/j-edward-hamilton
   type: persons
@@ -4272,6 +4614,12 @@ index:
   name_en: J. George Stickley
   title: J.乔治·斯蒂克利（J. George Stickley）
   name_original: J. George Stickley
+  language_original: en
+- slug: persons/j-h-plumb
+  type: persons
+  name_en: J. H. Plumb
+  title: J·H·普拉姆（J. H. Plumb）
+  name_original: J. H. Plumb
   language_original: en
 - slug: persons/j-howard-miller
   type: persons
@@ -4525,11 +4873,23 @@ index:
   title: 简·阿德里安·梅西耶（Jean Adrian Mercier）
   name_original: Jean Adrian Mercier
   language_original: en
+- slug: persons/jean-baudrillard
+  type: persons
+  name_en: Jean Baudrillard
+  title: 让·鲍德里亚（Jean Baudrillard）
+  name_original: Jean Baudrillard
+  language_original: en
 - slug: persons/jean-carlu
   type: persons
   name_en: Jean Carlu
   title: 让·卡吕（Jean Carlu）
   name_original: Jean Carlu
+  language_original: en
+- slug: persons/jean-christophe-agnew
+  type: persons
+  name_en: Jean-Christophe Agnew
+  title: 让-克里斯托夫·阿格纽（Jean-Christophe Agnew）
+  name_original: Jean-Christophe Agnew
   language_original: en
 - slug: persons/jean-demachy
   type: persons
@@ -4561,6 +4921,12 @@ index:
   title: 让·泰龙（Jean Talon）
   name_original: Jean Talon
   language_original: en
+- slug: persons/jeffrey-l-meikle
+  type: persons
+  name_en: Jeffrey L. Meikle
+  title: 杰弗里·L·米克尔（Jeffrey L. Meikle）
+  name_original: Jeffrey L. Meikle
+  language_original: en
 - slug: persons/jeffrey-meikle
   type: persons
   name_en: Jeffrey Meikle
@@ -4573,11 +4939,35 @@ index:
   title: J.E.H. 麦克唐纳（J.E.H. MacDonald）
   name_original: J.E.H. MacDonald
   language_original: en
+- slug: persons/jennifer-scanlon
+  type: persons
+  name_en: Jennifer Scanlon
+  title: 珍妮弗·斯坎伦（Jennifer Scanlon）
+  name_original: Jennifer Scanlon
+  language_original: en
+- slug: persons/jenny-tobias
+  type: persons
+  name_en: Jenny Tobias
+  title: 珍妮·托拜厄斯（Jenny Tobias）
+  name_original: Jenny Tobias
+  language_original: en
+- slug: persons/jeremy-aynsley
+  type: persons
+  name_en: Jeremy Aynsley
+  title: 杰里米·安斯利（Jeremy Aynsley）
+  name_original: Jeremy Aynsley
+  language_original: en
 - slug: persons/jethro-wood
   type: persons
   name_en: Jethro Wood
   title: 杰斯罗·伍德（Jethro Wood）
   name_original: Jethro Wood
+  language_original: en
+- slug: persons/jill-seddon
+  type: persons
+  name_en: Jill Seddon
+  title: 吉尔·塞登（Jill Seddon）
+  name_original: Jill Seddon
   language_original: en
 - slug: persons/joao-vi
   type: persons
@@ -4639,6 +5029,12 @@ index:
   title: 约翰·A.麦克唐纳（John A. MacDonald）
   name_original: John A. MacDonald
   language_original: en
+- slug: persons/john-a-walker
+  type: persons
+  name_en: John A. Walker
+  title: 约翰·A·沃克（John A. Walker）
+  name_original: John A. Walker
+  language_original: en
 - slug: persons/john-allanson
   type: persons
   name_en: John Allanson
@@ -4686,6 +5082,12 @@ index:
   name_en: John Bengough
   title: 约翰·本戈（John Bengough）
   name_original: John Bengough
+  language_original: en
+- slug: persons/john-brewer
+  type: persons
+  name_en: John Brewer
+  title: 约翰·布鲁尔（John Brewer）
+  name_original: John Brewer
   language_original: en
 - slug: persons/john-calvin-moss
   type: persons
@@ -4867,6 +5269,12 @@ index:
   title: 约翰·萨廷（John Sartain）
   name_original: John Sartain
   language_original: en
+- slug: persons/john-thackara
+  type: persons
+  name_en: John Thackara
+  title: 约翰·萨克雷（John Thackara）
+  name_original: John Thackara
+  language_original: en
 - slug: persons/john-tjaarda
   type: persons
   name_en: John Tjaarda
@@ -4902,6 +5310,18 @@ index:
   name_en: Jonathan Goble
   title: 乔纳森·戈布尔（Jonathan Goble）
   name_original: Jonathan Goble
+  language_original: en
+- slug: persons/jonathan-woodham
+  type: persons
+  name_en: Jonathan Woodham
+  title: 乔纳森·伍德姆（Jonathan Woodham）
+  name_original: Jonathan Woodham
+  language_original: en
+- slug: persons/jones
+  type: persons
+  name_en: Jones
+  title: J. 克里斯托弗·琼斯（J. Christopher Jones）
+  name_original: J. Christopher Jones
   language_original: en
 - slug: persons/jose-batlle-y-ordonez
   type: persons
@@ -5101,6 +5521,18 @@ index:
   title: 胡安·维森特·戈麦斯（Juan Vicente Gómez）
   name_original: Juan Vicente Gómez
   language_original: en
+- slug: persons/judith-williamson
+  type: persons
+  name_en: Judith Williamson
+  title: 朱迪思·威廉森（Judith Williamson）
+  name_original: Judith Williamson
+  language_original: en
+- slug: persons/judy-attfield
+  type: persons
+  name_en: Judy Attfield
+  title: 朱迪·阿特菲尔德（Judy Attfield）
+  name_original: Judy Attfield
+  language_original: en
 - slug: persons/jules-cheret
   type: persons
   name_en: Jules Chéret
@@ -5136,6 +5568,12 @@ index:
   name_en: Julius Mihalik
   title: 尤利乌斯·米哈立克（Julius Mihalik）
   name_original: Julius Mihalik
+  language_original: en
+- slug: persons/jurgen-habermas
+  type: persons
+  name_en: Jürgen Habermas
+  title: 尤尔根·哈贝马斯（Jürgen Habermas）
+  name_original: Jürgen Habermas
   language_original: en
 - slug: persons/justice-mahadev-govind-ranade
   type: persons
@@ -5184,6 +5622,12 @@ index:
   name_en: Kandinsky
   title: 康丁斯基（Kandinsky）
   name_original: Kandinsky
+  language_original: en
+- slug: persons/karen-harvey
+  type: persons
+  name_en: Karen Harvey
+  title: 卡伦·哈维（Karen Harvey）
+  name_original: Karen Harvey
   language_original: en
 - slug: persons/karl-benz
   type: persons
@@ -5239,6 +5683,12 @@ index:
   title: 坂田俊雄（Kataoka Toshiro）
   name_original: Kataoka Toshiro
   language_original: en
+- slug: persons/kate-forde
+  type: persons
+  name_en: Kate Forde
+  title: 凯特·福德（Kate Forde）
+  name_original: Kate Forde
+  language_original: en
 - slug: persons/kathe-kollwitz
   type: persons
   name_en: Kathe Kollwitz
@@ -5280,6 +5730,12 @@ index:
   name_en: Kawai Kanjiro
   title: 河井宽次郎（Kawai Kanjiro）
   name_original: Kawai Kanjiro
+  language_original: en
+- slug: persons/keith-negus
+  type: persons
+  name_en: Keith Negus
+  title: 基思·内格斯（Keith Negus）
+  name_original: Keith Negus
   language_original: en
 - slug: persons/keller-strem
   type: persons
@@ -5443,6 +5899,12 @@ index:
   title: 关蕙农（Kwan Wai Nung）
   name_original: Kwan Wai Nung
   language_original: en
+- slug: persons/l-j
+  type: persons
+  name_en: L J
+  title: L J 马奇
+  name_original: L J
+  language_original: en
 - slug: persons/ladislav-sutnar
   type: persons
   name_en: Ladislav Sutnar
@@ -5472,6 +5934,12 @@ index:
   name_en: Laura Fry
   title: 劳拉·弗莱（Laura Fry）
   name_original: Laura Fry
+  language_original: en
+- slug: persons/laurel-thatcher-ulrich
+  type: persons
+  name_en: Laurel Thatcher Ulrich
+  title: 劳雷尔·撒切尔·乌尔里希（Laurel Thatcher Ulrich）
+  name_original: Laurel Thatcher Ulrich
   language_original: en
 - slug: persons/lavochkin
   type: persons
@@ -5623,6 +6091,12 @@ index:
   title: 利文斯顿·“跳”·霍普金斯（Livingston）
   name_original: Livingston
   language_original: en
+- slug: persons/liz-mcfall
+  type: persons
+  name_en: Liz McFall
+  title: 莉兹·麦克福尔（Liz McFall）
+  name_original: Liz McFall
+  language_original: en
 - slug: persons/loja-saarinen
   type: persons
   name_en: Loja Saarinen
@@ -5658,6 +6132,12 @@ index:
   name_en: Lord Northcliffe
   title: 洛德·诺斯克利夫（Lord Northcliffe）
   name_original: Lord Northcliffe
+  language_original: en
+- slug: persons/lord-reilly
+  type: persons
+  name_en: Lord Reilly
+  title: 赖利勋爵（Lord Reilly）
+  name_original: Lord Reilly
   language_original: en
 - slug: persons/louis-braille
   type: persons
@@ -5784,6 +6264,12 @@ index:
   name_en: Lurelle Guild
   title: 卢瑞利·吉尔德（Lurelle Guild）
   name_original: Lurelle Guild
+  language_original: en
+- slug: persons/m-j
+  type: persons
+  name_en: M J
+  title: M J 弗伦奇
+  name_original: M J
   language_original: en
 - slug: persons/m-v-dhurandhar
   type: persons
@@ -5995,6 +6481,24 @@ index:
   title: 马丁·鲍曼（Martin Bormann）
   name_original: Martin Bormann
   language_original: en
+- slug: persons/martin-daunton
+  type: persons
+  name_en: Martin Daunton
+  title: 马丁·道顿（Martin Daunton）
+  name_original: Martin Daunton
+  language_original: en
+- slug: persons/mary-douglas
+  type: persons
+  name_en: Mary Douglas
+  title: 玛丽·道格拉斯（Mary Douglas）
+  name_original: Mary Douglas
+  language_original: en
+- slug: persons/mary-guyatt
+  type: persons
+  name_en: Mary Guyatt
+  title: 玛丽·盖亚特（Mary Guyatt）
+  name_original: Mary Guyatt
+  language_original: en
 - slug: persons/mary-jean-smith-madigan
   type: persons
   name_en: Mary Jean Smith Madigan
@@ -6006,6 +6510,12 @@ index:
   name_en: Mary Wright
   title: 玛丽·赖特（Mary Wright）
   name_original: Mary Wright
+  language_original: en
+- slug: persons/masterman
+  type: persons
+  name_en: Masterman
+  title: 马斯特曼（Masterman）
+  name_original: Masterman
   language_original: en
 - slug: persons/mathew-boulton
   type: persons
@@ -6036,6 +6546,12 @@ index:
   name_en: Matthew Digby Wyatt
   title: 马修·迪格比·怀特（Matthew Digby Wyatt）
   name_original: Matthew Digby Wyatt
+  language_original: en
+- slug: persons/matthew-hilton
+  type: persons
+  name_en: Matthew Hilton
+  title: 马修·希尔顿（Matthew Hilton）
+  name_original: Matthew Hilton
   language_original: en
 - slug: persons/matthew-liebowitz
   type: persons
@@ -6121,11 +6637,23 @@ index:
   title: 明治天皇（Meiji）
   name_original: Meiji
   language_original: en
+- slug: persons/melvin-webber
+  type: persons
+  name_en: Melvin Webber
+  title: 梅尔文·韦伯（Melvin Webber）
+  name_original: Melvin Webber
+  language_original: en
 - slug: persons/merle-armitage
   type: persons
   name_en: Merle Armitage
   title: 梅尔·阿米蒂奇（Merle Armitage）
   name_original: Merle Armitage
+  language_original: en
+- slug: persons/mica-nava
+  type: persons
+  name_en: Mica Nava
+  title: 米卡·纳瓦（Mica Nava）
+  name_original: Mica Nava
   language_original: en
 - slug: persons/michael-ettema
   type: persons
@@ -6139,11 +6667,23 @@ index:
   title: 迈克尔·法拉第（Michael Faraday）
   name_original: Michael Faraday
   language_original: en
+- slug: persons/michel-foucault
+  type: persons
+  name_en: Michel Foucault
+  title: 米歇尔·福柯（Michel Foucault）
+  name_original: Michel Foucault
+  language_original: en
 - slug: persons/michel-jacquot
   type: persons
   name_en: Michel Jacquot
   title: 米歇尔·贾科特（Michel Jacquot）
   name_original: Michel Jacquot
+  language_original: en
+- slug: persons/michelle-jones
+  type: persons
+  name_en: Michelle Jones
+  title: 米歇尔·琼斯（Michelle Jones）
+  name_original: Michelle Jones
   language_original: en
 - slug: persons/mies-van-der-rohe
   type: persons
@@ -6241,6 +6781,12 @@ index:
   title: 莫霍利-纳吉（Moholy-Nagy）
   name_original: Moholy-Nagy
   language_original: en
+- slug: persons/monica-obniski
+  type: persons
+  name_en: Monica Obniski
+  title: 莫妮卡·奥布尼斯基（Monica Obniski）
+  name_original: Monica Obniski
+  language_original: en
 - slug: persons/monroe-wheeler
   type: persons
   name_en: Monroe Wheeler
@@ -6282,6 +6828,12 @@ index:
   name_en: Mustafa Kemal Atatürk
   title: 穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）
   name_original: Mustafa Kemal Atatürk
+  language_original: en
+- slug: persons/n-whitehead
+  type: persons
+  name_en: N Whitehead
+  title: 阿尔弗雷德·诺思·怀特黑德（N Whitehead）
+  name_original: N Whitehead
   language_original: en
 - slug: persons/naito-haruji
   type: persons
@@ -6343,6 +6895,12 @@ index:
   title: 纳扎尔·费奥多罗维奇（Nazar Fyodorovich）
   name_original: Nazar Fyodorovich
   language_original: en
+- slug: persons/neil-mckendrick
+  type: persons
+  name_en: Neil McKendrick
+  title: 尼尔·麦克肯德里克（Neil McKendrick）
+  name_original: Neil McKendrick
+  language_original: en
 - slug: persons/nelson-rockefeller
   type: persons
   name_en: Nelson Rockefeller
@@ -6390,6 +6948,18 @@ index:
   name_en: Nicolas Musabiki
   title: 尼古拉斯·穆萨卡比（Nicolas Musabiki）
   name_original: Nicolas Musabiki
+  language_original: en
+- slug: persons/nigel-cross
+  type: persons
+  name_en: Nigel Cross
+  title: 奈杰尔·克罗斯（Nigel Cross）
+  name_original: Nigel Cross
+  language_original: en
+- slug: persons/nigel-whiteley
+  type: persons
+  name_en: Nigel Whiteley
+  title: 奈杰尔·怀特利（Nigel Whiteley）
+  name_original: Nigel Whiteley
   language_original: en
 - slug: persons/nikola-tesla
   type: persons
@@ -6613,6 +7183,12 @@ index:
   title: 欧文·M.斯克尔顿（Owen M. Skelton）
   name_original: Owen M. Skelton
   language_original: en
+- slug: persons/p-h
+  type: persons
+  name_en: P H
+  title: P H 莱文
+  name_original: P H
+  language_original: en
 - slug: persons/p-m-s-blackett
   type: persons
   name_en: P. M. S. Blackett
@@ -6637,6 +7213,12 @@ index:
   title: 巴勃罗·奥希金斯（Pablo O'Higgins）
   name_original: Pablo O'Higgins
   language_original: en
+- slug: persons/pahl
+  type: persons
+  name_en: Pahl
+  title: G. 帕尔（G. Pahl）
+  name_original: G. Pahl
+  language_original: en
 - slug: persons/panchanan-karmakar
   type: persons
   name_en: Panchanan Karmakar
@@ -6648,6 +7230,12 @@ index:
   name_en: Pat Keely
   title: 帕特·凯利（Pat Keely）
   name_original: Pat Keely
+  language_original: en
+- slug: persons/pat-kirkham
+  type: persons
+  name_en: Pat Kirkham
+  title: 帕特·柯克汉姆（Pat Kirkham）
+  name_original: Pat Kirkham
   language_original: en
 - slug: persons/patrick-henry-reason
   type: persons
@@ -6667,6 +7255,12 @@ index:
   title: 保罗·杜梅（Paul Doumer）
   name_original: Paul Doumer
   language_original: en
+- slug: persons/paul-du-gay
+  type: persons
+  name_en: Paul du Gay
+  title: 保罗·杜盖（Paul du Gay）
+  name_original: Paul du Gay
+  language_original: en
 - slug: persons/paul-fitts
   type: persons
   name_en: Paul Fitts
@@ -6684,6 +7278,12 @@ index:
   name_en: Paul George Lawler
   title: 保罗·乔治·劳勒（Paul George Lawler）
   name_original: Paul George Lawler
+  language_original: en
+- slug: persons/paul-jobling
+  type: persons
+  name_en: Paul Jobling
+  title: 保罗·乔布林（Paul Jobling）
+  name_original: Paul Jobling
   language_original: en
 - slug: persons/paul-johnson
   type: persons
@@ -6823,6 +7423,12 @@ index:
   title: 菲尔·巴顿（Phil Patton）
   name_original: Phil Patton
   language_original: en
+- slug: persons/philip-johnson
+  type: persons
+  name_en: Philip Johnson
+  title: 菲利普·约翰逊（Philip Johnson）
+  name_original: Philip Johnson
+  language_original: en
 - slug: persons/philip-meggs
   type: persons
   name_en: Philip Meggs
@@ -6871,11 +7477,23 @@ index:
   title: 拜占庭的菲隆（Philon of Byzantium）
   name_original: Philon of Byzantium
   language_original: en
+- slug: persons/piaget
+  type: persons
+  name_en: Piaget
+  title: 让·皮亚杰（Piaget）
+  name_original: Piaget
+  language_original: en
 - slug: persons/picasso
   type: persons
   name_en: Picasso
   title: 毕加索（Picasso）
   name_original: Picasso
+  language_original: en
+- slug: persons/pierre-bourdieu
+  type: persons
+  name_en: Pierre Bourdieu
+  title: 皮埃尔·布迪厄（Pierre Bourdieu）
+  name_original: Pierre Bourdieu
   language_original: en
 - slug: persons/pierre-jeanneret
   type: persons
@@ -6937,6 +7555,12 @@ index:
   title: 波尔弗里·克雷洛夫（Porfiry Krylov）
   name_original: Porfiry Krylov
   language_original: en
+- slug: persons/porter
+  type: persons
+  name_en: Porter
+  title: W. 波特（W. Porter）
+  name_original: W. Porter
+  language_original: en
 - slug: persons/poul-henningsen
   type: persons
   name_en: Poul Henningsen
@@ -6948,6 +7572,12 @@ index:
   name_en: Pramathanath Bose
   title: 帕拉马森纳·博斯（Pramathanath Bose）
   name_original: Pramathanath Bose
+  language_original: en
+- slug: persons/pugh
+  type: persons
+  name_en: Pugh
+  title: S. 皮尤（S. Pugh）
+  name_original: S. Pugh
   language_original: en
 - slug: persons/qian-juntao
   type: persons
@@ -6990,6 +7620,12 @@ index:
   name_en: R.M. Wanzer
   title: R.M.万纳（R.M. Wanzer）
   name_original: R.M. Wanzer
+  language_original: en
+- slug: persons/r-s-peters
+  type: persons
+  name_en: R S Peters
+  title: 理查德·彼得斯（R S Peters）
+  name_original: R S Peters
   language_original: en
 - slug: persons/rafael-mendes-de-carvalho
   type: persons
@@ -7087,6 +7723,12 @@ index:
   title: 雷蒙德·索尼耶（Raymond Saulnier）
   name_original: Raymond Saulnier
   language_original: en
+- slug: persons/regina-lee-blaszczyk
+  type: persons
+  name_en: Regina Lee Blaszczyk
+  title: 雷吉娜·李·布拉什奇克（Regina Lee Blaszczyk）
+  name_original: Regina Lee Blaszczyk
+  language_original: en
 - slug: persons/reginald-guy-cowan
   type: persons
   name_en: Reginald Guy Cowan
@@ -7123,11 +7765,23 @@ index:
   title: 鲁本·黑利（Reuben Haley）
   name_original: Reuben Haley
   language_original: en
+- slug: persons/reyner-banham
+  type: persons
+  name_en: Reyner Banham
+  title: 雷纳·班纳姆（Reyner Banham）
+  name_original: Reyner Banham
+  language_original: en
 - slug: persons/reza-shah
   type: persons
   name_en: Reza Shah Pahlavi
   title: 礼萨·沙·巴列维（Reza Shah Pahlavi）
   name_original: Reza Shah Pahlavi
+  language_original: en
+- slug: persons/rhoda-garrett
+  type: persons
+  name_en: Rhoda Garrett
+  title: 罗达·加勒特（Rhoda Garrett）
+  name_original: Rhoda Garrett
   language_original: en
 - slug: persons/richard-arkwright
   type: persons
@@ -7164,6 +7818,12 @@ index:
   name_en: Richard Hoe
   title: 理查德·霍（Richard Hoe）
   name_original: Richard Hoe
+  language_original: en
+- slug: persons/richard-hoggart
+  type: persons
+  name_en: Richard Hoggart
+  title: 理查德·霍加特（Richard Hoggart）
+  name_original: Richard Hoggart
   language_original: en
 - slug: persons/richard-jordan-gatling
   type: persons
@@ -7345,6 +8005,12 @@ index:
   title: 罗杰·库里亚德（Roger Couillard）
   name_original: Roger Couillard
   language_original: en
+- slug: persons/roland-barthes
+  type: persons
+  name_en: Roland Barthes
+  title: 罗兰·巴特（Roland Barthes）
+  name_original: Roland Barthes
+  language_original: en
 - slug: persons/roland-hugon
   type: persons
   name_en: Roland Hugon
@@ -7374,6 +8040,12 @@ index:
   name_en: Rowena Reed
   title: 罗威娜·里德（Rowena Reed）
   name_original: Rowena Reed
+  language_original: en
+- slug: persons/roy-porter
+  type: persons
+  name_en: Roy Porter
+  title: 罗伊·波特（Roy Porter）
+  name_original: Roy Porter
   language_original: en
 - slug: persons/roy-sheldon
   type: persons
@@ -7434,6 +8106,12 @@ index:
   name_en: Ruth Schwarz Cowan
   title: 露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）
   name_original: Ruth Schwarz Cowan
+  language_original: en
+- slug: persons/s-a
+  type: persons
+  name_en: S A
+  title: S A 格雷戈里
+  name_original: S A
   language_original: en
 - slug: persons/sakakura-junzo
   type: persons
@@ -7524,6 +8202,12 @@ index:
   name_en: Sawa Reika
   title: 泽令花（Sawa Reika）
   name_original: Sawa Reika
+  language_original: en
+- slug: persons/sean-nixon
+  type: persons
+  name_en: Sean Nixon
+  title: 肖恩·尼克松（Sean Nixon）
+  name_original: Sean Nixon
   language_original: en
 - slug: persons/sen-rikyu
   type: persons
@@ -7645,6 +8329,12 @@ index:
   title: 斯坦利·莫里森（Stanley Morison）
   name_original: Stanley Morison
   language_original: en
+- slug: persons/stephen-bayley
+  type: persons
+  name_en: Stephen Bayley
+  title: 斯蒂芬·贝利（Stephen Bayley）
+  name_original: Stephen Bayley
+  language_original: en
 - slug: persons/stephen-tallents
   type: persons
   name_en: Stephen Tallents
@@ -7663,11 +8353,29 @@ index:
   title: 史蒂芬·米森（Steven Mithen）
   name_original: Steven Mithen
   language_original: en
+- slug: persons/strzalecki
+  type: persons
+  name_en: Strzalecki
+  title: A. 斯特扎莱茨基（A. Strzalecki）
+  name_original: A. Strzalecki
+  language_original: en
 - slug: persons/stuart-chase
   type: persons
   name_en: Stuart Chase
   title: 斯图尔特·蔡斯（Stuart Chase）
   name_original: Stuart Chase
+  language_original: en
+- slug: persons/stuart-ewen
+  type: persons
+  name_en: Stuart Ewen
+  title: 斯图亚特·尤恩（Stuart Ewen）
+  name_original: Stuart Ewen
+  language_original: en
+- slug: persons/stuart-hall
+  type: persons
+  name_en: Stuart Hall
+  title: 斯图亚特·霍尔（Stuart Hall）
+  name_original: Stuart Hall
   language_original: en
 - slug: persons/stuart-macrae
   type: persons
@@ -7698,6 +8406,12 @@ index:
   name_en: Susan Carter
   title: 苏珊·卡特（Susan Carter）
   name_original: Susan Carter
+  language_original: en
+- slug: persons/susan-sellers
+  type: persons
+  name_en: Susan Sellers
+  title: 苏珊·塞勒斯（Susan Sellers）
+  name_original: Susan Sellers
   language_original: en
 - slug: persons/suzuki-harunobu
   type: persons
@@ -7765,6 +8479,12 @@ index:
   title: 竹由川（Takei Katsuo）
   name_original: Takei Katsuo
   language_original: en
+- slug: persons/tanya-harrod
+  type: persons
+  name_en: Tanya Harrod
+  title: 坦娅·哈罗德（Tanya Harrod）
+  name_original: Tanya Harrod
+  language_original: en
 - slug: persons/tao-yuanqing
   type: persons
   name_en: Tao Yuanqing
@@ -7776,6 +8496,12 @@ index:
   name_en: term
   title: 塞尔维亚民族主义者（term）
   name_original: term
+  language_original: en
+- slug: persons/terry-smith
+  type: persons
+  name_en: Terry Smith
+  title: 特里·史密斯（Terry Smith）
+  name_original: Terry Smith
   language_original: en
 - slug: persons/tetsuomi
   type: persons
@@ -7879,6 +8605,12 @@ index:
   title: 托马斯·英斯基普（Thomas Inskip）
   name_original: Thomas Inskip
   language_original: en
+- slug: persons/thomas-kuhn
+  type: persons
+  name_en: Thomas Kuhn
+  title: 托马斯·库恩（Thomas Kuhn）
+  name_original: Thomas Kuhn
+  language_original: en
 - slug: persons/thomas-livingstone-mitchell
   type: persons
   name_en: Thomas Livingstone Mitchell
@@ -7939,6 +8671,12 @@ index:
   title: 亨利·蒂泽德（Tizard）
   name_original: Tizard
   language_original: en
+- slug: persons/tjalve
+  type: persons
+  name_en: Tjalve
+  title: E. 查尔维（E. Tjalve）
+  name_original: E. Tjalve
+  language_original: en
 - slug: persons/tobias-moss
   type: persons
   name_en: Tobias Moss
@@ -7974,6 +8712,12 @@ index:
   name_en: Tommy Flowers
   title: 汤米·弗劳斯（Tommy Flowers）
   name_original: Tommy Flowers
+  language_original: en
+- slug: persons/tony-fry
+  type: persons
+  name_en: Tony Fry
+  title: 托尼·弗莱（Tony Fry）
+  name_original: Tony Fry
   language_original: en
 - slug: persons/tsuda-shinobu
   type: persons
@@ -8125,6 +8869,12 @@ index:
   title: 维塔利·格拉乔夫（Vitaly Grachev）
   name_original: Vitaly Grachev
   language_original: en
+- slug: persons/viviana-narotsky
+  type: persons
+  name_en: Viviana Narotsky
+  title: 维维安娜·纳罗茨基（Viviana Narotsky）
+  name_original: Viviana Narotsky
+  language_original: en
 - slug: persons/vladimir-denisovsky
   type: persons
   name_en: Vladimir Denisovsky
@@ -8142,6 +8892,12 @@ index:
   name_en: Vladimir Gorbunov
   title: 弗拉基米尔·戈尔博诺夫（Vladimir Gorbunov）
   name_original: Vladimir Gorbunov
+  language_original: en
+- slug: persons/vladimir-hubka
+  type: persons
+  name_en: Vladimir Hubka
+  title: 弗拉基米尔·胡布卡（Vladimir Hubka）
+  name_original: Vladimir Hubka
   language_original: en
 - slug: persons/vladimir-lenin
   type: persons
@@ -8190,6 +8946,12 @@ index:
   name_en: W.E.B. DuBois
   title: W.E.B.杜波依斯（W.E.B. DuBois）
   name_original: W.E.B. DuBois
+  language_original: en
+- slug: persons/w-e
+  type: persons
+  name_en: W. E
+  title: W. E. 埃德尔（W. E. Eder）
+  name_original: W. E. Eder
   language_original: en
 - slug: persons/w-j-linton
   type: persons
@@ -8250,6 +9012,12 @@ index:
   name_en: Walter Baermann
   title: 沃尔特·贝尔曼（Walter Baermann）
   name_original: Walter Baermann
+  language_original: en
+- slug: persons/walter-benjamin
+  type: persons
+  name_en: Walter Benjamin
+  title: 瓦尔特·本雅明（Walter Benjamin）
+  name_original: Walter Benjamin
   language_original: en
 - slug: persons/walter-chrysler
   type: persons
@@ -8815,11 +9583,23 @@ index:
   title: 周慕桥（Zhou Muqiao）
   name_original: 周慕桥
   language_original: zh
+- slug: terms/abductive-reasoning
+  type: terms
+  name_en: abductive reasoning
+  title: 溯因推理（abductive reasoning）
+  name_original: abductive reasoning
+  language_original: ''
 - slug: terms/acheulean
   type: terms
   name_en: Acheulean
   title: 阿舍利工具（Acheulean）
   name_original: Acheulean
+  language_original: ''
+- slug: terms/advice-literature
+  type: terms
+  name_en: advice literature
+  title: 建议文献（advice literature）
+  name_original: advice literature
   language_original: ''
 - slug: terms/albarello
   type: terms
@@ -8832,6 +9612,12 @@ index:
   name_en: Amsterdam School
   title: 阿姆斯特丹学派（Amsterdam School）
   name_original: Amsterdam School
+  language_original: ''
+- slug: terms/anthropology
+  type: terms
+  name_en: anthropology
+  title: 人类学（anthropology）
+  name_original: anthropology
   language_original: ''
 - slug: terms/arabic-script
   type: terms
@@ -8856,6 +9642,12 @@ index:
   name_en: Art director
   title: 艺术总监（Art director）
   name_original: Art director
+  language_original: ''
+- slug: terms/artificial
+  type: terms
+  name_en: artificial
+  title: 人工物/人工世界（the artificial / artificial world）
+  name_original: the artificial / artificial world
   language_original: ''
 - slug: terms/aurignacian
   type: terms
@@ -8898,6 +9690,18 @@ index:
   name_en: calavera
   title: 骷髅（calavera）、科里多（corrido）、美人画
   name_original: calavera
+  language_original: ''
+- slug: terms/canonisation
+  type: terms
+  name_en: canonisation
+  title: 经典化（canonisation）
+  name_original: canonisation
+  language_original: ''
+- slug: terms/cantilever-chair
+  type: terms
+  name_en: cantilever chair
+  title: 悬臂椅（cantilever chair）
+  name_original: cantilever chair
   language_original: ''
 - slug: terms/carolingian-minuscule
   type: terms
@@ -11815,17 +12619,113 @@ index:
   title: 殖民主义（colonialism）
   name_original: colonialism
   language_original: ''
+- slug: terms/common-object
+  type: terms
+  name_en: common object
+  title: 普通物（the common object）
+  name_original: the common object
+  language_original: ''
 - slug: terms/composite-tool
   type: terms
   name_en: Composite tool
   title: 复合工具（Composite tool）
   name_original: Composite tool
   language_original: ''
+- slug: terms/concrete
+  type: terms
+  name_en: concrete
+  title: 具体/图像与形式/符号认知模式（concrete）
+  name_original: concrete
+  language_original: ''
+- slug: terms/connoisseurship
+  type: terms
+  name_en: connoisseurship
+  title: 鉴赏力（connoisseurship）
+  name_original: connoisseurship
+  language_original: ''
+- slug: terms/constructive-diagrams
+  type: terms
+  name_en: constructive diagrams
+  title: 建构性图解（constructive diagrams）
+  name_original: constructive diagrams
+  language_original: ''
+- slug: terms/constructivism
+  type: terms
+  name_en: constructivism
+  title: 建构主义（constructivism）
+  name_original: constructivism
+  language_original: ''
+- slug: terms/consumer-society-2
+  type: terms
+  name_en: consumer society
+  title: 消费社会（consumer society）
+  name_original: consumer society
+  language_original: ''
+- slug: terms/consumer
+  type: terms
+  name_en: consumer
+  title: 消费者（consumer）
+  name_original: consumer
+  language_original: ''
+- slug: terms/consumerism
+  type: terms
+  name_en: consumerism
+  title: 消费主义（consumerism）
+  name_original: consumerism
+  language_original: ''
+- slug: terms/consumption-2
+  type: terms
+  name_en: consumption
+  title: 消费（consumption）
+  name_original: consumption
+  language_original: ''
+- slug: terms/consumption-turn
+  type: terms
+  name_en: consumption turn
+  title: 消费转向（consumption turn）
+  name_original: consumption turn
+  language_original: ''
+- slug: terms/corporate-literature
+  type: terms
+  name_en: corporate literature
+  title: 企业文献（corporate literature）
+  name_original: corporate literature
+  language_original: ''
 - slug: terms/craftsman
   type: terms
   name_en: Craftsman
   title: 工匠（Craftsman）
   name_original: ''
+  language_original: ''
+- slug: terms/critical-thinking
+  type: terms
+  name_en: critical thinking
+  title: 批判性思维（critical thinking）
+  name_original: critical thinking
+  language_original: ''
+- slug: terms/cult-object
+  type: terms
+  name_en: cult object
+  title: 邪典物（cult object）
+  name_original: cult object
+  language_original: ''
+- slug: terms/cultural-biography-of-things-2
+  type: terms
+  name_en: cultural biography of things
+  title: 物的文化传记（cultural biography of things）
+  name_original: cultural biography of things
+  language_original: ''
+- slug: terms/cultural-intermediaries
+  type: terms
+  name_en: cultural intermediaries
+  title: 文化中介人（cultural intermediaries）
+  name_original: cultural intermediaries
+  language_original: ''
+- slug: terms/cultural-studies-2
+  type: terms
+  name_en: cultural studies
+  title: 文化研究（cultural studies）
+  name_original: cultural studies
   language_original: ''
 - slug: terms/culture-concept
   type: terms
@@ -11863,11 +12763,119 @@ index:
   title: 大马士革钢（Damascus steel）
   name_original: Damascus steel
   language_original: ''
+- slug: terms/decision-theory
+  type: terms
+  name_en: decision theory
+  title: 决策理论（decision theory）
+  name_original: decision theory
+  language_original: ''
 - slug: terms/decorative-arts
   type: terms
   name_en: decorative arts
   title: 装饰艺术（decorative arts，门类）
   name_original: decorative arts，门类
+  language_original: ''
+- slug: terms/design-and-gender
+  type: terms
+  name_en: design and gender
+  title: 设计与社会性别（design and gender）
+  name_original: design and gender
+  language_original: ''
+- slug: terms/design-as-a-discipline
+  type: terms
+  name_en: design as a discipline
+  title: 设计作为学科（design as a discipline）
+  name_original: design as a discipline
+  language_original: ''
+- slug: terms/design-as-culture
+  type: terms
+  name_en: design as culture
+  title: 设计作为文化（design as culture）
+  name_original: design as culture
+  language_original: ''
+- slug: terms/design-as-economy
+  type: terms
+  name_en: design as economy
+  title: 设计作为经济（design as economy）
+  name_original: design as economy
+  language_original: ''
+- slug: terms/design-codes
+  type: terms
+  name_en: design codes
+  title: 设计代码（design codes）
+  name_original: design codes
+  language_original: ''
+- slug: terms/design-historian
+  type: terms
+  name_en: design historian
+  title: 设计史家（design historian）
+  name_original: design historian
+  language_original: ''
+- slug: terms/design-history
+  type: terms
+  name_en: design history
+  title: 设计史（design history）
+  name_original: design history
+  language_original: ''
+- slug: terms/design-methodology
+  type: terms
+  name_en: design methodology
+  title: 设计方法论（design methodology）
+  name_original: design methodology
+  language_original: ''
+- slug: terms/design-object
+  type: terms
+  name_en: design object
+  title: 设计对象（design object）
+  name_original: design object
+  language_original: ''
+- slug: terms/design-research
+  type: terms
+  name_en: design research
+  title: 设计研究（design research）
+  name_original: design research
+  language_original: ''
+- slug: terms/design-science-2
+  type: terms
+  name_en: design science
+  title: 设计科学（design science）
+  name_original: design science
+  language_original: ''
+- slug: terms/design-science-revolution
+  type: terms
+  name_en: design science revolution
+  title: 设计科学革命（design science revolution）
+  name_original: design science revolution
+  language_original: ''
+- slug: terms/design-thinking
+  type: terms
+  name_en: design thinking
+  title: 设计思维（design thinking）
+  name_original: design thinking
+  language_original: ''
+- slug: terms/design-with-a-capital-d
+  type: terms
+  name_en: Design with a capital D
+  title: 大写 D 的设计（Design with a capital D）
+  name_original: Design with a capital D
+  language_original: ''
+- slug: terms/designer
+  type: terms
+  name_en: designer
+  title: 设计师（designer）
+  name_original: designer
+  language_original: ''
+- slug: terms/designerly-ways-of-knowing-2
+  type: terms
+  name_en: designerly ways of knowing
+  title: 设计师式的认知（designerly ways of knowing）
+  name_original: designerly ways of knowing
+  language_original: ''
+- slug: terms/designerly-ways-of-knowing
+  type: terms
+  name_en: designerly ways of knowing
+  title: 设计师式的认知方式（designerly ways of knowing）
+  name_original: designerly ways of knowing
   language_original: ''
 - slug: terms/ding-vessel
   type: terms
@@ -11875,11 +12883,29 @@ index:
   title: 鼎（Ding）
   name_original: ''
   language_original: ''
+- slug: terms/educational-criteria
+  type: terms
+  name_en: educational criteria
+  title: 教育准则（educational criteria）
+  name_original: educational criteria
+  language_original: ''
+- slug: terms/encoding-2
+  type: terms
+  name_en: encoding
+  title: 编码/解码（encoding/decoding）
+  name_original: encoding/decoding
+  language_original: ''
 - slug: terms/eosin
   type: terms
   name_en: eosin
   title: 伊红釉（eosin）
   name_original: eosin
+  language_original: ''
+- slug: terms/epistemology-of-design
+  type: terms
+  name_en: epistemology of design
+  title: 设计认识论（epistemology of design）
+  name_original: epistemology of design
   language_original: ''
 - slug: terms/etruscans
   type: terms
@@ -11911,6 +12937,12 @@ index:
   title: 未来主义（Futurism）
   name_original: Futurism
   language_original: ''
+- slug: terms/general-education
+  type: terms
+  name_en: general education
+  title: 通识教育 / 专业教育（general education）
+  name_original: general education
+  language_original: ''
 - slug: terms/german-modern-design
   type: terms
   name_en: German Modern Design
@@ -11922,6 +12954,18 @@ index:
   name_en: Gesamtkunstwerk
   title: 整体艺术（Gesamtkunstwerk）
   name_original: Gesamtkunstwerk
+  language_original: ''
+- slug: terms/globalisation
+  type: terms
+  name_en: globalisation
+  title: 全球化（globalisation）
+  name_original: globalisation
+  language_original: ''
+- slug: terms/good-design
+  type: terms
+  name_en: good design
+  title: 好设计（good design）
+  name_original: good design
   language_original: ''
 - slug: terms/gothic
   type: terms
@@ -11965,6 +13009,12 @@ index:
   title: 象形文字（Hieroglyphs）
   name_original: Hieroglyphs
   language_original: ''
+- slug: terms/historiography-of-design-history
+  type: terms
+  name_en: historiography of design history
+  title: 设计史书写（historiography of design history）
+  name_original: historiography of design history
+  language_original: ''
 - slug: terms/homo-habilis
   type: terms
   name_en: Homo habilis
@@ -11989,11 +13039,29 @@ index:
   title: institution（IBM）
   name_original: IBM
   language_original: ''
+- slug: terms/ill-defined
+  type: terms
+  name_en: ill-defined
+  title: 不良定义 / 劣构 / 棘手问题（ill-defined）
+  name_original: ill-defined
+  language_original: ''
 - slug: terms/institution
   type: terms
   name_en: institution
   title: institution
   name_original: institution
+  language_original: ''
+- slug: terms/interdisciplinarity
+  type: terms
+  name_en: interdisciplinarity
+  title: 跨学科性（interdisciplinarity）
+  name_original: interdisciplinarity
+  language_original: ''
+- slug: terms/intrinsic-aims
+  type: terms
+  name_en: intrinsic aims
+  title: 内在价值 / 工具价值（intrinsic aims）
+  name_original: intrinsic aims
   language_original: ''
 - slug: terms/iznik-tile
   type: terms
@@ -12025,6 +13093,12 @@ index:
   title: 克里斯莫斯椅（Klismos）
   name_original: Klismos
   language_original: ''
+- slug: terms/knowing-how
+  type: terms
+  name_en: knowing how
+  title: 知道如何 / 知道什么（knowing how）
+  name_original: knowing how
+  language_original: ''
 - slug: terms/kufic
   type: terms
   name_en: Kufic
@@ -12042,6 +13116,12 @@ index:
   name_en: Libelli
   title: 罗马海报（libelli）
   name_original: libelli
+  language_original: ''
+- slug: terms/lifecycle-of-the-object
+  type: terms
+  name_en: lifecycle of the object
+  title: 物的生命周期（lifecycle of the object）
+  name_original: lifecycle of the object
   language_original: ''
 - slug: terms/lowercase-design
   type: terms
@@ -12061,11 +13141,35 @@ index:
   title: 机器美学（machine aesthetic）
   name_original: machine aesthetic
   language_original: ''
+- slug: terms/machine-for-living
+  type: terms
+  name_en: machine for living
+  title: 居住的机器（machine for living）
+  name_original: machine for living
+  language_original: ''
+- slug: terms/magazine
+  type: terms
+  name_en: magazine
+  title: 杂志（magazine）
+  name_original: magazine
+  language_original: ''
+- slug: terms/manufacturer
+  type: terms
+  name_en: manufacturer
+  title: 制造商（manufacturer）
+  name_original: manufacturer
+  language_original: ''
 - slug: terms/mapuche
   type: terms
   name_en: Mapuche
   title: 马普切人（Mapuche）
   name_original: Mapuche
+  language_original: ''
+- slug: terms/marxism
+  type: terms
+  name_en: Marxism
+  title: 马克思主义（Marxism）
+  name_original: Marxism
   language_original: ''
 - slug: terms/maschinenmobel
   type: terms
@@ -12079,17 +13183,65 @@ index:
   title: 批量生产（mass production）
   name_original: mass production
   language_original: ''
+- slug: terms/material-culture-studies
+  type: terms
+  name_en: material culture studies
+  title: 物质文化研究（material culture studies）
+  name_original: material culture studies
+  language_original: ''
+- slug: terms/material-culture
+  type: terms
+  name_en: material culture
+  title: 物质文化（material culture）
+  name_original: material culture
+  language_original: ''
+- slug: terms/materials
+  type: terms
+  name_en: materials
+  title: 材料/技术方法（materials/techniques approach）
+  name_original: materials/techniques approach
+  language_original: ''
 - slug: terms/maya-script
   type: terms
   name_en: Maya hieroglyphic script
   title: 玛雅象形文字（Maya hieroglyphic script）
   name_original: Maya hieroglyphic script
   language_original: ''
+- slug: terms/mediating-channels
+  type: terms
+  name_en: mediating channels
+  title: 中介渠道（mediating channels）
+  name_original: mediating channels
+  language_original: ''
+- slug: terms/mediation
+  type: terms
+  name_en: mediation
+  title: 中介（mediation）
+  name_original: mediation
+  language_original: ''
 - slug: terms/menuisier
   type: terms
   name_en: menuisier
   title: 细木工（menuisier）
   name_original: menuisier
+  language_original: ''
+- slug: terms/meta-discourse
+  type: terms
+  name_en: meta-discourse
+  title: 元话语（meta-discourse）
+  name_original: meta-discourse
+  language_original: ''
+- slug: terms/metaphoric-appreciation
+  type: terms
+  name_en: metaphoric appreciation
+  title: 隐喻式鉴赏（metaphoric appreciation）
+  name_original: metaphoric appreciation
+  language_original: ''
+- slug: terms/methodology
+  type: terms
+  name_en: methodology
+  title: 方法论（methodology）
+  name_original: methodology
   language_original: ''
 - slug: terms/microlith
   type: terms
@@ -12109,11 +13261,23 @@ index:
   title: 简单家具（mobile povero）
   name_original: mobile povero
   language_original: ''
+- slug: terms/modelling
+  type: terms
+  name_en: modelling
+  title: 建模（modelling）
+  name_original: modelling
+  language_original: ''
 - slug: terms/modernity
   type: terms
   name_en: Modernity
   title: 现代性（modernity）
   name_original: modernity
+  language_original: ''
+- slug: terms/motor-scooter
+  type: terms
+  name_en: motor scooter
+  title: 踏板摩托车（motor scooter）
+  name_original: motor scooter
   language_original: ''
 - slug: terms/mousterian
   type: terms
@@ -12145,11 +13309,23 @@ index:
   title: 新版式（Die Neue Typographie）
   name_original: Die Neue Typographie
   language_original: ''
+- slug: terms/newspaper
+  type: terms
+  name_en: newspaper
+  title: 报纸（newspaper）
+  name_original: newspaper
+  language_original: ''
 - slug: terms/niste
   type: terms
   name_en: niste
   title: 家具工人（ébéniste）
   name_original: ébéniste
+  language_original: ''
+- slug: terms/nomadism
+  type: terms
+  name_en: nomadism
+  title: 学科游牧（nomadism）
+  name_original: nomadism
   language_original: ''
 - slug: terms/noten
   type: terms
@@ -12163,6 +13339,24 @@ index:
   title: 「20世纪艺术运动」（Novecento）
   name_original: Novecento
   language_original: ''
+- slug: terms/numeracy
+  type: terms
+  name_en: numeracy
+  title: 数理能力 / 读写能力 / 图形能力（numeracy）
+  name_original: numeracy
+  language_original: ''
+- slug: terms/object-in-space
+  type: terms
+  name_en: object in space
+  title: 空间中的物（the object in space）
+  name_original: the object in space
+  language_original: ''
+- slug: terms/object-languages
+  type: terms
+  name_en: object languages
+  title: 对象语言 / 行动语言 / 认知地图（object languages）
+  name_original: object languages
+  language_original: ''
 - slug: terms/obraje
   type: terms
   name_en: obraje
@@ -12174,6 +13368,12 @@ index:
   name_en: Oldowan
   title: 奥杜韦文化（Oldowan）
   name_original: Oldowan
+  language_original: ''
+- slug: terms/operations-research
+  type: terms
+  name_en: operations research
+  title: 运筹学（operations research）
+  name_original: operations research
   language_original: ''
 - slug: terms/oracle-bone-script
   type: terms
@@ -12192,6 +13392,18 @@ index:
   name_en: Out of Africa theory
   title: 走出非洲理论（Out of Africa theory）
   name_original: Out of Africa theory
+  language_original: ''
+- slug: terms/paradigm
+  type: terms
+  name_en: paradigm
+  title: 范式（paradigm）
+  name_original: paradigm
+  language_original: ''
+- slug: terms/pattern-language
+  type: terms
+  name_en: pattern language
+  title: 模式语言（pattern language）
+  name_original: pattern language
   language_original: ''
 - slug: terms/pharaoh
   type: terms
@@ -12217,17 +13429,65 @@ index:
   title: 蒙太奇（photomontage）
   name_original: photomontage
   language_original: ''
+- slug: terms/positivism
+  type: terms
+  name_en: positivism
+  title: 实证主义（positivism）
+  name_original: positivism
+  language_original: ''
 - slug: terms/poster
   type: terms
   name_en: Poster
   title: 海报（Poster）
   name_original: ''
   language_original: ''
+- slug: terms/primary-generator
+  type: terms
+  name_en: primary generator
+  title: 原始生成器（primary generator）
+  name_original: primary generator
+  language_original: ''
 - slug: terms/printing-technology
   type: terms
   name_en: '"Printing technology"'
   title: '"印刷术（Printing technology）"'
   name_original: ''
+  language_original: ''
+- slug: terms/problem-focused
+  type: terms
+  name_en: problem-focused
+  title: 问题聚焦 / 解决方案聚焦策略（problem-focused）
+  name_original: problem-focused
+  language_original: ''
+- slug: terms/producer
+  type: terms
+  name_en: producer
+  title: 生产者（producer）
+  name_original: producer
+  language_original: ''
+- slug: terms/production-consumption-mediation-paradigm
+  type: terms
+  name_en: Production-Consumption-Mediation Paradigm
+  title: 生产—消费—中介范式（Production-Consumption-Mediation Paradigm）
+  name_original: Production-Consumption-Mediation Paradigm
+  language_original: ''
+- slug: terms/production-consumption-model
+  type: terms
+  name_en: Production-consumption model
+  title: 生产—消费模型（Production-consumption model）
+  name_original: Production-consumption model
+  language_original: ''
+- slug: terms/production-sphere
+  type: terms
+  name_en: production sphere
+  title: 生产领域/消费领域（production sphere / consumption sphere）
+  name_original: production sphere / consumption sphere
+  language_original: ''
+- slug: terms/production
+  type: terms
+  name_en: production
+  title: 生产（production）
+  name_original: production
   language_original: ''
 - slug: terms/proto-design
   type: terms
@@ -12240,6 +13500,12 @@ index:
   name_en: Proun
   title: Proun
   name_original: Proun
+  language_original: ''
+- slug: terms/public-sphere-2
+  type: terms
+  name_en: public sphere
+  title: 公共领域（public sphere）
+  name_original: public sphere
   language_original: ''
 - slug: terms/qing-dynasty
   type: terms
@@ -12259,6 +13525,12 @@ index:
   title: 结绳记事（Quipu）
   name_original: Quipu
   language_original: ''
+- slug: terms/radio
+  type: terms
+  name_en: radio
+  title: 广播（radio）
+  name_original: radio
+  language_original: ''
 - slug: terms/raku-ware
   type: terms
   name_en: Raku ware
@@ -12270,6 +13542,24 @@ index:
   name_en: Rationalization
   title: 合理化（Rationalization）
   name_original: Rationalization
+  language_original: ''
+- slug: terms/readerly
+  type: terms
+  name_en: readerly
+  title: 读者式/作者式（readerly/writerly）
+  name_original: readerly/writerly
+  language_original: ''
+- slug: terms/reflective-practice
+  type: terms
+  name_en: reflective practice
+  title: 反思性实践（reflective practice）
+  name_original: reflective practice
+  language_original: ''
+- slug: terms/research-programme
+  type: terms
+  name_en: research programme
+  title: 研究纲领（research programme）
+  name_original: research programme
   language_original: ''
 - slug: terms/roman-alphabet
   type: terms
@@ -12295,17 +13585,47 @@ index:
   title: 适当的海报派（Sachplakat）
   name_original: Sachplakat
   language_original: ''
+- slug: terms/satisficing
+  type: terms
+  name_en: satisficing
+  title: 满意化（satisficing）
+  name_original: satisficing
+  language_original: ''
 - slug: terms/saz-style
   type: terms
   name_en: Saz style
   title: 萨兹风格（Saz style）
   name_original: Saz style
   language_original: ''
+- slug: terms/science-of-design
+  type: terms
+  name_en: science of design
+  title: 设计之科学（science of design）
+  name_original: science of design
+  language_original: ''
+- slug: terms/scientific-design
+  type: terms
+  name_en: scientific design
+  title: 科学的设计（scientific design）
+  name_original: scientific design
+  language_original: ''
+- slug: terms/scientific-method
+  type: terms
+  name_en: scientific method
+  title: 科学方法 / 设计方法（scientific method）
+  name_original: scientific method
+  language_original: ''
 - slug: terms/secession
   type: terms
   name_en: Secession
   title: 分离派（Secession，运动/学派义）
   name_original: Secession，运动/学派义
+  language_original: ''
+- slug: terms/semiotics
+  type: terms
+  name_en: semiotics
+  title: 符号学（semiotics）
+  name_original: semiotics
   language_original: ''
 - slug: terms/seven-arts
   type: terms
@@ -12325,17 +13645,35 @@ index:
   title: 镰刀（Sickle）
   name_original: Sickle
   language_original: ''
+- slug: terms/social-and-economic-history
+  type: terms
+  name_en: social and economic history
+  title: 社会经济史（social and economic history）
+  name_original: social and economic history
+  language_original: ''
 - slug: terms/socialist-realism
   type: terms
   name_en: Socialist Realism
   title: 社会主义现实主义（Socialist Realism）
   name_original: Socialist Realism
   language_original: ''
+- slug: terms/stage-theories
+  type: terms
+  name_en: stage theories
+  title: 阶段理论（stage theories）
+  name_original: stage theories
+  language_original: ''
 - slug: terms/standardization
   type: terms
   name_en: Standardization
   title: 标准化（Standardization）
   name_original: ''
+  language_original: ''
+- slug: terms/stiletto-heel
+  type: terms
+  name_en: stiletto heel
+  title: 细高跟鞋（stiletto heel）
+  name_original: stiletto heel
   language_original: ''
 - slug: terms/stone-age
   type: terms
@@ -12354,6 +13692,48 @@ index:
   name_en: swadeshi
   title: 斯瓦黛西（swadeshi）、抵制英货运动、手工艺复兴
   name_original: swadeshi
+  language_original: ''
+- slug: terms/synchronic
+  type: terms
+  name_en: synchronic
+  title: 共时/历时（synchronic/diachronic）
+  name_original: synchronic/diachronic
+  language_original: ''
+- slug: terms/systems-of-provision
+  type: terms
+  name_en: systems of provision
+  title: 供给系统（systems of provision）
+  name_original: systems of provision
+  language_original: ''
+- slug: terms/tacit-knowledge
+  type: terms
+  name_en: tacit knowledge
+  title: 隐性知识（tacit knowledge）
+  name_original: tacit knowledge
+  language_original: ''
+- slug: terms/tame-problems
+  type: terms
+  name_en: tame problems
+  title: 驯服问题（tame problems）
+  name_original: tame problems
+  language_original: ''
+- slug: terms/technical-rationality
+  type: terms
+  name_en: technical rationality
+  title: 技术理性（technical rationality）
+  name_original: technical rationality
+  language_original: ''
+- slug: terms/television
+  type: terms
+  name_en: television
+  title: 电视（television）
+  name_original: television
+  language_original: ''
+- slug: terms/third-area
+  type: terms
+  name_en: third area
+  title: 第三领域 / 第三种文化（third area）
+  name_original: third area
   language_original: ''
 - slug: terms/three-age-system
   type: terms
@@ -12379,6 +13759,12 @@ index:
   title: 图格拉（Tughra）
   name_original: Tughra
   language_original: ''
+- slug: terms/typological-approach
+  type: terms
+  name_en: typological approach
+  title: 类型学方法（typological approach）
+  name_original: typological approach
+  language_original: ''
 - slug: terms/ubaid-period
   type: terms
   name_en: Ubaid
@@ -12396,6 +13782,24 @@ index:
   name_en: Uruk
   title: 乌鲁克文化（Uruk）
   name_original: Uruk
+  language_original: ''
+- slug: terms/user
+  type: terms
+  name_en: user
+  title: 使用者（user）
+  name_original: user
+  language_original: ''
+- slug: terms/wicked-problems
+  type: terms
+  name_en: wicked problems
+  title: 棘手问题（wicked problems）
+  name_original: wicked problems
+  language_original: ''
+- slug: terms/wissenschaft
+  type: terms
+  name_en: Wissenschaft
+  title: 科学学 / 技术学（Wissenschaft）
+  name_original: Wissenschaft
   language_original: ''
 - slug: terms/yuefenpai
   type: terms
@@ -12433,11 +13837,23 @@ index:
   title: 《接受》宣言（Acceptera）
   name_original: Acceptera
   language_original: en
+- slug: publications/age-of-homespun
+  type: publications
+  name_en: Age of Homespun
+  title: 《家纺时代》（The Age of Homespun）
+  name_original: The Age of Homespun
+  language_original: en
 - slug: publications/al-hilal
   type: publications
   name_en: Al-Hilal
   title: 《新月》（Al-Hilal）
   name_original: Al-Hilal
+  language_original: en
+- slug: publications/analysing-design-activity
+  type: publications
+  name_en: Analysing Design Activity
+  title: 《Analysing Design Activity》
+  name_original: Analysing Design Activity
   language_original: en
 - slug: publications/arbeiter-illustrierte-zeitung
   type: publications
@@ -12456,6 +13872,18 @@ index:
   name_en: As Aventuras de Zê Caipora
   title: As Aventuras de Zê Caipora
   name_original: As Aventuras de Zê Caipora
+  language_original: en
+- slug: publications/as-long-as-it-s-pink
+  type: publications
+  name_en: As Long As It’s Pink
+  title: 《只要它是粉色》（As Long As It’s Pink）
+  name_original: As Long As It’s Pink
+  language_original: en
+- slug: publications/avant-garde-design-and-the-law
+  type: publications
+  name_en: Avant-Garde Design and the Law
+  title: 《先锋设计与法律：悬臂椅诉讼》（“Avant-Garde Design and the Law”）
+  name_original: “Avant-Garde Design and the Law”
   language_original: en
 - slug: publications/bauhaus-manifest-1919
   type: publications
@@ -12481,6 +13909,30 @@ index:
   title: 《柏林画报》（Berliner Illustrirte Zeitung）
   name_original: Berliner Illustrirte Zeitung
   language_original: en
+- slug: publications/better-legs
+  type: publications
+  name_en: Better Legs
+  title: 《更好的腿：一战英国退伍军人的假肢》（“Better Legs”）
+  name_original: “Better Legs”
+  language_original: en
+- slug: publications/beyond-the-object-in-design
+  type: publications
+  name_en: Beyond the Object in Design
+  title: 《超越设计中的物》（“Beyond the Object in Design”）
+  name_original: “Beyond the Object in Design”
+  language_original: en
+- slug: publications/beyond-the-pale
+  type: publications
+  name_en: Beyond the pale
+  title: 《书评：超越苍白》（“Beyond the pale”）
+  name_original: “Beyond the pale”
+  language_original: en
+- slug: publications/birth-of-a-consumer-society
+  type: publications
+  name_en: Birth of a Consumer Society
+  title: 《消费者社会的诞生》（The Birth of a Consumer Society）
+  name_original: The Birth of a Consumer Society
+  language_original: en
 - slug: publications/book-of-ingenuous-devices
   type: publications
   name_en: Book of Ingenious Devices
@@ -12499,11 +13951,23 @@ index:
   title: 《死亡之书》（Book of the Dead）
   name_original: ''
   language_original: ''
+- slug: publications/buy-this-book
+  type: publications
+  name_en: Buy This Book
+  title: 《买这本书》（Buy This Book）
+  name_original: Buy This Book
+  language_original: en
 - slug: publications/cabriao
   type: publications
   name_en: Cabrião
   title: Cabrião
   name_original: Cabrião
+  language_original: en
+- slug: publications/captains-of-consciousness
+  type: publications
+  name_en: Captains of Consciousness
+  title: 《意识的总管》（Captains of Consciousness）
+  name_original: Captains of Consciousness
   language_original: en
 - slug: publications/caras-y-caretas
   type: publications
@@ -16393,11 +17857,89 @@ index:
   title: 《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th-18th Centuries）
   name_original: Civilization and Capitalism, 15th-18th Centuries
   language_original: en
+- slug: publications/coming-up-for-air
+  type: publications
+  name_en: Coming up for air
+  title: 《浮出水面：历史视角中的消费文化》（“Coming up for air”）
+  name_original: “Coming up for air”
+  language_original: en
+- slug: publications/conceptual-design-for-engineers
+  type: publications
+  name_en: Conceptual Design for Engineers
+  title: 《Conceptual Design for Engineers》
+  name_original: Conceptual Design for Engineers
+  language_original: en
+- slug: publications/conference-on-design-methods
+  type: publications
+  name_en: Conference on Design Methods
+  title: 《Conference on Design Methods》
+  name_original: Conference on Design Methods
+  language_original: en
+- slug: publications/consumer-society
+  type: publications
+  name_en: Consumer Society
+  title: '''《消费社会》（The Consumer Society: Myths and Structures）'''
+  name_original: '''The Consumer Society: Myths and Structures'''
+  language_original: en
+- slug: publications/consumption-and-the-world-of-goods
+  type: publications
+  name_en: Consumption and the World of Goods
+  title: 《消费与物之世界》（Consumption and the World of Goods）
+  name_original: Consumption and the World of Goods
+  language_original: en
+- slug: publications/consumption
+  type: publications
+  name_en: Consumption
+  title: 《消费、接受、趣味》（“Consumption, Reception, Taste”）
+  name_original: “Consumption, Reception, Taste”
+  language_original: en
 - slug: publications/contrasts-pugin
   type: publications
   name_en: Contrasts
   title: 《对照》（Contrasts）
   name_original: Contrasts
+  language_original: en
+- slug: publications/contributions-to-design-science
+  type: publications
+  name_en: Contributions to Design Science
+  title: '''《Contributions to Design Science: Praxeological Perspective》'''
+  name_original: Contributions to Design Science
+  language_original: en
+- slug: publications/cult-objects
+  type: publications
+  name_en: Cult Objects
+  title: 《邪典物》（Cult Objects）
+  name_original: Cult Objects
+  language_original: en
+- slug: publications/cultural-biography-of-things
+  type: publications
+  name_en: Cultural Biography of Things
+  title: 《物的文化传记》（“The Cultural Biography of Things”）
+  name_original: “The Cultural Biography of Things”
+  language_original: en
+- slug: publications/cultural-studies
+  type: publications
+  name_en: Cultural Studies
+  title: 《文化研究》（Cultural Studies）
+  name_original: Cultural Studies
+  language_original: en
+- slug: publications/culture-and-consumption-2
+  type: publications
+  name_en: Culture and Consumption
+  title: '''《文化与消费：商品文化意义结构运动的理论说明》（“Culture and Consumption: A Theoretical Account...”）'''
+  name_original: '''“Culture and Consumption: A Theoretical Account...”'''
+  language_original: en
+- slug: publications/culture-and-consumption
+  type: publications
+  name_en: Culture and Consumption
+  title: '''《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods'
+  name_original: '''Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities'''
+  language_original: en
+- slug: publications/culture-of-fashion
+  type: publications
+  name_en: Culture of Fashion
+  title: 《时尚文化》（The Culture of Fashion）
+  name_original: The Culture of Fashion
   language_original: en
 - slug: publications/das-englische-haus
   type: publications
@@ -16423,17 +17965,143 @@ index:
   title: 《风格》（De Stijl magazine）
   name_original: ''
   language_original: ''
+- slug: publications/decoding-advertisements
+  type: publications
+  name_en: Decoding Advertisements
+  title: 《解码广告》（Decoding Advertisements）
+  name_original: Decoding Advertisements
+  language_original: en
+- slug: publications/decorators-may-be-compared-to-doctors
+  type: publications
+  name_en: Decorators May be Compared to Doctors
+  title: 《“装饰师可比作医生”》（“Decorators May be Compared to Doctors”）
+  name_original: “Decorators May be Compared to Doctors”
+  language_original: en
+- slug: publications/descriptive-models-of-design-activity
+  type: publications
+  name_en: Descriptive Models of Design Activity
+  title: 《Descriptive Models of Design Activity》
+  name_original: Descriptive Models of Design Activity
+  language_original: en
+- slug: publications/design-after-modernism
+  type: publications
+  name_en: Design after Modernism
+  title: '''《现代主义之后的设计：超越物》（Design after Modernism: Beyond the Object）'''
+  name_original: '''Design after Modernism: Beyond the Object'''
+  language_original: en
+- slug: publications/design-and-the-domestic-persuader
+  type: publications
+  name_en: Design and the Domestic Persuader
+  title: 《设计与家庭劝说者》（“Design and the Domestic Persuader”）
+  name_original: “Design and the Domestic Persuader”
+  language_original: en
+- slug: publications/design-and-the-modern-magazine-2
+  type: publications
+  name_en: Design and the Modern Magazine
+  title: 《导言》（Design and the Modern Magazine）
+  name_original: Design and the Modern Magazine
+  language_original: en
+- slug: publications/design-and-the-modern-magazine
+  type: publications
+  name_en: Design and the Modern Magazine
+  title: 《设计与现代杂志》（Design and the Modern Magazine）
+  name_original: Design and the Modern Magazine
+  language_original: en
 - slug: publications/design-discourse
   type: publications
   name_en: Design Discourse
   title: 《设计论述》（Design Discourse）
   name_original: Design Discourse
   language_original: en
+- slug: publications/design-history-and-the-history-of-design
+  type: publications
+  name_en: Design History and the History of Design
+  title: 《设计史与设计史书写》（Design History and the History of Design）
+  name_original: Design History and the History of Design
+  language_original: en
+- slug: publications/design-history-australia
+  type: publications
+  name_en: Design History Australia
+  title: 《澳大利亚设计史》（Design History Australia）
+  name_original: Design History Australia
+  language_original: en
+- slug: publications/design-history-or-design-studies
+  type: publications
+  name_en: Design History or Design Studies
+  title: 《设计史还是设计研究？》（“Design History or Design Studies?”）
+  name_original: “Design History or Design Studies?”
+  language_original: en
+- slug: publications/design-in-general-education
+  type: publications
+  name_en: Design in general education
+  title: 《Design in general education》
+  name_original: Design in general education
+  language_original: en
 - slug: publications/design-issues
   type: publications
   name_en: Design Issues
   title: 《设计问题》（Design Issues）
   name_original: Design Issues
+  language_original: en
+- slug: publications/design-journal
+  type: publications
+  name_en: Design Journal
+  title: 《Design Journal》
+  name_original: Design Journal
+  language_original: en
+- slug: publications/design-method-and-scientific-method
+  type: publications
+  name_en: Design Method and Scientific Method
+  title: 《Design Method and Scientific Method》
+  name_original: Design Method and Scientific Method
+  language_original: en
+- slug: publications/design-method
+  type: publications
+  name_en: Design Method
+  title: 《The Design Method》
+  name_original: Design Method
+  language_original: en
+- slug: publications/design-methodology-and-design-methods
+  type: publications
+  name_en: Design Methodology and Design Methods
+  title: 《Design Methodology and Design Methods》
+  name_original: Design Methodology and Design Methods
+  language_original: en
+- slug: publications/design-methodology-and-relationships-with-science
+  type: publications
+  name_en: Design Methodology and Relationships with Science
+  title: 《Design Methodology and Relationships with Science》
+  name_original: Design Methodology and Relationships with Science
+  language_original: en
+- slug: publications/design-science
+  type: publications
+  name_en: Design Science
+  title: 《Design Science》
+  name_original: Design Science
+  language_original: en
+- slug: publications/design-studies
+  type: publications
+  name_en: Design Studies
+  title: 《Design Studies》
+  name_original: Design Studies
+  language_original: en
+- slug: publications/design
+  type: publications
+  name_en: Design
+  title: 《Design:Science:Method》
+  name_original: Design
+  language_original: en
+- slug: publications/designers-and-design-goods
+  type: publications
+  name_en: Designers and Design Goods
+  title: '''《设计师与设计物：恰当的研究对象？》（“Designers and Design Goods: the Proper Objects of Study?”）'''
+  name_original: '''“Designers and Design Goods: the Proper Objects of Study?”'''
+  language_original: en
+- slug: publications/developments-in-design-methodology
+  type: publications
+  name_en: Developments in Design Methodology
+  title: 《Developments in Design Methodology》
+  name_original: Developments in Design Methodology
   language_original: en
 - slug: publications/diabo-coxo
   type: publications
@@ -16453,6 +18121,18 @@ index:
   title: 《新版式》（Die Neue Typographie 1928）
   name_original: Die Neue Typographie 1928
   language_original: en
+- slug: publications/dilemmas-in-a-general-theory-of-planning
+  type: publications
+  name_en: Dilemmas in a General Theory of Planning
+  title: 《Dilemmas in a General Theory of Planning》
+  name_original: Dilemmas in a General Theory of Planning
+  language_original: en
+- slug: publications/distinction
+  type: publications
+  name_en: Distinction
+  title: 《区分》（Distinction）
+  name_original: Distinction
+  language_original: en
 - slug: publications/dp
   type: publications
   name_en: DP
@@ -16465,11 +18145,47 @@ index:
   title: 《梦溪笔谈》（Dream Pool Essays）
   name_original: Dream Pool Essays
   language_original: zh
+- slug: publications/ecstasy-of-communication
+  type: publications
+  name_en: Ecstasy of Communication
+  title: 《交流的狂喜》（“The Ecstasy of Communication”）
+  name_original: “The Ecstasy of Communication”
+  language_original: en
+- slug: publications/encoding
+  type: publications
+  name_en: Encoding
+  title: 《编码，解码》（“Encoding, Decoding”）
+  name_original: “Encoding, Decoding”
+  language_original: en
+- slug: publications/engineering-design-methods
+  type: publications
+  name_en: Engineering Design Methods
+  title: 《Engineering Design Methods》
+  name_original: Engineering Design Methods
+  language_original: en
+- slug: publications/engineering-design
+  type: publications
+  name_en: Engineering Design
+  title: 《Engineering Design》
+  name_original: Engineering Design
+  language_original: en
 - slug: publications/estridentista
   type: publications
   name_en: Estridentista
   title: 《Estridentista 运动》
   name_original: Estridentista
+  language_original: en
+- slug: publications/exhibiting-modernity-through-the-lens-of-tradition
+  type: publications
+  name_en: Exhibiting Modernity through the Lens of Tradition
+  title: 《通过传统之镜展示现代性》（“Exhibiting Modernity through the Lens of Tradition”）
+  name_original: “Exhibiting Modernity through the Lens of Tradition”
+  language_original: en
+- slug: publications/feminism-and-youth-culture
+  type: publications
+  name_en: Feminism and Youth Culture
+  title: 《女性主义与青年文化》（Feminism and Youth Culture）
+  name_original: Feminism and Youth Culture
   language_original: en
 - slug: publications/five-year-plan
   type: publications
@@ -16507,11 +18223,23 @@ index:
   title: 《装饰法则》（The Grammar of Ornament）
   name_original: ''
   language_original: ''
+- slug: publications/grand-domestic-revolution
+  type: publications
+  name_en: Grand Domestic Revolution
+  title: 《家庭大革命》（The Grand Domestic Revolution）
+  name_original: The Grand Domestic Revolution
+  language_original: en
 - slug: publications/gutenberg-bible
   type: publications
   name_en: Gutenberg Bible (42-line Bible)
   title: 古腾堡《圣经》（Gutenberg Bible）
   name_original: Gutenberg Bible
+  language_original: en
+- slug: publications/hiding-in-the-light
+  type: publications
+  name_en: Hiding in the Light
+  title: 《藏在光中》（Hiding in the Light）
+  name_original: Hiding in the Light
   language_original: en
 - slug: publications/historia-general-sahagun
   type: publications
@@ -16519,17 +18247,53 @@ index:
   title: 《新西班牙风物通志》（Historia General de las Cosas de Nueva España）
   name_original: Historia General de las Cosas de Nueva España
   language_original: en
+- slug: publications/history-and-material-culture
+  type: publications
+  name_en: History and Material Culture
+  title: 《历史与物质文化》（History and Material Culture）
+  name_original: History and Material Culture
+  language_original: en
+- slug: publications/history-beyond-the-text
+  type: publications
+  name_en: History Beyond the Text
+  title: 《超越文本的历史》（History Beyond the Text）
+  name_original: History Beyond the Text
+  language_original: en
+- slug: publications/history-from-things
+  type: publications
+  name_en: History from Things
+  title: '''《从物看历史》（History from Things: Essays on Material Culture）'''
+  name_original: '''History from Things: Essays on Material Culture'''
+  language_original: en
 - slug: publications/history-of-design-1400-2000
   type: publications
   name_en: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
   title: '''《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）'''
   name_original: '''History of Design: Decorative Arts and Material Culture 1400-2000'''
   language_original: en
+- slug: publications/history-of-modern-design
+  type: publications
+  name_en: History of Modern Design
+  title: 《现代设计史》（History of Modern Design）
+  name_original: History of Modern Design
+  language_original: en
 - slug: publications/hobby-horse
   type: publications
   name_en: Hobby Horse
   title: 《木马》（Hobby Horse）
   name_original: Hobby Horse
+  language_original: en
+- slug: publications/house-in-good-taste
+  type: publications
+  name_en: House in Good Taste
+  title: 《好品味之家》（The House in Good Taste）
+  name_original: The House in Good Taste
+  language_original: en
+- slug: publications/how-my-thoughts-about-design-methods-have-changed-during-the-years
+  type: publications
+  name_en: How My Thoughts About Design Methods Have Changed During the Years
+  title: 《How My Thoughts About Design Methods Have Changed During the Years》
+  name_original: How My Thoughts About Design Methods Have Changed During the Years
   language_original: en
 - slug: publications/hp-2
   type: publications
@@ -16543,11 +18307,41 @@ index:
   title: 《寻爱绮梦》（Hypnerotomachia Poliphili）
   name_original: Hypnerotomachia Poliphili
   language_original: en
+- slug: publications/ideal-home-through-the-twentieth-century
+  type: publications
+  name_en: Ideal Home Through the Twentieth Century
+  title: 《二十世纪理想家居》（The Ideal Home Through the Twentieth Century）
+  name_original: The Ideal Home Through the Twentieth Century
+  language_original: en
+- slug: publications/illuminations
+  type: publications
+  name_en: Illuminations
+  title: 《启示》（Illuminations）
+  name_original: Illuminations
+  language_original: en
 - slug: publications/illustrated-london-news
   type: publications
   name_en: The Illustrated London News
   title: 《伦敦新闻画报》（The Illustrated London News）
   name_original: The Illustrated London News
+  language_original: en
+- slug: publications/image-music-text
+  type: publications
+  name_en: Image-Music-Text
+  title: 《图像—音乐—文本》（Image-Music-Text）
+  name_original: Image-Music-Text
+  language_original: en
+- slug: publications/imagining-consumers
+  type: publications
+  name_en: Imagining Consumers
+  title: 《想象消费者》（Imagining Consumers）
+  name_original: Imagining Consumers
+  language_original: en
+- slug: publications/in-good-shape
+  type: publications
+  name_en: In Good Shape
+  title: 《形态良好》（In Good Shape）
+  name_original: In Good Shape
   language_original: en
 - slug: publications/industrial-art-of-the-nineteenth-century
   type: publications
@@ -16560,6 +18354,12 @@ index:
   name_en: Industrial Design
   title: 《工业设计》（Industrial Design）
   name_original: Industrial Design
+  language_original: en
+- slug: publications/introduction-to-design-and-culture-2
+  type: publications
+  name_en: Introduction to Design and Culture
+  title: 《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present）
+  name_original: An Introduction to Design and Culture, 1900 to the Present
   language_original: en
 - slug: publications/introduction-to-design-and-culture
   type: publications
@@ -16585,6 +18385,18 @@ index:
   title: 《设计史学报》（Journal of Design History）
   name_original: Journal of Design History
   language_original: en
+- slug: publications/journal-of-design-management
+  type: publications
+  name_en: Journal of Design Management
+  title: 《Journal of Design Management》
+  name_original: Journal of Design Management
+  language_original: en
+- slug: publications/journal-of-engineering-design
+  type: publications
+  name_en: Journal of Engineering Design
+  title: 《Journal of Engineering Design》
+  name_original: Journal of Engineering Design
+  language_original: en
 - slug: publications/kaogongji
   type: publications
   name_en: Kaogongji
@@ -16596,6 +18408,12 @@ index:
   name_en: The Works of Geoffrey Chaucer (Kelmscott Press)
   title: 《杰弗雷·乔叟作品集》凯尔姆斯哥特版（The Works of Geoffrey Chaucer, Kelmscott Press）
   name_original: The Works of Geoffrey Chaucer, Kelmscott Press
+  language_original: en
+- slug: publications/konstruktionswissenschaft
+  type: publications
+  name_en: Konstruktionswissenschaft
+  title: 《Konstruktionswissenschaft》
+  name_original: Konstruktionswissenschaft
   language_original: en
 - slug: publications/koran
   type: publications
@@ -16615,6 +18433,18 @@ index:
   title: 《La Démocratie du Sénégal》
   name_original: La Démocratie du Sénégal
   language_original: en
+- slug: publications/languages-of-design
+  type: publications
+  name_en: Languages of Design
+  title: 《Languages of Design》
+  name_original: Languages of Design
+  language_original: en
+- slug: publications/learning-from-things
+  type: publications
+  name_en: Learning From Things
+  title: 《向物学习》（Learning From Things）
+  name_original: Learning From Things
+  language_original: en
 - slug: publications/lef
   type: publications
   name_en: Lef
@@ -16627,11 +18457,41 @@ index:
   title: MA
   name_original: MA
   language_original: en
+- slug: publications/machine-art
+  type: publications
+  name_en: Machine Art
+  title: 《机械艺术》（Machine Art）
+  name_original: Machine Art
+  language_original: en
 - slug: publications/macunaima
   type: publications
   name_en: Macunaíma
   title: 《Macunaíma》
   name_original: Macunaíma
+  language_original: en
+- slug: publications/make-room-for-tv
+  type: publications
+  name_en: Make Room for TV
+  title: 《为电视腾出空间》（Make Room for TV）
+  name_original: Make Room for TV
+  language_original: en
+- slug: publications/making-the-modern
+  type: publications
+  name_en: Making the Modern
+  title: '''《塑造现代》（Making the Modern: Industry, Art and Design in America）'''
+  name_original: '''Making the Modern: Industry, Art and Design in America'''
+  language_original: en
+- slug: publications/material-culture-and-the-study-of-everyday-life
+  type: publications
+  name_en: Material Culture and the Study of Everyday Life
+  title: 《物质文化与日常生活研究》（Material Culture and the Study of Everyday Life）
+  name_original: Material Culture and the Study of Everyday Life
+  language_original: en
+- slug: publications/meaning-manufacture-and-movement-in-the-world-of-goods
+  type: publications
+  name_en: Meaning Manufacture and Movement in the World of Goods
+  title: 《商品世界中的意义制造与流动》（“Meaning Manufacture and Movement in the World of Goods”）
+  name_original: “Meaning Manufacture and Movement in the World of Goods”
   language_original: en
 - slug: publications/mechanike-syntaxis
   type: publications
@@ -16651,12 +18511,42 @@ index:
   title: 《墨茨》杂志（Merz）
   name_original: Merz
   language_original: en
+- slug: publications/modern-period-room
+  type: publications
+  name_en: Modern Period Room
+  title: 《现代时期房间》（The Modern Period Room）
+  name_original: The Modern Period Room
+  language_original: en
+- slug: publications/more-work-for-mother
+  type: publications
+  name_en: More Work for Mother
+  title: 《为母更忙》（More Work for Mother）
+  name_original: More Work for Mother
+  language_original: en
+- slug: publications/mythologies
+  type: publications
+  name_en: Mythologies
+  title: 《神话学》（Mythologies）
+  name_original: Mythologies
+  language_original: en
+- slug: publications/natural-intelligence-in-design
+  type: publications
+  name_en: Natural Intelligence in Design
+  title: 《Natural Intelligence in Design》
+  name_original: Natural Intelligence in Design
+  language_original: en
 - slug: publications/new-youth
   type: publications
   name_en: New Youth
   title: 《新青年》（New Youth）
   name_original: ''
   language_original: ''
+- slug: publications/notes-on-the-synthesis-of-form
+  type: publications
+  name_en: Notes on the Synthesis of Form
+  title: 《Notes on the Synthesis of Form》
+  name_original: Notes on the Synthesis of Form
+  language_original: en
 - slug: publications/o-figaro
   type: publications
   name_en: O Figaro
@@ -16675,11 +18565,53 @@ index:
   title: O Tico-Tico
   name_original: O Tico-Tico
   language_original: en
+- slug: publications/object-as-image
+  type: publications
+  name_en: Object as Image
+  title: '''《物作为图像：意大利踏板摩托车循环》（“Object as Image: the Italian Scooter Cycle”）'''
+  name_original: '''“Object as Image: the Italian Scooter Cycle”'''
+  language_original: en
+- slug: publications/objects-of-desire
+  type: publications
+  name_en: Objects of Desire
+  title: '''《欲望之物》（Objects of Desire: Design and Society since 1750）'''
+  name_original: '''Objects of Desire: Design and Society since 1750'''
+  language_original: en
+- slug: publications/order-of-things
+  type: publications
+  name_en: Order of Things
+  title: 《词与物》（The Order of Things）
+  name_original: The Order of Things
+  language_original: en
+- slug: publications/paradigm-dialog
+  type: publications
+  name_en: Paradigm Dialog
+  title: 《范式对话》（The Paradigm Dialog）
+  name_original: The Paradigm Dialog
+  language_original: en
+- slug: publications/pioneers-of-modern-design
+  type: publications
+  name_en: Pioneers of Modern Design
+  title: 《现代设计的先驱者》（Pioneers of Modern Design）
+  name_original: Pioneers of Modern Design
+  language_original: en
 - slug: publications/pioneers-of-the-modern-movement
   type: publications
   name_en: Pioneers of the Modern Movement from William Morris to Walter Gropius
   title: 《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》（Pioneers of the Modern Movement from William Morris to Walter Gropius）
   name_original: Pioneers of the Modern Movement from William Morris to Walter Gropius
+  language_original: en
+- slug: publications/politics-of-consumption-2
+  type: publications
+  name_en: Politics of Consumption
+  title: 《导言》（The Politics of Consumption）
+  name_original: The Politics of Consumption
+  language_original: en
+- slug: publications/politics-of-consumption
+  type: publications
+  name_en: Politics of Consumption
+  title: 《消费的政治》（The Politics of Consumption）
+  name_original: The Politics of Consumption
   language_original: en
 - slug: publications/primer-nueva-coronica
   type: publications
@@ -16687,17 +18619,137 @@ index:
   title: 《新历史与好政府》（El primer nueva corónica y buen gobierno）
   name_original: El primer nueva corónica y buen gobierno
   language_original: en
+- slug: publications/principles-of-engineering-design
+  type: publications
+  name_en: Principles of Engineering Design
+  title: 《Principles of Engineering Design》
+  name_original: Principles of Engineering Design
+  language_original: en
+- slug: publications/public-sphere
+  type: publications
+  name_en: Public Sphere
+  title: 《公共领域》（“The Public Sphere”）
+  name_original: “The Public Sphere”
+  language_original: en
+- slug: publications/publishing-the-modern-home
+  type: publications
+  name_en: Publishing the Modern Home
+  title: '''《出版现代家居》（Publishing the Modern Home: Magazines and the Domestic Interior 1870-1965）'''
+  name_original: '''Publishing the Modern Home: Magazines and the Domestic Interior 1870-1965'''
+  language_original: en
+- slug: publications/pure-modernism
+  type: publications
+  name_en: Pure Modernism
+  title: 《纯粹现代主义公司》（“Pure Modernism, Inc.”）
+  name_original: “Pure Modernism, Inc.”
+  language_original: en
+- slug: publications/reflective-practitioner
+  type: publications
+  name_en: Reflective Practitioner
+  title: 《The Reflective Practitioner》
+  name_original: Reflective Practitioner
+  language_original: en
+- slug: publications/research-in-design-thinking
+  type: publications
+  name_en: Research in Design Thinking
+  title: 《Research in Design Thinking》
+  name_original: Research in Design Thinking
+  language_original: en
+- slug: publications/research-in-engineering-design
+  type: publications
+  name_en: Research in Engineering Design
+  title: 《Research in Engineering Design》
+  name_original: Research in Engineering Design
+  language_original: en
+- slug: publications/resistance-through-rituals
+  type: publications
+  name_en: Resistance through Rituals
+  title: 《通过仪式抵抗》（Resistance through Rituals）
+  name_original: Resistance through Rituals
+  language_original: en
+- slug: publications/romantic-ethic-and-the-spirit-of-modern-consumerism
+  type: publications
+  name_en: Romantic Ethic and the Spirit of Modern Consumerism
+  title: 《浪漫伦理与现代消费主义精神》（The Romantic Ethic and the Spirit of Modern Consumerism）
+  name_original: The Romantic Ethic and the Spirit of Modern Consumerism
+  language_original: en
+- slug: publications/science-and-perception-as-design
+  type: publications
+  name_en: Science and Perception as Design
+  title: 《Science and Perception as Design》
+  name_original: Science and Perception as Design
+  language_original: en
+- slug: publications/sciences-of-the-artificial
+  type: publications
+  name_en: Sciences of the Artificial
+  title: 《The Sciences of the Artificial》
+  name_original: Sciences of the Artificial
+  language_original: en
+- slug: publications/scientific-approach-to-engineering-design
+  type: publications
+  name_en: Scientific Approach to Engineering Design
+  title: 《A Scientific Approach to Engineering Design》
+  name_original: Scientific Approach to Engineering Design
+  language_original: en
+- slug: publications/seeing-is-believing
+  type: publications
+  name_en: Seeing is Believing
+  title: 《眼见为实：中国平面设计师影像口述史反思》（“Seeing is Believing”）
+  name_original: “Seeing is Believing”
+  language_original: en
 - slug: publications/shanghai-sketch
   type: publications
   name_en: Shanghai Sketch
   title: 《上海漫画》（Shanghai Sketch）
   name_original: Shanghai Sketch
   language_original: zh
+- slug: publications/short-course-in-industrial-design
+  type: publications
+  name_en: Short Course in Industrial Design
+  title: 《A Short Course in Industrial Design》
+  name_original: Short Course in Industrial Design
+  language_original: en
+- slug: publications/society-of-the-spectacle
+  type: publications
+  name_en: Society of the Spectacle
+  title: 《景观社会》（The Society of the Spectacle）
+  name_original: The Society of the Spectacle
+  language_original: en
+- slug: publications/state-of-the-art-in-design-methods
+  type: publications
+  name_en: State of the Art in Design Methods
+  title: 《The State of the Art in Design Methods》
+  name_original: State of the Art in Design Methods
+  language_original: en
 - slug: publications/stones-of-venice
   type: publications
   name_en: The Stones of Venice
   title: 《威尼斯之石》（The Stones of Venice）
   name_original: The Stones of Venice
+  language_original: en
+- slug: publications/subculture
+  type: publications
+  name_en: Subculture
+  title: '''《亚文化：风格的意义》（Subculture: the Meanings of Style）'''
+  name_original: '''Subculture: the Meanings of Style'''
+  language_original: en
+- slug: publications/suggestions-for-house-decoration
+  type: publications
+  name_en: Suggestions for House Decoration
+  title: 《房屋装饰建议》（Suggestions for House Decoration）
+  name_original: Suggestions for House Decoration
+  language_original: en
+- slug: publications/system-of-objects-2
+  type: publications
+  name_en: System of Objects
+  title: 《物体系》（“The System of Objects”节译）
+  name_original: “The System of Objects”节译
+  language_original: en
+- slug: publications/system-of-objects
+  type: publications
+  name_en: System of Objects
+  title: 《物体系》（The System of Objects / Le Système des objets）
+  name_original: The System of Objects / Le Système des objets
   language_original: en
 - slug: publications/tale-of-genji
   type: publications
@@ -16710,6 +18762,12 @@ index:
   name_en: Technics and Civilization
   title: 《技术与文明》（Technics and Civilization）
   name_original: Technics and Civilization
+  language_original: en
+- slug: publications/th-design-thinking-research-symposium
+  type: publications
+  name_en: th Design Thinking Research Symposium
+  title: 《4th Design Thinking Research Symposium》
+  name_original: th Design Thinking Research Symposium
   language_original: en
 - slug: publications/the-culture-of-design
   type: publications
@@ -16741,12 +18799,48 @@ index:
   title: 《人类进化过程》（The Transformations of Man）
   name_original: The Transformations of Man
   language_original: en
+- slug: publications/theory-and-design-in-the-first-machine-age
+  type: publications
+  name_en: Theory and Design in the First Machine Age
+  title: 《第一机器时代的理论与设计》（Theory and Design in the First Machine Age）
+  name_original: Theory and Design in the First Machine Age
+  language_original: en
+- slug: publications/total-design
+  type: publications
+  name_en: Total Design
+  title: '''《Total Design: Integrated Methods for Successful Product Engineering》'''
+  name_original: Total Design
+  language_original: en
+- slug: publications/towards-a-collective-construction
+  type: publications
+  name_en: Towards a Collective Construction
+  title: 《Towards a Collective Construction》
+  name_original: Towards a Collective Construction
+  language_original: en
 - slug: publications/treaty-of-nanking
   type: publications
   name_en: '"Treaty of Nanking"'
   title: '"《南京条约》（Treaty of Nanking）"'
   name_original: ''
   language_original: ''
+- slug: publications/truth-to-materials
+  type: publications
+  name_en: Truth to Materials
+  title: 《忠于材料：现代主义与美国电视新闻设计》（“Truth to Materials”）
+  name_original: “Truth to Materials”
+  language_original: en
+- slug: publications/tupperware
+  type: publications
+  name_en: Tupperware
+  title: '''《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）'''
+  name_original: '''Tupperware: the Promise of Plastic in 1950s America'''
+  language_original: en
+- slug: publications/twentieth-century-design
+  type: publications
+  name_en: Twentieth Century Design
+  title: 《二十世纪设计》（Twentieth Century Design）
+  name_original: Twentieth Century Design
+  language_original: en
 - slug: publications/umlindi-we-nyanga
   type: publications
   name_en: Umlindi we Nyanga
@@ -16758,6 +18852,12 @@ index:
   name_en: Unto This Last
   title: 《给未来者言》（Unto This Last）
   name_original: Unto This Last
+  language_original: en
+- slug: publications/uses-of-literacy
+  type: publications
+  name_en: Uses of Literacy
+  title: 《识字之用》（The Uses of Literacy）
+  name_original: The Uses of Literacy
   language_original: en
 - slug: publications/ussr-in-construction
   type: publications
@@ -16771,11 +18871,35 @@ index:
   title: 《USSR》／《建设中的苏联》
   name_original: USSR
   language_original: en
+- slug: publications/view-from-the-interior
+  type: publications
+  name_en: View from the Interior
+  title: 《内部视角》（A View from the Interior）
+  name_original: A View from the Interior
+  language_original: en
 - slug: publications/walkabout
   type: publications
   name_en: Walkabout
   title: 《徒步旅行》（Walkabout）
   name_original: Walkabout
+  language_original: en
+- slug: publications/wedgwood-slave-medallion
+  type: publications
+  name_en: Wedgwood Slave Medallion
+  title: 《韦奇伍德奴隶徽章》（“The Wedgwood Slave Medallion”）
+  name_original: “The Wedgwood Slave Medallion”
+  language_original: en
+- slug: publications/what-about-the-old-cultural-intermediaries
+  type: publications
+  name_en: What about the Old Cultural Intermediaries
+  title: 《旧文化中介人何如？》（“What about the Old Cultural Intermediaries?”）
+  name_original: “What about the Old Cultural Intermediaries?”
+  language_original: en
+- slug: publications/who-needs-cultural-intermediaries
+  type: publications
+  name_en: Who Needs Cultural Intermediaries
+  title: 《谁需要文化中介人？》（“Who Needs Cultural Intermediaries?”）
+  name_original: “Who Needs Cultural Intermediaries?”
   language_original: en
 - slug: publications/wissenschaft-industrie-und-kunst
   type: publications
@@ -16783,11 +18907,35 @@ index:
   title: 《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
   name_original: Wissenschaft, Industrie und Kunst
   language_original: en
+- slug: publications/work-of-art-in-the-age-of-mechanical-reproduction
+  type: publications
+  name_en: Work of Art in the Age of Mechanical Reproduction
+  title: 《机械复制时代的艺术作品》（“The Work of Art in the Age of Mechanical Reproduction”）
+  name_original: “The Work of Art in the Age of Mechanical Reproduction”
+  language_original: en
+- slug: publications/work-of-cultural-intermediaries
+  type: publications
+  name_en: Work of Cultural Intermediaries
+  title: 《文化中介人的工作与生产消费之间的持久距离》（“The Work of Cultural Intermediaries...”）
+  name_original: “The Work of Cultural Intermediaries...”
+  language_original: en
 - slug: publications/world-history-of-design
   type: publications
   name_en: World History of Design
   title: 《世界设计史》（World History of Design）
   name_original: World History of Design
+  language_original: en
+- slug: publications/world-of-consumption
+  type: publications
+  name_en: World of Consumption
+  title: 《消费的世界》（The World of Consumption）
+  name_original: The World of Consumption
+  language_original: en
+- slug: publications/world-of-goods
+  type: publications
+  name_en: World of Goods
+  title: 《物之世界》（The World of Goods）
+  name_original: The World of Goods
   language_original: en
 - slug: publications/wujing-zongyao
   type: publications
@@ -16914,6 +19062,12 @@ index:
   name_en: Bifur
   title: 毕弗体（Bifur）
   name_original: Bifur
+  language_original: en
+- slug: works/big-ben-alarm-clock
+  type: works
+  name_en: Big Ben alarm clock
+  title: 大本钟闹钟（Big Ben alarm clock）
+  name_original: Big Ben alarm clock
   language_original: en
 - slug: works/bistro
   type: works
@@ -18205,6 +20359,12 @@ index:
   title: 道格拉斯 DC-2
   name_original: DC
   language_original: en
+- slug: works/design-for-living
+  type: works
+  name_en: Design for Living
+  title: 罗德“Design for Living”室内（Gilbert Rohde’s Design for Living Interior）
+  name_original: Gilbert Rohde’s Design for Living Interior
+  language_original: en
 - slug: works/doryphoros
   type: works
   name_en: Doryphoros
@@ -18288,6 +20448,12 @@ index:
   name_en: GEE
   title: GEE 无线电导航系统
   name_original: GEE
+  language_original: en
+- slug: works/gio-ponti-coffee-machine-for-la-pavoni
+  type: works
+  name_en: Gio Ponti coffee machine for La Pavoni
+  title: 庞蒂拉帕沃尼咖啡机（Gio Ponti coffee machine for La Pavoni, 1949）
+  name_original: Gio Ponti coffee machine for La Pavoni, 1949
   language_original: en
 - slug: works/gundestrup-cauldron
   type: works
@@ -18607,6 +20773,12 @@ index:
   title: SCR-720 机载雷达
   name_original: SCR
   language_original: en
+- slug: works/self-aligning-ball-bearing
+  type: works
+  name_en: Self-aligning ball bearing
+  title: 自动调心球轴承（Self-aligning ball bearing）
+  name_original: Self-aligning ball bearing
+  language_original: en
 - slug: works/sitzmachine
   type: works
   name_en: Sitzmachine
@@ -18745,6 +20917,12 @@ index:
   title: 直轮水磨（Vertical water mill）
   name_original: Vertical water mill
   language_original: en
+- slug: works/wedgwood-s-slave-medallion
+  type: works
+  name_en: Wedgwood’s Slave Medallion
+  title: 韦奇伍德奴隶徽章（Wedgwood’s Slave Medallion）
+  name_original: Wedgwood’s Slave Medallion
+  language_original: en
 - slug: works/willow-tea-rooms
   type: works
   name_en: Willow Tea Rooms
@@ -18810,6 +20988,12 @@ index:
   name_en: AEG (Allgemeine Elektricitäts-Gesellschaft)
   title: 德国通用电气公司（AEG）
   name_original: AEG
+  language_original: en
+- slug: institutions/ahrb
+  type: institutions
+  name_en: AHRB
+  title: AHRB 家居室内研究中心（AHRB Centre for the Study of the Domestic Interior）
+  name_original: AHRB Centre for the Study of the Domestic Interior
   language_original: en
 - slug: institutions/aichi
   type: institutions
@@ -18967,6 +21151,12 @@ index:
   title: 为工业发展应用艺术协会（Associación Para el Fomento de las Artes Aplicadas a la Industria）
   name_original: Associación Para el Fomento de las Artes Aplicadas a la Industria
   language_original: en
+- slug: institutions/association-of-art-historians
+  type: institutions
+  name_en: Association of Art Historians
+  title: 艺术史学家协会（Association of Art Historians）
+  name_original: Association of Art Historians
+  language_original: en
 - slug: institutions/atf
   type: institutions
   name_en: ATF
@@ -19116,6 +21306,12 @@ index:
   name_en: Bijutsu Gakko
   title: 东京美术学校（Bijutsu Gakko）
   name_original: Bijutsu Gakko
+  language_original: en
+- slug: institutions/birmingham-centre-for-contemporary-cultural-studies
+  type: institutions
+  name_en: Birmingham Centre for Contemporary Cultural Studies
+  title: 伯明翰当代文化研究中心（Birmingham Centre for Contemporary Cultural Studies）
+  name_original: Birmingham Centre for Contemporary Cultural Studies
   language_original: en
 - slug: institutions/black-mountain-college
   type: institutions
@@ -21421,6 +23617,12 @@ index:
   title: 康泰纳仕出版集团（Condé Nast）
   name_original: Condé Nast
   language_original: en
+- slug: institutions/conservative-party
+  type: institutions
+  name_en: Conservative Party
+  title: 保守党（Conservative Party）
+  name_original: Conservative Party
+  language_original: en
 - slug: institutions/consumers-union
   type: institutions
   name_en: Consumers Union
@@ -21451,6 +23653,12 @@ index:
   title: 康宁玻璃公司（Corning Glass Works）
   name_original: Corning Glass Works
   language_original: en
+- slug: institutions/corning
+  type: institutions
+  name_en: Corning
+  title: 康宁公司（Corning）
+  name_original: Corning
+  language_original: en
 - slug: institutions/corporacion-de-fomento-de-la-produccion
   type: institutions
   name_en: Corporación de Fomento de la Producción
@@ -21468,6 +23676,12 @@ index:
   name_en: Council for Art and Industry
   title: 艺术与工业委员会（Council for Art and Industry）
   name_original: Council for Art and Industry
+  language_original: en
+- slug: institutions/council-of-industrial-design
+  type: institutions
+  name_en: Council of Industrial Design
+  title: 工业设计委员会（Council of Industrial Design）
+  name_original: Council of Industrial Design
   language_original: en
 - slug: institutions/cowan-pottery
   type: institutions
@@ -21559,6 +23773,12 @@ index:
   title: 设计与产业协会（Design and Industries Association）
   name_original: Design and Industries Association
   language_original: en
+- slug: institutions/design-discipline
+  type: institutions
+  name_en: Design Discipline
+  title: 设计学科（Design Discipline）
+  name_original: Design Discipline
+  language_original: en
 - slug: institutions/design-group
   type: institutions
   name_en: Design Group
@@ -21582,6 +23802,12 @@ index:
   name_en: Design Laboratory
   title: 设计实验室（Design Laboratory）
   name_original: Design Laboratory
+  language_original: en
+- slug: institutions/design-research-society
+  type: institutions
+  name_en: Design Research Society
+  title: 设计研究学会（Design Research Society）
+  name_original: Design Research Society
   language_original: en
 - slug: institutions/design-research-unit
   type: institutions
@@ -22351,6 +24577,12 @@ index:
   title: 万国收割机公司（International Harvester）
   name_original: International Harvester
   language_original: en
+- slug: institutions/international-society-for-design-science
+  type: institutions
+  name_en: International Society for Design Science
+  title: 国际设计科学学会（The International Society for Design Science）
+  name_original: The International Society for Design Science
+  language_original: en
 - slug: institutions/iraa
   type: institutions
   name_en: IRAA
@@ -22644,6 +24876,12 @@ index:
   name_en: La Maison Moderne
   title: 现代之家（La Maison Moderne）
   name_original: La Maison Moderne
+  language_original: en
+- slug: institutions/la-pavoni
+  type: institutions
+  name_en: La Pavoni
+  title: 拉帕沃尼公司（La Pavoni）
+  name_original: La Pavoni
   language_original: en
 - slug: institutions/la-scala
   type: institutions
@@ -23073,8 +25311,8 @@ index:
   language_original: en
 - slug: institutions/museum-of-modern-art
   type: institutions
-  name_en: '"Museum of Modern Art"'
-  title: '"现代艺术博物馆（Museum of Modern Art）"'
+  name_en: Museum of Modern Art
+  title: 现代艺术博物馆（Museum of Modern Art）
   name_original: ''
   language_original: ''
 - slug: institutions/myers-bros
@@ -23335,6 +25573,12 @@ index:
   title: 欧宝（Opel）
   name_original: Opel
   language_original: en
+- slug: institutions/open-university
+  type: institutions
+  name_en: Open University
+  title: 开放大学（Open University）
+  name_original: Open University
+  language_original: en
 - slug: institutions/oriental-carpet-company
   type: institutions
   name_en: Oriental Carpet Company
@@ -23478,6 +25722,12 @@ index:
   name_en: place
   title: 女神游乐厅（place）
   name_original: place
+  language_original: en
+- slug: institutions/politecnico-di-milano
+  type: institutions
+  name_en: Politecnico di Milano
+  title: 米兰理工大学（Politecnico di Milano）
+  name_original: Politecnico di Milano
   language_original: en
 - slug: institutions/polity-2
   type: institutions
@@ -23629,6 +25879,12 @@ index:
   title: 雷明顿兰德公司（Remington Rand）
   name_original: Remington Rand
   language_original: en
+- slug: institutions/republican-party
+  type: institutions
+  name_en: Republican Party
+  title: 共和党（Republican Party）
+  name_original: Republican Party
+  language_original: en
 - slug: institutions/rex
   type: institutions
   name_en: Rex
@@ -23670,6 +25926,12 @@ index:
   name_en: Royal Canadian Academy
   title: 加拿大皇家美术学院（Royal Canadian Academy）
   name_original: Royal Canadian Academy
+  language_original: en
+- slug: institutions/royal-college-of-art
+  type: institutions
+  name_en: Royal College of Art
+  title: 皇家艺术学院（Royal College of Art）
+  name_original: Royal College of Art
   language_original: en
 - slug: institutions/royal-doulton
   type: institutions

@@ -10,6 +10,8 @@ tags:
 - 第36章
 - person
 - other
+- 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+- artist
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
   location: 第24章 西欧与南欧（行 71-79）
@@ -32,14 +34,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
+  location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 11-11）
+  evidence_ref:
+    doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
+    chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
+  location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 75-75）
+  evidence_ref:
+    doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
+    chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -105,3 +121,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+5. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。

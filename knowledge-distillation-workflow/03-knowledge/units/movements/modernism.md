@@ -27,6 +27,9 @@ tags:
 - 边界例举
 - 第17章
 - 第24章
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- movement
+- design_movement
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -84,14 +87,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 33-33）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 63-63）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 6
 evidence_status: source_backed
 relations:
 - target: institutions/union-des-artistes-modernes.md
@@ -158,3 +175,4 @@ relations:
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
 6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
 8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+10. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

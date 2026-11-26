@@ -7,6 +7,9 @@ tags:
 - 装饰艺术
 - 几何化
 - 奢侈品
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- movement
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
   location: 第22章 法国（行 21-25）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
     chapter_id: ch22-france
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 59-59）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -30,6 +40,8 @@ primary_theme: B.1
 role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-definition-boundary.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
 - target: movements/art-nouveau.md
@@ -66,9 +78,8 @@ verification_level: L1
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-definition-boundary.md（term_anchor）
+- topic_memberships: topics/design-definition-boundary.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [新艺术运动（Art Nouveau）](../movements/art-nouveau.md)（派生于：装饰母题部分承自新艺术运动与历史主义）
@@ -90,3 +101,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+2. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

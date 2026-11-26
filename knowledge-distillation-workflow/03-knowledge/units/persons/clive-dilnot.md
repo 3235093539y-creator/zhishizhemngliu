@@ -2,10 +2,13 @@
 title: 克莱夫·迪尔洛特（Clive Dilnot）
 name_en: Clive Dilnot
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史反思
-- "外部补足"
+- 外部补足
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 17-17）
@@ -14,14 +17,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 73-73）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 259-259）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -40,7 +57,7 @@ name_original: Clive Dilnot
 language_original: en
 name_zh: 克莱夫·迪尔洛特
 aliases:
-- "迪尔洛特"
+- 迪尔洛特
 translation_status: source_established
 ---
 ## 描述
@@ -61,7 +78,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [约翰·赫斯克特](john-heskett.md)：Dilnot 主编其文选，二人同属设计史/设计研究脉络。
@@ -84,3 +100,4 @@ translation_status: source_established
 2. MoMA. "Clive Dilnot." Design and Violence author page. Accessed 2026-11-11. https://www.moma.org/interactives/exhibitions/2013/designandviolence/author/cdilnot/.
 3. Dilnot, Clive, Tony Fry, and Susan Stewart. *Design and the Question of History*. Bloomsbury, 2014.
 4. Dilnot, Clive, ed. *A John Heskett Reader*. Bloomsbury, 2016.
+3. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

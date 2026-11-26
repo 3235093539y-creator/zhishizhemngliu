@@ -1,0 +1,3731 @@
+meta:
+  doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  pkg_file: 2001-cross-designerly-ways-of-knowing-discipline-science.md
+  file_prefix: paper
+  citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).'
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 6
+  - '# Designerly Ways of Knowing: Design Dis'
+- - 20
+  - '## Design and Science'
+- - 38
+  - To put the quotations of Alexander and J
+- - 40
+  - '## Scientific design'
+- - 46
+  - 'As I noted above, the origins of design '
+- - 52
+  - '## Design science'
+- - 60
+  - '## Science of design'
+- - 72
+  - '## Design as a Discipline'
+- - 80
+  - '## References'
+- - 100
+  - '4 Baldwin, J, Bucky Works: Buckminster F'
+- - 120
+  - '14 Cross, N Engineering Design Methods, '
+- - 140
+  - 24 Grant, D, Design Methodology and Desi
+- - null
+  - 34 Cross, N, Natural Intelligence in Des
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: '自动压缩：# Designerly Ways of Knowing: Design Dis；## Design and Science。# Designerly Ways of Knowing: Design Discipline versus Design Science  Nigel Cross'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: 自动压缩：To put the quotations of Alexander and J；## Scientific design。To put the quotations of Alexander and Jones into context it may be necessary to recall the social/cultural climate of t
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: '自动压缩：As I noted above, the origins of design ；## Design science。As I noted above, the origins of design methods lay in ‘scientific’ methods, similar to decision theory and the methods '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: '自动压缩：## Science of design；## Design as a Discipline。## Science of design  However, Grant also made it clear that ‘the study of designing may be a scientific activity; that '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - paper-b09
+  - paper-b10
+  summary: '自动压缩：## References；4 Baldwin, J, Bucky Works: Buckminster F。## References  1 van Doesberg, T, Towards a Collective Construction, De Stijl (1923) (Quoted by Naylor, G., The Bauhaus,'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - paper-b11
+  - paper-b12
+  summary: '自动压缩：14 Cross, N Engineering Design Methods, ；24 Grant, D, Design Methodology and Desi。14 Cross, N Engineering Design Methods, Wiley, Chichester (1989)  15 Pugh, S Total Design: Integrated Methods for Succes'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-7
+  blocks:
+  - paper-b13
+  summary: 自动压缩：34 Cross, N, Natural Intelligence in Des。34 Cross, N, Natural Intelligence in Design, Design Studies, 20, 1 (1999)
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: nigel-cross
+  title: 奈杰尔·克罗斯（Nigel Cross）
+  en: Nigel Cross
+  sub: theorist
+  desc: 设计研究方法学者，本文作者，正文以第一人称论述并引其多部著作
+  core:
+  - - 原文别名
+    - Cross, N；原文署名 Nigel Cross
+  - - 报告判定
+    - person（theorist / researcher）
+  - - 来源
+    - 正文 L3, L65；参考文献 L101, L125, L137, L139, L141
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 3
+    - 3
+  - - 65
+    - 65
+  - - 101
+    - 101
+  - - 125
+    - 125
+  - - 137
+    - 137
+  - - 139
+    - 139
+  - - 141
+    - 141
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: theo-van-doesburg
+  title: 特奥·凡·杜斯堡（Theo van Doesburg）
+  en: Theo van Doesburg
+  sub: artist
+  desc: 风格派（De Stijl）主将，引其 1923 年“新精神”论述
+  core:
+  - - 原文别名
+    - van Doesberg（参考文献拼写异体）
+  - - 报告判定
+    - person（artist / theorist）
+  - - 来源
+    - 正文 L11；参考文献 L75
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - artist
+  src:
+  - - 11
+    - 11
+  - - 75
+    - 75
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: le-corbusier
+  title: 勒·柯布西耶（Le Corbusier）
+  en: Le Corbusier
+  sub: architect
+  desc: 建筑师，提出住宅为“居住的机器”，引其 1929 年 CIAM 演讲
+  core:
+  - - 原文别名
+    - 无
+  - - 报告判定
+    - person（architect）
+  - - 来源
+    - 正文 L11；参考文献 L77
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - architect
+  src:
+  - - 11
+    - 11
+  - - 77
+    - 77
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: buckminster-fuller
+  title: 巴克敏斯特·富勒（Buckminster Fuller）
+  en: Buckminster Fuller
+  sub: inventor
+  desc: 激进技术论者，提出“设计科学十年”“设计科学革命”
+  core:
+  - - 原文别名
+    - 原文 Buckminster Fuller
+  - - 报告判定
+    - person（inventor / theorist）
+  - - 来源
+    - 正文 L15；参考文献 L81
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - inventor
+  src:
+  - - 15
+    - 15
+  - - 81
+    - 81
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: herbert-simon
+  title: 赫伯特·西蒙（Herbert Simon）
+  en: Herbert Simon
+  sub: theorist
+  desc: 提出“人工科学”与“设计之科学”，本文重点讨论对象
+  core:
+  - - 原文别名
+    - Simon, H A
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L15, L33, L65；参考文献 L83
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 15
+    - 15
+  - - 33
+    - 33
+  - - 65
+    - 65
+  - - 83
+    - 83
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: christopher-alexander
+  title: 克里斯托弗·亚历山大（Christopher Alexander）
+  en: Christopher Alexander
+  sub: architect
+  desc: 早期设计方法先驱，后公开脱离设计方法领域
+  core:
+  - - 原文别名
+    - Alexander, C
+  - - 报告判定
+    - person（architect / theorist）
+  - - 来源
+    - 正文 L17, L29；参考文献 L85, L87
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - architect
+  src:
+  - - 17
+    - 17
+  - - 29
+    - 29
+  - - 85
+    - 85
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jones
+  title: J. 克里斯托弗·琼斯（J. Christopher Jones）
+  en: Jones
+  sub: theorist
+  desc: 设计方法运动先驱，1970 年代反思该方法
+  core:
+  - - 原文别名
+    - Jones, J C
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L19；参考文献 L79, L89
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 19
+    - 19
+  - - 79
+    - 79
+  - - 89
+    - 89
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: horst-rittel
+  title: 霍斯特·里特尔（Horst Rittel）
+  en: Horst Rittel
+  sub: theorist
+  desc: 与 Webber 提出“棘手问题（wicked problems）”
+  core:
+  - - 原文别名
+    - Rittel, H
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L21；参考文献 L91
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 21
+    - 21
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: melvin-webber
+  title: 梅尔文·韦伯（Melvin Webber）
+  en: Melvin Webber
+  sub: theorist
+  desc: 与 Rittel 合著“棘手问题”论文
+  core:
+  - - 原文别名
+    - Webber, M
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L21；参考文献 L91
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 21
+    - 21
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: donald-schon
+  title: 唐纳德·舍恩（Donald Schön）
+  en: Donald Schön
+  sub: theorist
+  desc: 提出“反思性实践”，以建构主义范式挑战设计科学
+  core:
+  - - 原文别名
+    - Schön, D
+  - - 报告判定
+    - person（theorist / educator）
+  - - 来源
+    - 正文 L63；参考文献 L127
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 63
+    - 63
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: vladimir-hubka
+  title: 弗拉基米尔·胡布卡（Vladimir Hubka）
+  en: Vladimir Hubka
+  sub: theorist
+  desc: 工程设计的系统方法研究者，WDK 与 ICED 发起人之一
+  core:
+  - - 原文别名
+    - Hubka, V
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23, L49；参考文献 L95, L117
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 49
+    - 49
+  - - 95
+    - 95
+  - - 117
+    - 117
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: w-e
+  title: W. E. 埃德尔（W. E. Eder）
+  en: W. E
+  sub: theorist
+  desc: 与 Hubka 合作，国际设计科学学会发起人之一
+  core:
+  - - 原文别名
+    - Eder W E
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L49；参考文献 L117
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 49
+    - 49
+  - - 117
+    - 117
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pahl
+  title: G. 帕尔（G. Pahl）
+  en: Pahl
+  sub: theorist
+  desc: 工程设计方法著作作者，正文列出书系作者之一
+  core:
+  - - 原文别名
+    - Pahl, G
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23；参考文献 L97
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: beitz
+  title: W. 拜茨（W. Beitz）
+  en: Beitz
+  sub: theorist
+  desc: 与 Pahl 合著《Engineering Design》
+  core:
+  - - 原文别名
+    - Beitz, W
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23；参考文献 L97
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 97
+    - 97
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: tjalve
+  title: E. 查尔维（E. Tjalve）
+  en: Tjalve
+  sub: theorist
+  desc: 工业设计方法著作作者
+  core:
+  - - 原文别名
+    - Tjalve, E
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23；参考文献 L93
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: m-j
+  title: M. J. 弗伦奇（M. J. French）
+  en: M. J
+  sub: theorist
+  desc: 工程设计概念设计著作作者
+  core:
+  - - 原文别名
+    - French, M J
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23；参考文献 L99
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pugh
+  title: S. 皮尤（S. Pugh）
+  en: Pugh
+  sub: theorist
+  desc: 产品工程整合方法著作作者
+  core:
+  - - 原文别名
+    - Pugh, S
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L23；参考文献 L103
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 23
+    - 23
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: s-a
+  title: S. A. 格雷戈里（S. A. Gregory）
+  en: S. A
+  sub: theorist
+  desc: 将“设计科学”术语引入 1965 年会议语境
+  core:
+  - - 原文别名
+    - Gregory, S A
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L31, L49；参考文献 L105
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 31
+    - 31
+  - - 49
+    - 49
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gasparski
+  title: W. 加斯帕尔斯基（W. Gasparski）
+  en: Gasparski
+  sub: theorist
+  desc: 与 Strzalecki 界定“设计之科学”为子学科联盟
+  core:
+  - - 原文别名
+    - Gasparski, W
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L55；参考文献 L123
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 55
+    - 55
+  - - 123
+    - 123
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: strzalecki
+  title: A. 斯特扎莱茨基（A. Strzalecki）
+  en: Strzalecki
+  sub: theorist
+  desc: 与 Gasparski 合著“设计之科学”论文
+  core:
+  - - 原文别名
+    - Strzalecki, A
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L55；参考文献 L123
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 55
+    - 55
+  - - 123
+    - 123
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: grant
+  title: D. 格兰特（D. Grant）
+  en: Grant
+  sub: theorist
+  desc: 指出设计行为本身非科学活动，但设计研究可为科学活动
+  core:
+  - - 原文别名
+    - Grant, D
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L37, L51；参考文献 L121
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 37
+    - 37
+  - - 51
+    - 51
+  - - 121
+    - 121
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: glynn
+  title: S. 格林（S. Glynn）
+  en: Glynn
+  sub: theorist
+  desc: 提出设计认识论继承创造性逻辑任务
+  core:
+  - - 原文别名
+    - Glynn, S
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L35；参考文献 L111
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 35
+    - 35
+  - - 111
+    - 111
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: de-vries
+  title: M. 德弗里斯（M. de Vries）
+  en: de Vries
+  sub: theorist
+  desc: 与 Cross、Grant 合编设计方法论与科学关系文集
+  core:
+  - - 原文别名
+    - de Vries, M
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L37；参考文献 L113
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 37
+    - 37
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: hansen
+  title: F. 汉森（F. Hansen）
+  en: Hansen
+  sub: theorist
+  desc: 提出设计科学目标为“认识设计规律并制定规则”
+  core:
+  - - 原文别名
+    - Hansen, F
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L49；参考文献 L119
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 49
+    - 49
+  - - 119
+    - 119
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: akin
+  title: Ö. 阿金（Ö. Akin）
+  en: Akin
+  sub: theorist
+  desc: 设计活动描述模型研究，正文引 [30]
+  core:
+  - - 原文别名
+    - Akin, O
+  - - 报告判定
+    - person（theorist）
+  - - 来源
+    - 正文 L63；参考文献 L133
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 63
+    - 63
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: goldschmidt
+  title: G. 戈德施密特（G. Goldschmidt）
+  en: Goldschmidt
+  sub: theorist
+  desc: 与 Porter 合编第四届设计思维研究研讨会文集
+  core:
+  - - 原文别名
+    - Goldschmidt, G
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L63；参考文献 L135
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 63
+    - 63
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: porter
+  title: W. 波特（W. Porter）
+  en: Porter
+  sub: theorist
+  desc: 与 Goldschmidt 合编研讨会文集
+  core:
+  - - 原文别名
+    - Porter, W
+  - - 报告判定
+    - person（theorist / editor）
+  - - 来源
+    - 正文 L63；参考文献 L135
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - person
+  - theorist
+  src:
+  - - 63
+    - 63
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: politecnico-di-milano
+  title: 米兰理工大学（Politecnico di Milano）
+  en: Politecnico di Milano
+  sub: university
+  desc: 本文所据 Design+Research 研讨会的举办机构，意大利米兰
+  core:
+  - - 原文别名
+    - Politecnico di Milano
+  - - 报告判定
+    - institution（university）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - institution
+  - university
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-research-society
+  title: 设计研究学会（Design Research Society）
+  en: Design Research Society
+  sub: association
+  desc: 1980 年举办“Design:Science:Method”会议的专业学会
+  core:
+  - - 原文别名
+    - Design Research Society
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - institution
+  - association
+  src:
+  - - 35
+    - 35
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: international-society-for-design-science
+  title: 国际设计科学学会（The International Society for Design Science）
+  en: International Society for Design Science
+  sub: association
+  desc: 由 Hubka、Eder 等发起成立的设计科学组织
+  core:
+  - - 原文别名
+    - The International Society for Design Science
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - institution
+  - association
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: italy
+  title: 意大利（Italy）
+  en: Italy
+  sub: country
+  desc: 米兰理工大学所在国家，Design+Research 研讨会举办国
+  core:
+  - - 原文别名
+    - Italy
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - place
+  - country
+  src:
+  - - 5
+    - 5
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: london
+  title: 伦敦（London）
+  en: London
+  sub: city
+  desc: 1962 年设计方法会议举办城市
+  core:
+  - - 原文别名
+    - London
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L13
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - place
+  - city
+  src:
+  - - 13
+    - 13
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: milan
+  title: 米兰（Milan）
+  en: Milan
+  sub: city
+  desc: 米兰理工大学所在城市
+  core:
+  - - 原文别名
+    - Milano（Politecnico di Milano）
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - place
+  - city
+  src:
+  - - 5
+    - 5
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: sciences-of-the-artificial
+  title: 《The Sciences of the Artificial》
+  en: Sciences of the Artificial
+  sub: monograph
+  desc: Simon 1969 年专著，提出“设计之科学”
+  core:
+  - - 原文别名
+    - the sciences of the artificial；Simon [5]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L15, L65；参考文献 L83
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 15
+    - 15
+  - - 65
+    - 65
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: notes-on-the-synthesis-of-form
+  title: 《Notes on the Synthesis of Form》
+  en: Notes on the Synthesis of Form
+  sub: monograph
+  desc: Alexander 1964 年专著，理性设计方法
+  core:
+  - - 原文别名
+    - Alexander [6]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L17；参考文献 L85
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 17
+    - 17
+  - - 85
+    - 85
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: short-course-in-industrial-design
+  title: 《A Short Course in Industrial Design》
+  en: Short Course in Industrial Design
+  sub: monograph
+  desc: Tjalve 1979 年工业设计教程
+  core:
+  - - 原文别名
+    - Tjalve [10]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L93
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 93
+    - 93
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: principles-of-engineering-design
+  title: 《Principles of Engineering Design》
+  en: Principles of Engineering Design
+  sub: monograph
+  desc: Hubka 1982 年工程设计专著
+  core:
+  - - 原文别名
+    - Hubka [11]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L95
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 95
+    - 95
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: engineering-design
+  title: 《Engineering Design》
+  en: Engineering Design
+  sub: monograph
+  desc: Pahl & Beitz 1984 年工程设计专著
+  core:
+  - - 原文别名
+    - Pahl and Beitz [12]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L97
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 97
+    - 97
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: conceptual-design-for-engineers
+  title: 《Conceptual Design for Engineers》
+  en: Conceptual Design for Engineers
+  sub: monograph
+  desc: French 1985 年概念设计专著
+  core:
+  - - 原文别名
+    - French [13]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L99
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 99
+    - 99
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: engineering-design-methods
+  title: 《Engineering Design Methods》
+  en: Engineering Design Methods
+  sub: monograph
+  desc: Cross 1989 年工程设计方法专著
+  core:
+  - - 原文别名
+    - Cross [14]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L101
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 101
+    - 101
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: total-design
+  title: '《Total Design: Integrated Methods for Successful Product Engineering》'
+  en: Total Design
+  sub: monograph
+  desc: Pugh 1991 年产品工程整合方法专著
+  core:
+  - - 原文别名
+    - Pugh [15]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L23；参考文献 L103
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 23
+    - 23
+  - - 103
+    - 103
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-method
+  title: 《The Design Method》
+  en: Design Method
+  sub: monograph
+  desc: Gregory 编 1966 年文集，含其“Design Science”一章
+  core:
+  - - 原文别名
+    - Gregory (ed)
+  - - 报告判定
+    - publication（monograph / edited）
+  - - 来源
+    - 正文 L49；参考文献 L105
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 49
+    - 49
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-methodology-and-relationships-with-science
+  title: 《Design Methodology and Relationships with Science》
+  en: Design Methodology and Relationships with Science
+  sub: monograph
+  desc: 1993 年设计方法论与科学关系文集
+  core:
+  - - 原文别名
+    - de Vries, Cross and Grant [20]
+  - - 报告判定
+    - publication（monograph / edited）
+  - - 来源
+    - 正文 L37；参考文献 L113
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 37
+    - 37
+  - - 113
+    - 113
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: konstruktionswissenschaft
+  title: 《Konstruktionswissenschaft》
+  en: Konstruktionswissenschaft
+  sub: monograph
+  desc: Hansen 1974 年构造科学专著（德文）
+  core:
+  - - 原文别名
+    - Hansen [23]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L49；参考文献 L119
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 49
+    - 49
+  - - 119
+    - 119
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: developments-in-design-methodology
+  title: 《Developments in Design Methodology》
+  en: Developments in Design Methodology
+  sub: monograph
+  desc: Cross 1984 年设计方法论文集
+  core:
+  - - 原文别名
+    - Cross [26]
+  - - 报告判定
+    - publication（monograph / edited）
+  - - 来源
+    - 正文 L57；参考文献 L125
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 57
+    - 57
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: reflective-practitioner
+  title: 《The Reflective Practitioner》
+  en: Reflective Practitioner
+  sub: monograph
+  desc: Schön 1983 年反思性实践专著
+  core:
+  - - 原文别名
+    - Schön [27]
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L63；参考文献 L127
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 63
+    - 63
+  - - 127
+    - 127
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: research-in-design-thinking
+  title: 《Research in Design Thinking》
+  en: Research in Design Thinking
+  sub: monograph
+  desc: 1992 年设计思维研究文集
+  core:
+  - - 原文别名
+    - Cross et al. [28]
+  - - 报告判定
+    - publication（monograph / edited）
+  - - 来源
+    - 正文 L63；参考文献 L129
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 63
+    - 63
+  - - 129
+    - 129
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: analysing-design-activity
+  title: 《Analysing Design Activity》
+  en: Analysing Design Activity
+  sub: monograph
+  desc: 1996 年设计活动分析文集
+  core:
+  - - 原文别名
+    - Cross et al. [29]
+  - - 报告判定
+    - publication（monograph / edited）
+  - - 来源
+    - 正文 L63；参考文献 L131
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - monograph
+  src:
+  - - 63
+    - 63
+  - - 131
+    - 131
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: conference-on-design-methods
+  title: 《Conference on Design Methods》
+  en: Conference on Design Methods
+  sub: proceedings；sub_type 待登记
+  desc: 1962 年会议论文集（Pergamon, 1963）
+  core:
+  - - 原文别名
+    - Jones and Thornley (eds) [3]
+  - - 报告判定
+    - publication（proceedings；sub_type 待登记）
+  - - 来源
+    - 正文 L13；参考文献 L79
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - proceedings；sub_type 待登记
+  src:
+  - - 13
+    - 13
+  - - 79
+    - 79
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design
+  title: 《Design:Science:Method》
+  en: Design
+  sub: proceedings；sub_type 待登记
+  desc: 1980 年会议论文集（1981）
+  core:
+  - - 原文别名
+    - Jacques and Powell (eds) [17]
+  - - 报告判定
+    - publication（proceedings；sub_type 待登记）
+  - - 来源
+    - 正文 L35；参考文献 L107
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - proceedings；sub_type 待登记
+  src:
+  - - 35
+    - 35
+  - - 107
+    - 107
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: th-design-thinking-research-symposium
+  title: 《4th Design Thinking Research Symposium》
+  en: th Design Thinking Research Symposium
+  sub: proceedings；sub_type 待登记
+  desc: 1999 年第四届设计思维研究研讨会文集（MIT）
+  core:
+  - - 原文别名
+    - Goldschmidt and Porter (eds) [31]
+  - - 报告判定
+    - publication（proceedings；sub_type 待登记）
+  - - 来源
+    - 正文 L63；参考文献 L135
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - proceedings；sub_type 待登记
+  src:
+  - - 63
+    - 63
+  - - 135
+    - 135
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: towards-a-collective-construction
+  title: 《Towards a Collective Construction》
+  en: Towards a Collective Construction
+  sub: article
+  desc: 凡·杜斯堡 1923 年载于 De Stijl 的文章
+  core:
+  - - 原文别名
+    - van Doesburg, T.
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L11；参考文献 L75
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 11
+    - 11
+  - - 75
+    - 75
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: state-of-the-art-in-design-methods
+  title: 《The State of the Art in Design Methods》
+  en: State of the Art in Design Methods
+  sub: article
+  desc: Alexander 1971 年载于 DMG Newsletter 的文章
+  core:
+  - - 原文别名
+    - Alexander [7]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L17；参考文献 L87
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 17
+    - 17
+  - - 87
+    - 87
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: how-my-thoughts-about-design-methods-have-changed-during-the-years
+  title: 《How My Thoughts About Design Methods Have Changed During the Years》
+  en: How My Thoughts About Design Methods Have Changed During the Years
+  sub: article
+  desc: Jones 1977 年载于 Design Methods and Theories 的文章
+  core:
+  - - 原文别名
+    - Jones [8]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L19；参考文献 L89
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 19
+    - 19
+  - - 89
+    - 89
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: dilemmas-in-a-general-theory-of-planning
+  title: 《Dilemmas in a General Theory of Planning》
+  en: Dilemmas in a General Theory of Planning
+  sub: article
+  desc: 1973 年载于 Policy Sciences 的“棘手问题”论文
+  core:
+  - - 原文别名
+    - Rittel and Webber [9]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L21；参考文献 L91
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 21
+    - 21
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-science
+  title: 《Design Science》
+  en: Design Science
+  sub: article
+  desc: Gregory 1966 年文集章节，将“设计科学”引入会议语境
+  core:
+  - - 原文别名
+    - Gregory, in The Design Method [16]
+  - - 报告判定
+    - publication（article / chapter）
+  - - 来源
+    - 正文 L49；参考文献 L105
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 49
+    - 49
+  - - 105
+    - 105
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-method-and-scientific-method
+  title: 《Design Method and Scientific Method》
+  en: Design Method and Scientific Method
+  sub: article
+  desc: Cross、Naughton、Walker 1981 年文集章节
+  core:
+  - - 原文别名
+    - Cross et al. [18]
+  - - 报告判定
+    - publication（article / chapter）
+  - - 来源
+    - 正文 L35；参考文献 L109
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 35
+    - 35
+  - - 109
+    - 109
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: science-and-perception-as-design
+  title: 《Science and Perception as Design》
+  en: Science and Perception as Design
+  sub: article
+  desc: Glynn 1985 年载于 Design Studies 的文章
+  core:
+  - - 原文别名
+    - Glynn [19]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L35；参考文献 L111
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 35
+    - 35
+  - - 111
+    - 111
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: scientific-approach-to-engineering-design
+  title: 《A Scientific Approach to Engineering Design》
+  en: Scientific Approach to Engineering Design
+  sub: article
+  desc: 1987 年载于 Design Studies 的文章
+  core:
+  - - 原文别名
+    - Hubka and Eder [22]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L49；参考文献 L117
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 49
+    - 49
+  - - 117
+    - 117
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-methodology-and-design-methods
+  title: 《Design Methodology and Design Methods》
+  en: Design Methodology and Design Methods
+  sub: article
+  desc: Grant 1979 年载于 Design Methods and Theories 的文章
+  core:
+  - - 原文别名
+    - Grant [24]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L51；参考文献 L121
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 51
+    - 51
+  - - 121
+    - 121
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: contributions-to-design-science
+  title: '《Contributions to Design Science: Praxeological Perspective》'
+  en: Contributions to Design Science
+  sub: article
+  desc: 1990 年载于 Design Methods and Theories 的文章
+  core:
+  - - 原文别名
+    - Gasparski and Strzalecki [25]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L55；参考文献 L123
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 55
+    - 55
+  - - 123
+    - 123
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: descriptive-models-of-design-activity
+  title: 《Descriptive Models of Design Activity》
+  en: Descriptive Models of Design Activity
+  sub: article
+  desc: Akin 编 1997 年 Design Studies 专辑/文章
+  core:
+  - - 原文别名
+    - Akin (ed) [30]
+  - - 报告判定
+    - publication（article / special issue）
+  - - 来源
+    - 正文 L63；参考文献 L133
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 63
+    - 63
+  - - 133
+    - 133
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-research
+  title: '《Design Research: A Disciplined Conversation》'
+  en: Design Research
+  sub: article
+  desc: Cross 1999 年载于 Design Issues 的文章
+  core:
+  - - 原文别名
+    - Cross [32]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L67；参考文献 L137
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 67
+    - 67
+  - - 137
+    - 137
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designerly-ways-of-knowing
+  title: 《Designerly Ways of Knowing》
+  en: Designerly Ways of Knowing
+  sub: article
+  desc: Cross 1982 年载于 Design Studies 的文章，本文标题来源
+  core:
+  - - 原文别名
+    - Cross [33]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L71；参考文献 L139
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 71
+    - 71
+  - - 139
+    - 139
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: natural-intelligence-in-design
+  title: 《Natural Intelligence in Design》
+  en: Natural Intelligence in Design
+  sub: article
+  desc: Cross 1999 年载于 Design Studies 的文章
+  core:
+  - - 原文别名
+    - Cross [34]
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L71；参考文献 L141
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - article
+  src:
+  - - 71
+    - 71
+  - - 141
+    - 141
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-studies
+  title: 《Design Studies》
+  en: Design Studies
+  sub: journal
+  desc: 1979 年创刊的设计研究核心期刊，正文列为新期刊之一
+  core:
+  - - 原文别名
+    - Design Studies
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25；参考文献 L111, L117, L133, L139, L141
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  - - 111
+    - 111
+  - - 117
+    - 117
+  - - 133
+    - 133
+  - - 139
+    - 139
+  - - 141
+    - 141
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-issues
+  title: 《Design Issues》
+  en: Design Issues
+  sub: journal
+  desc: 1984 年创刊的设计研究期刊
+  core:
+  - - 原文别名
+    - Design Issues
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25；参考文献 L137
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  - - 137
+    - 137
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: research-in-engineering-design
+  title: 《Research in Engineering Design》
+  en: Research in Engineering Design
+  sub: journal
+  desc: 1989 年创刊的工程研究期刊
+  core:
+  - - 原文别名
+    - Research in Engineering Design
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: journal-of-engineering-design
+  title: 《Journal of Engineering Design》
+  en: Journal of Engineering Design
+  sub: journal
+  desc: 1990 年创刊期刊
+  core:
+  - - 原文别名
+    - Journal of Engineering Design
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: journal-of-design-management
+  title: 《Journal of Design Management》
+  en: Journal of Design Management
+  sub: journal
+  desc: 1990 年创刊期刊
+  core:
+  - - 原文别名
+    - Journal of Design Management
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: languages-of-design
+  title: 《Languages of Design》
+  en: Languages of Design
+  sub: journal
+  desc: 1993 年创刊期刊
+  core:
+  - - 原文别名
+    - Languages of Design
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-journal
+  title: 《Design Journal》
+  en: Design Journal
+  sub: journal
+  desc: 1997 年创刊期刊
+  core:
+  - - 原文别名
+    - Design Journal
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - publication
+  - journal
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-science-2
+  title: 设计科学（design science）
+  en: design science
+  sub: concept
+  desc: 将设计视为显性组织化、理性、系统化的科学活动之主张
+  core:
+  - - 原文别名
+    - Design Science；'design science'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L37, L47-L51
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 37
+    - 37
+  - - 47
+    - 51
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: science-of-design
+  title: 设计之科学（science of design）
+  en: science of design
+  sub: concept
+  desc: 以科学方法研究设计本身的学科，非“设计科学”
+  core:
+  - - 原文别名
+    - a science of design；'the science of design'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L15, L37, L53-L59
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 15
+    - 15
+  - - 37
+    - 37
+  - - 53
+    - 59
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: scientific-design
+  title: 科学的设计（scientific design）
+  en: scientific design
+  sub: concept
+  desc: 基于科学知识的现代工业化设计
+  core:
+  - - 原文别名
+    - Scientific design；'scientific design'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L37, L39-L45
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 37
+    - 37
+  - - 39
+    - 45
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-methodology
+  title: 设计方法论（design methodology）
+  en: design methodology
+  sub: concept
+  desc: 研究设计原则、实践与程序；等同“设计之科学”的一种界定
+  core:
+  - - 原文别名
+    - design methodology
+  - - 报告判定
+    - term（concept / discipline）
+  - - 来源
+    - 正文 L13, L57
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 13
+    - 13
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-thinking
+  title: 设计思维（design thinking）
+  en: design thinking
+  sub: concept
+  desc: 1990 年代兴起的设计思维研究领域
+  core:
+  - - 原文别名
+    - '''design thinking research'''
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: reflective-practice
+  title: 反思性实践（reflective practice）
+  en: reflective practice
+  sub: concept
+  desc: Schön 提出、蕴含于艺术直觉过程的认识论
+  core:
+  - - 原文别名
+    - '''reflective practice'''
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: wicked-problems
+  title: 棘手问题（wicked problems）
+  en: wicked problems
+  sub: concept
+  desc: Rittel & Webber 用以描述设计/规划问题的性质
+  core:
+  - - 原文别名
+    - '''wicked'' problems'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L21
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: tame-problems
+  title: 驯服问题（tame problems）
+  en: tame problems
+  sub: concept
+  desc: 科学与工程可处理的问题类型
+  core:
+  - - 原文别名
+    - '''tame'' problems'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L21
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: designerly-ways-of-knowing-2
+  title: 设计师式的认知（designerly ways of knowing）
+  en: designerly ways of knowing
+  sub: concept
+  desc: 设计自身特有的认知、思维与行动方式，本文核心概念
+  core:
+  - - 原文别名
+    - '''designerly'' ways of knowing'
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L71
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 71
+    - 71
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: artificial
+  title: 人工物/人工世界（the artificial / artificial world）
+  en: artificial
+  sub: concept
+  desc: 人造物构成的世界，设计师特有知识对象
+  core:
+  - - 原文别名
+    - the 'artificial world'；techniques of the artificial
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L65-L69
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 65
+    - 69
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: epistemology-of-design
+  title: 设计认识论（epistemology of design）
+  en: epistemology of design
+  sub: concept
+  desc: 设计的知识论，区别于科学认识论
+  core:
+  - - 原文别名
+    - epistemology of design
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L35, L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 35
+    - 35
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: technical-rationality
+  title: 技术理性（technical rationality）
+  en: technical rationality
+  sub: concept
+  desc: 实证主义式、问题界定清晰的专业实践观
+  core:
+  - - 原文别名
+    - technical-rationality
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 63
+    - 63
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: positivism
+  title: 实证主义（positivism）
+  en: positivism
+  sub: ideology
+  desc: 设计科学运动所依据的哲学立场
+  core:
+  - - 原文别名
+    - positivist doctrine
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - ideology
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: constructivism
+  title: 建构主义（constructivism）
+  en: constructivism
+  sub: ideology
+  desc: Schön 提出的替代性认识论范式
+  core:
+  - - 原文别名
+    - constructivist paradigm
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - ideology
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: operations-research
+  title: 运筹学（operations research）
+  en: operations research
+  sub: technology
+  desc: 二战中发展、转入民用决策的方法体系
+  core:
+  - - 原文别名
+    - operations research
+  - - 报告判定
+    - term（technology / discipline）
+  - - 来源
+    - 正文 L13
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - technology
+  src:
+  - - 13
+    - 13
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: decision-theory
+  title: 决策理论（decision theory）
+  en: decision theory
+  sub: technology
+  desc: 与运筹学并列的科学决策方法
+  core:
+  - - 原文别名
+    - decision theory
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L41
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - technology
+  src:
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: machine-for-living
+  title: 居住的机器（machine for living）
+  en: machine for living
+  sub: concept
+  desc: 柯布西耶对住宅的客观化定义
+  core:
+  - - 原文别名
+    - '''machine for living'''
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L11
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-discipline
+  title: 设计学科（design discipline）
+  en: design discipline
+  sub: concept
+  desc: 按设计自身标准与严谨文化研究设计的学科立场
+  core:
+  - - 原文别名
+    - Design as a Discipline；design as a discipline
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61-L67
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - concept
+  src:
+  - - 61
+    - 67
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-science-revolution
+  title: 设计科学革命（design science revolution）
+  en: design science revolution
+  sub: ideology
+  desc: 富勒提出的以科学、技术、理性主义改造设计的号召
+  core:
+  - - 原文别名
+    - '''design science revolution'''
+  - - 报告判定
+    - term（ideology / slogan）
+  - - 来源
+    - 正文 L15
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - term
+  - ideology
+  src:
+  - - 15
+    - 15
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: design-method-2
+  title: 设计方法（design method）
+  en: design method
+  sub: design_method
+  desc: 可执行的设计方法/程序，区别于作为研究领域的设计方法论
+  core:
+  - - 原文别名
+    - design method；design methods
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L13, L41, L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - design_method
+  src:
+  - - 13
+    - 13
+  - - 41
+    - 41
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: systematic-design
+  title: 系统化设计（systematic design）
+  en: systematic design
+  sub: design_method
+  desc: 以系统方式组织设计程序
+  core:
+  - - 原文别名
+    - '''systematic design'''
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - design_method
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: workshop-design-konstruction
+  title: 设计构造工坊体系（Workshop Design Konstruction, WDK）
+  en: Workshop Design Konstruction
+  sub: design_method
+  desc: Hubka、Eder 提出的设计方法/体系
+  core:
+  - - 原文别名
+    - Workshop Design Konstruction (WDK)
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - design_method
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: management-decision-making-techniques
+  title: 管理决策技术（management decision-making techniques）
+  en: management decision-making techniques
+  sub: management_method
+  desc: 二战后转入民用的管理决策方法
+  core:
+  - - 原文别名
+    - management decision-making techniques
+  - - 报告判定
+    - procedure（management_method）
+  - - 来源
+    - 正文 L13
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - management_method
+  src:
+  - - 13
+    - 13
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: scientific-method
+  title: 科学方法（scientific method）
+  en: scientific method
+  sub: method
+  desc: 用于验证结果、可重复的探究程序
+  core:
+  - - 原文别名
+    - '''the scientific method'''
+  - - 报告判定
+    - procedure（method）
+  - - 来源
+    - 正文 L31, L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - method
+  src:
+  - - 31
+    - 31
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: design-process
+  title: 设计过程（design process）
+  en: design process
+  sub: design_process
+  desc: 设计活动的过程，本文多处讨论其科学化
+  core:
+  - - 原文别名
+    - design process
+  - - 报告判定
+    - procedure（design_process）
+  - - 来源
+    - 正文 L13, L41, L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - procedure
+  - design_process
+  src:
+  - - 13
+    - 13
+  - - 41
+    - 41
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: design-2
+  title: Design+Research 研讨会（Design+Research Symposium）
+  en: Design
+  sub: conference
+  desc: 2000 年 5 月于米兰理工大学举办，本文初稿所据会议
+  core:
+  - - 原文别名
+    - Design+Research Symposium
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - event
+  - conference
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: conference-on-design-methods-2
+  title: 设计方法会议（Conference on Design Methods）
+  en: Conference on Design Methods
+  sub: conference
+  desc: 1962 年 9 月伦敦，标志设计方法论作为领域诞生
+  core:
+  - - 原文别名
+    - Conference on Design Methods
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L13
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - event
+  - conference
+  src:
+  - - 13
+    - 13
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: design-method-3
+  title: “The Design Method”会议
+  en: Design Method
+  sub: conference
+  desc: 1965 年会议，Gregory 在此引入“设计科学”
+  core:
+  - - 原文别名
+    - 1965 conference on 'The Design Method'
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - event
+  - conference
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: design-3
+  title: 设计研究学会 1980 年会议（Design:Science:Method）
+  en: Design
+  sub: conference
+  desc: 1980 年“Design:Science:Method”会议，检讨科学与设计关系
+  core:
+  - - 原文别名
+    - Design Research Society's 1980 conference
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L35
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - event
+  - conference
+  src:
+  - - 35
+    - 35
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: second-world-war
+  title: 第二次世界大战（Second World War）
+  en: Second World War
+  sub: war
+  desc: 新科学/计算方法转向民用设计方法的源头
+  core:
+  - - 原文别名
+    - the 2nd World War
+  - - 报告判定
+    - event（war）
+  - - 来源
+    - 正文 L13
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - event
+  - war
+  src:
+  - - 13
+    - 13
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the
+  title: 1920 年代（1920s）（the）
+  en: the
+  sub: decade
+  desc: 追求科学化设计产品的时期
+  core:
+  - - 原文别名
+    - the 1920s；early 1920s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L9, L11
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 9
+    - 9
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the-2
+  title: 1960 年代（1960s）（the）
+  en: the
+  sub: decade
+  desc: 设计方法运动与“设计科学十年”
+  core:
+  - - 原文别名
+    - the 1960s；'design science decade'
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L9, L13, L15
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 9
+    - 9
+  - - 13
+    - 13
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the-3
+  title: 1970 年代（1970s）（the）
+  en: the
+  sub: decade
+  desc: 对设计方法论的反弹期
+  core:
+  - - 原文别名
+    - the 1970s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L17, L19, L21
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 17
+    - 17
+  - - 19
+    - 19
+  - - 21
+    - 21
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the-4
+  title: 1980 年代（1980s）（the）
+  en: the
+  sub: decade
+  desc: 工程设计方法著作与新期刊涌现期
+  core:
+  - - 原文别名
+    - the 1980s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L23, L25
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 23
+    - 23
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the-5
+  title: 1990 年代（1990s）（the）
+  en: the
+  sub: decade
+  desc: 设计研究期刊与设计思维研究发展期
+  core:
+  - - 原文别名
+    - the 1990s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L25, L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 25
+    - 25
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: the-6
+  title: 2000 年代（2000s）（the）
+  en: the
+  sub: decade
+  desc: 预期设计科学关切再兴的时期
+  core:
+  - - 原文别名
+    - the 2000s
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L9
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - decade
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: th-century
+  title: 20 世纪（20th century）
+  en: th century
+  sub: century
+  desc: 现代设计运动与科学基础成长期
+  core:
+  - - 原文别名
+    - 20th-Century；the first half of the twentieth century
+  - - 报告判定
+    - period（century）
+  - - 来源
+    - 正文 L11, L43
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - period
+  - century
+  src:
+  - - 11
+    - 11
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modern-movement
+  title: 现代主义运动（Modern Movement）
+  en: Modern Movement
+  sub: design_movement
+  desc: 20 世纪追求客观性与理性的设计运动
+  core:
+  - - 原文别名
+    - the Modern Movement；20th-Century modern movement of design
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L11
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - movement
+  - design_movement
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: de-stijl
+  title: 风格派（De Stijl）
+  en: De Stijl
+  sub: design_movement
+  desc: 凡·杜斯堡所属的荷兰现代主义运动
+  core:
+  - - 原文别名
+    - De Stijl
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L11
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - movement
+  - design_movement
+  src:
+  - - 11
+    - 11
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: design-methods-movement
+  title: 设计方法运动（design methods movement）
+  en: design methods movement
+  sub: design_movement
+  desc: 1960 年代以科学方法改造设计过程的运动
+  core:
+  - - 原文别名
+    - '''design methods movement'''
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L13, L41
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - movement
+  - design_movement
+  src:
+  - - 13
+    - 13
+  - - 41
+    - 41
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: design-science-movement
+  title: 设计科学运动（design science movement）
+  en: design science movement
+  sub: school_of_thought
+  desc: 以“设计科学”为纲领的思想运动
+  core:
+  - - 原文别名
+    - the 'design science' movement
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - movement
+  - school_of_thought
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: iced
+  title: 国际工程设计会议系列（ICED）
+  en: ICED
+  sub: conference series
+  desc: 由 Hubka、Eder 发起的持续性国际会议系列
+  core:
+  - - 原文别名
+    - a major, continuing series of international conferences on engineering design (ICED)
+  - - 报告判定
+    - series（conference series）
+  - - 来源
+    - 正文 L49
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - series
+  - conference series
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: design-thinking-research-symposium
+  title: 设计思维研究研讨会系列（Design Thinking Research Symposium）
+  en: Design Thinking Research Symposium
+  sub: conference series
+  desc: 1990 年代起的系列研讨会，第四届 1999 于 MIT
+  core:
+  - - 原文别名
+    - 4th Design Thinking Research Symposium
+  - - 报告判定
+    - series（conference series）
+  - - 来源
+    - 正文 L63；参考文献 L135
+  tags:
+  - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+  - series
+  - conference series
+  src:
+  - - 63
+    - 63
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

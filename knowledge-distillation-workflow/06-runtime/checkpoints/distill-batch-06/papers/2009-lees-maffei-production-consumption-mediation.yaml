@@ -1,0 +1,10020 @@
+meta:
+  doc_id: 2009-lees-maffei-production-consumption-mediation
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  pkg_file: 2009-lees-maffei-production-consumption-mediation.md
+  file_prefix: paper
+  citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).
+  acceptance_note: 由八篇分类报告正文表自动生成；未逐条复读原文。
+blocks:
+- - 2
+  - '# The Production-Consumption-Mediation P'
+- - 6
+  - '## Abstract'
+- - 12
+  - '## Keywords'
+- - 44
+  - '## Mediation Paradigm'
+- - 70
+  - '## Design History – In Good Shape?'
+- - 84
+  - '## A Transatlantic Debate'
+- - 166
+  - '## II – The Consumption Emphasis: Design'
+- - 184
+  - '## III – The Mediation Emphasis: Design '
+- - 190
+  - '## Mediating Channels as Evidence'
+- - 218
+  - '## Mediating Channels as the Object of D'
+- - 236
+  - '## Mediation and the Biography of Things'
+- - null
+  - '## Conclusion: Production + Consumption '
+semantic_units:
+- id: su-1
+  blocks:
+  - paper-b01
+  - paper-b02
+  summary: '自动压缩：# The Production-Consumption-Mediation P；## Abstract。# The Production-Consumption-Mediation Paradigm  ## Abstract'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - paper-b03
+  - paper-b04
+  summary: 自动压缩：## Keywords；## Mediation Paradigm。## Keywords  Historiography – Methodology – Production – Consumption – Mediation – PCM Paradigm
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - paper-b05
+  - paper-b06
+  summary: 自动压缩：## Design History – In Good Shape?；## A Transatlantic Debate。## Design History – In Good Shape?  Design history emerged in Britain in the 1970s, but a much earlier text - Nikolaus P
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - paper-b07
+  - paper-b08
+  summary: '自动压缩：## II – The Consumption Emphasis: Design；## III – The Mediation Emphasis: Design 。## II – The Consumption Emphasis: Design History and Interdisciplinarity  Early critiques of design history articulated '
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - paper-b09
+  - paper-b10
+  summary: 自动压缩：## Mediating Channels as Evidence；## Mediating Channels as the Object of D。## Mediating Channels as Evidence  It is stating the obvious to point out that the historical record comprises a huge ra
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - paper-b11
+  - paper-b12
+  summary: '自动压缩：## Mediation and the Biography of Things；## Conclusion: Production + Consumption 。## Mediation and the Biography of Things  It is worth comparing this three-pronged account of how mediation can be a use'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: john-a-walker
+  title: 约翰·A·沃克（John A. Walker）
+  en: John A. Walker
+  sub: 正文核心
+  desc: 英国设计史学者；“生产—消费模型”提出者
+  core:
+  - - 原文别名
+    - J. A. Walker; Walker
+  - - 报告判定
+    - person（正文核心）
+  - - 来源
+    - 正文 L15-L17、L21-L25、L87-L91
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - 正文核心
+  src:
+  - - 15
+    - 17
+  - - 21
+    - 25
+  - - 87
+    - 91
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: thomas-kuhn
+  title: 托马斯·库恩（Thomas Kuhn）
+  en: Thomas Kuhn
+  sub: other
+  desc: 科学哲学家，“范式”概念来源
+  core:
+  - - 原文别名
+    - Kuhn; T. Kuhn
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L27-L31
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 27
+    - 31
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: egon-guba
+  title: 埃贡·古巴（Egon Guba）
+  en: Egon Guba
+  sub: other
+  desc: 教育研究者，《The Paradigm Dialog》编者
+  core:
+  - - 原文别名
+    - Egon Guba
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L27-L29
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 27
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: masterman
+  title: 马斯特曼（Masterman）
+  en: Masterman
+  sub: other
+  desc: “范式”21 种用法的统计者
+  core:
+  - - 原文别名
+    - Masterman (1970)
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L29
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 29
+    - 29
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nikolaus-pevsner
+  title: 尼古劳斯·佩夫斯纳（Nikolaus Pevsner）
+  en: Nikolaus Pevsner
+  sub: other
+  desc: 建筑与设计史家
+  core:
+  - - 原文别名
+    - Pevsner; Pevsnerian
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L33、L41、L47、L63
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 33
+    - 33
+  - - 41
+    - 41
+  - - 47
+    - 47
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gillian-naylor
+  title: 吉莉安·奈勒（Gillian Naylor）
+  en: Gillian Naylor
+  sub: other
+  desc: 英国设计史早期教师
+  core:
+  - - 原文别名
+    - G. Naylor
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: penny-sparke
+  title: 佩妮·斯帕克（Penny Sparke）
+  en: Penny Sparke
+  sub: other
+  desc: 英国设计史学者
+  core:
+  - - 原文别名
+    - P. Sparke; Sparke
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L43、L83、L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 43
+    - 43
+  - - 83
+    - 83
+  - - 193
+    - 193
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: stephen-bayley
+  title: 斯蒂芬·贝利（Stephen Bayley）
+  en: Stephen Bayley
+  sub: other
+  desc: 设计评论家
+  core:
+  - - 原文别名
+    - S. Bayley; Bayley
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L47-L49
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 47
+    - 49
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: deyan-sudjic
+  title: 德扬·苏吉奇（Deyan Sudjic）
+  en: Deyan Sudjic
+  sub: other
+  desc: 设计评论家
+  core:
+  - - 原文别名
+    - D. Sudjic; Sudjic
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L47-L53
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 47
+    - 53
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: lord-reilly
+  title: 赖利勋爵（Lord Reilly）
+  en: Lord Reilly
+  sub: other
+  desc: 工业设计委员会前主任
+  core:
+  - - 原文别名
+    - Lord Reilly
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L49
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 49
+    - 49
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: philip-johnson
+  title: 菲利普·约翰逊（Philip Johnson）
+  en: Philip Johnson
+  sub: other
+  desc: MoMA 策展人
+  core:
+  - - 原文别名
+    - Philip Johnson
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L57
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gio-ponti
+  title: 吉奥·庞蒂（Gio Ponti）
+  en: Gio Ponti
+  sub: other
+  desc: 意大利设计师
+  core:
+  - - 原文别名
+    - Gio Ponti
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L59
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: terry-smith
+  title: 特里·史密斯（Terry Smith）
+  en: Terry Smith
+  sub: other
+  desc: 艺术史学者
+  core:
+  - - 原文别名
+    - T. Smith
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L59
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 59
+    - 59
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: tony-fry
+  title: 托尼·弗莱（Tony Fry）
+  en: Tony Fry
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - T. Fry; Fry
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L61-L69、L165-L179
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 61
+    - 69
+  - - 165
+    - 179
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: reyner-banham
+  title: 雷纳·班纳姆（Reyner Banham）
+  en: Reyner Banham
+  sub: other
+  desc: 建筑与设计史家
+  core:
+  - - 原文别名
+    - R. Banham; Banham
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L63
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jeffrey-l-meikle
+  title: 杰弗里·L·米克尔（Jeffrey L. Meikle）
+  en: Jeffrey L. Meikle
+  sub: other
+  desc: 美国研究学者
+  core:
+  - - 原文别名
+    - J. L. Meikle; Meikle
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L63、L241
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  - - 241
+    - 241
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: nigel-whiteley
+  title: 奈杰尔·怀特利（Nigel Whiteley）
+  en: Nigel Whiteley
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - N. Whiteley; Whiteley
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L63、L249
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  - - 249
+    - 249
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: guy-julier
+  title: 居伊·朱利耶（Guy Julier）
+  en: Guy Julier
+  sub: other
+  desc: 设计学者
+  core:
+  - - 原文别名
+    - Julier
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L63、L157-L163、L243
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  - - 157
+    - 163
+  - - 243
+    - 243
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: viviana-narotsky
+  title: 维维安娜·纳罗茨基（Viviana Narotsky）
+  en: Viviana Narotsky
+  sub: other
+  desc: 设计学者
+  core:
+  - - 原文别名
+    - Narotsky
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L63、L157-L163、L243
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 63
+    - 63
+  - - 157
+    - 163
+  - - 243
+    - 243
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: clive-dilnot
+  title: 克莱夫·迪尔诺特（Clive Dilnot）
+  en: Clive Dilnot
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - C. Dilnot; Dilnot
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L73、L259
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 73
+    - 73
+  - - 259
+    - 259
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: victor-margolin
+  title: 维克多·马戈林（Victor Margolin）
+  en: Victor Margolin
+  sub: other
+  desc: 设计史与设计研究学者
+  core:
+  - - 原文别名
+    - V. Margolin; Margolin
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L73-L79
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 73
+    - 79
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: adrian-forty
+  title: 阿德里安·福蒂（Adrian Forty）
+  en: Adrian Forty
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - A. Forty; Forty
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L75-L79、L87
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 75
+    - 79
+  - - 87
+    - 87
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jonathan-woodham
+  title: 乔纳森·伍德姆（Jonathan Woodham）
+  en: Jonathan Woodham
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - J. Woodham; Woodham
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L79、L129
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 79
+    - 79
+  - - 129
+    - 129
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: mary-guyatt
+  title: 玛丽·盖亚特（Mary Guyatt）
+  en: Mary Guyatt
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - M. Guyatt
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L81
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 81
+    - 81
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: john-heskett
+  title: 约翰·赫斯基特（John Heskett）
+  en: John Heskett
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - J. Heskett
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L83
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 83
+    - 83
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: tanya-harrod
+  title: 坦娅·哈罗德（Tanya Harrod）
+  en: Tanya Harrod
+  sub: other
+  desc: 英国工艺史学者
+  core:
+  - - 原文别名
+    - T. Harrod
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L83
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 83
+    - 83
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: judy-attfield
+  title: 朱迪·阿特菲尔德（Judy Attfield）
+  en: Judy Attfield
+  sub: other
+  desc: 设计史学者，已故
+  core:
+  - - 原文别名
+    - J. Attfield; Attfield
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L83、L111、L119-L133
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 83
+    - 83
+  - - 111
+    - 111
+  - - 119
+    - 133
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: clive-edwards
+  title: 克莱夫·爱德华兹（Clive Edwards）
+  en: Clive Edwards
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - C. Edwards
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L83
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 83
+    - 83
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: christopher-breward
+  title: 克里斯托弗·布儒瓦（Christopher Breward）
+  en: Christopher Breward
+  sub: other
+  desc: 服装与设计史学者
+  core:
+  - - 原文别名
+    - C. Breward; Breward
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L83、L127
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 83
+    - 83
+  - - 127
+    - 127
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: matthew-hilton
+  title: 马修·希尔顿（Matthew Hilton）
+  en: Matthew Hilton
+  sub: other
+  desc: 社会经济史学者
+  core:
+  - - 原文别名
+    - M. Hilton
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 93
+    - 93
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: martin-daunton
+  title: 马丁·道顿（Martin Daunton）
+  en: Martin Daunton
+  sub: other
+  desc: 经济史学者
+  core:
+  - - 原文别名
+    - M. Daunton
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 93
+    - 93
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: guy-debord
+  title: 居伊·德波（Guy Debord）
+  en: Guy Debord
+  sub: other
+  desc: 情境主义者
+  core:
+  - - 原文别名
+    - G. Debord
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jean-baudrillard
+  title: 让·鲍德里亚（Jean Baudrillard）
+  en: Jean Baudrillard
+  sub: other
+  desc: 哲学家
+  core:
+  - - 原文别名
+    - J. Baudrillard; Baudrillard
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L93、L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 93
+    - 93
+  - - 193
+    - 193
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: roland-barthes
+  title: 罗兰·巴特（Roland Barthes）
+  en: Roland Barthes
+  sub: other
+  desc: 文学理论家
+  core:
+  - - 原文别名
+    - R. Barthes; Barthes
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L17、L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 17
+    - 17
+  - - 101
+    - 101
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: hayden-white
+  title: 海登·怀特（Hayden White）
+  en: Hayden White
+  sub: other
+  desc: 历史理论家
+  core:
+  - - 原文别名
+    - Hayden White
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L17
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 17
+    - 17
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: igor-kopytoff
+  title: 伊戈尔·科皮托夫（Igor Kopytoff）
+  en: Igor Kopytoff
+  sub: other
+  desc: 人类学家
+  core:
+  - - 原文别名
+    - Kopytoff
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L17、L219-L235
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 17
+    - 17
+  - - 219
+    - 235
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: richard-hoggart
+  title: 理查德·霍加特（Richard Hoggart）
+  en: Richard Hoggart
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - R. Hoggart
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 105
+    - 105
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: dick-hebdige
+  title: 迪克·赫布迪奇（Dick Hebdige）
+  en: Dick Hebdige
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - D. Hebdige; Hebdige
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 105
+    - 105
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: stuart-hall
+  title: 斯图亚特·霍尔（Stuart Hall）
+  en: Stuart Hall
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - S. Hall; Hall
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 105
+    - 105
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: grant-mccracken
+  title: 格兰特·麦克拉肯（Grant McCracken）
+  en: Grant McCracken
+  sub: other
+  desc: 人类学家
+  core:
+  - - 原文别名
+    - G. McCracken; McCracken
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: stuart-ewen
+  title: 斯图亚特·尤恩（Stuart Ewen）
+  en: Stuart Ewen
+  sub: other
+  desc: 广告与消费文化史家
+  core:
+  - - 原文别名
+    - S. Ewen
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: judith-williamson
+  title: 朱迪思·威廉森（Judith Williamson）
+  en: Judith Williamson
+  sub: other
+  desc: 广告研究学者
+  core:
+  - - 原文别名
+    - J. Williamson; Williamson
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109、L211
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  - - 211
+    - 211
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: mica-nava
+  title: 米卡·纳瓦（Mica Nava）
+  en: Mica Nava
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - M. Nava
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: andrew-blake
+  title: 安德鲁·布莱克（Andrew Blake）
+  en: Andrew Blake
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - A. Blake
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: iain-macrury
+  title: 伊恩·麦克鲁里（Iain MacRury）
+  en: Iain MacRury
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - I. MacRury
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: barry-richards
+  title: 巴里·理查兹（Barry Richards）
+  en: Barry Richards
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - B. Richards
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L109
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 109
+    - 109
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: angela-mcrobbie
+  title: 安吉拉·麦克罗比（Angela McRobbie）
+  en: Angela McRobbie
+  sub: other
+  desc: 女性主义文化研究学者
+  core:
+  - - 原文别名
+    - A. McRobbie; McRobbie
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jean-christophe-agnew
+  title: 让-克里斯托夫·阿格纽（Jean-Christophe Agnew）
+  en: Jean-Christophe Agnew
+  sub: other
+  desc: 历史学者
+  core:
+  - - 原文别名
+    - J-C Agnew; Agnew
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: colin-campbell
+  title: 科林·坎贝尔（Colin Campbell）
+  en: Colin Campbell
+  sub: other
+  desc: 社会学者
+  core:
+  - - 原文别名
+    - C. Campbell
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: dolores-hayden
+  title: 多洛雷斯·海登（Dolores Hayden）
+  en: Dolores Hayden
+  sub: other
+  desc: 建筑与女性主义学者
+  core:
+  - - 原文别名
+    - D. Hayden
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ruth-schwarz-cowan
+  title: 露丝·施瓦茨-考恩（Ruth Schwarz-Cowan）
+  en: Ruth Schwarz-Cowan
+  sub: other
+  desc: 技术史学者
+  core:
+  - - 原文别名
+    - R. S. Cowan
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pat-kirkham
+  title: 帕特·柯克汉姆（Pat Kirkham）
+  en: Pat Kirkham
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - P. Kirkham
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 111
+    - 111
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: mary-douglas
+  title: 玛丽·道格拉斯（Mary Douglas）
+  en: Mary Douglas
+  sub: other
+  desc: 人类学家
+  core:
+  - - 原文别名
+    - M. Douglas
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L113
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: baron-isherwood
+  title: 巴伦·伊舍伍德（Baron Isherwood）
+  en: Baron Isherwood
+  sub: other
+  desc: 人类学家
+  core:
+  - - 原文别名
+    - B. Isherwood
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L113
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: daniel-miller
+  title: 丹尼尔·米勒（Daniel Miller）
+  en: Daniel Miller
+  sub: other
+  desc: 人类学家
+  core:
+  - - 原文别名
+    - D. Miller
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L113
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: alison-j-clarke
+  title: 艾莉森·J·克拉克（Alison J. Clarke）
+  en: Alison J. Clarke
+  sub: other
+  desc: 设计史与人类学者
+  core:
+  - - 原文别名
+    - A. Clarke
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L115
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 115
+    - 115
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: neil-mckendrick
+  title: 尼尔·麦克肯德里克（Neil McKendrick）
+  en: Neil McKendrick
+  sub: other
+  desc: 历史学者
+  core:
+  - - 原文别名
+    - N. McKendrick
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L137
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 137
+    - 137
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: john-brewer
+  title: 约翰·布鲁尔（John Brewer）
+  en: John Brewer
+  sub: other
+  desc: 历史学者
+  core:
+  - - 原文别名
+    - J. Brewer
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L137-L139
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 137
+    - 139
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: j-h-plumb
+  title: J·H·普拉姆（J. H. Plumb）
+  en: J. H. Plumb
+  sub: other
+  desc: 历史学者
+  core:
+  - - 原文别名
+    - J. H. Plumb
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L137
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 137
+    - 137
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: roy-porter
+  title: 罗伊·波特（Roy Porter）
+  en: Roy Porter
+  sub: other
+  desc: 医学史家
+  core:
+  - - 原文别名
+    - R. Porter
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L139
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 139
+    - 139
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ben-fine
+  title: 本·法恩（Ben Fine）
+  en: Ben Fine
+  sub: other
+  desc: 经济学家
+  core:
+  - - 原文别名
+    - B. Fine
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L143
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 143
+    - 143
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ellen-leopold
+  title: 埃伦·利奥波德（Ellen Leopold）
+  en: Ellen Leopold
+  sub: other
+  desc: 经济学者
+  core:
+  - - 原文别名
+    - E. Leopold
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L143
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 143
+    - 143
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: regina-lee-blaszczyk
+  title: 雷吉娜·李·布拉什奇克（Regina Lee Blaszczyk）
+  en: Regina Lee Blaszczyk
+  sub: other
+  desc: 商业史学者
+  core:
+  - - 原文别名
+    - R. L. Blaszczyk
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L205
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 205
+    - 205
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: sean-nixon
+  title: 肖恩·尼克松（Sean Nixon）
+  en: Sean Nixon
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - S. Nixon
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L207
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 207
+    - 207
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: paul-du-gay
+  title: 保罗·杜盖（Paul du Gay）
+  en: Paul du Gay
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - P. Du Gay
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L207
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 207
+    - 207
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: keith-negus
+  title: 基思·内格斯（Keith Negus）
+  en: Keith Negus
+  sub: other
+  desc: 文化研究学者
+  core:
+  - - 原文别名
+    - K. Negus
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L211
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 211
+    - 211
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: liz-mcfall
+  title: 莉兹·麦克福尔（Liz McFall）
+  en: Liz McFall
+  sub: other
+  desc: 广告研究学者
+  core:
+  - - 原文别名
+    - L. McFall
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L211
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 211
+    - 211
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jeremy-aynsley
+  title: 杰里米·安斯利（Jeremy Aynsley）
+  en: Jeremy Aynsley
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - J. Aynsley
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L213-L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 213
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: kate-forde
+  title: 凯特·福德（Kate Forde）
+  en: Kate Forde
+  sub: other
+  desc: 编者与研究者
+  core:
+  - - 原文别名
+    - K. Forde
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L213
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 213
+    - 213
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: francesca-berry
+  title: 弗朗西斯卡·贝里（Francesca Berry）
+  en: Francesca Berry
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - F. Berry
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: ellen-mazur-thomson
+  title: 艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）
+  en: Ellen Mazur Thomson
+  sub: other
+  desc: 平面设计史学者
+  core:
+  - - 原文别名
+    - E. M. Thomson
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jill-seddon
+  title: 吉尔·塞登（Jill Seddon）
+  en: Jill Seddon
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - J. Seddon
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: susan-sellers
+  title: 苏珊·塞勒斯（Susan Sellers）
+  en: Susan Sellers
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - S. Sellers
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: barbara-usherwood
+  title: 芭芭拉·厄舍伍德（Barbara Usherwood）
+  en: Barbara Usherwood
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - B. Usherwood
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: paul-jobling
+  title: 保罗·乔布林（Paul Jobling）
+  en: Paul Jobling
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - P. Jobling
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jennifer-scanlon
+  title: 珍妮弗·斯坎伦（Jennifer Scanlon）
+  en: Jennifer Scanlon
+  sub: other
+  desc: 美国研究学者
+  core:
+  - - 原文别名
+    - J. Scanlon
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 215
+    - 215
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: michelle-jones
+  title: 米歇尔·琼斯（Michelle Jones）
+  en: Michelle Jones
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - M. Jones
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jenny-tobias
+  title: 珍妮·托拜厄斯（Jenny Tobias）
+  en: Jenny Tobias
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - J. Tobias
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: deborah-ryan
+  title: 黛博拉·瑞安（Deborah Ryan）
+  en: Deborah Ryan
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - D. S. Ryan
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: monica-obniski
+  title: 莫妮卡·奥布尼斯基（Monica Obniski）
+  en: Monica Obniski
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - M. Obniski
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: gilbert-rohde
+  title: 吉尔伯特·罗德（Gilbert Rohde）
+  en: Gilbert Rohde
+  sub: other
+  desc: 美国设计师
+  core:
+  - - 原文别名
+    - Gilbert Rohde
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: emma-ferry
+  title: 艾玛·费里（Emma Ferry）
+  en: Emma Ferry
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - E. Ferry
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: rhoda-garrett
+  title: 罗达·加勒特（Rhoda Garrett）
+  en: Rhoda Garrett
+  sub: other
+  desc: 室内装饰作家
+  core:
+  - - 原文别名
+    - Rhoda Garrett
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: agnes-garrett
+  title: 阿格尼斯·加勒特（Agnes Garrett）
+  en: Agnes Garrett
+  sub: other
+  desc: 室内装饰作家
+  core:
+  - - 原文别名
+    - Agnes Garrett
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: elsie-de-wolfe
+  title: 埃尔西·德·沃尔夫（Elsie de Wolfe）
+  en: Elsie de Wolfe
+  sub: other
+  desc: 室内设计师
+  core:
+  - - 原文别名
+    - Elsie de Wolfe
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: pierre-bourdieu
+  title: 皮埃尔·布迪厄（Pierre Bourdieu）
+  en: Pierre Bourdieu
+  sub: other
+  desc: 社会学家
+  core:
+  - - 原文别名
+    - P. Bourdieu; Bourdieu
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L193-L205
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 193
+    - 205
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: walter-benjamin
+  title: 瓦尔特·本雅明（Walter Benjamin）
+  en: Walter Benjamin
+  sub: other
+  desc: 文化理论家
+  core:
+  - - 原文别名
+    - W. Benjamin
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 193
+    - 193
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: michel-foucault
+  title: 米歇尔·福柯（Michel Foucault）
+  en: Michel Foucault
+  sub: other
+  desc: 哲学家
+  core:
+  - - 原文别名
+    - M. Foucault
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 193
+    - 193
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: jurgen-habermas
+  title: 尤尔根·哈贝马斯（Jürgen Habermas）
+  en: Jürgen Habermas
+  sub: other
+  desc: 法兰克福学派理论家
+  core:
+  - - 原文别名
+    - J. Habermas; Habermas
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L195-L201
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 195
+    - 201
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: john-thackara
+  title: 约翰·萨克雷（John Thackara）
+  en: John Thackara
+  sub: other
+  desc: 设计理论家
+  core:
+  - - 原文别名
+    - J. Thackara
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 193
+    - 193
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: henry-dreyfuss
+  title: 亨利·德雷福斯（Henry Dreyfuss）
+  en: Henry Dreyfuss
+  sub: other
+  desc: 美国工业设计师
+  core:
+  - - 原文别名
+    - Henry Dreyfuss
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L241
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 241
+    - 241
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: david-raizman
+  title: 大卫·雷兹曼（David Raizman）
+  en: David Raizman
+  sub: other
+  desc: 设计史学者
+  core:
+  - - 原文别名
+    - D. Raizman
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L257
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 257
+    - 257
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: laurel-thatcher-ulrich
+  title: 劳雷尔·撒切尔·乌尔里希（Laurel Thatcher Ulrich）
+  en: Laurel Thatcher Ulrich
+  sub: other
+  desc: 美国历史学者
+  core:
+  - - 原文别名
+    - L. T. Ulrich
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 187
+    - 187
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: karen-harvey
+  title: 卡伦·哈维（Karen Harvey）
+  en: Karen Harvey
+  sub: other
+  desc: 历史学者
+  core:
+  - - 原文别名
+    - K. Harvey
+  - - 报告判定
+    - person
+  - - 来源
+    - 正文 L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - other
+  src:
+  - - 187
+    - 187
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: person
+  slug: grace-lees-maffei
+  title: 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  en: Grace Lees-Maffei
+  sub: 作者/正文
+  desc: 本文作者；家居建议文献研究者
+  core:
+  - - 原文别名
+    - G. Lees-Maffei; “my own work”
+  - - 报告判定
+    - person（作者/正文）
+  - - 来源
+    - 正文 L217；参考文献 L303、L387
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - person
+  - 作者/正文
+  src:
+  - - 217
+    - 217
+  - - 303
+    - 303
+  - - 387
+    - 387
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: design-history-society
+  title: 设计史学会（Design History Society）
+  en: Design History Society
+  sub: association
+  desc: 1977 年成立的英国设计史学术团体
+  core:
+  - - 原文别名
+    - Design History Society
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L43、L99
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - association
+  src:
+  - - 43
+    - 43
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: association-of-art-historians
+  title: 艺术史学家协会（Association of Art Historians）
+  en: Association of Art Historians
+  sub: association
+  desc: 英国艺术史学术组织
+  core:
+  - - 原文别名
+    - Association of Art Historians
+  - - 报告判定
+    - institution（association）
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - association
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: council-of-industrial-design
+  title: 工业设计委员会（Council of Industrial Design）
+  en: Council of Industrial Design
+  sub: government_body
+  desc: 英国政府设计促进机构；后称 Design Council
+  core:
+  - - 原文别名
+    - Council of Industrial Design; Design Council
+  - - 报告判定
+    - institution（government_body）
+  - - 来源
+    - 正文 L49；参考文献 L269
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - government_body
+  src:
+  - - 49
+    - 49
+  - - 269
+    - 269
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: museum-of-modern-art
+  title: 现代艺术博物馆（Museum of Modern Art, MoMA）
+  en: Museum of Modern Art
+  sub: museum
+  desc: 纽约现代艺术博物馆
+  core:
+  - - 原文别名
+    - MoMA; The Museum of Modern Art
+  - - 报告判定
+    - institution（museum）
+  - - 来源
+    - 正文 L57-L59；参考文献 L275
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - museum
+  src:
+  - - 57
+    - 59
+  - - 275
+    - 275
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: la-pavoni
+  title: 拉帕沃尼公司（La Pavoni）
+  en: La Pavoni
+  sub: company，候选
+  desc: 意大利咖啡机制造商
+  core:
+  - - 原文别名
+    - La Pavoni
+  - - 报告判定
+    - institution（company，候选）
+  - - 来源
+    - 正文 L59
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - company，候选
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: birmingham-centre-for-contemporary-cultural-studies
+  title: 伯明翰当代文化研究中心（Birmingham Centre for Contemporary Cultural Studies）
+  en: Birmingham Centre for Contemporary Cultural Studies
+  sub: research_body
+  desc: 英国文化研究机构
+  core:
+  - - 原文别名
+    - Centre for Contemporary Cultural Studies; CCCS
+  - - 报告判定
+    - institution（research_body）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - research_body
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: ahrb
+  title: AHRB 家居室内研究中心（AHRB Centre for the Study of the Domestic Interior）
+  en: AHRB
+  sub: research_body
+  desc: 2001–2006 年跨学科研究中心
+  core:
+  - - 原文别名
+    - AHRB Centre for the Study of the Domestic Interior
+  - - 报告判定
+    - institution（research_body）
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - research_body
+  src:
+  - - 215
+    - 215
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: bbc
+  title: 英国广播公司（BBC）
+  en: BBC
+  sub: media_outlet
+  desc: 英国公共广播机构
+  core:
+  - - 原文别名
+    - BBC; British Broadcasting Corporation
+  - - 报告判定
+    - institution（media_outlet）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - media_outlet
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: conservative-party
+  title: 保守党（Conservative Party）
+  en: Conservative Party
+  sub: party，待口径
+  desc: 英国政党
+  core:
+  - - 原文别名
+    - Conservative
+  - - 报告判定
+    - institution（party，待口径）
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - party，待口径
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: republican-party
+  title: 共和党（Republican Party）
+  en: Republican Party
+  sub: party，待口径
+  desc: 美国政党
+  core:
+  - - 原文别名
+    - Republican
+  - - 报告判定
+    - institution（party，待口径）
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - party，待口径
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: wedgwood
+  title: 韦奇伍德公司（Wedgwood）
+  en: Wedgwood
+  sub: company，待口径
+  desc: 英国陶瓷企业
+  core:
+  - - 原文别名
+    - Wedgwood
+  - - 报告判定
+    - institution（company，待口径）
+  - - 来源
+    - 正文 L81、L205
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - company，待口径
+  src:
+  - - 81
+    - 81
+  - - 205
+    - 205
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: institution
+  slug: corning
+  title: 康宁公司（Corning）
+  en: Corning
+  sub: company，待口径
+  desc: 美国玻璃企业
+  core:
+  - - 原文别名
+    - Corning
+  - - 报告判定
+    - institution（company，待口径）
+  - - 来源
+    - 正文 L205
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - institution
+  - company，待口径
+  src:
+  - - 205
+    - 205
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-kingdom
+  title: 英国（United Kingdom / Britain）
+  en: United Kingdom
+  sub: country
+  desc: 本文讨论范围所在国
+  core:
+  - - 原文别名
+    - UK; Britain; United Kingdom
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L33-L43、L39
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - place
+  - country
+  src:
+  - - 33
+    - 43
+  - - 39
+    - 39
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: united-states
+  title: 美国（United States）
+  en: United States
+  sub: country
+  desc: 与英国设计史对话的另一语境
+  core:
+  - - 原文别名
+    - US; America
+  - - 报告判定
+    - place（country）
+  - - 来源
+    - 正文 L39、L73
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - place
+  - country
+  src:
+  - - 39
+    - 39
+  - - 73
+    - 73
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: chicago
+  title: 芝加哥（Chicago）
+  en: Chicago
+  sub: city
+  desc: 芝加哥世界博览会所在地
+  core:
+  - - 原文别名
+    - Chicago
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - place
+  - city
+  src:
+  - - 217
+    - 217
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: birmingham
+  title: 伯明翰（Birmingham）
+  en: Birmingham
+  sub: city
+  desc: 当代文化研究中心所在地
+  core:
+  - - 原文别名
+    - Birmingham
+  - - 报告判定
+    - place（city）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - place
+  - city
+  src:
+  - - 105
+    - 105
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: place
+  slug: australia
+  title: 澳大利亚（Australia）
+  en: Australia
+  sub: country，待口径
+  desc: 仅见于书名《Design History Australia》
+  core:
+  - - 原文别名
+    - Australia
+  - - 报告判定
+    - place（country，待口径）
+  - - 来源
+    - 正文 L61、L253
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - place
+  - country，待口径
+  src:
+  - - 61
+    - 61
+  - - 253
+    - 253
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: self-aligning-ball-bearing
+  title: 自动调心球轴承（Self-aligning ball bearing）
+  en: Self-aligning ball bearing
+  sub: product
+  desc: 《Machine Art》第 50 号、封面图；S.F.K. Industries
+  core:
+  - - 原文别名
+    - Self-aligning ball bearing; 封面图
+  - - 报告判定
+    - work（product）
+  - - 来源
+    - 正文 L57；参考文献 L275
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - work
+  - product
+  src:
+  - - 57
+    - 57
+  - - 275
+    - 275
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: gio-ponti-coffee-machine-for-la-pavoni
+  title: 庞蒂拉帕沃尼咖啡机（Gio Ponti coffee machine for La Pavoni, 1949）
+  en: Gio Ponti coffee machine for La Pavoni
+  sub: appliance
+  desc: 具体产品
+  core:
+  - - 原文别名
+    - Gio Ponti’s coffee machine
+  - - 报告判定
+    - work（appliance）
+  - - 来源
+    - 正文 L59；图 4
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - work
+  - appliance
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: wedgwood-s-slave-medallion
+  title: 韦奇伍德奴隶徽章（Wedgwood’s Slave Medallion）
+  en: Wedgwood’s Slave Medallion
+  sub: metalwork
+  desc: 18 世纪徽章
+  core:
+  - - 原文别名
+    - Slave Medallion
+  - - 报告判定
+    - work（metalwork）
+  - - 来源
+    - 正文 L81
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - work
+  - metalwork
+  src:
+  - - 81
+    - 81
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: big-ben-alarm-clock
+  title: 大本钟闹钟（Big Ben alarm clock）
+  en: Big Ben alarm clock
+  sub: product/appliance
+  desc: 亨利·德雷福斯设计的具体闹钟
+  core:
+  - - 原文别名
+    - Big Ben
+  - - 报告判定
+    - work（product/appliance）
+  - - 来源
+    - 正文 L241
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - work
+  - product/appliance
+  src:
+  - - 241
+    - 241
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: work
+  slug: design-for-living
+  title: 罗德“Design for Living”室内（Gilbert Rohde’s Design for Living Interior）
+  en: Design for Living
+  sub: exhibition_design/interior
+  desc: 芝加哥世界博览会室内展陈
+  core:
+  - - 原文别名
+    - Design for Living Interior
+  - - 报告判定
+    - work（exhibition_design/interior）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - work
+  - exhibition_design/interior
+  src:
+  - - 217
+    - 217
+  dim: D
+  theme: D.1
+  role: key_work
+  topics:
+  - - print-and-exhibition-culture
+    - key_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-and-the-history-of-design
+  title: 《设计史与设计史书写》（Design History and the History of Design）
+  en: Design History and the History of Design
+  sub: monograph
+  desc: 沃克设计史方法论专著
+  core:
+  - - 原文别名
+    - Walker 1989
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L15；参考文献 L263
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 15
+    - 15
+  - - 263
+    - 263
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: paradigm-dialog
+  title: 《范式对话》（The Paradigm Dialog）
+  en: Paradigm Dialog
+  sub: monograph
+  desc: 会议论文编集
+  core:
+  - - 原文别名
+    - Guba, ed.
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L27
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 27
+    - 27
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: pioneers-of-modern-design
+  title: 《现代设计的先驱者》（Pioneers of Modern Design）
+  en: Pioneers of Modern Design
+  sub: monograph
+  desc: 佩夫斯纳名著
+  core:
+  - - 原文别名
+    - Pevsner 1936
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L47
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 47
+    - 47
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: in-good-shape
+  title: 《形态良好》（In Good Shape）
+  en: In Good Shape
+  sub: monograph
+  desc: 贝利设计评论专著
+  core:
+  - - 原文别名
+    - 'Bayley 1979; In Good Shape: Style in Industrial Products, 1900 to 1960'
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L47-L49；参考文献 L269
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 47
+    - 49
+  - - 269
+    - 269
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cult-objects
+  title: 《邪典物》（Cult Objects）
+  en: Cult Objects
+  sub: monograph
+  desc: 苏吉奇设计评论专著
+  core:
+  - - 原文别名
+    - Sudjic 1985
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L47-L53；参考文献 L269
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 47
+    - 53
+  - - 269
+    - 269
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: machine-art
+  title: 《机械艺术》（Machine Art）
+  en: Machine Art
+  sub: exhibition_catalogue
+  desc: MoMA 展览图录
+  core:
+  - - 原文别名
+    - MoMA 1934
+  - - 报告判定
+    - publication（exhibition_catalogue）
+  - - 来源
+    - 正文 L57；参考文献 L275
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - exhibition_catalogue
+  src:
+  - - 57
+    - 57
+  - - 275
+    - 275
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: theory-and-design-in-the-first-machine-age
+  title: 《第一机器时代的理论与设计》（Theory and Design in the First Machine Age）
+  en: Theory and Design in the First Machine Age
+  sub: monograph
+  desc: 班纳姆专著
+  core:
+  - - 原文别名
+    - Banham 1960
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L63；参考文献 L281
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 63
+    - 63
+  - - 281
+    - 281
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-australia
+  title: 《澳大利亚设计史》（Design History Australia）
+  en: Design History Australia
+  sub: monograph
+  desc: 弗莱设计史专著
+  core:
+  - - 原文别名
+    - Fry 1988
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L61；参考文献 L279
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 61
+    - 61
+  - - 279
+    - 279
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: objects-of-desire
+  title: '《欲望之物》（Objects of Desire: Design and Society since 1750）'
+  en: Objects of Desire
+  sub: monograph
+  desc: 福蒂设计史专著
+  core:
+  - - 原文别名
+    - Forty 1986
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L79；参考文献 L299
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 79
+    - 79
+  - - 299
+    - 299
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: introduction-to-design-and-culture-2
+  title: 《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present）
+  en: Introduction to Design and Culture
+  sub: monograph
+  desc: 斯帕克专著
+  core:
+  - - 原文别名
+    - Sparke 1986
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L95；参考文献 L319
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 95
+    - 95
+  - - 319
+    - 319
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: mythologies
+  title: 《神话学》（Mythologies）
+  en: Mythologies
+  sub: monograph
+  desc: 巴特文集
+  core:
+  - - 原文别名
+    - Barthes 1972 (1957)
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L101；参考文献 L325
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 101
+    - 101
+  - - 325
+    - 325
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: image-music-text
+  title: 《图像—音乐—文本》（Image-Music-Text）
+  en: Image-Music-Text
+  sub: monograph
+  desc: 巴特文集英译
+  core:
+  - - 原文别名
+    - Barthes 1977
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L101；参考文献 L325
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 101
+    - 101
+  - - 325
+    - 325
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: world-of-goods
+  title: 《物之世界》（The World of Goods）
+  en: World of Goods
+  sub: monograph
+  desc: 消费人类学专著
+  core:
+  - - 原文别名
+    - Douglas and Isherwood 1979
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L113；参考文献 L357
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 113
+    - 113
+  - - 357
+    - 357
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: tupperware
+  title: '《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）'
+  en: Tupperware
+  sub: monograph
+  desc: 克拉克专著
+  core:
+  - - 原文别名
+    - Clarke 1999
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L115；参考文献 L361
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 115
+    - 115
+  - - 361
+    - 361
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: culture-of-fashion
+  title: 《时尚文化》（The Culture of Fashion）
+  en: Culture of Fashion
+  sub: monograph
+  desc: 布儒瓦专著
+  core:
+  - - 原文别名
+    - Breward 1995
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L129；参考文献 L365
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 129
+    - 129
+  - - 365
+    - 365
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: as-long-as-it-s-pink
+  title: 《只要它是粉色》（As Long As It’s Pink）
+  en: As Long As It’s Pink
+  sub: monograph
+  desc: 斯帕克专著
+  core:
+  - - 原文别名
+    - Sparke 1995
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L129；参考文献 L365
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 129
+    - 129
+  - - 365
+    - 365
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: twentieth-century-design
+  title: 《二十世纪设计》（Twentieth Century Design）
+  en: Twentieth Century Design
+  sub: monograph
+  desc: 伍德姆专著
+  core:
+  - - 原文别名
+    - Woodham 1997
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L129；参考文献 L365
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 129
+    - 129
+  - - 365
+    - 365
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: birth-of-a-consumer-society
+  title: 《消费者社会的诞生》（The Birth of a Consumer Society）
+  en: Birth of a Consumer Society
+  sub: monograph
+  desc: 消费社会史专著
+  core:
+  - - 原文别名
+    - McKendrick, Brewer and Plumb 1982
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L137；参考文献 L369
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 137
+    - 137
+  - - 369
+    - 369
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: consumption-and-the-world-of-goods
+  title: 《消费与物之世界》（Consumption and the World of Goods）
+  en: Consumption and the World of Goods
+  sub: monograph
+  desc: 论文集
+  core:
+  - - 原文别名
+    - Brewer and Porter, eds. 1993
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L139；参考文献 L369
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 139
+    - 139
+  - - 369
+    - 369
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: world-of-consumption
+  title: 《消费的世界》（The World of Consumption）
+  en: World of Consumption
+  sub: monograph
+  desc: 经济学专著
+  core:
+  - - 原文别名
+    - Fine and Leopold 1993
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L143；参考文献 L371
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 143
+    - 143
+  - - 371
+    - 371
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: distinction
+  title: 《区分》（Distinction）
+  en: Distinction
+  sub: monograph
+  desc: 布迪厄趣味社会学
+  core:
+  - - 原文别名
+    - Bourdieu 1979/1984
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L205；参考文献 L397
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 205
+    - 205
+  - - 397
+    - 397
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: system-of-objects
+  title: 《物体系》（The System of Objects / Le Système des objets）
+  en: System of Objects
+  sub: monograph
+  desc: 鲍德里亚专著
+  core:
+  - - 原文别名
+    - Baudrillard 1968
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L193；参考文献 L399
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 193
+    - 193
+  - - 399
+    - 399
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-after-modernism
+  title: '《现代主义之后的设计：超越物》（Design after Modernism: Beyond the Object）'
+  en: Design after Modernism
+  sub: monograph
+  desc: 论文集
+  core:
+  - - 原文别名
+    - Thackara, ed. 1988
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L193；参考文献 L401
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 193
+    - 193
+  - - 401
+    - 401
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: imagining-consumers
+  title: 《想象消费者》（Imagining Consumers）
+  en: Imagining Consumers
+  sub: monograph
+  desc: 商业史专著
+  core:
+  - - 原文别名
+    - Blaszczyk 2000
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L205；参考文献 L413
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 205
+    - 205
+  - - 413
+    - 413
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-and-the-modern-magazine
+  title: 《设计与现代杂志》（Design and the Modern Magazine）
+  en: Design and the Modern Magazine
+  sub: monograph
+  desc: 学生研究文集
+  core:
+  - - 原文别名
+    - Aynsley and Forde, eds. 2007
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L213；参考文献 L423
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 213
+    - 213
+  - - 423
+    - 423
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: publishing-the-modern-home
+  title: '《出版现代家居》（Publishing the Modern Home: Magazines and the Domestic Interior 1870-1965）'
+  en: Publishing the Modern Home
+  sub: periodical issue
+  desc: 《设计史期刊》特刊
+  core:
+  - - 原文别名
+    - Aynsley and Berry, eds. 2005
+  - - 报告判定
+    - publication（periodical issue）
+  - - 来源
+    - 正文 L215；参考文献 L425
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - periodical issue
+  src:
+  - - 215
+    - 215
+  - - 425
+    - 425
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: modern-period-room
+  title: 《现代时期房间》（The Modern Period Room）
+  en: Modern Period Room
+  sub: monograph
+  desc: 展览室内研究文集
+  core:
+  - - 原文别名
+    - Sparke, Martin and Keeble, eds. 2006
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L217；参考文献 L437
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 217
+    - 217
+  - - 437
+    - 437
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: suggestions-for-house-decoration
+  title: 《房屋装饰建议》（Suggestions for House Decoration）
+  en: Suggestions for House Decoration
+  sub: technical_manual
+  desc: 家居建议书
+  core:
+  - - 原文别名
+    - Garrett and Garrett 1876
+  - - 报告判定
+    - publication（technical_manual）
+  - - 来源
+    - 正文 L217；参考文献 L441
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - technical_manual
+  src:
+  - - 217
+    - 217
+  - - 441
+    - 441
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: house-in-good-taste
+  title: 《好品味之家》（The House in Good Taste）
+  en: House in Good Taste
+  sub: monograph
+  desc: 家居建议书
+  core:
+  - - 原文别名
+    - de Wolfe 1913
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L217；参考文献 L441
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 217
+    - 217
+  - - 441
+    - 441
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: age-of-homespun
+  title: 《家纺时代》（The Age of Homespun）
+  en: Age of Homespun
+  sub: monograph
+  desc: 物质文化史专著
+  core:
+  - - 原文别名
+    - Ulrich 2001
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L387
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 387
+    - 387
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: material-culture-and-the-study-of-everyday-life
+  title: 《物质文化与日常生活研究》（Material Culture and the Study of Everyday Life）
+  en: Material Culture and the Study of Everyday Life
+  sub: monograph
+  desc: 论文集
+  core:
+  - - 原文别名
+    - Quimby, ed. 1978
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L389
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 389
+    - 389
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: history-from-things
+  title: '《从物看历史》（History from Things: Essays on Material Culture）'
+  en: History from Things
+  sub: monograph
+  desc: 论文集
+  core:
+  - - 原文别名
+    - Lubar and Kingery 1993
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L389
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 389
+    - 389
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: learning-from-things
+  title: 《向物学习》（Learning From Things）
+  en: Learning From Things
+  sub: monograph
+  desc: 物质文化研究方法论
+  core:
+  - - 原文别名
+    - Kingery 1998
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L389
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 389
+    - 389
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: history-beyond-the-text
+  title: 《超越文本的历史》（History Beyond the Text）
+  en: History Beyond the Text
+  sub: monograph
+  desc: 史料教学指南
+  core:
+  - - 原文别名
+    - Barber and Preston-Bird, eds. 2008
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L393
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 393
+    - 393
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: history-and-material-culture
+  title: 《历史与物质文化》（History and Material Culture）
+  en: History and Material Culture
+  sub: monograph
+  desc: 史料教学文集
+  core:
+  - - 原文别名
+    - Harvey, ed. 2009
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L187；参考文献 L393
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 187
+    - 187
+  - - 393
+    - 393
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: society-of-the-spectacle
+  title: 《景观社会》（The Society of the Spectacle）
+  en: Society of the Spectacle
+  sub: monograph
+  desc: 德波专著
+  core:
+  - - 原文别名
+    - Debord 1970/1994
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L93；参考文献 L317、L397
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 93
+    - 93
+  - - 317
+    - 317
+  - - 397
+    - 397
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: consumer-society
+  title: '《消费社会》（The Consumer Society: Myths and Structures）'
+  en: Consumer Society
+  sub: monograph
+  desc: 鲍德里亚专著
+  core:
+  - - 原文别名
+    - Baudrillard 1998
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L93；参考文献 L317
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 93
+    - 93
+  - - 317
+    - 317
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: uses-of-literacy
+  title: 《识字之用》（The Uses of Literacy）
+  en: Uses of Literacy
+  sub: monograph
+  desc: 霍加特专著
+  core:
+  - - 原文别名
+    - Hoggart 1958
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L105；参考文献 L333
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 105
+    - 105
+  - - 333
+    - 333
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: subculture
+  title: '《亚文化：风格的意义》（Subculture: the Meanings of Style）'
+  en: Subculture
+  sub: monograph
+  desc: 赫布迪奇专著
+  core:
+  - - 原文别名
+    - Hebdige 1979
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L105；参考文献 L333
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 105
+    - 105
+  - - 333
+    - 333
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: hiding-in-the-light
+  title: 《藏在光中》（Hiding in the Light）
+  en: Hiding in the Light
+  sub: monograph
+  desc: 赫布迪奇文集
+  core:
+  - - 原文别名
+    - Hebdige 1988
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L105；参考文献 L333
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 105
+    - 105
+  - - 333
+    - 333
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: resistance-through-rituals
+  title: 《通过仪式抵抗》（Resistance through Rituals）
+  en: Resistance through Rituals
+  sub: monograph
+  desc: 青年亚文化研究文集
+  core:
+  - - 原文别名
+    - Hall and Jefferson, eds. 1976
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L105；参考文献 L331
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 105
+    - 105
+  - - 331
+    - 331
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: order-of-things
+  title: 《词与物》（The Order of Things）
+  en: Order of Things
+  sub: monograph
+  desc: 福柯专著
+  core:
+  - - 原文别名
+    - Foucault 1970
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L193；参考文献 L403
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 193
+    - 193
+  - - 403
+    - 403
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: illuminations
+  title: 《启示》（Illuminations）
+  en: Illuminations
+  sub: monograph
+  desc: 本雅明文集
+  core:
+  - - 原文别名
+    - Benjamin; Arendt, ed. 1968
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L193；参考文献 L397
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 193
+    - 193
+  - - 397
+    - 397
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: making-the-modern
+  title: '《塑造现代》（Making the Modern: Industry, Art and Design in America）'
+  en: Making the Modern
+  sub: monograph
+  desc: 史密斯专著
+  core:
+  - - 原文别名
+    - Smith 1993
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L59；参考文献 L277
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 59
+    - 59
+  - - 277
+    - 277
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: make-room-for-tv
+  title: 《为电视腾出空间》（Make Room for TV）
+  en: Make Room for TV
+  sub: monograph
+  desc: 电视史专著
+  core:
+  - - 原文别名
+    - Spigel 1992
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L257；参考文献 L463
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 257
+    - 257
+  - - 463
+    - 463
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: history-of-modern-design
+  title: 《现代设计史》（History of Modern Design）
+  en: History of Modern Design
+  sub: monograph
+  desc: 雷兹曼教材/专著
+  core:
+  - - 原文别名
+    - Raizman 2003
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L257；参考文献 L465
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 257
+    - 257
+  - - 465
+    - 465
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: ideal-home-through-the-twentieth-century
+  title: 《二十世纪理想家居》（The Ideal Home Through the Twentieth Century）
+  en: Ideal Home Through the Twentieth Century
+  sub: monograph
+  desc: 展览史专著
+  core:
+  - - 原文别名
+    - Ryan 1997
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L217；参考文献 L437
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 217
+    - 217
+  - - 437
+    - 437
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: politics-of-consumption
+  title: 《消费的政治》（The Politics of Consumption）
+  en: Politics of Consumption
+  sub: monograph
+  desc: 论文集
+  core:
+  - - 原文别名
+    - Hilton and Daunton, eds. 2001
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L93；参考文献 L317
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 93
+    - 93
+  - - 317
+    - 317
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: captains-of-consciousness
+  title: 《意识的总管》（Captains of Consciousness）
+  en: Captains of Consciousness
+  sub: monograph
+  desc: 广告与消费文化史
+  core:
+  - - 原文别名
+    - Ewen 1976
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L109；参考文献 L345
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 109
+    - 109
+  - - 345
+    - 345
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: decoding-advertisements
+  title: 《解码广告》（Decoding Advertisements）
+  en: Decoding Advertisements
+  sub: monograph
+  desc: 广告意识形态研究
+  core:
+  - - 原文别名
+    - Williamson 1978
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L109；参考文献 L345
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 109
+    - 109
+  - - 345
+    - 345
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: buy-this-book
+  title: 《买这本书》（Buy This Book）
+  en: Buy This Book
+  sub: monograph
+  desc: 广告与消费研究文集
+  core:
+  - - 原文别名
+    - Nava, Blake, MacRury and Richards 1997
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L109；参考文献 L347
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 109
+    - 109
+  - - 347
+    - 347
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: grand-domestic-revolution
+  title: 《家庭大革命》（The Grand Domestic Revolution）
+  en: Grand Domestic Revolution
+  sub: monograph
+  desc: 女性主义设计史
+  core:
+  - - 原文别名
+    - Hayden 1981
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L111；参考文献 L353
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 111
+    - 111
+  - - 353
+    - 353
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: more-work-for-mother
+  title: 《为母更忙》（More Work for Mother）
+  en: More Work for Mother
+  sub: monograph
+  desc: 家用技术史
+  core:
+  - - 原文别名
+    - Cowan 1983
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L111；参考文献 L353
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 111
+    - 111
+  - - 353
+    - 353
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: view-from-the-interior
+  title: 《内部视角》（A View from the Interior）
+  en: View from the Interior
+  sub: monograph
+  desc: 女性主义设计文集
+  core:
+  - - 原文别名
+    - Attfield and Kirkham, eds. 1989
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L111；参考文献 L355
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 111
+    - 111
+  - - 355
+    - 355
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: romantic-ethic-and-the-spirit-of-modern-consumerism
+  title: 《浪漫伦理与现代消费主义精神》（The Romantic Ethic and the Spirit of Modern Consumerism）
+  en: Romantic Ethic and the Spirit of Modern Consumerism
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - Campbell 1987
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L111；参考文献 L349
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 111
+    - 111
+  - - 349
+    - 349
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: feminism-and-youth-culture
+  title: 《女性主义与青年文化》（Feminism and Youth Culture）
+  en: Feminism and Youth Culture
+  sub: monograph
+  desc: 专著
+  core:
+  - - 原文别名
+    - McRobbie 1991
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L111；参考文献 L349
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 111
+    - 111
+  - - 349
+    - 349
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: culture-and-consumption
+  title: '《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities）'
+  en: Culture and Consumption
+  sub: monograph
+  desc: 麦克拉肯专著
+  core:
+  - - 原文别名
+    - McCracken 1988/1990
+  - - 报告判定
+    - publication（monograph）
+  - - 来源
+    - 正文 L109；参考文献 L339
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - monograph
+  src:
+  - - 109
+    - 109
+  - - 339
+    - 339
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cultural-biography-of-things
+  title: 《物的文化传记》（“The Cultural Biography of Things”）
+  en: Cultural Biography of Things
+  sub: article
+  desc: 科皮托夫论文/章节
+  core:
+  - - 原文别名
+    - Kopytoff 1986
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L219-L235
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 219
+    - 235
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: designers-and-design-goods
+  title: '《设计师与设计物：恰当的研究对象？》（“Designers and Design Goods: the Proper Objects of Study?”）'
+  en: Designers and Design Goods
+  sub: article
+  desc: 沃克书中章节
+  core:
+  - - 原文别名
+    - Walker, chapter
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L15
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 15
+    - 15
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: consumption
+  title: 《消费、接受、趣味》（“Consumption, Reception, Taste”）
+  en: Consumption
+  sub: article
+  desc: 沃克书中章节
+  core:
+  - - 原文别名
+    - Walker, chapter
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L15
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 15
+    - 15
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: pure-modernism
+  title: 《纯粹现代主义公司》（“Pure Modernism, Inc.”）
+  en: Pure Modernism
+  sub: article
+  desc: 史密斯批评文章/章节
+  core:
+  - - 原文别名
+    - T. Smith
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L59；参考文献 L277
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 59
+    - 59
+  - - 277
+    - 277
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: wedgwood-slave-medallion
+  title: 《韦奇伍德奴隶徽章》（“The Wedgwood Slave Medallion”）
+  en: Wedgwood Slave Medallion
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Guyatt 2000
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L81；参考文献 L305
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 81
+    - 81
+  - - 305
+    - 305
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: better-legs
+  title: 《更好的腿：一战英国退伍军人的假肢》（“Better Legs”）
+  en: Better Legs
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Guyatt 2001
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L81；参考文献 L305
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 81
+    - 81
+  - - 305
+    - 305
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: object-as-image
+  title: '《物作为图像：意大利踏板摩托车循环》（“Object as Image: the Italian Scooter Cycle”）'
+  en: Object as Image
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Hebdige 1981
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L105；参考文献 L335
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 105
+    - 105
+  - - 335
+    - 335
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: encoding
+  title: 《编码，解码》（“Encoding, Decoding”）
+  en: Encoding
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - Hall
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L105；参考文献 L337
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 105
+    - 105
+  - - 337
+    - 337
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: meaning-manufacture-and-movement-in-the-world-of-goods
+  title: 《商品世界中的意义制造与流动》（“Meaning Manufacture and Movement in the World of Goods”）
+  en: Meaning Manufacture and Movement in the World of Goods
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - McCracken
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L109；参考文献 L339
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 109
+    - 109
+  - - 339
+    - 339
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: culture-and-consumption-2
+  title: '《文化与消费：商品文化意义结构运动的理论说明》（“Culture and Consumption: A Theoretical Account...”）'
+  en: Culture and Consumption
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - McCracken 1986
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L109；参考文献 L343
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 109
+    - 109
+  - - 343
+    - 343
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: coming-up-for-air
+  title: 《浮出水面：历史视角中的消费文化》（“Coming up for air”）
+  en: Coming up for air
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - Agnew 1994
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L111；参考文献 L349
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 111
+    - 111
+  - - 349
+    - 349
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: beyond-the-pale
+  title: 《书评：超越苍白》（“Beyond the pale”）
+  en: Beyond the pale
+  sub: article
+  desc: 期刊书评文章
+  core:
+  - - 原文别名
+    - Attfield 1999
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L123；参考文献 L365
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 123
+    - 123
+  - - 365
+    - 365
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: who-needs-cultural-intermediaries
+  title: 《谁需要文化中介人？》（“Who Needs Cultural Intermediaries?”）
+  en: Who Needs Cultural Intermediaries
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Nixon and Du Gay 2002
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L207；参考文献 L415
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 207
+    - 207
+  - - 415
+    - 415
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: work-of-cultural-intermediaries
+  title: 《文化中介人的工作与生产消费之间的持久距离》（“The Work of Cultural Intermediaries...”）
+  en: Work of Cultural Intermediaries
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Negus 2002
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L211；参考文献 L419
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 211
+    - 211
+  - - 419
+    - 419
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: what-about-the-old-cultural-intermediaries
+  title: 《旧文化中介人何如？》（“What about the Old Cultural Intermediaries?”）
+  en: What about the Old Cultural Intermediaries
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - McFall 2002
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L211；参考文献 L421
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 211
+    - 211
+  - - 421
+    - 421
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: avant-garde-design-and-the-law
+  title: 《先锋设计与法律：悬臂椅诉讼》（“Avant-Garde Design and the Law”）
+  en: Avant-Garde Design and the Law
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Máčel 1990
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L215；参考文献 L433
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 215
+    - 215
+  - - 433
+    - 433
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: seeing-is-believing
+  title: 《眼见为实：中国平面设计师影像口述史反思》（“Seeing is Believing”）
+  en: Seeing is Believing
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Ishino
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L215；参考文献 L433
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 215
+    - 215
+  - - 433
+    - 433
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-and-the-domestic-persuader
+  title: 《设计与家庭劝说者》（“Design and the Domestic Persuader”）
+  en: Design and the Domestic Persuader
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Jones 2003
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L217；参考文献 L435
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 435
+    - 435
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: truth-to-materials
+  title: 《忠于材料：现代主义与美国电视新闻设计》（“Truth to Materials”）
+  en: Truth to Materials
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Tobias 2005
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L217；参考文献 L435
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 435
+    - 435
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: decorators-may-be-compared-to-doctors
+  title: 《“装饰师可比作医生”》（“Decorators May be Compared to Doctors”）
+  en: Decorators May be Compared to Doctors
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Ferry 2003
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L217；参考文献 L441
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 441
+    - 441
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: the
+  title: 《埃尔西·德·沃尔夫〈好品味之家〉中的“理想”与“真实”室内》（“The ‘Ideal’ and the ‘Real’ Interior”）
+  en: The
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Sparke 2003
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L217；参考文献 L441
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 441
+    - 441
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: exhibiting-modernity-through-the-lens-of-tradition
+  title: 《通过传统之镜展示现代性》（“Exhibiting Modernity through the Lens of Tradition”）
+  en: Exhibiting Modernity through the Lens of Tradition
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Obniski 2007
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L217；参考文献 L439
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 217
+    - 217
+  - - 439
+    - 439
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-history-or-design-studies
+  title: 《设计史还是设计研究？》（“Design History or Design Studies?”）
+  en: Design History or Design Studies
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Whiteley 1995
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L249；参考文献 L461
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 249
+    - 249
+  - - 461
+    - 461
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: work-of-art-in-the-age-of-mechanical-reproduction
+  title: 《机械复制时代的艺术作品》（“The Work of Art in the Age of Mechanical Reproduction”）
+  en: Work of Art in the Age of Mechanical Reproduction
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - Benjamin
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L193；参考文献 L397
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 193
+    - 193
+  - - 397
+    - 397
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: beyond-the-object-in-design
+  title: 《超越设计中的物》（“Beyond the Object in Design”）
+  en: Beyond the Object in Design
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - Thackara 1988
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L193；参考文献 L401
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 193
+    - 193
+  - - 401
+    - 401
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: public-sphere
+  title: 《公共领域》（“The Public Sphere”）
+  en: Public Sphere
+  sub: article
+  desc: 期刊文章
+  core:
+  - - 原文别名
+    - Habermas 1974
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L195-L201；参考文献 L407
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 195
+    - 201
+  - - 407
+    - 407
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: ecstasy-of-communication
+  title: 《交流的狂喜》（“The Ecstasy of Communication”）
+  en: Ecstasy of Communication
+  sub: article
+  desc: 文集章节
+  core:
+  - - 原文别名
+    - Baudrillard 1983
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L193；参考文献 L397
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 193
+    - 193
+  - - 397
+    - 397
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: system-of-objects-2
+  title: 《物体系》（“The System of Objects”节译）
+  en: System of Objects
+  sub: article
+  desc: 文集节译章节
+  core:
+  - - 原文别名
+    - Baudrillard, trans. Sparke
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L193；参考文献 L401
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 193
+    - 193
+  - - 401
+    - 401
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-and-the-modern-magazine-2
+  title: 《导言》（Design and the Modern Magazine）
+  en: Design and the Modern Magazine
+  sub: article
+  desc: 文集导言
+  core:
+  - - 原文别名
+    - Aynsley and Forde
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L213；参考文献 L423
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 213
+    - 213
+  - - 423
+    - 423
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: politics-of-consumption-2
+  title: 《导言》（The Politics of Consumption）
+  en: Politics of Consumption
+  sub: article
+  desc: 文集导言
+  core:
+  - - 原文别名
+    - Hilton and Daunton 2001
+  - - 报告判定
+    - publication（article）
+  - - 来源
+    - 正文 L93；参考文献 L317
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - article
+  src:
+  - - 93
+    - 93
+  - - 317
+    - 317
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: journal-of-design-history
+  title: 《设计史期刊》（The Journal of Design History）
+  en: Journal of Design History
+  sub: journal
+  desc: 英国设计史学术期刊
+  core:
+  - - 原文别名
+    - this journal; Journal of Design History
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L99、L215；参考文献 L323 等
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - journal
+  src:
+  - - 99
+    - 99
+  - - 215
+    - 215
+  - - 323
+    - 323
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: design-issues
+  title: 《设计议题》（Design Issues）
+  en: Design Issues
+  sub: journal
+  desc: 设计研究期刊
+  core:
+  - - 原文别名
+    - Design Issues
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L79；参考文献 L301
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - journal
+  src:
+  - - 79
+    - 79
+  - - 301
+    - 301
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: publication
+  slug: cultural-studies
+  title: 《文化研究》（Cultural Studies）
+  en: Cultural Studies
+  sub: journal
+  desc: 文化研究期刊
+  core:
+  - - 原文别名
+    - Cultural Studies
+  - - 报告判定
+    - publication（journal）
+  - - 来源
+    - 正文 L207；参考文献 L415
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - publication
+  - journal
+  src:
+  - - 207
+    - 207
+  - - 415
+    - 415
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: production-consumption-model
+  title: 生产—消费模型（Production-consumption model）
+  en: Production-consumption model
+  sub: concept
+  desc: 沃克 1989 年提出的分析模型
+  core:
+  - - 原文别名
+    - Walker’s model
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L15、L21-L25
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 15
+    - 15
+  - - 21
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: production-consumption-mediation-paradigm
+  title: 生产—消费—中介范式（Production-Consumption-Mediation Paradigm）
+  en: Production-Consumption-Mediation Paradigm
+  sub: concept
+  desc: 本文提出的三支分析框架
+  core:
+  - - 原文别名
+    - PCM paradigm; PCM
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L5、L17-L31
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  - - 17
+    - 31
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: paradigm
+  title: 范式（paradigm）
+  en: paradigm
+  sub: concept
+  desc: 库恩式科学/学科框架概念
+  core:
+  - - 原文别名
+    - paradigm
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L27-L31
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 27
+    - 31
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-history
+  title: 设计史（design history）
+  en: design history
+  sub: discipline
+  desc: 学科与领域
+  core:
+  - - 原文别名
+    - design history
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 全文
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - &id001
+    - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-studies
+  title: 设计研究（design studies）
+  en: design studies
+  sub: discipline
+  desc: 马戈林式学科构想
+  core:
+  - - 原文别名
+    - design studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L73
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: production
+  title: 生产（production）
+  en: production
+  sub: concept
+  desc: 三大重点之一
+  core:
+  - - 原文别名
+    - production emphasis
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L33-L83
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 33
+    - 83
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumption-2
+  title: 消费（consumption）
+  en: consumption
+  sub: concept
+  desc: 三大重点之一
+  core:
+  - - 原文别名
+    - consumption emphasis
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L85-L165
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 85
+    - 165
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: mediation
+  title: 中介（mediation）
+  en: mediation
+  sub: concept
+  desc: 三大重点之一
+  core:
+  - - 原文别名
+    - mediation emphasis
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L167-L235
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 167
+    - 235
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: mediating-channels
+  title: 中介渠道（mediating channels）
+  en: mediating channels
+  sub: concept
+  desc: 电视、杂志、企业文献、建议文献等
+  core:
+  - - 原文别名
+    - channels of mediation
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L21、L181
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 21
+    - 21
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumption-turn
+  title: 消费转向（consumption turn）
+  en: consumption turn
+  sub: concept
+  desc: 1990 年代设计史转向
+  core:
+  - - 原文别名
+    - consumption turn
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L93、L169
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 93
+    - 93
+  - - 169
+    - 169
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: material-culture
+  title: 物质文化（material culture）
+  en: material culture
+  sub: concept
+  desc: 研究概念/领域
+  core:
+  - - 原文别名
+    - material culture
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L123、L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 123
+    - 123
+  - - 187
+    - 187
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: material-culture-studies
+  title: 物质文化研究（material culture studies）
+  en: material culture studies
+  sub: discipline
+  desc: 跨学科研究领域
+  core:
+  - - 原文别名
+    - material culture studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - - 187
+    - 187
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cultural-studies-2
+  title: 文化研究（cultural studies）
+  en: cultural studies
+  sub: discipline
+  desc: 学术领域
+  core:
+  - - 原文别名
+    - British cultural studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L77、L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - - 77
+    - 77
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: anthropology
+  title: 人类学（anthropology）
+  en: anthropology
+  sub: discipline
+  desc: 学科
+  core:
+  - - 原文别名
+    - anthropology
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L77、L113
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - - 77
+    - 77
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: social-and-economic-history
+  title: 社会经济史（social and economic history）
+  en: social and economic history
+  sub: discipline
+  desc: 学科
+  core:
+  - - 原文别名
+    - social and economic history
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L93、L135
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - discipline
+  src:
+  - - 93
+    - 93
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: semiotics
+  title: 符号学（semiotics）
+  en: semiotics
+  sub: technology
+  desc: 分析方法/知识体系
+  core:
+  - - 原文别名
+    - Semiotic approaches
+  - - 报告判定
+    - term（technology）
+  - - 来源
+    - 正文 L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - technology
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: encoding-2
+  title: 编码/解码（encoding/decoding）
+  en: encoding
+  sub: concept
+  desc: 霍尔传播模型
+  core:
+  - - 原文别名
+    - encoding/decoding model
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cultural-intermediaries
+  title: 文化中介人（cultural intermediaries）
+  en: cultural intermediaries
+  sub: role
+  desc: 角色与概念
+  core:
+  - - 原文别名
+    - cultural intermediary
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L205-L211
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 205
+    - 211
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: systems-of-provision
+  title: 供给系统（systems of provision）
+  en: systems of provision
+  sub: concept
+  desc: 法恩与利奥波德概念
+  core:
+  - - 原文别名
+    - systems of provision
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L223
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 223
+    - 223
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cultural-biography-of-things-2
+  title: 物的文化传记（cultural biography of things）
+  en: cultural biography of things
+  sub: concept
+  desc: 科皮托夫方法概念
+  core:
+  - - 原文别名
+    - biography of things
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L17、L219-L235
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 17
+    - 17
+  - - 219
+    - 235
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: public-sphere-2
+  title: 公共领域（public sphere）
+  en: public sphere
+  sub: concept
+  desc: 哈贝马斯概念
+  core:
+  - - 原文别名
+    - the public sphere
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L195-L201
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 195
+    - 201
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumer-society-2
+  title: 消费社会（consumer society）
+  en: consumer society
+  sub: concept
+  desc: 社会形态概念
+  core:
+  - - 原文别名
+    - consumer society
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L93、L137
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 93
+    - 93
+  - - 137
+    - 137
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumerism
+  title: 消费主义（consumerism）
+  en: consumerism
+  sub: ideology
+  desc: 意识形态/政治话语
+  core:
+  - - 原文别名
+    - consumerism
+  - - 报告判定
+    - term（ideology）
+  - - 来源
+    - 正文 L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - ideology
+  src:
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: connoisseurship
+  title: 鉴赏力（connoisseurship）
+  en: connoisseurship
+  sub: concept
+  desc: 鉴定与趣味判断方法
+  core:
+  - - 原文别名
+    - connoisseurship; first-hand close scrutiny
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: canonisation
+  title: 经典化（canonisation）
+  en: canonisation
+  sub: concept
+  desc: 弗莱的设计史取向分类
+  core:
+  - - 原文别名
+    - canonisation
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: good-design
+  title: 好设计（good design）
+  en: good design
+  sub: concept
+  desc: 价值与评判概念
+  core:
+  - - 原文别名
+    - “good design”
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L47、L133
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 47
+    - 47
+  - - 133
+    - 133
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-object
+  title: 设计对象（design object）
+  en: design object
+  sub: concept
+  desc: 话语构成物
+  core:
+  - - 原文别名
+    - design object
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L65-L67
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 65
+    - 67
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: lifecycle-of-the-object
+  title: 物的生命周期（lifecycle of the object）
+  en: lifecycle of the object
+  sub: concept
+  desc: 物的生命历程概念
+  core:
+  - - 原文别名
+    - lifecycle; biography
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L15、L23
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 15
+    - 15
+  - - 23
+    - 23
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: designer
+  title: 设计师（designer）
+  en: designer
+  sub: role
+  desc: 角色
+  core:
+  - - 原文别名
+    - designer
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 全文
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - *id001
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: manufacturer
+  title: 制造商（manufacturer）
+  en: manufacturer
+  sub: role
+  desc: 角色
+  core:
+  - - 原文别名
+    - manufacturer
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L33、L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 33
+    - 33
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: consumer
+  title: 消费者（consumer）
+  en: consumer
+  sub: role
+  desc: 角色
+  core:
+  - - 原文别名
+    - consumer
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L87-L91
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 87
+    - 91
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: user
+  title: 使用者（user）
+  en: user
+  sub: role
+  desc: 角色
+  core:
+  - - 原文别名
+    - user
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L89、L165
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 89
+    - 89
+  - - 165
+    - 165
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: producer
+  title: 生产者（producer）
+  en: producer
+  sub: role
+  desc: 角色
+  core:
+  - - 原文别名
+    - producer
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L181
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-historian
+  title: 设计史家（design historian）
+  en: design historian
+  sub: role
+  desc: 角色/职业
+  core:
+  - - 原文别名
+    - design historian
+  - - 报告判定
+    - term（role）
+  - - 来源
+    - 正文 L5、L99
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - role
+  src:
+  - - 5
+    - 5
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: marxism
+  title: 马克思主义（Marxism）
+  en: Marxism
+  sub: ideology，候选
+  desc: 思想体系
+  core:
+  - - 原文别名
+    - Marx; Marxian
+  - - 报告判定
+    - term（ideology，候选）
+  - - 来源
+    - 正文 L15、L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - ideology，候选
+  src:
+  - - 15
+    - 15
+  - - 105
+    - 105
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: globalisation
+  title: 全球化（globalisation）
+  en: globalisation
+  sub: process
+  desc: 长期过程/概念
+  core:
+  - - 原文别名
+    - globalisation
+  - - 报告判定
+    - term（process）
+  - - 来源
+    - 正文 L155
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - process
+  src:
+  - - 155
+    - 155
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: interdisciplinarity
+  title: 跨学科性（interdisciplinarity）
+  en: interdisciplinarity
+  sub: concept
+  desc: 学科属性概念
+  core:
+  - - 原文别名
+    - interdisciplinary; interdisciplinarity
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L155
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 155
+    - 155
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: nomadism
+  title: 学科游牧（nomadism）
+  en: nomadism
+  sub: concept
+  desc: 朱利耶与纳罗茨基的隐喻
+  core:
+  - - 原文别名
+    - design history’s nomadism
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L243
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 243
+    - 243
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: typological-approach
+  title: 类型学方法（typological approach）
+  en: typological approach
+  sub: method
+  desc: 沃克方法分类
+  core:
+  - - 原文别名
+    - typological approach
+  - - 报告判定
+    - term（method）
+  - - 来源
+    - 正文 L239
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - method
+  src:
+  - - 239
+    - 239
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: materials
+  title: 材料/技术方法（materials/techniques approach）
+  en: materials
+  sub: method
+  desc: 沃克方法分类
+  core:
+  - - 原文别名
+    - materials/techniques approach
+  - - 报告判定
+    - term（method）
+  - - 来源
+    - 正文 L239
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - method
+  src:
+  - - 239
+    - 239
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: readerly
+  title: 读者式/作者式（readerly/writerly）
+  en: readerly
+  sub: concept
+  desc: 巴特术语
+  core:
+  - - 原文别名
+    - readerly and writerly registers
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: meta-discourse
+  title: 元话语（meta-discourse）
+  en: meta-discourse
+  sub: concept
+  desc: 术语
+  core:
+  - - 原文别名
+    - meta-discourse
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: synchronic
+  title: 共时/历时（synchronic/diachronic）
+  en: synchronic
+  sub: concept
+  desc: 术语
+  core:
+  - - 原文别名
+    - synchronic and diachronic
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L23、L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 23
+    - 23
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-as-culture
+  title: 设计作为文化（design as culture）
+  en: design as culture
+  sub: concept
+  desc: 弗莱分类
+  core:
+  - - 原文别名
+    - design as culture
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-and-gender
+  title: 设计与社会性别（design and gender）
+  en: design and gender
+  sub: concept
+  desc: 弗莱分类
+  core:
+  - - 原文别名
+    - design and gender
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: design-as-economy
+  title: 设计作为经济（design as economy）
+  en: design as economy
+  sub: concept
+  desc: 弗莱分类
+  core:
+  - - 原文别名
+    - design as economy
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: common-object
+  title: 普通物（the common object）
+  en: common object
+  sub: concept
+  desc: 弗莱分类
+  core:
+  - - 原文别名
+    - the common object
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: object-in-space
+  title: 空间中的物（the object in space）
+  en: object in space
+  sub: concept
+  desc: 弗莱分类
+  core:
+  - - 原文别名
+    - the object in space
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cult-object
+  title: 邪典物（cult object）
+  en: cult object
+  sub: concept
+  desc: 苏吉奇概念
+  core:
+  - - 原文别名
+    - cult object
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L51-L53
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 51
+    - 53
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: television
+  title: 电视（television）
+  en: television
+  sub: medium
+  desc: 中介渠道/媒介
+  core:
+  - - 原文别名
+    - TV; television
+  - - 报告判定
+    - term（medium）
+  - - 来源
+    - 正文 L181、L203、L257
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium
+  src:
+  - - 181
+    - 181
+  - - 203
+    - 203
+  - - 257
+    - 257
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: magazine
+  title: 杂志（magazine）
+  en: magazine
+  sub: medium
+  desc: 中介渠道/媒介
+  core:
+  - - 原文别名
+    - magazines
+  - - 报告判定
+    - term（medium）
+  - - 来源
+    - 正文 L181、L213
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium
+  src:
+  - - 181
+    - 181
+  - - 213
+    - 213
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: newspaper
+  title: 报纸（newspaper）
+  en: newspaper
+  sub: medium
+  desc: 中介渠道/媒介
+  core:
+  - - 原文别名
+    - newspapers
+  - - 报告判定
+    - term（medium）
+  - - 来源
+    - 正文 L203
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium
+  src:
+  - - 203
+    - 203
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: radio
+  title: 广播（radio）
+  en: radio
+  sub: medium
+  desc: 中介渠道/媒介
+  core:
+  - - 原文别名
+    - radio
+  - - 报告判定
+    - term（medium）
+  - - 来源
+    - 正文 L203
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium
+  src:
+  - - 203
+    - 203
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: production-sphere
+  title: 生产领域/消费领域（production sphere / consumption sphere）
+  en: production sphere
+  sub: concept
+  desc: 科皮托夫概念
+  core:
+  - - 原文别名
+    - commodity exchange sphere; private sphere
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L235
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 235
+    - 235
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: historiography-of-design-history
+  title: 设计史书写（historiography of design history）
+  en: historiography of design history
+  sub: concept
+  desc: 史学实践/概念
+  core:
+  - - 原文别名
+    - historiography
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L5、L19
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  - - 19
+    - 19
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: methodology
+  title: 方法论（methodology）
+  en: methodology
+  sub: concept
+  desc: 学科方法概念
+  core:
+  - - 原文别名
+    - methodology
+  - - 报告判定
+    - term（concept）
+  - - 来源
+    - 正文 L5
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: advice-literature
+  title: 建议文献（advice literature）
+  en: advice literature
+  sub: medium，候选
+  desc: 家居建议文本类型
+  core:
+  - - 原文别名
+    - advice discourse; advice book
+  - - 报告判定
+    - term（medium，候选）
+  - - 来源
+    - 正文 L181、L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium，候选
+  src:
+  - - 181
+    - 181
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: corporate-literature
+  title: 企业文献（corporate literature）
+  en: corporate literature
+  sub: medium，候选
+  desc: 企业出版的中介文本
+  core:
+  - - 原文别名
+    - corporate literature
+  - - 报告判定
+    - term（medium，候选）
+  - - 来源
+    - 正文 L181
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - medium，候选
+  src:
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: motor-scooter
+  title: 踏板摩托车（motor scooter）
+  en: motor scooter
+  sub: vehicle_type
+  desc: 产品类型
+  core:
+  - - 原文别名
+    - Italian motor scooter
+  - - 报告判定
+    - term（vehicle_type）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - vehicle_type
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: cantilever-chair
+  title: 悬臂椅（cantilever chair）
+  en: cantilever chair
+  sub: furniture_type
+  desc: 家具类型
+  core:
+  - - 原文别名
+    - cantilever chair
+  - - 报告判定
+    - term（furniture_type）
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - furniture_type
+  src:
+  - - 215
+    - 215
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: term
+  slug: stiletto-heel
+  title: 细高跟鞋（stiletto heel）
+  en: stiletto heel
+  sub: garment_type
+  desc: 服饰类型
+  core:
+  - - 原文别名
+    - stiletto heel
+  - - 报告判定
+    - term（garment_type）
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - term
+  - garment_type
+  src:
+  - - 111
+    - 111
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: object-based-analysis
+  title: 基于对象的分析（object-based analysis）
+  en: object-based analysis
+  sub: design_method
+  desc: 以实物为中心的分析法
+  core:
+  - - 原文别名
+    - object-based analysis; object analysis
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L189、L239
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_method
+  src:
+  - - 189
+    - 189
+  - - 239
+    - 239
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: close-reading
+  title: 细读（close reading）
+  en: close reading
+  sub: design_method
+  desc: 文本/图像细读法
+  core:
+  - - 原文别名
+    - close reading
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_method
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: ethnographic-techniques
+  title: 民族志方法（ethnographic techniques）
+  en: ethnographic techniques
+  sub: design_method
+  desc: 人类学田野与分析法
+  core:
+  - - 原文别名
+    - anthropological and ethnographic techniques
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L119
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_method
+  src:
+  - - 119
+    - 119
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: video-oral-history
+  title: 影像口述史（video oral history）
+  en: video oral history
+  sub: design_method
+  desc: 影像访谈法
+  core:
+  - - 原文别名
+    - video oral histories
+  - - 报告判定
+    - procedure（design_method）
+  - - 来源
+    - 正文 L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_method
+  src:
+  - - 215
+    - 215
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: connoisseurship-practice
+  title: 鉴赏/鉴定操作（connoisseurship practice）
+  en: connoisseurship practice
+  sub: design_method，候选
+  desc: 实物近距离鉴定
+  core:
+  - - 原文别名
+    - first-hand close scrutiny
+  - - 报告判定
+    - procedure（design_method，候选）
+  - - 来源
+    - 正文 L61
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_method，候选
+  src:
+  - - 61
+    - 61
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: design-process
+  title: 设计过程（design process）
+  en: design process
+  sub: design_process
+  desc: 设计流程
+  core:
+  - - 原文别名
+    - design process
+  - - 报告判定
+    - procedure（design_process）
+  - - 来源
+    - 正文 L59
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - design_process
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: manufacture
+  title: 制造/生产（manufacture）
+  en: manufacture
+  sub: manufacturing
+  desc: 生产流程
+  core:
+  - - 原文别名
+    - manufacture; production
+  - - 报告判定
+    - procedure（manufacturing）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - manufacturing
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: procedure
+  slug: advertising-and-marketing
+  title: 广告与营销（advertising and marketing）
+  en: advertising and marketing
+  sub: management_method，候选
+  desc: 中介实践
+  core:
+  - - 原文别名
+    - advertising; marketing
+  - - 报告判定
+    - procedure（management_method，候选）
+  - - 来源
+    - 正文 L21、L211
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - procedure
+  - management_method，候选
+  src:
+  - - 21
+    - 21
+  - - 211
+    - 211
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: association-of-art-historians-conference
+  title: 1977 年艺术史学家协会会议（Association of Art Historians conference, 1977）
+  en: Association of Art Historians conference
+  sub: conference
+  desc: 设计史学会成立的场合
+  core:
+  - - 原文别名
+    - Association of Art Historians conference in 1977
+  - - 报告判定
+    - event（conference）
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - conference
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: founding-of-the-design-history-society
+  title: 设计史学会成立（Founding of the Design History Society, 1977）
+  en: Founding of the Design History Society
+  sub: founding
+  desc: 单一成立事件
+  core:
+  - - 原文别名
+    - set up the Design History Society
+  - - 报告判定
+    - event（founding）
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - founding
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: chicago-world-s-fair
+  title: 芝加哥世界博览会（Chicago World’s Fair）
+  en: Chicago World’s Fair
+  sub: exhibition
+  desc: 罗德“Design for Living”展所在博览会
+  core:
+  - - 原文别名
+    - Chicago World’s Fair
+  - - 报告判定
+    - event（exhibition）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - exhibition
+  src:
+  - - 217
+    - 217
+  dim: D
+  theme: D.1
+  role: evidence_event
+  topics:
+  - - print-and-exhibition-culture
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: walker-s-book-appeared
+  title: 《设计史与设计史书写》出版（Walker’s book appeared）
+  en: Walker’s book appeared
+  sub: publication_event，候选
+  desc: 出版事件
+  core:
+  - - 原文别名
+    - Walker’s book appeared
+  - - 报告判定
+    - event（publication_event，候选）
+  - - 来源
+    - 正文 L15
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - publication_event，候选
+  src:
+  - - 15
+    - 15
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: publication-of-forty-s
+  title: 《欲望之物》出版（publication of Forty’s）
+  en: publication of Forty’s
+  sub: publication_event，候选
+  desc: 出版事件
+  core:
+  - - 原文别名
+    - publication of Forty’s 1986 Objects of Desire
+  - - 报告判定
+    - event（publication_event，候选）
+  - - 来源
+    - 正文 L87
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - publication_event，候选
+  src:
+  - - 87
+    - 87
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: margolin-s
+  title: 马戈林 1992 年批评发表（Margolin’s 1992 critique）
+  en: Margolin’s
+  sub: publication_event，候选
+  desc: 单篇文章发表引发论争
+  core:
+  - - 原文别名
+    - provocative 1992 critique
+  - - 报告判定
+    - event（publication_event，候选）
+  - - 来源
+    - 正文 L73
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - publication_event，候选
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: event
+  slug: transatlantic-debate
+  title: 跨大西洋论争（Transatlantic Debate, 1984–）
+  en: Transatlantic Debate
+  sub: 长期过程→topic/claim
+  desc: 持续十余年的学科论争
+  core:
+  - - 原文别名
+    - transatlantic debate
+  - - 报告判定
+    - 不建 event（长期过程→topic/claim）
+  - - 来源
+    - 正文 L73
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - event
+  - 长期过程→topic/claim
+  src:
+  - - 73
+    - 73
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: device
+  slug: television-set
+  title: 电视机（television set）
+  en: television set
+  sub: appliance，候选
+  desc: 家庭中的物质器物
+  core:
+  - - 原文别名
+    - television; TV
+  - - 报告判定
+    - device（appliance，候选）
+  - - 来源
+    - 正文 L257
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - device
+  - appliance，候选
+  src:
+  - - 257
+    - 257
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: device
+  slug: radio-set
+  title: 收音机（radio set）
+  en: radio set
+  sub: other，候选
+  desc: 广播接收器物
+  core:
+  - - 原文别名
+    - radio
+  - - 报告判定
+    - device（other，候选）
+  - - 来源
+    - 正文 L203
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - device
+  - other，候选
+  src:
+  - - 203
+    - 203
+  dim: C
+  theme: C.1
+  role: representative_work
+  topics:
+  - - industrial-production-and-craft
+    - representative_work
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: designer-decade
+  title: 设计师的十年（designer decade）
+  en: designer decade
+  sub: decade
+  desc: 1980 年代英国
+  core:
+  - - 原文别名
+    - designer decade
+  - - 报告判定
+    - period（decade）
+  - - 来源
+    - 正文 L55
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - decade
+  src:
+  - - 55
+    - 55
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: post-war-period
+  title: 战后时期（post-war period）
+  en: post-war period
+  sub: postwar
+  desc: 第二次世界大战后
+  core:
+  - - 原文别名
+    - post-war
+  - - 报告判定
+    - period（postwar）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - postwar
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: twentieth-century
+  title: 二十世纪（twentieth century）
+  en: twentieth century
+  sub: era
+  desc: 世纪分期
+  core:
+  - - 原文别名
+    - Twentieth Century
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L49、L317
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - era
+  src:
+  - - 49
+    - 49
+  - - 317
+    - 317
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: paper-period-289
+  title: 1970 年代（1970s）（paper-period-289）
+  en: paper-period-289
+  sub: decade，候选
+  desc: 英国设计史兴起年代
+  core:
+  - - 原文别名
+    - 1970s
+  - - 报告判定
+    - period（decade，候选）
+  - - 来源
+    - 正文 L33、L47
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - decade，候选
+  src:
+  - - 33
+    - 33
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: paper-period-290
+  title: 1980 年代（1980s）（paper-period-290）
+  en: paper-period-290
+  sub: decade，候选
+  desc: 消费主义政治与“设计师十年”
+  core:
+  - - 原文别名
+    - 1980s
+  - - 报告判定
+    - period（decade，候选）
+  - - 来源
+    - 正文 L55、L93
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - decade，候选
+  src:
+  - - 55
+    - 55
+  - - 93
+    - 93
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: nineties
+  title: 1990 年代（1990s）（nineties）
+  en: nineties
+  sub: decade，候选
+  desc: 消费转向年代
+  core:
+  - - 原文别名
+    - 1990s; nineties
+  - - 报告判定
+    - period（decade，候选）
+  - - 来源
+    - 正文 L35、L91
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - decade，候选
+  src:
+  - - 35
+    - 35
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: machine-age
+  title: 机器时代（Machine Age）
+  en: Machine Age
+  sub: era，候选
+  desc: 时期概念
+  core:
+  - - 原文别名
+    - First Machine Age
+  - - 报告判定
+    - period（era，候选）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - era，候选
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: period
+  slug: seventeenth-and-eighteenth-centuries
+  title: 十七、十八世纪（seventeenth and eighteenth centuries）
+  en: seventeenth and eighteenth centuries
+  sub: era
+  desc: 消费社会发展期
+  core:
+  - - 原文别名
+    - seventeenth and eighteenth centuries
+  - - 报告判定
+    - period（era）
+  - - 来源
+    - 正文 L141
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - period
+  - era
+  src:
+  - - 141
+    - 141
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modernism
+  title: 现代主义（modernism）
+  en: modernism
+  sub: design_movement
+  desc: 设计/艺术运动与风格
+  core:
+  - - 原文别名
+    - modernism; modernist
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L33、L63
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - design_movement
+  src:
+  - - 33
+    - 33
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: modern-movement
+  title: 现代运动（modern movement）
+  en: modern movement
+  sub: design_movement
+  desc: 现代主义建筑与设计运动
+  core:
+  - - 原文别名
+    - modern movement
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L47
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - design_movement
+  src:
+  - - 47
+    - 47
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: postmodernism
+  title: 后现代主义（postmodernism）
+  en: postmodernism
+  sub: design_movement
+  desc: 艺术与理论思潮
+  core:
+  - - 原文别名
+    - post-modernism
+  - - 报告判定
+    - movement（design_movement）
+  - - 来源
+    - 正文 L193
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - design_movement
+  src:
+  - - 193
+    - 193
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: structuralism
+  title: 结构主义（structuralism）
+  en: structuralism
+  sub: school_of_thought
+  desc: 理论学派
+  core:
+  - - 原文别名
+    - Structuralist school
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - school_of_thought
+  src:
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: post-structuralism
+  title: 后结构主义（post-structuralism）
+  en: post-structuralism
+  sub: school_of_thought
+  desc: 理论学派
+  core:
+  - - 原文别名
+    - Post-Structuralist school
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L17、L101
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - school_of_thought
+  src:
+  - - 17
+    - 17
+  - - 101
+    - 101
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: functionalism
+  title: 功能主义（functionalism）
+  en: functionalism
+  sub: style
+  desc: 设计原则与风格
+  core:
+  - - 原文别名
+    - functionalism
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L63
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - style
+  src:
+  - - 63
+    - 63
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: art-deco
+  title: 装饰艺术（art deco）
+  en: art deco
+  sub: style
+  desc: 设计风格
+  core:
+  - - 原文别名
+    - art deco
+  - - 报告判定
+    - movement（style）
+  - - 来源
+    - 正文 L59
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - style
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: frankfurt-school
+  title: 法兰克福学派（Frankfurt School）
+  en: Frankfurt School
+  sub: school_of_thought
+  desc: 批判理论学派
+  core:
+  - - 原文别名
+    - Frankfurt School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 来源
+    - 正文 L195
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - school_of_thought
+  src:
+  - - 195
+    - 195
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: feminism
+  title: 女性主义（feminism）
+  en: feminism
+  sub: ideology，候选
+  desc: 学术与政治思潮
+  core:
+  - - 原文别名
+    - feminist scholarship; feminist scholars
+  - - 报告判定
+    - movement（ideology，候选）
+  - - 来源
+    - 正文 L111
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - ideology，候选
+  src:
+  - - 111
+    - 111
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: marxism-2
+  title: 马克思主义（Marxism）
+  en: Marxism
+  sub: ideology，候选
+  desc: 思想体系
+  core:
+  - - 原文别名
+    - Marxian; Marx
+  - - 报告判定
+    - movement（ideology，候选）
+  - - 来源
+    - 正文 L15、L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - ideology，候选
+  src:
+  - - 15
+    - 15
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: birmingham-school
+  title: 伯明翰学派（Birmingham School）
+  en: Birmingham School
+  sub: school_of_thought，候选
+  desc: 文化研究学派
+  core:
+  - - 原文别名
+    - Birmingham Centre; British cultural studies
+  - - 报告判定
+    - movement（school_of_thought，候选）
+  - - 来源
+    - 正文 L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - school_of_thought，候选
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: movement
+  slug: cultural-studies-3
+  title: 文化研究（cultural studies）
+  en: cultural studies
+  sub: discipline
+  desc: 学术领域/学派
+  core:
+  - - 原文别名
+    - cultural studies
+  - - 报告判定
+    - term（discipline）
+  - - 来源
+    - 正文 L77、L105
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - movement
+  - discipline
+  src:
+  - - 77
+    - 77
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: monograph
+  title: 专著（monograph）
+  en: monograph
+  sub: monograph
+  desc: 学术专著体裁
+  core:
+  - - 原文别名
+    - book; text
+  - - 报告判定
+    - genre（monograph）
+  - - 来源
+    - 正文 L57、L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - monograph
+  src:
+  - - 57
+    - 57
+  - - 187
+    - 187
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: journal
+  title: 学术期刊（journal）
+  en: journal
+  sub: periodical
+  desc: 期刊体裁
+  core:
+  - - 原文别名
+    - journal
+  - - 报告判定
+    - genre（periodical）
+  - - 来源
+    - 正文 L99
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - periodical
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: magazine-2
+  title: 杂志/定期刊物（magazine）
+  en: magazine
+  sub: periodical
+  desc: 定期刊物体裁
+  core:
+  - - 原文别名
+    - magazine; periodical
+  - - 报告判定
+    - genre（periodical）
+  - - 来源
+    - 正文 L213
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - periodical
+  src:
+  - - 213
+    - 213
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: newspaper-2
+  title: 报纸（newspaper）
+  en: newspaper
+  sub: newspaper
+  desc: 报纸体裁
+  core:
+  - - 原文别名
+    - newspaper
+  - - 报告判定
+    - genre（newspaper）
+  - - 来源
+    - 正文 L203
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - newspaper
+  src:
+  - - 203
+    - 203
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: exhibition-catalogue
+  title: 展览图录（exhibition catalogue）
+  en: exhibition catalogue
+  sub: catalogue
+  desc: 图录体裁
+  core:
+  - - 原文别名
+    - exhibition catalogue
+  - - 报告判定
+    - genre（catalogue）
+  - - 来源
+    - 正文 L57
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - catalogue
+  src:
+  - - 57
+    - 57
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: advice-book
+  title: 建议书（advice book）
+  en: advice book
+  sub: other
+  desc: 家居生活建议文本
+  core:
+  - - 原文别名
+    - advice book; advice literature
+  - - 报告判定
+    - genre（other）
+  - - 来源
+    - 正文 L217
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - other
+  src:
+  - - 217
+    - 217
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: corporate-literature-2
+  title: 企业文献（corporate literature）
+  en: corporate literature
+  sub: other
+  desc: 企业出版物
+  core:
+  - - 原文别名
+    - corporate literature
+  - - 报告判定
+    - genre（other）
+  - - 来源
+    - 正文 L181
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - other
+  src:
+  - - 181
+    - 181
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: report-to-government
+  title: 政府报告（report to government）
+  en: report to government
+  sub: report
+  desc: 1960、1970 年两份报告
+  core:
+  - - 原文别名
+    - reports to government
+  - - 报告判定
+    - genre（report）
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - report
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: teaching-materials
+  title: 教材/教学材料（teaching materials）
+  en: teaching materials
+  sub: textbook
+  desc: 教学文本
+  core:
+  - - 原文别名
+    - teaching materials
+  - - 报告判定
+    - genre（textbook）
+  - - 来源
+    - 正文 L43、L187
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - textbook
+  src:
+  - - 43
+    - 43
+  - - 187
+    - 187
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: special-issue
+  title: 特刊/专号（special issue）
+  en: special issue
+  sub: other
+  desc: 期刊专号
+  core:
+  - - 原文别名
+    - special issue
+  - - 报告判定
+    - genre（other）
+  - - 来源
+    - 正文 L79、L207、L215
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - other
+  src:
+  - - 79
+    - 79
+  - - 207
+    - 207
+  - - 215
+    - 215
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: genre
+  slug: student-writing-collection
+  title: 学生写作文集（student writing collection）
+  en: student writing collection
+  sub: other
+  desc: 教学成果文集
+  core:
+  - - 原文别名
+    - collection of student writing
+  - - 报告判定
+    - genre（other）
+  - - 来源
+    - 正文 L213
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - genre
+  - other
+  src:
+  - - 213
+    - 213
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: symbol
+  slug: tupperware-2
+  title: 特百惠（Tupperware）
+  en: Tupperware
+  sub: brand，候选
+  desc: 塑料容器品牌
+  core:
+  - - 原文别名
+    - Tupperware
+  - - 报告判定
+    - symbol（brand，候选）
+  - - 来源
+    - 正文 L115
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - symbol
+  - brand，候选
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: symbol
+  slug: wedgwood
+  title: 韦奇伍德（Wedgwood）
+  en: Wedgwood
+  sub: brand，候选
+  desc: 陶瓷品牌
+  core:
+  - - 原文别名
+    - Wedgwood
+  - - 报告判定
+    - symbol（brand，候选）
+  - - 来源
+    - 正文 L81、L205
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - symbol
+  - brand，候选
+  src:
+  - - 81
+    - 81
+  - - 205
+    - 205
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: symbol
+  slug: big-ben
+  title: 大本钟（Big Ben）
+  en: Big Ben
+  sub: brand，候选
+  desc: 闹钟品牌/产品名
+  core:
+  - - 原文别名
+    - Big Ben
+  - - 报告判定
+    - symbol（brand，候选）
+  - - 来源
+    - 正文 L241
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - symbol
+  - brand，候选
+  src:
+  - - 241
+    - 241
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: ideal-home-exhibition
+  title: 理想家居展（Ideal Home Exhibition）
+  en: Ideal Home Exhibition
+  sub: exhibition_series
+  desc: 英国系列家居展
+  core:
+  - - 原文别名
+    - Daily Mail Ideal Home Exhibition; Ideal Home Exhibition
+  - - 报告判定
+    - series（exhibition_series）
+  - - 来源
+    - 正文 L217；参考文献 L437
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - series
+  - exhibition_series
+  src:
+  - - 217
+    - 217
+  - - 437
+    - 437
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+- t: series
+  slug: design-history-society-annual-conference
+  title: 设计史学会年会（Design History Society Annual Conference）
+  en: Design History Society Annual Conference
+  sub: event_series
+  desc: 年度会议系列
+  core:
+  - - 原文别名
+    - annual fixture
+  - - 报告判定
+    - series（event_series）
+  - - 来源
+    - 正文 L43
+  tags:
+  - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+  - series
+  - event_series
+  src:
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文

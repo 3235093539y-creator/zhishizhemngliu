@@ -1,0 +1,71 @@
+---
+title: 设计过程 / 设计行为（designing）
+name_en: designing
+type: procedure
+sub_type: design_process
+tags:
+- 设计师式的认知方式（Designerly Ways of Knowing）
+- procedure
+- design_process
+sources:
+- citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
+  location: 设计师式的认知方式（Designerly Ways of Knowing）（行 115-139）
+  evidence_ref:
+    doc_id: 1982-cross-designerly-ways-of-knowing
+    source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
+    chapter_id: 1982-cross-designerly-ways-of-knowing
+    chunk_id: null
+created: '2026-11-17'
+updated: '2026-11-17'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-11-17'
+review_due: '2027-11-17'
+version: 1
+evidence_status: source_backed
+primary_domain: world-design-history
+primary_dimension: C
+primary_theme: C.1
+role_in_theme: procedure
+topic_memberships:
+- topic: topics/industrial-production-and-craft.md
+  role: procedure
+relations: []
+hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+---
+
+## 描述
+
+设计师解决问题的过程（解法聚焦、建构、迭代）
+
+## 核心内容
+
+- **原文别名**: designing; design process
+- **报告判定**: procedure（design_process）
+- **来源**: 正文 L115-L139
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_dimension: C
+- primary_theme: C.1
+- role_in_theme: procedure
+- topic_memberships: topics/industrial-production-and-craft.md（procedure）
+- scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+
+## 相关知识元
+
+- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+
+## 验证状态
+
+- evidence_status: source_backed
+- last_verified: 2026-11-17
+- no-data: 本条目仅基于单一来源（《世界设计史》第一卷设计师式的认知方式（Designerly Ways of Knowing）），未执行外部权威核验
+- limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
+
+## 参考文献
+
+1. Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。

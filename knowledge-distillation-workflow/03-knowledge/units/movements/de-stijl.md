@@ -26,6 +26,9 @@ tags:
 - movement / style / schoo
 - 边界例举
 - 第24章
+- 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
+- movement
+- design_movement
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
   location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
@@ -55,14 +58,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
     chapter_id: ch24-western-southern-europe
     chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
+  location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 11-11）
+  evidence_ref:
+    doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
+    chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: terms/art-deco.md
@@ -127,3 +137,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+5. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。

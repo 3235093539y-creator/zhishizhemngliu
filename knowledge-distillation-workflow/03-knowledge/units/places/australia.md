@@ -7,6 +7,9 @@ tags:
 - 联邦
 - 白澳政策
 - 进口替代
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- place
+- country，待口径
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
   location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 248-264）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
     chapter_id: ch31-commonwealth
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 61-61）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 253-253）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -65,7 +82,6 @@ verification_level: L1
 - role_in_theme: geographical_context
 - topic_memberships: topics/design-under-political-economy.md（geographical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [澳大利亚制造优先联盟（Australian Made Preference League）](../institutions/australian-made-preference-league.md)（包含：1924年成立的制造优先联盟，以白色大火车巡展推销国货）
@@ -86,3 +102,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+3. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

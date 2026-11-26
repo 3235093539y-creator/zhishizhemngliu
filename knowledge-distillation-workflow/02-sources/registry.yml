@@ -280,3 +280,27 @@ sources:
   independence_group: book_2020_margolin_whd2
   status: ingested
   added_date: '2026-11-17'
+- path: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
+  doc_id: 1982-cross-designerly-ways-of-knowing
+  citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.'
+  sha256: fba2980d0790e52d46173e8dde8cfae24020c2f98d23866c57589631dc0527ff
+  language: en
+  independence_group: paper_1982-cross-designerly-ways-of-knowing
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
+  doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+  citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).'
+  sha256: 908efa28c71474328ab55f830fc35aa754ec05950e3a85a4d7afc88e360941e9
+  language: en
+  independence_group: paper_2001-cross-designerly-ways-of-knowing-discipline-science
+  status: ingested
+  added_date: '2026-11-26'
+- path: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+  doc_id: 2009-lees-maffei-production-consumption-mediation
+  citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).
+  sha256: 2284b41a5c599e436e56c24956a77b409160b5ab7a6a0070d76a0c9e25273e37
+  language: en
+  independence_group: paper_2009-lees-maffei-production-consumption-mediation
+  status: ingested
+  added_date: '2026-11-26'

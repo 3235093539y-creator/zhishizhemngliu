@@ -22,6 +22,9 @@ tags:
 - 边界例举
 - 第19章
 - 第29章
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- place
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第19章。
   location: 第19章（分析文档 §15.1/§15.2；原文定位待补）
@@ -65,14 +68,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 39-39）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 73-73）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 disambiguation: place / polity
 relations:
@@ -126,3 +143,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+8. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

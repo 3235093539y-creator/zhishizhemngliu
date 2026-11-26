@@ -1,0 +1,26 @@
+{
+  "status": "applied",
+  "chapters": [
+    {
+      "doc_id": "1982-cross-designerly-ways-of-knowing",
+      "records": 69,
+      "new": 69,
+      "merged": 0,
+      "dangling": []
+    },
+    {
+      "doc_id": "2001-cross-designerly-ways-of-knowing-discipline-science",
+      "records": 115,
+      "new": 101,
+      "merged": 14,
+      "dangling": []
+    },
+    {
+      "doc_id": "2009-lees-maffei-production-consumption-mediation",
+      "records": 321,
+      "new": 291,
+      "merged": 30,
+      "dangling": []
+    }
+  ]
+}

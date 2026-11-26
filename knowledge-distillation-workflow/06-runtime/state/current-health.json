@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-17T21:58:12",
+  "timestamp": "2026-11-26T12:50:03",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,9 +12,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 6167,
-    "type_coverage": "16/17",
-    "base_type_coverage": "16/17",
+    "total_units": 6628,
+    "type_coverage": "17/17",
+    "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
     "deprecated_type_drift": 0,
     "hierarchy_version": "v1.0.0"
@@ -30,33 +30,33 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 6167,
-    "complete_assignments": 6167,
+    "total_units": 6628,
+    "complete_assignments": 6628,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "6167/6167",
-      "primary_dimension": "6167/6167",
-      "primary_theme": "6167/6167",
-      "topic_memberships": "6167/6167"
+      "primary_domain": "6628/6628",
+      "primary_dimension": "6628/6628",
+      "primary_theme": "6628/6628",
+      "topic_memberships": "6628/6628"
     }
   },
   "counts_by_type": {
-    "persons": 1469,
-    "institutions": 969,
-    "places": 764,
+    "persons": 1597,
+    "institutions": 983,
+    "places": 770,
     "polities": 576,
-    "works": 330,
-    "publications": 731,
-    "terms": 599,
-    "procedures": 198,
-    "events": 214,
+    "works": 335,
+    "publications": 855,
+    "terms": 705,
+    "procedures": 214,
+    "events": 225,
     "carriers": 4,
-    "devices": 135,
-    "periods": 20,
-    "movements": 145,
-    "genres": 0,
-    "symbols": 7,
-    "series": 4,
+    "devices": 137,
+    "periods": 35,
+    "movements": 159,
+    "genres": 13,
+    "symbols": 9,
+    "series": 9,
     "infrastructures": 2
   },
   "required_field_missing": {
@@ -144,6 +144,11 @@
       "tags": 0,
       "evidence_status": 0
     },
+    "genres": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
     "symbols": {
       "sub_type": 0,
       "tags": 0,
@@ -188,6 +193,10 @@
       },
       {
         "file": "03-knowledge/units/places/australia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/birmingham.md",
         "field": "modern_name"
       },
       {
@@ -3083,6 +3092,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/italy.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/jingdezhen.md",
         "field": "modern_name"
       },
@@ -3092,6 +3105,18 @@
       },
       {
         "file": "03-knowledge/units/places/lebanon.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/london.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/milan.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/milton-keynes.md",
         "field": "modern_name"
       },
       {
@@ -3123,6 +3148,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/uk.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/uruguay.md",
         "field": "modern_name"
       },
@@ -3136,40 +3165,40 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 739
+    "warning_count": 745
   },
   "type_body_coverage": {
     "person": {
-      "total": 1469,
+      "total": 1597,
       "coverage": {
-        "birth_death": "1/1469",
-        "nationality": "1/1469",
-        "occupation": "36/1469",
-        "contribution_scope": "25/1469",
-        "representative_works": "4/1469",
-        "associated_institutions": "0/1469"
+        "birth_death": "1/1597",
+        "nationality": "1/1597",
+        "occupation": "36/1597",
+        "contribution_scope": "25/1597",
+        "representative_works": "4/1597",
+        "associated_institutions": "0/1597"
       }
     },
     "institution": {
-      "total": 969,
+      "total": 983,
       "coverage": {
-        "official_name": "0/969",
-        "institution_type": "20/969",
-        "location": "4/969",
-        "active_period": "4/969",
-        "parent_institution": "0/969",
-        "collections": "1/969"
+        "official_name": "0/983",
+        "institution_type": "20/983",
+        "location": "4/983",
+        "active_period": "4/983",
+        "parent_institution": "0/983",
+        "collections": "1/983"
       }
     },
     "place": {
-      "total": 764,
+      "total": 770,
       "coverage": {
-        "modern_name": "7/764",
-        "historical_names": "0/764",
-        "coordinates": "0/764",
-        "spatial_scope": "7/764",
-        "administrative_context": "0/764",
-        "related_events": "0/764"
+        "modern_name": "7/770",
+        "historical_names": "0/770",
+        "coordinates": "0/770",
+        "spatial_scope": "7/770",
+        "administrative_context": "0/770",
+        "related_events": "0/770"
       }
     },
     "polity": {
@@ -3190,66 +3219,66 @@
       }
     },
     "work": {
-      "total": 330,
+      "total": 335,
       "coverage": {
-        "title_original": "0/330",
-        "creator": "11/330",
-        "year": "0/330",
-        "medium": "0/330",
-        "format": "0/330",
-        "collection": "0/330",
-        "image_assets": "0/330",
-        "visual_features": "0/330"
+        "title_original": "0/335",
+        "creator": "11/335",
+        "year": "0/335",
+        "medium": "0/335",
+        "format": "0/335",
+        "collection": "0/335",
+        "image_assets": "0/335",
+        "visual_features": "0/335"
       }
     },
     "publication": {
-      "total": 731,
+      "total": 855,
       "coverage": {
-        "title_original": "1/731",
-        "author": "25/731",
-        "publication_year": "6/731",
-        "publisher": "10/731",
-        "doi": "0/731",
-        "isbn": "0/731",
-        "worldcat": "0/731",
-        "archive_url": "0/731",
-        "edition": "0/731"
+        "title_original": "1/855",
+        "author": "25/855",
+        "publication_year": "6/855",
+        "publisher": "10/855",
+        "doi": "0/855",
+        "isbn": "0/855",
+        "worldcat": "0/855",
+        "archive_url": "0/855",
+        "edition": "0/855"
       }
     },
     "term": {
-      "total": 599,
+      "total": 705,
       "coverage": {
-        "term_original": "11/599",
-        "name_zh": "11/599",
-        "definition": "12/599",
-        "scope_note": "1/599",
-        "broader_terms": "0/599",
-        "narrower_terms": "0/599",
-        "related_terms": "2/599"
+        "term_original": "11/705",
+        "name_zh": "11/705",
+        "definition": "12/705",
+        "scope_note": "1/705",
+        "broader_terms": "0/705",
+        "narrower_terms": "0/705",
+        "related_terms": "2/705"
       }
     },
     "procedure": {
-      "total": 198,
+      "total": 214,
       "coverage": {
-        "action_name": "0/198",
-        "steps": "0/198",
-        "inputs": "0/198",
-        "outputs": "0/198",
-        "constraints": "0/198",
-        "example_works": "0/198",
-        "historical_context": "0/198"
+        "action_name": "0/214",
+        "steps": "0/214",
+        "inputs": "0/214",
+        "outputs": "0/214",
+        "constraints": "0/214",
+        "example_works": "0/214",
+        "historical_context": "0/214"
       }
     },
     "event": {
-      "total": 214,
+      "total": 225,
       "coverage": {
-        "date": "15/214",
-        "location": "8/214",
-        "participants": "1/214",
-        "cause": "1/214",
-        "result": "11/214",
-        "associated_works": "0/214",
-        "source_basis": "0/214"
+        "date": "15/225",
+        "location": "8/225",
+        "participants": "1/225",
+        "cause": "1/225",
+        "result": "11/225",
+        "associated_works": "0/225",
+        "source_basis": "0/225"
       }
     },
     "carrier": {
@@ -3263,53 +3292,62 @@
       }
     },
     "device": {
-      "total": 135,
+      "total": 137,
       "coverage": {
-        "device_type": "0/135",
-        "inventor": "0/135",
-        "year": "0/135",
-        "power_source": "0/135",
-        "related_works": "0/135"
+        "device_type": "0/137",
+        "inventor": "0/137",
+        "year": "0/137",
+        "power_source": "0/137",
+        "related_works": "0/137"
       }
     },
     "period": {
-      "total": 20,
+      "total": 35,
       "coverage": {
-        "period_type": "0/20",
-        "start_year": "0/20",
-        "end_year": "0/20",
-        "region": "0/20",
-        "related_events": "0/20"
+        "period_type": "0/35",
+        "start_year": "0/35",
+        "end_year": "0/35",
+        "region": "0/35",
+        "related_events": "0/35"
       }
     },
     "movement": {
-      "total": 145,
+      "total": 159,
       "coverage": {
-        "movement_type": "0/145",
-        "period_active": "0/145",
-        "key_persons": "0/145",
-        "key_works": "0/145",
-        "key_publications": "0/145"
+        "movement_type": "0/159",
+        "period_active": "0/159",
+        "key_persons": "0/159",
+        "key_works": "0/159",
+        "key_publications": "0/159"
+      }
+    },
+    "genre": {
+      "total": 13,
+      "coverage": {
+        "genre_type": "0/13",
+        "medium": "0/13",
+        "typical_length": "0/13",
+        "examples": "0/13"
       }
     },
     "symbol": {
-      "total": 7,
+      "total": 9,
       "coverage": {
-        "symbol_type": "1/7",
-        "creator": "1/7",
-        "year": "1/7",
-        "owner": "1/7",
-        "visual_features": "1/7"
+        "symbol_type": "1/9",
+        "creator": "1/9",
+        "year": "1/9",
+        "owner": "1/9",
+        "visual_features": "1/9"
       }
     },
     "series": {
-      "total": 4,
+      "total": 9,
       "coverage": {
-        "series_type": "0/4",
-        "start_year": "0/4",
-        "end_year": "0/4",
-        "organizer": "0/4",
-        "editions": "0/4"
+        "series_type": "0/9",
+        "start_year": "0/9",
+        "end_year": "0/9",
+        "organizer": "0/9",
+        "editions": "0/9"
       }
     },
     "infrastructure": {
@@ -7057,6 +7095,10 @@
       "periods/ch36-period-645.md",
       "periods/ch36-period-649.md"
     ],
+    "paper-period": [
+      "periods/paper-period-289.md",
+      "periods/paper-period-290.md"
+    ],
     "ch08-movement": [
       "movements/ch08-movement-461.md",
       "movements/ch08-movement-462.md",
@@ -7206,13 +7248,13 @@
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 139,
+    "duplicate_basenames": 140,
     "duplicates_with_disambiguation": 0,
-    "duplicates_without_disambiguation": 3589
+    "duplicates_without_disambiguation": 3591
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 139,
+    "duplicate_basename_groups": 140,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -7232,9 +7274,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 6165,
+    "sources_with_evidence_ref": 6626,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 6063,
+    "evidence_ref_resolvable": 6524,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -7272,7 +7314,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 39,
+    "total_chapters": 42,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -7282,7 +7324,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 39,
+    "total_chapters": 42,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -7291,14 +7333,38 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 39,
+    "total_packages": 42,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 39,
+    "accepted_with_findings": 42,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "04-processing/1982-cross-designerly-ways-of-knowing",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:b127a06ea5be3f99033e4710f9b4b2644d885ddcc3e1185f6b781a802a1da404",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2001-cross-designerly-ways-of-knowing-discipline-science",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:6766fa057e76d81f26d794c3a329b6c3f4ff0a0d64368d5ab75e8cb9458f3e8f",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2009-lees-maffei-production-consumption-mediation",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:e76f0432878e13732aec7d4d78d6ba83c2b709fc01e8eae2b62ee7682d3f6f42",
+        "omission_count": 0,
+        "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
       {
         "package": "04-processing/2020-margolin-whd1-ch01-prehistory",
         "reread_status": "accepted_with_findings",
@@ -7626,54 +7692,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1469,
+      "total": 1597,
       "coverage": {
-        "name_original": "1469/1469",
-        "language_original": "1468/1469",
-        "name_zh": "1469/1469",
-        "translation_status": "1468/1469"
+        "name_original": "1597/1597",
+        "language_original": "1596/1597",
+        "name_zh": "1597/1597",
+        "translation_status": "1596/1597"
       }
     },
     "institutions": {
-      "total": 969,
+      "total": 983,
       "coverage": {
-        "name_original": "958/969",
-        "language_original": "958/969",
-        "name_zh": "958/969",
-        "translation_status": "958/969"
+        "name_original": "972/983",
+        "language_original": "972/983",
+        "name_zh": "972/983",
+        "translation_status": "972/983"
       }
     },
     "works": {
-      "total": 330,
+      "total": 335,
       "coverage": {
-        "title_original": "321/330",
-        "language_original": "321/330",
-        "name_zh": "321/330"
+        "title_original": "326/335",
+        "language_original": "326/335",
+        "name_zh": "326/335"
       }
     },
     "publications": {
-      "total": 731,
+      "total": 855,
       "coverage": {
-        "title_original": "723/731",
-        "language_original": "723/731",
-        "name_zh": "723/731"
+        "title_original": "847/855",
+        "language_original": "847/855",
+        "name_zh": "847/855"
       }
     },
     "terms": {
-      "total": 599,
+      "total": 705,
       "coverage": {
-        "term_original": "579/599",
-        "language_original": "0/599",
-        "name_zh": "579/599",
-        "translation_status": "579/599"
+        "term_original": "685/705",
+        "language_original": "0/705",
+        "name_zh": "685/705",
+        "translation_status": "685/705"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 4098,
-    "indexed": 4098,
-    "declared_total": 4098,
+    "expected": 4475,
+    "indexed": 4475,
+    "declared_total": 4475,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -7681,9 +7747,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 12536,
+    "relation_index_total": 13215,
     "explicit_relation_count": 1344,
-    "inferred_relation_count": 11192,
+    "inferred_relation_count": 11871,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -7742,34 +7808,44 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 6167,
+    "total_units": 6628,
     "source_count_distribution": {
-      "multi_source": 375,
-      "single_source": 5790,
+      "multi_source": 633,
+      "single_source": 5993,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 6161
+      "medium": 6622
     },
     "consensus_distribution": {
-      "tentative": 6167
+      "tentative": 6628
     },
     "evidence_status_distribution": {
-      "partially_verified": 104,
-      "source_backed": 6058,
+      "partially_verified": 109,
+      "source_backed": 6514,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 937,
+      "count": 1065,
       "sample": [
         "persons/king-minos.md",
         "publications/a-h.md",
         "publications/abou-naddara.md",
+        "publications/age-of-homespun.md",
+        "publications/analysing-design-activity.md",
         "publications/as-aventuras-de-nho-quim.md",
         "publications/as-aventuras-de-ze-caipora.md",
+        "publications/as-long-as-it-s-pink.md",
+        "publications/avant-garde-design-and-the-law.md",
         "publications/berhanena-salam.md",
+        "publications/better-legs.md",
+        "publications/beyond-the-object-in-design.md",
+        "publications/beyond-the-pale.md",
+        "publications/birth-of-a-consumer-society.md",
+        "publications/buy-this-book.md",
         "publications/cabriao.md",
+        "publications/captains-of-consciousness.md",
         "publications/ch08-publication-244.md",
         "publications/ch08-publication-245.md",
         "publications/ch08-publication-246.md",
@@ -7777,17 +7853,7 @@
         "publications/ch08-publication-248.md",
         "publications/ch08-publication-253.md",
         "publications/ch08-publication-254.md",
-        "publications/ch08-publication-255.md",
-        "publications/ch08-publication-256.md",
-        "publications/ch08-publication-257.md",
-        "publications/ch08-publication-263.md",
-        "publications/ch08-publication-264.md",
-        "publications/ch08-publication-265.md",
-        "publications/ch08-publication-269.md",
-        "publications/ch08-publication-270.md",
-        "publications/ch08-publication-271.md",
-        "publications/ch08-publication-272.md",
-        "publications/ch08-publication-273.md"
+        "publications/ch08-publication-255.md"
       ]
     },
     "candidate_debt": {
@@ -7813,8 +7879,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 5790,
-      "tentative_units": 6167,
+      "single_source_units": 5993,
+      "tentative_units": 6628,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -7827,9 +7893,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 244,
-    "duplicate_titles": 0,
-    "cross_type_same_name": 23,
+    "title_format_issues": 289,
+    "duplicate_titles": 4,
+    "cross_type_same_name": 40,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -7837,7 +7903,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 6167,
-    "total_findings": 267
+    "total_files": 6628,
+    "total_findings": 333
   }
 }

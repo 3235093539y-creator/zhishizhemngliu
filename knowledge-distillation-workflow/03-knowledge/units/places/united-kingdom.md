@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/industrial-production-and-craft.md
   role: geographical_context
+- topic: topics/design-under-political-economy.md
+  role: geographical_context
 hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 sub_type: country
 tags:
@@ -22,6 +24,9 @@ tags:
 - 边界例举
 - 第10章
 - 第19章
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- place
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第10章。
   location: 第10章（分析文档 §15.1/§15.2；原文定位待补）
@@ -65,14 +70,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 33-43）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 39-39）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 disambiguation: place / polity
 relations:
@@ -105,7 +124,7 @@ relations:
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: geographical_context
-- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）
+- topic_memberships: topics/empires-colonies-and-nation-states.md（geographical_context）；topics/industrial-production-and-craft.md（geographical_context）；topics/design-under-political-economy.md（geographical_context）
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -126,3 +145,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第32章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 6. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+8. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。

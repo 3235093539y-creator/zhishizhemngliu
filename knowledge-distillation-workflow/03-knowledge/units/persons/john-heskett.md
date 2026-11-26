@@ -2,11 +2,14 @@
 title: 约翰·赫斯克特（John Heskett）
 name_en: John Heskett
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 设计史教材
 - 武器与设计
-- "外部补足"
+- 外部补足
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 31-31）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 83-83）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -48,7 +58,7 @@ name_original: John Heskett
 language_original: en
 name_zh: 约翰·赫斯克特
 aliases:
-- "约翰·海斯科特"
+- 约翰·海斯科特
 translation_status: source_established
 ---
 ## 描述
@@ -69,7 +79,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [克莱夫·迪尔洛特](clive-dilnot.md)：Heskett 文选的编者。
@@ -93,3 +102,4 @@ translation_status: source_established
 2. Design Indaba. "John Heskett." Accessed 2026-11-11. https://www.designindaba.com/profiles/john-heskett.
 3. Heskett, John. *Industrial Design*. 1980.
 4. Heskett, John. *Toothpicks and Logos: Design in Everyday Life*. 2002.
+3. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
