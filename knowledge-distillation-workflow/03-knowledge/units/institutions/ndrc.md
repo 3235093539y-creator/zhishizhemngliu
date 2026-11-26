@@ -38,6 +38,7 @@ name_original: NDRC
 language_original: en
 name_zh: 国家发展改革委员会
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 国家发展改革委员会（NDRC）；与同组 ndrc-2（NDRC 成立） 不是同一对象。"
 ---
 
 ## 描述

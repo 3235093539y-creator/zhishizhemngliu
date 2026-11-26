@@ -38,6 +38,7 @@ name_original: IBM
 language_original: en
 name_zh: IBM
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 IBM；与同组 ibm-2（institution（IBM）） 不是同一对象。"
 ---
 
 ## 描述

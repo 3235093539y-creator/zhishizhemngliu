@@ -38072,39 +38072,6 @@
       "hierarchy_scope_note": "A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "institutions:lm",
-      "title": "“LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”",
-      "name_en": "LM",
-      "type": "institution",
-      "type_zh": "机构",
-      "color": "#8B5CF6",
-      "tags": [
-        "第36章",
-        "institution",
-        "原文“LM”系“电影（映画）”的误译，不是机构名；只保留确有专名的电影公司（松竹、日活、东宝、松岛电影院）"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "原文“LM”系“电影（映画）”的误译，不是机构名；只保留确有专名的电影公司（松竹、日活、东宝、松岛电影院）",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "“LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”",
-      "path": "institutions/lm.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_institution",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_institution"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "institutions:lockheed",
       "title": "洛克希德公司（Lockheed）",
       "name_en": "Lockheed",
@@ -46654,45 +46621,6 @@
         {
           "topic": "topics/industrial-production-and-craft.md",
           "role": "key_institution"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "institutions:term-6",
-      "title": "“政府印刷所”（term）",
-      "name_en": "term",
-      "type": "institution",
-      "type_zh": "机构",
-      "color": "#8B5CF6",
-      "tags": [
-        "第14章",
-        "institution",
-        "泛称 → term",
-        "第16章",
-        "person"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "泛称 → term",
-      "source_count": "4",
-      "evidence_status": "source_backed",
-      "description": "“政府印刷所”（term）",
-      "path": "institutions/term-6.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_institution",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_institution"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_person"
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
@@ -56821,7 +56749,7 @@
     {
       "id": "periods:late-2",
       "title": "1980 年代末（late 1980s）",
-      "name_en": "late",
+      "name_en": "late 1980s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -56854,7 +56782,7 @@
     {
       "id": "periods:late",
       "title": "19 世纪末（late 19th century）",
-      "name_en": "late",
+      "name_en": "late 19th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57315,8 +57243,8 @@
     },
     {
       "id": "periods:the-2",
-      "title": "1960 年代（1960s）（the）",
-      "name_en": "the",
+      "title": "1960 年代（1960s）",
+      "name_en": "1960s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57348,8 +57276,8 @@
     },
     {
       "id": "periods:the-3",
-      "title": "1970 年代（1970s）（the）",
-      "name_en": "the",
+      "title": "1970 年代（1970s）",
+      "name_en": "1970s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57381,8 +57309,8 @@
     },
     {
       "id": "periods:the-4",
-      "title": "1980 年代（1980s）（the）",
-      "name_en": "the",
+      "title": "1980 年代（1980s）",
+      "name_en": "1980s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57414,8 +57342,8 @@
     },
     {
       "id": "periods:the-5",
-      "title": "1990 年代（1990s）（the）",
-      "name_en": "the",
+      "title": "1990 年代（1990s）",
+      "name_en": "1990s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57447,8 +57375,8 @@
     },
     {
       "id": "periods:the-6",
-      "title": "2000 年代（2000s）（the）",
-      "name_en": "the",
+      "title": "2000 年代（2000s）",
+      "name_en": "2000s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -57480,8 +57408,8 @@
     },
     {
       "id": "periods:the",
-      "title": "1920 年代（1920s）（the）",
-      "name_en": "the",
+      "title": "1920 年代（1920s）",
+      "name_en": "1920s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -75249,7 +75177,7 @@
     {
       "id": "persons:fran-2",
       "title": "弗朗西斯·迪多（Fran）",
-      "name_en": "Fran",
+      "name_en": "Francis Didot",
       "type": "person",
       "type_zh": "人物",
       "color": "#3B82F6",
@@ -75282,7 +75210,7 @@
     {
       "id": "persons:fran-3",
       "title": "弗朗西斯·安布鲁瓦兹·迪多（Fran）",
-      "name_en": "Fran",
+      "name_en": "Francis Ambrose Didot",
       "type": "person",
       "type_zh": "人物",
       "color": "#3B82F6",
@@ -75315,7 +75243,7 @@
     {
       "id": "persons:fran",
       "title": "弗朗索瓦·布歇（Fran）",
-      "name_en": "Fran",
+      "name_en": "François Boucher",
       "type": "person",
       "type_zh": "人物",
       "color": "#3B82F6",
@@ -108363,45 +108291,6 @@
         }
       ],
       "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "persons:term",
-      "title": "塞尔维亚民族主义者（term）",
-      "name_en": "term",
-      "type": "person",
-      "type_zh": "人物",
-      "color": "#3B82F6",
-      "tags": [
-        "第19章",
-        "person",
-        "other",
-        "第36章",
-        "institution"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "other",
-      "source_count": "3",
-      "evidence_status": "source_backed",
-      "description": "塞尔维亚民族主义者（term）",
-      "path": "persons/term.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_person",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_person"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_institution"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "persons:terry-smith",
@@ -160703,39 +160592,6 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-    },
-    {
-      "id": "polities:lm-2",
-      "title": "电影（“LM”）",
-      "name_en": "LM",
-      "type": "polity",
-      "type_zh": "政治实体",
-      "color": "#84CC16",
-      "tags": [
-        "第36章",
-        "polity",
-        "原文“LM 工作室”“LM 海报”"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "原文“LM 工作室”“LM 海报”",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "系“电影（映画）”误译，不是实体；相关专名机构见松竹、日活、东宝",
-      "path": "polities/lm-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "historical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "polities:mission",
@@ -260988,15 +260844,15 @@
     ]
   },
   "stats": {
-    "total_nodes": 7313,
+    "total_nodes": 7309,
     "total_links": 1947,
-    "relation_index_total": 14289,
-    "skipped_non_unit_relations": 12342,
+    "relation_index_total": 14279,
+    "skipped_non_unit_relations": 12332,
     "by_type": {
-      "person": 1718,
-      "institution": 1078,
+      "person": 1717,
+      "institution": 1076,
       "place": 819,
-      "polity": 580,
+      "polity": 579,
       "work": 348,
       "publication": 1026,
       "term": 826,
@@ -261012,10 +260868,10 @@
       "symbol": 9
     },
     "hierarchy": {
-      "domain_assigned": 7313,
-      "dimension_assigned": 7313,
-      "theme_assigned": 7313,
-      "topic_assigned": 7313
+      "domain_assigned": 7309,
+      "dimension_assigned": 7309,
+      "theme_assigned": 7309,
+      "topic_assigned": 7309
     },
     "structure_nodes": {
       "domains": 1,

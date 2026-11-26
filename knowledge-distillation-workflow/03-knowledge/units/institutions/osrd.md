@@ -38,6 +38,7 @@ name_original: OSRD
 language_original: en
 name_zh: 科学研究与发展局
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 科学研究与发展局（OSRD）；与同组 osrd-2（OSRD 成立） 不是同一对象。"
 ---
 
 ## 描述

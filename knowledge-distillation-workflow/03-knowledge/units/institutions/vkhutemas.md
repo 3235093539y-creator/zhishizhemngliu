@@ -38,6 +38,7 @@ name_original: Vkhutemas
 language_original: en
 name_zh: 莫斯科高等艺术暨技术学院
 translation_status: source_established
+disambiguation: "同名异指：本卡为 莫斯科高等艺术暨技术学院（Vkhutemas）；同组另有 vkhutemas-2（Vkhutemas 建立法令）；vkhutemas-3（Vkhutemas 关闭），不是同一对象。"
 ---
 
 ## 描述

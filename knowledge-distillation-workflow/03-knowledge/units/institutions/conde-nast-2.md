@@ -38,6 +38,7 @@ name_original: Condé Nast
 language_original: en
 name_zh: 康泰纳仕出版集团
 translation_status: source_established
+disambiguation: "同名异指：本卡为 康泰纳仕出版集团（Condé Nast）；同组另有 conde-nast（康泰·纳仕（Condé Nast）），不是同一对象。"
 ---
 
 ## 描述

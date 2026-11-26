@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: IBM
 name_zh: institution
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 institution（IBM）；与同组 ibm（IBM） 不是同一对象。"
 ---
 
 ## 描述

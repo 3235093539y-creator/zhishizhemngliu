@@ -1,5 +1,5 @@
 generated: '2026-11-26'
-total: 4996
+total: 4993
 index:
 - slug: persons/a-a-balkema
   type: persons
@@ -3183,19 +3183,19 @@ index:
   language_original: en
 - slug: persons/fran-2
   type: persons
-  name_en: Fran
+  name_en: '"Francis Didot"'
   title: 弗朗西斯·迪多（Fran）
   name_original: Fran
   language_original: en
 - slug: persons/fran-3
   type: persons
-  name_en: Fran
+  name_en: '"Francis Ambrose Didot"'
   title: 弗朗西斯·安布鲁瓦兹·迪多（Fran）
   name_original: Fran
   language_original: en
 - slug: persons/fran
   type: persons
-  name_en: Fran
+  name_en: '"François Boucher"'
   title: 弗朗索瓦·布歇（Fran）
   name_original: Fran
   language_original: en
@@ -9139,12 +9139,6 @@ index:
   title: 陶元庆（Tao Yuanqing）
   name_original: 陶元庆
   language_original: zh
-- slug: persons/term
-  type: persons
-  name_en: term
-  title: 塞尔维亚民族主义者（term）
-  name_original: term
-  language_original: en
 - slug: persons/terry-smith
   type: persons
   name_en: Terry Smith
@@ -27787,12 +27781,6 @@ index:
   title: 略特哈艺术学院（Llotja）
   name_original: Llotja
   language_original: en
-- slug: institutions/lm
-  type: institutions
-  name_en: LM
-  title: “LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”
-  name_original: LM
-  language_original: en
 - slug: institutions/lockheed
   type: institutions
   name_en: Lockheed
@@ -29340,12 +29328,6 @@ index:
   name_en: Tennessee Valley Authority
   title: 田纳西河谷管理局（Tennessee Valley Authority）
   name_original: Tennessee Valley Authority
-  language_original: en
-- slug: institutions/term-6
-  type: institutions
-  name_en: term
-  title: “政府印刷所”（term）
-  name_original: term
   language_original: en
 - slug: institutions/thames-ironworks
   type: institutions

@@ -38,6 +38,7 @@ name_original: Henry Kaiser
 language_original: en
 name_zh: 亨利·凯泽工程公司
 translation_status: source_established
+disambiguation: "同名异指：本卡为 亨利·凯泽工程公司（Henry Kaiser）；同组另有 henry-kaiser（亨利·凯泽（Henry Kaiser）），不是同一对象。"
 ---
 
 ## 描述

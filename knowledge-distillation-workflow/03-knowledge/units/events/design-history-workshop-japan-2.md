@@ -35,6 +35,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名异指：本卡为 日本设计史研究会成立（Design History Workshop Japan）；同组另有 design-history-workshop-japan（日本设计史研究会（Design History Workshop Japan）），不是同一对象。"
 ---
 
 ## 描述

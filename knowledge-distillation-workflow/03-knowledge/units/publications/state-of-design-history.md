@@ -46,6 +46,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: State of Design History
 language_original: en
 name_zh: '〈The State of Design History, Part I: Mapping the Field〉'
+disambiguation: "同名异指：本卡为 〈The State of Design History, Part I: Mapping the Field〉；同组另有 state-of-design-history-2（〈The State of Design History, Part II: Problems and Possibilities〉），不是同一对象。"
 ---
 
 ## 描述

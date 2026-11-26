@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-26 13:46
+> Snapshot: 2026-11-26 17:01
 > Structural health: 93/130
-> Knowledge units: 7313
+> Knowledge units: 7309
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -37,16 +37,16 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 394 findings | open |
-| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 48 findings | open |
+| P2-CONTENT-TITLE | title format issue | 393 findings | open |
+| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 46 findings | open |
 | P2-RUNTIME-EPHEMERAL | ephemeral runtime residue remains | 1 files | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 6263 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 7313 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 6261 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 7309 | research_debt |
 | RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)

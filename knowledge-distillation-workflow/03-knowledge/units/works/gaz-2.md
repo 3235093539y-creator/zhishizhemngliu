@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: GAZ
 language_original: en
 name_zh: GAZ-64
+disambiguation: "同名缩写/字段相近：本卡为 GAZ-64；与同组 gaz（高尔基汽车厂（GAZ））；gaz-3（GAZ-67） 不是同一对象。"
 ---
 
 ## 描述

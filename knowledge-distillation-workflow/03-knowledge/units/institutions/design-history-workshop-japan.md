@@ -39,6 +39,7 @@ name_original: Design History Workshop Japan
 language_original: en
 name_zh: 日本设计史研究会
 translation_status: source_established
+disambiguation: "同名异指：本卡为 日本设计史研究会（Design History Workshop Japan）；同组另有 design-history-workshop-japan-2（日本设计史研究会成立（Design History Workshop Japan）），不是同一对象。"
 ---
 
 ## 描述

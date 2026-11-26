@@ -38,6 +38,7 @@ name_original: GAZ
 language_original: en
 name_zh: 高尔基汽车厂
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 高尔基汽车厂（GAZ）；与同组 gaz-2（GAZ-64）；gaz-3（GAZ-67） 不是同一对象。"
 ---
 
 ## 描述

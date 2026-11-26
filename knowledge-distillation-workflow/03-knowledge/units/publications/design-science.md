@@ -70,6 +70,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Design Science
 language_original: en
 name_zh: 《Design Science》
+disambiguation: "同名异指：本卡为 《Design Science》；同组另有 design-science-2（设计科学（design science）），不是同一对象。"
 ---
 
 ## 描述

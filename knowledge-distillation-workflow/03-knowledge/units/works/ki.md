@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Ki
 language_original: en
 name_zh: 川崎 Ki-45 屠龙
+disambiguation: "同名缩写/字段相近：本卡为 川崎 Ki-45 屠龙；与同组 ki-2（川崎 Ki-48） 不是同一对象。"
 ---
 
 ## 描述

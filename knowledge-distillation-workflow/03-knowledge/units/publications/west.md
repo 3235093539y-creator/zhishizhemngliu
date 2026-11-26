@@ -38,6 +38,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: West
 language_original: en
 name_zh: '《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》'
+disambiguation: "同名缩写/字段相近：本卡为 《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》；与同组 west-2（《West 86th St》创刊/改版） 不是同一对象。"
 ---
 
 ## 描述

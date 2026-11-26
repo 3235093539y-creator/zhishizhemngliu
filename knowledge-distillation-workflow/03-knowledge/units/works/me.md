@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Me
 language_original: en
 name_zh: 梅塞施密特 Me-262
+disambiguation: "同名缩写/字段相近：本卡为 梅塞施密特 Me-262；与同组 me-2（Me-262 样机制造） 不是同一对象。"
 ---
 
 ## 描述

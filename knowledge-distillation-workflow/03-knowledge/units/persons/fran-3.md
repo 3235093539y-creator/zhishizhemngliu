@@ -1,6 +1,6 @@
 ---
 title: 弗朗西斯·安布鲁瓦兹·迪多（Fran）
-name_en: Fran
+name_en: "Francis Ambrose Didot"
 type: person
 sub_type: other
 tags:
@@ -38,6 +38,7 @@ name_original: Fran
 language_original: en
 name_zh: 弗朗西斯·安布鲁瓦兹·迪多
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 弗朗西斯·安布鲁瓦兹·迪多（Fran）；与同组 fran-2（弗朗西斯·迪多（Fran））；fran（弗朗索瓦·布歇（Fran）） 不是同一对象。"
 ---
 
 ## 描述

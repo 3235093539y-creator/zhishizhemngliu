@@ -1,6 +1,6 @@
 ---
-title: 2000 年代（2000s）（the）
-name_en: the
+title: "2000 年代（2000s）"
+name_en: "2000s"
 type: period
 sub_type: decade
 tags:
@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名缩写/字段相近：本卡为 2000 年代（2000s）（the）；与同组 the-2（1960 年代（1960s）（the））；the-3（1970 年代（1970s）（the））；the-4（1980 年代（1980s）（the））；the-5（1990 年代（1990s）（the））；the（1920 年代（1920s）（the）） 不是同一对象。"
 ---
 
 ## 描述

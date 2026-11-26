@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T13:46:27",
+  "timestamp": "2026-11-26T17:01:32",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 7313,
+    "total_units": 7309,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,21 +30,21 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 7313,
-    "complete_assignments": 7313,
+    "total_units": 7309,
+    "complete_assignments": 7309,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "7313/7313",
-      "primary_dimension": "7313/7313",
-      "primary_theme": "7313/7313",
-      "topic_memberships": "7313/7313"
+      "primary_domain": "7309/7309",
+      "primary_dimension": "7309/7309",
+      "primary_theme": "7309/7309",
+      "topic_memberships": "7309/7309"
     }
   },
   "counts_by_type": {
-    "persons": 1718,
-    "institutions": 1078,
+    "persons": 1717,
+    "institutions": 1076,
     "places": 819,
-    "polities": 580,
+    "polities": 579,
     "works": 348,
     "publications": 1026,
     "terms": 826,
@@ -3365,25 +3365,25 @@
   },
   "type_body_coverage": {
     "person": {
-      "total": 1718,
+      "total": 1717,
       "coverage": {
-        "birth_death": "1/1718",
-        "nationality": "1/1718",
-        "occupation": "36/1718",
-        "contribution_scope": "25/1718",
-        "representative_works": "4/1718",
-        "associated_institutions": "0/1718"
+        "birth_death": "1/1717",
+        "nationality": "1/1717",
+        "occupation": "36/1717",
+        "contribution_scope": "25/1717",
+        "representative_works": "4/1717",
+        "associated_institutions": "0/1717"
       }
     },
     "institution": {
-      "total": 1078,
+      "total": 1076,
       "coverage": {
-        "official_name": "0/1078",
-        "institution_type": "20/1078",
-        "location": "4/1078",
-        "active_period": "4/1078",
-        "parent_institution": "0/1078",
-        "collections": "1/1078"
+        "official_name": "0/1076",
+        "institution_type": "20/1076",
+        "location": "4/1076",
+        "active_period": "4/1076",
+        "parent_institution": "0/1076",
+        "collections": "1/1076"
       }
     },
     "place": {
@@ -3398,20 +3398,20 @@
       }
     },
     "polity": {
-      "total": 580,
+      "total": 579,
       "coverage": {
-        "polity_type": "2/580",
-        "period_active": "2/580",
-        "capital": "1/580",
-        "territory": "1/580",
-        "government_form": "1/580",
-        "sovereignty": "0/580",
-        "ruling_house": "0/580",
-        "predecessor": "0/580",
-        "successor": "0/580",
-        "related_peoples": "0/580",
-        "related_places": "0/580",
-        "related_events": "0/580"
+        "polity_type": "2/579",
+        "period_active": "2/579",
+        "capital": "1/579",
+        "territory": "1/579",
+        "government_form": "1/579",
+        "sovereignty": "0/579",
+        "ruling_house": "0/579",
+        "predecessor": "0/579",
+        "successor": "0/579",
+        "related_peoples": "0/579",
+        "related_places": "0/579",
+        "related_events": "0/579"
       }
     },
     "work": {
@@ -7471,9 +7471,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 7311,
+    "sources_with_evidence_ref": 7307,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 7209,
+    "evidence_ref_resolvable": 7205,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -7929,21 +7929,21 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1718,
+      "total": 1717,
       "coverage": {
-        "name_original": "1718/1718",
-        "language_original": "1717/1718",
-        "name_zh": "1718/1718",
-        "translation_status": "1717/1718"
+        "name_original": "1717/1717",
+        "language_original": "1716/1717",
+        "name_zh": "1717/1717",
+        "translation_status": "1716/1717"
       }
     },
     "institutions": {
-      "total": 1078,
+      "total": 1076,
       "coverage": {
-        "name_original": "1067/1078",
-        "language_original": "1067/1078",
-        "name_zh": "1067/1078",
-        "translation_status": "1067/1078"
+        "name_original": "1065/1076",
+        "language_original": "1065/1076",
+        "name_zh": "1065/1076",
+        "translation_status": "1065/1076"
       }
     },
     "works": {
@@ -7974,9 +7974,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 4996,
-    "indexed": 4996,
-    "declared_total": 4996,
+    "expected": 4993,
+    "indexed": 4993,
+    "declared_total": 4993,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -7984,9 +7984,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 14289,
+    "relation_index_total": 14279,
     "explicit_relation_count": 1344,
-    "inferred_relation_count": 12945,
+    "inferred_relation_count": 12935,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -8045,22 +8045,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 7313,
+    "total_units": 7309,
     "source_count_distribution": {
-      "multi_source": 1048,
-      "single_source": 6263,
+      "multi_source": 1046,
+      "single_source": 6261,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 7307
+      "medium": 7303
     },
     "consensus_distribution": {
-      "tentative": 7313
+      "tentative": 7309
     },
     "evidence_status_distribution": {
       "partially_verified": 109,
-      "source_backed": 7199,
+      "source_backed": 7195,
       "unverified": 5
     },
     "isolated_units": {
@@ -8116,8 +8116,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 6263,
-      "tentative_units": 7313,
+      "single_source_units": 6261,
+      "tentative_units": 7309,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -8130,9 +8130,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 394,
+    "title_format_issues": 393,
     "duplicate_titles": 0,
-    "cross_type_same_name": 48,
+    "cross_type_same_name": 46,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -8140,7 +8140,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 7313,
-    "total_findings": 442
+    "total_files": 7309,
+    "total_findings": 439
   }
 }

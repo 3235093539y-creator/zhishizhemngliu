@@ -38,6 +38,7 @@ name_original: MIT
 language_original: en
 name_zh: 麻省理工学院
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 麻省理工学院（MIT）；与同组 mit-2（1999 年 MIT 设计思维研究会议） 不是同一对象。"
 ---
 
 ## 描述

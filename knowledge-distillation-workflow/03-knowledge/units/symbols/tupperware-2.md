@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名异指：本卡为 特百惠（Tupperware）；同组另有 tupperware（《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）），不是同一对象。"
 ---
 
 ## 描述

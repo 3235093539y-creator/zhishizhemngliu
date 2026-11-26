@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名缩写/字段相近：本卡为 Design+Research 研讨会（Design+Research Symposium）；与同组 design-3（设计研究学会 1980 年会议（Design:Science:Method））；design（《Design:Science:Method》） 不是同一对象。"
 ---
 
 ## 描述

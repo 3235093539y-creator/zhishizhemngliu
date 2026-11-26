@@ -44,6 +44,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: 'Tupperware: the Promise of Plastic in 1950s America'
 language_original: en
 name_zh: 《特百惠：1950 年代美国的塑料承诺》
+disambiguation: "同名异指：本卡为 《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）；同组另有 tupperware-2（特百惠（Tupperware）），不是同一对象。"
 ---
 
 ## 描述

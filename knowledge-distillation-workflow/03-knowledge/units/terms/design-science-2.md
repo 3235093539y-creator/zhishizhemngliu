@@ -44,6 +44,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design science
 name_zh: 设计科学
 translation_status: source_established
+disambiguation: "同名异指：本卡为 设计科学（design science）；同组另有 design-science（《Design Science》），不是同一对象。"
 ---
 
 ## 描述

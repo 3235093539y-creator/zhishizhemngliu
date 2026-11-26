@@ -6882,12 +6882,6 @@
   "name_en": "Llotja"
  },
  {
-  "path": "institutions/lm.md",
-  "type": "institution",
-  "title": "“LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”",
-  "name_en": "LM"
- },
- {
   "path": "institutions/lockheed.md",
   "type": "institution",
   "title": "洛克希德公司（Lockheed）",
@@ -8434,12 +8428,6 @@
   "type": "institution",
   "title": "田纳西河谷管理局（Tennessee Valley Authority）",
   "name_en": "Tennessee Valley Authority"
- },
- {
-  "path": "institutions/term-6.md",
-  "type": "institution",
-  "title": "“政府印刷所”（term）",
-  "name_en": "term"
  },
  {
   "path": "institutions/thames-ironworks.md",
@@ -10257,13 +10245,13 @@
   "path": "periods/late-2.md",
   "type": "period",
   "title": "1980 年代末（late 1980s）",
-  "name_en": "late"
+  "name_en": "late 1980s"
  },
  {
   "path": "periods/late.md",
   "type": "period",
   "title": "19 世纪末（late 19th century）",
-  "name_en": "late"
+  "name_en": "late 19th century"
  },
  {
   "path": "periods/machine-age.md",
@@ -10346,38 +10334,38 @@
  {
   "path": "periods/the-2.md",
   "type": "period",
-  "title": "1960 年代（1960s）（the）",
-  "name_en": "the"
+  "title": "1960 年代（1960s）",
+  "name_en": "1960s"
  },
  {
   "path": "periods/the-3.md",
   "type": "period",
-  "title": "1970 年代（1970s）（the）",
-  "name_en": "the"
+  "title": "1970 年代（1970s）",
+  "name_en": "1970s"
  },
  {
   "path": "periods/the-4.md",
   "type": "period",
-  "title": "1980 年代（1980s）（the）",
-  "name_en": "the"
+  "title": "1980 年代（1980s）",
+  "name_en": "1980s"
  },
  {
   "path": "periods/the-5.md",
   "type": "period",
-  "title": "1990 年代（1990s）（the）",
-  "name_en": "the"
+  "title": "1990 年代（1990s）",
+  "name_en": "1990s"
  },
  {
   "path": "periods/the-6.md",
   "type": "period",
-  "title": "2000 年代（2000s）（the）",
-  "name_en": "the"
+  "title": "2000 年代（2000s）",
+  "name_en": "2000s"
  },
  {
   "path": "periods/the.md",
   "type": "period",
-  "title": "1920 年代（1920s）（the）",
-  "name_en": "the"
+  "title": "1920 年代（1920s）",
+  "name_en": "1920s"
  },
  {
   "path": "periods/twentieth-century.md",
@@ -13575,19 +13563,19 @@
   "path": "persons/fran-2.md",
   "type": "person",
   "title": "弗朗西斯·迪多（Fran）",
-  "name_en": "Fran"
+  "name_en": "Francis Didot"
  },
  {
   "path": "persons/fran-3.md",
   "type": "person",
   "title": "弗朗西斯·安布鲁瓦兹·迪多（Fran）",
-  "name_en": "Fran"
+  "name_en": "Francis Ambrose Didot"
  },
  {
   "path": "persons/fran.md",
   "type": "person",
   "title": "弗朗索瓦·布歇（Fran）",
-  "name_en": "Fran"
+  "name_en": "François Boucher"
  },
  {
   "path": "persons/frances-waite-geddes.md",
@@ -19528,12 +19516,6 @@
   "type": "person",
   "title": "陶元庆（Tao Yuanqing）",
   "name_en": "Tao Yuanqing"
- },
- {
-  "path": "persons/term.md",
-  "type": "person",
-  "title": "塞尔维亚民族主义者（term）",
-  "name_en": "term"
  },
  {
   "path": "persons/terry-smith.md",
@@ -29008,12 +28990,6 @@
   "type": "polity",
   "title": "法兰西第三共和国（French Third Republic）",
   "name_en": "French Third Republic"
- },
- {
-  "path": "polities/lm-2.md",
-  "type": "polity",
-  "title": "电影（“LM”）",
-  "name_en": "LM"
  },
  {
   "path": "polities/mission.md",

@@ -38,6 +38,7 @@ name_original: AUDAC
 language_original: en
 name_zh: 美国装饰艺术和手工艺联合会
 translation_status: source_established
+disambiguation: "同名异指：本卡为 美国装饰艺术和手工艺联合会（AUDAC）；同组另有 audac-2（AUDAC 第一次展览），不是同一对象。"
 ---
 
 ## 描述

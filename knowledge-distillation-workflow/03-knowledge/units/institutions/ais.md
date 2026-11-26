@@ -39,6 +39,7 @@ name_original: AIS
 language_original: en
 name_zh: AIS/Design
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 AIS/Design；与同组 ais-2（AIS/Design 成立） 不是同一对象。"
 ---
 
 ## 描述

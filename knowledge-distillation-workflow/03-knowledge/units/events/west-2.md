@@ -35,6 +35,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名缩写/字段相近：本卡为 《West 86th St》创刊/改版；与同组 west（《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》） 不是同一对象。"
 ---
 
 ## 描述

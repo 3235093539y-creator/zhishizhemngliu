@@ -1,18 +1,18 @@
 {
   "generated": "2026-11-26",
-  "total": 7313,
+  "total": 7309,
   "counts_by_type": {
     "carrier": 4,
     "device": 137,
     "event": 269,
     "genre": 22,
     "infrastructure": 2,
-    "institution": 1078,
+    "institution": 1076,
     "movement": 170,
     "period": 50,
-    "person": 1718,
+    "person": 1717,
     "place": 819,
-    "polity": 580,
+    "polity": 579,
     "procedure": 242,
     "publication": 1026,
     "series": 13,
@@ -6904,12 +6904,6 @@
       "title": "略特哈艺术学院（Llotja）"
     },
     {
-      "slug": "lm",
-      "path": "units/institutions/lm.md",
-      "type": "institution",
-      "title": "“LM 工作室”“松岛电影院”“日活”“东宝”之外的“LM 公司”"
-    },
-    {
       "slug": "lockheed",
       "path": "units/institutions/lockheed.md",
       "type": "institution",
@@ -8456,12 +8450,6 @@
       "path": "units/institutions/tennessee-valley-authority.md",
       "type": "institution",
       "title": "田纳西河谷管理局（Tennessee Valley Authority）"
-    },
-    {
-      "slug": "term-6",
-      "path": "units/institutions/term-6.md",
-      "type": "institution",
-      "title": "“政府印刷所”（term）"
     },
     {
       "slug": "thames-ironworks",
@@ -10369,37 +10357,37 @@
       "slug": "the-2",
       "path": "units/periods/the-2.md",
       "type": "period",
-      "title": "1960 年代（1960s）（the）"
+      "title": "1960 年代（1960s）"
     },
     {
       "slug": "the-3",
       "path": "units/periods/the-3.md",
       "type": "period",
-      "title": "1970 年代（1970s）（the）"
+      "title": "1970 年代（1970s）"
     },
     {
       "slug": "the-4",
       "path": "units/periods/the-4.md",
       "type": "period",
-      "title": "1980 年代（1980s）（the）"
+      "title": "1980 年代（1980s）"
     },
     {
       "slug": "the-5",
       "path": "units/periods/the-5.md",
       "type": "period",
-      "title": "1990 年代（1990s）（the）"
+      "title": "1990 年代（1990s）"
     },
     {
       "slug": "the-6",
       "path": "units/periods/the-6.md",
       "type": "period",
-      "title": "2000 年代（2000s）（the）"
+      "title": "2000 年代（2000s）"
     },
     {
       "slug": "the",
       "path": "units/periods/the.md",
       "type": "period",
-      "title": "1920 年代（1920s）（the）"
+      "title": "1920 年代（1920s）"
     },
     {
       "slug": "twentieth-century",
@@ -19550,12 +19538,6 @@
       "path": "units/persons/tao-yuanqing.md",
       "type": "person",
       "title": "陶元庆（Tao Yuanqing）"
-    },
-    {
-      "slug": "term",
-      "path": "units/persons/term.md",
-      "type": "person",
-      "title": "塞尔维亚民族主义者（term）"
     },
     {
       "slug": "terry-smith",
@@ -29030,12 +29012,6 @@
       "path": "units/polities/french-third-republic.md",
       "type": "polity",
       "title": "法兰西第三共和国（French Third Republic）"
-    },
-    {
-      "slug": "lm-2",
-      "path": "units/polities/lm-2.md",
-      "type": "polity",
-      "title": "电影（“LM”）"
     },
     {
       "slug": "mission",

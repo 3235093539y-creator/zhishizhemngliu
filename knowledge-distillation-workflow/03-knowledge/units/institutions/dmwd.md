@@ -38,6 +38,7 @@ name_original: DMWD
 language_original: en
 name_zh: 海军部杂项武器发展董事局
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 海军部杂项武器发展董事局（DMWD）；与同组 dmwd-2（DMWD 成立） 不是同一对象。"
 ---
 
 ## 描述

@@ -44,6 +44,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Petroski 2006
 language_original: en
 name_zh: 彼得罗斯基 2006 年专著
+disambiguation: "同名异指：本卡为 彼得罗斯基 2006 年专著（Petroski 2006）；同组另有 petroski（彼得罗斯基 1992 年专著（Petroski 1992）），不是同一对象。"
 ---
 
 ## 描述

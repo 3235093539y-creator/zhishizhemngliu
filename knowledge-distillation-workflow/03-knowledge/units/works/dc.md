@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: DC
 language_original: en
 name_zh: 道格拉斯 DC-2
+disambiguation: "同名缩写/字段相近：本卡为 道格拉斯 DC-2；与同组 dc-2（道格拉斯 DC-3 飞机） 不是同一对象。"
 ---
 
 ## 描述

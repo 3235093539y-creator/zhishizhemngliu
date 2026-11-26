@@ -38,6 +38,7 @@ name_original: SVOMAS
 language_original: en
 name_zh: 第一和第二自由艺术工作室
 translation_status: source_established
+disambiguation: "同名异指：本卡为 第一和第二自由艺术工作室（SVOMAS）；同组另有 svomas-2（SVOMAS 成立），不是同一对象。"
 ---
 
 ## 描述

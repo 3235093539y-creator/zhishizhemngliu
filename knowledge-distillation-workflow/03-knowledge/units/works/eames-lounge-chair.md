@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Eames Lounge Chair
 language_original: en
 name_zh: 伊姆斯躺椅
+disambiguation: "同名异指：本卡为 伊姆斯躺椅（Eames Lounge Chair）；同组另有 eames-lounge-chair-2（《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair）），不是同一对象。"
 ---
 
 ## 描述

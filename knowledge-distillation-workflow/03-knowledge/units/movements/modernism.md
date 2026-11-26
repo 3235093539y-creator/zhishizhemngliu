@@ -164,6 +164,7 @@ relations:
   relation_type: exemplified_by
   note: 1930年斯德哥尔摩展览是北欧功能主义现代主义的宣示事件
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+disambiguation: "同名异指：本卡为 现代主义（Modernism）；同组另有 modernisme（现代主义（Modernisme）），不是同一对象。"
 ---
 
 ## 描述

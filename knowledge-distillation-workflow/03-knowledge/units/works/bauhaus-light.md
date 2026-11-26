@@ -44,6 +44,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Bauhaus-Light
 language_original: en
 name_zh: 包豪斯灯
+disambiguation: "同名异指：本卡为 包豪斯灯（Bauhaus-Light）；同组另有 bauhaus-light-2（《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）），不是同一对象。"
 ---
 
 ## 描述

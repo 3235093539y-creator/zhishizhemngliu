@@ -38,6 +38,7 @@ name_original: REA
 language_original: en
 name_zh: 农村电气化管理局
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 农村电气化管理局（REA）；与同组 rea-2（比尔 REA 农村电气化招贴） 不是同一对象。"
 ---
 
 ## 描述

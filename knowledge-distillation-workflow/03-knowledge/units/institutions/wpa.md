@@ -38,6 +38,7 @@ name_original: WPA
 language_original: en
 name_zh: 公共事业振兴署
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 公共事业振兴署（WPA）；与同组 wpa-2（设计实验室失去 WPA 支持） 不是同一对象。"
 ---
 
 ## 描述

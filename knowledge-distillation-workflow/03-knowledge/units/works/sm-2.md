@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: SM
 language_original: en
 name_zh: SM93
+disambiguation: "同名缩写/字段相近：本卡为 SM93；与同组 sm（SM79 鹧鹰） 不是同一对象。"
 ---
 
 ## 描述

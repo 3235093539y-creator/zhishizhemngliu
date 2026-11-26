@@ -44,6 +44,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: '下）》（"Rethinking Design Thinking: Part II"'
 language_original: en
 name_zh: 《重思设计思维
+disambiguation: "同名异指：本卡为 《重思设计思维（下）》（\"Rethinking Design Thinking: Part II\"）；同组另有 rethinking-design-thinking（《重思设计思维（上）》（\"Rethinking Design Thinking: Part I\"）），不是同一对象。"
 ---
 
 ## 描述

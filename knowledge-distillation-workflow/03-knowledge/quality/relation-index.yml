@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-26
-# total: 14289
-# sources: {'inferred_by_rule': 12945, 'explicit': 1344}
+# total: 14279
+# sources: {'inferred_by_rule': 12935, 'explicit': 1344}
 
 - source: persons/a-a-balkema.md
   source_type: person
@@ -40025,39 +40025,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: persons/term.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/term.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/term.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: persons/terry-smith.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -62984,28 +62951,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: institutions/lm.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/lm.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: institutions/lockheed.md
   source_type: institution
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -69604,39 +69549,6 @@
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
   evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/term-6.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/term-6.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/term-6.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -104120,28 +104032,6 @@
 - source: polities/french-third-republic.md
   source_type: polity
   target: structure/topics/empires-colonies-and-nation-states.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/lm-2.md
-  source_type: polity
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/lm-2.md
-  source_type: polity
-  target: structure/topics/design-under-political-economy.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: historical_context'

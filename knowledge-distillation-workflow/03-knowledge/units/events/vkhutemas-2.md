@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+disambiguation: "同名异指：本卡为 Vkhutemas 建立法令；同组另有 vkhutemas（莫斯科高等艺术暨技术学院（Vkhutemas））；vkhutemas-3（Vkhutemas 关闭），不是同一对象。"
 ---
 
 ## 描述

@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: SCR
 language_original: en
 name_zh: SCR-584 雷达
+disambiguation: "同名缩写/字段相近：本卡为 SCR-584 雷达；与同组 scr-3（SCR-536 报话机）；scr-4（SCR-300 手提无线电话机）；scr-5（SCR-625 地雷探测器）；scr（SCR-720 机载雷达） 不是同一对象。"
 ---
 
 ## 描述

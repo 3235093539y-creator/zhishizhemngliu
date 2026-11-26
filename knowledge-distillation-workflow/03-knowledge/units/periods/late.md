@@ -1,6 +1,6 @@
 ---
 title: 19 世纪末（late 19th century）
-name_en: late
+name_en: "late 19th century"
 type: period
 sub_type: era
 tags:
@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: "同名缩写/字段相近：本卡为 19 世纪末（late 19th century）；与同组 late-2（1980 年代末（late 1980s）） 不是同一对象。"
 ---
 
 ## 描述

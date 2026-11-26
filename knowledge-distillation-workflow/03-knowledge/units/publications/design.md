@@ -112,6 +112,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Design
 language_original: en
 name_zh: 《Design:Science:Method》
+disambiguation: "同名缩写/字段相近：本卡为 《Design:Science:Method》；与同组 design-2（Design+Research 研讨会（Design+Research Symposium））；design-3（设计研究学会 1980 年会议（Design:Science:Method）） 不是同一对象。"
 ---
 
 ## 描述

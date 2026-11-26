@@ -79,10 +79,10 @@
 
 | 指标 | 清理前 | 清理后 |
 |---|---:|---:|
-| KU 总数 | 7,339 | 7,313 |
+| KU 总数 | 7,339 | 7,309 |
 | duplicate_titles | 4 | 0 |
-| cross_type_same_name | 59 | 48 |
-| title_format | 395 | 394 |
+| cross_type_same_name | 59 | 46 |
+| title_format | 395 | 393 |
 | 孤立单元 | 1,239 | 1,238 |
 
 - 字段契约错误 0；必填缺失 0；type/目录不匹配 0。
@@ -92,5 +92,16 @@
 ## 五、说明
 
 - A 级 20 组同类型同义、B 级 6 组跨类型同指已合并；C 级 34 组同名异指保持不动。
-- D 级 28 个字段已补全；剩余 title_format 394 为标题风格债务，不是重复。
+- D 级 28 个字段已补全；剩余 title_format 393 为标题风格债务，不是重复。
 - 未改事实正文，只合并来源/关系/别名并保留较长描述。
+
+## 六、C/D 级收尾（2026-11-26 第二轮）
+
+- **C 级 34 组**：给同一名称但不同对象的卡补 `disambiguation` 说明，未合并。共写入 146 个文件；每组说明列出同组其他 slug 与区别。
+- **D 级垃圾卡**：删除 4 个解析残片：`institutions/term-6.md`、`persons/term.md`、`polities/lm-2.md`、`institutions/lm.md`。
+- **D 级字段**：
+  - 6 个 `periods/the-*`：标题去掉 `（the）` 占位，`name_en` 改为 `1920s`–`2000s`。
+  - `periods/late*`：`name_en` 补为 `late 19th century` / `late 1980s`。
+  - `persons/fran*`：`name_en` 补为 `François Boucher` / `Francis Didot` / `Francis Ambrose Didot`。
+- **结果**：KU 7,313→7,309；`cross_type_same_name` 48→46；`title_format` 394→393。
+- **关于 3,592 条“无消歧重复”**：这是 `chNN-person-NNN`、`chNN-term-NNN` 等自动占位 slug 被 `audit_repo` 的 `-\d{3,4}$` 归一后产生的假阳性，不是真实同义重复。占位卡治理另列下一批。

@@ -141,6 +141,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Design Studies
 language_original: en
 name_zh: 《Design Studies》
+disambiguation: "同名异指：本卡为 《Design Studies》；同组另有 design-studies-2（《Design Studies》“设计作为学科”系列论文），不是同一对象。"
 ---
 
 ## 描述

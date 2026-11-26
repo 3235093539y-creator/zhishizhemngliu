@@ -38,6 +38,7 @@ name_original: Design Education Unit
 language_original: en
 name_zh: RCA 设计教育单位
 translation_status: source_established
+disambiguation: "同名缩写/字段相近：本卡为 RCA 设计教育单位（Design Education Unit）；与同组 rca（RCA 设计研究系（Design Research Department）） 不是同一对象。"
 ---
 
 ## 描述

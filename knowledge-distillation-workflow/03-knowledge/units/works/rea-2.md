@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: REA
 language_original: en
 name_zh: 比尔 REA 农村电气化招贴
+disambiguation: "同名缩写/字段相近：本卡为 比尔 REA 农村电气化招贴；与同组 rea（农村电气化管理局（REA）） 不是同一对象。"
 ---
 
 ## 描述
