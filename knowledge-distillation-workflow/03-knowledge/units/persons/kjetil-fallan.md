@@ -138,13 +138,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 17
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -155,7 +155,23 @@ topic_memberships:
   role: key_person
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/designing-worlds.md
+  relation_type: author_of
+  note: 反向：《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan）
+  evidence: 法伦、李斯-马菲编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/scandinavian-design.md
+  relation_type: author_of
+  note: '反向：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan）'
+  evidence: Fallan 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Kjetil Fallan
@@ -184,7 +200,8 @@ translation_status: source_established
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [designing-worlds](../publications/designing-worlds.md)（author_of：反向：《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan））
+- [scandinavian-design](../publications/scandinavian-design.md)（author_of：反向：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan））
 
 ## 验证状态
 

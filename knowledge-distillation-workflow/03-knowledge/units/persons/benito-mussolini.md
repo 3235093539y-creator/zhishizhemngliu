@@ -101,7 +101,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [法西斯革命展（Mostra della Rivoluzione Fascista 1932）](../events/mostra-della-rivoluzione-fascista-1932.md)（相关人物：以大型展览强化法西斯理念，1932年革命展纪念其执政十年）
 - [未来主义（Futurism）](../terms/futurism.md)（相关作品：资助1919年战后首届未来主义展，对马里内蒂保持容忍）
 

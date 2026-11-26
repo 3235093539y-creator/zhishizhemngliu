@@ -226,7 +226,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [模块化生产（Modular production）](../procedures/modular-production.md)（例证：中国模块化生产是批量生产技术的早期思考与探索）
 - [秦始皇陵兵马俑（Qin Terracotta Army）](../works/qin-terracotta-army.md)（例证：兵马俑以有限模块组合实现大规模陶俑生产）
 - [青花瓷（Blue-and-white porcelain）](../terms/blue-and-white-porcelain.md)（例证：一件瓷器多达70名工匠分工的流水线）

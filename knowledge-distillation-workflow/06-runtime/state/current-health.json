@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T17:01:32",
+  "timestamp": "2026-11-26T17:42:45",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -7487,8 +7487,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1344,
-    "explicit_relations_with_evidence": 1344
+    "explicit_relations": 1450,
+    "explicit_relations_with_evidence": 1450
   },
   "source_hash": {
     "total_sources": 0,
@@ -7984,8 +7984,8 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 14279,
-    "explicit_relation_count": 1344,
+    "relation_index_total": 14385,
+    "explicit_relation_count": 1450,
     "inferred_relation_count": 12935,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
@@ -8064,7 +8064,7 @@
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1238,
+      "count": 1194,
       "sample": [
         "persons/king-minos.md",
         "publications/a-c-2.md",
@@ -8085,12 +8085,12 @@
         "publications/arts-and-humanities-in-higher-education.md",
         "publications/as-aventuras-de-nho-quim.md",
         "publications/as-aventuras-de-ze-caipora.md",
-        "publications/as-long-as-it-s-pink.md",
         "publications/at-home-with-the-georgians.md",
         "publications/authority-of-everyday-objects.md",
         "publications/automated-architect.md",
         "publications/avant-garde-design-and-the-law.md",
-        "publications/bauhaus-light-2.md"
+        "publications/bauhaus-light-2.md",
+        "publications/bauhaus-reassessed.md"
       ]
     },
     "candidate_debt": {

@@ -242996,6 +242996,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:adrian-forty",
+      "target": "publications:objects-of-desire",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:adriano-olivetti",
       "target": "institutions:olivetti",
       "relation_type": "associated_institution",
@@ -243167,6 +243176,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:amanda-vickery",
+      "target": "publications:gender",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "persons:ananda-coomaraswamy",
       "target": "persons:e-b-havell",
       "relation_type": "influenced",
@@ -243309,6 +243327,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:arjun-appadurai",
+      "target": "publications:social-life-of-things",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "persons:arthur-heygate-mackmurdo",
@@ -243536,6 +243563,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:buckminster-fuller",
+      "target": "terms:design-science-revolution",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
       "source": "persons:cai-lun",
       "target": "procedures:papermaking",
       "relation_type": "creator_of",
@@ -243597,6 +243633,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:carl-jacob-jucker",
+      "target": "works:bauhaus-light",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
       "source": "persons:carlos-ibanez-del-campo",
@@ -243752,6 +243797,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:christopher-alexander",
+      "target": "publications:notes-on-the-synthesis-of-form",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "persons:christopher-breward",
+      "target": "publications:culture-of-fashion",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:christopher-dresser",
       "target": "persons:gottfried-semper",
       "relation_type": "influenced_by",
@@ -243824,6 +243887,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:clive-edwards",
+      "target": "publications:bloomsbury-encyclopedia-of-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "persons:croesus",
       "target": "works:lydian-gold-coin",
       "relation_type": "commissioner_of",
@@ -243858,6 +243930,51 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:david-raizman",
+      "target": "publications:history-of-modern-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "persons:deyan-sudjic",
+      "target": "publications:cult-objects",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "persons:dick-hebdige",
+      "target": "publications:subculture",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "persons:donald-schon",
+      "target": "terms:reflective-practice",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "persons:donald-schon",
+      "target": "publications:reflective-practitioner",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
     },
     {
       "source": "persons:douglas-annand",
@@ -244265,6 +244382,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:francesca-zampollo",
+      "target": "publications:international-journal-of-food-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "persons:francisco-franco",
       "target": "terms:poster",
       "relation_type": "has_subject",
@@ -244472,6 +244598,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:glenn-adamson",
+      "target": "publications:craft-reader",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "persons:gordon-russell",
       "target": "institutions:design-and-industries-association",
       "relation_type": "member_of",
@@ -244533,6 +244668,33 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:grace-lees-maffei",
+      "target": "publications:design-history-reader",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "persons:grace-lees-maffei",
+      "target": "publications:iconic-designs",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
+      "source": "persons:grant-mccracken",
+      "target": "publications:culture-and-consumption",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "persons:gregor-paulsson",
@@ -244625,6 +244787,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:guy-debord",
+      "target": "publications:society-of-the-spectacle",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:guy-julier",
       "target": "publications:the-culture-of-design",
       "relation_type": "author_of",
@@ -244677,6 +244848,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:hansen",
+      "target": "publications:konstruktionswissenschaft",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
     },
     {
       "source": "persons:henry-beck",
@@ -244868,6 +245048,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:holger-strom",
+      "target": "works:iq",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
+    },
+    {
       "source": "persons:ibn-muqlah",
       "target": "terms:arabic-script",
       "relation_type": "operationalizes",
@@ -245057,6 +245246,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:javier-gimeno-martinez",
+      "target": "terms:expanded-domain",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
+    },
+    {
+      "source": "persons:jean-baudrillard",
+      "target": "publications:consumer-society",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:jean-gimpel",
       "target": "periods:industrial-revolution",
       "relation_type": "has_subject",
@@ -245118,6 +245325,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:jerry-palmer",
+      "target": "publications:design-and-aesthetics",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
       "source": "persons:joaquin-torres-garcia",
@@ -245300,6 +245516,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:john-styles",
+      "target": "publications:gender",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "persons:jonathan-woodham",
+      "target": "publications:twentieth-century-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:jose-batlle-y-ordonez",
       "target": "places:uruguay",
       "relation_type": "ruler_of",
@@ -245399,6 +245633,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:judy-attfield",
+      "target": "publications:bringing-modernity-home",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "persons:judy-attfield",
+      "target": "publications:wild-things",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "persons:kaare-klint",
       "target": "movements:modernism",
       "relation_type": "influenced",
@@ -245417,6 +245669,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:katharine-collins",
+      "target": "publications:towards-post-modernism",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
       "source": "persons:king-vajiravudh",
       "target": "polities:siam",
       "relation_type": "associated_institution",
@@ -245424,6 +245685,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:kjetil-fallan",
+      "target": "publications:designing-worlds",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "persons:kjetil-fallan",
+      "target": "publications:scandinavian-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "persons:klaus-krippendorff",
@@ -245813,6 +246092,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:michel-foucault",
+      "target": "publications:order-of-things",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:mies-van-der-rohe",
       "target": "institutions:bauhaus",
       "relation_type": "associated_institution",
@@ -245820,6 +246108,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:mo-dodson",
+      "target": "publications:design-and-aesthetics",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
       "source": "persons:mohandas-gandhi",
@@ -245921,6 +246218,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:nikolaus-pevsner",
+      "target": "publications:pioneers-of-modern-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:owen-jones",
       "target": "publications:grammar-of-ornament",
       "relation_type": "author_of",
@@ -245955,6 +246261,33 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:pahl",
+      "target": "publications:engineering-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "persons:pat-kirkham",
+      "target": "publications:history-of-the-decorative-arts-and-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "persons:paul-atkinson",
+      "target": "publications:computer",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "persons:paul-poiret",
@@ -246000,6 +246333,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:penny-sparke",
+      "target": "publications:as-long-as-it-s-pink",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "persons:penny-sparke",
+      "target": "publications:introduction-to-design-and-culture-2",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "persons:peter-behrens",
@@ -246182,6 +246533,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:pugh",
+      "target": "publications:total-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
       "source": "persons:qian-juntao",
       "target": "persons:feng-zikai",
       "relation_type": "influenced_by",
@@ -246198,6 +246558,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:rafael-cardoso",
+      "target": "publications:o-design-brasileiro-antes-do-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "persons:rafael-reyes-prieto",
@@ -246254,6 +246623,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:ray-eames",
+      "target": "works:eames-lounge-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
+      "source": "persons:rebecca-houze",
+      "target": "publications:design-history-reader",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "persons:reyner-banham",
+      "target": "publications:theory-and-design-in-the-first-machine-age",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "persons:reza-shah",
       "target": "places:iran",
       "relation_type": "ruler_of",
@@ -246270,6 +246666,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:richard-hoggart",
+      "target": "publications:uses-of-literacy",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "persons:richard-paul-lohse",
@@ -246297,6 +246702,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:robert-venturi",
+      "target": "publications:learning-from-las-vegas",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
+      "source": "persons:robin-boyd",
+      "target": "works:walsh-st-house",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "persons:roger-bacon",
@@ -246441,6 +246864,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:stephen-bayley",
+      "target": "publications:in-good-shape",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "persons:stephen-tallents",
@@ -246650,6 +247082,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:victor-papanek",
+      "target": "publications:design-for-human-scale",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "persons:victor-papanek",
+      "target": "publications:design-for-the-real-world",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "persons:victor-papanek",
+      "target": "publications:green-imperative",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "persons:villard-de-honnecourt",
       "target": "works:villard-sketchbook",
       "relation_type": "creator_of",
@@ -246666,6 +247125,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:vladimir-hubka",
+      "target": "publications:principles-of-engineering-design",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
     },
     {
       "source": "persons:vladimir-lenin",
@@ -249341,6 +249809,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "places:oslo",
+      "target": "events:making-and-unmaking-the-environment",
+      "relation_type": "scene_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
+    },
+    {
       "source": "places:palestine",
       "target": "polities:ottoman-empire",
       "relation_type": "part_of",
@@ -249926,6 +250403,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:bauhaus-light",
+      "target": "persons:carl-jacob-jucker",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
       "source": "works:bfk-chair",
       "target": "institutions:grupo-austral",
       "relation_type": "created_by",
@@ -250077,6 +250563,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "works:eames-lounge-chair",
+      "target": "persons:ray-eames",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
       "source": "works:egyptian-folding-stool",
@@ -250257,6 +250752,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "works:iq",
+      "target": "persons:holger-strom",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
     },
     {
       "source": "works:johnston-railway-type",
@@ -250745,6 +251249,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "works:walsh-st-house",
+      "target": "persons:robin-boyd",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "works:wassily-chair",
       "target": "persons:marcel-breuer",
       "relation_type": "created_by",
@@ -250898,6 +251411,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:as-long-as-it-s-pink",
+      "target": "persons:penny-sparke",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "publications:bauhaus-manifest-1919",
       "target": "persons:walter-gropius",
       "relation_type": "created_by",
@@ -250943,6 +251465,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:bloomsbury-encyclopedia-of-design",
+      "target": "persons:clive-edwards",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "publications:book-of-ingenuous-devices",
       "target": "persons:banu-musa-brothers",
       "relation_type": "authored_by",
@@ -250979,6 +251510,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:bringing-modernity-home",
+      "target": "persons:judy-attfield",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "publications:caras-y-caretas",
       "target": "places:argentina",
       "relation_type": "located_at",
@@ -251006,6 +251546,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:computer",
+      "target": "persons:paul-atkinson",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:consumer-society",
+      "target": "persons:jean-baudrillard",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "publications:contrasts-pugin",
       "target": "persons:a-w-n-pugin",
       "relation_type": "authored_by",
@@ -251022,6 +251580,42 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:craft-reader",
+      "target": "persons:glenn-adamson",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "publications:cult-objects",
+      "target": "persons:deyan-sudjic",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:culture-and-consumption",
+      "target": "persons:grant-mccracken",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:culture-of-fashion",
+      "target": "persons:christopher-breward",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:das-englische-haus",
@@ -251105,6 +251699,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:design-and-aesthetics",
+      "target": "persons:jerry-palmer",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
+      "source": "publications:design-and-aesthetics",
+      "target": "persons:mo-dodson",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
       "source": "publications:design-discourse",
       "target": "persons:victor-margolin",
       "relation_type": "authored_by",
@@ -251114,6 +251726,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:design-for-human-scale",
+      "target": "persons:victor-papanek",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "publications:design-for-the-real-world",
+      "target": "persons:victor-papanek",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "publications:design-history-reader",
+      "target": "persons:grace-lees-maffei",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:design-history-reader",
+      "target": "persons:rebecca-houze",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "publications:design-issues",
       "target": "institutions:university-of-illinois-chicago",
       "relation_type": "published_by",
@@ -251121,6 +251769,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:designing-worlds",
+      "target": "persons:kjetil-fallan",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
     },
     {
       "source": "publications:diamond-sutra",
@@ -251177,6 +251834,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:engineering-design",
+      "target": "persons:pahl",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
       "source": "publications:gebrauchsgraphik",
       "target": "publications:berliner-illustrierte-zeitung",
       "relation_type": "overlaps_with",
@@ -251184,6 +251850,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:gender",
+      "target": "persons:john-styles",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:gender",
+      "target": "persons:amanda-vickery",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "publications:global-design-history",
@@ -251238,6 +251922,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:green-imperative",
+      "target": "persons:victor-papanek",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
     },
     {
       "source": "publications:gutenberg-bible",
@@ -251303,6 +251996,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:history-of-modern-design",
+      "target": "persons:david-raizman",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:history-of-the-decorative-arts-and-design",
+      "target": "persons:pat-kirkham",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
       "source": "publications:hobby-horse",
       "target": "institutions:century-guild",
       "relation_type": "published_by",
@@ -251339,6 +252050,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:iconic-designs",
+      "target": "persons:grace-lees-maffei",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
       "source": "publications:illustrated-london-news",
       "target": "publications:industrial-art-of-the-nineteenth-century",
       "relation_type": "associated_work",
@@ -251355,6 +252075,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:in-good-shape",
+      "target": "persons:stephen-bayley",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:industrial-art-of-the-nineteenth-century",
@@ -251391,6 +252120,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:international-journal-of-food-design",
+      "target": "persons:francesca-zampollo",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1"
+    },
+    {
+      "source": "publications:introduction-to-design-and-culture-2",
+      "target": "persons:penny-sparke",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:introduction-to-design-and-culture",
@@ -251501,6 +252248,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:konstruktionswissenschaft",
+      "target": "persons:hansen",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
       "source": "publications:koran",
       "target": "persons:muhammad",
       "relation_type": "introduced_by",
@@ -251535,6 +252291,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:learning-from-las-vegas",
+      "target": "persons:robert-venturi",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
       "source": "publications:mechanike-syntaxis",
@@ -251591,6 +252356,51 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:notes-on-the-synthesis-of-form",
+      "target": "persons:christopher-alexander",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "publications:o-design-brasileiro-antes-do-design",
+      "target": "persons:rafael-cardoso",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:objects-of-desire",
+      "target": "persons:adrian-forty",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:order-of-things",
+      "target": "persons:michel-foucault",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:pioneers-of-modern-design",
+      "target": "persons:nikolaus-pevsner",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "publications:pioneers-of-the-modern-movement",
       "target": "persons:nikolaus-pevsner",
       "relation_type": "authored_by",
@@ -251636,6 +252446,33 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:principles-of-engineering-design",
+      "target": "persons:vladimir-hubka",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "publications:reflective-practitioner",
+      "target": "persons:donald-schon",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "publications:scandinavian-design",
+      "target": "persons:kjetil-fallan",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
       "source": "publications:shanghai-sketch",
       "target": "persons:zhang-guangyu",
       "relation_type": "associated_person",
@@ -251643,6 +252480,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:social-life-of-things",
+      "target": "persons:arjun-appadurai",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:society-of-the-spectacle",
+      "target": "persons:guy-debord",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:stones-of-venice",
@@ -251661,6 +252516,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:subculture",
+      "target": "persons:dick-hebdige",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:tale-of-genji",
@@ -251771,6 +252635,42 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:theory-and-design-in-the-first-machine-age",
+      "target": "persons:reyner-banham",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
+      "source": "publications:total-design",
+      "target": "persons:pugh",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
+      "source": "publications:towards-post-modernism",
+      "target": "persons:katharine-collins",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
+    },
+    {
+      "source": "publications:twentieth-century-design",
+      "target": "persons:jonathan-woodham",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
+    },
+    {
       "source": "publications:unto-this-last",
       "target": "persons:john-ruskin",
       "relation_type": "authored_by",
@@ -251778,6 +252678,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:uses-of-literacy",
+      "target": "persons:richard-hoggart",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1"
     },
     {
       "source": "publications:ussr-in-construction",
@@ -251823,6 +252732,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "publications:wild-things",
+      "target": "persons:judy-attfield",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
       "source": "publications:wissenschaft-industrie-und-kunst",
@@ -252248,6 +253166,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "terms:design-science-revolution",
+      "target": "persons:buckminster-fuller",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
+    },
+    {
       "source": "terms:ding-vessel",
       "target": "terms:shang-dynasty",
       "relation_type": "introduced_by",
@@ -252273,6 +253200,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "terms:expanded-domain",
+      "target": "persons:javier-gimeno-martinez",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
     },
     {
       "source": "terms:fluyt",
@@ -253200,6 +254136,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "terms:reflective-practice",
+      "target": "persons:donald-schon",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1"
     },
     {
       "source": "terms:roman-alphabet",
@@ -254253,6 +255198,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "events:making-and-unmaking-the-environment",
+      "target": "places:oslo",
+      "relation_type": "occurred_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1"
     },
     {
       "source": "events:may-fourth-movement",
@@ -260845,8 +261799,8 @@
   },
   "stats": {
     "total_nodes": 7309,
-    "total_links": 1947,
-    "relation_index_total": 14279,
+    "total_links": 2053,
+    "relation_index_total": 14385,
     "skipped_non_unit_relations": 12332,
     "by_type": {
       "person": 1717,

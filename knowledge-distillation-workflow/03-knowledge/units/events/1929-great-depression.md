@@ -132,7 +132,6 @@ verification_level: L1
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [1930年斯德哥尔摩展览（Stockholm Exhibition 1930）](../events/stockholm-exhibition-1930.md)（影响：大萧条冲击北欧各国，瑞典至30年代末近乎完全复苏，功能主义展在此背景下推动低成本量产）
 - [智利（Chile）](../places/chile.md)（发生于：重创智利硝石出口，间接促成伊瓦涅斯1931年辞职）
 - [阿根廷（Argentina）](../places/argentina.md)（发生于：1929年股市暴跌重创阿根廷出口，次年发生军事政变）

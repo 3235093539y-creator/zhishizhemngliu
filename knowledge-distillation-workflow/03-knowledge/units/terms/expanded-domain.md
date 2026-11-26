@@ -16,13 +16,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -31,7 +31,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-definition-boundary.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/javier-gimeno-martinez.md
+  relation_type: introduced_by
+  note: 扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez）
+  evidence: Meroz 与 Gimeno Martínez 提出
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 term_original: expanded domain
@@ -60,7 +68,7 @@ Meroz 与 Gimeno Martínez 提出的荷兰设计实践扩展概念
 
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [javier-gimeno-martinez](../persons/javier-gimeno-martinez.md)（introduced_by：扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez））
 
 ## 验证状态
 

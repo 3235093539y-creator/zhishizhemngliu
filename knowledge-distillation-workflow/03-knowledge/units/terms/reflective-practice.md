@@ -24,13 +24,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,7 +41,15 @@ topic_memberships:
   role: term_anchor
 - topic: topics/design-definition-boundary.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/donald-schon.md
+  relation_type: introduced_by
+  note: 反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön）
+  evidence: Schön 提出
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 term_original: reflective practice
@@ -69,7 +77,7 @@ Schön 提出、蕴含于艺术直觉过程的认识论
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [donald-schon](../persons/donald-schon.md)（introduced_by：反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön））
 
 ## 验证状态
 

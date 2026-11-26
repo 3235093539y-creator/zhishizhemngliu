@@ -23,13 +23,13 @@ sources:
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,7 +38,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/culture-of-fashion.md
+  relation_type: author_of
+  note: 反向：《时尚文化》（The Culture of Fashion） → 克里斯托弗·布儒瓦（Christopher Breward）
+  evidence: 布儒瓦专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Christopher Breward
@@ -68,7 +76,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [culture-of-fashion](../publications/culture-of-fashion.md)（author_of：反向：《时尚文化》（The Culture of Fashion） → 克里斯托弗·布儒瓦（Christopher Breward））
 
 ## 验证状态
 

@@ -81,7 +81,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [法兰克福厨房（Frankfurt Kitchen）](../works/frankfurt-kitchen.md)（所创作：1920年代为法兰克福住宅开发设计的高效率厨房）
 - [土耳其（Turkey）](../places/turkey.md)（位于：1938—1941年因躲避纳粹居留土耳其，参与女子学院）
 

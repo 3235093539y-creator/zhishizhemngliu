@@ -55,13 +55,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -70,7 +70,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/craft-reader.md
+  relation_type: author_of
+  note: 反向：《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson）
+  evidence: 格伦·亚当森编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Glenn Adamson
@@ -99,7 +107,7 @@ translation_status: source_established
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [craft-reader](../publications/craft-reader.md)（author_of：反向：《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson））
 
 ## 验证状态
 

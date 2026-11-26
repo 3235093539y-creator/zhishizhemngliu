@@ -56,13 +56,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -78,6 +78,22 @@ relations:
   relation_type: author_of
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../publications/as-long-as-it-s-pink.md
+  relation_type: author_of
+  note: 反向：《只要它是粉色》（As Long As It’s Pink） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/introduction-to-design-and-culture-2.md
+  relation_type: author_of
+  note: 反向：《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Penny Sparke
 language_original: en
@@ -106,6 +122,8 @@ translation_status: source_established
 ## 相关知识元
 
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（作者：作者）
+- [as-long-as-it-s-pink](../publications/as-long-as-it-s-pink.md)（author_of：反向：《只要它是粉色》（As Long As It’s Pink） → 潘尼·斯帕克（Penny Sparke））
+- [introduction-to-design-and-culture-2](../publications/introduction-to-design-and-culture-2.md)（author_of：反向：《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present） → 潘尼·斯帕克（Penny Sparke））
 
 ## 验证状态
 

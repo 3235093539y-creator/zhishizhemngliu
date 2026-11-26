@@ -27,5 +27,6 @@
 | `distill-batch-07.md` | 其余五篇设计史文献蒸馏 | 1010 正文候选，711 新 KU，47 条 L1 外部证据 |
 | `duplicate-audit-2026-11-26.md` | 知识元同义/同名重复审计 | A 20 组、B 6 组、C 34 组、D 34 组；只读，不合并 |
 | `duplicate-cleanup-2026-11-26.md` | 重复清理执行报告 | 合并 26 组、补全 28 个 name_en、C/D 收尾；KU 7339→7309 |
+| `relation-batch-02.md` | 新增 KU 关系建立 Batch R2 | 63 候选、53 批准、106 边；孤立 1238→1194 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

@@ -37,13 +37,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -52,7 +52,31 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/design-for-human-scale.md
+  relation_type: author_of
+  note: 反向：《为人性尺度而设计》（Design for Human Scale） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/design-for-the-real-world.md
+  relation_type: author_of
+  note: 反向：《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/green-imperative.md
+  relation_type: author_of
+  note: 反向：《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Victor Papanek
@@ -82,7 +106,9 @@ translation_status: source_established
 
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [design-for-human-scale](../publications/design-for-human-scale.md)（author_of：反向：《为人性尺度而设计》（Design for Human Scale） → 维克多·帕帕奈克（Victor Papanek））
+- [design-for-the-real-world](../publications/design-for-the-real-world.md)（author_of：反向：《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek））
+- [green-imperative](../publications/green-imperative.md)（author_of：反向：《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek））
 
 ## 验证状态
 

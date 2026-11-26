@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-26
-# total: 14279
-# sources: {'inferred_by_rule': 12935, 'explicit': 1344}
+# total: 14385
+# sources: {'inferred_by_rule': 12935, 'explicit': 1450}
 
 - source: persons/a-a-balkema.md
   source_type: person
@@ -511,6 +511,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/adrian-forty.md
+  source_type: person
+  target: publications/objects-of-desire.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《欲望之物》（Objects of Desire: Design and Society since 1750） → 阿德里安·福蒂（Adrian Forty）'
+  evidence: 福蒂设计史专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/adrian-forty.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -2077,6 +2091,20 @@
   review_status: auto_validated
 - source: persons/amanda-vickery.md
   source_type: person
+  target: publications/gender.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Gender, Taste and Material Culture in Britain and North America, 1700-1830》 → 阿曼达·维克里（Amanda Vickery）
+  evidence: Styles & Vickery 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/amanda-vickery.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -3190,6 +3218,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/arjun-appadurai.md
+  source_type: person
+  target: publications/social-life-of-things.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《The Social Life of Things: Commodities in Cultural Perspective》 → 阿尔琼·阿帕杜莱（Arjun Appadurai）'
+  evidence: Appadurai 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/arjun-appadurai.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -5214,6 +5256,20 @@
   review_status: auto_validated
 - source: persons/buckminster-fuller.md
   source_type: person
+  target: terms/design-science-revolution.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 反向：设计科学革命（design science revolution） → 巴克明斯特·富勒（Buckminster Fuller）
+  evidence: 富勒提出
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/buckminster-fuller.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -5596,6 +5652,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/carl-jacob-jucker.md
+  source_type: person
+  target: works/bauhaus-light.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: null
+  note: 反向：包豪斯灯（Bauhaus-Light） → 卡尔·雅各布·尤克尔（Carl Jacob Jucker）
+  evidence: 尤克尔与瓦根费尔德设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/carl-jacob-jucker.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -9180,6 +9250,20 @@
   review_status: auto_validated
 - source: persons/christopher-alexander.md
   source_type: person
+  target: publications/notes-on-the-synthesis-of-form.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Notes on the Synthesis of Form》 → 克里斯托弗·亚历山大（Christopher Alexander）
+  evidence: Alexander 1964 年专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/christopher-alexander.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -9211,6 +9295,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/christopher-breward.md
+  source_type: person
+  target: publications/culture-of-fashion.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《时尚文化》（The Culture of Fashion） → 克里斯托弗·布儒瓦（Christopher Breward）
+  evidence: 布儒瓦专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/christopher-breward.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -9642,6 +9740,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/clive-edwards.md
+  source_type: person
+  target: publications/bloomsbury-encyclopedia-of-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《布鲁姆斯伯里设计百科》（The Bloomsbury Encyclopedia of Design） → 克莱夫·爱德华兹（Clive Edwards）
+  evidence: 克莱夫·爱德华兹编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/clive-edwards.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -10547,6 +10659,20 @@
   review_status: auto_validated
 - source: persons/david-raizman.md
   source_type: person
+  target: publications/history-of-modern-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《现代设计史》（History of Modern Design） → 大卫·雷兹曼（David Raizman）
+  evidence: 雷兹曼教材/专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/david-raizman.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -10776,6 +10902,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/deyan-sudjic.md
+  source_type: person
+  target: publications/cult-objects.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《邪典物》（Cult Objects） → 德扬·苏吉奇（Deyan Sudjic）
+  evidence: 苏吉奇设计评论专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/deyan-sudjic.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -10844,6 +10984,20 @@
   review_status: auto_validated
 - source: persons/dick-hebdige.md
   source_type: person
+  target: publications/subculture.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《亚文化：风格的意义》（Subculture: the Meanings of Style） → 迪克·赫布迪奇（Dick Hebdige）'
+  evidence: 赫布迪奇专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/dick-hebdige.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -11106,6 +11260,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/donald-schon.md
+  source_type: person
+  target: terms/reflective-practice.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 反向：反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön）
+  evidence: Schön 提出
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/donald-schon.md
+  source_type: person
+  target: publications/reflective-practitioner.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《The Reflective Practitioner》 → 唐纳德·舍恩（Donald Schön）
+  evidence: Schön 1983 年反思性实践专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/donald-schon.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -14169,6 +14351,20 @@
   review_status: auto_validated
 - source: persons/francesca-zampollo.md
   source_type: person
+  target: publications/international-journal-of-food-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《国际食物设计期刊》（International Journal of Food Design） → 弗朗切斯卡·赞波洛（Francesca Zampollo）
+  evidence: 赞波洛创刊主编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/francesca-zampollo.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -16944,6 +17140,20 @@
   review_status: auto_validated
 - source: persons/glenn-adamson.md
   source_type: person
+  target: publications/craft-reader.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson）
+  evidence: 格伦·亚当森编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/glenn-adamson.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -17306,6 +17516,34 @@
   review_status: auto_validated
 - source: persons/grace-lees-maffei.md
   source_type: person
+  target: publications/design-history-reader.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《The Design History Reader》 → 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  evidence: Lees-Maffei & Houze 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/grace-lees-maffei.md
+  source_type: person
+  target: publications/iconic-designs.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《标志性设计：50 件物的 50 个故事》（Iconic Designs） → 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  evidence: 李斯-马费伊编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/grace-lees-maffei.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -17381,6 +17619,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/grant-mccracken.md
+  source_type: person
+  target: publications/culture-and-consumption.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities） → 格兰特·麦克拉肯（Grant McCracken）'
+  evidence: 麦克拉肯专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/grant-mccracken.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -17796,6 +18048,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/guy-debord.md
+  source_type: person
+  target: publications/society-of-the-spectacle.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《景观社会》（The Society of the Spectacle） → 居伊·德波（Guy Debord）
+  evidence: 德波专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/guy-debord.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -18485,6 +18751,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/hansen.md
+  source_type: person
+  target: publications/konstruktionswissenschaft.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Konstruktionswissenschaft》 → F. 汉森（F. Hansen）
+  evidence: Hansen 1974 年构造科学专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/hansen.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -20451,6 +20731,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/holger-strom.md
+  source_type: person
+  target: works/iq.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: null
+  note: 反向：IQ 台灯（IQ Lamp） → 霍尔格·斯特罗姆（Holger Strom）
+  evidence: 1973 年 Holger Strom 为基尔肯尼设计
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/holger-strom.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -22826,6 +23120,20 @@
   review_status: auto_validated
 - source: persons/javier-gimeno-martinez.md
   source_type: person
+  target: terms/expanded-domain.md
+  target_type: term
+  relation_type: introducer_of
+  inverse_relation_type: null
+  note: 反向：扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez）
+  evidence: Meroz 与 Gimeno Martínez 提出
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/javier-gimeno-martinez.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -22912,6 +23220,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/jean-baudrillard.md
+  source_type: person
+  target: publications/consumer-society.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《消费社会》（The Consumer Society: Myths and Structures） → 让·鲍德里亚（Jean Baudrillard）'
+  evidence: 鲍德里亚专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/jean-baudrillard.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -23329,6 +23651,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/jerry-palmer.md
+  source_type: person
+  target: publications/design-and-aesthetics.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《设计与美学》（Design and Aesthetics） → 杰里·帕尔默（Jerry Palmer）
+  evidence: 帕尔默、多德森编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/jerry-palmer.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -24931,6 +25267,20 @@
   review_status: auto_validated
 - source: persons/john-styles.md
   source_type: person
+  target: publications/gender.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Gender, Taste and Material Culture in Britain and North America, 1700-1830》 → 约翰·斯泰尔斯（John Styles）
+  evidence: Styles & Vickery 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/john-styles.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -25105,6 +25455,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/jonathan-woodham.md
+  source_type: person
+  target: publications/twentieth-century-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《二十世纪设计》（Twentieth Century Design） → 乔纳森·伍德姆（Jonathan Woodham）
+  evidence: 伍德姆专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/jonathan-woodham.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -26053,6 +26417,34 @@
   review_status: auto_validated
 - source: persons/judy-attfield.md
   source_type: person
+  target: publications/bringing-modernity-home.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《Bringing Modernity Home: Writings on Popular Design and Material Culture》 → 朱迪·阿特菲尔德（Judy Attfield）'
+  evidence: Attfield 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/judy-attfield.md
+  source_type: person
+  target: publications/wild-things.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《Wild Things: The Material Culture of Everyday Life》 → 朱迪·阿特菲尔德（Judy Attfield）'
+  evidence: Attfield 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/judy-attfield.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -26708,6 +27100,20 @@
   review_status: auto_validated
 - source: persons/katharine-collins.md
   source_type: person
+  target: publications/towards-post-modernism.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《走向后现代主义：1851 年以来的装饰艺术与设计》（Towards Post-modernism） → 凯瑟琳·柯林斯（Katharine Collins）
+  evidence: 柯林斯著
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/katharine-collins.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -27226,6 +27632,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/kjetil-fallan.md
+  source_type: person
+  target: publications/designing-worlds.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan）
+  evidence: 法伦、李斯-马菲编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/kjetil-fallan.md
+  source_type: person
+  target: publications/scandinavian-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan）'
+  evidence: Fallan 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/kjetil-fallan.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -31273,6 +31707,20 @@
   review_status: auto_validated
 - source: persons/michel-foucault.md
   source_type: person
+  target: publications/order-of-things.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《词与物》（The Order of Things） → 米歇尔·福柯（Michel Foucault）
+  evidence: 福柯专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/michel-foucault.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -31681,6 +32129,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/mo-dodson.md
+  source_type: person
+  target: publications/design-and-aesthetics.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《设计与美学》（Design and Aesthetics） → 莫·多德森（Mo Dodson）
+  evidence: 帕尔默、多德森编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/mo-dodson.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -32761,6 +33223,20 @@
   review_status: auto_validated
 - source: persons/nikolaus-pevsner.md
   source_type: person
+  target: publications/pioneers-of-modern-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  evidence: 佩夫斯纳名著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/nikolaus-pevsner.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -33741,6 +34217,20 @@
   review_status: auto_validated
 - source: persons/pahl.md
   source_type: person
+  target: publications/engineering-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Engineering Design》 → G. 帕尔（G. Pahl）
+  evidence: Pahl & Beitz 1984 年工程设计专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/pahl.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -33807,6 +34297,20 @@
   review_status: auto_validated
 - source: persons/pat-kirkham.md
   source_type: person
+  target: publications/history-of-the-decorative-arts-and-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《装饰艺术与设计史 1400–2000》（A History of the Decorative Arts and Design 1400–2000） → 帕特·柯克汉姆（Pat Kirkham）
+  evidence: 柯克汉姆、韦伯著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/pat-kirkham.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -33860,6 +34364,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/paul-atkinson.md
+  source_type: person
+  target: publications/computer.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Computer》 → 保罗·阿特金森（Paul Atkinson）
+  evidence: Atkinson 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/paul-atkinson.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -34370,6 +34888,34 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: persons/penny-sparke.md
+  source_type: person
+  target: publications/as-long-as-it-s-pink.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《只要它是粉色》（As Long As It’s Pink） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/penny-sparke.md
+  source_type: person
+  target: publications/introduction-to-design-and-culture-2.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/penny-sparke.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -35565,6 +36111,20 @@
   review_status: auto_validated
 - source: persons/pugh.md
   source_type: person
+  target: publications/total-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《Total Design: Integrated Methods for Successful Product Engineering》 → S. 皮尤（S. Pugh）'
+  evidence: Pugh 1991 年产品工程整合方法专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/pugh.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -35789,6 +36349,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/rafael-cardoso.md
+  source_type: person
+  target: publications/o-design-brasileiro-antes-do-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: '反向：《O Design Brasileiro Antes do Design: Aspectos da História Gráfica, 1870-1960》 → 拉斐尔·卡多佐（Rafael Cardoso）'
+  evidence: Cardoso 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/rafael-cardoso.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -36073,6 +36647,20 @@
   review_status: auto_validated
 - source: persons/ray-eames.md
   source_type: person
+  target: works/eames-lounge-chair.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: null
+  note: 反向：伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames）
+  evidence: 查尔斯与雷·伊姆斯设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/ray-eames.md
+  source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -36247,6 +36835,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/rebecca-houze.md
+  source_type: person
+  target: publications/design-history-reader.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《The Design History Reader》 → 丽贝卡·霍兹（Rebecca Houze）
+  evidence: Lees-Maffei & Houze 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/rebecca-houze.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -36456,6 +37058,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/reyner-banham.md
+  source_type: person
+  target: publications/theory-and-design-in-the-first-machine-age.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《第一机器时代的理论与设计》（Theory and Design in the First Machine Age） → 雷纳·班纳姆（Reyner Banham）
+  evidence: 班纳姆专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/reyner-banham.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -36682,6 +37298,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/richard-hoggart.md
+  source_type: person
+  target: publications/uses-of-literacy.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《识字之用》（The Uses of Literacy） → 理查德·霍加特（Richard Hoggart）
+  evidence: 霍加特专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/richard-hoggart.md
   source_type: person
   target: structure/themes/a1-writing-global-design-history.md
@@ -37232,6 +37862,20 @@
   review_status: auto_validated
 - source: persons/robert-venturi.md
   source_type: person
+  target: publications/learning-from-las-vegas.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《向拉斯维加斯学习》（Learning from Las Vegas） → 罗伯特·文丘里（Robert Venturi）
+  evidence: 文丘里等合著
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/robert-venturi.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -37318,6 +37962,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/robin-boyd.md
+  source_type: person
+  target: works/walsh-st-house.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: null
+  note: 反向：沃尔什街住宅（Walsh St House） → 罗宾·博伊德（Robin Boyd）
+  evidence: 墨尔本罗宾·博伊德设计
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/robin-boyd.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -39137,6 +39795,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/stephen-bayley.md
+  source_type: person
+  target: publications/in-good-shape.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《形态良好》（In Good Shape） → 斯蒂芬·贝利（Stephen Bayley）
+  evidence: 贝利设计评论专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/stephen-bayley.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -41518,6 +42190,48 @@
   review_status: auto_validated
 - source: persons/victor-papanek.md
   source_type: person
+  target: publications/design-for-human-scale.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《为人性尺度而设计》（Design for Human Scale） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/victor-papanek.md
+  source_type: person
+  target: publications/design-for-the-real-world.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/victor-papanek.md
+  source_type: person
+  target: publications/green-imperative.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/victor-papanek.md
+  source_type: person
   target: structure/themes/a1-writing-global-design-history.md
   target_type: theme
   relation_type: member_of
@@ -41896,6 +42610,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/vladimir-hubka.md
+  source_type: person
+  target: publications/principles-of-engineering-design.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: null
+  note: 反向：《Principles of Engineering Design》 → 弗拉基米尔·胡布卡（Vladimir Hubka）
+  evidence: Hubka 1982 年工程设计专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/vladimir-hubka.md
   source_type: person
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -90353,6 +91081,20 @@
   review_status: auto_validated
 - source: places/oslo.md
   source_type: place
+  target: events/making-and-unmaking-the-environment.md
+  target_type: event
+  relation_type: scene_of
+  inverse_relation_type: null
+  note: 反向：“制造与拆解环境”会议（Making and Unmaking the Environment） → 奥斯陆（Oslo）
+  evidence: 于奥斯陆大学举行
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: places/oslo.md
+  source_type: place
   target: structure/themes/e1-design-under-political-economy.md
   target_type: theme
   relation_type: member_of
@@ -104967,6 +105709,20 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: works/bauhaus-light.md
+  source_type: work
+  target: persons/carl-jacob-jucker.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: 包豪斯灯（Bauhaus-Light） → 卡尔·雅各布·尤克尔（Carl Jacob Jucker）
+  evidence: 尤克尔与瓦根费尔德设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/bfk-chair.md
   source_type: work
   target: institutions/grupo-austral.md
@@ -105337,6 +106093,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/eames-lounge-chair.md
+  source_type: work
+  target: persons/ray-eames.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: 伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames）
+  evidence: 查尔斯与雷·伊姆斯设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/egyptian-folding-stool.md
   source_type: work
   target: places/egypt.md
@@ -105749,6 +106519,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/iq.md
+  source_type: work
+  target: persons/holger-strom.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: IQ 台灯（IQ Lamp） → 霍尔格·斯特罗姆（Holger Strom）
+  evidence: 1973 年 Holger Strom 为基尔肯尼设计
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/johnston-railway-type.md
   source_type: work
   target: persons/edward-johnston.md
@@ -107132,6 +107916,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/walsh-st-house.md
+  source_type: work
+  target: persons/robin-boyd.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: 沃尔什街住宅（Walsh St House） → 罗宾·博伊德（Robin Boyd）
+  evidence: 墨尔本罗宾·博伊德设计
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/wassily-chair.md
   source_type: work
   target: persons/marcel-breuer.md
@@ -107469,6 +108267,20 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: publications/as-long-as-it-s-pink.md
+  source_type: publication
+  target: persons/penny-sparke.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《只要它是粉色》（As Long As It’s Pink） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/bauhaus-manifest-1919.md
   source_type: publication
   target: persons/walter-gropius.md
@@ -107561,6 +108373,20 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: publications/bloomsbury-encyclopedia-of-design.md
+  source_type: publication
+  target: persons/clive-edwards.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《布鲁姆斯伯里设计百科》（The Bloomsbury Encyclopedia of Design） → 克莱夫·爱德华兹（Clive Edwards）
+  evidence: 克莱夫·爱德华兹编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/book-of-ingenuous-devices.md
   source_type: publication
   target: persons/banu-musa-brothers.md
@@ -107672,6 +108498,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/bringing-modernity-home.md
+  source_type: publication
+  target: persons/judy-attfield.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《Bringing Modernity Home: Writings on Popular Design and Material Culture》 → 朱迪·阿特菲尔德（Judy Attfield）'
+  evidence: Attfield 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/caras-y-caretas.md
   source_type: publication
   target: places/argentina.md
@@ -107736,6 +108576,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/computer.md
+  source_type: publication
+  target: persons/paul-atkinson.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Computer》 → 保罗·阿特金森（Paul Atkinson）
+  evidence: Atkinson 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/conference-on-design-methods.md
   source_type: publication
   target: structure/topics/industrial-production-and-craft.md
@@ -107747,6 +108601,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/consumer-society.md
+  source_type: publication
+  target: persons/jean-baudrillard.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《消费社会》（The Consumer Society: Myths and Structures） → 让·鲍德里亚（Jean Baudrillard）'
+  evidence: 鲍德里亚专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/consumer-society.md
   source_type: publication
   target: structure/topics/design-definition-boundary.md
@@ -107808,6 +108676,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/craft-reader.md
+  source_type: publication
+  target: persons/glenn-adamson.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson）
+  evidence: 格伦·亚当森编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/cult-objects.md
+  source_type: publication
+  target: persons/deyan-sudjic.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《邪典物》（Cult Objects） → 德扬·苏吉奇（Deyan Sudjic）
+  evidence: 苏吉奇设计评论专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/cultural-studies.md
   source_type: publication
   target: structure/topics/industrial-production-and-craft.md
@@ -107819,6 +108715,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/culture-and-consumption.md
+  source_type: publication
+  target: persons/grant-mccracken.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities） → 格兰特·麦克拉肯（Grant McCracken）'
+  evidence: 麦克拉肯专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/culture-of-fashion.md
+  source_type: publication
+  target: persons/christopher-breward.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《时尚文化》（The Culture of Fashion） → 克里斯托弗·布儒瓦（Christopher Breward）
+  evidence: 布儒瓦专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/das-englische-haus.md
   source_type: publication
   target: persons/hermann-muthesius.md
@@ -108022,6 +108946,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/design-and-aesthetics.md
+  source_type: publication
+  target: persons/jerry-palmer.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《设计与美学》（Design and Aesthetics） → 杰里·帕尔默（Jerry Palmer）
+  evidence: 帕尔默、多德森编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/design-and-aesthetics.md
+  source_type: publication
+  target: persons/mo-dodson.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《设计与美学》（Design and Aesthetics） → 莫·多德森（Mo Dodson）
+  evidence: 帕尔默、多德森编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/design-anthropology.md
   source_type: publication
   target: structure/topics/industrial-production-and-craft.md
@@ -108069,6 +109021,62 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/design-for-human-scale.md
+  source_type: publication
+  target: persons/victor-papanek.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《为人性尺度而设计》（Design for Human Scale） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/design-for-the-real-world.md
+  source_type: publication
+  target: persons/victor-papanek.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/design-history-reader.md
+  source_type: publication
+  target: persons/grace-lees-maffei.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《The Design History Reader》 → 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  evidence: Lees-Maffei & Houze 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/design-history-reader.md
+  source_type: publication
+  target: persons/rebecca-houze.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《The Design History Reader》 → 丽贝卡·霍兹（Rebecca Houze）
+  evidence: Lees-Maffei & Houze 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/design-issues.md
   source_type: publication
   target: institutions/university-of-illinois-chicago.md
@@ -108171,6 +109179,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/designing-worlds.md
+  source_type: publication
+  target: persons/kjetil-fallan.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan）
+  evidence: 法伦、李斯-马菲编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/diamond-sutra.md
   source_type: publication
   target: procedures/woodblock-printing.md
@@ -108301,6 +109323,20 @@
   review_status: auto_validated
 - source: publications/engineering-design.md
   source_type: publication
+  target: persons/pahl.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Engineering Design》 → G. 帕尔（G. Pahl）
+  evidence: Pahl & Beitz 1984 年工程设计专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/engineering-design.md
+  source_type: publication
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
   relation_type: member_of
@@ -108324,6 +109360,34 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: publications/gender.md
+  source_type: publication
+  target: persons/john-styles.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Gender, Taste and Material Culture in Britain and North America, 1700-1830》 → 约翰·斯泰尔斯（John Styles）
+  evidence: Styles & Vickery 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/gender.md
+  source_type: publication
+  target: persons/amanda-vickery.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Gender, Taste and Material Culture in Britain and North America, 1700-1830》 → 阿曼达·维克里（Amanda Vickery）
+  evidence: Styles & Vickery 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/global-design-history.md
   source_type: publication
   target: publications/world-history-of-design.md
@@ -108474,6 +109538,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/green-imperative.md
+  source_type: publication
+  target: persons/victor-papanek.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek）
+  evidence: 帕帕奈克著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/gutenberg-bible.md
   source_type: publication
   target: persons/johannes-gutenberg.md
@@ -108638,6 +109716,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/history-of-modern-design.md
+  source_type: publication
+  target: persons/david-raizman.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《现代设计史》（History of Modern Design） → 大卫·雷兹曼（David Raizman）
+  evidence: 雷兹曼教材/专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/history-of-the-decorative-arts-and-design.md
+  source_type: publication
+  target: persons/pat-kirkham.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《装饰艺术与设计史 1400–2000》（A History of the Decorative Arts and Design 1400–2000） → 帕特·柯克汉姆（Pat Kirkham）
+  evidence: 柯克汉姆、韦伯著
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/hobby-horse.md
   source_type: publication
   target: institutions/century-guild.md
@@ -108738,6 +109844,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/iconic-designs.md
+  source_type: publication
+  target: persons/grace-lees-maffei.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《标志性设计：50 件物的 50 个故事》（Iconic Designs） → 格雷斯·李斯-马费伊（Grace Lees-Maffei）
+  evidence: 李斯-马费伊编
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/illustrated-london-news.md
   source_type: publication
   target: publications/industrial-art-of-the-nineteenth-century.md
@@ -108788,6 +109908,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/in-good-shape.md
+  source_type: publication
+  target: persons/stephen-bayley.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《形态良好》（In Good Shape） → 斯蒂芬·贝利（Stephen Bayley）
+  evidence: 贝利设计评论专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/industrial-art-of-the-nineteenth-century.md
   source_type: publication
   target: events/1851-crystal-palace-exhibition.md
@@ -108910,6 +110044,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/international-journal-of-food-design.md
+  source_type: publication
+  target: persons/francesca-zampollo.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《国际食物设计期刊》（International Journal of Food Design） → 弗朗切斯卡·赞波洛（Francesca Zampollo）
+  evidence: 赞波洛创刊主编
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/introduction-to-design-and-culture-2.md
+  source_type: publication
+  target: persons/penny-sparke.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present） → 潘尼·斯帕克（Penny Sparke）
+  evidence: 斯帕克专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/introduction-to-design-and-culture.md
   source_type: publication
   target: persons/penny-sparke.md
@@ -109177,6 +110339,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/konstruktionswissenschaft.md
+  source_type: publication
+  target: persons/hansen.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Konstruktionswissenschaft》 → F. 汉森（F. Hansen）
+  evidence: Hansen 1974 年构造科学专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/koran.md
   source_type: publication
   target: persons/muhammad.md
@@ -109277,6 +110453,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/learning-from-las-vegas.md
+  source_type: publication
+  target: persons/robert-venturi.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《向拉斯维加斯学习》（Learning from Las Vegas） → 罗伯特·文丘里（Robert Venturi）
+  evidence: 文丘里等合著
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/lef.md
   source_type: publication
   target: structure/topics/industrial-production-and-craft.md
@@ -109416,6 +110606,76 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: publications/notes-on-the-synthesis-of-form.md
+  source_type: publication
+  target: persons/christopher-alexander.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Notes on the Synthesis of Form》 → 克里斯托弗·亚历山大（Christopher Alexander）
+  evidence: Alexander 1964 年专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/o-design-brasileiro-antes-do-design.md
+  source_type: publication
+  target: persons/rafael-cardoso.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《O Design Brasileiro Antes do Design: Aspectos da História Gráfica, 1870-1960》 → 拉斐尔·卡多佐（Rafael Cardoso）'
+  evidence: Cardoso 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/objects-of-desire.md
+  source_type: publication
+  target: persons/adrian-forty.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《欲望之物》（Objects of Desire: Design and Society since 1750） → 阿德里安·福蒂（Adrian Forty）'
+  evidence: 福蒂设计史专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/order-of-things.md
+  source_type: publication
+  target: persons/michel-foucault.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《词与物》（The Order of Things） → 米歇尔·福柯（Michel Foucault）
+  evidence: 福柯专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/pioneers-of-modern-design.md
+  source_type: publication
+  target: persons/nikolaus-pevsner.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  evidence: 佩夫斯纳名著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/pioneers-of-the-modern-movement.md
   source_type: publication
   target: persons/nikolaus-pevsner.md
@@ -109530,6 +110790,48 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/principles-of-engineering-design.md
+  source_type: publication
+  target: persons/vladimir-hubka.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《Principles of Engineering Design》 → 弗拉基米尔·胡布卡（Vladimir Hubka）
+  evidence: Hubka 1982 年工程设计专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/reflective-practitioner.md
+  source_type: publication
+  target: persons/donald-schon.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《The Reflective Practitioner》 → 唐纳德·舍恩（Donald Schön）
+  evidence: Schön 1983 年反思性实践专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/scandinavian-design.md
+  source_type: publication
+  target: persons/kjetil-fallan.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan）'
+  evidence: Fallan 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/shanghai-sketch.md
   source_type: publication
   target: persons/zhang-guangyu.md
@@ -109544,6 +110846,34 @@
   relation_source: explicit
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/social-life-of-things.md
+  source_type: publication
+  target: persons/arjun-appadurai.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《The Social Life of Things: Commodities in Cultural Perspective》 → 阿尔琼·阿帕杜莱（Arjun Appadurai）'
+  evidence: Appadurai 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/society-of-the-spectacle.md
+  source_type: publication
+  target: persons/guy-debord.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《景观社会》（The Society of the Spectacle） → 居伊·德波（Guy Debord）
+  evidence: 德波专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/stones-of-venice.md
   source_type: publication
   target: persons/john-ruskin.md
@@ -109594,6 +110924,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/subculture.md
+  source_type: publication
+  target: persons/dick-hebdige.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《亚文化：风格的意义》（Subculture: the Meanings of Style） → 迪克·赫布迪奇（Dick Hebdige）'
+  evidence: 赫布迪奇专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/tale-of-genji.md
   source_type: publication
   target: places/japan.md
@@ -109905,6 +111249,48 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/theory-and-design-in-the-first-machine-age.md
+  source_type: publication
+  target: persons/reyner-banham.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《第一机器时代的理论与设计》（Theory and Design in the First Machine Age） → 雷纳·班纳姆（Reyner Banham）
+  evidence: 班纳姆专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/total-design.md
+  source_type: publication
+  target: persons/pugh.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《Total Design: Integrated Methods for Successful Product Engineering》 → S. 皮尤（S. Pugh）'
+  evidence: Pugh 1991 年产品工程整合方法专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/towards-post-modernism.md
+  source_type: publication
+  target: persons/katharine-collins.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《走向后现代主义：1851 年以来的装饰艺术与设计》（Towards Post-modernism） → 凯瑟琳·柯林斯（Katharine Collins）
+  evidence: 柯林斯著
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/treaty-of-nanking.md
   source_type: publication
   target: structure/themes/e1-design-under-political-economy.md
@@ -109938,6 +111324,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/twentieth-century-design.md
+  source_type: publication
+  target: persons/jonathan-woodham.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《二十世纪设计》（Twentieth Century Design） → 乔纳森·伍德姆（Jonathan Woodham）
+  evidence: 伍德姆专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/unto-this-last.md
   source_type: publication
   target: persons/john-ruskin.md
@@ -109974,6 +111374,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/uses-of-literacy.md
+  source_type: publication
+  target: persons/richard-hoggart.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: 《识字之用》（The Uses of Literacy） → 理查德·霍加特（Richard Hoggart）
+  evidence: 霍加特专著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/ussr-in-construction.md
   source_type: publication
   target: polities/soviet-union.md
@@ -110077,6 +111491,20 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: auto_validated
+- source: publications/wild-things.md
+  source_type: publication
+  target: persons/judy-attfield.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: '《Wild Things: The Material Culture of Everyday Life》 → 朱迪·阿特菲尔德（Judy Attfield）'
+  evidence: Attfield 著
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/wissenschaft-industrie-und-kunst.md
   source_type: publication
   target: persons/gottfried-semper.md
@@ -123970,6 +125398,20 @@
   review_status: auto_validated
 - source: terms/design-science-revolution.md
   source_type: term
+  target: persons/buckminster-fuller.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: 设计科学革命（design science revolution） → 巴克明斯特·富勒（Buckminster Fuller）
+  evidence: 富勒提出
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/design-science-revolution.md
+  source_type: term
   target: structure/themes/b1-design-boundary-and-ontology.md
   target_type: theme
   relation_type: member_of
@@ -124362,6 +125804,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/expanded-domain.md
+  source_type: term
+  target: persons/javier-gimeno-martinez.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: 扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez）
+  evidence: Meroz 与 Gimeno Martínez 提出
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/expanded-domain.md
   source_type: term
   target: structure/themes/b1-design-boundary-and-ontology.md
@@ -129313,6 +130769,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/reflective-practice.md
+  source_type: term
+  target: persons/donald-schon.md
+  target_type: person
+  relation_type: introduced_by
+  inverse_relation_type: null
+  note: 反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön）
+  evidence: Schön 提出
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  claim_id: null
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/reflective-practice.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -142952,6 +144422,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/making-and-unmaking-the-environment.md
+  source_type: event
+  target: places/oslo.md
+  target_type: place
+  relation_type: occurred_at
+  inverse_relation_type: null
+  note: “制造与拆解环境”会议（Making and Unmaking the Environment） → 奥斯陆（Oslo）
+  evidence: 于奥斯陆大学举行
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: events/making-and-unmaking-the-environment.md
   source_type: event
   target: structure/themes/c1-industrial-production-and-design-practice.md

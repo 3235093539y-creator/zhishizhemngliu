@@ -103,13 +103,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 13
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -129,6 +129,14 @@ relations:
   relation_type: associated_work
   note: 其1937年英国工业艺术调查与政府设计政策互为语境
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: ../publications/pioneers-of-modern-design.md
+  relation_type: author_of
+  note: 反向：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  evidence: 佩夫斯纳名著
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Nikolaus Pevsner
 language_original: en
@@ -158,6 +166,7 @@ translation_status: source_established
 
 - [《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》](../publications/pioneers-of-the-modern-movement.md)（作者：作者）
 - [《优秀设计与日常用品的生产与展览》（戈雷尔报告）](../publications/gorell-report.md)（相关作品：其1937年英国工业艺术调查与政府设计政策互为语境）
+- [pioneers-of-modern-design](../publications/pioneers-of-modern-design.md)（author_of：反向：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner））
 
 ## 验证状态
 

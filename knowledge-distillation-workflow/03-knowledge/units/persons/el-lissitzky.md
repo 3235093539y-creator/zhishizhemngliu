@@ -181,7 +181,6 @@ translation_status: source_established
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（影响：其封面与版式成为欧洲新版面与瑞士构成主义的语汇来源）
 - [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：凡·杜斯伯格将其《两个正方形》荷兰语译本作为《风格》一期出版）
 - [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（影响：1939年纽约世博芬兰馆的摄影壁画手法使人想起李西茨基的科隆Pressa展）

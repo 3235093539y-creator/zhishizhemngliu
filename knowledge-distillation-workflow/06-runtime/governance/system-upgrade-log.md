@@ -165,3 +165,13 @@
 - **外部证据**：Wikipedia EN 120 目标，47 条 strong apply；110 个 KU 为 `partially_verified`/L1。
 - **验证**：5/5 处理包 valid；字段错误 0；层级 7,339/7,339；关系 broken/invalid/missing inverse 0；pre-commit 0；内容审计 395 标题格式 + 59 跨类型 + 4 重复标题。
 - **报告**：`04-processing/reports/distill-batch-07.md`。
+
+## v8.3 关系 Batch R2：新增知识元关系（2026-11-26）
+
+- **范围**：D6/D7 新增 1,156 个 KU；此前 1,155 个 `relations: []`、302 个完全孤立。
+- **方法**：只从描述中的明确“著/编/设计/提出”表述提取；拒绝同源、同章、同 tag、层级共成员与纯共现。
+- **结果**：63 候选、53 批准、10 条姓氏误配剔除；写回 106 条边（53 对 + inverse）。
+- **覆盖**：新–新 48 对、新–旧 5 对；触及 92 个新 KU。
+- **库状态**：relation-index 14,279→14,385；explicit 1,344→1,450；孤立 1,238→1,194。
+- **验证**：`audit_relation_consistency` 0；`audit_repo --strict` 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/relation-batch-02.md`。

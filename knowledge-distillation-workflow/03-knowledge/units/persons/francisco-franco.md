@@ -88,7 +88,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [海报（Poster）](../terms/poster.md)（论及：成为内战共和党宣传海报的主要敌对形象）
 - [蒙太奇（photomontage）](../terms/photomontage.md)（论及：雷诺等以照片合成将其军队与盟国作为攻击对象）
 

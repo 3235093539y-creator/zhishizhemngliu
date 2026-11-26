@@ -23,13 +23,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,13 +38,21 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
-relations: []
+relations:
+- target: ../persons/carl-jacob-jucker.md
+  relation_type: created_by
+  note: 包豪斯灯（Bauhaus-Light） → 卡尔·雅各布·尤克尔（Carl Jacob Jucker）
+  evidence: 尤克尔与瓦根费尔德设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: Bauhaus-Light
 language_original: en
 name_zh: 包豪斯灯
-disambiguation: "同名异指：本卡为 包豪斯灯（Bauhaus-Light）；同组另有 bauhaus-light-2（《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）），不是同一对象。"
+disambiguation: 同名异指：本卡为 包豪斯灯（Bauhaus-Light）；同组另有 bauhaus-light-2（《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）），不是同一对象。
 ---
 
 ## 描述
@@ -68,7 +76,7 @@ disambiguation: "同名异指：本卡为 包豪斯灯（Bauhaus-Light）；同�
 
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [carl-jacob-jucker](../persons/carl-jacob-jucker.md)（created_by：包豪斯灯（Bauhaus-Light） → 卡尔·雅各布·尤克尔（Carl Jacob Jucker））
 
 ## 验证状态
 

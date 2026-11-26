@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-26 17:01
+> Snapshot: 2026-11-26 17:42
 > Structural health: 93/130
 > Knowledge units: 7309
 > Maturity metrics: unscored_semantic_maturity
@@ -53,7 +53,7 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 1238 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 1194 | candidate_opportunity |
 
 ## Completed mechanical signals
 

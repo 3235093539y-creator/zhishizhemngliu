@@ -95,7 +95,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（相关机构：1933年起任元首）
 - [纳粹党（Nazi Party）](../institutions/nazi-party.md)（成员：1919年加入德国工人党，后成为纳粹党领袖）
 

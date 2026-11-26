@@ -25,13 +25,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -40,7 +40,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/kjetil-fallan.md
+  relation_type: authored_by
+  note: '《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan）'
+  evidence: Fallan 编
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: Scandinavian Design
@@ -69,7 +77,7 @@ Fallan 编，2012，Oxford: Berg
 
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [kjetil-fallan](../persons/kjetil-fallan.md)（authored_by：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan））
 
 ## 验证状态
 

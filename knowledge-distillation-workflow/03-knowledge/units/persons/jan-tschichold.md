@@ -129,7 +129,6 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [拉兹洛·莫霍利·纳吉（László Moholy-Nagy）](../persons/laszlo-moholy-nagy.md)（受影响于：1923年参观魏玛包豪斯展，受莫霍利·纳吉新版式尝试的直接影响（见第二卷第21章））
 - [埃尔·李西茨基（El Lissitzky）](../persons/el-lissitzky.md)（受影响于：李西茨基在柏林出版的《关于两个正方形》《为了声音》等革新专著影响其版式革新（见第二卷第21章））
 - [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（受影响于：1923年参观包豪斯展后转向现代设计（见第二卷第21章））

@@ -81,7 +81,6 @@ verification_level: L1
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [中华民国（Republic of China）](../polities/republic-of-china.md)（部分于：民国时期最大的通商口岸）
 - [月份牌（Calendar posters）](../terms/yuefenpai.md)（主办：月份牌广告业的中心）
 

@@ -25,13 +25,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -40,7 +40,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../works/eames-lounge-chair.md
+  relation_type: creator_of
+  note: 反向：伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames）
+  evidence: 查尔斯与雷·伊姆斯设计
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Ray Eames
@@ -69,7 +77,7 @@ translation_status: source_established
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [eames-lounge-chair](../works/eames-lounge-chair.md)（creator_of：反向：伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames））
 
 ## 验证状态
 

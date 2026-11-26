@@ -89,13 +89,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -106,7 +106,15 @@ topic_memberships:
   role: key_person
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/notes-on-the-synthesis-of-form.md
+  relation_type: author_of
+  note: 反向：《Notes on the Synthesis of Form》 → 克里斯托弗·亚历山大（Christopher Alexander）
+  evidence: Alexander 1964 年专著
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Christopher Alexander
@@ -135,7 +143,7 @@ translation_status: source_established
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [notes-on-the-synthesis-of-form](../publications/notes-on-the-synthesis-of-form.md)（author_of：反向：《Notes on the Synthesis of Form》 → 克里斯托弗·亚历山大（Christopher Alexander））
 
 ## 验证状态
 
