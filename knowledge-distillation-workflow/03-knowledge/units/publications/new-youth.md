@@ -20,6 +20,9 @@ tags:
 - 边界例举
 - 第21章
 - 第35章
+- 第3章
+- publication
+- periodical
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -42,33 +45,59 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 534-534）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: terms/new-culture-movement.md
   relation_type: source_of
   note: 新文化运动最初由1915年创刊的《新青年》发起
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
+- target: ../persons/2018-zhu-shuai-century-chinese-design-research-person-391.md
+  relation_type: authored_by
+  note: 《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453） → 陈独秀（2018-zhu-shuai-century-chinese-design-research-person-391）
+  evidence: 陈独秀主编
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+title_original: 2018-zhu-shuai-century-chinese-design-research-publication-453
+language_original: en
+name_zh: 《新青年》
+aliases:
+- 《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453）
+- 2018-zhu-shuai-century-chinese-design-research-publication-453
 ---
 
 ## 描述
 
-《新青年》按边界例举的主类型判为 `publication`（`periodical`）。
-判定依据：德国 1919 年刊物，同名异实
-例举表归属：`publication`（periodical）
+陈独秀主编；新文化运动核心刊物
 
 ## 核心内容
 
 - **sub_type**: periodical
 - **chapter**: 第 21、35 章
 - **evidence**: 第 21、35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: periodical
+- **chapter**: 第 21、35 章
+- **evidence**: 第 21、35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: publication
+- **报告判定**: publication（periodical）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
 
 ## 在层级体系中的位置
 

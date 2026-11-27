@@ -1,5 +1,5 @@
 ---
-title: 工艺美术运动（ch13-polity-526）
+title: 工艺美术运动
 name_en: ch13-polity-526
 type: polity
 sub_type: term + event + institution
@@ -7,6 +7,8 @@ tags:
 - 第13章
 - polity
 - term + event + institution
+- 第14章
+- term + institution + publication
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
   location: 第13章 美国（1840—1900）（行 32-32）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 96-96）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +43,10 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 工艺美术运动（ch14-polity-527）
+- ch14-polity-527
+- 工艺美术运动（ch13-polity-526）
 ---
 
 ## 描述
@@ -45,6 +58,11 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 - **类型**: polity
 - **报告判定**: term + event + institution
 - **章节**: 第13章 美国（1840—1900）
+- **类型**: polity
+- **报告判定**: term + event + institution
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: term + institution + publication
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
 
 ## 在层级体系中的位置
 

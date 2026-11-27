@@ -1,5 +1,5 @@
 ---
-title: 现实主义（ch11-movement-264）
+title: 现实主义
 name_en: ch11-movement-264
 type: movement
 sub_type: style
@@ -7,6 +7,7 @@ tags:
 - 第11章
 - movement
 - style
+- 第20章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
   location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 82-82）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
     chapter_id: ch11-exhibition-era-europe
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第20章 苏联（1905—1928） 十七类知识元细分。
+  location: 第20章 苏联（1905—1928） 十七类知识元细分（行 29-29）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch20-soviet-union
+    source_file: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
+    chapter_id: ch20-soviet-union
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,6 +42,10 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 现实主义（ch20-movement-198）
+- ch20-movement-198
+- 现实主义（ch11-movement-264）
 ---
 
 ## 描述
@@ -45,6 +57,10 @@ term 组表：风格/运动
 - **类型**: movement
 - **报告判定**: style
 - **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
 
 ## 在层级体系中的位置
 

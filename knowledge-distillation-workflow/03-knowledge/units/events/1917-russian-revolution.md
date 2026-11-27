@@ -2,10 +2,13 @@
 title: 俄国革命（Russian Revolution 1917）
 name_en: Russian Revolution
 type: event
-sub_type: "revolution"
+sub_type: revolution
 tags:
 - 革命
 - 卷二起点
+- 第18章
+- event
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 1-2）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 458-458）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -42,11 +52,15 @@ relations:
   relation_type: source_of
   note: 革命产生的新社会即苏联
   evidence: 来源：导论（2020-margolin-whd2-introduction）
-- target: events/first-world-war.md
+- target: events/world-war-i.md
   relation_type: overlaps_with
   note: 1917年布尔什维克当政，处于一战期间
   evidence: 来源：导论（2020-margolin-whd2-introduction）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 俄国革命（ch18-event-171）
+- ch18-event-171
 ---
 
 ## 描述
@@ -57,6 +71,11 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 - **date**: 1917
 - **result**: 苏联形成；革命理想席卷欧洲；芬兰独立
+- **date**: 1917
+- **result**: 苏联形成；革命理想席卷欧洲；芬兰独立
+- **类型**: event
+- **报告判定**: event
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
 
 ## 在层级体系中的位置
 
@@ -70,7 +89,7 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 相关知识元
 
 - [苏联（Soviet Union）](../polities/soviet-union.md)（为…之源：革命产生的新社会即苏联）
-- [第一次世界大战（First World War）](../events/first-world-war.md)（交叠于：1917年布尔什维克当政，处于一战期间）
+- [第一次世界大战（First World War）](../events/world-war-i.md)（交叠于：1917年布尔什维克当政，处于一战期间）
 
 ## 验证状态
 

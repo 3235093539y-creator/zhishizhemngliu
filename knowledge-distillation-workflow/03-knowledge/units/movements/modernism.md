@@ -41,6 +41,14 @@ tags:
 - 第10章
 - 第11章
 - 第4章
+- 第3章
+- style
+- 第25章
+- 第28章
+- 第29章
+- 第33章
+- 第36章
+- 第12章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -233,14 +241,63 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 544-544）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 13-13）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 69-69）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 78-78）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第33章 非洲（1900—1945）十七类知识元细分。
+  location: 第33章 非洲（1900—1945）十七类知识元细分（行 190-190）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch33-africa
+    source_file: 02-sources/2020-margolin-whd2-ch33-africa/ch33-africa.md
+    chapter_id: ch33-africa
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 35-35）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 530-530）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 27
+source_count: 34
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 11
+version: 18
 evidence_status: source_backed
 relations:
 - target: institutions/union-des-artistes-modernes.md
@@ -264,19 +321,701 @@ relations:
   note: 1930年斯德哥尔摩展览是北欧功能主义现代主义的宣示事件
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
 disambiguation: 同名异指：本卡为 现代主义（Modernism）；同组另有 modernisme（现代主义（Modernisme）），不是同一对象。
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 现代主义（2018-zhu-shuai-century-chinese-design-research-movement-518）
+- 2018-zhu-shuai-century-chinese-design-research-movement-518
+- 现代主义（ch25-movement-470）
+- ch25-movement-470
+- 现代主义（ch28-movement-751）
+- ch28-movement-751
+- 现代主义（ch29-movement-476）
+- ch29-movement-476
+- 现代主义（ch33-movement-157）
+- ch33-movement-157
+- 现代主义（ch36-movement-650）
+- ch36-movement-650
+- 现代主义（Modernisme）
+- Modernisme
 ---
 
 ## 描述
 
-现代主义按边界例举的主类型判为 `term`（`design_movement`）。
-判定依据：运动/风格；具体主张才是 claim
-例举表归属：`term`（design_movement）
+term 组表：运动/风格
 
 ## 核心内容
 
 - **sub_type**: design_movement
 - **chapter**: 第 17、24 章
 - **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 17、24 章
+- **evidence**: 第 17、24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: movement
+- **报告判定**: movement（style）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

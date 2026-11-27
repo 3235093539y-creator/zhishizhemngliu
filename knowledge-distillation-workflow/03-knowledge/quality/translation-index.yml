@@ -1,5 +1,5 @@
-generated: '2026-11-27'
-total: 7220
+generated: '2026-11-28'
+total: 7005
 index:
 - slug: persons/2002-wang-shouzhi-history-of-modern-design-person-1356
   type: persons
@@ -73,23 +73,11 @@ index:
   title: 亨利·克鲁（2002-wang-shouzhi-history-of-modern-design-person-320）
   name_original: 2002-wang-shouzhi-history-of-modern-design-person-320
   language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-001
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-001
-  title: 孙中山（2018-zhu-shuai-century-chinese-design-research-person-001）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-001
-  language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-002
   type: persons
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-002
   title: 李瑞清（2018-zhu-shuai-century-chinese-design-research-person-002）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-002
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-003
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-003
-  title: 蔡元培（2018-zhu-shuai-century-chinese-design-research-person-003）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-003
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-004
   type: persons
@@ -114,18 +102,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-009
   title: 陈之佛（2018-zhu-shuai-century-chinese-design-research-person-009）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-009
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-010
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-010
-  title: 张光宇（2018-zhu-shuai-century-chinese-design-research-person-010）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-010
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-011
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-011
-  title: 钱君匋（2018-zhu-shuai-century-chinese-design-research-person-011）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-011
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-013
   type: persons
@@ -193,12 +169,6 @@ index:
   title: 梁启超（2018-zhu-shuai-century-chinese-design-research-person-024）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-024
   language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-025
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-025
-  title: 鲁迅（2018-zhu-shuai-century-chinese-design-research-person-025）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-025
-  language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-026
   type: persons
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-026
@@ -208,7 +178,7 @@ index:
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-027
   type: persons
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-027
-  title: 叶浅予（2018-zhu-shuai-century-chinese-design-research-person-027）
+  title: 叶浅予
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-027
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-028
@@ -217,29 +187,11 @@ index:
   title: 万籁鸣（2018-zhu-shuai-century-chinese-design-research-person-028）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-028
   language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-029
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-029
-  title: 陶元庆（2018-zhu-shuai-century-chinese-design-research-person-029）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-029
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-030
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-030
-  title: 丰子恺（2018-zhu-shuai-century-chinese-design-research-person-030）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-030
-  language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-031
   type: persons
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-031
   title: 萧红（2018-zhu-shuai-century-chinese-design-research-person-031）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-031
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-032
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-032
-  title: 蒋介石（2018-zhu-shuai-century-chinese-design-research-person-032）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-032
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-033
   type: persons
@@ -532,7 +484,7 @@ index:
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-354
   type: persons
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-354
-  title: 康有为（2018-zhu-shuai-century-chinese-design-research-person-354）
+  title: 康有为
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-354
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-355
@@ -858,12 +810,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-person-549
   title: 滕固（2018-zhu-shuai-century-chinese-design-research-person-549）
   name_original: 2018-zhu-shuai-century-chinese-design-research-person-549
-  language_original: en
-- slug: persons/2018-zhu-shuai-century-chinese-design-research-person-550
-  type: persons
-  name_en: 2018-zhu-shuai-century-chinese-design-research-person-550
-  title: 李砚祖（2018-zhu-shuai-century-chinese-design-research-person-550）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-person-550
   language_original: en
 - slug: persons/2018-zhu-shuai-century-chinese-design-research-person-551
   type: persons
@@ -2887,12 +2833,6 @@ index:
   title: 费明（ch08-person-068）
   name_original: ch08-person-068
   language_original: en
-- slug: persons/ch15-person-033
-  type: persons
-  name_en: ch15-person-033
-  title: 明治天皇（ch15-person-033）
-  name_original: ch15-person-033
-  language_original: en
 - slug: persons/ch15-person-050
   type: persons
   name_en: ch15-person-050
@@ -2911,23 +2851,11 @@ index:
   title: 李鸿章（ch15-person-052）
   name_original: ch15-person-052
   language_original: en
-- slug: persons/ch15-person-053
-  type: persons
-  name_en: ch15-person-053
-  title: 康有为（ch15-person-053）
-  name_original: ch15-person-053
-  language_original: en
 - slug: persons/ch15-person-057
   type: persons
   name_en: ch15-person-057
   title: 吴友如（ch15-person-057）
   name_original: ch15-person-057
-  language_original: en
-- slug: persons/ch15-person-058
-  type: persons
-  name_en: ch15-person-058
-  title: 周慕桥（ch15-person-058）
-  name_original: ch15-person-058
   language_original: en
 - slug: persons/ch15-person-060
   type: persons
@@ -2940,12 +2868,6 @@ index:
   name_en: ch19-person-001
   title: 斐迪南大公（ch19-person-001）
   name_original: ch19-person-001
-  language_original: en
-- slug: persons/ch19-person-035
-  type: persons
-  name_en: ch19-person-035
-  title: 卢西恩·伯恩哈德（ch19-person-035）
-  name_original: ch19-person-035
   language_original: en
 - slug: persons/ch19-person-036
   type: persons
@@ -2964,12 +2886,6 @@ index:
   name_en: ch19-person-038
   title: 路易斯·奥本海姆（ch19-person-038）
   name_original: ch19-person-038
-  language_original: en
-- slug: persons/ch19-person-039
-  type: persons
-  name_en: ch19-person-039
-  title: 路德维希·霍尔维恩（ch19-person-039）
-  name_original: ch19-person-039
   language_original: en
 - slug: persons/ch19-person-042
   type: persons
@@ -3013,23 +2929,11 @@ index:
   title: 南野之郎（ch36-person-012）
   name_original: ch36-person-012
   language_original: en
-- slug: persons/ch36-person-017
-  type: persons
-  name_en: ch36-person-017
-  title: 剑持勇（ch36-person-017）
-  name_original: ch36-person-017
-  language_original: en
 - slug: persons/ch36-person-018
   type: persons
   name_en: ch36-person-018
   title: 渡边力（ch36-person-018）
   name_original: ch36-person-018
-  language_original: en
-- slug: persons/ch36-person-019
-  type: persons
-  name_en: ch36-person-019
-  title: 小杉二郎（ch36-person-019）
-  name_original: ch36-person-019
   language_original: en
 - slug: persons/ch36-person-020
   type: persons
@@ -3139,12 +3043,6 @@ index:
   title: 杉浦非水（ch36-person-070）
   name_original: ch36-person-070
   language_original: en
-- slug: persons/ch36-person-072
-  type: persons
-  name_en: ch36-person-072
-  title: 多田北乌（ch36-person-072）
-  name_original: ch36-person-072
-  language_original: en
 - slug: persons/ch36-person-073
   type: persons
   name_en: ch36-person-073
@@ -3162,12 +3060,6 @@ index:
   name_en: ch36-person-079
   title: 福原路草（ch36-person-079）
   name_original: ch36-person-079
-  language_original: en
-- slug: persons/ch36-person-080
-  type: persons
-  name_en: ch36-person-080
-  title: 山名文夫（ch36-person-080）
-  name_original: ch36-person-080
   language_original: en
 - slug: persons/ch36-person-083
   type: persons
@@ -3229,12 +3121,6 @@ index:
   title: 金丸重岭（ch36-person-103）
   name_original: ch36-person-103
   language_original: en
-- slug: persons/ch36-person-104
-  type: persons
-  name_en: ch36-person-104
-  title: 木村伊兵卫（ch36-person-104）
-  name_original: ch36-person-104
-  language_original: en
 - slug: persons/ch36-person-105
   type: persons
   name_en: ch36-person-105
@@ -3252,12 +3138,6 @@ index:
   name_en: ch36-person-110
   title: 山名文雄（ch36-person-110）
   name_original: ch36-person-110
-  language_original: en
-- slug: persons/ch36-person-111
-  type: persons
-  name_en: ch36-person-111
-  title: 土门拳（ch36-person-111）
-  name_original: ch36-person-111
   language_original: en
 - slug: persons/ch36-person-112
   type: persons
@@ -3421,23 +3301,11 @@ index:
   title: 乔治·普兰克（ch36-person-169）
   name_original: ch36-person-169
   language_original: en
-- slug: persons/ch36-person-177
-  type: persons
-  name_en: ch36-person-177
-  title: 莱特兄弟（ch36-person-177）
-  name_original: ch36-person-177
-  language_original: en
 - slug: persons/ch37-person-231
   type: persons
   name_en: ch37-person-231
   title: 王敦庆（ch37-person-231）
   name_original: ch37-person-231
-  language_original: en
-- slug: persons/ch37-person-232
-  type: persons
-  name_en: ch37-person-232
-  title: 叶浅予（ch37-person-232）
-  name_original: ch37-person-232
   language_original: en
 - slug: persons/ch37-person-234
   type: persons
@@ -5341,12 +5209,6 @@ index:
   title: 弗朗西斯·安布鲁瓦兹·迪多（Fran）
   name_original: Fran
   language_original: en
-- slug: persons/fran
-  type: persons
-  name_en: '"François Boucher"'
-  title: 弗朗索瓦·布歇（Fran）
-  name_original: Fran
-  language_original: en
 - slug: persons/frances-waite-geddes
   type: persons
   name_en: Frances Waite Geddes
@@ -6522,12 +6384,6 @@ index:
   name_en: H.M. Bateman
   title: H.M.贝特曼（H.M. Bateman）
   name_original: H.M. Bateman
-  language_original: en
-- slug: persons/h-muthesius
-  type: persons
-  name_en: H. Muthesius
-  title: 赫尔曼·穆特修斯（H. Muthesius）
-  name_original: H. Muthesius
   language_original: en
 - slug: persons/h-n-werkman
   type: persons
@@ -11065,12 +10921,6 @@ index:
   title: 奥贝德·赫西（Obed Hussey）
   name_original: Obed Hussey
   language_original: en
-- slug: persons/ocr
-  type: persons
-  name_en: OCR
-  title: 沃尔特·格罗皮乌斯（OCR）
-  name_original: OCR
-  language_original: en
 - slug: persons/octave-maus
   type: persons
   name_en: Octave Maus
@@ -11586,12 +11436,6 @@ index:
   name_en: Perret
   title: 佩雷特（Perret）
   name_original: Perret
-  language_original: en
-- slug: persons/person
-  type: persons
-  name_en: person
-  title: 莱特兄弟（person）
-  name_original: person
   language_original: en
 - slug: persons/peter-behrens
   type: persons
@@ -13063,12 +12907,6 @@ index:
   title: 索丁（Soutine）
   name_original: Soutine
   language_original: en
-- slug: persons/stalin
-  type: persons
-  name_en: Stalin
-  title: 约瑟夫·斯大林（Stalin）
-  name_original: Stalin
-  language_original: en
 - slug: persons/stanley-morison
   type: persons
   name_en: Stanley Morison
@@ -13807,12 +13645,6 @@ index:
   title: 瓦尔瓦拉·斯捷潘诺娃（Varvar Stepanova）
   name_original: Varvar Stepanova
   language_original: en
-- slug: persons/vasilly-kandinsky
-  type: persons
-  name_en: Vasilly Kandinsky
-  title: 瓦西里·康定斯基（Vasilly Kandinsky）
-  name_original: Vasilly Kandinsky
-  language_original: en
 - slug: persons/vera-bock
   type: persons
   name_en: Vera Bock
@@ -14365,12 +14197,6 @@ index:
   title: 威廉·伯基（William Berke）
   name_original: William Berke
   language_original: en
-- slug: persons/william-black
-  type: persons
-  name_en: William Black
-  title: 威廉·布莱克（William Black）
-  name_original: William Black
-  language_original: en
 - slug: persons/william-blake
   type: persons
   name_en: William Blake
@@ -14761,12 +14587,6 @@ index:
   title: 山崎觉太郎（Yamazaki Kakutaro）
   name_original: Yamazaki Kakutaro
   language_original: en
-- slug: persons/yanagi-s
-  type: persons
-  name_en: Yanagi S
-  title: 柳宗悦（Yanagi S）
-  name_original: Yanagi S
-  language_original: en
 - slug: persons/yanagi-soetsu
   type: persons
   name_en: Yanagi Soetsu
@@ -15001,12 +14821,6 @@ index:
   title: 中山装（2018-zhu-shuai-century-chinese-design-research-term-188）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-188
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-189
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-189
-  title: 旗袍（2018-zhu-shuai-century-chinese-design-research-term-189）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-189
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-190
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-190
@@ -15043,23 +14857,11 @@ index:
   title: 新闻学（2018-zhu-shuai-century-chinese-design-research-term-196）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-196
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-197
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-197
-  title: 现代设计（2018-zhu-shuai-century-chinese-design-research-term-197）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-197
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-198
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-198
   title: 艺术设计（2018-zhu-shuai-century-chinese-design-research-term-198）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-198
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-199
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-199
-  title: 设计史（2018-zhu-shuai-century-chinese-design-research-term-199）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-199
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-200
   type: terms
@@ -15082,7 +14884,7 @@ index:
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-203
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-203
-  title: 书籍装帧（2018-zhu-shuai-century-chinese-design-research-term-203）
+  title: 书籍装帧
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-203
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-314
@@ -15115,12 +14917,6 @@ index:
   title: 纯粹之美感（2018-zhu-shuai-century-chinese-design-research-term-318）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-318
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-320
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-320
-  title: 为艺术而艺术（2018-zhu-shuai-century-chinese-design-research-term-320）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-320
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-321
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-321
@@ -15138,12 +14934,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-323
   title: 艺术社会学（2018-zhu-shuai-century-chinese-design-research-term-323）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-323
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-324
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-324
-  title: 民族国家（2018-zhu-shuai-century-chinese-design-research-term-324）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-324
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-325
   type: terms
@@ -15166,7 +14956,7 @@ index:
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-328
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-328
-  title: 漫画（2018-zhu-shuai-century-chinese-design-research-term-328）
+  title: 漫画
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-328
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-329
@@ -15280,7 +15070,7 @@ index:
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-479
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-479
-  title: 画报（2018-zhu-shuai-century-chinese-design-research-term-479）
+  title: 画报
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-479
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-480
@@ -15301,12 +15091,6 @@ index:
   title: 沙龙（2018-zhu-shuai-century-chinese-design-research-term-482）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-482
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-484
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-484
-  title: 视觉文化（2018-zhu-shuai-century-chinese-design-research-term-484）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-484
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-485
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-485
@@ -15324,12 +15108,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-487
   title: 马克思主义（2018-zhu-shuai-century-chinese-design-research-term-487）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-487
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-488
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-488
-  title: 实用主义（2018-zhu-shuai-century-chinese-design-research-term-488）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-488
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-489
   type: terms
@@ -15367,12 +15145,6 @@ index:
   title: 工艺美术学（2018-zhu-shuai-century-chinese-design-research-term-658）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-658
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-659
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-659
-  title: 技术美学（2018-zhu-shuai-century-chinese-design-research-term-659）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-659
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-660
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-660
@@ -15409,23 +15181,11 @@ index:
   title: 工艺美学（2018-zhu-shuai-century-chinese-design-research-term-666）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-666
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-667
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-667
-  title: 装饰（2018-zhu-shuai-century-chinese-design-research-term-667）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-667
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-668
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-668
   title: 设计美学（2018-zhu-shuai-century-chinese-design-research-term-668）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-668
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-669
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-669
-  title: 设计思维（2018-zhu-shuai-century-chinese-design-research-term-669）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-669
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-670
   type: terms
@@ -15438,12 +15198,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-671
   title: 设计方法（2018-zhu-shuai-century-chinese-design-research-term-671）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-671
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-672
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-672
-  title: 设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-672
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-673
   type: terms
@@ -15463,23 +15217,11 @@ index:
   title: 设计门类论（2018-zhu-shuai-century-chinese-design-research-term-675）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-675
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-676
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-676
-  title: 视觉传达设计（2018-zhu-shuai-century-chinese-design-research-term-676）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-676
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-677
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-677
   title: 环境艺术设计（2018-zhu-shuai-century-chinese-design-research-term-677）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-677
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-678
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-678
-  title: 服装设计（2018-zhu-shuai-century-chinese-design-research-term-678）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-678
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-679
   type: terms
@@ -15493,23 +15235,11 @@ index:
   title: 学术规范（2018-zhu-shuai-century-chinese-design-research-term-680）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-680
   language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-682
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-682
-  title: 设计伦理（2018-zhu-shuai-century-chinese-design-research-term-682）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-682
-  language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-683
   type: terms
   name_en: 2018-zhu-shuai-century-chinese-design-research-term-683
   title: 设计哲学（2018-zhu-shuai-century-chinese-design-research-term-683）
   name_original: 2018-zhu-shuai-century-chinese-design-research-term-683
-  language_original: ''
-- slug: terms/2018-zhu-shuai-century-chinese-design-research-term-684
-  type: terms
-  name_en: 2018-zhu-shuai-century-chinese-design-research-term-684
-  title: 设计文化（2018-zhu-shuai-century-chinese-design-research-term-684）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-term-684
   language_original: ''
 - slug: terms/2018-zhu-shuai-century-chinese-design-research-term-685
   type: terms
@@ -15793,12 +15523,6 @@ index:
   title: 物的传记（biographies of things）
   name_original: biographies of things
   language_original: ''
-- slug: terms/biography-of-things
-  type: terms
-  name_en: biography of things
-  title: 物的传记（biography of things）
-  name_original: biography of things
-  language_original: ''
 - slug: terms/bleached-maple
   type: terms
   name_en: bleached maple
@@ -15865,12 +15589,6 @@ index:
   title: 经典化（canonisation）
   name_original: canonisation
   language_original: ''
-- slug: terms/canonization
-  type: terms
-  name_en: canonization
-  title: 经典化（canonization）
-  name_original: canonization
-  language_original: ''
 - slug: terms/cantilever-chair
   type: terms
   name_en: cantilever chair
@@ -15916,7 +15634,7 @@ index:
 - slug: terms/ch08-term-279
   type: terms
   name_en: ch08-term-279
-  title: 大规模生产（ch08-term-279）
+  title: 大规模生产
   name_original: ch08-term-279
   language_original: ''
 - slug: terms/ch08-term-280
@@ -15931,12 +15649,6 @@ index:
   title: 美国制造系统（ch08-term-281）
   name_original: ch08-term-281
   language_original: ''
-- slug: terms/ch08-term-282
-  type: terms
-  name_en: ch08-term-282
-  title: 标准化（ch08-term-282）
-  name_original: ch08-term-282
-  language_original: ''
 - slug: terms/ch08-term-283
   type: terms
   name_en: ch08-term-283
@@ -15948,12 +15660,6 @@ index:
   name_en: ch08-term-284
   title: 蒸汽动力（ch08-term-284）
   name_original: ch08-term-284
-  language_original: ''
-- slug: terms/ch08-term-285
-  type: terms
-  name_en: ch08-term-285
-  title: 资本主义（ch08-term-285）
-  name_original: ch08-term-285
   language_original: ''
 - slug: terms/ch08-term-286
   type: terms
@@ -15967,16 +15673,10 @@ index:
   title: 消费者市场（ch08-term-287）
   name_original: ch08-term-287
   language_original: ''
-- slug: terms/ch08-term-288
-  type: terms
-  name_en: ch08-term-288
-  title: 中产阶级（ch08-term-288）
-  name_original: ch08-term-288
-  language_original: ''
 - slug: terms/ch08-term-289
   type: terms
   name_en: ch08-term-289
-  title: 专利（ch08-term-289）
+  title: 专利
   name_original: ch08-term-289
   language_original: ''
 - slug: terms/ch08-term-290
@@ -16150,7 +15850,7 @@ index:
 - slug: terms/ch08-term-318
   type: terms
   name_en: ch08-term-318
-  title: 无衬线字体（ch08-term-318）
+  title: 无衬线字体
   name_original: ch08-term-318
   language_original: ''
 - slug: terms/ch08-term-320
@@ -16270,7 +15970,7 @@ index:
 - slug: terms/ch08-term-339
   type: terms
   name_en: ch08-term-339
-  title: 收割机（ch08-term-339）
+  title: 收割机
   name_original: ch08-term-339
   language_original: ''
 - slug: terms/ch08-term-340
@@ -16288,7 +15988,7 @@ index:
 - slug: terms/ch08-term-342
   type: terms
   name_en: ch08-term-342
-  title: 步枪（ch08-term-342）
+  title: 步枪
   name_original: ch08-term-342
   language_original: ''
 - slug: terms/ch08-term-343
@@ -16342,7 +16042,7 @@ index:
 - slug: terms/ch08-term-351
   type: terms
   name_en: ch08-term-351
-  title: 建筑师（ch08-term-351）
+  title: 建筑师
   name_original: ch08-term-351
   language_original: ''
 - slug: terms/ch08-term-352
@@ -16350,12 +16050,6 @@ index:
   name_en: ch08-term-352
   title: 艺术家（ch08-term-352）
   name_original: ch08-term-352
-  language_original: ''
-- slug: terms/ch08-term-353
-  type: terms
-  name_en: ch08-term-353
-  title: 设计师（ch08-term-353）
-  name_original: ch08-term-353
   language_original: ''
 - slug: terms/ch08-term-357
   type: terms
@@ -16387,12 +16081,6 @@ index:
   title: 伊特拉斯坎人（ch08-term-361）
   name_original: ch08-term-361
   language_original: ''
-- slug: terms/ch11-term-001
-  type: terms
-  name_en: ch11-term-001
-  title: 浮世绘（ch11-term-001）
-  name_original: ch11-term-001
-  language_original: ''
 - slug: terms/ch11-term-002
   type: terms
   name_en: ch11-term-002
@@ -16411,16 +16099,10 @@ index:
   title: 应用艺术（ch11-term-004）
   name_original: ch11-term-004
   language_original: ''
-- slug: terms/ch11-term-006
-  type: terms
-  name_en: ch11-term-006
-  title: 工业艺术（ch11-term-006）
-  name_original: ch11-term-006
-  language_original: ''
 - slug: terms/ch11-term-008
   type: terms
   name_en: ch11-term-008
-  title: 民族风格（ch11-term-008）
+  title: 民族风格
   name_original: ch11-term-008
   language_original: ''
 - slug: terms/ch11-term-009
@@ -16429,35 +16111,11 @@ index:
   title: 图画新闻（ch11-term-009）
   name_original: ch11-term-009
   language_original: ''
-- slug: terms/ch11-term-010
-  type: terms
-  name_en: ch11-term-010
-  title: 画报（ch11-term-010）
-  name_original: ch11-term-010
-  language_original: ''
-- slug: terms/ch11-term-011
-  type: terms
-  name_en: ch11-term-011
-  title: 海报（ch11-term-011）
-  name_original: ch11-term-011
-  language_original: ''
 - slug: terms/ch11-term-012
   type: terms
   name_en: ch11-term-012
   title: 插图（ch11-term-012）
   name_original: ch11-term-012
-  language_original: ''
-- slug: terms/ch11-term-013
-  type: terms
-  name_en: ch11-term-013
-  title: 广告（ch11-term-013）
-  name_original: ch11-term-013
-  language_original: ''
-- slug: terms/ch11-term-014
-  type: terms
-  name_en: ch11-term-014
-  title: 字体排印（ch11-term-014）
-  name_original: ch11-term-014
   language_original: ''
 - slug: terms/ch11-term-016
   type: terms
@@ -16470,12 +16128,6 @@ index:
   name_en: ch11-term-018
   title: 希腊字体（ch11-term-018）
   name_original: ch11-term-018
-  language_original: ''
-- slug: terms/ch11-term-019
-  type: terms
-  name_en: ch11-term-019
-  title: 标准化（ch11-term-019）
-  name_original: ch11-term-019
   language_original: ''
 - slug: terms/ch11-term-020
   type: terms
@@ -16570,7 +16222,7 @@ index:
 - slug: terms/ch11-term-035
   type: terms
   name_en: ch11-term-035
-  title: 打字机（ch11-term-035）
+  title: 打字机
   name_original: ch11-term-035
   language_original: ''
 - slug: terms/ch11-term-036
@@ -16579,28 +16231,16 @@ index:
   title: 电力铁路（ch11-term-036）
   name_original: ch11-term-036
   language_original: ''
-- slug: terms/ch11-term-037
-  type: terms
-  name_en: ch11-term-037
-  title: 摄影（ch11-term-037）
-  name_original: ch11-term-037
-  language_original: ''
 - slug: terms/ch11-term-038
   type: terms
   name_en: ch11-term-038
   title: 关税同盟（ch11-term-038）
   name_original: ch11-term-038
   language_original: ''
-- slug: terms/ch11-term-039
-  type: terms
-  name_en: ch11-term-039
-  title: 专利（ch11-term-039）
-  name_original: ch11-term-039
-  language_original: ''
 - slug: terms/ch11-term-040
   type: terms
   name_en: ch11-term-040
-  title: 百货商店（ch11-term-040）
+  title: 百货商店
   name_original: ch11-term-040
   language_original: ''
 - slug: terms/ch11-term-041
@@ -16608,12 +16248,6 @@ index:
   name_en: ch11-term-041
   title: 合作式农场（ch11-term-041）
   name_original: ch11-term-041
-  language_original: ''
-- slug: terms/ch11-term-042
-  type: terms
-  name_en: ch11-term-042
-  title: 社会主义（ch11-term-042）
-  name_original: ch11-term-042
   language_original: ''
 - slug: terms/ch11-term-043
   type: terms
@@ -16675,18 +16309,6 @@ index:
   title: 加泰罗尼亚）（ch12-term-269）
   name_original: ch12-term-269
   language_original: ''
-- slug: terms/ch12-term-273
-  type: terms
-  name_en: ch12-term-273
-  title: 功能主义（ch12-term-273）
-  name_original: ch12-term-273
-  language_original: ''
-- slug: terms/ch12-term-274
-  type: terms
-  name_en: ch12-term-274
-  title: 为艺术而艺术（ch12-term-274）
-  name_original: ch12-term-274
-  language_original: ''
 - slug: terms/ch12-term-276
   type: terms
   name_en: ch12-term-276
@@ -16704,24 +16326,6 @@ index:
   name_en: ch12-term-279
   title: 格拉斯哥四人（ch12-term-279）
   name_original: ch12-term-279
-  language_original: ''
-- slug: terms/ch12-term-280
-  type: terms
-  name_en: ch12-term-280
-  title: 民族风格（ch12-term-280）
-  name_original: ch12-term-280
-  language_original: ''
-- slug: terms/ch12-term-281
-  type: terms
-  name_en: ch12-term-281
-  title: 民族主义（ch12-term-281）
-  name_original: ch12-term-281
-  language_original: ''
-- slug: terms/ch12-term-282
-  type: terms
-  name_en: ch12-term-282
-  title: 现代性（ch12-term-282）
-  name_original: ch12-term-282
   language_original: ''
 - slug: terms/ch12-term-283
   type: terms
@@ -16747,23 +16351,11 @@ index:
   title: 彩绘玻璃（ch12-term-290）
   name_original: ch12-term-290
   language_original: ''
-- slug: terms/ch12-term-291
-  type: terms
-  name_en: ch12-term-291
-  title: 海报（ch12-term-291）
-  name_original: ch12-term-291
-  language_original: ''
 - slug: terms/ch12-term-292
   type: terms
   name_en: ch12-term-292
   title: 字体（ch12-term-292）
   name_original: ch12-term-292
-  language_original: ''
-- slug: terms/ch12-term-293
-  type: terms
-  name_en: ch12-term-293
-  title: 书籍装帧（ch12-term-293）
-  name_original: ch12-term-293
   language_original: ''
 - slug: terms/ch12-term-294
   type: terms
@@ -16794,24 +16386,6 @@ index:
   name_en: ch12-term-298
   title: 地铁入口（ch12-term-298）
   name_original: ch12-term-298
-  language_original: ''
-- slug: terms/ch12-term-299
-  type: terms
-  name_en: ch12-term-299
-  title: 设计师（ch12-term-299）
-  name_original: ch12-term-299
-  language_original: ''
-- slug: terms/ch12-term-300
-  type: terms
-  name_en: ch12-term-300
-  title: 建筑师（ch12-term-300）
-  name_original: ch12-term-300
-  language_original: ''
-- slug: terms/ch12-term-301
-  type: terms
-  name_en: ch12-term-301
-  title: 工匠（ch12-term-301）
-  name_original: ch12-term-301
   language_original: ''
 - slug: terms/ch12-term-302
   type: terms
@@ -16918,7 +16492,7 @@ index:
 - slug: terms/ch19-term-125
   type: terms
   name_en: ch19-term-125
-  title: 宣传（ch19-term-125）
+  title: 宣传
   name_original: ch19-term-125
   language_original: ''
 - slug: terms/ch19-term-126
@@ -16930,37 +16504,37 @@ index:
 - slug: terms/ch19-term-127
   type: terms
   name_en: ch19-term-127
-  title: 机枪（ch19-term-127）
+  title: 机枪
   name_original: ch19-term-127
   language_original: ''
 - slug: terms/ch19-term-128
   type: terms
   name_en: ch19-term-128
-  title: 坦克（ch19-term-128）
+  title: 坦克
   name_original: ch19-term-128
   language_original: ''
 - slug: terms/ch19-term-129
   type: terms
   name_en: ch19-term-129
-  title: 潜艇（ch19-term-129）
+  title: 潜艇
   name_original: ch19-term-129
   language_original: ''
 - slug: terms/ch19-term-130
   type: terms
   name_en: ch19-term-130
-  title: 鱼雷（ch19-term-130）
+  title: 鱼雷
   name_original: ch19-term-130
   language_original: ''
 - slug: terms/ch19-term-131
   type: terms
   name_en: ch19-term-131
-  title: 深水炸弹（ch19-term-131）
+  title: 深水炸弹
   name_original: ch19-term-131
   language_original: ''
 - slug: terms/ch19-term-132
   type: terms
   name_en: ch19-term-132
-  title: 地雷（ch19-term-132）
+  title: 地雷
   name_original: ch19-term-132
   language_original: ''
 - slug: terms/ch19-term-133
@@ -16978,7 +16552,7 @@ index:
 - slug: terms/ch19-term-135
   type: terms
   name_en: ch19-term-135
-  title: 高射炮（ch19-term-135）
+  title: 高射炮
   name_original: ch19-term-135
   language_original: ''
 - slug: terms/ch19-term-136
@@ -16990,7 +16564,7 @@ index:
 - slug: terms/ch19-term-137
   type: terms
   name_en: ch19-term-137
-  title: 飞机（ch19-term-137）
+  title: 飞机
   name_original: ch19-term-137
   language_original: ''
 - slug: terms/ch19-term-138
@@ -17002,7 +16576,7 @@ index:
 - slug: terms/ch19-term-139
   type: terms
   name_en: ch19-term-139
-  title: 单翼机（ch19-term-139）
+  title: 单翼机
   name_original: ch19-term-139
   language_original: ''
 - slug: terms/ch19-term-140
@@ -17038,7 +16612,7 @@ index:
 - slug: terms/ch19-term-145
   type: terms
   name_en: ch19-term-145
-  title: 铝合金（ch19-term-145）
+  title: 铝合金
   name_original: ch19-term-145
   language_original: ''
 - slug: terms/ch19-term-146
@@ -17065,24 +16639,6 @@ index:
   title: 哥特字母（ch19-term-149）
   name_original: ch19-term-149
   language_original: ''
-- slug: terms/ch19-term-150
-  type: terms
-  name_en: ch19-term-150
-  title: 罗马字母（ch19-term-150）
-  name_original: ch19-term-150
-  language_original: ''
-- slug: terms/ch19-term-151
-  type: terms
-  name_en: ch19-term-151
-  title: 适当的海报派（ch19-term-151）
-  name_original: ch19-term-151
-  language_original: ''
-- slug: terms/ch19-term-152
-  type: terms
-  name_en: ch19-term-152
-  title: 海报（ch19-term-152）
-  name_original: ch19-term-152
-  language_original: ''
 - slug: terms/ch19-term-153
   type: terms
   name_en: ch19-term-153
@@ -17092,7 +16648,7 @@ index:
 - slug: terms/ch19-term-154
   type: terms
   name_en: ch19-term-154
-  title: 山姆大叔（ch19-term-154）
+  title: 山姆大叔
   name_original: ch19-term-154
   language_original: ''
 - slug: terms/ch19-term-155
@@ -17101,16 +16657,10 @@ index:
   title: 克里斯蒂女孩（ch19-term-155）
   name_original: ch19-term-155
   language_original: ''
-- slug: terms/ch19-term-156
-  type: terms
-  name_en: ch19-term-156
-  title: 民族主义（ch19-term-156）
-  name_original: ch19-term-156
-  language_original: ''
 - slug: terms/ch19-term-157
   type: terms
   name_en: ch19-term-157
-  title: 战争债券（ch19-term-157）
+  title: 战争债券
   name_original: ch19-term-157
   language_original: ''
 - slug: terms/ch20-term-065
@@ -17122,7 +16672,7 @@ index:
 - slug: terms/ch20-term-066
   type: terms
   name_en: ch20-term-066
-  title: 先锋派（ch20-term-066）
+  title: 先锋派
   name_original: ch20-term-066
   language_original: ''
 - slug: terms/ch20-term-067
@@ -17152,13 +16702,13 @@ index:
 - slug: terms/ch20-term-071
   type: terms
   name_en: ch20-term-071
-  title: 宣传海报（ch20-term-071）
+  title: 宣传海报
   name_original: ch20-term-071
   language_original: ''
 - slug: terms/ch20-term-072
   type: terms
   name_en: ch20-term-072
-  title: 电影海报（ch20-term-072）
+  title: 电影海报
   name_original: ch20-term-072
   language_original: ''
 - slug: terms/ch20-term-073
@@ -17203,18 +16753,6 @@ index:
   title: 苏维埃（ch20-term-079）
   name_original: ch20-term-079
   language_original: ''
-- slug: terms/ch20-term-080
-  type: terms
-  name_en: ch20-term-080
-  title: 共产主义（ch20-term-080）
-  name_original: ch20-term-080
-  language_original: ''
-- slug: terms/ch20-term-081
-  type: terms
-  name_en: ch20-term-081
-  title: 社会主义（ch20-term-081）
-  name_original: ch20-term-081
-  language_original: ''
 - slug: terms/ch20-term-082
   type: terms
   name_en: ch20-term-082
@@ -17230,20 +16768,8 @@ index:
 - slug: terms/ch20-term-084
   type: terms
   name_en: ch20-term-084
-  title: 国有化（ch20-term-084）
+  title: 国有化
   name_original: ch20-term-084
-  language_original: ''
-- slug: terms/ch20-term-085
-  type: terms
-  name_en: ch20-term-085
-  title: 新经济政策（ch20-term-085）
-  name_original: ch20-term-085
-  language_original: ''
-- slug: terms/ch20-term-086
-  type: terms
-  name_en: ch20-term-086
-  title: 战时共产主义（ch20-term-086）
-  name_original: ch20-term-086
   language_original: ''
 - slug: terms/ch20-term-087
   type: terms
@@ -17293,29 +16819,11 @@ index:
   title: 扫盲（ch20-term-094）
   name_original: ch20-term-094
   language_original: ''
-- slug: terms/ch20-term-095
-  type: terms
-  name_en: ch20-term-095
-  title: 工业设计（ch20-term-095）
-  name_original: ch20-term-095
-  language_original: ''
-- slug: terms/ch20-term-096
-  type: terms
-  name_en: ch20-term-096
-  title: 平面设计（ch20-term-096）
-  name_original: ch20-term-096
-  language_original: ''
 - slug: terms/ch20-term-097
   type: terms
   name_en: ch20-term-097
   title: 展览设计（ch20-term-097）
   name_original: ch20-term-097
-  language_original: ''
-- slug: terms/ch20-term-098
-  type: terms
-  name_en: ch20-term-098
-  title: 舞台设计（ch20-term-098）
-  name_original: ch20-term-098
   language_original: ''
 - slug: terms/ch20-term-099
   type: terms
@@ -17340,12 +16848,6 @@ index:
   name_en: ch20-term-102
   title: 生物力学（ch20-term-102）
   name_original: ch20-term-102
-  language_original: ''
-- slug: terms/ch20-term-103
-  type: terms
-  name_en: ch20-term-103
-  title: 蒙太奇（ch20-term-103）
-  name_original: ch20-term-103
   language_original: ''
 - slug: terms/ch20-term-104
   type: terms
@@ -17398,7 +16900,7 @@ index:
 - slug: terms/ch20-term-112
   type: terms
   name_en: ch20-term-112
-  title: 拖拉机（ch20-term-112）
+  title: 拖拉机
   name_original: ch20-term-112
   language_original: ''
 - slug: terms/ch20-term-114
@@ -17430,18 +16932,6 @@ index:
   name_en: ch25-term-284
   title: 新客观性（ch25-term-284）
   name_original: ch25-term-284
-  language_original: ''
-- slug: terms/ch25-term-285
-  type: terms
-  name_en: ch25-term-285
-  title: 先锋派（ch25-term-285）
-  name_original: ch25-term-285
-  language_original: ''
-- slug: terms/ch25-term-286
-  type: terms
-  name_en: ch25-term-286
-  title: 民族主义（ch25-term-286）
-  name_original: ch25-term-286
   language_original: ''
 - slug: terms/ch25-term-287
   type: terms
@@ -17515,12 +17005,6 @@ index:
   title: 通用字母表（ch25-term-298）
   name_original: ch25-term-298
   language_original: ''
-- slug: terms/ch25-term-299
-  type: terms
-  name_en: ch25-term-299
-  title: 无衬线字体（ch25-term-299）
-  name_original: ch25-term-299
-  language_original: ''
 - slug: terms/ch25-term-301
   type: terms
   name_en: ch25-term-301
@@ -17544,18 +17028,6 @@ index:
   name_en: ch25-term-304
   title: 信息图形（ch25-term-304）
   name_original: ch25-term-304
-  language_original: ''
-- slug: terms/ch25-term-305
-  type: terms
-  name_en: ch25-term-305
-  title: 标准化（ch25-term-305）
-  name_original: ch25-term-305
-  language_original: ''
-- slug: terms/ch25-term-306
-  type: terms
-  name_en: ch25-term-306
-  title: 批量生产（ch25-term-306）
-  name_original: ch25-term-306
   language_original: ''
 - slug: terms/ch25-term-307
   type: terms
@@ -17581,24 +17053,6 @@ index:
   title: 公共住房计划（ch25-term-310）
   name_original: ch25-term-310
   language_original: ''
-- slug: terms/ch25-term-311
-  type: terms
-  name_en: ch25-term-311
-  title: 钢管家具（ch25-term-311）
-  name_original: ch25-term-311
-  language_original: ''
-- slug: terms/ch25-term-315
-  type: terms
-  name_en: ch25-term-315
-  title: 玻璃幕墙（ch25-term-315）
-  name_original: ch25-term-315
-  language_original: ''
-- slug: terms/ch25-term-316
-  type: terms
-  name_en: ch25-term-316
-  title: 百货商店（ch25-term-316）
-  name_original: ch25-term-316
-  language_original: ''
 - slug: terms/ch25-term-317
   type: terms
   name_en: ch25-term-317
@@ -17610,12 +17064,6 @@ index:
   name_en: ch25-term-320
   title: 铁路车（ch25-term-320）
   name_original: ch25-term-320
-  language_original: ''
-- slug: terms/ch25-term-321
-  type: terms
-  name_en: ch25-term-321
-  title: 钢筋混凝土（ch25-term-321）
-  name_original: ch25-term-321
   language_original: ''
 - slug: terms/ch25-term-322
   type: terms
@@ -17632,7 +17080,7 @@ index:
 - slug: terms/ch25-term-324
   type: terms
   name_en: ch25-term-324
-  title: 胶合板（ch25-term-324）
+  title: 胶合板
   name_original: ch25-term-324
   language_original: ''
 - slug: terms/ch25-term-325
@@ -17746,14 +17194,8 @@ index:
 - slug: terms/ch25-term-344
   type: terms
   name_en: ch25-term-344
-  title: 平面设计师（ch25-term-344）
+  title: 平面设计师
   name_original: ch25-term-344
-  language_original: ''
-- slug: terms/ch25-term-345
-  type: terms
-  name_en: ch25-term-345
-  title: 工业设计师（ch25-term-345）
-  name_original: ch25-term-345
   language_original: ''
 - slug: terms/ch25-term-346
   type: terms
@@ -17803,12 +17245,6 @@ index:
   title: 原教旨主义（ch29-term-227）
   name_original: ch29-term-227
   language_original: ''
-- slug: terms/ch29-term-228
-  type: terms
-  name_en: ch29-term-228
-  title: 民族主义（ch29-term-228）
-  name_original: ch29-term-228
-  language_original: ''
 - slug: terms/ch29-term-229
   type: terms
   name_en: ch29-term-229
@@ -17820,12 +17256,6 @@ index:
   name_en: ch29-term-231
   title: 伊比利亚美洲（ch29-term-231）
   name_original: ch29-term-231
-  language_original: ''
-- slug: terms/ch29-term-232
-  type: terms
-  name_en: ch29-term-232
-  title: 室内设计（ch29-term-232）
-  name_original: ch29-term-232
   language_original: ''
 - slug: terms/ch29-term-233
   type: terms
@@ -17862,24 +17292,6 @@ index:
   name_en: ch29-term-238
   title: 进口替代（ch29-term-238）
   name_original: ch29-term-238
-  language_original: ''
-- slug: terms/ch29-term-239
-  type: terms
-  name_en: ch29-term-239
-  title: 国有化（ch29-term-239）
-  name_original: ch29-term-239
-  language_original: ''
-- slug: terms/ch29-term-241
-  type: terms
-  name_en: ch29-term-241
-  title: 海报（ch29-term-241）
-  name_original: ch29-term-241
-  language_original: ''
-- slug: terms/ch29-term-242
-  type: terms
-  name_en: ch29-term-242
-  title: 电影海报（ch29-term-242）
-  name_original: ch29-term-242
   language_original: ''
 - slug: terms/ch29-term-243
   type: terms
@@ -18025,12 +17437,6 @@ index:
   title: 双把犁（ch29-term-266）
   name_original: ch29-term-266
   language_original: ''
-- slug: terms/ch29-term-267
-  type: terms
-  name_en: ch29-term-267
-  title: 拖拉机（ch29-term-267）
-  name_original: ch29-term-267
-  language_original: ''
 - slug: terms/ch29-term-268
   type: terms
   name_en: ch29-term-268
@@ -18061,16 +17467,10 @@ index:
   title: 有轨电车（ch29-term-272）
   name_original: ch29-term-272
   language_original: ''
-- slug: terms/ch29-term-273
-  type: terms
-  name_en: ch29-term-273
-  title: 飞机（ch29-term-273）
-  name_original: ch29-term-273
-  language_original: ''
 - slug: terms/ch29-term-274
   type: terms
   name_en: ch29-term-274
-  title: 滑翔机（ch29-term-274）
+  title: 滑翔机
   name_original: ch29-term-274
   language_original: ''
 - slug: terms/ch29-term-275
@@ -18078,12 +17478,6 @@ index:
   name_en: ch29-term-275
   title: 留声机（ch29-term-275）
   name_original: ch29-term-275
-  language_original: ''
-- slug: terms/ch29-term-276
-  type: terms
-  name_en: ch29-term-276
-  title: 打字机（ch29-term-276）
-  name_original: ch29-term-276
   language_original: ''
 - slug: terms/ch29-term-277
   type: terms
@@ -18102,12 +17496,6 @@ index:
   name_en: ch29-term-279
   title: 收银机（ch29-term-279）
   name_original: ch29-term-279
-  language_original: ''
-- slug: terms/ch29-term-280
-  type: terms
-  name_en: ch29-term-280
-  title: 收割机（ch29-term-280）
-  name_original: ch29-term-280
   language_original: ''
 - slug: terms/ch29-term-281
   type: terms
@@ -18156,18 +17544,6 @@ index:
   name_en: ch29-term-288
   title: 商业艺术家（ch29-term-288）
   name_original: ch29-term-288
-  language_original: ''
-- slug: terms/ch29-term-289
-  type: terms
-  name_en: ch29-term-289
-  title: 艺术总监（ch29-term-289）
-  name_original: ch29-term-289
-  language_original: ''
-- slug: terms/ch29-term-290
-  type: terms
-  name_en: ch29-term-290
-  title: 平面设计师（ch29-term-290）
-  name_original: ch29-term-290
   language_original: ''
 - slug: terms/ch29-term-291
   type: terms
@@ -18223,12 +17599,6 @@ index:
   title: 黑色宣传（ch37-term-831）
   name_original: ch37-term-831
   language_original: ''
-- slug: terms/ch37-term-832
-  type: terms
-  name_en: ch37-term-832
-  title: 宣传（ch37-term-832）
-  name_original: ch37-term-832
-  language_original: ''
 - slug: terms/ch37-term-833
   type: terms
   name_en: ch37-term-833
@@ -18241,35 +17611,11 @@ index:
   title: 战时紧缩（ch37-term-835）
   name_original: ch37-term-835
   language_original: ''
-- slug: terms/ch37-term-836
-  type: terms
-  name_en: ch37-term-836
-  title: 战争债券（ch37-term-836）
-  name_original: ch37-term-836
-  language_original: ''
-- slug: terms/ch37-term-837
-  type: terms
-  name_en: ch37-term-837
-  title: 标准化（ch37-term-837）
-  name_original: ch37-term-837
-  language_original: ''
-- slug: terms/ch37-term-838
-  type: terms
-  name_en: ch37-term-838
-  title: 大规模生产（ch37-term-838）
-  name_original: ch37-term-838
-  language_original: ''
 - slug: terms/ch37-term-839
   type: terms
   name_en: ch37-term-839
   title: 装配线（ch37-term-839）
   name_original: ch37-term-839
-  language_original: ''
-- slug: terms/ch37-term-840
-  type: terms
-  name_en: ch37-term-840
-  title: 运筹学（ch37-term-840）
-  name_original: ch37-term-840
   language_original: ''
 - slug: terms/ch37-term-841
   type: terms
@@ -18282,12 +17628,6 @@ index:
   name_en: ch37-term-842
   title: 系统理论（ch37-term-842）
   name_original: ch37-term-842
-  language_original: ''
-- slug: terms/ch37-term-843
-  type: terms
-  name_en: ch37-term-843
-  title: 设计思维（ch37-term-843）
-  name_original: ch37-term-843
   language_original: ''
 - slug: terms/ch37-term-844
   type: terms
@@ -18336,12 +17676,6 @@ index:
   name_en: ch37-term-851
   title: 国家社会主义（ch37-term-851）
   name_original: ch37-term-851
-  language_original: ''
-- slug: terms/ch37-term-852
-  type: terms
-  name_en: ch37-term-852
-  title: 法西斯主义（ch37-term-852）
-  name_original: ch37-term-852
   language_original: ''
 - slug: terms/ch37-term-853
   type: terms
@@ -18433,12 +17767,6 @@ index:
   title: 胜利菜园（ch37-term-867）
   name_original: ch37-term-867
   language_original: ''
-- slug: terms/ch37-term-868
-  type: terms
-  name_en: ch37-term-868
-  title: 坦克（ch37-term-868）
-  name_original: ch37-term-868
-  language_original: ''
 - slug: terms/ch37-term-869
   type: terms
   name_en: ch37-term-869
@@ -18469,23 +17797,11 @@ index:
   title: 装甲车（ch37-term-873）
   name_original: ch37-term-873
   language_original: ''
-- slug: terms/ch37-term-874
-  type: terms
-  name_en: ch37-term-874
-  title: 步枪（ch37-term-874）
-  name_original: ch37-term-874
-  language_original: ''
 - slug: terms/ch37-term-875
   type: terms
   name_en: ch37-term-875
   title: 冲锋枪（ch37-term-875）
   name_original: ch37-term-875
-  language_original: ''
-- slug: terms/ch37-term-876
-  type: terms
-  name_en: ch37-term-876
-  title: 机枪（ch37-term-876）
-  name_original: ch37-term-876
   language_original: ''
 - slug: terms/ch37-term-877
   type: terms
@@ -18510,30 +17826,6 @@ index:
   name_en: ch37-term-880
   title: 原子弹（ch37-term-880）
   name_original: ch37-term-880
-  language_original: ''
-- slug: terms/ch37-term-881
-  type: terms
-  name_en: ch37-term-881
-  title: 鱼雷（ch37-term-881）
-  name_original: ch37-term-881
-  language_original: ''
-- slug: terms/ch37-term-882
-  type: terms
-  name_en: ch37-term-882
-  title: 地雷（ch37-term-882）
-  name_original: ch37-term-882
-  language_original: ''
-- slug: terms/ch37-term-883
-  type: terms
-  name_en: ch37-term-883
-  title: 深水炸弹（ch37-term-883）
-  name_original: ch37-term-883
-  language_original: ''
-- slug: terms/ch37-term-884
-  type: terms
-  name_en: ch37-term-884
-  title: 高射炮（ch37-term-884）
-  name_original: ch37-term-884
   language_original: ''
 - slug: terms/ch37-term-885
   type: terms
@@ -18571,35 +17863,17 @@ index:
   title: 运输机（ch37-term-890）
   name_original: ch37-term-890
   language_original: ''
-- slug: terms/ch37-term-891
-  type: terms
-  name_en: ch37-term-891
-  title: 滑翔机（ch37-term-891）
-  name_original: ch37-term-891
-  language_original: ''
 - slug: terms/ch37-term-892
   type: terms
   name_en: ch37-term-892
   title: 喷气式战斗机（ch37-term-892）
   name_original: ch37-term-892
   language_original: ''
-- slug: terms/ch37-term-893
-  type: terms
-  name_en: ch37-term-893
-  title: 单翼机（ch37-term-893）
-  name_original: ch37-term-893
-  language_original: ''
 - slug: terms/ch37-term-896
   type: terms
   name_en: ch37-term-896
   title: 航母（ch37-term-896）
   name_original: ch37-term-896
-  language_original: ''
-- slug: terms/ch37-term-897
-  type: terms
-  name_en: ch37-term-897
-  title: 潜艇（ch37-term-897）
-  name_original: ch37-term-897
   language_original: ''
 - slug: terms/ch37-term-898
   type: terms
@@ -18631,23 +17905,11 @@ index:
   title: 浮动船坞（ch37-term-902）
   name_original: ch37-term-902
   language_original: ''
-- slug: terms/ch37-term-903
-  type: terms
-  name_en: ch37-term-903
-  title: 铝合金（ch37-term-903）
-  name_original: ch37-term-903
-  language_original: ''
 - slug: terms/ch37-term-904
   type: terms
   name_en: ch37-term-904
   title: 超硬铝（ch37-term-904）
   name_original: ch37-term-904
-  language_original: ''
-- slug: terms/ch37-term-905
-  type: terms
-  name_en: ch37-term-905
-  title: 胶合板（ch37-term-905）
-  name_original: ch37-term-905
   language_original: ''
 - slug: terms/ch37-term-906
   type: terms
@@ -18660,12 +17922,6 @@ index:
   name_en: ch37-term-907
   title: 有机玻璃（ch37-term-907）
   name_original: ch37-term-907
-  language_original: ''
-- slug: terms/ch37-term-908
-  type: terms
-  name_en: ch37-term-908
-  title: 塑料（ch37-term-908）
-  name_original: ch37-term-908
   language_original: ''
 - slug: terms/ch37-term-909
   type: terms
@@ -18691,18 +17947,6 @@ index:
   title: 罗马字体（ch37-term-912）
   name_original: ch37-term-912
   language_original: ''
-- slug: terms/ch37-term-913
-  type: terms
-  name_en: ch37-term-913
-  title: 海报（ch37-term-913）
-  name_original: ch37-term-913
-  language_original: ''
-- slug: terms/ch37-term-914
-  type: terms
-  name_en: ch37-term-914
-  title: 宣传海报（ch37-term-914）
-  name_original: ch37-term-914
-  language_original: ''
 - slug: terms/ch37-term-915
   type: terms
   name_en: ch37-term-915
@@ -18714,12 +17958,6 @@ index:
   name_en: ch37-term-916
   title: 传单（ch37-term-916）
   name_original: ch37-term-916
-  language_original: ''
-- slug: terms/ch37-term-917
-  type: terms
-  name_en: ch37-term-917
-  title: 漫画（ch37-term-917）
-  name_original: ch37-term-917
   language_original: ''
 - slug: terms/ch37-term-918
   type: terms
@@ -18744,12 +17982,6 @@ index:
   name_en: ch37-term-921
   title: 摄影宣传杂志（ch37-term-921）
   name_original: ch37-term-921
-  language_original: ''
-- slug: terms/ch37-term-922
-  type: terms
-  name_en: ch37-term-922
-  title: 山姆大叔（ch37-term-922）
-  name_original: ch37-term-922
   language_original: ''
 - slug: terms/ch37-term-924
   type: terms
@@ -19001,7 +18233,7 @@ index:
   type: terms
   name_en: Craftsman
   title: 工匠（Craftsman）
-  name_original: ''
+  name_original: ch12-term-301
   language_original: ''
 - slug: terms/craftsmanship
   type: terms
@@ -19129,12 +18361,6 @@ index:
   title: 装饰外壳（decorated sheds）
   name_original: decorated sheds
   language_original: ''
-- slug: terms/decorative-art
-  type: terms
-  name_en: decorative art
-  title: 装饰艺术（decorative art）
-  name_original: decorative art
-  language_original: ''
 - slug: terms/decorative-arts
   type: terms
   name_en: decorative arts
@@ -19242,12 +18468,6 @@ index:
   name_en: design criticism
   title: 设计批评（design criticism）
   name_original: design criticism
-  language_original: ''
-- slug: terms/design-culture
-  type: terms
-  name_en: design culture
-  title: 设计文化（design culture / design cultures）
-  name_original: design culture / design cultures
   language_original: ''
 - slug: terms/design-education
   type: terms
@@ -19519,12 +18739,6 @@ index:
   title: 伊红釉（eosin）
   name_original: eosin
   language_original: ''
-- slug: terms/epistemology-of-design
-  type: terms
-  name_en: epistemology of design
-  title: 设计认识论（epistemology of design）
-  name_original: epistemology of design
-  language_original: ''
 - slug: terms/ergonomics
   type: terms
   name_en: ergonomics
@@ -19723,12 +18937,6 @@ index:
   title: 全球设计（Global Design）
   name_original: Global Design
   language_original: ''
-- slug: terms/globalisation
-  type: terms
-  name_en: globalisation
-  title: 全球化（globalisation）
-  name_original: globalisation
-  language_original: ''
 - slug: terms/globalism
   type: terms
   name_en: Globalism
@@ -19926,12 +19134,6 @@ index:
   name_en: hyphenated identities
   title: 连字符身份（hyphenated identities）
   name_original: hyphenated identities
-  language_original: ''
-- slug: terms/ibm-2
-  type: terms
-  name_en: IBM
-  title: institution（IBM）
-  name_original: IBM
   language_original: ''
 - slug: terms/iconoclasm
   type: terms
@@ -20233,12 +19435,6 @@ index:
   title: 光瓷（Lusterware）
   name_original: Lusterware
   language_original: ''
-- slug: terms/machine-aesthetics-2
-  type: terms
-  name_en: machine aesthetics
-  title: 机器美学（machine aesthetics）
-  name_original: machine aesthetics
-  language_original: ''
 - slug: terms/machine-aesthetics
   type: terms
   name_en: Machine Aesthetic
@@ -20502,12 +19698,6 @@ index:
   name_en: monotheism
   title: 一神教（monotheism）
   name_original: monotheism
-  language_original: ''
-- slug: terms/montage
-  type: terms
-  name_en: montage
-  title: 蒙太奇（montage）
-  name_original: montage
   language_original: ''
 - slug: terms/monument
   type: terms
@@ -20963,7 +20153,7 @@ index:
   type: terms
   name_en: Poster
   title: 海报（Poster）
-  name_original: ''
+  name_original: ch11-term-011
   language_original: ''
 - slug: terms/practical-reasoning
   type: terms
@@ -21113,7 +20303,7 @@ index:
   type: terms
   name_en: Qipao
   title: 旗袍（Qipao）
-  name_original: ''
+  name_original: 2018-zhu-shuai-century-chinese-design-research-term-189
   language_original: ''
 - slug: terms/qualitative-display
   type: terms
@@ -21401,7 +20591,7 @@ index:
   type: terms
   name_en: Standardization
   title: 标准化（Standardization）
-  name_original: ''
+  name_original: ch08-term-282
   language_original: ''
 - slug: terms/starbursts
   type: terms
@@ -22009,12 +21199,6 @@ index:
   title: 《出版物的封面》（2018-zhu-shuai-century-chinese-design-research-publication-136）
   name_original: 2018-zhu-shuai-century-chinese-design-research-publication-136
   language_original: en
-- slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-137
-  type: publications
-  name_en: 2018-zhu-shuai-century-chinese-design-research-publication-137
-  title: 《东方杂志》（2018-zhu-shuai-century-chinese-design-research-publication-137）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-publication-137
-  language_original: en
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-138
   type: publications
   name_en: 2018-zhu-shuai-century-chinese-design-research-publication-138
@@ -22066,7 +21250,7 @@ index:
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-146
   type: publications
   name_en: 2018-zhu-shuai-century-chinese-design-research-publication-146
-  title: 《申报》（2018-zhu-shuai-century-chinese-design-research-publication-146）
+  title: 《申报》
   name_original: 2018-zhu-shuai-century-chinese-design-research-publication-146
   language_original: en
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-147
@@ -22360,7 +21544,7 @@ index:
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-434
   type: publications
   name_en: 2018-zhu-shuai-century-chinese-design-research-publication-434
-  title: 《点石斋画报》（2018-zhu-shuai-century-chinese-design-research-publication-434）
+  title: 《点石斋画报》
   name_original: 2018-zhu-shuai-century-chinese-design-research-publication-434
   language_original: en
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-435
@@ -22465,12 +21649,6 @@ index:
   title: 《半农谈影》（2018-zhu-shuai-century-chinese-design-research-publication-452）
   name_original: 2018-zhu-shuai-century-chinese-design-research-publication-452
   language_original: en
-- slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-453
-  type: publications
-  name_en: 2018-zhu-shuai-century-chinese-design-research-publication-453
-  title: 《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-publication-453
-  language_original: en
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-454
   type: publications
   name_en: 2018-zhu-shuai-century-chinese-design-research-publication-454
@@ -22530,12 +21708,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-publication-463
   title: 《摄影小史》（2018-zhu-shuai-century-chinese-design-research-publication-463）
   name_original: 2018-zhu-shuai-century-chinese-design-research-publication-463
-  language_original: en
-- slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-464
-  type: publications
-  name_en: 2018-zhu-shuai-century-chinese-design-research-publication-464
-  title: 《机械复制时代的艺术作品》（2018-zhu-shuai-century-chinese-design-research-publication-464）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-publication-464
   language_original: en
 - slug: publications/2018-zhu-shuai-century-chinese-design-research-publication-465
   type: publications
@@ -23266,7 +22438,7 @@ index:
 - slug: publications/ch08-publication-253
   type: publications
   name_en: ch08-publication-253
-  title: 《四足动物通史》（ch08-publication-253）
+  title: 《四足动物通史》
   name_original: ch08-publication-253
   language_original: en
 - slug: publications/ch08-publication-254
@@ -23473,12 +22645,6 @@ index:
   title: 《高王牌》（ch12-publication-237）
   name_original: ch12-publication-237
   language_original: en
-- slug: publications/ch12-publication-238
-  type: publications
-  name_en: ch12-publication-238
-  title: 《工作室》（ch12-publication-238）
-  name_original: ch12-publication-238
-  language_original: en
 - slug: publications/ch12-publication-242
   type: publications
   name_en: ch12-publication-242
@@ -23506,7 +22672,7 @@ index:
 - slug: publications/ch12-publication-247
   type: publications
   name_en: ch12-publication-247
-  title: 《德国艺术与装饰》（ch12-publication-247）
+  title: 《德国艺术与装饰》
   name_original: ch12-publication-247
   language_original: en
 - slug: publications/ch12-publication-248
@@ -23514,12 +22680,6 @@ index:
   name_en: ch12-publication-248
   title: 《室内设计杂志》（ch12-publication-248）
   name_original: ch12-publication-248
-  language_original: en
-- slug: publications/ch12-publication-249
-  type: publications
-  name_en: ch12-publication-249
-  title: 《现代建筑》（ch12-publication-249）
-  name_original: ch12-publication-249
   language_original: en
 - slug: publications/ch12-publication-250
   type: publications
@@ -23539,12 +22699,6 @@ index:
   title: 《装饰字体指导》（ch12-publication-252）
   name_original: ch12-publication-252
   language_original: en
-- slug: publications/ch12-publication-253
-  type: publications
-  name_en: ch12-publication-253
-  title: 《威尼斯之石》（ch12-publication-253）
-  name_original: ch12-publication-253
-  language_original: en
 - slug: publications/ch12-publication-254
   type: publications
   name_en: ch12-publication-254
@@ -23556,12 +22710,6 @@ index:
   name_en: ch12-publication-255
   title: 《自由趋势》（ch12-publication-255）
   name_original: ch12-publication-255
-  language_original: en
-- slug: publications/ch12-publication-256
-  type: publications
-  name_en: ch12-publication-256
-  title: 《生活》（ch12-publication-256）
-  name_original: ch12-publication-256
   language_original: en
 - slug: publications/ch12-publication-257
   type: publications
@@ -23689,12 +22837,6 @@ index:
   title: 《装饰艺术》（ch13-publication-405）
   name_original: ch13-publication-405
   language_original: en
-- slug: publications/ch13-publication-406
-  type: publications
-  name_en: ch13-publication-406
-  title: 《德国艺术与装饰》（ch13-publication-406）
-  name_original: ch13-publication-406
-  language_original: en
 - slug: publications/ch13-publication-407
   type: publications
   name_en: ch13-publication-407
@@ -23725,12 +22867,6 @@ index:
   title: 《民族报》（ch13-publication-411）
   name_original: ch13-publication-411
   language_original: en
-- slug: publications/ch13-publication-412
-  type: publications
-  name_en: ch13-publication-412
-  title: 《四足动物通史》（ch13-publication-412）
-  name_original: ch13-publication-412
-  language_original: en
 - slug: publications/ch13-publication-413
   type: publications
   name_en: ch13-publication-413
@@ -23758,7 +22894,7 @@ index:
 - slug: publications/ch13-publication-417
   type: publications
   name_en: ch13-publication-417
-  title: 《时尚芭莎》（ch13-publication-417）
+  title: 《时尚芭莎》
   name_original: ch13-publication-417
   language_original: en
 - slug: publications/ch13-publication-418
@@ -23790,12 +22926,6 @@ index:
   name_en: ch13-publication-422
   title: 《格里森画室伴侣》（ch13-publication-422）
   name_original: ch13-publication-422
-  language_original: en
-- slug: publications/ch13-publication-423
-  type: publications
-  name_en: ch13-publication-423
-  title: 《伦敦新闻画报》（ch13-publication-423）
-  name_original: ch13-publication-423
   language_original: en
 - slug: publications/ch13-publication-424
   type: publications
@@ -24049,12 +23179,6 @@ index:
   title: 《加拿大杂志》（ch14-publication-330）
   name_original: ch14-publication-330
   language_original: en
-- slug: publications/ch14-publication-331
-  type: publications
-  name_en: ch14-publication-331
-  title: 《伦敦新闻画报》（ch14-publication-331）
-  name_original: ch14-publication-331
-  language_original: en
 - slug: publications/ch14-publication-332
   type: publications
   name_en: ch14-publication-332
@@ -24108,12 +23232,6 @@ index:
   name_en: ch14-publication-340
   title: 《书籍装饰插图》（ch14-publication-340）
   name_original: ch14-publication-340
-  language_original: en
-- slug: publications/ch14-publication-341
-  type: publications
-  name_en: ch14-publication-341
-  title: 《工作室》（ch14-publication-341）
-  name_original: ch14-publication-341
   language_original: en
 - slug: publications/ch14-publication-342
   type: publications
@@ -24424,7 +23542,7 @@ index:
 - slug: publications/ch15-publication-210
   type: publications
   name_en: ch15-publication-210
-  title: 《现代评论》（ch15-publication-210）
+  title: 《现代评论》
   name_original: ch15-publication-210
   language_original: en
 - slug: publications/ch15-publication-211
@@ -24436,7 +23554,7 @@ index:
 - slug: publications/ch15-publication-212
   type: publications
   name_en: ch15-publication-212
-  title: 《图画周刊》（ch15-publication-212）
+  title: 《图画周刊》
   name_original: ch15-publication-212
   language_original: en
 - slug: publications/ch15-publication-213
@@ -24502,7 +23620,7 @@ index:
 - slug: publications/ch15-publication-229
   type: publications
   name_en: ch15-publication-229
-  title: 《时尚》（ch15-publication-229）
+  title: 《时尚》
   name_original: ch15-publication-229
   language_original: en
 - slug: publications/ch15-publication-230
@@ -24547,29 +23665,11 @@ index:
   title: 《太阳》（ch15-publication-236）
   name_original: ch15-publication-236
   language_original: en
-- slug: publications/ch15-publication-237
-  type: publications
-  name_en: ch15-publication-237
-  title: 《伦敦新闻画报》（ch15-publication-237）
-  name_original: ch15-publication-237
-  language_original: en
-- slug: publications/ch15-publication-238
-  type: publications
-  name_en: ch15-publication-238
-  title: 《申报》（ch15-publication-238）
-  name_original: ch15-publication-238
-  language_original: en
 - slug: publications/ch15-publication-239
   type: publications
   name_en: ch15-publication-239
   title: 《寰瀛画报》（ch15-publication-239）
   name_original: ch15-publication-239
-  language_original: en
-- slug: publications/ch15-publication-240
-  type: publications
-  name_en: ch15-publication-240
-  title: 《点石斋画报》（ch15-publication-240）
-  name_original: ch15-publication-240
   language_original: en
 - slug: publications/ch15-publication-241
   type: publications
@@ -24619,16 +23719,10 @@ index:
   title: 《伊朗伟大运动》（ch15-publication-249）
   name_original: ch15-publication-249
   language_original: en
-- slug: publications/ch15-publication-250
-  type: publications
-  name_en: ch15-publication-250
-  title: 《南京条约》（ch15-publication-250）
-  name_original: ch15-publication-250
-  language_original: en
 - slug: publications/ch15-publication-251
   type: publications
   name_en: ch15-publication-251
-  title: 《马关条约》（ch15-publication-251）
+  title: 《马关条约》
   name_original: ch15-publication-251
   language_original: en
 - slug: publications/ch15-publication-253
@@ -24718,14 +23812,8 @@ index:
 - slug: publications/ch16-publication-194
   type: publications
   name_en: ch16-publication-194
-  title: 《伦敦时报》（ch16-publication-194）
+  title: 《伦敦时报》
   name_original: ch16-publication-194
-  language_original: en
-- slug: publications/ch16-publication-195
-  type: publications
-  name_en: ch16-publication-195
-  title: 《伦敦新闻画报》（ch16-publication-195）
-  name_original: ch16-publication-195
   language_original: en
 - slug: publications/ch16-publication-196
   type: publications
@@ -24757,23 +23845,11 @@ index:
   title: 《西线无战事》（ch19-publication-117）
   name_original: ch19-publication-117
   language_original: en
-- slug: publications/ch19-publication-118
-  type: publications
-  name_en: ch19-publication-118
-  title: 《伦敦时报》（ch19-publication-118）
-  name_original: ch19-publication-118
-  language_original: en
 - slug: publications/ch25-publication-197
   type: publications
   name_en: ch25-publication-197
   title: 《小型艺术》（ch25-publication-197）
   name_original: ch25-publication-197
-  language_original: en
-- slug: publications/ch25-publication-199
-  type: publications
-  name_en: ch25-publication-199
-  title: 《新精神》（ch25-publication-199）
-  name_original: ch25-publication-199
   language_original: en
 - slug: publications/ch25-publication-200
   type: publications
@@ -24924,12 +24000,6 @@ index:
   name_en: ch25-publication-225
   title: 《新版式设计》（ch25-publication-225）
   name_original: ch25-publication-225
-  language_original: en
-- slug: publications/ch25-publication-226
-  type: publications
-  name_en: ch25-publication-226
-  title: 《左翼艺术》（ch25-publication-226）
-  name_original: ch25-publication-226
   language_original: en
 - slug: publications/ch25-publication-227
   type: publications
@@ -25243,12 +24313,6 @@ index:
   title: 《现代美国设计》（ch28-publication-524）
   name_original: ch28-publication-524
   language_original: en
-- slug: publications/ch28-publication-525
-  type: publications
-  name_en: ch28-publication-525
-  title: 《地平线》（ch28-publication-525）
-  name_original: ch28-publication-525
-  language_original: en
 - slug: publications/ch28-publication-526
   type: publications
   name_en: ch28-publication-526
@@ -25333,34 +24397,16 @@ index:
   title: 《空中奇幻故事》（ch28-publication-540）
   name_original: ch28-publication-540
   language_original: en
-- slug: publications/ch28-publication-541
-  type: publications
-  name_en: ch28-publication-541
-  title: 《时尚》（ch28-publication-541）
-  name_original: ch28-publication-541
-  language_original: en
-- slug: publications/ch28-publication-542
-  type: publications
-  name_en: ch28-publication-542
-  title: 《时尚芭莎》（ch28-publication-542）
-  name_original: ch28-publication-542
-  language_original: en
 - slug: publications/ch28-publication-544
   type: publications
   name_en: ch28-publication-544
-  title: 《星期六晚邮报》（ch28-publication-544）
+  title: 《星期六晚邮报》
   name_original: ch28-publication-544
-  language_original: en
-- slug: publications/ch28-publication-545
-  type: publications
-  name_en: ch28-publication-545
-  title: 《生活》（ch28-publication-545）
-  name_original: ch28-publication-545
   language_original: en
 - slug: publications/ch28-publication-546
   type: publications
   name_en: ch28-publication-546
-  title: 《财富》（ch28-publication-546）
+  title: 《财富》
   name_original: ch28-publication-546
   language_original: en
 - slug: publications/ch28-publication-547
@@ -25378,7 +24424,7 @@ index:
 - slug: publications/ch28-publication-549
   type: publications
   name_en: ch28-publication-549
-  title: 《名利场》（ch28-publication-549）
+  title: 《名利场》
   name_original: ch28-publication-549
   language_original: en
 - slug: publications/ch28-publication-550
@@ -25579,12 +24625,6 @@ index:
   title: 《波希米亚》（ch29-publication-126）
   name_original: ch29-publication-126
   language_original: en
-- slug: publications/ch29-publication-127
-  type: publications
-  name_en: ch29-publication-127
-  title: 《伦敦新闻画报》（ch29-publication-127）
-  name_original: ch29-publication-127
-  language_original: en
 - slug: publications/ch29-publication-128
   type: publications
   name_en: ch29-publication-128
@@ -25603,12 +24643,6 @@ index:
   title: 《讨论》（ch29-publication-130）
   name_original: ch29-publication-130
   language_original: en
-- slug: publications/ch29-publication-131
-  type: publications
-  name_en: ch29-publication-131
-  title: 《海报》（ch29-publication-131）
-  name_original: ch29-publication-131
-  language_original: en
 - slug: publications/ch29-publication-132
   type: publications
   name_en: ch29-publication-132
@@ -25621,35 +24655,11 @@ index:
   title: 《前进杂志》（ch29-publication-133）
   name_original: ch29-publication-133
   language_original: en
-- slug: publications/ch29-publication-134
-  type: publications
-  name_en: ch29-publication-134
-  title: 《时尚芭莎》（ch29-publication-134）
-  name_original: ch29-publication-134
-  language_original: en
-- slug: publications/ch29-publication-135
-  type: publications
-  name_en: ch29-publication-135
-  title: 《纽约客》（ch29-publication-135）
-  name_original: ch29-publication-135
-  language_original: en
-- slug: publications/ch29-publication-136
-  type: publications
-  name_en: ch29-publication-136
-  title: 《生活》（ch29-publication-136）
-  name_original: ch29-publication-136
-  language_original: en
 - slug: publications/ch29-publication-137
   type: publications
   name_en: ch29-publication-137
   title: 《科利尔》（ch29-publication-137）
   name_original: ch29-publication-137
-  language_original: en
-- slug: publications/ch29-publication-138
-  type: publications
-  name_en: ch29-publication-138
-  title: 《名利场》（ch29-publication-138）
-  name_original: ch29-publication-138
   language_original: en
 - slug: publications/ch29-publication-139
   type: publications
@@ -25722,12 +24732,6 @@ index:
   name_en: ch29-publication-150
   title: 《阿胡维佐特之子》（ch29-publication-150）
   name_original: ch29-publication-150
-  language_original: en
-- slug: publications/ch29-publication-151
-  type: publications
-  name_en: ch29-publication-151
-  title: 《现代评论》（ch29-publication-151）
-  name_original: ch29-publication-151
   language_original: en
 - slug: publications/ch29-publication-152
   type: publications
@@ -25890,12 +24894,6 @@ index:
   name_en: ch29-publication-179
   title: 《照明者：国际先锋评论》（ch29-publication-179）
   name_original: ch29-publication-179
-  language_original: en
-- slug: publications/ch29-publication-180
-  type: publications
-  name_en: ch29-publication-180
-  title: 《地平线》（ch29-publication-180）
-  name_original: ch29-publication-180
   language_original: en
 - slug: publications/ch29-publication-181
   type: publications
@@ -26425,12 +25423,6 @@ index:
   title: 《工业艺术指南》（ch36-publication-433）
   name_original: ch36-publication-433
   language_original: en
-- slug: publications/ch36-publication-434
-  type: publications
-  name_en: ch36-publication-434
-  title: 《工业艺术新闻》（ch36-publication-434）
-  name_original: ch36-publication-434
-  language_original: en
 - slug: publications/ch36-publication-435
   type: publications
   name_en: ch36-publication-435
@@ -26478,12 +25470,6 @@ index:
   name_en: ch36-publication-442
   title: 《书籍之窗》（ch36-publication-442）
   name_original: ch36-publication-442
-  language_original: en
-- slug: publications/ch36-publication-443
-  type: publications
-  name_en: ch36-publication-443
-  title: 《海报》（ch36-publication-443）
-  name_original: ch36-publication-443
   language_original: en
 - slug: publications/ch36-publication-444
   type: publications
@@ -26767,12 +25753,6 @@ index:
   title: 《金星》（ch36-publication-491）
   name_original: ch36-publication-491
   language_original: en
-- slug: publications/ch36-publication-493
-  type: publications
-  name_en: ch36-publication-493
-  title: 《马关条约》（ch36-publication-493）
-  name_original: ch36-publication-493
-  language_original: en
 - slug: publications/ch36-publication-494
   type: publications
   name_en: ch36-publication-494
@@ -26833,12 +25813,6 @@ index:
   title: 《信号》（ch37-publication-774）
   name_original: ch37-publication-774
   language_original: en
-- slug: publications/ch37-publication-775
-  type: publications
-  name_en: ch37-publication-775
-  title: 《建设中的苏联》（ch37-publication-775）
-  name_original: ch37-publication-775
-  language_original: en
 - slug: publications/ch37-publication-776
   type: publications
   name_en: ch37-publication-776
@@ -26862,12 +25836,6 @@ index:
   name_en: ch37-publication-780
   title: 《厨房规划》（ch37-publication-780）
   name_original: ch37-publication-780
-  language_original: en
-- slug: publications/ch37-publication-781
-  type: publications
-  name_en: ch37-publication-781
-  title: 《时尚》（ch37-publication-781）
-  name_original: ch37-publication-781
   language_original: en
 - slug: publications/ch37-publication-782
   type: publications
@@ -26923,12 +25891,6 @@ index:
   title: 《战争编年史》（ch37-publication-790）
   name_original: ch37-publication-790
   language_original: en
-- slug: publications/ch37-publication-791
-  type: publications
-  name_en: ch37-publication-791
-  title: 《图画周刊》（ch37-publication-791）
-  name_original: ch37-publication-791
-  language_original: en
 - slug: publications/ch37-publication-792
   type: publications
   name_en: ch37-publication-792
@@ -26970,24 +25932,6 @@ index:
   name_en: ch37-publication-798
   title: 《抗战漫画》（ch37-publication-798）
   name_original: ch37-publication-798
-  language_original: en
-- slug: publications/ch37-publication-799
-  type: publications
-  name_en: ch37-publication-799
-  title: 《生活》（ch37-publication-799）
-  name_original: ch37-publication-799
-  language_original: en
-- slug: publications/ch37-publication-800
-  type: publications
-  name_en: ch37-publication-800
-  title: 《财富》（ch37-publication-800）
-  name_original: ch37-publication-800
-  language_original: en
-- slug: publications/ch37-publication-802
-  type: publications
-  name_en: ch37-publication-802
-  title: 《星期六晚邮报》（ch37-publication-802）
-  name_original: ch37-publication-802
   language_original: en
 - slug: publications/ch37-publication-803
   type: publications
@@ -27090,12 +26034,6 @@ index:
   name_en: ch37-publication-821
   title: 《欧洲的纳粹恐怖主义黑皮书》（ch37-publication-821）
   name_original: ch37-publication-821
-  language_original: en
-- slug: publications/ch37-publication-822
-  type: publications
-  name_en: ch37-publication-822
-  title: 五年计划（ch37-publication-822）
-  name_original: ch37-publication-822
   language_original: en
 - slug: publications/ch37-publication-824
   type: publications
@@ -27337,18 +26275,12 @@ index:
   title: 《语法学》（De la Grammatologie）
   name_original: De la Grammatologie
   language_original: en
-- slug: publications/de-stijil
-  type: publications
-  name_en: De Stijil
-  title: 《风格》（De Stijil）
-  name_original: De Stijil
-  language_original: en
 - slug: publications/de-stijl-magazine
   type: publications
   name_en: De Stijl magazine
   title: 《风格》（De Stijl magazine）
-  name_original: ''
-  language_original: ''
+  name_original: De Stijil
+  language_original: en
 - slug: publications/decoding-advertisements
   type: publications
   name_en: Decoding Advertisements
@@ -27891,10 +26823,10 @@ index:
   language_original: en
 - slug: publications/five-year-plan
   type: publications
-  name_en: '"Five-Year Plan"'
-  title: '"五年计划（Five-Year Plan）"'
-  name_original: ''
-  language_original: ''
+  name_en: Five-Year Plan
+  title: 五年计划（Five-Year Plan）
+  name_original: ch37-publication-822
+  language_original: en
 - slug: publications/fon-fon
   type: publications
   name_en: Fon-Fon
@@ -28733,8 +27665,8 @@ index:
   type: publications
   name_en: New Youth
   title: 《新青年》（New Youth）
-  name_original: ''
-  language_original: ''
+  name_original: 2018-zhu-shuai-century-chinese-design-research-publication-453
+  language_original: en
 - slug: publications/new-zealand-by-design
   type: publications
   name_en: New Zealand by Design
@@ -29379,10 +28311,10 @@ index:
   language_original: en
 - slug: publications/treaty-of-nanking
   type: publications
-  name_en: '"Treaty of Nanking"'
-  title: '"《南京条约》（Treaty of Nanking）"'
-  name_original: ''
-  language_original: ''
+  name_en: Treaty of Nanking
+  title: 《南京条约》（Treaty of Nanking）
+  name_original: ch15-publication-250
+  language_original: en
 - slug: publications/true-principles-of-pointed
   type: publications
   name_en: True Principles of Pointed
@@ -29748,12 +28680,6 @@ index:
   name_en: 2002-wang-shouzhi-history-of-modern-design-work-2066
   title: 纸椅子（2002-wang-shouzhi-history-of-modern-design-work-2066）
   name_original: 2002-wang-shouzhi-history-of-modern-design-work-2066
-  language_original: en
-- slug: works/2002-wang-shouzhi-history-of-modern-design-work-2070
-  type: works
-  name_en: 2002-wang-shouzhi-history-of-modern-design-work-2070
-  title: 伊姆斯躺椅（2002-wang-shouzhi-history-of-modern-design-work-2070）
-  name_original: 2002-wang-shouzhi-history-of-modern-design-work-2070
   language_original: en
 - slug: works/2002-wang-shouzhi-history-of-modern-design-work-2071
   type: works
@@ -30781,12 +29707,6 @@ index:
   title: 工业圣殿（ch08-work-242）
   name_original: ch08-work-242
   language_original: en
-- slug: works/ch08-work-243
-  type: works
-  name_en: ch08-work-243
-  title: 水晶宫（ch08-work-243）
-  name_original: ch08-work-243
-  language_original: en
 - slug: works/ch12-work-129
   type: works
   name_en: ch12-work-129
@@ -30804,12 +29724,6 @@ index:
   name_en: ch12-work-139
   title: 贝郎榭公寓（ch12-work-139）
   name_original: ch12-work-139
-  language_original: en
-- slug: works/ch12-work-140
-  type: works
-  name_en: ch12-work-140
-  title: 巴黎地铁入口（ch12-work-140）
-  name_original: ch12-work-140
   language_original: en
 - slug: works/ch12-work-151
   type: works
@@ -30918,12 +29832,6 @@ index:
   name_en: ch12-work-215
   title: 蜻蜓桌灯（ch12-work-215）
   name_original: ch12-work-215
-  language_original: en
-- slug: works/ch13-work-341
-  type: works
-  name_en: ch13-work-341
-  title: 纽约水晶宫（ch13-work-341）
-  name_original: ch13-work-341
   language_original: en
 - slug: works/ch13-work-347
   type: works
@@ -31410,12 +30318,6 @@ index:
   name_en: ch28-work-478
   title: 弗兰克·R.保罗科幻杂志插图（ch28-work-478）
   name_original: ch28-work-478
-  language_original: en
-- slug: works/ch28-work-483
-  type: works
-  name_en: ch28-work-483
-  title: 克莱斯勒大厦（ch28-work-483）
-  name_original: ch28-work-483
   language_original: en
 - slug: works/ch28-work-485
   type: works
@@ -32033,8 +30935,8 @@ index:
   type: works
   name_en: Crystal Palace
   title: 水晶宫（Crystal Palace）
-  name_original: ''
-  language_original: ''
+  name_original: ch08-work-243
+  language_original: en
 - slug: works/cw
   type: works
   name_en: CW
@@ -32677,12 +31579,6 @@ index:
   title: 约翰·瓦克斯公司大厦（Johnson Wax Company）
   name_original: Johnson Wax Company
   language_original: en
-- slug: works/johnston-railway-type-2
-  type: works
-  name_en: Johnston Railway Type
-  title: 铁路体（Johnston Railway Type）
-  name_original: Johnston Railway Type
-  language_original: en
 - slug: works/johnston-railway-type
   type: works
   name_en: Johnston's Railway type
@@ -33189,10 +32085,10 @@ index:
   language_original: en
 - slug: works/new-york-crystal-palace
   type: works
-  name_en: '"New York Crystal Palace"'
-  title: '"纽约水晶宫（New York Crystal Palace）"'
-  name_original: ''
-  language_original: ''
+  name_en: New York Crystal Palace
+  title: 纽约水晶宫（New York Crystal Palace）
+  name_original: ch13-work-341
+  language_original: en
 - slug: works/newspaper-mosque-in-hannover
   type: works
   name_en: Newspaper Mosque in Hannover
@@ -34369,12 +33265,6 @@ index:
   title: 3M 公司（2002-wang-shouzhi-history-of-modern-design-institution-081）
   name_original: 2002-wang-shouzhi-history-of-modern-design-institution-081
   language_original: en
-- slug: institutions/2002-wang-shouzhi-history-of-modern-design-institution-107
-  type: institutions
-  name_en: 2002-wang-shouzhi-history-of-modern-design-institution-107
-  title: 中央工艺美术学院（2002-wang-shouzhi-history-of-modern-design-institution-107）
-  name_original: 2002-wang-shouzhi-history-of-modern-design-institution-107
-  language_original: en
 - slug: institutions/2002-wang-shouzhi-history-of-modern-design-institution-108
   type: institutions
   name_en: 2002-wang-shouzhi-history-of-modern-design-institution-108
@@ -34488,12 +33378,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-institution-064
   title: 清华学校（2018-zhu-shuai-century-chinese-design-research-institution-064）
   name_original: 2018-zhu-shuai-century-chinese-design-research-institution-064
-  language_original: en
-- slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-066
-  type: institutions
-  name_en: 2018-zhu-shuai-century-chinese-design-research-institution-066
-  title: 中央工艺美术学院（2018-zhu-shuai-century-chinese-design-research-institution-066）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-institution-066
   language_original: en
 - slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-067
   type: institutions
@@ -34638,12 +33522,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-institution-090
   title: 北京大学出版社（2018-zhu-shuai-century-chinese-design-research-institution-090）
   name_original: 2018-zhu-shuai-century-chinese-design-research-institution-090
-  language_original: en
-- slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-091
-  type: institutions
-  name_en: 2018-zhu-shuai-century-chinese-design-research-institution-091
-  title: 哈佛大学（2018-zhu-shuai-century-chinese-design-research-institution-091）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-institution-091
   language_original: en
 - slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-092
   type: institutions
@@ -34843,12 +33721,6 @@ index:
   title: 天津人民美术出版社（2018-zhu-shuai-century-chinese-design-research-institution-418）
   name_original: 2018-zhu-shuai-century-chinese-design-research-institution-418
   language_original: en
-- slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-577
-  type: institutions
-  name_en: 2018-zhu-shuai-century-chinese-design-research-institution-577
-  title: 清华大学美术学院（2018-zhu-shuai-century-chinese-design-research-institution-577）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-institution-577
-  language_original: en
 - slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-578
   type: institutions
   name_en: 2018-zhu-shuai-century-chinese-design-research-institution-578
@@ -34974,18 +33846,6 @@ index:
   name_en: 2018-zhu-shuai-century-chinese-design-research-institution-598
   title: 中央美术学院设计学院（2018-zhu-shuai-century-chinese-design-research-institution-598）
   name_original: 2018-zhu-shuai-century-chinese-design-research-institution-598
-  language_original: en
-- slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-599
-  type: institutions
-  name_en: 2018-zhu-shuai-century-chinese-design-research-institution-599
-  title: 教育部（2018-zhu-shuai-century-chinese-design-research-institution-599）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-institution-599
-  language_original: en
-- slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-600
-  type: institutions
-  name_en: 2018-zhu-shuai-century-chinese-design-research-institution-600
-  title: 中国工业设计协会（2018-zhu-shuai-century-chinese-design-research-institution-600）
-  name_original: 2018-zhu-shuai-century-chinese-design-research-institution-600
   language_original: en
 - slug: institutions/2018-zhu-shuai-century-chinese-design-research-institution-601
   type: institutions
@@ -35215,12 +34075,6 @@ index:
   title: 美国纽约城市学院（American Institute of the City of New York）
   name_original: American Institute of the City of New York
   language_original: en
-- slug: institutions/american-locomotive-company
-  type: institutions
-  name_en: American Locomotive Company
-  title: 美国机车公司（American Locomotive Company）
-  name_original: American Locomotive Company
-  language_original: en
 - slug: institutions/american-sales-book-company
   type: institutions
   name_en: American Sales Book Company
@@ -35292,12 +34146,6 @@ index:
   name_en: Art and Color Section
   title: 通用汽车艺术与色彩部（Art and Color Section）
   name_original: Art and Color Section
-  language_original: en
-- slug: institutions/art-and-colour-section
-  type: institutions
-  name_en: Art and Colour Section
-  title: 通用汽车艺术与色彩部（Art and Colour Section）
-  name_original: Art and Colour Section
   language_original: en
 - slug: institutions/art-association-of-australia-and-new-zealand
   type: institutions
@@ -35617,18 +34465,6 @@ index:
   title: 贝尔运动器材公司（Bell Sports）
   name_original: Bell Sports
   language_original: en
-- slug: institutions/bell-telephone-company
-  type: institutions
-  name_en: Bell Telephone Company
-  title: 贝尔电话公司（Bell Telephone Company）
-  name_original: Bell Telephone Company
-  language_original: en
-- slug: institutions/bell-telephone-laboratories
-  type: institutions
-  name_en: Bell Telephone Laboratories
-  title: 贝尔电话实验室（Bell Telephone Laboratories）
-  name_original: Bell Telephone Laboratories
-  language_original: en
 - slug: institutions/bell-telephone
   type: institutions
   name_en: Bell Telephone
@@ -35801,8 +34637,8 @@ index:
   type: institutions
   name_en: British East India Company
   title: 英国东印度公司（British East India Company）
-  name_original: ''
-  language_original: ''
+  name_original: East India Company
+  language_original: en
 - slug: institutions/british-parliament
   type: institutions
   name_en: British Parliament
@@ -36306,12 +35142,6 @@ index:
   name_en: ch13-institution-220
   title: 艺术家联盟（ch13-institution-220）
   name_original: ch13-institution-220
-  language_original: en
-- slug: institutions/ch13-institution-222
-  type: institutions
-  name_en: ch13-institution-222
-  title: 手工艺行会（ch13-institution-222）
-  name_original: ch13-institution-222
   language_original: en
 - slug: institutions/ch13-institution-223
   type: institutions
@@ -36916,7 +35746,7 @@ index:
 - slug: institutions/ch19-institution-064
   type: institutions
   name_en: ch19-institution-064
-  title: 同盟国（ch19-institution-064）
+  title: 同盟国
   name_original: ch19-institution-064
   language_original: en
 - slug: institutions/ch19-institution-065
@@ -36996,12 +35826,6 @@ index:
   name_en: ch36-institution-179
   title: 农林部（ch36-institution-179）
   name_original: ch36-institution-179
-  language_original: en
-- slug: institutions/ch36-institution-181
-  type: institutions
-  name_en: ch36-institution-181
-  title: 贸易部（ch36-institution-181）
-  name_original: ch36-institution-181
   language_original: en
 - slug: institutions/ch36-institution-183
   type: institutions
@@ -37252,7 +36076,7 @@ index:
 - slug: institutions/ch36-institution-274
   type: institutions
   name_en: ch36-institution-274
-  title: 横须贺海军航空技术厂（ch36-institution-274）
+  title: 横须贺海军航空技术厂
   name_original: ch36-institution-274
   language_original: en
 - slug: institutions/ch36-institution-275
@@ -37765,12 +36589,6 @@ index:
   title: 三菱重工（ch37-institution-504）
   name_original: ch37-institution-504
   language_original: en
-- slug: institutions/ch37-institution-507
-  type: institutions
-  name_en: ch37-institution-507
-  title: 横须贺海军航空技术厂（ch37-institution-507）
-  name_original: ch37-institution-507
-  language_original: en
 - slug: institutions/ch37-institution-509
   type: institutions
   name_en: ch37-institution-509
@@ -38005,23 +36823,11 @@ index:
   title: 墨西哥自由艺术家（ch37-institution-603）
   name_original: ch37-institution-603
   language_original: en
-- slug: institutions/ch37-institution-604
-  type: institutions
-  name_en: ch37-institution-604
-  title: 同盟国（ch37-institution-604）
-  name_original: ch37-institution-604
-  language_original: en
 - slug: institutions/ch37-institution-606
   type: institutions
   name_en: ch37-institution-606
   title: 原文（ch37-institution-606）
   name_original: ch37-institution-606
-  language_original: en
-- slug: institutions/ch37-institution-609
-  type: institutions
-  name_en: ch37-institution-609
-  title: 包豪斯（ch37-institution-609）
-  name_original: ch37-institution-609
   language_original: en
 - slug: institutions/chapuis
   type: institutions
@@ -38244,12 +37050,6 @@ index:
   name_en: Corning Glass Works
   title: 康宁玻璃公司（Corning Glass Works）
   name_original: Corning Glass Works
-  language_original: en
-- slug: institutions/corning
-  type: institutions
-  name_en: Corning
-  title: 康宁公司（Corning）
-  name_original: Corning
   language_original: en
 - slug: institutions/corporacion-de-fomento-de-la-produccion
   type: institutions
@@ -38653,18 +37453,6 @@ index:
   title: 东孟加拉铁路公司（East Bengal Railway）
   name_original: East Bengal Railway
   language_original: en
-- slug: institutions/east-india-company
-  type: institutions
-  name_en: East India Company
-  title: 英国东印度公司（East India Company）
-  name_original: East India Company
-  language_original: en
-- slug: institutions/eastman-kodak-company
-  type: institutions
-  name_en: Eastman Kodak Company
-  title: 伊士曼柯达公司（Eastman Kodak Company）
-  name_original: Eastman Kodak Company
-  language_original: en
 - slug: institutions/eastman-kodak
   type: institutions
   name_en: Eastman Kodak
@@ -38893,12 +37681,6 @@ index:
   title: 日本福特（Ford Japan）
   name_original: Ford Japan
   language_original: en
-- slug: institutions/ford-motor-company
-  type: institutions
-  name_en: Ford Motor Company
-  title: 福特汽车公司（Ford Motor Company）
-  name_original: Ford Motor Company
-  language_original: en
 - slug: institutions/ford
   type: institutions
   name_en: Ford
@@ -39006,12 +37788,6 @@ index:
   name_en: Geffrye Museum
   title: 杰弗瑞博物馆（Geffrye Museum）
   name_original: Geffrye Museum
-  language_original: en
-- slug: institutions/general-electric-company
-  type: institutions
-  name_en: General Electric Company
-  title: 通用电气公司（General Electric Company）
-  name_original: General Electric Company
   language_original: en
 - slug: institutions/general-electric
   type: institutions
@@ -39204,12 +37980,6 @@ index:
   name_en: Great Britain Western Railway
   title: 大西部铁路公司（Great Britain Western Railway）
   name_original: Great Britain Western Railway
-  language_original: en
-- slug: institutions/great-western-railway
-  type: institutions
-  name_en: Great Western Railway
-  title: 大西部铁路公司（Great Western Railway）
-  name_original: Great Western Railway
   language_original: en
 - slug: institutions/griffith-university
   type: institutions
@@ -40105,12 +38875,6 @@ index:
   title: LP索耶公司（L. and P. Sawyer）
   name_original: L. and P. Sawyer
   language_original: en
-- slug: institutions/l-art-nouveau
-  type: institutions
-  name_en: L'Art Nouveau
-  title: 新艺术之家（L'Art Nouveau）
-  name_original: L'Art Nouveau
-  language_original: en
 - slug: institutions/l-avenc
   type: institutions
   name_en: L'Avenç
@@ -40633,12 +39397,6 @@ index:
   title: 麻省理工学院辐射实验室（MIT Radiation Laboratory）
   name_original: MIT Radiation Laboratory
   language_original: en
-- slug: institutions/mit
-  type: institutions
-  name_en: MIT
-  title: 麻省理工学院（MIT）
-  name_original: MIT
-  language_original: en
 - slug: institutions/miti-2
   type: institutions
   name_en: MITI
@@ -40674,12 +39432,6 @@ index:
   name_en: Mobil
   title: 莫比尔石油公司（Mobil）
   name_original: Mobil
-  language_original: en
-- slug: institutions/moma
-  type: institutions
-  name_en: MoMA
-  title: 现代艺术博物馆（MoMA）
-  name_original: MoMA
   language_original: en
 - slug: institutions/monbush
   type: institutions
@@ -40811,8 +39563,8 @@ index:
   type: institutions
   name_en: Museum of Modern Art
   title: 现代艺术博物馆（Museum of Modern Art）
-  name_original: ''
-  language_original: ''
+  name_original: MoMA
+  language_original: en
 - slug: institutions/myers-bros
   type: institutions
   name_en: Myers Bros
@@ -41305,12 +40057,6 @@ index:
   title: 帕森斯设计学院（Parsons School of Design）
   name_original: Parsons School of Design
   language_original: en
-- slug: institutions/parsons-the-new-school-of-design
-  type: institutions
-  name_en: Parsons the New School of Design
-  title: 帕森斯设计学院（Parsons the New School of Design）
-  name_original: Parsons the New School of Design
-  language_original: en
 - slug: institutions/part-2
   type: institutions
   name_en: part
@@ -41424,12 +40170,6 @@ index:
   name_en: Plan Creatif
   title: 创造计划设计事务所（Plan Creatif）
   name_original: Plan Creatif
-  language_original: en
-- slug: institutions/politecnico-di-milano
-  type: institutions
-  name_en: Politecnico di Milano
-  title: 米兰理工大学（Politecnico di Milano）
-  name_original: Politecnico di Milano
   language_original: en
 - slug: institutions/polity-2
   type: institutions
@@ -41851,12 +40591,6 @@ index:
   title: 施耐德公司（Schneider et Cie）
   name_original: Schneider et Cie
   language_original: en
-- slug: institutions/schneider
-  type: institutions
-  name_en: Schneider
-  title: 施耐德公司（Schneider）
-  name_original: Schneider
-  language_original: en
 - slug: institutions/school-of-design
   type: institutions
   name_en: School of Design
@@ -41868,12 +40602,6 @@ index:
   name_en: School of Engineering and Innovation
   title: 工程与创新学院（School of Engineering and Innovation）
   name_original: School of Engineering and Innovation
-  language_original: en
-- slug: institutions/school-of-the-art-institute-of-chicago
-  type: institutions
-  name_en: School of the Art Institute of Chicago
-  title: 芝加哥艺术学院（School of the Art Institute of Chicago）
-  name_original: School of the Art Institute of Chicago
   language_original: en
 - slug: institutions/schott
   type: institutions
@@ -43093,12 +41821,6 @@ index:
   title: 魏玛剧院（Weimar Theatre）
   name_original: Weimar Theatre
   language_original: en
-- slug: institutions/werkbund
-  type: institutions
-  name_en: Werkbund
-  title: 德意志制造联盟（Werkbund）
-  name_original: Werkbund
-  language_original: en
 - slug: institutions/westerdals-oslo-school-of-arts
   type: institutions
   name_en: Westerdals Oslo School of Arts
@@ -43122,12 +41844,6 @@ index:
   name_en: Wheeler and Wilson
   title: 惠勒威尔森公司（Wheeler and Wilson）
   name_original: Wheeler and Wilson
-  language_original: en
-- slug: institutions/wheeler
-  type: institutions
-  name_en: Wheeler
-  title: 惠勒威尔森公司（Wheeler）
-  name_original: Wheeler
   language_original: en
 - slug: institutions/whig-party
   type: institutions
@@ -43218,12 +41934,6 @@ index:
   name_en: Workshop on Contemporary Dress
   title: 当代服装作坊（Workshop on Contemporary Dress）
   name_original: Workshop on Contemporary Dress
-  language_original: en
-- slug: institutions/world-of-art
-  type: institutions
-  name_en: World of Art
-  title: 艺术世界（World of Art）
-  name_original: World of Art
   language_original: en
 - slug: institutions/wpa
   type: institutions

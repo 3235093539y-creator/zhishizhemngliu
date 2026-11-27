@@ -7,6 +7,7 @@ tags:
 - 第12章
 - movement
 - style
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
   location: 第12章 新艺术和装饰的冲动（1890—1914）（行 511-511）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2417-2417）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +42,26 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 自由风格（style of Liberty）
+- style of Liberty
 ---
 
 ## 描述
 
-term 组表：运动/风格
+意大利对新艺术的称呼
 
 ## 核心内容
 
 - **类型**: movement
 - **报告判定**: style
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: style of Liberty
+- **报告判定**: movement（style）
+- **章节**: 第3章 “新艺术”运动
 
 ## 在层级体系中的位置
 

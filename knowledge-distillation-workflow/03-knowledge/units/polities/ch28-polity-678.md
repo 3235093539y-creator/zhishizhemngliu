@@ -1,5 +1,5 @@
 ---
-title: 贝尔·盖迪斯（ch28-polity-678）
+title: 贝尔·盖迪斯
 name_en: ch28-polity-678
 type: polity
 sub_type: person + institution + work
@@ -7,6 +7,7 @@ tags:
 - 第28章
 - polity
 - person + institution + work
+- person + publication
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
   location: 第28章 美国（1917—1941）（行 115-115）
@@ -16,13 +17,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +35,10 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 贝尔·盖迪斯（ch28-polity-725）
+- ch28-polity-725
+- 贝尔·盖迪斯（ch28-polity-678）
 ---
 
 ## 描述
@@ -45,6 +50,10 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 - **类型**: polity
 - **报告判定**: person + institution + work
 - **章节**: 第28章 美国（1917—1941）
+- **类型**: polity
+- **报告判定**: person + institution + work
+- **章节**: 第28章 美国（1917—1941）
+- **报告判定**: person + publication
 
 ## 在层级体系中的位置
 

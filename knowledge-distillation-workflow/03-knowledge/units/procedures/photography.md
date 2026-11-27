@@ -28,6 +28,8 @@ tags:
 - procedure
 - graphic_technique
 - 第6章
+- 第3章
+- photographic_technique
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -85,14 +87,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 500-500）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 9
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 6
 evidence_status: source_backed
 disambiguation: procedure / term
 relations:
@@ -108,13 +117,15 @@ relations:
   relation_type: associated_work
   note: 新摄影成为新版面版式的核心素材
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 摄影（2018-zhu-shuai-century-chinese-design-research-procedure-492）
+- 2018-zhu-shuai-century-chinese-design-research-procedure-492
 ---
 
 ## 描述
 
-摄影按边界例举的主类型判为 `procedure`（`craft`）。
-判定依据：拍摄方法 → procedure；摄影门类 → term
-例举表归属：拍摄方法 → procedure；摄影门类 → term
+拍摄行为
 
 ## 核心内容
 
@@ -122,6 +133,13 @@ relations:
 - **chapter**: 第 21、11 章
 - **evidence**: 第 21、11 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、11 章
+- **evidence**: 第 21、11 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure（photographic_technique）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
 
 ## 在层级体系中的位置
 

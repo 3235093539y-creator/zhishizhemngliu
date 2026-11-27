@@ -22,6 +22,8 @@ tags:
 - 边界例举
 - 第16章
 - 第34章
+- institution
+- East India Company、东印度公司
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第16章。
   location: 第16章（分析文档 §15.1/§15.2；原文定位待补）
@@ -58,14 +60,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 23-23）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: places/united-kingdom.md
@@ -84,19 +93,31 @@ relations:
   relation_type: associated_institution
   note: 掌控印度大部分权力，致其沦为殖民地
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+name_original: East India Company
+language_original: en
+name_zh: 英国东印度公司
+translation_status: source_established
+aliases:
+- 英国东印度公司（East India Company）
+- East India Company
 ---
 
 ## 描述
 
-英国东印度公司按边界例举的主类型判为 `institution`（`company`）。
-判定依据：公司；同名三家需国别限定
-例举表归属：`institution`（company）
+company；institution；1765 侵占孟加拉、1858 解散；与荷兰东印度公司分列
 
 ## 核心内容
 
 - **sub_type**: company
 - **chapter**: 第 16、34 章
 - **evidence**: 第 16、34 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: company
+- **chapter**: 第 16、34 章
+- **evidence**: 第 16、34 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: East India Company、东印度公司
+- **报告判定**: company
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
 
 ## 在层级体系中的位置
 

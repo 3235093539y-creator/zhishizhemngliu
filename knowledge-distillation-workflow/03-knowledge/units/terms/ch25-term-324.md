@@ -1,5 +1,5 @@
 ---
-title: 胶合板（ch25-term-324）
+title: 胶合板
 name_en: ch25-term-324
 type: term
 sub_type: material
@@ -7,6 +7,8 @@ tags:
 - 第25章
 - term
 - material
+- 第37章
+- 胶合板、模压胶合板
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
   location: 第25章 中欧和东欧 十七类知识元细分（行 321-321）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 461-461）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: ch25-term-324
 name_zh: 胶合板
 translation_status: source_established
+aliases:
+- 胶合板（ch37-term-905）
+- ch37-term-905
+- 胶合板（ch25-term-324）
 ---
 
 ## 描述
 
-材料；material
+材料；胶合板、模压胶合板
 
 ## 核心内容
 
 - **原文别名**: 材料
 - **报告判定**: material
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: 材料
+- **报告判定**: material
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **报告判定**: 胶合板、模压胶合板
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

@@ -7,6 +7,7 @@ tags:
 - 第16章
 - polity
 - place + polity
+- dominion / federation
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
   location: 第16章 亚非地区及前工业化国家（1750—1900）（行 177-177）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 181-181）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-27'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -36,18 +44,24 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 南非（ch16-polity-292）
+- 南非联邦（ch16-polity-269）
+- ch16-polity-269
 disambiguation: 政体主卡；地理区域见 ch14-place-251；原文另涉开普殖民地。
 ---
 
 ## 描述
 
-place（地理）；开普殖民地、南非联邦 → polity；地理与政权分离
+1910 年建立；终止年原文未载；领土：南非；首都原文未载
 
 ## 核心内容
 
 - **类型**: polity
 - **报告判定**: place + polity
 - **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **类型**: polity
+- **报告判定**: place + polity
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **报告判定**: dominion / federation
 
 ## 在层级体系中的位置
 

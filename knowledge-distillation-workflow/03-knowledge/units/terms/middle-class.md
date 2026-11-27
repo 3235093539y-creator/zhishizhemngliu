@@ -7,6 +7,8 @@ tags:
 - 第7章
 - term
 - social_class
+- 第8章
+- role
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5352-5352）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 21-21）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: middle class
 name_zh: 中产阶级
 translation_status: source_established
+aliases:
+- 中产阶级（ch08-term-288）
+- ch08-term-288
 ---
 
 ## 描述
 
-美国消费市场的主要阶层
+生产/经济；role
 
 ## 核心内容
 
 - **原文别名**: middle class
 - **报告判定**: term（social_class）
 - **章节**: 第7章 工业设计的兴起
+- **原文别名**: middle class
+- **报告判定**: term（social_class）
+- **章节**: 第7章 工业设计的兴起
+- **原文别名**: 生产/经济
+- **报告判定**: role
+- **章节**: 第8章 欧洲与美国的工业革命
 
 ## 在层级体系中的位置
 

@@ -44,7 +44,7 @@ relations:
   relation_type: associated_institution
   note: 苏联馆与德国馆正面相对
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: polities/nazi-germany.md
+- target: polities/nazi-regime.md
   relation_type: associated_institution
   note: 德国馆由斯佩尔设计，传达纳粹意识形态
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -76,7 +76,7 @@ verification_level: L1
 - [法国（France）](../places/france.md)（发生于：巴黎举办，政府提供主要经费）
 - [现代艺术家联盟（Union des Artistes Modernes）](../institutions/union-des-artistes-modernes.md)（相关机构：UAM首次拥有独立展厅）
 - [苏联（Soviet Union）](../polities/soviet-union.md)（相关机构：苏联馆与德国馆正面相对）
-- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（相关机构：德国馆由斯佩尔设计，传达纳粹意识形态）
+- [纳粹德国（Nazi Germany）](../polities/nazi-regime.md)（相关机构：德国馆由斯佩尔设计，传达纳粹意识形态）
 
 ## 验证状态
 

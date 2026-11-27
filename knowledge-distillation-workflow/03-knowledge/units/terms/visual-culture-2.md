@@ -7,6 +7,7 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - term
 - discipline
+- 第3章
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -16,14 +17,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 580-580）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: visual culture
 name_zh: 视觉文化
 translation_status: source_established
+aliases:
+- 视觉文化（2018-zhu-shuai-century-chinese-design-research-term-484）
+- 2018-zhu-shuai-century-chinese-design-research-term-484
 ---
 
 ## 描述
 
-图像研究领域
+西方摄影研究所属领域
 
 ## 核心内容
 
 - **原文别名**: visual culture
 - **报告判定**: term（discipline）
 - **来源**: 正文 L59-L63
+- **原文别名**: visual culture
+- **报告判定**: term（discipline）
+- **来源**: 正文 L59-L63
+- **类型**: term
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
 
 ## 在层级体系中的位置
 

@@ -7,6 +7,8 @@ tags:
 - 第28章
 - institution
 - Art Institute of Chicago
+- 第1章
+- school
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
   location: 第28章 美国（1917—1941）（行 944-944）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1415-1415）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,26 @@ name_original: Art Institute of Chicago
 language_original: en
 name_zh: 芝加哥艺术学院
 translation_status: source_established
+aliases:
+- 芝加哥艺术学院（School of the Art Institute of Chicago）
+- School of the Art Institute of Chicago
 ---
 
 ## 描述
 
-school / museum；institution
+美国艺术学院；纳吉主持
 
 ## 核心内容
 
 - **原文别名**: Art Institute of Chicago
 - **报告判定**: school / museum
 - **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Art Institute of Chicago
+- **报告判定**: school / museum
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: School of the Art Institute of Chicago
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
 
 ## 在层级体系中的位置
 

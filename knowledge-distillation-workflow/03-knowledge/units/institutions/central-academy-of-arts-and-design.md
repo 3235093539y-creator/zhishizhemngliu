@@ -2,9 +2,14 @@
 title: 中央工艺美术学院（Central Academy of Arts and Design）
 name_en: Central Academy of Arts and Design
 type: institution
-sub_type: "university"
+sub_type: university
 tags:
 - 中国设计教育
+- 第1章
+- institution
+- school
+- design_school
+- 第4章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），主编序与作者序。
   location: 主编序与作者序（行 3-6）
@@ -13,14 +18,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/preface.md
     chapter_id: preface
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1206-1206）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 340-340）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 606-620）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,6 +65,12 @@ name_original: 中央工艺美术学院
 language_original: zh
 name_zh: 中央工艺美术学院
 translation_status: original
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 中央工艺美术学院（2002-wang-shouzhi-history-of-modern-design-institution-107）
+- 2002-wang-shouzhi-history-of-modern-design-institution-107
+- 中央工艺美术学院（2018-zhu-shuai-century-chinese-design-research-institution-066）
+- 2018-zhu-shuai-century-chinese-design-research-institution-066
 ---
 
 ## 描述
@@ -49,6 +81,21 @@ translation_status: original
 
 - **institution_type**: 高等院校
 - **location**: 北京（据序文语境推断）
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **原文别名**: 原文未载英文
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **原文别名**: 原文未载英文
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: institution
+- **报告判定**: institution（design_school）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
 
 ## 在层级体系中的位置
 

@@ -48,21 +48,12 @@
       ],
       "polities": [
         {
-          "slug": "ch15-polity-384",
-          "type": "polity",
-          "title": "古巴（ch15-polity-384）",
-          "en": "ch15-polity-384",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "cuba",
           "type": "polity",
           "title": "古巴（Cuba）",
           "en": "Cuba",
           "dis": "",
-          "sources": 1,
+          "sources": 2,
           "relations": 0
         }
       ],
@@ -86,21 +77,12 @@
       ],
       "polities": [
         {
-          "slug": "ch16-polity-295",
-          "type": "polity",
-          "title": "暹罗（ch16-polity-295）",
-          "en": "ch16-polity-295",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "siam",
           "type": "polity",
           "title": "暹罗（Siam）",
           "en": "Siam",
           "dis": "",
-          "sources": 2,
+          "sources": 3,
           "relations": 1
         }
       ],
@@ -124,57 +106,12 @@
       ],
       "polities": [
         {
-          "slug": "ch13-polity-514",
-          "type": "polity",
-          "title": "美国（ch13-polity-514）",
-          "en": "ch13-polity-514",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch19-polity-202",
-          "type": "polity",
-          "title": "美国（ch19-polity-202）",
-          "en": "ch19-polity-202",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch28-polity-662",
-          "type": "polity",
-          "title": "美国（ch28-polity-662）",
-          "en": "ch28-polity-662",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch29-polity-390",
-          "type": "polity",
-          "title": "美国（ch29-polity-390）",
-          "en": "ch29-polity-390",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch37-polity-1080",
-          "type": "polity",
-          "title": "美国（ch37-polity-1080）",
-          "en": "ch37-polity-1080",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "united-states-2",
           "type": "polity",
           "title": "美国（United States）",
           "en": "United States",
           "dis": "同名异指：本卡为美国政体；地理区域见 united-states。",
-          "sources": 1,
+          "sources": 6,
           "relations": 0
         }
       ],
@@ -198,57 +135,12 @@
       ],
       "polities": [
         {
-          "slug": "2018-zhu-shuai-century-chinese-design-research-polity-122",
-          "type": "polity",
-          "title": "苏联（2018-zhu-shuai-century-chinese-design-research-polity-122）",
-          "en": "2018-zhu-shuai-century-chinese-design-research-polity-122",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch25-polity-446",
-          "type": "polity",
-          "title": "苏联（ch25-polity-446）",
-          "en": "ch25-polity-446",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch28-polity-653",
-          "type": "polity",
-          "title": "苏联（ch28-polity-653）",
-          "en": "ch28-polity-653",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch36-polity-587",
-          "type": "polity",
-          "title": "苏联（ch36-polity-587）",
-          "en": "ch36-polity-587",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch37-polity-1079",
-          "type": "polity",
-          "title": "苏联（ch37-polity-1079）",
-          "en": "ch37-polity-1079",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "soviet-union",
           "type": "polity",
           "title": "苏联（Soviet Union）",
           "en": "Soviet Union",
           "dis": "",
-          "sources": 7,
+          "sources": 12,
           "relations": 2
         }
       ],

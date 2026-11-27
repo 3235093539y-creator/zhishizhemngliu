@@ -1,6 +1,6 @@
 ---
-title: "丝网印刷（Screen printing）"
-name_en: "Screen printing"
+title: 丝网印刷（Screen printing）
+name_en: Screen printing
 type: procedure
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,32 +10,55 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: procedure
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: procedure
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。"
-sub_type: "craft"
+- topic: topics/print-and-exhibition-culture.md
+  role: procedure
+  primary: true
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
+sub_type: craft
 tags:
-- "待人工统一口径"
-- "边界例举"
-sources: []
+- 待人工统一口径
+- 边界例举
+- 第29章
+- procedure
+- other
+- 第37章
+sources:
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 141-141）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 726-726）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-26'
 confidence: low
 consensus: tentative
-source_count: 0
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 4
 evidence_status: unverified
-disambiguation: "procedure / term"
+disambiguation: procedure / term
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 丝网印刷（ch29-procedure-301）
+- ch29-procedure-301
+- 丝网印刷（ch37-procedure-948）
+- ch37-procedure-948
 ---
 
 ## 描述
 
-丝网印刷按边界例举的主类型判为 `procedure`（`craft`）。
-判定依据：具体工艺 → procedure；印刷门类 → term，加限定
-例举表归属：具体工艺 → procedure；印刷门类 → term，加限定
+丝网印刷
 
 ## 核心内容
 
@@ -43,6 +66,25 @@ disambiguation: "procedure / term"
 - **chapter**: 待补
 - **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: craft
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

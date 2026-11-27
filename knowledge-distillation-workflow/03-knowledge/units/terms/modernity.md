@@ -2,10 +2,13 @@
 title: 现代性（modernity）
 name_en: Modernity
 type: term
-sub_type: "concept"
+sub_type: concept
 tags:
 - 现代性
 - 全球差异
+- 第12章
+- term
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 15-16）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-introduction/introduction.md
     chapter_id: introduction
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 11-11）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -46,6 +56,10 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: modernity
 name_zh: 现代性
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 现代性（ch12-term-282）
+- ch12-term-282
 ---
 
 ## 描述
@@ -57,6 +71,12 @@ translation_status: source_established
 - **term_original**: modernity
 - **name_zh**: 现代性
 - **definition**: 20世纪的社会-文化转型状态，各地进程参差不齐
+- **term_original**: modernity
+- **name_zh**: 现代性
+- **definition**: 20世纪的社会-文化转型状态，各地进程参差不齐
+- **原文别名**: 概念
+- **报告判定**: concept
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

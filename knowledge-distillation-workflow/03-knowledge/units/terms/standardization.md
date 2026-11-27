@@ -33,6 +33,13 @@ tags:
 - 第5章
 - 第6章
 - 第7章
+- 第8章
+- principle（跨章复用）
+- 第11章
+- principle；跨章复用（第 17、21 章）
+- 第25章
+- 第37章
+- 统一的生产标准、标准化
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -104,14 +111,42 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 636-636）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
+  location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 46-46）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch11-exhibition-era-europe
+    source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
+    chapter_id: ch11-exhibition-era-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 77-77）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 252-252）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 14
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 9
 evidence_status: source_backed
 relations:
 - target: periods/industrial-revolution.md
@@ -126,19 +161,117 @@ relations:
   relation_type: overlaps_with
   note: 标准件储藏与应用支撑规模生产
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+term_original: ch08-term-282
+name_zh: 标准化
+translation_status: source_established
+aliases:
+- 标准化（ch08-term-282）
+- ch08-term-282
+- 标准化（ch11-term-019）
+- ch11-term-019
+- 标准化（ch25-term-305）
+- ch25-term-305
+- 标准化（ch37-term-837）
+- ch37-term-837
 ---
 
 ## 描述
 
-标准化按边界例举的主类型判为 `term`（`principle`）。
-判定依据：原则/知识体系
-例举表归属：`term`（principle）
+生产/技术；统一的生产标准、标准化
 
 ## 核心内容
 
 - **sub_type**: principle
 - **chapter**: 第 17、21 章
 - **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 生产/管理
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 生产/管理
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **报告判定**: 统一的生产标准、标准化
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

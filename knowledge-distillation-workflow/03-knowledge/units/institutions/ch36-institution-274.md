@@ -1,5 +1,5 @@
 ---
-title: 横须贺海军航空技术厂（ch36-institution-274）
+title: 横须贺海军航空技术厂
 name_en: ch36-institution-274
 type: institution
 sub_type: other
@@ -7,6 +7,8 @@ tags:
 - 第36章
 - institution
 - —
+- 第37章
+- 横须贺海军航空技术厂、航空技术厂
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
   location: 第36章 亚洲：日本（1900—1937）（行 179-179）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 326-326）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,26 @@ name_original: ch36-institution-274
 language_original: en
 name_zh: 横须贺海军航空技术厂
 translation_status: source_established
+aliases:
+- 横须贺海军航空技术厂（ch37-institution-507）
+- ch37-institution-507
+- 横须贺海军航空技术厂（ch36-institution-274）
 ---
 
 ## 描述
 
-research_body；institution；1932 年海军设立
+research_body；新增；MXY-7 图纸
 
 ## 核心内容
 
 - **原文别名**: —
 - **报告判定**: research_body
 - **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: —
+- **报告判定**: research_body
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: 横须贺海军航空技术厂、航空技术厂
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

@@ -7,6 +7,8 @@ tags:
 - 第11章
 - term
 - principle
+- 第12章
+- style
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 8016-8134）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 55-55）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: Functionalism
 name_zh: 功能主义
 translation_status: source_established
+aliases:
+- 功能主义（ch12-term-273）
+- ch12-term-273
 ---
 
 ## 描述
 
-形式由功能与材料决定的设计原则
+运动/风格；style
 
 ## 核心内容
 
 - **原文别名**: Functionalism
 - **报告判定**: term（principle）
 - **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **报告判定**: style
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

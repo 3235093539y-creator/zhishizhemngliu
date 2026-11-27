@@ -25,6 +25,8 @@ tags:
 - 第6章
 - procedure
 - design_method
+- 第28章
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -89,23 +91,33 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 872-872）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 disambiguation: procedure / term
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 字体设计（ch28-procedure-607）
+- ch28-procedure-607
 ---
 
 ## 描述
 
-字体设计按边界例举的主类型判为 `procedure`（`craft`）。
-判定依据：定一个主类型；另一义用 `practice_of` 关系或加“字体设计业/方法”限定
-例举表归属：定一个主类型；另一义用 `practice_of` 关系或加“字体设计业/方法”限定
+本顿、库珀、高迪、米德尔顿等
 
 ## 核心内容
 
@@ -113,6 +125,13 @@ disambiguation: procedure / term
 - **chapter**: 第 17、21、22、23、26、27、28 章
 - **evidence**: 第 17、21、22、23、26、27、28 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 17、21、22、23、26、27、28 章
+- **evidence**: 第 17、21、22、23、26、27、28 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第28章 美国（1917—1941）
 
 ## 在层级体系中的位置
 

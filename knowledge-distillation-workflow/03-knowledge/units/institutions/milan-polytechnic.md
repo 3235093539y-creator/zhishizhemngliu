@@ -10,6 +10,7 @@ tags:
 - 第1章
 - school
 - 第10章
+- 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -33,14 +34,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
+  location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 5-5）
+  evidence_ref:
+    doc_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
+    chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -56,17 +64,25 @@ name_original: Milan Polytechnic
 language_original: en
 name_zh: 米兰理工大学
 translation_status: source_established
+aliases:
+- 米兰理工大学（Politecnico di Milano）
+- Politecnico di Milano
 ---
 
 ## 描述
 
-意大利理工大学；1990 年代设工业设计学位
+本文所据 Design+Research 研讨会的举办机构，意大利米兰
 
 ## 核心内容
 
 - **原文别名**: Milan Polytechnic
 - **报告判定**: institution（university）
 - **来源**: 正文 L89
+- **原文别名**: Milan Polytechnic
+- **报告判定**: institution（university）
+- **来源**: 正文 L89
+- **原文别名**: Politecnico di Milano
+- **来源**: 正文 L5
 
 ## 在层级体系中的位置
 

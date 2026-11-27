@@ -1,5 +1,5 @@
 ---
-title: 漫画（2018-zhu-shuai-century-chinese-design-research-term-328）
+title: 漫画
 name_en: 2018-zhu-shuai-century-chinese-design-research-term-328
 type: term
 sub_type: concept
@@ -7,6 +7,8 @@ tags:
 - 第2章
 - term
 - concept
+- 第37章
+- 漫画、卡通
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 482-482）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 643-643）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,27 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: 2018-zhu-shuai-century-chinese-design-research-term-328
 name_zh: 漫画
 translation_status: source_established
+aliases:
+- 漫画（ch37-term-917）
+- ch37-term-917
+- 漫画（2018-zhu-shuai-century-chinese-design-research-term-328）
 ---
 
 ## 描述
 
-左翼抗战宣传艺术形式
+图像类型；漫画、卡通
 
 ## 核心内容
 
 - **类型**: term
 - **报告判定**: term（genre）
 - **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **类型**: term
+- **报告判定**: term（genre）
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: 图像类型
+- **报告判定**: 漫画、卡通
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

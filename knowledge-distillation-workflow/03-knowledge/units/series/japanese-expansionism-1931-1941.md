@@ -31,7 +31,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: evidence_event
 relations:
-- target: events/second-world-war.md
+- target: events/world-war-ii.md
   relation_type: overlaps_with
   note: 1941年底发起太平洋战争，与二战重合
   evidence: 来源：导论（2020-margolin-whd2-introduction）
@@ -59,7 +59,7 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 ## 相关知识元
 
-- [第二次世界大战（Second World War）](../events/second-world-war.md)（交叠于：1941年底发起太平洋战争，与二战重合）
+- [第二次世界大战（Second World War）](../events/world-war-ii.md)（交叠于：1941年底发起太平洋战争，与二战重合）
 
 ## 验证状态
 

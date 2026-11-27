@@ -10,6 +10,9 @@ tags:
 - 把设计发展为一门学科（Developing Design as a Discipline）
 - publication
 - monograph
+- 第4章
+- 第37章
+- 设计思维
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 63-63）
@@ -60,14 +63,28 @@ sources:
     source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 704-704）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 378-378）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 9
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -86,17 +103,38 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design thinking
 name_zh: 设计思维
 translation_status: source_established
+aliases:
+- 设计思维（2018-zhu-shuai-century-chinese-design-research-term-669）
+- 2018-zhu-shuai-century-chinese-design-research-term-669
+- 设计思维（ch37-term-843）
+- ch37-term-843
 ---
 
 ## 描述
 
-1990 年代兴起的设计思维研究领域
+生产/技术；设计思维
 
 ## 核心内容
 
 - **原文别名**: 'design thinking research'
 - **报告判定**: term（concept）
 - **来源**: 正文 L63
+- **原文别名**: 'design thinking research'
+- **报告判定**: term（concept）
+- **来源**: 正文 L63
+- **类型**: term
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **原文别名**: 'design thinking research'
+- **报告判定**: term（concept）
+- **来源**: 正文 L63
+- **原文别名**: 'design thinking research'
+- **报告判定**: term（concept）
+- **来源**: 正文 L63
+- **类型**: term
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **原文别名**: 生产/技术
+- **报告判定**: 设计思维
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

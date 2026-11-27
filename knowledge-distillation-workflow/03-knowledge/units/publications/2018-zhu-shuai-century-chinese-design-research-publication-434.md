@@ -1,5 +1,5 @@
 ---
-title: 《点石斋画报》（2018-zhu-shuai-century-chinese-design-research-publication-434）
+title: 《点石斋画报》
 name_en: 2018-zhu-shuai-century-chinese-design-research-publication-434
 type: publication
 sub_type: periodical
@@ -7,6 +7,7 @@ tags:
 - 第3章
 - publication
 - periodical
+- 第15章
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 508-508）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 380-380）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -37,17 +45,26 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: 2018-zhu-shuai-century-chinese-design-research-publication-434
 language_original: en
 name_zh: 《点石斋画报》
+aliases:
+- 《点石斋画报》（ch15-publication-240）
+- ch15-publication-240
+- 《点石斋画报》（2018-zhu-shuai-century-chinese-design-research-publication-434）
 ---
 
 ## 描述
 
-石印版画画报；被照相铜版画报取代
+1884—1898 年，中国第一家旬刊画报，每月三期；图 15.07
 
 ## 核心内容
 
 - **类型**: publication
 - **报告判定**: publication（periodical）
 - **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: publication
+- **报告判定**: publication（periodical）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **报告判定**: periodical
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

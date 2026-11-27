@@ -7,6 +7,7 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - institution
 - design_school
+- 第4章
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -16,14 +17,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 606-606）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,17 +47,26 @@ name_original: Academy of Art & Design, Tsinghua University
 language_original: en
 name_zh: 清华大学美术学院
 translation_status: source_established
+aliases:
+- 清华大学美术学院（2018-zhu-shuai-century-chinese-design-research-institution-577）
+- 2018-zhu-shuai-century-chinese-design-research-institution-577
 ---
 
 ## 描述
 
-中国设计学院；前身中央工艺美术学院
+1999 年合并后成立
 
 ## 核心内容
 
 - **原文别名**: Academy of Art & Design, Tsinghua University；Central Academy of Arts & Design
 - **报告判定**: institution（design_school / university）
 - **来源**: 正文 L107
+- **原文别名**: Academy of Art & Design, Tsinghua University；Central Academy of Arts & Design
+- **报告判定**: institution（design_school / university）
+- **来源**: 正文 L107
+- **原文别名**: 清华美院
+- **报告判定**: institution（design_school）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
 
 ## 在层级体系中的位置
 

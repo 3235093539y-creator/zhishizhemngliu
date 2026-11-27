@@ -7,6 +7,9 @@ tags:
 - 第7章
 - publication
 - monograph
+- 第28章
+- 第29章
+- 原文未载西文名，1926
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5212-5212）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 149-149）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 322-322）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -37,17 +54,39 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Horizons
 language_original: en
 name_zh: 《地平线》
+aliases:
+- 《地平线》（ch28-publication-525）
+- ch28-publication-525
+- 《地平线》（ch29-publication-180）
+- ch29-publication-180
 ---
 
 ## 描述
 
-盖迪斯 1932 年著作
+periodical
 
 ## 核心内容
 
 - **原文别名**: Horizons
 - **报告判定**: publication（monograph）
 - **章节**: 第7章 工业设计的兴起
+- **原文别名**: Horizons
+- **报告判定**: publication（monograph）
+- **章节**: 第7章 工业设计的兴起
+- **类型**: publication
+- **报告判定**: monograph
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Horizons
+- **报告判定**: publication（monograph）
+- **章节**: 第7章 工业设计的兴起
+- **原文别名**: Horizons
+- **报告判定**: publication（monograph）
+- **章节**: 第7章 工业设计的兴起
+- **类型**: publication
+- **报告判定**: monograph
+- **章节**: 第28章 美国（1917—1941）
+- **报告判定**: 原文未载西文名，1926
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

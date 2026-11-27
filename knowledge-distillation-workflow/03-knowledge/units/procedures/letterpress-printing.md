@@ -18,6 +18,9 @@ sub_type: craft
 tags:
 - 待人工统一口径
 - 边界例举
+- 第28章
+- procedure
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
   location: 第6章 欧洲文艺复兴与奥斯曼帝国（行 168-168）
@@ -26,14 +29,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
     chapter_id: ch06-renaissance-ottoman
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 845-845）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
 created: '2026-11-11'
-updated: 2026-11-17
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-17
 review_due: '2027-11-11'
-version: 7
+version: 8
 evidence_status: partially_verified
 disambiguation: procedure / term
 relations:
@@ -46,13 +56,15 @@ relations:
   note: 古腾堡的活字凸版方法使印刷机械化
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
 verification_level: L1
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 凸版印刷（ch28-procedure-597）
+- ch28-procedure-597
 ---
 
 ## 描述
 
-凸版印刷按边界例举的主类型判为 `procedure`（`craft`）。
-判定依据：具体工艺 → procedure；印刷门类 → term，加限定
-例举表归属：具体工艺 → procedure；印刷门类 → term，加限定
+书籍、字体样本、商业印刷
 
 ## 核心内容
 
@@ -60,6 +72,13 @@ verification_level: L1
 - **chapter**: 待补
 - **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第28章 美国（1917—1941）
 
 ## 在层级体系中的位置
 

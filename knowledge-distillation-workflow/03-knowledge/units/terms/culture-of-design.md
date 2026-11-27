@@ -8,6 +8,9 @@ tags:
 - 设计史：学科现状（Design History：The State of the Art）
 - publication
 - monograph
+- 第4章
+- term
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 67-67）
@@ -30,14 +33,21 @@ sources:
     source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 744-744）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 3
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -58,6 +68,12 @@ term_original: culture of design
 name_zh: 设计文化
 translation_status: source_established
 verification_level: L1
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 设计文化（2018-zhu-shuai-century-chinese-design-research-term-684）
+- 2018-zhu-shuai-century-chinese-design-research-term-684
+- 设计文化（design culture / design cultures）
+- design culture
 ---
 
 ## 描述
@@ -70,6 +86,26 @@ verification_level: L1
 - **name_zh**: 设计文化
 - **definition**: 将围绕设计的辅助性社会活动整体纳入的设计实践观念
 - **related_terms**: 设计实践
+- **term_original**: culture of design
+- **name_zh**: 设计文化
+- **definition**: 将围绕设计的辅助性社会活动整体纳入的设计实践观念
+- **related_terms**: 设计实践
+- **类型**: term
+- **报告判定**: term（concept）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **term_original**: culture of design
+- **name_zh**: 设计文化
+- **definition**: 将围绕设计的辅助性社会活动整体纳入的设计实践观念
+- **related_terms**: 设计实践
+- **term_original**: culture of design
+- **name_zh**: 设计文化
+- **definition**: 将围绕设计的辅助性社会活动整体纳入的设计实践观念
+- **related_terms**: 设计实践
+- **类型**: term
+- **报告判定**: term（concept）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **原文别名**: design culture; design cultures
+- **来源**: 正文 L83
 
 ## 在层级体系中的位置
 

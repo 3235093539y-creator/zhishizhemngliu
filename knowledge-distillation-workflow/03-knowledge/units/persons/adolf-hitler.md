@@ -83,7 +83,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: polities/nazi-germany.md
+- target: polities/nazi-regime.md
   relation_type: associated_institution
   note: 1933年起任元首
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -119,7 +119,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（相关机构：1933年起任元首）
+- [纳粹德国（Nazi Germany）](../polities/nazi-regime.md)（相关机构：1933年起任元首）
 - [纳粹党（Nazi Party）](../institutions/nazi-party.md)（成员：1919年加入德国工人党，后成为纳粹党领袖）
 
 ## 验证状态

@@ -12,6 +12,10 @@ tags:
 - 先锋派
 - 意大利
 - 法西斯时期
+- 第19章
+- 第25章
+- 第29章
+- 第36章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3712-3712）
@@ -55,14 +59,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 85-85）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 371-371）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 38-38）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 316-316）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -91,6 +123,14 @@ name_zh: 未来主义
 translation_status: source_established
 aliases:
 - Futurism
+- 未来主义（ch19-movement-278）
+- ch19-movement-278
+- 未来主义（ch25-movement-468）
+- ch25-movement-468
+- 未来主义（ch29-movement-478）
+- ch29-movement-478
+- 未来主义（ch36-movement-653）
+- ch36-movement-653
 ---
 
 ## 描述
@@ -108,6 +148,172 @@ aliases:
 - **founded**: 1909
 - **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
 - **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Futurism
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **founded**: 1909
+- **figures**: 马里内蒂、巴拉、德佩罗、普兰波利尼、莫那
+- **branches**: 航空绘画、航空陶瓷、字体建筑
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

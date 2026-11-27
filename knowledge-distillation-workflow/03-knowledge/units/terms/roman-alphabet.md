@@ -7,6 +7,9 @@ tags:
 - 字母文字
 - 罗马
 - 字体史
+- 第19章
+- term
+- 罗马字母
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第3章 古典时期和早期拜占庭。
   location: 第3章 古典时期和早期拜占庭（行 66-66）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md
     chapter_id: ch03-classical-byzantium
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 79-79）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -51,6 +61,10 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: Roman alphabet
 name_zh: 罗马字母
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 罗马字母（ch19-term-150）
+- ch19-term-150
 ---
 
 ## 描述
@@ -62,6 +76,12 @@ translation_status: source_established
 - **origin**: 库迈字母（希腊文字西方样式）
 - **transmitters**: 伊特鲁亚人
 - **final_form**: 26个字母
+- **origin**: 库迈字母（希腊文字西方样式）
+- **transmitters**: 伊特鲁亚人
+- **final_form**: 26个字母
+- **原文别名**: 文字/字体
+- **报告判定**: 罗马字母
+- **章节**: 第19章 第一次世界大战（1914—1918）
 
 ## 在层级体系中的位置
 

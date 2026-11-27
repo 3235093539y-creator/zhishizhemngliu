@@ -7,6 +7,8 @@ tags:
 - 第1章
 - institution
 - school
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- design_school
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1374-1374）
@@ -15,14 +17,22 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 99-99）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,17 +48,26 @@ name_original: Parsons School of Design
 language_original: en
 name_zh: 帕森斯设计学院
 translation_status: source_established
+aliases:
+- 帕森斯设计学院（Parsons the New School of Design）
+- Parsons the New School of Design
 ---
 
 ## 描述
 
-美国设计学院
+纽约设计学院；与 Cooper-Hewitt 合办 MA
 
 ## 核心内容
 
 - **原文别名**: Parsons School of Design
 - **报告判定**: institution（school）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Parsons School of Design
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Parsons the New School of Design
+- **报告判定**: institution（design_school）
+- **来源**: 正文 L99
 
 ## 在层级体系中的位置
 

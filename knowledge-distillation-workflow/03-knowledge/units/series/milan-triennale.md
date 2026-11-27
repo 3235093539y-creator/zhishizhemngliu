@@ -27,6 +27,7 @@ tags:
 - 第10章
 - series
 - exhibition_series
+- 第7章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 123-123）
@@ -63,14 +64,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5408-5408）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: low
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: unverified
 disambiguation: series / event / venue / organizer
 relations:
@@ -86,13 +94,15 @@ relations:
   relation_type: associated_institution
   note: 制造联盟在三年展组织德国展区
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 米兰三年展（Milan Triennales）
+- Milan Triennales
 ---
 
 ## 描述
 
-米兰三年展按边界例举的主类型判为 `term`（`concept`）。
-判定依据：系列 → term；单届 → event；场馆 → work；组委会 → institution
-例举表归属：系列 → term；单届 → event；场馆 → work；组委会 → institution
+意大利米兰定期设计展系列
 
 ## 核心内容
 
@@ -100,6 +110,13 @@ relations:
 - **chapter**: 待补
 - **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: series / event / venue / organizer
+- **sub_type**: concept
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: series / event / venue / organizer
+- **原文别名**: the Milan Triennales
+- **报告判定**: series（exhibition_series）
+- **章节**: 第7章 工业设计的兴起
 
 ## 在层级体系中的位置
 

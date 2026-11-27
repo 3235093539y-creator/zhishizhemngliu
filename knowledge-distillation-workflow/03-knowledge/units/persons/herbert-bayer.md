@@ -151,7 +151,7 @@ relations:
   relation_type: associated_institution
   note: 广告与印刷工作室导师（德绍）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: polities/nazi-germany.md
+- target: polities/nazi-regime.md
   relation_type: associated_institution
   note: 1933—1938年为纳粹贸易工业展览设计三部曲，1938年赴美
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -185,7 +185,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：广告与印刷工作室导师（德绍））
-- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（相关机构：1933—1938年为纳粹贸易工业展览设计三部曲，1938年赴美）
+- [纳粹德国（Nazi Germany）](../polities/nazi-regime.md)（相关机构：1933—1938年为纳粹贸易工业展览设计三部曲，1938年赴美）
 
 ## 验证状态
 

@@ -1,5 +1,5 @@
 ---
-title: 先锋派（ch20-term-066）
+title: 先锋派
 name_en: ch20-term-066
 type: term
 sub_type: concept
@@ -7,6 +7,7 @@ tags:
 - 第20章
 - term
 - concept
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第20章 苏联（1905—1928） 十七类知识元细分。
   location: 第20章 苏联（1905—1928） 十七类知识元细分（行 74-74）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
     chapter_id: ch20-soviet-union
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 19-19）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -37,6 +45,10 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: ch20-term-066
 name_zh: 先锋派
 translation_status: source_established
+aliases:
+- 先锋派（ch25-term-285）
+- ch25-term-285
+- 先锋派（ch20-term-066）
 ---
 
 ## 描述
@@ -48,6 +60,10 @@ translation_status: source_established
 - **原文别名**: 风格/运动
 - **报告判定**: concept
 - **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **原文别名**: 风格/运动
+- **报告判定**: concept
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

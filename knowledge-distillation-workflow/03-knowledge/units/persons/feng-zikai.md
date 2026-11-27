@@ -10,6 +10,9 @@ tags:
 - 第37章
 - person
 - other
+- 第1章
+- artist
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第35章 亚洲：中国和暹罗。
   location: 第35章 亚洲：中国和暹罗（行 235-235）
@@ -32,14 +35,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 356-356）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 502-548）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -58,6 +75,10 @@ name_original: 丰子恺
 language_original: zh
 name_zh: 丰子恺
 translation_status: original
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 丰子恺（2018-zhu-shuai-century-chinese-design-research-person-030）
+- 2018-zhu-shuai-century-chinese-design-research-person-030
 ---
 
 ## 描述
@@ -68,6 +89,11 @@ translation_status: original
 
 - **dates**: 1898—1975
 - **works**: 《子恺漫画》(1926)
+- **dates**: 1898—1975
+- **works**: 《子恺漫画》(1926)
+- **类型**: person
+- **报告判定**: person（artist）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
 
 ## 在层级体系中的位置
 

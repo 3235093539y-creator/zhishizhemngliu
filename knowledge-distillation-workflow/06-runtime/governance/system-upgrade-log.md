@@ -265,3 +265,13 @@
 - **utrecht** ← `utrecht-2`（乌特列支）
 - **结果**：KU 10,081→10,079；引用重定向，重复关系去重。
 - **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+
+## v9.4 同类型同名 KU 去重（2026-11-28）
+
+- **范围**：除 place 外的 17 类，322 组同名同类型。
+- **合并**：432 张重复卡 + 1 组 `宣传` procedure→term。
+- **结果**：KU 10,079→9,646；relation-index 19,022→18,251；孤立 1,723→1,675。
+- **排除**：不同年份博览会、Part I/II、泛名《导言》《公报》等。
+- **债务**：`title_format` 446→549（保留卡去占位后缺规范英文）。
+- **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/same-type-dedup-2026-11-28.md`。

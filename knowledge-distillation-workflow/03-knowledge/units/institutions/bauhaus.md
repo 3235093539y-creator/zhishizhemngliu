@@ -20,6 +20,8 @@ tags:
 - 第5章
 - 第6章
 - 第11章
+- 第37章
+- 本章仅作为迈耶、佩里安的履历背景提及，不重复建
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 107-168）
@@ -232,14 +234,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 655-655）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 30
+source_count: 31
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 13
+version: 14
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -295,7 +304,7 @@ relations:
   relation_type: associated_person
   note: 拜耶1928年离开包豪斯后在多兰德工作室继续现代设计
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: polities/nazi-germany.md
+- target: polities/nazi-regime.md
   relation_type: influenced_by
   note: 包豪斯出身设计师在纳粹德国以妥协方式继续工作
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -304,6 +313,10 @@ name_original: Bauhaus
 language_original: en
 name_zh: 包豪斯
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 包豪斯（ch37-institution-609）
+- ch37-institution-609
 ---
 
 ## 描述
@@ -317,6 +330,14 @@ translation_status: source_established
 - **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
 - **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
 - **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **原文别名**: 本章仅作为迈耶、佩里安的履历背景提及，不重复建
+- **报告判定**: institution
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 
@@ -338,7 +359,7 @@ translation_status: source_established
 - [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：布劳耶的Cesca椅框架被挪威设计师沿用）
 - [现代主义（Modernism）](../movements/modernism.md)（相关作品：包豪斯语言经古尔布兰森等人渗入挪威陶瓷设计）
 - [赫伯特·拜耳（Herbert Bayer）](../persons/herbert-bayer.md)（相关人物：拜耶1928年离开包豪斯后在多兰德工作室继续现代设计）
-- [纳粹德国（Nazi Germany）](../polities/nazi-germany.md)（受影响于：包豪斯出身设计师在纳粹德国以妥协方式继续工作）
+- [纳粹德国（Nazi Germany）](../polities/nazi-regime.md)（受影响于：包豪斯出身设计师在纳粹德国以妥协方式继续工作）
 
 ## 验证状态
 

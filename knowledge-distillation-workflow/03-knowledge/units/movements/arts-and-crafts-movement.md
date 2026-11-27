@@ -18,6 +18,7 @@ tags:
 - 第6章
 - 第9章
 - 第10章
+- 第13章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 69-69）
@@ -208,14 +209,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 32-32）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 27
+source_count: 28
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -267,6 +275,10 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: Arts and Crafts movement
 name_zh: 工艺美术运动
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 工艺美术运动（ch13-movement-583）
+- ch13-movement-583
 ---
 
 ## 描述
@@ -278,6 +290,12 @@ translation_status: source_established
 - **term_original**: the Arts and Crafts movement
 - **name_zh**: 工艺美术运动
 - **definition**: 19世纪后半英国的反商品化手工艺理想运动
+- **term_original**: the Arts and Crafts movement
+- **name_zh**: 工艺美术运动
+- **definition**: 19世纪后半英国的反商品化手工艺理想运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第13章 美国（1840—1900）
 
 ## 在层级体系中的位置
 

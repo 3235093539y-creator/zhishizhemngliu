@@ -7,6 +7,8 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - procedure
 - design_method
+- 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- research_method
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 119-119）
@@ -15,14 +17,22 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
+    Perspective）。
+  location: 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）（行 31-31）
+  evidence_ref:
+    doc_id: 2013-lees-maffei-huppatz-why-design-history
+    source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
+    chapter_id: 2013-lees-maffei-huppatz-why-design-history
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +44,26 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+aliases:
+- 民族志方法（ethnography）
+- ethnography
 ---
 
 ## 描述
 
-人类学田野与分析法
+人类学田野方法；被倡议用于设计史
 
 ## 核心内容
 
 - **原文别名**: anthropological and ethnographic techniques
 - **报告判定**: procedure（design_method）
 - **来源**: 正文 L119
+- **原文别名**: anthropological and ethnographic techniques
+- **报告判定**: procedure（design_method）
+- **来源**: 正文 L119
+- **原文别名**: ethnography；ethnographic
+- **报告判定**: procedure（research_method）
+- **来源**: 正文 L31
 
 ## 在层级体系中的位置
 

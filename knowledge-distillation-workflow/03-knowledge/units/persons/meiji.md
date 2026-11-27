@@ -7,6 +7,7 @@ tags:
 - 第36章
 - person
 - other
+- 第15章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
   location: 第36章 亚洲：日本（1900—1937）（行 7-7）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 270-270）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,26 @@ name_original: Meiji
 language_original: en
 name_zh: 明治天皇
 translation_status: source_established
+aliases:
+- 明治天皇（ch15-person-033）
+- ch15-person-033
 ---
 
 ## 描述
 
-日本天皇（1868—1912 在位）
+日本天皇；1867 年复位
 
 ## 核心内容
 
 - **原文别名**: Meiji、明治
 - **报告判定**: person（emperor）；与“明治时代”term 分列
 - **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Meiji、明治
+- **报告判定**: person（emperor）；与“明治时代”term 分列
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: 原文“明治天皇”“明治统治者们”
+- **报告判定**: person（monarch）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

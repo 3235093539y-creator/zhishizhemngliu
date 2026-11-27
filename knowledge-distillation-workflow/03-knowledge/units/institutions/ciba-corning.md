@@ -7,6 +7,8 @@ tags:
 - 第9章
 - institution
 - company
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- company，待口径
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 6793-6793）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 205-205）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,26 @@ name_original: Ciba Corning
 language_original: en
 name_zh: 康宁公司
 translation_status: source_established
+aliases:
+- 康宁公司（Corning）
+- Corning
 ---
 
 ## 描述
 
-美国材料公司设计部
+美国玻璃企业
 
 ## 核心内容
 
 - **原文别名**: Ciba Corning
 - **报告判定**: institution（company）
 - **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Ciba Corning
+- **报告判定**: institution（company）
+- **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Corning
+- **报告判定**: institution（company，待口径）
+- **来源**: 正文 L205
 
 ## 在层级体系中的位置
 

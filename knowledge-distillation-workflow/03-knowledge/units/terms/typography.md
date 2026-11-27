@@ -7,6 +7,8 @@ tags:
 - 设计美学（Aesthetics）
 - term
 - technology
+- 第11章
+- profession/concept
 sources:
 - citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
   location: 设计美学（Aesthetics）（行 66-66）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
+  location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 372-372）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch11-exhibition-era-europe
+    source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
+    chapter_id: ch11-exhibition-era-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: typography
 name_zh: 字体排印
 translation_status: source_established
+aliases:
+- 字体排印（ch11-term-014）
+- ch11-term-014
 ---
 
 ## 描述
 
-技术/门类
+门类/概念；profession/concept
 
 ## 核心内容
 
 - **原文别名**: typographic nuances
 - **报告判定**: term（technology）
 - **来源**: 正文 L66
+- **原文别名**: typographic nuances
+- **报告判定**: term（technology）
+- **来源**: 正文 L66
+- **原文别名**: 门类/概念
+- **报告判定**: profession/concept
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
 
 ## 在层级体系中的位置
 

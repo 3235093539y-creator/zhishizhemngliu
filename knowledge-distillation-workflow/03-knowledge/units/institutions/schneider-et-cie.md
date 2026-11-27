@@ -7,6 +7,8 @@ tags:
 - 第19章
 - institution
 - Schneider et Cie、法国军火制造商施耐德公司
+- 第15章
+- Schneider；原文“法国的施耐德公司”
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
   location: 第19章 第一次世界大战（1914—1918）（行 21-21）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
     chapter_id: ch19-world-war-one
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 12-12）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,25 @@ name_original: Schneider et Cie
 language_original: en
 name_zh: 施耐德公司
 translation_status: source_established
+aliases:
+- 施耐德公司（Schneider）
+- Schneider
 ---
 
 ## 描述
 
-company；新增；与“弗朗茨·施耐德”无隶属关系
+company；1890 年与智利政府签铁路合同，谋取硝酸盐
 
 ## 核心内容
 
 - **原文别名**: Schneider et Cie、法国军火制造商施耐德公司
 - **报告判定**: company
 - **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Schneider et Cie、法国军火制造商施耐德公司
+- **报告判定**: company
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Schneider；原文“法国的施耐德公司”
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

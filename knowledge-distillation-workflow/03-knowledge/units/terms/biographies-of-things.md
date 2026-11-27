@@ -7,6 +7,7 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - term
 - concept
+- 设计美学（Aesthetics）
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -16,14 +17,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
+  location: 设计美学（Aesthetics）（行 86-86）
+  evidence_ref:
+    doc_id: 2016-palmer-dodson-aesthetics
+    source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
+    chapter_id: 2016-palmer-dodson-aesthetics
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -38,17 +46,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: biographies of things
 name_zh: 物的传记
 translation_status: source_established
+aliases:
+- 物的传记（biography of things）
+- biography of things
 ---
 
 ## 描述
 
-Kopytoff 概念
+研究方法/概念
 
 ## 核心内容
 
 - **原文别名**: biographies
 - **报告判定**: term（concept）
 - **来源**: 正文 L41
+- **原文别名**: biographies
+- **报告判定**: term（concept）
+- **来源**: 正文 L41
+- **原文别名**: biography-of-things approach
+- **来源**: 正文 L86
 
 ## 在层级体系中的位置
 

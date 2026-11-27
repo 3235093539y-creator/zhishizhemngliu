@@ -7,6 +7,8 @@ tags:
 - 第7章
 - institution
 - company
+- 第13章
+- Bell Telephone Company
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5190-5190）
@@ -22,14 +24,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 360-360）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,17 +54,26 @@ name_original: Bell Telephone
 language_original: en
 name_zh: 贝尔电话公司
 translation_status: source_established
+aliases:
+- 贝尔电话公司（Bell Telephone Company）
+- Bell Telephone Company
 ---
 
 ## 描述
 
-电话公司，德莱佛斯长期客户
+company；institution；1877 年成立
 
 ## 核心内容
 
 - **原文别名**: Bell Telephone
 - **报告判定**: institution（company）
 - **章节**: 第7章 工业设计的兴起
+- **原文别名**: Bell Telephone
+- **报告判定**: institution（company）
+- **章节**: 第7章 工业设计的兴起
+- **原文别名**: Bell Telephone Company
+- **报告判定**: company
+- **章节**: 第13章 美国（1840—1900）
 
 ## 在层级体系中的位置
 

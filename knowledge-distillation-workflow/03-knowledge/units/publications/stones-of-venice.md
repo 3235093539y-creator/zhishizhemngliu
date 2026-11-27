@@ -7,6 +7,9 @@ tags:
 - 哥特
 - 手工艺道德
 - 设计批评
+- 第12章
+- publication
+- monograph
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 11-17）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 455-455）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -44,6 +54,10 @@ hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不�
 title_original: The Stones of Venice
 language_original: en
 name_zh: 《威尼斯之石》
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 《威尼斯之石》（ch12-publication-253）
+- ch12-publication-253
 ---
 
 ## 描述
@@ -55,6 +69,12 @@ name_zh: 《威尼斯之石》
 - **date**: 1853
 - **author**: 约翰·拉斯金
 - **key_chapter**: 哥特的天性（The Nature of Gothic）
+- **date**: 1853
+- **author**: 约翰·拉斯金
+- **key_chapter**: 哥特的天性（The Nature of Gothic）
+- **类型**: publication
+- **报告判定**: monograph
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

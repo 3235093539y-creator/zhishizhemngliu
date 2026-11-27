@@ -1,5 +1,5 @@
 ---
-title: 达达主义（ch25-movement-467）
+title: 达达主义
 name_en: ch25-movement-467
 type: movement
 sub_type: design_movement
@@ -7,6 +7,8 @@ tags:
 - 第25章
 - movement
 - design_movement
+- 第29章
+- 第36章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
   location: 第25章 中欧和东欧 十七类知识元细分（行 190-190）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 361-361）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 316-316）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +50,36 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 达达主义（ch29-movement-479）
+- ch29-movement-479
+- 达达主义（ch36-movement-652）
+- ch36-movement-652
+- 达达主义（ch25-movement-467）
+- 达达主义
 ---
 
 ## 描述
 
-term 组表：风格/运动
+term 组表：风格/流派
 
 ## 核心内容
 
 - **类型**: movement
 - **报告判定**: design_movement
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

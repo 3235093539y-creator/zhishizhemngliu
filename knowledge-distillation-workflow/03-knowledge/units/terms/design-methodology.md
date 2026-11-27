@@ -8,6 +8,8 @@ tags:
 - term
 - concept
 - 把设计发展为一门学科（Developing Design as a Discipline）
+- 第4章
+- discipline
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 13-13）
@@ -44,14 +46,21 @@ sources:
     source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 704-704）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -68,17 +77,26 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design methodology
 name_zh: 设计方法论
 translation_status: source_established
+aliases:
+- 设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）
+- 2018-zhu-shuai-century-chinese-design-research-term-672
 ---
 
 ## 描述
 
-研究设计原则、实践与程序；等同“设计之科学”的一种界定
+与设计研究方法论相区分
 
 ## 核心内容
 
 - **原文别名**: design methodology
 - **报告判定**: term（concept / discipline）
 - **来源**: 正文 L13, L57
+- **原文别名**: design methodology
+- **报告判定**: term（concept / discipline）
+- **来源**: 正文 L13, L57
+- **类型**: term
+- **报告判定**: term（discipline）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
 
 ## 在层级体系中的位置
 

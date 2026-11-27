@@ -87,14 +87,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 1-1）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 9
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 7
 evidence_status: source_backed
 relations:
 - target: places/united-kingdom.md
@@ -109,19 +116,27 @@ relations:
   relation_type: derived_from
   note: 中世纪水磨等科技进步在很大程度上推动了工业革命的出现；卢卡斯质疑'中世纪水磨是工业革命早期形式'之说
   evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 工业革命（ch08-period-460）
+- ch08-period-460
 ---
 
 ## 描述
 
-工业革命按边界例举的主类型判为 `term`（`period`）。
-判定依据：作为时代分期；具体节点另建 event
-例举表归属：`term`（period）
+term 组表：时期/风格
 
 ## 核心内容
 
 - **sub_type**: period
 - **chapter**: 第 8 章
 - **evidence**: 第 8 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: period
+- **chapter**: 第 8 章
+- **evidence**: 第 8 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第8章 欧洲与美国的工业革命
 
 ## 在层级体系中的位置
 

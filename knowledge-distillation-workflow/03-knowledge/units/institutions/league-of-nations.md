@@ -47,7 +47,7 @@ relations:
   relation_type: introduced_by
   note: '''十四点和平原则''倡导的国际机构'
   evidence: 来源：导论（2020-margolin-whd2-introduction）
-- target: events/first-world-war.md
+- target: events/world-war-i.md
   relation_type: derived_from
   note: 最初形成于1919年巴黎和约，一战后的世界秩序建设
   evidence: 来源：导论（2020-margolin-whd2-introduction）
@@ -81,7 +81,7 @@ verification_level: L1
 ## 相关知识元
 
 - [伍德罗·威尔逊（Woodrow Wilson）](../persons/woodrow-wilson.md)（提出者：'十四点和平原则'倡导的国际机构）
-- [第一次世界大战（First World War）](../events/first-world-war.md)（派生于：最初形成于1919年巴黎和约，一战后的世界秩序建设）
+- [第一次世界大战（First World War）](../events/world-war-i.md)（派生于：最初形成于1919年巴黎和约，一战后的世界秩序建设）
 
 ## 验证状态
 

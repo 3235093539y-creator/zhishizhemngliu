@@ -21,6 +21,9 @@ tags:
 - person vs term
 - 边界例举
 - 第2章
+- 第12章
+- term
+- role
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
   location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
@@ -36,33 +39,51 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md
     chapter_id: ch03-classical-byzantium
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 19-19）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: persons/exekias.md
   relation_type: associated_person
   note: 陶艺画家埃克塞基亚斯等署名匠人属希腊统一的'器物制造者'阶层
   evidence: 来源：第3章 古典时期和早期拜占庭（2020-margolin-whd1-ch03-classical-byzantium）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+term_original: ch12-term-301
+name_zh: 工匠
+translation_status: source_established
+aliases:
+- 工匠（ch12-term-301）
+- ch12-term-301
 ---
 
 ## 描述
 
-工匠按边界例举的主类型判为 `term`（`role`）。
-判定依据：职业/阶层
-例举表归属：`term`（role）
+角色；role
 
 ## 核心内容
 
 - **sub_type**: role
 - **chapter**: 第 2 章
 - **evidence**: 第 2 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: role
+- **chapter**: 第 2 章
+- **evidence**: 第 2 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 角色
+- **报告判定**: role
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

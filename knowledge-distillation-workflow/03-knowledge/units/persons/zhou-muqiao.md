@@ -7,6 +7,9 @@ tags:
 - 月份牌
 - 石印
 - 仕女画
+- 第15章
+- person
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第35章 亚洲：中国和暹罗。
   location: 第35章 亚洲：中国和暹罗（行 121-123）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 389-389）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -45,6 +55,10 @@ name_original: 周慕桥
 language_original: zh
 name_zh: 周慕桥
 translation_status: original
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 周慕桥（ch15-person-058）
+- ch15-person-058
 ---
 
 ## 描述
@@ -55,6 +69,11 @@ translation_status: original
 
 - **dates**: 1868—1922
 - **works**: 英美烟草月份牌、协和贸易公司海报(1914)
+- **dates**: 1868—1922
+- **works**: 英美烟草月份牌、协和贸易公司海报(1914)
+- **原文别名**: 1868—1922
+- **报告判定**: person（painter）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

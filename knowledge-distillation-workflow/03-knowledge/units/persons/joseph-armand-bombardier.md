@@ -43,7 +43,7 @@ relations:
   relation_type: located_at
   note: 在魁北克设厂制造雪地车
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
-- target: events/second-world-war.md
+- target: events/world-war-ii.md
   relation_type: associated_work
   note: 战时为军队改装B12并设计装甲半履带车
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
@@ -76,7 +76,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [加拿大（Canada）](../places/canada.md)（位于：在魁北克设厂制造雪地车）
-- [第二次世界大战（Second World War）](../events/second-world-war.md)（相关作品：战时为军队改装B12并设计装甲半履带车）
+- [第二次世界大战（Second World War）](../events/world-war-ii.md)（相关作品：战时为军队改装B12并设计装甲半履带车）
 
 ## 验证状态
 

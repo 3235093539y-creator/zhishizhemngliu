@@ -1,5 +1,5 @@
 ---
-title: 道格拉斯（ch13-polity-565）
+title: 道格拉斯
 name_en: ch13-polity-565
 type: polity
 sub_type: person + publication
@@ -7,6 +7,8 @@ tags:
 - 第13章
 - polity
 - person + publication
+- 第28章
+- person + work
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
   location: 第13章 美国（1840—1900）（行 736-736）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 582-582）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +43,10 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 道格拉斯（ch28-polity-708）
+- ch28-polity-708
+- 道格拉斯（ch13-polity-565）
 ---
 
 ## 描述
@@ -45,6 +58,11 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 - **类型**: polity
 - **报告判定**: person + publication
 - **章节**: 第13章 美国（1840—1900）
+- **类型**: polity
+- **报告判定**: person + publication
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: person + work
+- **章节**: 第28章 美国（1917—1941）
 
 ## 在层级体系中的位置
 

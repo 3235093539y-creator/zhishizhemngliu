@@ -22,6 +22,10 @@ tags:
 - 边界例举
 - 第35章
 - 外部补足
+- 第2章
+- event
+- campaign
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
   location: 第35章（分析文档 §15.1/§15.2；原文定位待补）
@@ -51,14 +55,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 434-434）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 534-534）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: events/treaty-of-versailles-signing.md
@@ -69,6 +87,10 @@ relations:
   relation_type: influenced
   note: 五四后数百种新刊物抨击传统催生新文化出版高潮
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 五四运动（2018-zhu-shuai-century-chinese-design-research-event-340）
+- 2018-zhu-shuai-century-chinese-design-research-event-340
 ---
 
 ## 描述
@@ -82,6 +104,13 @@ relations:
 - **思想面**：1915 年《新青年》（陈独秀）推动新文化运动；胡适、陈独秀、李大钊、鲁迅、蔡元培；白话文取代文言；科学、民主、自由主义、实用主义、民族主义、无政府主义、社会主义。
 - **影响**：400 余种新刊物；传统伦理/家庭制度衰退；妇女解放；白话文学；国民党改组与中国共产党成立的推动。
 
+- **1919-05-04**：北京 13 所高校 3000 余名学生示威，反对巴黎和会决定把德国在山东的权益转交日本；焚烧交通总长住宅、袭击中国驻日公使；随后全国罢工、罢市、抵制日货两月余。
+- **结果**：政府免职三名亲日官员、内阁辞职、中国拒签对德和约。
+- **思想面**：1915 年《新青年》（陈独秀）推动新文化运动；胡适、陈独秀、李大钊、鲁迅、蔡元培；白话文取代文言；科学、民主、自由主义、实用主义、民族主义、无政府主义、社会主义。
+- **影响**：400 余种新刊物；传统伦理/家庭制度衰退；妇女解放；白话文学；国民党改组与中国共产党成立的推动。
+- **原文别名**: 五四
+- **报告判定**: event（campaign）
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
 
 ## 在层级体系中的位置
 

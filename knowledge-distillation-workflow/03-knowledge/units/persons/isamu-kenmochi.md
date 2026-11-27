@@ -7,6 +7,8 @@ tags:
 - 第10章
 - person
 - designer
+- 第36章
+- other
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 7309-7330）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 53-53）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,25 @@ name_original: Isamu Kenmochi
 language_original: en
 name_zh: 剑持勇
 translation_status: source_established
+aliases:
+- 剑持勇（ch36-person-017）
+- ch36-person-017
 ---
 
 ## 描述
 
-日本工业设计师；日本工业艺术院院长
+设计师、设计教育家
 
 ## 核心内容
 
 - **原文别名**: Isamu Kenmochi
 - **报告判定**: person（designer）
 - **章节**: 第10章 世界现代设计（一）
+- **原文别名**: Isamu Kenmochi
+- **报告判定**: person（designer）
+- **章节**: 第10章 世界现代设计（一）
+- **原文别名**: 1912—1971
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

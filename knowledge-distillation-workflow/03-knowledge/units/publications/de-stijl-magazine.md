@@ -27,6 +27,10 @@ tags:
 - 边界例举
 - 第24章
 - 外部补足
+- 第5章
+- publication
+- periodical
+- 第10章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
   location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
@@ -49,14 +53,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
     chapter_id: ch24-western-southern-europe
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3757-3757）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3777-3777）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7650-7650）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: persons/theo-van-doesburg.md
@@ -67,6 +92,13 @@ relations:
   relation_type: instantiates
   note: 作为运动的理论与宣言平台
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+title_original: De Stijil
+language_original: en
+name_zh: 《风格》
+aliases:
+- 《风格》（De Stijil）
+- De Stijil
 ---
 ## 描述
 
@@ -77,6 +109,12 @@ relations:
 - **创刊/出版**：1917 年 10 月创刊；Delft → Leiden → The Hague → Meudon；共 90 期；1922 年前按月，之后不定期；Van Doesburg 编辑至 1931 年去世；1932 年 1 月由 Pétro van Doesburg 出版纪念终刊。
 - **成员/分歧**：Mondrian 1923 年因 Van Doesburg 使用斜线退出；成员包括 Bart van der Leck、Georges Vantongerloo、Friedrich Vordemberge-Gildewart、Gerrit Rietveld、J.J.P. Oud；1921 年起封面用红色 “NB”（Nieuwe Beelding）；发行量约 400 份。
 - **设计史意义**：封面、版式与字体是早期现代主义平面设计的核心样本；杂志（publication）与运动本体（movement）分离。
+- **创刊/出版**：1917 年 10 月创刊；Delft → Leiden → The Hague → Meudon；共 90 期；1922 年前按月，之后不定期；Van Doesburg 编辑至 1931 年去世；1932 年 1 月由 Pétro van Doesburg 出版纪念终刊。
+- **成员/分歧**：Mondrian 1923 年因 Van Doesburg 使用斜线退出；成员包括 Bart van der Leck、Georges Vantongerloo、Friedrich Vordemberge-Gildewart、Gerrit Rietveld、J.J.P. Oud；1921 年起封面用红色 “NB”（Nieuwe Beelding）；发行量约 400 份。
+- **设计史意义**：封面、版式与字体是早期现代主义平面设计的核心样本；杂志（publication）与运动本体（movement）分离。
+- **原文别名**: De Stijil、De Stijl
+- **报告判定**: publication（periodical）
+- **章节**: 第5章 现代主义设计的萌起
 
 ## 在层级体系中的位置
 

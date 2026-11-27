@@ -7,6 +7,8 @@ tags:
 - 第37章
 - institution
 - 哈佛大学、Harvard
+- 第1章
+- university
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
   location: 第37章 二战时期（1939—1945）（行 517-517）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 412-412）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,26 @@ name_original: Harvard
 language_original: en
 name_zh: 哈佛大学
 translation_status: source_established
+aliases:
+- 哈佛大学（2018-zhu-shuai-century-chinese-design-research-institution-091）
+- 2018-zhu-shuai-century-chinese-design-research-institution-091
 ---
 
 ## 描述
 
-university；新增；马克一号
+李欧梵任教学校
 
 ## 核心内容
 
 - **原文别名**: 哈佛大学、Harvard
 - **报告判定**: university
 - **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: 哈佛大学、Harvard
+- **报告判定**: university
+- **章节**: 第37章 二战时期（1939—1945）
+- **类型**: institution
+- **报告判定**: institution（university）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
 
 ## 在层级体系中的位置
 

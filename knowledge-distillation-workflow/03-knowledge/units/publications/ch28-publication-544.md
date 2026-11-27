@@ -1,5 +1,5 @@
 ---
-title: 《星期六晚邮报》（ch28-publication-544）
+title: 《星期六晚邮报》
 name_en: ch28-publication-544
 type: publication
 sub_type: periodical
@@ -7,6 +7,8 @@ tags:
 - 第28章
 - publication
 - periodical
+- 第37章
+- 星期六晚邮报
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
   location: 第28章 美国（1917—1941）（行 731-731）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 816-816）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: ch28-publication-544
 language_original: en
 name_zh: 《星期六晚邮报》
+aliases:
+- 《星期六晚邮报》（ch37-publication-802）
+- ch37-publication-802
+- 《星期六晚邮报》（ch28-publication-544）
 ---
 
 ## 描述
 
-莱恩德克、洛克威尔封面；1937 年发行 300 万
+periodical
 
 ## 核心内容
 
 - **类型**: publication
 - **报告判定**: periodical
 - **章节**: 第28章 美国（1917—1941）
+- **类型**: publication
+- **报告判定**: periodical
+- **章节**: 第28章 美国（1917—1941）
+- **报告判定**: 星期六晚邮报
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

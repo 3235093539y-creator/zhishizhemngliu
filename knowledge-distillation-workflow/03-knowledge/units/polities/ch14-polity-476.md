@@ -1,5 +1,5 @@
 ---
-title: 新法兰西（ch14-polity-476）
+title: 新法兰西
 name_en: ch14-polity-476
 type: polity
 sub_type: colonial_territory
@@ -7,6 +7,7 @@ tags:
 - 第14章
 - polity
 - colonial_territory
+- place + polity
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
   location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 13-13）
@@ -16,13 +17,13 @@ sources:
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,17 +35,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 新法兰西（ch14-polity-506）
+- ch14-polity-506
+- 新法兰西（ch14-polity-476）
 ---
 
 ## 描述
 
-起始原文未载；1763 年后变为魁北克殖民地；首都原文未载；北美东北部
+polity（colonial_territory）；原文明确“被称为新法兰西的土地”
 
 ## 核心内容
 
 - **类型**: polity
 - **报告判定**: colonial_territory
 - **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **类型**: polity
+- **报告判定**: colonial_territory
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **报告判定**: place + polity
 
 ## 在层级体系中的位置
 

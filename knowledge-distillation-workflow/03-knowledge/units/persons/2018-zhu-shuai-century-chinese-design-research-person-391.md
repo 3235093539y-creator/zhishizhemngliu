@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: ../publications/2018-zhu-shuai-century-chinese-design-research-publication-453.md
+- target: ../publications/new-youth.md
   relation_type: author_of
   note: 反向：《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453） → 陈独秀（2018-zhu-shuai-century-chinese-design-research-person-391）
   evidence: 陈独秀主编
@@ -70,7 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
-- [2018-zhu-shuai-century-chinese-design-research-publication-453](../publications/2018-zhu-shuai-century-chinese-design-research-publication-453.md)（author_of：反向：《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453） → 陈独秀（2018-zhu-shuai-century-chinese-design-research-person-391））
+- [2018-zhu-shuai-century-chinese-design-research-publication-453](../publications/new-youth.md)（author_of：反向：《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453） → 陈独秀（2018-zhu-shuai-century-chinese-design-research-person-391））
 
 ## 验证状态
 

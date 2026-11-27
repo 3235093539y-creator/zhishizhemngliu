@@ -1,5 +1,5 @@
 ---
-title: 家具制造（ch08-procedure-372）
+title: 家具制造
 name_en: ch08-procedure-372
 type: procedure
 sub_type: craft
@@ -7,6 +7,7 @@ tags:
 - 第8章
 - procedure
 - other
+- 第29章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
   location: 第8章 欧洲与美国的工业革命（行 69-69）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 76-76）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +42,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 家具制造（ch29-procedure-309）
+- ch29-procedure-309
+- 家具制造（ch08-procedure-372）
 ---
 
 ## 描述
 
-橱柜、雕刻、镀金、制镜多工种协作
+家具制造、木工
 
 ## 核心内容
 
 - **类型**: procedure
 - **报告判定**: procedure
 - **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

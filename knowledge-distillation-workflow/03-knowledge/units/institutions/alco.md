@@ -7,6 +7,8 @@ tags:
 - 第28章
 - institution
 - ALCO、American Locomotive Company
+- 第36章
+- American Locomotive Company
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
   location: 第28章 美国（1917—1941）（行 532-532）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 157-157）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,25 @@ name_original: ALCO
 language_original: en
 name_zh: 美国机车公司
 translation_status: source_established
+aliases:
+- 美国机车公司（American Locomotive Company）
+- American Locomotive Company
 ---
 
 ## 描述
 
-company；institution
+company；institution；1901 年东京设销售展览室
 
 ## 核心内容
 
 - **原文别名**: ALCO、American Locomotive Company
 - **报告判定**: company
 - **章节**: 第28章 美国（1917—1941）
+- **原文别名**: ALCO、American Locomotive Company
+- **报告判定**: company
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: American Locomotive Company
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

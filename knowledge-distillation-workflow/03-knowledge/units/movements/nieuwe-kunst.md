@@ -7,6 +7,9 @@ tags:
 - 第12章
 - movement
 - design_movement
+- 第33章
+- 第36章
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
   location: 第12章 新艺术和装饰的冲动（1890—1914）（行 226-226）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第33章 非洲（1900—1945）十七类知识元细分。
+  location: 第33章 非洲（1900—1945）十七类知识元细分（行 389-389）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch33-africa
+    source_file: 02-sources/2020-margolin-whd2-ch33-africa/ch33-africa.md
+    chapter_id: ch33-africa
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 97-97）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +51,35 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 新艺术（ch33-movement-159）
+- ch33-movement-159
+- 新艺术（ch36-movement-657）
+- ch36-movement-657
 ---
 
 ## 描述
 
-term 组表：运动/风格
+term 组表：风格/流派
 
 ## 核心内容
 
 - **类型**: movement
 - **报告判定**: design_movement
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **报告判定**: style
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

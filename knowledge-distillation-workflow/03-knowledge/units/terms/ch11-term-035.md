@@ -1,5 +1,5 @@
 ---
-title: 打字机（ch11-term-035）
+title: 打字机
 name_en: ch11-term-035
 type: term
 sub_type: technology
@@ -7,6 +7,8 @@ tags:
 - 第11章
 - term
 - technology
+- 第29章
+- 打字机
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
   location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 257-257）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
     chapter_id: ch11-exhibition-era-europe
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 50-50）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,27 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: ch11-term-035
 name_zh: 打字机
 translation_status: source_established
+aliases:
+- 打字机（ch29-term-276）
+- ch29-term-276
+- 打字机（ch11-term-035）
 ---
 
 ## 描述
 
-生产/技术；technology
+器物类型；打字机
 
 ## 核心内容
 
 - **原文别名**: 生产/技术
 - **报告判定**: technology
 - **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 生产/技术
+- **报告判定**: technology
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 器物类型
+- **报告判定**: 打字机
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

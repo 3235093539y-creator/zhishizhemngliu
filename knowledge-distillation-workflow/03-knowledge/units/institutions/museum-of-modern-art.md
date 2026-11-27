@@ -26,6 +26,9 @@ tags:
 - museum
 - 第5章
 - 第9章
+- MoMA、Museum of Modern Art、现代艺术博物馆
+- 第37章
+- MoMA、Museum of Modern Art、纽约现代艺术博物馆
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第28章。
   location: 第28章（分析文档 §15.1/§15.2；原文定位待补）
@@ -62,28 +65,55 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 91-91）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 461-461）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 7
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+name_original: MoMA
+language_original: en
+name_zh: 现代艺术博物馆
+translation_status: source_established
+aliases:
+- 现代艺术博物馆（MoMA）
+- MoMA
 ---
 
 ## 描述
 
-现代艺术博物馆按边界例举的主类型判为 `institution`（`museum`）。
-判定依据：组织实体
-例举表归属：`institution`（museum）
+museum；institution；跨章复用，_glossary 已登记
 
 ## 核心内容
 
 - **sub_type**: museum
 - **chapter**: 第 28 章
 - **evidence**: 第 28 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: museum
+- **chapter**: 第 28 章
+- **evidence**: 第 28 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: MoMA、Museum of Modern Art、现代艺术博物馆
+- **报告判定**: museum
+- **章节**: 第28章 美国（1917—1941）
 
 ## 在层级体系中的位置
 

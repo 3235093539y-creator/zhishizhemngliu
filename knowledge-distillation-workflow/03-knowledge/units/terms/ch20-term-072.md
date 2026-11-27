@@ -1,5 +1,5 @@
 ---
-title: 电影海报（ch20-term-072）
+title: 电影海报
 name_en: ch20-term-072
 type: term
 sub_type: poster_type
@@ -7,6 +7,8 @@ tags:
 - 第20章
 - term
 - poster_type
+- 第29章
+- 电影海报
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第20章 苏联（1905—1928） 十七类知识元细分。
   location: 第20章 苏联（1905—1928） 十七类知识元细分（行 259-259）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
     chapter_id: ch20-soviet-union
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 133-133）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,26 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: ch20-term-072
 name_zh: 电影海报
 translation_status: source_established
+aliases:
+- 电影海报（ch29-term-242）
+- ch29-term-242
+- 电影海报（ch20-term-072）
 ---
 
 ## 描述
 
-图像/印刷类型；poster_type
+图像/印刷类型；电影海报
 
 ## 核心内容
 
 - **原文别名**: 图像/印刷类型
 - **报告判定**: poster_type
 - **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **原文别名**: 图像/印刷类型
+- **报告判定**: poster_type
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **报告判定**: 电影海报
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

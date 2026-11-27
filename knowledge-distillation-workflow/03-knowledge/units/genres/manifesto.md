@@ -47,14 +47,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 462-462）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -66,17 +73,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 宣言（2018-zhu-shuai-century-chinese-design-research-genre-352）
+- 2018-zhu-shuai-century-chinese-design-research-genre-352
 ---
 
 ## 描述
 
-政治与艺术纲领体裁
+闻一多《征求艺术专门的同业者底呼声》被视作美育救国宣言
 
 ## 核心内容
 
 - **原文别名**: manifesto
 - **报告判定**: genre（manifesto）
 - **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: manifesto
+- **报告判定**: genre（manifesto）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: genre
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
 
 ## 在层级体系中的位置
 

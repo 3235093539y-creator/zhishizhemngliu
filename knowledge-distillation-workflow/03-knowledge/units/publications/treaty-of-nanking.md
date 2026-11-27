@@ -1,6 +1,6 @@
 ---
-title: "《南京条约》（Treaty of Nanking）"
-name_en: "Treaty of Nanking"
+title: 《南京条约》（Treaty of Nanking）
+name_en: Treaty of Nanking
 type: publication
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,33 +10,51 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: evidence_event
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: evidence_event
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "treaty"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: evidence_event
+  primary: true
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: treaty
 tags:
-- "work vs publication"
-- "边界例举"
-- "第35章"
-- "外部补足"
+- work vs publication
+- 边界例举
+- 第35章
+- 外部补足
+- 第15章
+- publication
+- treaty
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第35章。"
-    location: "第35章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch35
-      chapter_id: ch35
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
+  location: 第35章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch35
+    chapter_id: ch35
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 352-352）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+title_original: ch15-publication-250
+language_original: en
+name_zh: 《南京条约》
+aliases:
+- 《南京条约》（ch15-publication-250）
+- ch15-publication-250
 ---
 ## 描述
 
@@ -47,6 +65,12 @@ evidence_status: source_backed
 - **签署**：1842-08-29，南京，HMS Cornwallis；英方 Henry Pottinger，中方 Keying（Qiying）与 Elepoo（Yilibu）；道光二十二年七月二十四日。
 - **13 条要点**：和平友好；开放广州、厦门、福州、宁波、上海五口；割让香港岛；600 万元鸦片赔偿；废除公行；300 万元商欠；1,200 万元远征费；合计 2,100 万元分期支付；释放英人；赦免合作华人；公布关税；官方文书平等；清军撤离；批准书互换。
 - **批准**：维多利亚女王 1842-12-28 于温莎批准；1843-06-26 在香港互换。
+- **签署**：1842-08-29，南京，HMS Cornwallis；英方 Henry Pottinger，中方 Keying（Qiying）与 Elepoo（Yilibu）；道光二十二年七月二十四日。
+- **13 条要点**：和平友好；开放广州、厦门、福州、宁波、上海五口；割让香港岛；600 万元鸦片赔偿；废除公行；300 万元商欠；1,200 万元远征费；合计 2,100 万元分期支付；释放英人；赦免合作华人；公布关税；官方文书平等；清军撤离；批准书互换。
+- **批准**：维多利亚女王 1842-12-28 于温莎批准；1843-06-26 在香港互换。
+- **类型**: publication
+- **报告判定**: treaty
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

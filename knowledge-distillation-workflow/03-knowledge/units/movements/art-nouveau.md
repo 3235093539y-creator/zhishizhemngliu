@@ -19,6 +19,9 @@ tags:
 - 第9章
 - 第10章
 - 第11章
+- 第13章
+- 第25章
+- 第29章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 69-69）
@@ -160,14 +163,42 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
+  location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 90-90）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch11-exhibition-era-europe
+    source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
+    chapter_id: ch11-exhibition-era-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 181-181）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 19-19）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 98-98）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 20
+source_count: 24
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 7
+version: 11
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -221,6 +252,16 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: Art Nouveau
 name_zh: 新艺术运动
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 新艺术运动（ch11-movement-250）
+- ch11-movement-250
+- 新艺术运动（ch13-movement-584）
+- ch13-movement-584
+- 新艺术运动（ch25-movement-469）
+- ch25-movement-469
+- 新艺术运动（ch29-movement-477）
+- ch29-movement-477
 ---
 
 ## 描述
@@ -232,6 +273,82 @@ translation_status: source_established
 - **term_original**: Art Nouveau
 - **name_zh**: 新艺术运动
 - **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第13章 美国（1840—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第13章 美国（1840—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **term_original**: Art Nouveau
+- **name_zh**: 新艺术运动
+- **definition**: 1890—1914年间反历史风格的新视觉语言运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

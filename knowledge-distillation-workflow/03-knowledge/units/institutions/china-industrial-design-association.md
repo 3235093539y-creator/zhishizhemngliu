@@ -2,10 +2,13 @@
 title: 中国工业设计协会（China Industrial Design Association）
 name_en: China Industrial Design Association
 type: institution
-sub_type: "association"
+sub_type: association
 tags:
 - 中国设计
 - 学科建制
+- 第4章
+- institution
+- association
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），主编序与作者序。
   location: 主编序与作者序（行 7-7）
@@ -14,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/preface.md
     chapter_id: preface
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 764-764）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -40,6 +50,10 @@ name_original: 中国工业设计协会
 language_original: zh
 name_zh: 中国工业设计协会
 translation_status: original
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 中国工业设计协会（2018-zhu-shuai-century-chinese-design-research-institution-600）
+- 2018-zhu-shuai-century-chinese-design-research-institution-600
 ---
 
 ## 描述
@@ -50,6 +64,11 @@ translation_status: original
 
 - **institution_type**: 行业协会
 - **active_period**: 1987—
+- **institution_type**: 行业协会
+- **active_period**: 1987—
+- **类型**: institution
+- **报告判定**: institution（association）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
 
 ## 在层级体系中的位置
 

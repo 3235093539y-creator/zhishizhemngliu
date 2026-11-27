@@ -10,6 +10,12 @@ tags:
 - 第6章
 - term
 - graphic_technique
+- 第20章
+- technology；跨章复用（第 21 章归 procedure）
+- 第5章
+- concept
+- 第8章
+- procedure
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 47-47）
@@ -53,14 +59,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第20章 苏联（1905—1928） 十七类知识元细分。
+  location: 第20章 苏联（1905—1928） 十七类知识元细分（行 257-257）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch20-soviet-union
+    source_file: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
+    chapter_id: ch20-soviet-union
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3708-3708）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5801-5801）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 9
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -96,6 +123,12 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: photomontage
 name_zh: 蒙太奇
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 蒙太奇（ch20-term-103）
+- ch20-term-103
+- montage
+- 蒙太奇（montage）
 ---
 
 ## 描述
@@ -107,6 +140,29 @@ translation_status: source_established
 - **term_original**: photomontage / Montage
 - **name_zh**: 蒙太奇（照片蒙太奇）
 - **definition**: 以重新排列既有图像碎片创造相反含义的反抗性视觉技术
+- **term_original**: photomontage / Montage
+- **name_zh**: 蒙太奇（照片蒙太奇）
+- **definition**: 以重新排列既有图像碎片创造相反含义的反抗性视觉技术
+- **原文别名**: 技术/方法名
+- **报告判定**: technology；跨章复用（第 21 章归 procedure）
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **term_original**: photomontage / Montage
+- **name_zh**: 蒙太奇（照片蒙太奇）
+- **definition**: 以重新排列既有图像碎片创造相反含义的反抗性视觉技术
+- **term_original**: photomontage / Montage
+- **name_zh**: 蒙太奇（照片蒙太奇）
+- **definition**: 以重新排列既有图像碎片创造相反含义的反抗性视觉技术
+- **原文别名**: 技术/方法名
+- **报告判定**: technology；跨章复用（第 21 章归 procedure）
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **原文别名**: montage
+- **报告判定**: term（concept）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: montage
+- **报告判定**: term（concept）
+- **章节**: 第5章 现代主义设计的萌起
+- **报告判定**: procedure（graphic_technique）
+- **章节**: 第8章 现代设计的职业化和制度化
 
 ## 在层级体系中的位置
 

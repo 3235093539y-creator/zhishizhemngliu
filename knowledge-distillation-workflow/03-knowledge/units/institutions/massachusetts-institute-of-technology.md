@@ -7,6 +7,7 @@ tags:
 - 第5章
 - institution
 - university
+- 把设计发展为一门学科（Developing Design as a Discipline）
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3533-3533）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
+  location: 把设计发展为一门学科（Developing Design as a Discipline）（行 129-129）
+  evidence_ref:
+    doc_id: 2010-cross-developing-design-as-a-discipline
+    source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
+    chapter_id: 2010-cross-developing-design-as-a-discipline
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,26 @@ name_original: Massachusetts Institute of Technology
 language_original: en
 name_zh: 麻省理工学院
 translation_status: source_established
+disambiguation: 同名缩写/字段相近：本卡为 麻省理工学院（MIT）；与同组 mit-2（1999 年 MIT 设计思维研究会议） 不是同一对象。
+aliases:
+- 麻省理工学院（MIT）
+- MIT
 ---
 
 ## 描述
 
-美国工科大学
+1999 年 DTRS 会议东道
 
 ## 核心内容
 
 - **原文别名**: Massachusetts Institute of Technology、MIT
 - **报告判定**: institution（university）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Massachusetts Institute of Technology、MIT
+- **报告判定**: institution（university）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: MIT
+- **来源**: 正文 L129
 
 ## 在层级体系中的位置
 

@@ -15,6 +15,8 @@ tags:
 - 设计美学（Aesthetics）
 - concept
 - 设计史四十年导论（Introduction to Design History at 40）
+- 第1章
+- 第4章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 1-1）
@@ -110,14 +112,28 @@ sources:
     source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 422-422）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 700-700）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 13
+source_count: 15
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -134,17 +150,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design history
 name_zh: 设计史
 translation_status: source_established
+aliases:
+- 设计史（2018-zhu-shuai-century-chinese-design-research-term-199）
+- 2018-zhu-shuai-century-chinese-design-research-term-199
 ---
 
 ## 描述
 
-学科与领域
+设计的历史研究门类
 
 ## 核心内容
 
 - **原文别名**: design history
 - **报告判定**: term（discipline）
 - **来源**: 正文 全文
+- **原文别名**: design history
+- **报告判定**: term（discipline）
+- **来源**: 正文 全文
+- **类型**: term
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
 
 ## 在层级体系中的位置
 

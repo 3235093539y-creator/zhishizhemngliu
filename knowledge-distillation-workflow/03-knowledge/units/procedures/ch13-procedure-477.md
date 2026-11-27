@@ -1,5 +1,5 @@
 ---
-title: 书籍装订（ch13-procedure-477）
+title: 书籍装订
 name_en: ch13-procedure-477
 type: procedure
 sub_type: craft
@@ -7,6 +7,7 @@ tags:
 - 第13章
 - procedure
 - other
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
   location: 第13章 美国（1840—1900）（行 223-223）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 260-260）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +42,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 书籍装订（ch25-procedure-363）
+- ch25-procedure-363
+- 书籍装订（ch13-procedure-477）
 ---
 
 ## 描述
 
-斯塔尔向科布登-桑德森取经；霍尔馆装订厂
+布料装订取代昂贵皮革，国家平面艺术学院装订工作室
 
 ## 核心内容
 
 - **类型**: procedure
 - **报告判定**: procedure
 - **章节**: 第13章 美国（1840—1900）
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

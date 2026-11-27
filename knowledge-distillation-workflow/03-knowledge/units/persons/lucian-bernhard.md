@@ -10,6 +10,7 @@ tags:
 - 第28章
 - person
 - other
+- 第19章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 204-212）
@@ -25,14 +26,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 79-79）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -53,6 +61,10 @@ name_original: Lucian Bernhard
 language_original: en
 name_zh: 卢西恩·伯恩哈德
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 卢西恩·伯恩哈德（ch19-person-035）
+- ch19-person-035
 ---
 
 ## 描述
@@ -63,6 +75,11 @@ translation_status: source_established
 
 - **dates**: 1883—1972
 - **works**: 普里斯特火柴海报、玛诺利香烟海报、伯恩哈德字型
+- **dates**: 1883—1972
+- **works**: 普里斯特火柴海报、玛诺利香烟海报、伯恩哈德字型
+- **原文别名**: 卢西恩·伯恩哈德（原文未载英文）
+- **报告判定**: person；新增；英文名待考
+- **章节**: 第19章 第一次世界大战（1914—1918）
 
 ## 在层级体系中的位置
 

@@ -36,7 +36,7 @@ relations:
   relation_type: associated_institution
   note: 同为英国军备与造船业的竞争者
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
-- target: events/first-world-war.md
+- target: events/world-war-i.md
   relation_type: predecessor_of
   note: '''绝伦号''的16.25英寸炮直到一战结束前都是英国战船最大口径火炮'
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
@@ -70,7 +70,7 @@ verification_level: L1
 ## 相关知识元
 
 - [W.G.阿姆斯特朗公司（W. G. Armstrong）](../institutions/w-g-armstrong-company.md)（相关机构：同为英国军备与造船业的竞争者）
-- [第一次世界大战（First World War）](../events/first-world-war.md)（先于：'绝伦号'的16.25英寸炮直到一战结束前都是英国战船最大口径火炮）
+- [第一次世界大战（First World War）](../events/world-war-i.md)（先于：'绝伦号'的16.25英寸炮直到一战结束前都是英国战船最大口径火炮）
 
 ## 验证状态
 

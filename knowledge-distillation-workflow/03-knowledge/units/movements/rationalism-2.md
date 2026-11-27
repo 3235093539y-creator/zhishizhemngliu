@@ -14,6 +14,7 @@ tags:
 - 第5章
 - 第6章
 - 第10章
+- 第33章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5974-5974）
@@ -78,14 +79,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第33章 非洲（1900—1945）十七类知识元细分。
+  location: 第33章 非洲（1900—1945）十七类知识元细分（行 221-221）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch33-africa
+    source_file: 02-sources/2020-margolin-whd2-ch33-africa/ch33-africa.md
+    chapter_id: ch33-africa
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -102,11 +110,13 @@ name_zh: 理性主义
 translation_status: source_established
 aliases:
 - rationalism
+- 理性主义（ch33-movement-160）
+- ch33-movement-160
 ---
 
 ## 描述
 
-德国设计原则
+term 组表：风格
 
 ## 核心内容
 
@@ -118,6 +128,17 @@ aliases:
 - **章节**: 第8章 现代设计的职业化和制度化
 - **报告判定**: term（principle）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: rationalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: rationalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: term（principle）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
 
 ## 在层级体系中的位置
 

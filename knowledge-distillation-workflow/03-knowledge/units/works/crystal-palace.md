@@ -31,6 +31,7 @@ tags:
 - 第2章
 - work
 - architecture
+- 第8章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
   location: 第9章（分析文档 §15.1/§15.2；原文定位待补）
@@ -67,14 +68,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 524-524）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: events/1851-crystal-palace-exhibition.md
@@ -85,19 +93,30 @@ relations:
   relation_type: created_by
   note: 由造园师帕克斯顿以铁与玻璃预制构件设计
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+title_original: ch08-work-243
+language_original: en
+name_zh: 水晶宫
+aliases:
+- 水晶宫（ch08-work-243）
+- ch08-work-243
 ---
 
 ## 描述
 
-水晶宫按边界例举的主类型判为 `work`（`architecture`）。
-判定依据：1851 年博览会主场馆，作为设计物讨论
-例举表归属：`work`（architecture）
+英国伦敦；1851 年万国工业博览会场地（跨章复用；本章未展开）
 
 ## 核心内容
 
 - **sub_type**: architecture
 - **chapter**: 第 9 章
 - **evidence**: 第 9 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: architecture
+- **chapter**: 第 9 章
+- **evidence**: 第 9 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: work
+- **报告判定**: architecture
+- **章节**: 第8章 欧洲与美国的工业革命
 
 ## 在层级体系中的位置
 

@@ -11,6 +11,7 @@ tags:
 - 第7章
 - term
 - 第3章
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 7-8）
@@ -152,14 +153,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 118-118）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 20
+source_count: 21
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 10
+version: 11
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -224,6 +232,8 @@ translation_status: source_established
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - mass production
+- 批量生产（ch25-term-306）
+- ch25-term-306
 ---
 
 ## 描述
@@ -241,6 +251,18 @@ aliases:
 - **原文别名**: mass production
 - **报告判定**: procedure（production_system）
 - **章节**: 第3章 “新艺术”运动
+- **term_original**: mass production
+- **name_zh**: 批量生产
+- **definition**: 以机器与标准化工序大量制造产品的生产组织方式
+- **term_original**: mass production
+- **name_zh**: 批量生产
+- **definition**: 以机器与标准化工序大量制造产品的生产组织方式
+- **原文别名**: mass production
+- **报告判定**: procedure（production_system）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: 生产/管理
+- **报告判定**: production_system
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

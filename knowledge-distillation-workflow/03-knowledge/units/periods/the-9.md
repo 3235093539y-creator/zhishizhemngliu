@@ -9,6 +9,7 @@ tags:
 - era
 - 第6章
 - 第7章
+- 第2章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3069-3069）
@@ -45,14 +46,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 476-476）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -64,17 +72,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 20 世纪 20 年代（2018-zhu-shuai-century-chinese-design-research-period-347）
+- 2018-zhu-shuai-century-chinese-design-research-period-347
 ---
 
 ## 描述
 
-现代主义运动兴起期
+“美育救国”传播期
 
 ## 核心内容
 
 - **原文别名**: the 1920s
 - **报告判定**: period（era）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: the 1920s
+- **报告判定**: period（era）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: period
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
 
 ## 在层级体系中的位置
 

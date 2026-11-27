@@ -21,6 +21,9 @@ tags:
 - work vs term
 - 边界例举
 - 第35章
+- 第1章
+- term
+- garment_type
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
   location: 第35章（分析文档 §15.1/§15.2；原文定位待补）
@@ -43,33 +46,51 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 356-356）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: terms/yuefenpai.md
   relation_type: associated_work
   note: 月份牌仕女与电影明星推动旗袍风尚
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: 2018-zhu-shuai-century-chinese-design-research-term-189
+name_zh: 旗袍
+translation_status: source_established
+aliases:
+- 旗袍（2018-zhu-shuai-century-chinese-design-research-term-189）
+- 2018-zhu-shuai-century-chinese-design-research-term-189
 ---
 
 ## 描述
 
-旗袍按边界例举的主类型判为 `term`（`garment_type`）。
-判定依据：类型名；具体服饰才是 work
-例举表归属：`term`（garment_type）
+民国服装类型
 
 ## 核心内容
 
 - **sub_type**: garment_type
 - **chapter**: 第 35 章
 - **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: garment_type
+- **chapter**: 第 35 章
+- **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: term
+- **报告判定**: term（garment_type）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
 
 ## 在层级体系中的位置
 

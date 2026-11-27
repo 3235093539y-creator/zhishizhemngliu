@@ -1,24 +1,24 @@
 {
   "generated": "2026-11-28",
-  "total": 10079,
+  "total": 9646,
   "counts_by_type": {
     "carrier": 4,
     "device": 253,
-    "event": 476,
-    "genre": 58,
+    "event": 453,
+    "genre": 56,
     "infrastructure": 21,
-    "institution": 1493,
-    "movement": 260,
-    "period": 124,
-    "person": 2478,
+    "institution": 1462,
+    "movement": 200,
+    "period": 110,
+    "person": 2448,
     "place": 641,
-    "polity": 597,
-    "procedure": 356,
-    "publication": 1293,
-    "series": 37,
+    "polity": 534,
+    "procedure": 302,
+    "publication": 1250,
+    "series": 35,
     "symbol": 32,
-    "term": 1166,
-    "work": 790
+    "term": 1061,
+    "work": 784
   },
   "items": [
     {
@@ -1732,12 +1732,6 @@
       "title": "1954 年米兰设计三年展（2002-wang-shouzhi-history-of-modern-design-event-2333）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-event-2334",
-      "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2334.md",
-      "type": "event",
-      "title": "明治维新（2002-wang-shouzhi-history-of-modern-design-event-2334）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2335",
       "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2335.md",
       "type": "event",
@@ -1747,7 +1741,7 @@
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2336",
       "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2336.md",
       "type": "event",
-      "title": "日俄战争（2002-wang-shouzhi-history-of-modern-design-event-2336）"
+      "title": "日俄战争"
     },
     {
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2337",
@@ -1849,7 +1843,7 @@
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2556",
       "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2556.md",
       "type": "event",
-      "title": "希特勒上台（2002-wang-shouzhi-history-of-modern-design-event-2556）"
+      "title": "希特勒上台"
     },
     {
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2558",
@@ -1922,12 +1916,6 @@
       "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2570.md",
       "type": "event",
       "title": "弗朗哥政权结束（2002-wang-shouzhi-history-of-modern-design-event-2570）"
-    },
-    {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-event-2572",
-      "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2572.md",
-      "type": "event",
-      "title": "西班牙内战（2002-wang-shouzhi-history-of-modern-design-event-2572）"
     },
     {
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2573",
@@ -2092,12 +2080,6 @@
       "title": "20 世纪中国平面设计文献展（2018-zhu-shuai-century-chinese-design-research-event-229）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-event-340",
-      "path": "units/events/2018-zhu-shuai-century-chinese-design-research-event-340.md",
-      "type": "event",
-      "title": "五四运动（2018-zhu-shuai-century-chinese-design-research-event-340）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-event-341",
       "path": "units/events/2018-zhu-shuai-century-chinese-design-research-event-341.md",
       "type": "event",
@@ -2108,12 +2090,6 @@
       "path": "units/events/2018-zhu-shuai-century-chinese-design-research-event-342.md",
       "type": "event",
       "title": "抗日战争（2018-zhu-shuai-century-chinese-design-research-event-342）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-event-343",
-      "path": "units/events/2018-zhu-shuai-century-chinese-design-research-event-343.md",
-      "type": "event",
-      "title": "第一次世界大战（2018-zhu-shuai-century-chinese-design-research-event-343）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-event-344",
@@ -2326,12 +2302,6 @@
       "title": "1934 年芝加哥进步世纪展览（Century of Progress）"
     },
     {
-      "slug": "ch08-event-406",
-      "path": "units/events/ch08-event-406.md",
-      "type": "event",
-      "title": "法国大革命（ch08-event-406）"
-    },
-    {
       "slug": "ch08-event-416",
       "path": "units/events/ch08-event-416.md",
       "type": "event",
@@ -2344,16 +2314,10 @@
       "title": "美国宪法修正案解放奴隶（ch08-event-429）"
     },
     {
-      "slug": "ch11-event-083",
-      "path": "units/events/ch11-event-083.md",
-      "type": "event",
-      "title": "法国大革命（ch11-event-083）"
-    },
-    {
       "slug": "ch11-event-086",
       "path": "units/events/ch11-event-086.md",
       "type": "event",
-      "title": "普法战争（ch11-event-086）"
+      "title": "普法战争"
     },
     {
       "slug": "ch11-event-092",
@@ -2536,18 +2500,6 @@
       "title": "明治天皇复位（ch15-event-309）"
     },
     {
-      "slug": "ch15-event-310",
-      "path": "units/events/ch15-event-310.md",
-      "type": "event",
-      "title": "明治维新（ch15-event-310）"
-    },
-    {
-      "slug": "ch15-event-324",
-      "path": "units/events/ch15-event-324.md",
-      "type": "event",
-      "title": "日俄战争（ch15-event-324）"
-    },
-    {
       "slug": "ch15-event-326",
       "path": "units/events/ch15-event-326.md",
       "type": "event",
@@ -2674,34 +2626,10 @@
       "title": "首次达达展览（ch18-event-163）"
     },
     {
-      "slug": "ch18-event-171",
-      "path": "units/events/ch18-event-171.md",
-      "type": "event",
-      "title": "俄国革命（ch18-event-171）"
-    },
-    {
-      "slug": "ch18-event-172",
-      "path": "units/events/ch18-event-172.md",
-      "type": "event",
-      "title": "第一次世界大战（ch18-event-172）"
-    },
-    {
-      "slug": "ch19-event-176",
-      "path": "units/events/ch19-event-176.md",
-      "type": "event",
-      "title": "第一次世界大战（ch19-event-176）"
-    },
-    {
       "slug": "ch19-event-177",
       "path": "units/events/ch19-event-177.md",
       "type": "event",
       "title": "萨拉热窝刺杀（ch19-event-177）"
-    },
-    {
-      "slug": "ch19-event-178",
-      "path": "units/events/ch19-event-178.md",
-      "type": "event",
-      "title": "普法战争（ch19-event-178）"
     },
     {
       "slug": "ch19-event-179",
@@ -2756,12 +2684,6 @@
       "path": "units/events/ch20-event-141.md",
       "type": "event",
       "title": "战时共产主义（ch20-event-141）"
-    },
-    {
-      "slug": "ch20-event-142",
-      "path": "units/events/ch20-event-142.md",
-      "type": "event",
-      "title": "第一次世界大战（ch20-event-142）"
     },
     {
       "slug": "ch20-event-145",
@@ -3010,18 +2932,6 @@
       "title": "法国占领阿尔及利亚（ch33-event-114）"
     },
     {
-      "slug": "ch33-event-131",
-      "path": "units/events/ch33-event-131.md",
-      "type": "event",
-      "title": "第一次世界大战（ch33-event-131）"
-    },
-    {
-      "slug": "ch33-event-132",
-      "path": "units/events/ch33-event-132.md",
-      "type": "event",
-      "title": "第二次世界大战（ch33-event-132）"
-    },
-    {
       "slug": "ch33-event-133",
       "path": "units/events/ch33-event-133.md",
       "type": "event",
@@ -3068,18 +2978,6 @@
       "path": "units/events/ch36-event-524.md",
       "type": "event",
       "title": "甲午中日战争（ch36-event-524）"
-    },
-    {
-      "slug": "ch36-event-525",
-      "path": "units/events/ch36-event-525.md",
-      "type": "event",
-      "title": "日俄战争（ch36-event-525）"
-    },
-    {
-      "slug": "ch36-event-526",
-      "path": "units/events/ch36-event-526.md",
-      "type": "event",
-      "title": "第一次世界大战（ch36-event-526）"
     },
     {
       "slug": "ch36-event-530",
@@ -3214,12 +3112,6 @@
       "title": "纳粹德国、苏联、大日本帝国（ch37-event-1073）"
     },
     {
-      "slug": "ch37-event-968",
-      "path": "units/events/ch37-event-968.md",
-      "type": "event",
-      "title": "第二次世界大战（ch37-event-968）"
-    },
-    {
       "slug": "ch37-event-969",
       "path": "units/events/ch37-event-969.md",
       "type": "event",
@@ -3298,12 +3190,6 @@
       "title": "德国投降（ch37-event-986）"
     },
     {
-      "slug": "ch37-event-992",
-      "path": "units/events/ch37-event-992.md",
-      "type": "event",
-      "title": "希特勒上台（ch37-event-992）"
-    },
-    {
       "slug": "cheret-gold-medal",
       "path": "units/events/cheret-gold-medal.md",
       "type": "event",
@@ -3356,12 +3242,6 @@
       "path": "units/events/colombian-centenary-exhibition-1910.md",
       "type": "event",
       "title": "1910年哥伦比亚独立百年博览会（Exposición del Centenario）"
-    },
-    {
-      "slug": "conference-of-the-association-of-art-historians-in",
-      "path": "units/events/conference-of-the-association-of-art-historians-in.md",
-      "type": "event",
-      "title": "1977 年艺术史学家协会会议（conference of the Association of Art Historians in）"
     },
     {
       "slug": "conference-on-design-methods-2",
@@ -3592,12 +3472,6 @@
       "title": "第一国际达达展（First International Dada Fair 1920）"
     },
     {
-      "slug": "first-world-war",
-      "path": "units/events/first-world-war.md",
-      "type": "event",
-      "title": "第一次世界大战（First World War）"
-    },
-    {
       "slug": "ford-cologne-assembly-plant",
       "path": "units/events/ford-cologne-assembly-plant.md",
       "type": "event",
@@ -3716,12 +3590,6 @@
       "path": "units/events/founding-of-the-design-forum-in.md",
       "type": "event",
       "title": "设计论坛成立（founding of the Design Forum in）"
-    },
-    {
-      "slug": "founding-of-the-design-history-society",
-      "path": "units/events/founding-of-the-design-history-society.md",
-      "type": "event",
-      "title": "设计史学会成立（Founding of the Design History Society, 1977）"
     },
     {
       "slug": "founding-of-the-studio",
@@ -4210,12 +4078,6 @@
       "title": "1922 年巴黎秋季沙龙展出当代住宅计划（Salon d'Automne）"
     },
     {
-      "slug": "second-world-war",
-      "path": "units/events/second-world-war.md",
-      "type": "event",
-      "title": "第二次世界大战（Second World War）"
-    },
-    {
       "slug": "set-up-in",
       "path": "units/events/set-up-in.md",
       "type": "event",
@@ -4450,12 +4312,6 @@
       "title": "讲义（2018-zhu-shuai-century-chinese-design-research-genre-244）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-genre-352",
-      "path": "units/genres/2018-zhu-shuai-century-chinese-design-research-genre-352.md",
-      "type": "genre",
-      "title": "宣言（2018-zhu-shuai-century-chinese-design-research-genre-352）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-genre-353",
       "path": "units/genres/2018-zhu-shuai-century-chinese-design-research-genre-353.md",
       "type": "genre",
@@ -4490,12 +4346,6 @@
       "path": "units/genres/2018-zhu-shuai-century-chinese-design-research-genre-524.md",
       "type": "genre",
       "title": "摄影集（2018-zhu-shuai-century-chinese-design-research-genre-524）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-genre-525",
-      "path": "units/genres/2018-zhu-shuai-century-chinese-design-research-genre-525.md",
-      "type": "genre",
-      "title": "专著（2018-zhu-shuai-century-chinese-design-research-genre-525）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-genre-526",
@@ -4900,12 +4750,6 @@
       "title": "3M 公司（2002-wang-shouzhi-history-of-modern-design-institution-081）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-institution-107",
-      "path": "units/institutions/2002-wang-shouzhi-history-of-modern-design-institution-107.md",
-      "type": "institution",
-      "title": "中央工艺美术学院（2002-wang-shouzhi-history-of-modern-design-institution-107）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-institution-108",
       "path": "units/institutions/2002-wang-shouzhi-history-of-modern-design-institution-108.md",
       "type": "institution",
@@ -5018,12 +4862,6 @@
       "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-064.md",
       "type": "institution",
       "title": "清华学校（2018-zhu-shuai-century-chinese-design-research-institution-064）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-institution-066",
-      "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-066.md",
-      "type": "institution",
-      "title": "中央工艺美术学院（2018-zhu-shuai-century-chinese-design-research-institution-066）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-institution-067",
@@ -5168,12 +5006,6 @@
       "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-090.md",
       "type": "institution",
       "title": "北京大学出版社（2018-zhu-shuai-century-chinese-design-research-institution-090）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-institution-091",
-      "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-091.md",
-      "type": "institution",
-      "title": "哈佛大学（2018-zhu-shuai-century-chinese-design-research-institution-091）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-institution-092",
@@ -5374,12 +5206,6 @@
       "title": "天津人民美术出版社（2018-zhu-shuai-century-chinese-design-research-institution-418）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-institution-577",
-      "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-577.md",
-      "type": "institution",
-      "title": "清华大学美术学院（2018-zhu-shuai-century-chinese-design-research-institution-577）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-institution-578",
       "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-578.md",
       "type": "institution",
@@ -5504,18 +5330,6 @@
       "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-598.md",
       "type": "institution",
       "title": "中央美术学院设计学院（2018-zhu-shuai-century-chinese-design-research-institution-598）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-institution-599",
-      "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-599.md",
-      "type": "institution",
-      "title": "教育部（2018-zhu-shuai-century-chinese-design-research-institution-599）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-institution-600",
-      "path": "units/institutions/2018-zhu-shuai-century-chinese-design-research-institution-600.md",
-      "type": "institution",
-      "title": "中国工业设计协会（2018-zhu-shuai-century-chinese-design-research-institution-600）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-institution-601",
@@ -5746,12 +5560,6 @@
       "title": "美国纽约城市学院（American Institute of the City of New York）"
     },
     {
-      "slug": "american-locomotive-company",
-      "path": "units/institutions/american-locomotive-company.md",
-      "type": "institution",
-      "title": "美国机车公司（American Locomotive Company）"
-    },
-    {
       "slug": "american-sales-book-company",
       "path": "units/institutions/american-sales-book-company.md",
       "type": "institution",
@@ -5822,12 +5630,6 @@
       "path": "units/institutions/art-and-color-section.md",
       "type": "institution",
       "title": "通用汽车艺术与色彩部（Art and Color Section）"
-    },
-    {
-      "slug": "art-and-colour-section",
-      "path": "units/institutions/art-and-colour-section.md",
-      "type": "institution",
-      "title": "通用汽车艺术与色彩部（Art and Colour Section）"
     },
     {
       "slug": "art-association-of-australia-and-new-zealand",
@@ -6146,18 +5948,6 @@
       "path": "units/institutions/bell-sports.md",
       "type": "institution",
       "title": "贝尔运动器材公司（Bell Sports）"
-    },
-    {
-      "slug": "bell-telephone-company",
-      "path": "units/institutions/bell-telephone-company.md",
-      "type": "institution",
-      "title": "贝尔电话公司（Bell Telephone Company）"
-    },
-    {
-      "slug": "bell-telephone-laboratories",
-      "path": "units/institutions/bell-telephone-laboratories.md",
-      "type": "institution",
-      "title": "贝尔电话实验室（Bell Telephone Laboratories）"
     },
     {
       "slug": "bell-telephone",
@@ -6838,12 +6628,6 @@
       "title": "艺术家联盟（ch13-institution-220）"
     },
     {
-      "slug": "ch13-institution-222",
-      "path": "units/institutions/ch13-institution-222.md",
-      "type": "institution",
-      "title": "手工艺行会（ch13-institution-222）"
-    },
-    {
       "slug": "ch13-institution-223",
       "path": "units/institutions/ch13-institution-223.md",
       "type": "institution",
@@ -7447,7 +7231,7 @@
       "slug": "ch19-institution-064",
       "path": "units/institutions/ch19-institution-064.md",
       "type": "institution",
-      "title": "同盟国（ch19-institution-064）"
+      "title": "同盟国"
     },
     {
       "slug": "ch19-institution-065",
@@ -7526,12 +7310,6 @@
       "path": "units/institutions/ch36-institution-179.md",
       "type": "institution",
       "title": "农林部（ch36-institution-179）"
-    },
-    {
-      "slug": "ch36-institution-181",
-      "path": "units/institutions/ch36-institution-181.md",
-      "type": "institution",
-      "title": "贸易部（ch36-institution-181）"
     },
     {
       "slug": "ch36-institution-183",
@@ -7783,7 +7561,7 @@
       "slug": "ch36-institution-274",
       "path": "units/institutions/ch36-institution-274.md",
       "type": "institution",
-      "title": "横须贺海军航空技术厂（ch36-institution-274）"
+      "title": "横须贺海军航空技术厂"
     },
     {
       "slug": "ch36-institution-275",
@@ -8296,12 +8074,6 @@
       "title": "三菱重工（ch37-institution-504）"
     },
     {
-      "slug": "ch37-institution-507",
-      "path": "units/institutions/ch37-institution-507.md",
-      "type": "institution",
-      "title": "横须贺海军航空技术厂（ch37-institution-507）"
-    },
-    {
       "slug": "ch37-institution-509",
       "path": "units/institutions/ch37-institution-509.md",
       "type": "institution",
@@ -8536,22 +8308,10 @@
       "title": "墨西哥自由艺术家（ch37-institution-603）"
     },
     {
-      "slug": "ch37-institution-604",
-      "path": "units/institutions/ch37-institution-604.md",
-      "type": "institution",
-      "title": "同盟国（ch37-institution-604）"
-    },
-    {
       "slug": "ch37-institution-606",
       "path": "units/institutions/ch37-institution-606.md",
       "type": "institution",
       "title": "原文（ch37-institution-606）"
-    },
-    {
-      "slug": "ch37-institution-609",
-      "path": "units/institutions/ch37-institution-609.md",
-      "type": "institution",
-      "title": "包豪斯（ch37-institution-609）"
     },
     {
       "slug": "chapuis",
@@ -8774,12 +8534,6 @@
       "path": "units/institutions/corning-glass-works.md",
       "type": "institution",
       "title": "康宁玻璃公司（Corning Glass Works）"
-    },
-    {
-      "slug": "corning",
-      "path": "units/institutions/corning.md",
-      "type": "institution",
-      "title": "康宁公司（Corning）"
     },
     {
       "slug": "corporacion-de-fomento-de-la-produccion",
@@ -9184,18 +8938,6 @@
       "title": "东孟加拉铁路公司（East Bengal Railway）"
     },
     {
-      "slug": "east-india-company",
-      "path": "units/institutions/east-india-company.md",
-      "type": "institution",
-      "title": "英国东印度公司（East India Company）"
-    },
-    {
-      "slug": "eastman-kodak-company",
-      "path": "units/institutions/eastman-kodak-company.md",
-      "type": "institution",
-      "title": "伊士曼柯达公司（Eastman Kodak Company）"
-    },
-    {
       "slug": "eastman-kodak",
       "path": "units/institutions/eastman-kodak.md",
       "type": "institution",
@@ -9424,12 +9166,6 @@
       "title": "日本福特（Ford Japan）"
     },
     {
-      "slug": "ford-motor-company",
-      "path": "units/institutions/ford-motor-company.md",
-      "type": "institution",
-      "title": "福特汽车公司（Ford Motor Company）"
-    },
-    {
       "slug": "ford",
       "path": "units/institutions/ford.md",
       "type": "institution",
@@ -9536,12 +9272,6 @@
       "path": "units/institutions/geffrye-museum.md",
       "type": "institution",
       "title": "杰弗瑞博物馆（Geffrye Museum）"
-    },
-    {
-      "slug": "general-electric-company",
-      "path": "units/institutions/general-electric-company.md",
-      "type": "institution",
-      "title": "通用电气公司（General Electric Company）"
     },
     {
       "slug": "general-electric",
@@ -9734,12 +9464,6 @@
       "path": "units/institutions/great-britain-western-railway.md",
       "type": "institution",
       "title": "大西部铁路公司（Great Britain Western Railway）"
-    },
-    {
-      "slug": "great-western-railway",
-      "path": "units/institutions/great-western-railway.md",
-      "type": "institution",
-      "title": "大西部铁路公司（Great Western Railway）"
     },
     {
       "slug": "griffith-university",
@@ -10636,12 +10360,6 @@
       "title": "LP索耶公司（L. and P. Sawyer）"
     },
     {
-      "slug": "l-art-nouveau",
-      "path": "units/institutions/l-art-nouveau.md",
-      "type": "institution",
-      "title": "新艺术之家（L'Art Nouveau）"
-    },
-    {
       "slug": "l-avenc",
       "path": "units/institutions/l-avenc.md",
       "type": "institution",
@@ -11164,12 +10882,6 @@
       "title": "麻省理工学院辐射实验室（MIT Radiation Laboratory）"
     },
     {
-      "slug": "mit",
-      "path": "units/institutions/mit.md",
-      "type": "institution",
-      "title": "麻省理工学院（MIT）"
-    },
-    {
       "slug": "miti-2",
       "path": "units/institutions/miti-2.md",
       "type": "institution",
@@ -11204,12 +10916,6 @@
       "path": "units/institutions/mobil.md",
       "type": "institution",
       "title": "莫比尔石油公司（Mobil）"
-    },
-    {
-      "slug": "moma",
-      "path": "units/institutions/moma.md",
-      "type": "institution",
-      "title": "现代艺术博物馆（MoMA）"
     },
     {
       "slug": "monbush",
@@ -11836,12 +11542,6 @@
       "title": "帕森斯设计学院（Parsons School of Design）"
     },
     {
-      "slug": "parsons-the-new-school-of-design",
-      "path": "units/institutions/parsons-the-new-school-of-design.md",
-      "type": "institution",
-      "title": "帕森斯设计学院（Parsons the New School of Design）"
-    },
-    {
       "slug": "part-2",
       "path": "units/institutions/part-2.md",
       "type": "institution",
@@ -11954,12 +11654,6 @@
       "path": "units/institutions/plan-creatif.md",
       "type": "institution",
       "title": "创造计划设计事务所（Plan Creatif）"
-    },
-    {
-      "slug": "politecnico-di-milano",
-      "path": "units/institutions/politecnico-di-milano.md",
-      "type": "institution",
-      "title": "米兰理工大学（Politecnico di Milano）"
     },
     {
       "slug": "polity-2",
@@ -12382,12 +12076,6 @@
       "title": "施耐德公司（Schneider et Cie）"
     },
     {
-      "slug": "schneider",
-      "path": "units/institutions/schneider.md",
-      "type": "institution",
-      "title": "施耐德公司（Schneider）"
-    },
-    {
       "slug": "school-of-design",
       "path": "units/institutions/school-of-design.md",
       "type": "institution",
@@ -12398,12 +12086,6 @@
       "path": "units/institutions/school-of-engineering-and-innovation.md",
       "type": "institution",
       "title": "工程与创新学院（School of Engineering and Innovation）"
-    },
-    {
-      "slug": "school-of-the-art-institute-of-chicago",
-      "path": "units/institutions/school-of-the-art-institute-of-chicago.md",
-      "type": "institution",
-      "title": "芝加哥艺术学院（School of the Art Institute of Chicago）"
     },
     {
       "slug": "schott",
@@ -13624,12 +13306,6 @@
       "title": "魏玛剧院（Weimar Theatre）"
     },
     {
-      "slug": "werkbund",
-      "path": "units/institutions/werkbund.md",
-      "type": "institution",
-      "title": "德意志制造联盟（Werkbund）"
-    },
-    {
       "slug": "westerdals-oslo-school-of-arts",
       "path": "units/institutions/westerdals-oslo-school-of-arts.md",
       "type": "institution",
@@ -13652,12 +13328,6 @@
       "path": "units/institutions/wheeler-and-wilson.md",
       "type": "institution",
       "title": "惠勒威尔森公司（Wheeler and Wilson）"
-    },
-    {
-      "slug": "wheeler",
-      "path": "units/institutions/wheeler.md",
-      "type": "institution",
-      "title": "惠勒威尔森公司（Wheeler）"
     },
     {
       "slug": "whig-party",
@@ -13748,12 +13418,6 @@
       "path": "units/institutions/workshop-on-contemporary-dress.md",
       "type": "institution",
       "title": "当代服装作坊（Workshop on Contemporary Dress）"
-    },
-    {
-      "slug": "world-of-art",
-      "path": "units/institutions/world-of-art.md",
-      "type": "institution",
-      "title": "艺术世界（World of Art）"
     },
     {
       "slug": "wpa",
@@ -13912,12 +13576,6 @@
       "title": "美术摄影（2018-zhu-shuai-century-chinese-design-research-movement-516）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-movement-518",
-      "path": "units/movements/2018-zhu-shuai-century-chinese-design-research-movement-518.md",
-      "type": "movement",
-      "title": "现代主义（2018-zhu-shuai-century-chinese-design-research-movement-518）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-movement-519",
       "path": "units/movements/2018-zhu-shuai-century-chinese-design-research-movement-519.md",
       "type": "movement",
@@ -14038,22 +13696,10 @@
       "title": "比德迈厄风格（ch08-movement-461）"
     },
     {
-      "slug": "ch08-movement-462",
-      "path": "units/movements/ch08-movement-462.md",
-      "type": "movement",
-      "title": "新古典主义（ch08-movement-462）"
-    },
-    {
-      "slug": "ch08-movement-463",
-      "path": "units/movements/ch08-movement-463.md",
-      "type": "movement",
-      "title": "洛可可（ch08-movement-463）"
-    },
-    {
       "slug": "ch08-movement-464",
       "path": "units/movements/ch08-movement-464.md",
       "type": "movement",
-      "title": "哥特式（ch08-movement-464）"
+      "title": "哥特式"
     },
     {
       "slug": "ch08-movement-465",
@@ -14062,40 +13708,10 @@
       "title": "中国风（ch08-movement-465）"
     },
     {
-      "slug": "ch08-movement-466",
-      "path": "units/movements/ch08-movement-466.md",
-      "type": "movement",
-      "title": "帝国风格（ch08-movement-466）"
-    },
-    {
-      "slug": "ch08-movement-467",
-      "path": "units/movements/ch08-movement-467.md",
-      "type": "movement",
-      "title": "浪漫主义（ch08-movement-467）"
-    },
-    {
-      "slug": "ch08-movement-468",
-      "path": "units/movements/ch08-movement-468.md",
-      "type": "movement",
-      "title": "古典主义（ch08-movement-468）"
-    },
-    {
       "slug": "ch08-movement-469",
       "path": "units/movements/ch08-movement-469.md",
       "type": "movement",
       "title": "设计改革运动（ch08-movement-469）"
-    },
-    {
-      "slug": "ch11-movement-250",
-      "path": "units/movements/ch11-movement-250.md",
-      "type": "movement",
-      "title": "新艺术运动（ch11-movement-250）"
-    },
-    {
-      "slug": "ch11-movement-251",
-      "path": "units/movements/ch11-movement-251.md",
-      "type": "movement",
-      "title": "青年风格（ch11-movement-251）"
     },
     {
       "slug": "ch11-movement-253",
@@ -14113,7 +13729,7 @@
       "slug": "ch11-movement-257",
       "path": "units/movements/ch11-movement-257.md",
       "type": "movement",
-      "title": "历史主义（ch11-movement-257）"
+      "title": "历史主义"
     },
     {
       "slug": "ch11-movement-258",
@@ -14131,7 +13747,7 @@
       "slug": "ch11-movement-260",
       "path": "units/movements/ch11-movement-260.md",
       "type": "movement",
-      "title": "东方主义（ch11-movement-260）"
+      "title": "东方主义"
     },
     {
       "slug": "ch11-movement-261",
@@ -14155,7 +13771,7 @@
       "slug": "ch11-movement-264",
       "path": "units/movements/ch11-movement-264.md",
       "type": "movement",
-      "title": "现实主义（ch11-movement-264）"
+      "title": "现实主义"
     },
     {
       "slug": "ch11-movement-265",
@@ -14164,28 +13780,16 @@
       "title": "印象派（ch11-movement-265）"
     },
     {
-      "slug": "ch12-movement-381",
-      "path": "units/movements/ch12-movement-381.md",
-      "type": "movement",
-      "title": "格拉斯哥风格（ch12-movement-381）"
-    },
-    {
       "slug": "ch12-movement-386",
       "path": "units/movements/ch12-movement-386.md",
       "type": "movement",
       "title": "民族浪漫主义（ch12-movement-386）"
     },
     {
-      "slug": "ch12-movement-388",
-      "path": "units/movements/ch12-movement-388.md",
-      "type": "movement",
-      "title": "象征主义（ch12-movement-388）"
-    },
-    {
       "slug": "ch12-movement-389",
       "path": "units/movements/ch12-movement-389.md",
       "type": "movement",
-      "title": "印象主义（ch12-movement-389）"
+      "title": "印象主义"
     },
     {
       "slug": "ch12-movement-390",
@@ -14194,28 +13798,10 @@
       "title": "拉斐尔前派（ch12-movement-390）"
     },
     {
-      "slug": "ch12-movement-391",
-      "path": "units/movements/ch12-movement-391.md",
-      "type": "movement",
-      "title": "历史主义（ch12-movement-391）"
-    },
-    {
       "slug": "ch12-movement-392",
       "path": "units/movements/ch12-movement-392.md",
       "type": "movement",
       "title": "折中主义（ch12-movement-392）"
-    },
-    {
-      "slug": "ch13-movement-583",
-      "path": "units/movements/ch13-movement-583.md",
-      "type": "movement",
-      "title": "工艺美术运动（ch13-movement-583）"
-    },
-    {
-      "slug": "ch13-movement-584",
-      "path": "units/movements/ch13-movement-584.md",
-      "type": "movement",
-      "title": "新艺术运动（ch13-movement-584）"
     },
     {
       "slug": "ch13-movement-585",
@@ -14272,22 +13858,10 @@
       "title": "古典风格（ch14-movement-565）"
     },
     {
-      "slug": "ch14-movement-566",
-      "path": "units/movements/ch14-movement-566.md",
-      "type": "movement",
-      "title": "哥特式（ch14-movement-566）"
-    },
-    {
       "slug": "ch14-movement-567",
       "path": "units/movements/ch14-movement-567.md",
       "type": "movement",
       "title": "文艺复兴式（ch14-movement-567）"
-    },
-    {
-      "slug": "ch14-movement-568",
-      "path": "units/movements/ch14-movement-568.md",
-      "type": "movement",
-      "title": "印象主义（ch14-movement-568）"
     },
     {
       "slug": "ch14-movement-569",
@@ -14302,40 +13876,10 @@
       "title": "学院派（ch15-movement-436）"
     },
     {
-      "slug": "ch15-movement-438",
-      "path": "units/movements/ch15-movement-438.md",
-      "type": "movement",
-      "title": "象征主义（ch15-movement-438）"
-    },
-    {
-      "slug": "ch15-movement-440",
-      "path": "units/movements/ch15-movement-440.md",
-      "type": "movement",
-      "title": "东方主义（ch15-movement-440）"
-    },
-    {
-      "slug": "ch19-movement-278",
-      "path": "units/movements/ch19-movement-278.md",
-      "type": "movement",
-      "title": "未来主义（ch19-movement-278）"
-    },
-    {
-      "slug": "ch19-movement-279",
-      "path": "units/movements/ch19-movement-279.md",
-      "type": "movement",
-      "title": "立体主义（ch19-movement-279）"
-    },
-    {
       "slug": "ch19-movement-280",
       "path": "units/movements/ch19-movement-280.md",
       "type": "movement",
       "title": "先锋运动（ch19-movement-280）"
-    },
-    {
-      "slug": "ch20-movement-194",
-      "path": "units/movements/ch20-movement-194.md",
-      "type": "movement",
-      "title": "构成主义（ch20-movement-194）"
     },
     {
       "slug": "ch20-movement-195",
@@ -14344,22 +13888,10 @@
       "title": "至上主义（ch20-movement-195）"
     },
     {
-      "slug": "ch20-movement-196",
-      "path": "units/movements/ch20-movement-196.md",
-      "type": "movement",
-      "title": "俄国未来主义（ch20-movement-196）"
-    },
-    {
       "slug": "ch20-movement-197",
       "path": "units/movements/ch20-movement-197.md",
       "type": "movement",
       "title": "立体派（ch20-movement-197）"
-    },
-    {
-      "slug": "ch20-movement-198",
-      "path": "units/movements/ch20-movement-198.md",
-      "type": "movement",
-      "title": "现实主义（ch20-movement-198）"
     },
     {
       "slug": "ch20-movement-199",
@@ -14374,52 +13906,16 @@
       "title": "超图风格（ch20-movement-200）"
     },
     {
-      "slug": "ch25-movement-464",
-      "path": "units/movements/ch25-movement-464.md",
-      "type": "movement",
-      "title": "功能主义（ch25-movement-464）"
-    },
-    {
-      "slug": "ch25-movement-465",
-      "path": "units/movements/ch25-movement-465.md",
-      "type": "movement",
-      "title": "构成主义（ch25-movement-465）"
-    },
-    {
-      "slug": "ch25-movement-466",
-      "path": "units/movements/ch25-movement-466.md",
-      "type": "movement",
-      "title": "超现实主义（ch25-movement-466）"
-    },
-    {
       "slug": "ch25-movement-467",
       "path": "units/movements/ch25-movement-467.md",
       "type": "movement",
-      "title": "达达主义（ch25-movement-467）"
-    },
-    {
-      "slug": "ch25-movement-468",
-      "path": "units/movements/ch25-movement-468.md",
-      "type": "movement",
-      "title": "未来主义（ch25-movement-468）"
-    },
-    {
-      "slug": "ch25-movement-469",
-      "path": "units/movements/ch25-movement-469.md",
-      "type": "movement",
-      "title": "新艺术运动（ch25-movement-469）"
-    },
-    {
-      "slug": "ch25-movement-470",
-      "path": "units/movements/ch25-movement-470.md",
-      "type": "movement",
-      "title": "现代主义（ch25-movement-470）"
+      "title": "达达主义"
     },
     {
       "slug": "ch25-movement-471",
       "path": "units/movements/ch25-movement-471.md",
       "type": "movement",
-      "title": "流线型（ch25-movement-471）"
+      "title": "流线型"
     },
     {
       "slug": "ch25-movement-472",
@@ -14458,28 +13954,10 @@
       "title": "人工主义（ch25-movement-477）"
     },
     {
-      "slug": "ch25-movement-478",
-      "path": "units/movements/ch25-movement-478.md",
-      "type": "movement",
-      "title": "象征主义（ch25-movement-478）"
-    },
-    {
-      "slug": "ch25-movement-479",
-      "path": "units/movements/ch25-movement-479.md",
-      "type": "movement",
-      "title": "历史主义（ch25-movement-479）"
-    },
-    {
       "slug": "ch25-movement-480",
       "path": "units/movements/ch25-movement-480.md",
       "type": "movement",
-      "title": "分离主义（ch25-movement-480）"
-    },
-    {
-      "slug": "ch25-movement-481",
-      "path": "units/movements/ch25-movement-481.md",
-      "type": "movement",
-      "title": "装饰艺术（ch25-movement-481）"
+      "title": "分离主义"
     },
     {
       "slug": "ch25-movement-482",
@@ -14518,30 +13996,6 @@
       "title": "艺术与工艺运动（ch25-movement-489）"
     },
     {
-      "slug": "ch28-movement-750",
-      "path": "units/movements/ch28-movement-750.md",
-      "type": "movement",
-      "title": "流线型（ch28-movement-750）"
-    },
-    {
-      "slug": "ch28-movement-751",
-      "path": "units/movements/ch28-movement-751.md",
-      "type": "movement",
-      "title": "现代主义（ch28-movement-751）"
-    },
-    {
-      "slug": "ch28-movement-753",
-      "path": "units/movements/ch28-movement-753.md",
-      "type": "movement",
-      "title": "装饰艺术（ch28-movement-753）"
-    },
-    {
-      "slug": "ch28-movement-755",
-      "path": "units/movements/ch28-movement-755.md",
-      "type": "movement",
-      "title": "国际主义风格（ch28-movement-755）"
-    },
-    {
       "slug": "ch28-movement-756",
       "path": "units/movements/ch28-movement-756.md",
       "type": "movement",
@@ -14558,48 +14012,6 @@
       "path": "units/movements/ch28-movement-758.md",
       "type": "movement",
       "title": "瑞典现代风格（ch28-movement-758）"
-    },
-    {
-      "slug": "ch29-movement-476",
-      "path": "units/movements/ch29-movement-476.md",
-      "type": "movement",
-      "title": "现代主义（ch29-movement-476）"
-    },
-    {
-      "slug": "ch29-movement-477",
-      "path": "units/movements/ch29-movement-477.md",
-      "type": "movement",
-      "title": "新艺术运动（ch29-movement-477）"
-    },
-    {
-      "slug": "ch29-movement-478",
-      "path": "units/movements/ch29-movement-478.md",
-      "type": "movement",
-      "title": "未来主义（ch29-movement-478）"
-    },
-    {
-      "slug": "ch29-movement-479",
-      "path": "units/movements/ch29-movement-479.md",
-      "type": "movement",
-      "title": "达达主义（ch29-movement-479）"
-    },
-    {
-      "slug": "ch29-movement-480",
-      "path": "units/movements/ch29-movement-480.md",
-      "type": "movement",
-      "title": "超现实主义（ch29-movement-480）"
-    },
-    {
-      "slug": "ch29-movement-481",
-      "path": "units/movements/ch29-movement-481.md",
-      "type": "movement",
-      "title": "构成主义（ch29-movement-481）"
-    },
-    {
-      "slug": "ch29-movement-482",
-      "path": "units/movements/ch29-movement-482.md",
-      "type": "movement",
-      "title": "装饰艺术（ch29-movement-482）"
     },
     {
       "slug": "ch29-movement-483",
@@ -14620,18 +14032,6 @@
       "title": "古巴“新艺术”（ch29-movement-485）"
     },
     {
-      "slug": "ch29-movement-486",
-      "path": "units/movements/ch29-movement-486.md",
-      "type": "movement",
-      "title": "立体主义（ch29-movement-486）"
-    },
-    {
-      "slug": "ch29-movement-487",
-      "path": "units/movements/ch29-movement-487.md",
-      "type": "movement",
-      "title": "表现主义（ch29-movement-487）"
-    },
-    {
       "slug": "ch29-movement-488",
       "path": "units/movements/ch29-movement-488.md",
       "type": "movement",
@@ -14650,88 +14050,10 @@
       "title": "德累斯顿分离派（ch29-movement-490）"
     },
     {
-      "slug": "ch33-movement-156",
-      "path": "units/movements/ch33-movement-156.md",
-      "type": "movement",
-      "title": "装饰艺术（ch33-movement-156）"
-    },
-    {
-      "slug": "ch33-movement-157",
-      "path": "units/movements/ch33-movement-157.md",
-      "type": "movement",
-      "title": "现代主义（ch33-movement-157）"
-    },
-    {
-      "slug": "ch33-movement-159",
-      "path": "units/movements/ch33-movement-159.md",
-      "type": "movement",
-      "title": "新艺术（ch33-movement-159）"
-    },
-    {
-      "slug": "ch33-movement-160",
-      "path": "units/movements/ch33-movement-160.md",
-      "type": "movement",
-      "title": "理性主义（ch33-movement-160）"
-    },
-    {
-      "slug": "ch36-movement-650",
-      "path": "units/movements/ch36-movement-650.md",
-      "type": "movement",
-      "title": "现代主义（ch36-movement-650）"
-    },
-    {
-      "slug": "ch36-movement-652",
-      "path": "units/movements/ch36-movement-652.md",
-      "type": "movement",
-      "title": "达达主义（ch36-movement-652）"
-    },
-    {
-      "slug": "ch36-movement-653",
-      "path": "units/movements/ch36-movement-653.md",
-      "type": "movement",
-      "title": "未来主义（ch36-movement-653）"
-    },
-    {
-      "slug": "ch36-movement-654",
-      "path": "units/movements/ch36-movement-654.md",
-      "type": "movement",
-      "title": "超现实主义（ch36-movement-654）"
-    },
-    {
       "slug": "ch36-movement-655",
       "path": "units/movements/ch36-movement-655.md",
       "type": "movement",
       "title": "民艺运动（ch36-movement-655）"
-    },
-    {
-      "slug": "ch36-movement-657",
-      "path": "units/movements/ch36-movement-657.md",
-      "type": "movement",
-      "title": "新艺术（ch36-movement-657）"
-    },
-    {
-      "slug": "ch36-movement-659",
-      "path": "units/movements/ch36-movement-659.md",
-      "type": "movement",
-      "title": "分离主义（ch36-movement-659）"
-    },
-    {
-      "slug": "ch36-movement-660",
-      "path": "units/movements/ch36-movement-660.md",
-      "type": "movement",
-      "title": "结构主义（ch36-movement-660）"
-    },
-    {
-      "slug": "ch36-movement-661",
-      "path": "units/movements/ch36-movement-661.md",
-      "type": "movement",
-      "title": "立体主义（ch36-movement-661）"
-    },
-    {
-      "slug": "ch36-movement-662",
-      "path": "units/movements/ch36-movement-662.md",
-      "type": "movement",
-      "title": "表现主义（ch36-movement-662）"
     },
     {
       "slug": "ch36-movement-663",
@@ -14750,12 +14072,6 @@
       "path": "units/movements/ch36-movement-665.md",
       "type": "movement",
       "title": "国际现代主义（ch36-movement-665）"
-    },
-    {
-      "slug": "ch36-movement-666",
-      "path": "units/movements/ch36-movement-666.md",
-      "type": "movement",
-      "title": "东方主义（ch36-movement-666）"
     },
     {
       "slug": "chicago-school-of-architecture",
@@ -15038,12 +14354,6 @@
       "path": "units/movements/modernism.md",
       "type": "movement",
       "title": "现代主义（Modernism）"
-    },
-    {
-      "slug": "modernisme",
-      "path": "units/movements/modernisme.md",
-      "type": "movement",
-      "title": "现代主义（Modernisme）"
     },
     {
       "slug": "mongrel-forms",
@@ -15334,12 +14644,6 @@
       "title": "结构主义（structuralism）"
     },
     {
-      "slug": "style-of-liberty",
-      "path": "units/movements/style-of-liberty.md",
-      "type": "movement",
-      "title": "自由风格（style of Liberty）"
-    },
-    {
       "slug": "surrealism",
       "path": "units/movements/surrealism.md",
       "type": "movement",
@@ -15532,18 +14836,6 @@
       "title": "拉莫维达时期（2002-wang-shouzhi-history-of-modern-design-period-2586）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-period-2791",
-      "path": "units/periods/2002-wang-shouzhi-history-of-modern-design-period-2791.md",
-      "type": "period",
-      "title": "1980 年代（2002-wang-shouzhi-history-of-modern-design-period-2791）"
-    },
-    {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-period-2792",
-      "path": "units/periods/2002-wang-shouzhi-history-of-modern-design-period-2792.md",
-      "type": "period",
-      "title": "1990 年代（2002-wang-shouzhi-history-of-modern-design-period-2792）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-period-744",
       "path": "units/periods/2002-wang-shouzhi-history-of-modern-design-period-744.md",
       "type": "period",
@@ -15568,12 +14860,6 @@
       "title": "抗战时期（2018-zhu-shuai-century-chinese-design-research-period-232）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-period-233",
-      "path": "units/periods/2018-zhu-shuai-century-chinese-design-research-period-233.md",
-      "type": "period",
-      "title": "19 世纪末 20 世纪初（2018-zhu-shuai-century-chinese-design-research-period-233）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-period-234",
       "path": "units/periods/2018-zhu-shuai-century-chinese-design-research-period-234.md",
       "type": "period",
@@ -15586,22 +14872,10 @@
       "title": "20 世纪二三十年代（2018-zhu-shuai-century-chinese-design-research-period-235）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-period-236",
-      "path": "units/periods/2018-zhu-shuai-century-chinese-design-research-period-236.md",
-      "type": "period",
-      "title": "20 世纪 80 年代（2018-zhu-shuai-century-chinese-design-research-period-236）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-period-346",
       "path": "units/periods/2018-zhu-shuai-century-chinese-design-research-period-346.md",
       "type": "period",
       "title": "五四时期（2018-zhu-shuai-century-chinese-design-research-period-346）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-period-347",
-      "path": "units/periods/2018-zhu-shuai-century-chinese-design-research-period-347.md",
-      "type": "period",
-      "title": "20 世纪 20 年代（2018-zhu-shuai-century-chinese-design-research-period-347）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-period-508",
@@ -15736,12 +15010,6 @@
       "title": "拜占庭时期（Byzantine period）"
     },
     {
-      "slug": "ch08-period-460",
-      "path": "units/periods/ch08-period-460.md",
-      "type": "period",
-      "title": "工业革命（ch08-period-460）"
-    },
-    {
       "slug": "ch11-period-245",
       "path": "units/periods/ch11-period-245.md",
       "type": "period",
@@ -15760,16 +15028,10 @@
       "title": "创建期（ch11-period-247）"
     },
     {
-      "slug": "ch11-period-248",
-      "path": "units/periods/ch11-period-248.md",
-      "type": "period",
-      "title": "19 世纪（ch11-period-248）"
-    },
-    {
       "slug": "ch15-period-427",
       "path": "units/periods/ch15-period-427.md",
       "type": "period",
-      "title": "江户时代（ch15-period-427）"
+      "title": "江户时代"
     },
     {
       "slug": "ch15-period-428",
@@ -15790,12 +15052,6 @@
       "title": "殖民时代（ch15-period-430）"
     },
     {
-      "slug": "ch25-period-461",
-      "path": "units/periods/ch25-period-461.md",
-      "type": "period",
-      "title": "两次世界大战间期（ch25-period-461）"
-    },
-    {
       "slug": "ch25-period-462",
       "path": "units/periods/ch25-period-462.md",
       "type": "period",
@@ -15808,28 +15064,10 @@
       "title": "爵士时代（ch28-period-748）"
     },
     {
-      "slug": "ch28-period-749",
-      "path": "units/periods/ch28-period-749.md",
-      "type": "period",
-      "title": "机器时代（ch28-period-749）"
-    },
-    {
       "slug": "ch29-period-475",
       "path": "units/periods/ch29-period-475.md",
       "type": "period",
       "title": "波费里奥时代（ch29-period-475）"
-    },
-    {
-      "slug": "ch36-period-645",
-      "path": "units/periods/ch36-period-645.md",
-      "type": "period",
-      "title": "江户时代（ch36-period-645）"
-    },
-    {
-      "slug": "ch36-period-649",
-      "path": "units/periods/ch36-period-649.md",
-      "type": "period",
-      "title": "战后时期（ch36-period-649）"
     },
     {
       "slug": "cold-war",
@@ -15982,12 +15220,6 @@
       "title": "1970–2012（paper-period-078）"
     },
     {
-      "slug": "paper-period-289",
-      "path": "units/periods/paper-period-289.md",
-      "type": "period",
-      "title": "1970 年代（1970s）（paper-period-289）"
-    },
-    {
       "slug": "paper-period-290",
       "path": "units/periods/paper-period-290.md",
       "type": "period",
@@ -16076,18 +15308,6 @@
       "path": "units/periods/the-3.md",
       "type": "period",
       "title": "1970 年代（1970s）"
-    },
-    {
-      "slug": "the-4",
-      "path": "units/periods/the-4.md",
-      "type": "period",
-      "title": "1980 年代（1980s）"
-    },
-    {
-      "slug": "the-5",
-      "path": "units/periods/the-5.md",
-      "type": "period",
-      "title": "1990 年代（1990s）"
     },
     {
       "slug": "the-6",
@@ -16228,22 +15448,10 @@
       "title": "亨利·克鲁（2002-wang-shouzhi-history-of-modern-design-person-320）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-001",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-001.md",
-      "type": "person",
-      "title": "孙中山（2018-zhu-shuai-century-chinese-design-research-person-001）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-002",
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-002.md",
       "type": "person",
       "title": "李瑞清（2018-zhu-shuai-century-chinese-design-research-person-002）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-003",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-003.md",
-      "type": "person",
-      "title": "蔡元培（2018-zhu-shuai-century-chinese-design-research-person-003）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-004",
@@ -16268,18 +15476,6 @@
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-009.md",
       "type": "person",
       "title": "陈之佛（2018-zhu-shuai-century-chinese-design-research-person-009）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-010",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-010.md",
-      "type": "person",
-      "title": "张光宇（2018-zhu-shuai-century-chinese-design-research-person-010）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-011",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-011.md",
-      "type": "person",
-      "title": "钱君匋（2018-zhu-shuai-century-chinese-design-research-person-011）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-013",
@@ -16348,12 +15544,6 @@
       "title": "梁启超（2018-zhu-shuai-century-chinese-design-research-person-024）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-025",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-025.md",
-      "type": "person",
-      "title": "鲁迅（2018-zhu-shuai-century-chinese-design-research-person-025）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-026",
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-026.md",
       "type": "person",
@@ -16363,7 +15553,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-027",
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-027.md",
       "type": "person",
-      "title": "叶浅予（2018-zhu-shuai-century-chinese-design-research-person-027）"
+      "title": "叶浅予"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-028",
@@ -16372,28 +15562,10 @@
       "title": "万籁鸣（2018-zhu-shuai-century-chinese-design-research-person-028）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-029",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-029.md",
-      "type": "person",
-      "title": "陶元庆（2018-zhu-shuai-century-chinese-design-research-person-029）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-030",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-030.md",
-      "type": "person",
-      "title": "丰子恺（2018-zhu-shuai-century-chinese-design-research-person-030）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-031",
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-031.md",
       "type": "person",
       "title": "萧红（2018-zhu-shuai-century-chinese-design-research-person-031）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-032",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-032.md",
-      "type": "person",
-      "title": "蒋介石（2018-zhu-shuai-century-chinese-design-research-person-032）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-033",
@@ -16687,7 +15859,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-354",
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-354.md",
       "type": "person",
-      "title": "康有为（2018-zhu-shuai-century-chinese-design-research-person-354）"
+      "title": "康有为"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-355",
@@ -17012,12 +16184,6 @@
       "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-549.md",
       "type": "person",
       "title": "滕固（2018-zhu-shuai-century-chinese-design-research-person-549）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-person-550",
-      "path": "units/persons/2018-zhu-shuai-century-chinese-design-research-person-550.md",
-      "type": "person",
-      "title": "李砚祖（2018-zhu-shuai-century-chinese-design-research-person-550）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-person-551",
@@ -19042,12 +18208,6 @@
       "title": "费明（ch08-person-068）"
     },
     {
-      "slug": "ch15-person-033",
-      "path": "units/persons/ch15-person-033.md",
-      "type": "person",
-      "title": "明治天皇（ch15-person-033）"
-    },
-    {
       "slug": "ch15-person-050",
       "path": "units/persons/ch15-person-050.md",
       "type": "person",
@@ -19066,22 +18226,10 @@
       "title": "李鸿章（ch15-person-052）"
     },
     {
-      "slug": "ch15-person-053",
-      "path": "units/persons/ch15-person-053.md",
-      "type": "person",
-      "title": "康有为（ch15-person-053）"
-    },
-    {
       "slug": "ch15-person-057",
       "path": "units/persons/ch15-person-057.md",
       "type": "person",
       "title": "吴友如（ch15-person-057）"
-    },
-    {
-      "slug": "ch15-person-058",
-      "path": "units/persons/ch15-person-058.md",
-      "type": "person",
-      "title": "周慕桥（ch15-person-058）"
     },
     {
       "slug": "ch15-person-060",
@@ -19094,12 +18242,6 @@
       "path": "units/persons/ch19-person-001.md",
       "type": "person",
       "title": "斐迪南大公（ch19-person-001）"
-    },
-    {
-      "slug": "ch19-person-035",
-      "path": "units/persons/ch19-person-035.md",
-      "type": "person",
-      "title": "卢西恩·伯恩哈德（ch19-person-035）"
     },
     {
       "slug": "ch19-person-036",
@@ -19118,12 +18260,6 @@
       "path": "units/persons/ch19-person-038.md",
       "type": "person",
       "title": "路易斯·奥本海姆（ch19-person-038）"
-    },
-    {
-      "slug": "ch19-person-039",
-      "path": "units/persons/ch19-person-039.md",
-      "type": "person",
-      "title": "路德维希·霍尔维恩（ch19-person-039）"
     },
     {
       "slug": "ch19-person-042",
@@ -19168,22 +18304,10 @@
       "title": "南野之郎（ch36-person-012）"
     },
     {
-      "slug": "ch36-person-017",
-      "path": "units/persons/ch36-person-017.md",
-      "type": "person",
-      "title": "剑持勇（ch36-person-017）"
-    },
-    {
       "slug": "ch36-person-018",
       "path": "units/persons/ch36-person-018.md",
       "type": "person",
       "title": "渡边力（ch36-person-018）"
-    },
-    {
-      "slug": "ch36-person-019",
-      "path": "units/persons/ch36-person-019.md",
-      "type": "person",
-      "title": "小杉二郎（ch36-person-019）"
     },
     {
       "slug": "ch36-person-020",
@@ -19294,12 +18418,6 @@
       "title": "杉浦非水（ch36-person-070）"
     },
     {
-      "slug": "ch36-person-072",
-      "path": "units/persons/ch36-person-072.md",
-      "type": "person",
-      "title": "多田北乌（ch36-person-072）"
-    },
-    {
       "slug": "ch36-person-073",
       "path": "units/persons/ch36-person-073.md",
       "type": "person",
@@ -19316,12 +18434,6 @@
       "path": "units/persons/ch36-person-079.md",
       "type": "person",
       "title": "福原路草（ch36-person-079）"
-    },
-    {
-      "slug": "ch36-person-080",
-      "path": "units/persons/ch36-person-080.md",
-      "type": "person",
-      "title": "山名文夫（ch36-person-080）"
     },
     {
       "slug": "ch36-person-083",
@@ -19384,12 +18496,6 @@
       "title": "金丸重岭（ch36-person-103）"
     },
     {
-      "slug": "ch36-person-104",
-      "path": "units/persons/ch36-person-104.md",
-      "type": "person",
-      "title": "木村伊兵卫（ch36-person-104）"
-    },
-    {
       "slug": "ch36-person-105",
       "path": "units/persons/ch36-person-105.md",
       "type": "person",
@@ -19406,12 +18512,6 @@
       "path": "units/persons/ch36-person-110.md",
       "type": "person",
       "title": "山名文雄（ch36-person-110）"
-    },
-    {
-      "slug": "ch36-person-111",
-      "path": "units/persons/ch36-person-111.md",
-      "type": "person",
-      "title": "土门拳（ch36-person-111）"
     },
     {
       "slug": "ch36-person-112",
@@ -19576,22 +18676,10 @@
       "title": "乔治·普兰克（ch36-person-169）"
     },
     {
-      "slug": "ch36-person-177",
-      "path": "units/persons/ch36-person-177.md",
-      "type": "person",
-      "title": "莱特兄弟（ch36-person-177）"
-    },
-    {
       "slug": "ch37-person-231",
       "path": "units/persons/ch37-person-231.md",
       "type": "person",
       "title": "王敦庆（ch37-person-231）"
-    },
-    {
-      "slug": "ch37-person-232",
-      "path": "units/persons/ch37-person-232.md",
-      "type": "person",
-      "title": "叶浅予（ch37-person-232）"
     },
     {
       "slug": "ch37-person-234",
@@ -21496,12 +20584,6 @@
       "title": "弗朗西斯·安布鲁瓦兹·迪多（Fran）"
     },
     {
-      "slug": "fran",
-      "path": "units/persons/fran.md",
-      "type": "person",
-      "title": "弗朗索瓦·布歇（Fran）"
-    },
-    {
       "slug": "frances-waite-geddes",
       "path": "units/persons/frances-waite-geddes.md",
       "type": "person",
@@ -22676,12 +21758,6 @@
       "path": "units/persons/h-m-bateman.md",
       "type": "person",
       "title": "H.M.贝特曼（H.M. Bateman）"
-    },
-    {
-      "slug": "h-muthesius",
-      "path": "units/persons/h-muthesius.md",
-      "type": "person",
-      "title": "赫尔曼·穆特修斯（H. Muthesius）"
     },
     {
       "slug": "h-n-werkman",
@@ -27220,12 +26296,6 @@
       "title": "奥贝德·赫西（Obed Hussey）"
     },
     {
-      "slug": "ocr",
-      "path": "units/persons/ocr.md",
-      "type": "person",
-      "title": "沃尔特·格罗皮乌斯（OCR）"
-    },
-    {
       "slug": "octave-maus",
       "path": "units/persons/octave-maus.md",
       "type": "person",
@@ -27740,12 +26810,6 @@
       "path": "units/persons/perret.md",
       "type": "person",
       "title": "佩雷特（Perret）"
-    },
-    {
-      "slug": "person",
-      "path": "units/persons/person.md",
-      "type": "person",
-      "title": "莱特兄弟（person）"
     },
     {
       "slug": "peter-behrens",
@@ -29218,12 +28282,6 @@
       "title": "索丁（Soutine）"
     },
     {
-      "slug": "stalin",
-      "path": "units/persons/stalin.md",
-      "type": "person",
-      "title": "约瑟夫·斯大林（Stalin）"
-    },
-    {
       "slug": "stanley-morison",
       "path": "units/persons/stanley-morison.md",
       "type": "person",
@@ -29962,12 +29020,6 @@
       "title": "瓦尔瓦拉·斯捷潘诺娃（Varvar Stepanova）"
     },
     {
-      "slug": "vasilly-kandinsky",
-      "path": "units/persons/vasilly-kandinsky.md",
-      "type": "person",
-      "title": "瓦西里·康定斯基（Vasilly Kandinsky）"
-    },
-    {
       "slug": "vera-bock",
       "path": "units/persons/vera-bock.md",
       "type": "person",
@@ -30520,12 +29572,6 @@
       "title": "威廉·伯基（William Berke）"
     },
     {
-      "slug": "william-black",
-      "path": "units/persons/william-black.md",
-      "type": "person",
-      "title": "威廉·布莱克（William Black）"
-    },
-    {
       "slug": "william-blake",
       "path": "units/persons/william-blake.md",
       "type": "person",
@@ -30914,12 +29960,6 @@
       "path": "units/persons/yamazaki-kakutaro.md",
       "type": "person",
       "title": "山崎觉太郎（Yamazaki Kakutaro）"
-    },
-    {
-      "slug": "yanagi-s",
-      "path": "units/persons/yanagi-s.md",
-      "type": "person",
-      "title": "柳宗悦（Yanagi S）"
     },
     {
       "slug": "yanagi-soetsu",
@@ -34870,12 +33910,6 @@
       "title": "苏黎世（Zurich）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-polity-2053",
-      "path": "units/polities/2002-wang-shouzhi-history-of-modern-design-polity-2053.md",
-      "type": "polity",
-      "title": "中华人民共和国（2002-wang-shouzhi-history-of-modern-design-polity-2053）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-polity-2258",
       "path": "units/polities/2002-wang-shouzhi-history-of-modern-design-polity-2258.md",
       "type": "polity",
@@ -34906,12 +33940,6 @@
       "title": "瑞典王国（2002-wang-shouzhi-history-of-modern-design-polity-2262）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-polity-2263",
-      "path": "units/polities/2002-wang-shouzhi-history-of-modern-design-polity-2263.md",
-      "type": "polity",
-      "title": "丹麦王国（2002-wang-shouzhi-history-of-modern-design-polity-2263）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-polity-2479",
       "path": "units/polities/2002-wang-shouzhi-history-of-modern-design-polity-2479.md",
       "type": "polity",
@@ -34936,12 +33964,6 @@
       "title": "西班牙王国（2002-wang-shouzhi-history-of-modern-design-polity-2484）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-polity-118",
-      "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-118.md",
-      "type": "polity",
-      "title": "中华民国（2018-zhu-shuai-century-chinese-design-research-polity-118）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-polity-119",
       "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-119.md",
       "type": "polity",
@@ -34952,18 +33974,6 @@
       "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-120.md",
       "type": "polity",
       "title": "国民政府（2018-zhu-shuai-century-chinese-design-research-polity-120）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-polity-121",
-      "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-121.md",
-      "type": "polity",
-      "title": "中华人民共和国（2018-zhu-shuai-century-chinese-design-research-polity-121）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-polity-122",
-      "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-122.md",
-      "type": "polity",
-      "title": "苏联（2018-zhu-shuai-century-chinese-design-research-polity-122）"
     },
     {
       "slug": "austria-hungary",
@@ -35020,28 +34030,10 @@
       "title": "巴伐利亚（ch11-polity-164）"
     },
     {
-      "slug": "ch11-polity-165",
-      "path": "units/polities/ch11-polity-165.md",
-      "type": "polity",
-      "title": "奥地利帝国（ch11-polity-165）"
-    },
-    {
-      "slug": "ch11-polity-166",
-      "path": "units/polities/ch11-polity-166.md",
-      "type": "polity",
-      "title": "奥匈帝国（ch11-polity-166）"
-    },
-    {
-      "slug": "ch11-polity-170",
-      "path": "units/polities/ch11-polity-170.md",
-      "type": "polity",
-      "title": "奥斯曼帝国（ch11-polity-170）"
-    },
-    {
       "slug": "ch11-polity-174",
       "path": "units/polities/ch11-polity-174.md",
       "type": "polity",
-      "title": "类别（ch11-polity-174）"
+      "title": "类别"
     },
     {
       "slug": "ch11-polity-176",
@@ -35059,7 +34051,7 @@
       "slug": "ch11-polity-178",
       "path": "units/polities/ch11-polity-178.md",
       "type": "polity",
-      "title": "角色/阶层（ch11-polity-178）"
+      "title": "角色/阶层"
     },
     {
       "slug": "ch11-polity-179",
@@ -35116,12 +34108,6 @@
       "title": "匈牙利王国（Kingdom of Hungary）"
     },
     {
-      "slug": "ch11-polity-192",
-      "path": "units/polities/ch11-polity-192.md",
-      "type": "polity",
-      "title": "奥匈帝国（ch11-polity-192）"
-    },
-    {
       "slug": "ch11-polity-193",
       "path": "units/polities/ch11-polity-193.md",
       "type": "polity",
@@ -35161,7 +34147,7 @@
       "slug": "ch11-polity-199",
       "path": "units/polities/ch11-polity-199.md",
       "type": "polity",
-      "title": "水晶宫（ch11-polity-199）"
+      "title": "水晶宫"
     },
     {
       "slug": "ch11-polity-200",
@@ -35362,16 +34348,10 @@
       "title": "友谊社（ch11-polity-236）"
     },
     {
-      "slug": "ch12-polity-372",
-      "path": "units/polities/ch12-polity-372.md",
-      "type": "polity",
-      "title": "奥匈帝国（ch12-polity-372）"
-    },
-    {
       "slug": "ch12-polity-373",
       "path": "units/polities/ch12-polity-373.md",
       "type": "polity",
-      "title": "俄罗斯帝国（ch12-polity-373）"
+      "title": "俄罗斯帝国"
     },
     {
       "slug": "ch12-polity-375",
@@ -35383,7 +34363,7 @@
       "slug": "ch12-polity-376",
       "path": "units/polities/ch12-polity-376.md",
       "type": "polity",
-      "title": "荷属东印度（ch12-polity-376）"
+      "title": "荷属东印度"
     },
     {
       "slug": "ch13-polity-513",
@@ -35392,16 +34372,10 @@
       "title": "名称（ch13-polity-513）"
     },
     {
-      "slug": "ch13-polity-514",
-      "path": "units/polities/ch13-polity-514.md",
-      "type": "polity",
-      "title": "美国（ch13-polity-514）"
-    },
-    {
       "slug": "ch13-polity-515",
       "path": "units/polities/ch13-polity-515.md",
       "type": "polity",
-      "title": "震颤派（ch13-polity-515）"
+      "title": "震颤派"
     },
     {
       "slug": "ch13-polity-516",
@@ -35455,7 +34429,7 @@
       "slug": "ch13-polity-526",
       "path": "units/polities/ch13-polity-526.md",
       "type": "polity",
-      "title": "工艺美术运动（ch13-polity-526）"
+      "title": "工艺美术运动"
     },
     {
       "slug": "ch13-polity-527",
@@ -35491,7 +34465,7 @@
       "slug": "ch13-polity-532",
       "path": "units/polities/ch13-polity-532.md",
       "type": "polity",
-      "title": "西尔斯（ch13-polity-532）"
+      "title": "西尔斯"
     },
     {
       "slug": "ch13-polity-533",
@@ -35521,7 +34495,7 @@
       "slug": "ch13-polity-537",
       "path": "units/polities/ch13-polity-537.md",
       "type": "polity",
-      "title": "高迪（ch13-polity-537）"
+      "title": "高迪"
     },
     {
       "slug": "ch13-polity-538",
@@ -35578,12 +34552,6 @@
       "title": "托马斯·戴（ch13-polity-546）"
     },
     {
-      "slug": "ch13-polity-547",
-      "path": "units/polities/ch13-polity-547.md",
-      "type": "polity",
-      "title": "震颤派（ch13-polity-547）"
-    },
-    {
       "slug": "ch13-polity-548",
       "path": "units/polities/ch13-polity-548.md",
       "type": "polity",
@@ -35593,7 +34561,7 @@
       "slug": "ch13-polity-549",
       "path": "units/polities/ch13-polity-549.md",
       "type": "polity",
-      "title": "赖特（ch13-polity-549）"
+      "title": "赖特"
     },
     {
       "slug": "ch13-polity-550",
@@ -35683,7 +34651,7 @@
       "slug": "ch13-polity-565",
       "path": "units/polities/ch13-polity-565.md",
       "type": "polity",
-      "title": "道格拉斯（ch13-polity-565）"
+      "title": "道格拉斯"
     },
     {
       "slug": "ch13-polity-566",
@@ -35701,7 +34669,7 @@
       "slug": "ch14-polity-476",
       "path": "units/polities/ch14-polity-476.md",
       "type": "polity",
-      "title": "新法兰西（ch14-polity-476）"
+      "title": "新法兰西"
     },
     {
       "slug": "ch14-polity-477",
@@ -35710,16 +34678,10 @@
       "title": "魁北克殖民地（ch14-polity-477）"
     },
     {
-      "slug": "ch14-polity-478",
-      "path": "units/polities/ch14-polity-478.md",
-      "type": "polity",
-      "title": "加拿大自治领（ch14-polity-478）"
-    },
-    {
       "slug": "ch14-polity-480",
       "path": "units/polities/ch14-polity-480.md",
       "type": "polity",
-      "title": "英联邦（ch14-polity-480）"
+      "title": "英联邦"
     },
     {
       "slug": "ch14-polity-482",
@@ -35737,13 +34699,13 @@
       "slug": "ch14-polity-493",
       "path": "units/polities/ch14-polity-493.md",
       "type": "polity",
-      "title": "品牌（ch14-polity-493）"
+      "title": "品牌"
     },
     {
       "slug": "ch14-polity-495",
       "path": "units/polities/ch14-polity-495.md",
       "type": "polity",
-      "title": "课程/学科（ch14-polity-495）"
+      "title": "课程/学科"
     },
     {
       "slug": "ch14-polity-500",
@@ -35780,24 +34742,6 @@
       "path": "units/polities/ch14-polity-505.md",
       "type": "polity",
       "title": "魁北克（ch14-polity-505）"
-    },
-    {
-      "slug": "ch14-polity-506",
-      "path": "units/polities/ch14-polity-506.md",
-      "type": "polity",
-      "title": "新法兰西（ch14-polity-506）"
-    },
-    {
-      "slug": "ch14-polity-507",
-      "path": "units/polities/ch14-polity-507.md",
-      "type": "polity",
-      "title": "加拿大自治领（ch14-polity-507）"
-    },
-    {
-      "slug": "ch14-polity-508",
-      "path": "units/polities/ch14-polity-508.md",
-      "type": "polity",
-      "title": "英联邦（ch14-polity-508）"
     },
     {
       "slug": "ch14-polity-509",
@@ -35884,12 +34828,6 @@
       "title": "加拿大国家博览会（ch14-polity-522）"
     },
     {
-      "slug": "ch14-polity-523",
-      "path": "units/polities/ch14-polity-523.md",
-      "type": "polity",
-      "title": "水晶宫（ch14-polity-523）"
-    },
-    {
       "slug": "ch14-polity-524",
       "path": "units/polities/ch14-polity-524.md",
       "type": "polity",
@@ -35908,16 +34846,10 @@
       "title": "“白人澳大利亚”（ch14-polity-526）"
     },
     {
-      "slug": "ch14-polity-527",
-      "path": "units/polities/ch14-polity-527.md",
-      "type": "polity",
-      "title": "工艺美术运动（ch14-polity-527）"
-    },
-    {
       "slug": "ch14-polity-528",
       "path": "units/polities/ch14-polity-528.md",
       "type": "polity",
-      "title": "新艺术运动（ch14-polity-528）"
+      "title": "新艺术运动"
     },
     {
       "slug": "ch14-polity-529",
@@ -35974,24 +34906,6 @@
       "title": "皇家道尔顿/韦奇伍德（ch14-polity-538）"
     },
     {
-      "slug": "ch15-polity-360",
-      "path": "units/polities/ch15-polity-360.md",
-      "type": "polity",
-      "title": "清帝国（ch15-polity-360）"
-    },
-    {
-      "slug": "ch15-polity-361",
-      "path": "units/polities/ch15-polity-361.md",
-      "type": "polity",
-      "title": "中华民国（ch15-polity-361）"
-    },
-    {
-      "slug": "ch15-polity-364",
-      "path": "units/polities/ch15-polity-364.md",
-      "type": "polity",
-      "title": "奥斯曼帝国（ch15-polity-364）"
-    },
-    {
       "slug": "ch15-polity-371",
       "path": "units/polities/ch15-polity-371.md",
       "type": "polity",
@@ -36002,12 +34916,6 @@
       "path": "units/polities/ch15-polity-372.md",
       "type": "polity",
       "title": "工厂／企业类型（ch15-polity-372）"
-    },
-    {
-      "slug": "ch15-polity-374",
-      "path": "units/polities/ch15-polity-374.md",
-      "type": "polity",
-      "title": "品牌（ch15-polity-374）"
     },
     {
       "slug": "ch15-polity-375",
@@ -36034,12 +34942,6 @@
       "title": "阿根廷共和国（Argentine Republic）"
     },
     {
-      "slug": "ch15-polity-384",
-      "path": "units/polities/ch15-polity-384.md",
-      "type": "polity",
-      "title": "古巴（ch15-polity-384）"
-    },
-    {
       "slug": "ch15-polity-385",
       "path": "units/polities/ch15-polity-385.md",
       "type": "polity",
@@ -36062,12 +34964,6 @@
       "path": "units/polities/ch15-polity-390.md",
       "type": "polity",
       "title": "英属香港（British Hong Kong）"
-    },
-    {
-      "slug": "ch15-polity-393",
-      "path": "units/polities/ch15-polity-393.md",
-      "type": "polity",
-      "title": "清帝国（ch15-polity-393）"
     },
     {
       "slug": "ch15-polity-394",
@@ -36238,28 +35134,10 @@
       "title": "中国风格（ch15-polity-423）"
     },
     {
-      "slug": "ch16-polity-265",
-      "path": "units/polities/ch16-polity-265.md",
-      "type": "polity",
-      "title": "英属印度（ch16-polity-265）"
-    },
-    {
-      "slug": "ch16-polity-269",
-      "path": "units/polities/ch16-polity-269.md",
-      "type": "polity",
-      "title": "南非联邦（ch16-polity-269）"
-    },
-    {
-      "slug": "ch16-polity-271",
-      "path": "units/polities/ch16-polity-271.md",
-      "type": "polity",
-      "title": "荷属东印度（ch16-polity-271）"
-    },
-    {
       "slug": "ch16-polity-276",
       "path": "units/polities/ch16-polity-276.md",
       "type": "polity",
-      "title": "文明（ch16-polity-276）"
+      "title": "文明"
     },
     {
       "slug": "ch16-polity-277",
@@ -36271,7 +35149,7 @@
       "slug": "ch16-polity-281",
       "path": "units/polities/ch16-polity-281.md",
       "type": "polity",
-      "title": "角色/职业（ch16-polity-281）"
+      "title": "角色/职业"
     },
     {
       "slug": "ch16-polity-283",
@@ -36314,18 +35192,6 @@
       "path": "units/polities/ch16-polity-294.md",
       "type": "polity",
       "title": "法属印度支那（French Indochina）"
-    },
-    {
-      "slug": "ch16-polity-295",
-      "path": "units/polities/ch16-polity-295.md",
-      "type": "polity",
-      "title": "暹罗（ch16-polity-295）"
-    },
-    {
-      "slug": "ch16-polity-296",
-      "path": "units/polities/ch16-polity-296.md",
-      "type": "polity",
-      "title": "荷属东印度（ch16-polity-296）"
     },
     {
       "slug": "ch16-polity-297",
@@ -36464,12 +35330,6 @@
       "path": "units/polities/ch16-polity-320.md",
       "type": "polity",
       "title": "耕作制度（ch16-polity-320）"
-    },
-    {
-      "slug": "ch16-polity-321",
-      "path": "units/polities/ch16-polity-321.md",
-      "type": "polity",
-      "title": "新艺术运动（ch16-polity-321）"
     },
     {
       "slug": "ch18-polity-181",
@@ -36715,31 +35575,13 @@
       "slug": "ch18-polity-233",
       "path": "units/polities/ch18-polity-233.md",
       "type": "polity",
-      "title": "装饰艺术（ch18-polity-233）"
+      "title": "装饰艺术"
     },
     {
       "slug": "ch18-polity-234",
       "path": "units/polities/ch18-polity-234.md",
       "type": "polity",
       "title": "艺术世界（ch18-polity-234）"
-    },
-    {
-      "slug": "ch19-polity-196",
-      "path": "units/polities/ch19-polity-196.md",
-      "type": "polity",
-      "title": "奥匈帝国（ch19-polity-196）"
-    },
-    {
-      "slug": "ch19-polity-197",
-      "path": "units/polities/ch19-polity-197.md",
-      "type": "polity",
-      "title": "奥斯曼帝国（ch19-polity-197）"
-    },
-    {
-      "slug": "ch19-polity-202",
-      "path": "units/polities/ch19-polity-202.md",
-      "type": "polity",
-      "title": "美国（ch19-polity-202）"
     },
     {
       "slug": "ch19-polity-206",
@@ -36886,70 +35728,22 @@
       "title": "苏维埃社会主义共和国联盟（ch20-polity-185）"
     },
     {
-      "slug": "ch25-polity-437",
-      "path": "units/polities/ch25-polity-437.md",
-      "type": "polity",
-      "title": "匈牙利王国（ch25-polity-437）"
-    },
-    {
       "slug": "ch25-polity-438",
       "path": "units/polities/ch25-polity-438.md",
       "type": "polity",
       "title": "匈牙利苏维埃共和国（ch25-polity-438）"
     },
     {
-      "slug": "ch25-polity-440",
-      "path": "units/polities/ch25-polity-440.md",
-      "type": "polity",
-      "title": "南斯拉夫王国（ch25-polity-440）"
-    },
-    {
-      "slug": "ch25-polity-443",
-      "path": "units/polities/ch25-polity-443.md",
-      "type": "polity",
-      "title": "奥匈帝国（ch25-polity-443）"
-    },
-    {
-      "slug": "ch25-polity-444",
-      "path": "units/polities/ch25-polity-444.md",
-      "type": "polity",
-      "title": "德意志帝国（ch25-polity-444）"
-    },
-    {
-      "slug": "ch25-polity-445",
-      "path": "units/polities/ch25-polity-445.md",
-      "type": "polity",
-      "title": "俄罗斯帝国（ch25-polity-445）"
-    },
-    {
-      "slug": "ch25-polity-446",
-      "path": "units/polities/ch25-polity-446.md",
-      "type": "polity",
-      "title": "苏联（ch25-polity-446）"
-    },
-    {
-      "slug": "ch28-polity-653",
-      "path": "units/polities/ch28-polity-653.md",
-      "type": "polity",
-      "title": "苏联（ch28-polity-653）"
-    },
-    {
       "slug": "ch28-polity-658",
       "path": "units/polities/ch28-polity-658.md",
       "type": "polity",
-      "title": "新政（ch28-polity-658）"
+      "title": "新政"
     },
     {
       "slug": "ch28-polity-659",
       "path": "units/polities/ch28-polity-659.md",
       "type": "polity",
       "title": "“三个火枪手”（ch28-polity-659）"
-    },
-    {
-      "slug": "ch28-polity-662",
-      "path": "units/polities/ch28-polity-662.md",
-      "type": "polity",
-      "title": "美国（ch28-polity-662）"
     },
     {
       "slug": "ch28-polity-663",
@@ -36962,18 +35756,6 @@
       "path": "units/polities/ch28-polity-664.md",
       "type": "polity",
       "title": "现代主义（ch28-polity-664）"
-    },
-    {
-      "slug": "ch28-polity-666",
-      "path": "units/polities/ch28-polity-666.md",
-      "type": "polity",
-      "title": "装饰艺术（ch28-polity-666）"
-    },
-    {
-      "slug": "ch28-polity-667",
-      "path": "units/polities/ch28-polity-667.md",
-      "type": "polity",
-      "title": "新政（ch28-polity-667）"
     },
     {
       "slug": "ch28-polity-668",
@@ -37012,12 +35794,6 @@
       "title": "克莱斯勒（ch28-polity-674）"
     },
     {
-      "slug": "ch28-polity-675",
-      "path": "units/polities/ch28-polity-675.md",
-      "type": "polity",
-      "title": "西尔斯（ch28-polity-675）"
-    },
-    {
       "slug": "ch28-polity-676",
       "path": "units/polities/ch28-polity-676.md",
       "type": "polity",
@@ -37033,7 +35809,7 @@
       "slug": "ch28-polity-678",
       "path": "units/polities/ch28-polity-678.md",
       "type": "polity",
-      "title": "贝尔·盖迪斯（ch28-polity-678）"
+      "title": "贝尔·盖迪斯"
     },
     {
       "slug": "ch28-polity-679",
@@ -37064,12 +35840,6 @@
       "path": "units/polities/ch28-polity-683.md",
       "type": "polity",
       "title": "拉塞尔·赖特（ch28-polity-683）"
-    },
-    {
-      "slug": "ch28-polity-684",
-      "path": "units/polities/ch28-polity-684.md",
-      "type": "polity",
-      "title": "赖特（ch28-polity-684）"
     },
     {
       "slug": "ch28-polity-685",
@@ -37118,12 +35888,6 @@
       "path": "units/polities/ch28-polity-692.md",
       "type": "polity",
       "title": "库珀（ch28-polity-692）"
-    },
-    {
-      "slug": "ch28-polity-693",
-      "path": "units/polities/ch28-polity-693.md",
-      "type": "polity",
-      "title": "高迪（ch28-polity-693）"
     },
     {
       "slug": "ch28-polity-694",
@@ -37210,12 +35974,6 @@
       "title": "道森（ch28-polity-707）"
     },
     {
-      "slug": "ch28-polity-708",
-      "path": "units/polities/ch28-polity-708.md",
-      "type": "polity",
-      "title": "道格拉斯（ch28-polity-708）"
-    },
-    {
       "slug": "ch28-polity-709",
       "path": "units/polities/ch28-polity-709.md",
       "type": "polity",
@@ -37294,12 +36052,6 @@
       "title": "凡·杜伦（ch28-polity-724）"
     },
     {
-      "slug": "ch28-polity-725",
-      "path": "units/polities/ch28-polity-725.md",
-      "type": "polity",
-      "title": "贝尔·盖迪斯（ch28-polity-725）"
-    },
-    {
       "slug": "ch28-polity-726",
       "path": "units/polities/ch28-polity-726.md",
       "type": "polity",
@@ -37336,12 +36088,6 @@
       "title": "罗斯福（ch28-polity-731）"
     },
     {
-      "slug": "ch29-polity-390",
-      "path": "units/polities/ch29-polity-390.md",
-      "type": "polity",
-      "title": "美国（ch29-polity-390）"
-    },
-    {
       "slug": "ch29-polity-394",
       "path": "units/polities/ch29-polity-394.md",
       "type": "polity",
@@ -37352,12 +36098,6 @@
       "path": "units/polities/ch29-polity-397.md",
       "type": "polity",
       "title": "泛美联盟（ch29-polity-397）"
-    },
-    {
-      "slug": "ch29-polity-400",
-      "path": "units/polities/ch29-polity-400.md",
-      "type": "polity",
-      "title": "文明（ch29-polity-400）"
     },
     {
       "slug": "ch29-polity-401",
@@ -37576,46 +36316,16 @@
       "title": "18（ch29-polity-463）"
     },
     {
-      "slug": "ch36-polity-583",
-      "path": "units/polities/ch36-polity-583.md",
-      "type": "polity",
-      "title": "日本帝国（ch36-polity-583）"
-    },
-    {
-      "slug": "ch36-polity-587",
-      "path": "units/polities/ch36-polity-587.md",
-      "type": "polity",
-      "title": "苏联（ch36-polity-587）"
-    },
-    {
       "slug": "ch36-polity-590",
       "path": "units/polities/ch36-polity-590.md",
       "type": "polity",
       "title": "文化（ch36-polity-590）"
     },
     {
-      "slug": "ch36-polity-593",
-      "path": "units/polities/ch36-polity-593.md",
-      "type": "polity",
-      "title": "角色/职业（ch36-polity-593）"
-    },
-    {
-      "slug": "ch36-polity-594",
-      "path": "units/polities/ch36-polity-594.md",
-      "type": "polity",
-      "title": "品牌（ch36-polity-594）"
-    },
-    {
       "slug": "ch36-polity-597",
       "path": "units/polities/ch36-polity-597.md",
       "type": "polity",
       "title": "商店/零售点（ch36-polity-597）"
-    },
-    {
-      "slug": "ch36-polity-598",
-      "path": "units/polities/ch36-polity-598.md",
-      "type": "polity",
-      "title": "课程/学科（ch36-polity-598）"
     },
     {
       "slug": "ch36-polity-600",
@@ -37780,30 +36490,6 @@
       "title": "《二十一条》（ch36-polity-630）"
     },
     {
-      "slug": "ch37-polity-1075",
-      "path": "units/polities/ch37-polity-1075.md",
-      "type": "polity",
-      "title": "纳粹德国（ch37-polity-1075）"
-    },
-    {
-      "slug": "ch37-polity-1076",
-      "path": "units/polities/ch37-polity-1076.md",
-      "type": "polity",
-      "title": "魏玛共和国（ch37-polity-1076）"
-    },
-    {
-      "slug": "ch37-polity-1079",
-      "path": "units/polities/ch37-polity-1079.md",
-      "type": "polity",
-      "title": "苏联（ch37-polity-1079）"
-    },
-    {
-      "slug": "ch37-polity-1080",
-      "path": "units/polities/ch37-polity-1080.md",
-      "type": "polity",
-      "title": "美国（ch37-polity-1080）"
-    },
-    {
       "slug": "ch37-polity-1081",
       "path": "units/polities/ch37-polity-1081.md",
       "type": "polity",
@@ -37820,12 +36506,6 @@
       "path": "units/polities/ch37-polity-1084.md",
       "type": "polity",
       "title": "波兰共和国（Republic of Poland）"
-    },
-    {
-      "slug": "ch37-polity-1085",
-      "path": "units/polities/ch37-polity-1085.md",
-      "type": "polity",
-      "title": "荷兰王国（ch37-polity-1085）"
     },
     {
       "slug": "ch37-polity-1086",
@@ -37894,22 +36574,10 @@
       "title": "自由法国（ch37-polity-1104）"
     },
     {
-      "slug": "ch37-polity-1106",
-      "path": "units/polities/ch37-polity-1106.md",
-      "type": "polity",
-      "title": "类别（ch37-polity-1106）"
-    },
-    {
       "slug": "ch37-polity-1109",
       "path": "units/polities/ch37-polity-1109.md",
       "type": "polity",
       "title": "时代/分期（ch37-polity-1109）"
-    },
-    {
-      "slug": "ch37-polity-1111",
-      "path": "units/polities/ch37-polity-1111.md",
-      "type": "polity",
-      "title": "角色/阶层（ch37-polity-1111）"
     },
     {
       "slug": "ch37-polity-1112",
@@ -38350,12 +37018,6 @@
       "title": "南京国民政府（Nationalist Government）"
     },
     {
-      "slug": "nazi-germany",
-      "path": "units/polities/nazi-germany.md",
-      "type": "polity",
-      "title": "纳粹德国（Nazi Germany）"
-    },
-    {
       "slug": "nazi-regime",
       "path": "units/polities/nazi-regime.md",
       "type": "polity",
@@ -38596,12 +37258,6 @@
       "title": "建筑测绘（2018-zhu-shuai-century-chinese-design-research-procedure-212）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-336",
-      "path": "units/procedures/2018-zhu-shuai-century-chinese-design-research-procedure-336.md",
-      "type": "procedure",
-      "title": "书籍装帧（2018-zhu-shuai-century-chinese-design-research-procedure-336）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-337",
       "path": "units/procedures/2018-zhu-shuai-century-chinese-design-research-procedure-337.md",
       "type": "procedure",
@@ -38617,13 +37273,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-339",
       "path": "units/procedures/2018-zhu-shuai-century-chinese-design-research-procedure-339.md",
       "type": "procedure",
-      "title": "木刻（2018-zhu-shuai-century-chinese-design-research-procedure-339）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-492",
-      "path": "units/procedures/2018-zhu-shuai-century-chinese-design-research-procedure-492.md",
-      "type": "procedure",
-      "title": "摄影（2018-zhu-shuai-century-chinese-design-research-procedure-492）"
+      "title": "木刻"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-493",
@@ -38653,7 +37303,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-497",
       "path": "units/procedures/2018-zhu-shuai-century-chinese-design-research-procedure-497.md",
       "type": "procedure",
-      "title": "石印（2018-zhu-shuai-century-chinese-design-research-procedure-497）"
+      "title": "石印"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-procedure-498",
@@ -38821,7 +37471,7 @@
       "slug": "ch08-procedure-372",
       "path": "units/procedures/ch08-procedure-372.md",
       "type": "procedure",
-      "title": "家具制造（ch08-procedure-372）"
+      "title": "家具制造"
     },
     {
       "slug": "ch08-procedure-374",
@@ -38833,7 +37483,7 @@
       "slug": "ch08-procedure-376",
       "path": "units/procedures/ch08-procedure-376.md",
       "type": "procedure",
-      "title": "铸字（ch08-procedure-376）"
+      "title": "铸字"
     },
     {
       "slug": "ch08-procedure-378",
@@ -38854,16 +37504,10 @@
       "title": "蒸汽滚筒印刷（ch08-procedure-381）"
     },
     {
-      "slug": "ch08-procedure-382",
-      "path": "units/procedures/ch08-procedure-382.md",
-      "type": "procedure",
-      "title": "平版印刷（ch08-procedure-382）"
-    },
-    {
       "slug": "ch08-procedure-383",
       "path": "units/procedures/ch08-procedure-383.md",
       "type": "procedure",
-      "title": "石版套色印刷（ch08-procedure-383）"
+      "title": "石版套色印刷"
     },
     {
       "slug": "ch08-procedure-385",
@@ -38881,25 +37525,13 @@
       "slug": "ch08-procedure-389",
       "path": "units/procedures/ch08-procedure-389.md",
       "type": "procedure",
-      "title": "铁路建设（ch08-procedure-389）"
+      "title": "铁路建设"
     },
     {
       "slug": "ch08-procedure-390",
       "path": "units/procedures/ch08-procedure-390.md",
       "type": "procedure",
-      "title": "造船（ch08-procedure-390）"
-    },
-    {
-      "slug": "ch11-procedure-050",
-      "path": "units/procedures/ch11-procedure-050.md",
-      "type": "procedure",
-      "title": "石印（ch11-procedure-050）"
-    },
-    {
-      "slug": "ch11-procedure-051",
-      "path": "units/procedures/ch11-procedure-051.md",
-      "type": "procedure",
-      "title": "石版套色印刷（ch11-procedure-051）"
+      "title": "造船"
     },
     {
       "slug": "ch11-procedure-052",
@@ -38932,12 +37564,6 @@
       "title": "长距离配电（ch11-procedure-063）"
     },
     {
-      "slug": "ch11-procedure-067",
-      "path": "units/procedures/ch11-procedure-067.md",
-      "type": "procedure",
-      "title": "造船（ch11-procedure-067）"
-    },
-    {
       "slug": "ch11-procedure-068",
       "path": "units/procedures/ch11-procedure-068.md",
       "type": "procedure",
@@ -38947,19 +37573,19 @@
       "slug": "ch11-procedure-071",
       "path": "units/procedures/ch11-procedure-071.md",
       "type": "procedure",
-      "title": "彩色平版印刷（ch11-procedure-071）"
+      "title": "彩色平版印刷"
     },
     {
       "slug": "ch11-procedure-074",
       "path": "units/procedures/ch11-procedure-074.md",
       "type": "procedure",
-      "title": "刺绣（ch11-procedure-074）"
+      "title": "刺绣"
     },
     {
       "slug": "ch11-procedure-075",
       "path": "units/procedures/ch11-procedure-075.md",
       "type": "procedure",
-      "title": "木雕（ch11-procedure-075）"
+      "title": "木雕"
     },
     {
       "slug": "ch12-procedure-312",
@@ -38968,22 +37594,10 @@
       "title": "蜡染（ch12-procedure-312）"
     },
     {
-      "slug": "ch12-procedure-313",
-      "path": "units/procedures/ch12-procedure-313.md",
-      "type": "procedure",
-      "title": "刺绣（ch12-procedure-313）"
-    },
-    {
       "slug": "ch12-procedure-314",
       "path": "units/procedures/ch12-procedure-314.md",
       "type": "procedure",
       "title": "平板石印（ch12-procedure-314）"
-    },
-    {
-      "slug": "ch12-procedure-316",
-      "path": "units/procedures/ch12-procedure-316.md",
-      "type": "procedure",
-      "title": "书籍装帧（ch12-procedure-316）"
     },
     {
       "slug": "ch12-procedure-320",
@@ -38998,16 +37612,10 @@
       "title": "家庭生产（ch13-procedure-458）"
     },
     {
-      "slug": "ch13-procedure-463",
-      "path": "units/procedures/ch13-procedure-463.md",
-      "type": "procedure",
-      "title": "平版印刷（ch13-procedure-463）"
-    },
-    {
       "slug": "ch13-procedure-465",
       "path": "units/procedures/ch13-procedure-465.md",
       "type": "procedure",
-      "title": "木版印刷（ch13-procedure-465）"
+      "title": "木版印刷"
     },
     {
       "slug": "ch13-procedure-466",
@@ -39019,7 +37627,7 @@
       "slug": "ch13-procedure-468",
       "path": "units/procedures/ch13-procedure-468.md",
       "type": "procedure",
-      "title": "网版印刷（ch13-procedure-468）"
+      "title": "网版印刷"
     },
     {
       "slug": "ch13-procedure-469",
@@ -39037,7 +37645,7 @@
       "slug": "ch13-procedure-471",
       "path": "units/procedures/ch13-procedure-471.md",
       "type": "procedure",
-      "title": "整行铸排（ch13-procedure-471）"
+      "title": "整行铸排"
     },
     {
       "slug": "ch13-procedure-472",
@@ -39064,16 +37672,10 @@
       "title": "法国釉下彩（ch13-procedure-475）"
     },
     {
-      "slug": "ch13-procedure-476",
-      "path": "units/procedures/ch13-procedure-476.md",
-      "type": "procedure",
-      "title": "刺绣（ch13-procedure-476）"
-    },
-    {
       "slug": "ch13-procedure-477",
       "path": "units/procedures/ch13-procedure-477.md",
       "type": "procedure",
-      "title": "书籍装订（ch13-procedure-477）"
+      "title": "书籍装订"
     },
     {
       "slug": "ch13-procedure-479",
@@ -39088,12 +37690,6 @@
       "title": "罐藏（ch13-procedure-481）"
     },
     {
-      "slug": "ch14-procedure-394",
-      "path": "units/procedures/ch14-procedure-394.md",
-      "type": "procedure",
-      "title": "造船（ch14-procedure-394）"
-    },
-    {
       "slug": "ch14-procedure-395",
       "path": "units/procedures/ch14-procedure-395.md",
       "type": "procedure",
@@ -39103,31 +37699,13 @@
       "slug": "ch14-procedure-401",
       "path": "units/procedures/ch14-procedure-401.md",
       "type": "procedure",
-      "title": "木刻版画（ch14-procedure-401）"
+      "title": "木刻版画"
     },
     {
       "slug": "ch14-procedure-402",
       "path": "units/procedures/ch14-procedure-402.md",
       "type": "procedure",
       "title": "线雕/白线雕（ch14-procedure-402）"
-    },
-    {
-      "slug": "ch14-procedure-403",
-      "path": "units/procedures/ch14-procedure-403.md",
-      "type": "procedure",
-      "title": "平版印刷（ch14-procedure-403）"
-    },
-    {
-      "slug": "ch14-procedure-404",
-      "path": "units/procedures/ch14-procedure-404.md",
-      "type": "procedure",
-      "title": "网版印刷（ch14-procedure-404）"
-    },
-    {
-      "slug": "ch14-procedure-406",
-      "path": "units/procedures/ch14-procedure-406.md",
-      "type": "procedure",
-      "title": "铸字（ch14-procedure-406）"
     },
     {
       "slug": "ch14-procedure-408",
@@ -39163,7 +37741,7 @@
       "slug": "ch15-procedure-259",
       "path": "units/procedures/ch15-procedure-259.md",
       "type": "procedure",
-      "title": "石版印刷（ch15-procedure-259）"
+      "title": "石版印刷"
     },
     {
       "slug": "ch15-procedure-261",
@@ -39188,12 +37766,6 @@
       "path": "units/procedures/ch15-procedure-269.md",
       "type": "procedure",
       "title": "广告、标签与包装设计（ch15-procedure-269）"
-    },
-    {
-      "slug": "ch15-procedure-278",
-      "path": "units/procedures/ch15-procedure-278.md",
-      "type": "procedure",
-      "title": "造船（ch15-procedure-278）"
     },
     {
       "slug": "ch15-procedure-279",
@@ -39226,28 +37798,10 @@
       "title": "织毯（ch15-procedure-286）"
     },
     {
-      "slug": "ch15-procedure-290",
-      "path": "units/procedures/ch15-procedure-290.md",
-      "type": "procedure",
-      "title": "铁路建设（ch15-procedure-290）"
-    },
-    {
       "slug": "ch16-procedure-210",
       "path": "units/procedures/ch16-procedure-210.md",
       "type": "procedure",
       "title": "火车头制造（ch16-procedure-210）"
-    },
-    {
-      "slug": "ch16-procedure-213",
-      "path": "units/procedures/ch16-procedure-213.md",
-      "type": "procedure",
-      "title": "木雕（ch16-procedure-213）"
-    },
-    {
-      "slug": "ch16-procedure-217",
-      "path": "units/procedures/ch16-procedure-217.md",
-      "type": "procedure",
-      "title": "刺绣（ch16-procedure-217）"
     },
     {
       "slug": "ch16-procedure-218",
@@ -39259,7 +37813,7 @@
       "slug": "ch16-procedure-222",
       "path": "units/procedures/ch16-procedure-222.md",
       "type": "procedure",
-      "title": "制陶（ch16-procedure-222）"
+      "title": "制陶"
     },
     {
       "slug": "ch16-procedure-223",
@@ -39286,12 +37840,6 @@
       "title": "铜版画/金属雕刻（ch16-procedure-228）"
     },
     {
-      "slug": "ch16-procedure-229",
-      "path": "units/procedures/ch16-procedure-229.md",
-      "type": "procedure",
-      "title": "木版印刷（ch16-procedure-229）"
-    },
-    {
       "slug": "ch16-procedure-231",
       "path": "units/procedures/ch16-procedure-231.md",
       "type": "procedure",
@@ -39310,22 +37858,10 @@
       "title": "钻石/黄金开采（ch16-procedure-233）"
     },
     {
-      "slug": "ch18-procedure-120",
-      "path": "units/procedures/ch18-procedure-120.md",
-      "type": "procedure",
-      "title": "石版印刷（ch18-procedure-120）"
-    },
-    {
-      "slug": "ch18-procedure-122",
-      "path": "units/procedures/ch18-procedure-122.md",
-      "type": "procedure",
-      "title": "拼贴（ch18-procedure-122）"
-    },
-    {
       "slug": "ch18-procedure-129",
       "path": "units/procedures/ch18-procedure-129.md",
       "type": "procedure",
-      "title": "海报设计（ch18-procedure-129）"
+      "title": "海报设计"
     },
     {
       "slug": "ch18-procedure-135",
@@ -39337,7 +37873,7 @@
       "slug": "ch19-procedure-164",
       "path": "units/procedures/ch19-procedure-164.md",
       "type": "procedure",
-      "title": "飞机制造（ch19-procedure-164）"
+      "title": "飞机制造"
     },
     {
       "slug": "ch19-procedure-167",
@@ -39352,22 +37888,10 @@
       "title": "堑壕战（ch19-procedure-172）"
     },
     {
-      "slug": "ch19-procedure-174",
-      "path": "units/procedures/ch19-procedure-174.md",
-      "type": "procedure",
-      "title": "宣传（ch19-procedure-174）"
-    },
-    {
       "slug": "ch19-procedure-175",
       "path": "units/procedures/ch19-procedure-175.md",
       "type": "procedure",
       "title": "坦克、机枪、深水炸弹（ch19-procedure-175）"
-    },
-    {
-      "slug": "ch20-procedure-117",
-      "path": "units/procedures/ch20-procedure-117.md",
-      "type": "procedure",
-      "title": "彩色平版印刷（ch20-procedure-117）"
     },
     {
       "slug": "ch20-procedure-118",
@@ -39415,13 +37939,7 @@
       "slug": "ch25-procedure-361",
       "path": "units/procedures/ch25-procedure-361.md",
       "type": "procedure",
-      "title": "广告摄影（ch25-procedure-361）"
-    },
-    {
-      "slug": "ch25-procedure-363",
-      "path": "units/procedures/ch25-procedure-363.md",
-      "type": "procedure",
-      "title": "书籍装订（ch25-procedure-363）"
+      "title": "广告摄影"
     },
     {
       "slug": "ch25-procedure-364",
@@ -39433,31 +37951,7 @@
       "slug": "ch25-procedure-366",
       "path": "units/procedures/ch25-procedure-366.md",
       "type": "procedure",
-      "title": "照片蒙太奇（ch25-procedure-366）"
-    },
-    {
-      "slug": "ch25-procedure-368",
-      "path": "units/procedures/ch25-procedure-368.md",
-      "type": "procedure",
-      "title": "木刻（ch25-procedure-368）"
-    },
-    {
-      "slug": "ch25-procedure-370",
-      "path": "units/procedures/ch25-procedure-370.md",
-      "type": "procedure",
-      "title": "展览设计（ch25-procedure-370）"
-    },
-    {
-      "slug": "ch25-procedure-377",
-      "path": "units/procedures/ch25-procedure-377.md",
-      "type": "procedure",
-      "title": "城市规划（ch25-procedure-377）"
-    },
-    {
-      "slug": "ch28-procedure-584",
-      "path": "units/procedures/ch28-procedure-584.md",
-      "type": "procedure",
-      "title": "风洞试验（ch28-procedure-584）"
+      "title": "照片蒙太奇"
     },
     {
       "slug": "ch28-procedure-586",
@@ -39484,28 +37978,10 @@
       "title": "预制卫浴单元（ch28-procedure-594）"
     },
     {
-      "slug": "ch28-procedure-597",
-      "path": "units/procedures/ch28-procedure-597.md",
-      "type": "procedure",
-      "title": "凸版印刷（ch28-procedure-597）"
-    },
-    {
-      "slug": "ch28-procedure-598",
-      "path": "units/procedures/ch28-procedure-598.md",
-      "type": "procedure",
-      "title": "整行铸排（ch28-procedure-598）"
-    },
-    {
       "slug": "ch28-procedure-600",
       "path": "units/procedures/ch28-procedure-600.md",
       "type": "procedure",
       "title": "蒙太奇/拼贴（ch28-procedure-600）"
-    },
-    {
-      "slug": "ch28-procedure-601",
-      "path": "units/procedures/ch28-procedure-601.md",
-      "type": "procedure",
-      "title": "广告摄影（ch28-procedure-601）"
     },
     {
       "slug": "ch28-procedure-602",
@@ -39520,46 +37996,10 @@
       "title": "橱窗设计（ch28-procedure-603）"
     },
     {
-      "slug": "ch28-procedure-604",
-      "path": "units/procedures/ch28-procedure-604.md",
-      "type": "procedure",
-      "title": "展览设计（ch28-procedure-604）"
-    },
-    {
-      "slug": "ch28-procedure-607",
-      "path": "units/procedures/ch28-procedure-607.md",
-      "type": "procedure",
-      "title": "字体设计（ch28-procedure-607）"
-    },
-    {
-      "slug": "ch29-procedure-300",
-      "path": "units/procedures/ch29-procedure-300.md",
-      "type": "procedure",
-      "title": "平版印刷（ch29-procedure-300）"
-    },
-    {
-      "slug": "ch29-procedure-301",
-      "path": "units/procedures/ch29-procedure-301.md",
-      "type": "procedure",
-      "title": "丝网印刷（ch29-procedure-301）"
-    },
-    {
-      "slug": "ch29-procedure-302",
-      "path": "units/procedures/ch29-procedure-302.md",
-      "type": "procedure",
-      "title": "木刻版画（ch29-procedure-302）"
-    },
-    {
       "slug": "ch29-procedure-303",
       "path": "units/procedures/ch29-procedure-303.md",
       "type": "procedure",
       "title": "亚麻油毡浮雕版（ch29-procedure-303）"
-    },
-    {
-      "slug": "ch29-procedure-304",
-      "path": "units/procedures/ch29-procedure-304.md",
-      "type": "procedure",
-      "title": "凹版印刷（ch29-procedure-304）"
     },
     {
       "slug": "ch29-procedure-305",
@@ -39574,22 +38014,10 @@
       "title": "喷枪绘画（ch29-procedure-306）"
     },
     {
-      "slug": "ch29-procedure-307",
-      "path": "units/procedures/ch29-procedure-307.md",
-      "type": "procedure",
-      "title": "照片蒙太奇（ch29-procedure-307）"
-    },
-    {
       "slug": "ch29-procedure-308",
       "path": "units/procedures/ch29-procedure-308.md",
       "type": "procedure",
       "title": "弯木加工（ch29-procedure-308）"
-    },
-    {
-      "slug": "ch29-procedure-309",
-      "path": "units/procedures/ch29-procedure-309.md",
-      "type": "procedure",
-      "title": "家具制造（ch29-procedure-309）"
     },
     {
       "slug": "ch29-procedure-311",
@@ -39602,12 +38030,6 @@
       "path": "units/procedures/ch29-procedure-313.md",
       "type": "procedure",
       "title": "汽车装配（ch29-procedure-313）"
-    },
-    {
-      "slug": "ch29-procedure-314",
-      "path": "units/procedures/ch29-procedure-314.md",
-      "type": "procedure",
-      "title": "造船（ch29-procedure-314）"
     },
     {
       "slug": "ch29-procedure-316",
@@ -39634,12 +38056,6 @@
       "title": "工业化、城市化（ch29-procedure-324）"
     },
     {
-      "slug": "ch33-procedure-106",
-      "path": "units/procedures/ch33-procedure-106.md",
-      "type": "procedure",
-      "title": "平版印刷（ch33-procedure-106）"
-    },
-    {
       "slug": "ch33-procedure-108",
       "path": "units/procedures/ch33-procedure-108.md",
       "type": "procedure",
@@ -39652,40 +38068,16 @@
       "title": "莳绘（ch36-procedure-502）"
     },
     {
-      "slug": "ch36-procedure-504",
-      "path": "units/procedures/ch36-procedure-504.md",
-      "type": "procedure",
-      "title": "制陶（ch36-procedure-504）"
-    },
-    {
       "slug": "ch36-procedure-505",
       "path": "units/procedures/ch36-procedure-505.md",
       "type": "procedure",
       "title": "木工/家具制造（ch36-procedure-505）"
     },
     {
-      "slug": "ch36-procedure-506",
-      "path": "units/procedures/ch36-procedure-506.md",
-      "type": "procedure",
-      "title": "石版印刷（ch36-procedure-506）"
-    },
-    {
-      "slug": "ch36-procedure-507",
-      "path": "units/procedures/ch36-procedure-507.md",
-      "type": "procedure",
-      "title": "平版印刷（ch36-procedure-507）"
-    },
-    {
       "slug": "ch36-procedure-508",
       "path": "units/procedures/ch36-procedure-508.md",
       "type": "procedure",
       "title": "轮转凹版印刷（ch36-procedure-508）"
-    },
-    {
-      "slug": "ch36-procedure-509",
-      "path": "units/procedures/ch36-procedure-509.md",
-      "type": "procedure",
-      "title": "凹版印刷（ch36-procedure-509）"
     },
     {
       "slug": "ch36-procedure-510",
@@ -39698,18 +38090,6 @@
       "path": "units/procedures/ch36-procedure-512.md",
       "type": "procedure",
       "title": "日文排字（ch36-procedure-512）"
-    },
-    {
-      "slug": "ch36-procedure-513",
-      "path": "units/procedures/ch36-procedure-513.md",
-      "type": "procedure",
-      "title": "造船（ch36-procedure-513）"
-    },
-    {
-      "slug": "ch36-procedure-516",
-      "path": "units/procedures/ch36-procedure-516.md",
-      "type": "procedure",
-      "title": "飞机制造（ch36-procedure-516）"
     },
     {
       "slug": "ch36-procedure-517",
@@ -39760,34 +38140,10 @@
       "title": "蒙太奇（ch37-procedure-947）"
     },
     {
-      "slug": "ch37-procedure-948",
-      "path": "units/procedures/ch37-procedure-948.md",
-      "type": "procedure",
-      "title": "丝网印刷（ch37-procedure-948）"
-    },
-    {
-      "slug": "ch37-procedure-949",
-      "path": "units/procedures/ch37-procedure-949.md",
-      "type": "procedure",
-      "title": "平版印刷（ch37-procedure-949）"
-    },
-    {
       "slug": "ch37-procedure-950",
       "path": "units/procedures/ch37-procedure-950.md",
       "type": "procedure",
       "title": "秘密印刷（ch37-procedure-950）"
-    },
-    {
-      "slug": "ch37-procedure-952",
-      "path": "units/procedures/ch37-procedure-952.md",
-      "type": "procedure",
-      "title": "海报设计（ch37-procedure-952）"
-    },
-    {
-      "slug": "ch37-procedure-953",
-      "path": "units/procedures/ch37-procedure-953.md",
-      "type": "procedure",
-      "title": "展览设计（ch37-procedure-953）"
     },
     {
       "slug": "ch37-procedure-957",
@@ -39818,12 +38174,6 @@
       "path": "units/procedures/ch37-procedure-966.md",
       "type": "procedure",
       "title": "闪电战（ch37-procedure-966）"
-    },
-    {
-      "slug": "ch37-procedure-967",
-      "path": "units/procedures/ch37-procedure-967.md",
-      "type": "procedure",
-      "title": "宣传（ch37-procedure-967）"
     },
     {
       "slug": "close-reading",
@@ -39962,12 +38312,6 @@
       "path": "units/procedures/ethnographic-techniques.md",
       "type": "procedure",
       "title": "民族志方法（ethnographic techniques）"
-    },
-    {
-      "slug": "ethnography",
-      "path": "units/procedures/ethnography.md",
-      "type": "procedure",
-      "title": "民族志方法（ethnography）"
     },
     {
       "slug": "exhibition-design",
@@ -40462,12 +38806,6 @@
       "title": "形式综合法（synthesis of form）"
     },
     {
-      "slug": "system-design-method",
-      "path": "units/procedures/system-design-method.md",
-      "type": "procedure",
-      "title": "系统设计方法（system design method）"
-    },
-    {
       "slug": "systematic-design",
       "path": "units/procedures/systematic-design.md",
       "type": "procedure",
@@ -40732,12 +39070,6 @@
       "title": "《出版物的封面》（2018-zhu-shuai-century-chinese-design-research-publication-136）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-publication-137",
-      "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-137.md",
-      "type": "publication",
-      "title": "《东方杂志》（2018-zhu-shuai-century-chinese-design-research-publication-137）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-138",
       "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-138.md",
       "type": "publication",
@@ -40789,7 +39121,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-146",
       "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-146.md",
       "type": "publication",
-      "title": "《申报》（2018-zhu-shuai-century-chinese-design-research-publication-146）"
+      "title": "《申报》"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-147",
@@ -41083,7 +39415,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-434",
       "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-434.md",
       "type": "publication",
-      "title": "《点石斋画报》（2018-zhu-shuai-century-chinese-design-research-publication-434）"
+      "title": "《点石斋画报》"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-435",
@@ -41188,12 +39520,6 @@
       "title": "《半农谈影》（2018-zhu-shuai-century-chinese-design-research-publication-452）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-publication-453",
-      "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-453.md",
-      "type": "publication",
-      "title": "《新青年》（2018-zhu-shuai-century-chinese-design-research-publication-453）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-454",
       "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-454.md",
       "type": "publication",
@@ -41252,12 +39578,6 @@
       "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-463.md",
       "type": "publication",
       "title": "《摄影小史》（2018-zhu-shuai-century-chinese-design-research-publication-463）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-publication-464",
-      "path": "units/publications/2018-zhu-shuai-century-chinese-design-research-publication-464.md",
-      "type": "publication",
-      "title": "《机械复制时代的艺术作品》（2018-zhu-shuai-century-chinese-design-research-publication-464）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-publication-465",
@@ -41989,7 +40309,7 @@
       "slug": "ch08-publication-253",
       "path": "units/publications/ch08-publication-253.md",
       "type": "publication",
-      "title": "《四足动物通史》（ch08-publication-253）"
+      "title": "《四足动物通史》"
     },
     {
       "slug": "ch08-publication-254",
@@ -42196,12 +40516,6 @@
       "title": "《高王牌》（ch12-publication-237）"
     },
     {
-      "slug": "ch12-publication-238",
-      "path": "units/publications/ch12-publication-238.md",
-      "type": "publication",
-      "title": "《工作室》（ch12-publication-238）"
-    },
-    {
       "slug": "ch12-publication-242",
       "path": "units/publications/ch12-publication-242.md",
       "type": "publication",
@@ -42229,19 +40543,13 @@
       "slug": "ch12-publication-247",
       "path": "units/publications/ch12-publication-247.md",
       "type": "publication",
-      "title": "《德国艺术与装饰》（ch12-publication-247）"
+      "title": "《德国艺术与装饰》"
     },
     {
       "slug": "ch12-publication-248",
       "path": "units/publications/ch12-publication-248.md",
       "type": "publication",
       "title": "《室内设计杂志》（ch12-publication-248）"
-    },
-    {
-      "slug": "ch12-publication-249",
-      "path": "units/publications/ch12-publication-249.md",
-      "type": "publication",
-      "title": "《现代建筑》（ch12-publication-249）"
     },
     {
       "slug": "ch12-publication-250",
@@ -42262,12 +40570,6 @@
       "title": "《装饰字体指导》（ch12-publication-252）"
     },
     {
-      "slug": "ch12-publication-253",
-      "path": "units/publications/ch12-publication-253.md",
-      "type": "publication",
-      "title": "《威尼斯之石》（ch12-publication-253）"
-    },
-    {
       "slug": "ch12-publication-254",
       "path": "units/publications/ch12-publication-254.md",
       "type": "publication",
@@ -42278,12 +40580,6 @@
       "path": "units/publications/ch12-publication-255.md",
       "type": "publication",
       "title": "《自由趋势》（ch12-publication-255）"
-    },
-    {
-      "slug": "ch12-publication-256",
-      "path": "units/publications/ch12-publication-256.md",
-      "type": "publication",
-      "title": "《生活》（ch12-publication-256）"
     },
     {
       "slug": "ch12-publication-257",
@@ -42412,12 +40708,6 @@
       "title": "《装饰艺术》（ch13-publication-405）"
     },
     {
-      "slug": "ch13-publication-406",
-      "path": "units/publications/ch13-publication-406.md",
-      "type": "publication",
-      "title": "《德国艺术与装饰》（ch13-publication-406）"
-    },
-    {
       "slug": "ch13-publication-407",
       "path": "units/publications/ch13-publication-407.md",
       "type": "publication",
@@ -42448,12 +40738,6 @@
       "title": "《民族报》（ch13-publication-411）"
     },
     {
-      "slug": "ch13-publication-412",
-      "path": "units/publications/ch13-publication-412.md",
-      "type": "publication",
-      "title": "《四足动物通史》（ch13-publication-412）"
-    },
-    {
       "slug": "ch13-publication-413",
       "path": "units/publications/ch13-publication-413.md",
       "type": "publication",
@@ -42481,7 +40765,7 @@
       "slug": "ch13-publication-417",
       "path": "units/publications/ch13-publication-417.md",
       "type": "publication",
-      "title": "《时尚芭莎》（ch13-publication-417）"
+      "title": "《时尚芭莎》"
     },
     {
       "slug": "ch13-publication-418",
@@ -42512,12 +40796,6 @@
       "path": "units/publications/ch13-publication-422.md",
       "type": "publication",
       "title": "《格里森画室伴侣》（ch13-publication-422）"
-    },
-    {
-      "slug": "ch13-publication-423",
-      "path": "units/publications/ch13-publication-423.md",
-      "type": "publication",
-      "title": "《伦敦新闻画报》（ch13-publication-423）"
     },
     {
       "slug": "ch13-publication-424",
@@ -42772,12 +41050,6 @@
       "title": "《加拿大杂志》（ch14-publication-330）"
     },
     {
-      "slug": "ch14-publication-331",
-      "path": "units/publications/ch14-publication-331.md",
-      "type": "publication",
-      "title": "《伦敦新闻画报》（ch14-publication-331）"
-    },
-    {
       "slug": "ch14-publication-332",
       "path": "units/publications/ch14-publication-332.md",
       "type": "publication",
@@ -42830,12 +41102,6 @@
       "path": "units/publications/ch14-publication-340.md",
       "type": "publication",
       "title": "《书籍装饰插图》（ch14-publication-340）"
-    },
-    {
-      "slug": "ch14-publication-341",
-      "path": "units/publications/ch14-publication-341.md",
-      "type": "publication",
-      "title": "《工作室》（ch14-publication-341）"
     },
     {
       "slug": "ch14-publication-342",
@@ -43147,7 +41413,7 @@
       "slug": "ch15-publication-210",
       "path": "units/publications/ch15-publication-210.md",
       "type": "publication",
-      "title": "《现代评论》（ch15-publication-210）"
+      "title": "《现代评论》"
     },
     {
       "slug": "ch15-publication-211",
@@ -43159,7 +41425,7 @@
       "slug": "ch15-publication-212",
       "path": "units/publications/ch15-publication-212.md",
       "type": "publication",
-      "title": "《图画周刊》（ch15-publication-212）"
+      "title": "《图画周刊》"
     },
     {
       "slug": "ch15-publication-213",
@@ -43225,7 +41491,7 @@
       "slug": "ch15-publication-229",
       "path": "units/publications/ch15-publication-229.md",
       "type": "publication",
-      "title": "《时尚》（ch15-publication-229）"
+      "title": "《时尚》"
     },
     {
       "slug": "ch15-publication-230",
@@ -43270,28 +41536,10 @@
       "title": "《太阳》（ch15-publication-236）"
     },
     {
-      "slug": "ch15-publication-237",
-      "path": "units/publications/ch15-publication-237.md",
-      "type": "publication",
-      "title": "《伦敦新闻画报》（ch15-publication-237）"
-    },
-    {
-      "slug": "ch15-publication-238",
-      "path": "units/publications/ch15-publication-238.md",
-      "type": "publication",
-      "title": "《申报》（ch15-publication-238）"
-    },
-    {
       "slug": "ch15-publication-239",
       "path": "units/publications/ch15-publication-239.md",
       "type": "publication",
       "title": "《寰瀛画报》（ch15-publication-239）"
-    },
-    {
-      "slug": "ch15-publication-240",
-      "path": "units/publications/ch15-publication-240.md",
-      "type": "publication",
-      "title": "《点石斋画报》（ch15-publication-240）"
     },
     {
       "slug": "ch15-publication-241",
@@ -43342,16 +41590,10 @@
       "title": "《伊朗伟大运动》（ch15-publication-249）"
     },
     {
-      "slug": "ch15-publication-250",
-      "path": "units/publications/ch15-publication-250.md",
-      "type": "publication",
-      "title": "《南京条约》（ch15-publication-250）"
-    },
-    {
       "slug": "ch15-publication-251",
       "path": "units/publications/ch15-publication-251.md",
       "type": "publication",
-      "title": "《马关条约》（ch15-publication-251）"
+      "title": "《马关条约》"
     },
     {
       "slug": "ch15-publication-253",
@@ -43441,13 +41683,7 @@
       "slug": "ch16-publication-194",
       "path": "units/publications/ch16-publication-194.md",
       "type": "publication",
-      "title": "《伦敦时报》（ch16-publication-194）"
-    },
-    {
-      "slug": "ch16-publication-195",
-      "path": "units/publications/ch16-publication-195.md",
-      "type": "publication",
-      "title": "《伦敦新闻画报》（ch16-publication-195）"
+      "title": "《伦敦时报》"
     },
     {
       "slug": "ch16-publication-196",
@@ -43480,22 +41716,10 @@
       "title": "《西线无战事》（ch19-publication-117）"
     },
     {
-      "slug": "ch19-publication-118",
-      "path": "units/publications/ch19-publication-118.md",
-      "type": "publication",
-      "title": "《伦敦时报》（ch19-publication-118）"
-    },
-    {
       "slug": "ch25-publication-197",
       "path": "units/publications/ch25-publication-197.md",
       "type": "publication",
       "title": "《小型艺术》（ch25-publication-197）"
-    },
-    {
-      "slug": "ch25-publication-199",
-      "path": "units/publications/ch25-publication-199.md",
-      "type": "publication",
-      "title": "《新精神》（ch25-publication-199）"
     },
     {
       "slug": "ch25-publication-200",
@@ -43646,12 +41870,6 @@
       "path": "units/publications/ch25-publication-225.md",
       "type": "publication",
       "title": "《新版式设计》（ch25-publication-225）"
-    },
-    {
-      "slug": "ch25-publication-226",
-      "path": "units/publications/ch25-publication-226.md",
-      "type": "publication",
-      "title": "《左翼艺术》（ch25-publication-226）"
     },
     {
       "slug": "ch25-publication-227",
@@ -43966,12 +42184,6 @@
       "title": "《现代美国设计》（ch28-publication-524）"
     },
     {
-      "slug": "ch28-publication-525",
-      "path": "units/publications/ch28-publication-525.md",
-      "type": "publication",
-      "title": "《地平线》（ch28-publication-525）"
-    },
-    {
       "slug": "ch28-publication-526",
       "path": "units/publications/ch28-publication-526.md",
       "type": "publication",
@@ -44056,34 +42268,16 @@
       "title": "《空中奇幻故事》（ch28-publication-540）"
     },
     {
-      "slug": "ch28-publication-541",
-      "path": "units/publications/ch28-publication-541.md",
-      "type": "publication",
-      "title": "《时尚》（ch28-publication-541）"
-    },
-    {
-      "slug": "ch28-publication-542",
-      "path": "units/publications/ch28-publication-542.md",
-      "type": "publication",
-      "title": "《时尚芭莎》（ch28-publication-542）"
-    },
-    {
       "slug": "ch28-publication-544",
       "path": "units/publications/ch28-publication-544.md",
       "type": "publication",
-      "title": "《星期六晚邮报》（ch28-publication-544）"
-    },
-    {
-      "slug": "ch28-publication-545",
-      "path": "units/publications/ch28-publication-545.md",
-      "type": "publication",
-      "title": "《生活》（ch28-publication-545）"
+      "title": "《星期六晚邮报》"
     },
     {
       "slug": "ch28-publication-546",
       "path": "units/publications/ch28-publication-546.md",
       "type": "publication",
-      "title": "《财富》（ch28-publication-546）"
+      "title": "《财富》"
     },
     {
       "slug": "ch28-publication-547",
@@ -44101,7 +42295,7 @@
       "slug": "ch28-publication-549",
       "path": "units/publications/ch28-publication-549.md",
       "type": "publication",
-      "title": "《名利场》（ch28-publication-549）"
+      "title": "《名利场》"
     },
     {
       "slug": "ch28-publication-550",
@@ -44302,12 +42496,6 @@
       "title": "《波希米亚》（ch29-publication-126）"
     },
     {
-      "slug": "ch29-publication-127",
-      "path": "units/publications/ch29-publication-127.md",
-      "type": "publication",
-      "title": "《伦敦新闻画报》（ch29-publication-127）"
-    },
-    {
       "slug": "ch29-publication-128",
       "path": "units/publications/ch29-publication-128.md",
       "type": "publication",
@@ -44326,12 +42514,6 @@
       "title": "《讨论》（ch29-publication-130）"
     },
     {
-      "slug": "ch29-publication-131",
-      "path": "units/publications/ch29-publication-131.md",
-      "type": "publication",
-      "title": "《海报》（ch29-publication-131）"
-    },
-    {
       "slug": "ch29-publication-132",
       "path": "units/publications/ch29-publication-132.md",
       "type": "publication",
@@ -44344,34 +42526,10 @@
       "title": "《前进杂志》（ch29-publication-133）"
     },
     {
-      "slug": "ch29-publication-134",
-      "path": "units/publications/ch29-publication-134.md",
-      "type": "publication",
-      "title": "《时尚芭莎》（ch29-publication-134）"
-    },
-    {
-      "slug": "ch29-publication-135",
-      "path": "units/publications/ch29-publication-135.md",
-      "type": "publication",
-      "title": "《纽约客》（ch29-publication-135）"
-    },
-    {
-      "slug": "ch29-publication-136",
-      "path": "units/publications/ch29-publication-136.md",
-      "type": "publication",
-      "title": "《生活》（ch29-publication-136）"
-    },
-    {
       "slug": "ch29-publication-137",
       "path": "units/publications/ch29-publication-137.md",
       "type": "publication",
       "title": "《科利尔》（ch29-publication-137）"
-    },
-    {
-      "slug": "ch29-publication-138",
-      "path": "units/publications/ch29-publication-138.md",
-      "type": "publication",
-      "title": "《名利场》（ch29-publication-138）"
     },
     {
       "slug": "ch29-publication-139",
@@ -44444,12 +42602,6 @@
       "path": "units/publications/ch29-publication-150.md",
       "type": "publication",
       "title": "《阿胡维佐特之子》（ch29-publication-150）"
-    },
-    {
-      "slug": "ch29-publication-151",
-      "path": "units/publications/ch29-publication-151.md",
-      "type": "publication",
-      "title": "《现代评论》（ch29-publication-151）"
     },
     {
       "slug": "ch29-publication-152",
@@ -44612,12 +42764,6 @@
       "path": "units/publications/ch29-publication-179.md",
       "type": "publication",
       "title": "《照明者：国际先锋评论》（ch29-publication-179）"
-    },
-    {
-      "slug": "ch29-publication-180",
-      "path": "units/publications/ch29-publication-180.md",
-      "type": "publication",
-      "title": "《地平线》（ch29-publication-180）"
     },
     {
       "slug": "ch29-publication-181",
@@ -45148,12 +43294,6 @@
       "title": "《工业艺术指南》（ch36-publication-433）"
     },
     {
-      "slug": "ch36-publication-434",
-      "path": "units/publications/ch36-publication-434.md",
-      "type": "publication",
-      "title": "《工业艺术新闻》（ch36-publication-434）"
-    },
-    {
       "slug": "ch36-publication-435",
       "path": "units/publications/ch36-publication-435.md",
       "type": "publication",
@@ -45200,12 +43340,6 @@
       "path": "units/publications/ch36-publication-442.md",
       "type": "publication",
       "title": "《书籍之窗》（ch36-publication-442）"
-    },
-    {
-      "slug": "ch36-publication-443",
-      "path": "units/publications/ch36-publication-443.md",
-      "type": "publication",
-      "title": "《海报》（ch36-publication-443）"
     },
     {
       "slug": "ch36-publication-444",
@@ -45490,12 +43624,6 @@
       "title": "《金星》（ch36-publication-491）"
     },
     {
-      "slug": "ch36-publication-493",
-      "path": "units/publications/ch36-publication-493.md",
-      "type": "publication",
-      "title": "《马关条约》（ch36-publication-493）"
-    },
-    {
       "slug": "ch36-publication-494",
       "path": "units/publications/ch36-publication-494.md",
       "type": "publication",
@@ -45556,12 +43684,6 @@
       "title": "《信号》（ch37-publication-774）"
     },
     {
-      "slug": "ch37-publication-775",
-      "path": "units/publications/ch37-publication-775.md",
-      "type": "publication",
-      "title": "《建设中的苏联》（ch37-publication-775）"
-    },
-    {
       "slug": "ch37-publication-776",
       "path": "units/publications/ch37-publication-776.md",
       "type": "publication",
@@ -45584,12 +43706,6 @@
       "path": "units/publications/ch37-publication-780.md",
       "type": "publication",
       "title": "《厨房规划》（ch37-publication-780）"
-    },
-    {
-      "slug": "ch37-publication-781",
-      "path": "units/publications/ch37-publication-781.md",
-      "type": "publication",
-      "title": "《时尚》（ch37-publication-781）"
     },
     {
       "slug": "ch37-publication-782",
@@ -45646,12 +43762,6 @@
       "title": "《战争编年史》（ch37-publication-790）"
     },
     {
-      "slug": "ch37-publication-791",
-      "path": "units/publications/ch37-publication-791.md",
-      "type": "publication",
-      "title": "《图画周刊》（ch37-publication-791）"
-    },
-    {
       "slug": "ch37-publication-792",
       "path": "units/publications/ch37-publication-792.md",
       "type": "publication",
@@ -45692,24 +43802,6 @@
       "path": "units/publications/ch37-publication-798.md",
       "type": "publication",
       "title": "《抗战漫画》（ch37-publication-798）"
-    },
-    {
-      "slug": "ch37-publication-799",
-      "path": "units/publications/ch37-publication-799.md",
-      "type": "publication",
-      "title": "《生活》（ch37-publication-799）"
-    },
-    {
-      "slug": "ch37-publication-800",
-      "path": "units/publications/ch37-publication-800.md",
-      "type": "publication",
-      "title": "《财富》（ch37-publication-800）"
-    },
-    {
-      "slug": "ch37-publication-802",
-      "path": "units/publications/ch37-publication-802.md",
-      "type": "publication",
-      "title": "《星期六晚邮报》（ch37-publication-802）"
     },
     {
       "slug": "ch37-publication-803",
@@ -45812,12 +43904,6 @@
       "path": "units/publications/ch37-publication-821.md",
       "type": "publication",
       "title": "《欧洲的纳粹恐怖主义黑皮书》（ch37-publication-821）"
-    },
-    {
-      "slug": "ch37-publication-822",
-      "path": "units/publications/ch37-publication-822.md",
-      "type": "publication",
-      "title": "五年计划（ch37-publication-822）"
     },
     {
       "slug": "ch37-publication-824",
@@ -46058,12 +44144,6 @@
       "path": "units/publications/de-la-grammatologie.md",
       "type": "publication",
       "title": "《语法学》（De la Grammatologie）"
-    },
-    {
-      "slug": "de-stijil",
-      "path": "units/publications/de-stijil.md",
-      "type": "publication",
-      "title": "《风格》（De Stijil）"
     },
     {
       "slug": "de-stijl-magazine",
@@ -48484,12 +46564,6 @@
       "title": "设计思维研究研讨会系列（Design Thinking Research Symposia）"
     },
     {
-      "slug": "design-thinking-research-symposium",
-      "path": "units/series/design-thinking-research-symposium.md",
-      "type": "series",
-      "title": "设计思维研究研讨会系列（Design Thinking Research Symposium）"
-    },
-    {
       "slug": "documenta",
       "path": "units/series/documenta.md",
       "type": "series",
@@ -48524,12 +46598,6 @@
       "path": "units/series/milan-triennale.md",
       "type": "series",
       "title": "米兰三年展（Milan Triennale）"
-    },
-    {
-      "slug": "milan-triennales",
-      "path": "units/series/milan-triennales.md",
-      "type": "series",
-      "title": "米兰三年展（Milan Triennales）"
     },
     {
       "slug": "monza-biennales",
@@ -48892,12 +46960,6 @@
       "title": "中山装（2018-zhu-shuai-century-chinese-design-research-term-188）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-189",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-189.md",
-      "type": "term",
-      "title": "旗袍（2018-zhu-shuai-century-chinese-design-research-term-189）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-190",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-190.md",
       "type": "term",
@@ -48934,22 +46996,10 @@
       "title": "新闻学（2018-zhu-shuai-century-chinese-design-research-term-196）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-197",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-197.md",
-      "type": "term",
-      "title": "现代设计（2018-zhu-shuai-century-chinese-design-research-term-197）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-198",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-198.md",
       "type": "term",
       "title": "艺术设计（2018-zhu-shuai-century-chinese-design-research-term-198）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-199",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-199.md",
-      "type": "term",
-      "title": "设计史（2018-zhu-shuai-century-chinese-design-research-term-199）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-200",
@@ -48973,7 +47023,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-203",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-203.md",
       "type": "term",
-      "title": "书籍装帧（2018-zhu-shuai-century-chinese-design-research-term-203）"
+      "title": "书籍装帧"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-314",
@@ -49006,12 +47056,6 @@
       "title": "纯粹之美感（2018-zhu-shuai-century-chinese-design-research-term-318）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-320",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-320.md",
-      "type": "term",
-      "title": "为艺术而艺术（2018-zhu-shuai-century-chinese-design-research-term-320）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-321",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-321.md",
       "type": "term",
@@ -49028,12 +47072,6 @@
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-323.md",
       "type": "term",
       "title": "艺术社会学（2018-zhu-shuai-century-chinese-design-research-term-323）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-324",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-324.md",
-      "type": "term",
-      "title": "民族国家（2018-zhu-shuai-century-chinese-design-research-term-324）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-325",
@@ -49057,7 +47095,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-328",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-328.md",
       "type": "term",
-      "title": "漫画（2018-zhu-shuai-century-chinese-design-research-term-328）"
+      "title": "漫画"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-329",
@@ -49171,7 +47209,7 @@
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-479",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-479.md",
       "type": "term",
-      "title": "画报（2018-zhu-shuai-century-chinese-design-research-term-479）"
+      "title": "画报"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-480",
@@ -49192,12 +47230,6 @@
       "title": "沙龙（2018-zhu-shuai-century-chinese-design-research-term-482）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-484",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-484.md",
-      "type": "term",
-      "title": "视觉文化（2018-zhu-shuai-century-chinese-design-research-term-484）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-485",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-485.md",
       "type": "term",
@@ -49214,12 +47246,6 @@
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-487.md",
       "type": "term",
       "title": "马克思主义（2018-zhu-shuai-century-chinese-design-research-term-487）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-488",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-488.md",
-      "type": "term",
-      "title": "实用主义（2018-zhu-shuai-century-chinese-design-research-term-488）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-489",
@@ -49258,12 +47284,6 @@
       "title": "工艺美术学（2018-zhu-shuai-century-chinese-design-research-term-658）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-659",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-659.md",
-      "type": "term",
-      "title": "技术美学（2018-zhu-shuai-century-chinese-design-research-term-659）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-660",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-660.md",
       "type": "term",
@@ -49300,22 +47320,10 @@
       "title": "工艺美学（2018-zhu-shuai-century-chinese-design-research-term-666）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-667",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-667.md",
-      "type": "term",
-      "title": "装饰（2018-zhu-shuai-century-chinese-design-research-term-667）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-668",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-668.md",
       "type": "term",
       "title": "设计美学（2018-zhu-shuai-century-chinese-design-research-term-668）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-669",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-669.md",
-      "type": "term",
-      "title": "设计思维（2018-zhu-shuai-century-chinese-design-research-term-669）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-670",
@@ -49328,12 +47336,6 @@
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-671.md",
       "type": "term",
       "title": "设计方法（2018-zhu-shuai-century-chinese-design-research-term-671）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-672",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-672.md",
-      "type": "term",
-      "title": "设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-673",
@@ -49354,22 +47356,10 @@
       "title": "设计门类论（2018-zhu-shuai-century-chinese-design-research-term-675）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-676",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-676.md",
-      "type": "term",
-      "title": "视觉传达设计（2018-zhu-shuai-century-chinese-design-research-term-676）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-677",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-677.md",
       "type": "term",
       "title": "环境艺术设计（2018-zhu-shuai-century-chinese-design-research-term-677）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-678",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-678.md",
-      "type": "term",
-      "title": "服装设计（2018-zhu-shuai-century-chinese-design-research-term-678）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-679",
@@ -49384,22 +47374,10 @@
       "title": "学术规范（2018-zhu-shuai-century-chinese-design-research-term-680）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-682",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-682.md",
-      "type": "term",
-      "title": "设计伦理（2018-zhu-shuai-century-chinese-design-research-term-682）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-683",
       "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-683.md",
       "type": "term",
       "title": "设计哲学（2018-zhu-shuai-century-chinese-design-research-term-683）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-term-684",
-      "path": "units/terms/2018-zhu-shuai-century-chinese-design-research-term-684.md",
-      "type": "term",
-      "title": "设计文化（2018-zhu-shuai-century-chinese-design-research-term-684）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-term-685",
@@ -49684,12 +47662,6 @@
       "title": "物的传记（biographies of things）"
     },
     {
-      "slug": "biography-of-things",
-      "path": "units/terms/biography-of-things.md",
-      "type": "term",
-      "title": "物的传记（biography of things）"
-    },
-    {
       "slug": "bleached-maple",
       "path": "units/terms/bleached-maple.md",
       "type": "term",
@@ -49756,12 +47728,6 @@
       "title": "经典化（canonisation）"
     },
     {
-      "slug": "canonization",
-      "path": "units/terms/canonization.md",
-      "type": "term",
-      "title": "经典化（canonization）"
-    },
-    {
       "slug": "cantilever-chair",
       "path": "units/terms/cantilever-chair.md",
       "type": "term",
@@ -49807,7 +47773,7 @@
       "slug": "ch08-term-279",
       "path": "units/terms/ch08-term-279.md",
       "type": "term",
-      "title": "大规模生产（ch08-term-279）"
+      "title": "大规模生产"
     },
     {
       "slug": "ch08-term-280",
@@ -49822,12 +47788,6 @@
       "title": "美国制造系统（ch08-term-281）"
     },
     {
-      "slug": "ch08-term-282",
-      "path": "units/terms/ch08-term-282.md",
-      "type": "term",
-      "title": "标准化（ch08-term-282）"
-    },
-    {
       "slug": "ch08-term-283",
       "path": "units/terms/ch08-term-283.md",
       "type": "term",
@@ -49838,12 +47798,6 @@
       "path": "units/terms/ch08-term-284.md",
       "type": "term",
       "title": "蒸汽动力（ch08-term-284）"
-    },
-    {
-      "slug": "ch08-term-285",
-      "path": "units/terms/ch08-term-285.md",
-      "type": "term",
-      "title": "资本主义（ch08-term-285）"
     },
     {
       "slug": "ch08-term-286",
@@ -49858,16 +47812,10 @@
       "title": "消费者市场（ch08-term-287）"
     },
     {
-      "slug": "ch08-term-288",
-      "path": "units/terms/ch08-term-288.md",
-      "type": "term",
-      "title": "中产阶级（ch08-term-288）"
-    },
-    {
       "slug": "ch08-term-289",
       "path": "units/terms/ch08-term-289.md",
       "type": "term",
-      "title": "专利（ch08-term-289）"
+      "title": "专利"
     },
     {
       "slug": "ch08-term-290",
@@ -50041,7 +47989,7 @@
       "slug": "ch08-term-318",
       "path": "units/terms/ch08-term-318.md",
       "type": "term",
-      "title": "无衬线字体（ch08-term-318）"
+      "title": "无衬线字体"
     },
     {
       "slug": "ch08-term-320",
@@ -50161,7 +48109,7 @@
       "slug": "ch08-term-339",
       "path": "units/terms/ch08-term-339.md",
       "type": "term",
-      "title": "收割机（ch08-term-339）"
+      "title": "收割机"
     },
     {
       "slug": "ch08-term-340",
@@ -50179,7 +48127,7 @@
       "slug": "ch08-term-342",
       "path": "units/terms/ch08-term-342.md",
       "type": "term",
-      "title": "步枪（ch08-term-342）"
+      "title": "步枪"
     },
     {
       "slug": "ch08-term-343",
@@ -50233,19 +48181,13 @@
       "slug": "ch08-term-351",
       "path": "units/terms/ch08-term-351.md",
       "type": "term",
-      "title": "建筑师（ch08-term-351）"
+      "title": "建筑师"
     },
     {
       "slug": "ch08-term-352",
       "path": "units/terms/ch08-term-352.md",
       "type": "term",
       "title": "艺术家（ch08-term-352）"
-    },
-    {
-      "slug": "ch08-term-353",
-      "path": "units/terms/ch08-term-353.md",
-      "type": "term",
-      "title": "设计师（ch08-term-353）"
     },
     {
       "slug": "ch08-term-357",
@@ -50278,12 +48220,6 @@
       "title": "伊特拉斯坎人（ch08-term-361）"
     },
     {
-      "slug": "ch11-term-001",
-      "path": "units/terms/ch11-term-001.md",
-      "type": "term",
-      "title": "浮世绘（ch11-term-001）"
-    },
-    {
       "slug": "ch11-term-002",
       "path": "units/terms/ch11-term-002.md",
       "type": "term",
@@ -50302,16 +48238,10 @@
       "title": "应用艺术（ch11-term-004）"
     },
     {
-      "slug": "ch11-term-006",
-      "path": "units/terms/ch11-term-006.md",
-      "type": "term",
-      "title": "工业艺术（ch11-term-006）"
-    },
-    {
       "slug": "ch11-term-008",
       "path": "units/terms/ch11-term-008.md",
       "type": "term",
-      "title": "民族风格（ch11-term-008）"
+      "title": "民族风格"
     },
     {
       "slug": "ch11-term-009",
@@ -50320,34 +48250,10 @@
       "title": "图画新闻（ch11-term-009）"
     },
     {
-      "slug": "ch11-term-010",
-      "path": "units/terms/ch11-term-010.md",
-      "type": "term",
-      "title": "画报（ch11-term-010）"
-    },
-    {
-      "slug": "ch11-term-011",
-      "path": "units/terms/ch11-term-011.md",
-      "type": "term",
-      "title": "海报（ch11-term-011）"
-    },
-    {
       "slug": "ch11-term-012",
       "path": "units/terms/ch11-term-012.md",
       "type": "term",
       "title": "插图（ch11-term-012）"
-    },
-    {
-      "slug": "ch11-term-013",
-      "path": "units/terms/ch11-term-013.md",
-      "type": "term",
-      "title": "广告（ch11-term-013）"
-    },
-    {
-      "slug": "ch11-term-014",
-      "path": "units/terms/ch11-term-014.md",
-      "type": "term",
-      "title": "字体排印（ch11-term-014）"
     },
     {
       "slug": "ch11-term-016",
@@ -50360,12 +48266,6 @@
       "path": "units/terms/ch11-term-018.md",
       "type": "term",
       "title": "希腊字体（ch11-term-018）"
-    },
-    {
-      "slug": "ch11-term-019",
-      "path": "units/terms/ch11-term-019.md",
-      "type": "term",
-      "title": "标准化（ch11-term-019）"
     },
     {
       "slug": "ch11-term-020",
@@ -50461,7 +48361,7 @@
       "slug": "ch11-term-035",
       "path": "units/terms/ch11-term-035.md",
       "type": "term",
-      "title": "打字机（ch11-term-035）"
+      "title": "打字机"
     },
     {
       "slug": "ch11-term-036",
@@ -50470,40 +48370,22 @@
       "title": "电力铁路（ch11-term-036）"
     },
     {
-      "slug": "ch11-term-037",
-      "path": "units/terms/ch11-term-037.md",
-      "type": "term",
-      "title": "摄影（ch11-term-037）"
-    },
-    {
       "slug": "ch11-term-038",
       "path": "units/terms/ch11-term-038.md",
       "type": "term",
       "title": "关税同盟（ch11-term-038）"
     },
     {
-      "slug": "ch11-term-039",
-      "path": "units/terms/ch11-term-039.md",
-      "type": "term",
-      "title": "专利（ch11-term-039）"
-    },
-    {
       "slug": "ch11-term-040",
       "path": "units/terms/ch11-term-040.md",
       "type": "term",
-      "title": "百货商店（ch11-term-040）"
+      "title": "百货商店"
     },
     {
       "slug": "ch11-term-041",
       "path": "units/terms/ch11-term-041.md",
       "type": "term",
       "title": "合作式农场（ch11-term-041）"
-    },
-    {
-      "slug": "ch11-term-042",
-      "path": "units/terms/ch11-term-042.md",
-      "type": "term",
-      "title": "社会主义（ch11-term-042）"
     },
     {
       "slug": "ch11-term-043",
@@ -50566,18 +48448,6 @@
       "title": "加泰罗尼亚）（ch12-term-269）"
     },
     {
-      "slug": "ch12-term-273",
-      "path": "units/terms/ch12-term-273.md",
-      "type": "term",
-      "title": "功能主义（ch12-term-273）"
-    },
-    {
-      "slug": "ch12-term-274",
-      "path": "units/terms/ch12-term-274.md",
-      "type": "term",
-      "title": "为艺术而艺术（ch12-term-274）"
-    },
-    {
       "slug": "ch12-term-276",
       "path": "units/terms/ch12-term-276.md",
       "type": "term",
@@ -50594,24 +48464,6 @@
       "path": "units/terms/ch12-term-279.md",
       "type": "term",
       "title": "格拉斯哥四人（ch12-term-279）"
-    },
-    {
-      "slug": "ch12-term-280",
-      "path": "units/terms/ch12-term-280.md",
-      "type": "term",
-      "title": "民族风格（ch12-term-280）"
-    },
-    {
-      "slug": "ch12-term-281",
-      "path": "units/terms/ch12-term-281.md",
-      "type": "term",
-      "title": "民族主义（ch12-term-281）"
-    },
-    {
-      "slug": "ch12-term-282",
-      "path": "units/terms/ch12-term-282.md",
-      "type": "term",
-      "title": "现代性（ch12-term-282）"
     },
     {
       "slug": "ch12-term-283",
@@ -50638,22 +48490,10 @@
       "title": "彩绘玻璃（ch12-term-290）"
     },
     {
-      "slug": "ch12-term-291",
-      "path": "units/terms/ch12-term-291.md",
-      "type": "term",
-      "title": "海报（ch12-term-291）"
-    },
-    {
       "slug": "ch12-term-292",
       "path": "units/terms/ch12-term-292.md",
       "type": "term",
       "title": "字体（ch12-term-292）"
-    },
-    {
-      "slug": "ch12-term-293",
-      "path": "units/terms/ch12-term-293.md",
-      "type": "term",
-      "title": "书籍装帧（ch12-term-293）"
     },
     {
       "slug": "ch12-term-294",
@@ -50684,24 +48524,6 @@
       "path": "units/terms/ch12-term-298.md",
       "type": "term",
       "title": "地铁入口（ch12-term-298）"
-    },
-    {
-      "slug": "ch12-term-299",
-      "path": "units/terms/ch12-term-299.md",
-      "type": "term",
-      "title": "设计师（ch12-term-299）"
-    },
-    {
-      "slug": "ch12-term-300",
-      "path": "units/terms/ch12-term-300.md",
-      "type": "term",
-      "title": "建筑师（ch12-term-300）"
-    },
-    {
-      "slug": "ch12-term-301",
-      "path": "units/terms/ch12-term-301.md",
-      "type": "term",
-      "title": "工匠（ch12-term-301）"
     },
     {
       "slug": "ch12-term-302",
@@ -50809,7 +48631,7 @@
       "slug": "ch19-term-125",
       "path": "units/terms/ch19-term-125.md",
       "type": "term",
-      "title": "宣传（ch19-term-125）"
+      "title": "宣传"
     },
     {
       "slug": "ch19-term-126",
@@ -50821,37 +48643,37 @@
       "slug": "ch19-term-127",
       "path": "units/terms/ch19-term-127.md",
       "type": "term",
-      "title": "机枪（ch19-term-127）"
+      "title": "机枪"
     },
     {
       "slug": "ch19-term-128",
       "path": "units/terms/ch19-term-128.md",
       "type": "term",
-      "title": "坦克（ch19-term-128）"
+      "title": "坦克"
     },
     {
       "slug": "ch19-term-129",
       "path": "units/terms/ch19-term-129.md",
       "type": "term",
-      "title": "潜艇（ch19-term-129）"
+      "title": "潜艇"
     },
     {
       "slug": "ch19-term-130",
       "path": "units/terms/ch19-term-130.md",
       "type": "term",
-      "title": "鱼雷（ch19-term-130）"
+      "title": "鱼雷"
     },
     {
       "slug": "ch19-term-131",
       "path": "units/terms/ch19-term-131.md",
       "type": "term",
-      "title": "深水炸弹（ch19-term-131）"
+      "title": "深水炸弹"
     },
     {
       "slug": "ch19-term-132",
       "path": "units/terms/ch19-term-132.md",
       "type": "term",
-      "title": "地雷（ch19-term-132）"
+      "title": "地雷"
     },
     {
       "slug": "ch19-term-133",
@@ -50869,7 +48691,7 @@
       "slug": "ch19-term-135",
       "path": "units/terms/ch19-term-135.md",
       "type": "term",
-      "title": "高射炮（ch19-term-135）"
+      "title": "高射炮"
     },
     {
       "slug": "ch19-term-136",
@@ -50881,7 +48703,7 @@
       "slug": "ch19-term-137",
       "path": "units/terms/ch19-term-137.md",
       "type": "term",
-      "title": "飞机（ch19-term-137）"
+      "title": "飞机"
     },
     {
       "slug": "ch19-term-138",
@@ -50893,7 +48715,7 @@
       "slug": "ch19-term-139",
       "path": "units/terms/ch19-term-139.md",
       "type": "term",
-      "title": "单翼机（ch19-term-139）"
+      "title": "单翼机"
     },
     {
       "slug": "ch19-term-140",
@@ -50929,7 +48751,7 @@
       "slug": "ch19-term-145",
       "path": "units/terms/ch19-term-145.md",
       "type": "term",
-      "title": "铝合金（ch19-term-145）"
+      "title": "铝合金"
     },
     {
       "slug": "ch19-term-146",
@@ -50956,24 +48778,6 @@
       "title": "哥特字母（ch19-term-149）"
     },
     {
-      "slug": "ch19-term-150",
-      "path": "units/terms/ch19-term-150.md",
-      "type": "term",
-      "title": "罗马字母（ch19-term-150）"
-    },
-    {
-      "slug": "ch19-term-151",
-      "path": "units/terms/ch19-term-151.md",
-      "type": "term",
-      "title": "适当的海报派（ch19-term-151）"
-    },
-    {
-      "slug": "ch19-term-152",
-      "path": "units/terms/ch19-term-152.md",
-      "type": "term",
-      "title": "海报（ch19-term-152）"
-    },
-    {
       "slug": "ch19-term-153",
       "path": "units/terms/ch19-term-153.md",
       "type": "term",
@@ -50983,7 +48787,7 @@
       "slug": "ch19-term-154",
       "path": "units/terms/ch19-term-154.md",
       "type": "term",
-      "title": "山姆大叔（ch19-term-154）"
+      "title": "山姆大叔"
     },
     {
       "slug": "ch19-term-155",
@@ -50992,16 +48796,10 @@
       "title": "克里斯蒂女孩（ch19-term-155）"
     },
     {
-      "slug": "ch19-term-156",
-      "path": "units/terms/ch19-term-156.md",
-      "type": "term",
-      "title": "民族主义（ch19-term-156）"
-    },
-    {
       "slug": "ch19-term-157",
       "path": "units/terms/ch19-term-157.md",
       "type": "term",
-      "title": "战争债券（ch19-term-157）"
+      "title": "战争债券"
     },
     {
       "slug": "ch20-term-065",
@@ -51013,7 +48811,7 @@
       "slug": "ch20-term-066",
       "path": "units/terms/ch20-term-066.md",
       "type": "term",
-      "title": "先锋派（ch20-term-066）"
+      "title": "先锋派"
     },
     {
       "slug": "ch20-term-067",
@@ -51043,13 +48841,13 @@
       "slug": "ch20-term-071",
       "path": "units/terms/ch20-term-071.md",
       "type": "term",
-      "title": "宣传海报（ch20-term-071）"
+      "title": "宣传海报"
     },
     {
       "slug": "ch20-term-072",
       "path": "units/terms/ch20-term-072.md",
       "type": "term",
-      "title": "电影海报（ch20-term-072）"
+      "title": "电影海报"
     },
     {
       "slug": "ch20-term-073",
@@ -51094,18 +48892,6 @@
       "title": "苏维埃（ch20-term-079）"
     },
     {
-      "slug": "ch20-term-080",
-      "path": "units/terms/ch20-term-080.md",
-      "type": "term",
-      "title": "共产主义（ch20-term-080）"
-    },
-    {
-      "slug": "ch20-term-081",
-      "path": "units/terms/ch20-term-081.md",
-      "type": "term",
-      "title": "社会主义（ch20-term-081）"
-    },
-    {
       "slug": "ch20-term-082",
       "path": "units/terms/ch20-term-082.md",
       "type": "term",
@@ -51121,19 +48907,7 @@
       "slug": "ch20-term-084",
       "path": "units/terms/ch20-term-084.md",
       "type": "term",
-      "title": "国有化（ch20-term-084）"
-    },
-    {
-      "slug": "ch20-term-085",
-      "path": "units/terms/ch20-term-085.md",
-      "type": "term",
-      "title": "新经济政策（ch20-term-085）"
-    },
-    {
-      "slug": "ch20-term-086",
-      "path": "units/terms/ch20-term-086.md",
-      "type": "term",
-      "title": "战时共产主义（ch20-term-086）"
+      "title": "国有化"
     },
     {
       "slug": "ch20-term-087",
@@ -51184,28 +48958,10 @@
       "title": "扫盲（ch20-term-094）"
     },
     {
-      "slug": "ch20-term-095",
-      "path": "units/terms/ch20-term-095.md",
-      "type": "term",
-      "title": "工业设计（ch20-term-095）"
-    },
-    {
-      "slug": "ch20-term-096",
-      "path": "units/terms/ch20-term-096.md",
-      "type": "term",
-      "title": "平面设计（ch20-term-096）"
-    },
-    {
       "slug": "ch20-term-097",
       "path": "units/terms/ch20-term-097.md",
       "type": "term",
       "title": "展览设计（ch20-term-097）"
-    },
-    {
-      "slug": "ch20-term-098",
-      "path": "units/terms/ch20-term-098.md",
-      "type": "term",
-      "title": "舞台设计（ch20-term-098）"
     },
     {
       "slug": "ch20-term-099",
@@ -51230,12 +48986,6 @@
       "path": "units/terms/ch20-term-102.md",
       "type": "term",
       "title": "生物力学（ch20-term-102）"
-    },
-    {
-      "slug": "ch20-term-103",
-      "path": "units/terms/ch20-term-103.md",
-      "type": "term",
-      "title": "蒙太奇（ch20-term-103）"
     },
     {
       "slug": "ch20-term-104",
@@ -51289,7 +49039,7 @@
       "slug": "ch20-term-112",
       "path": "units/terms/ch20-term-112.md",
       "type": "term",
-      "title": "拖拉机（ch20-term-112）"
+      "title": "拖拉机"
     },
     {
       "slug": "ch20-term-114",
@@ -51320,18 +49070,6 @@
       "path": "units/terms/ch25-term-284.md",
       "type": "term",
       "title": "新客观性（ch25-term-284）"
-    },
-    {
-      "slug": "ch25-term-285",
-      "path": "units/terms/ch25-term-285.md",
-      "type": "term",
-      "title": "先锋派（ch25-term-285）"
-    },
-    {
-      "slug": "ch25-term-286",
-      "path": "units/terms/ch25-term-286.md",
-      "type": "term",
-      "title": "民族主义（ch25-term-286）"
     },
     {
       "slug": "ch25-term-287",
@@ -51406,12 +49144,6 @@
       "title": "通用字母表（ch25-term-298）"
     },
     {
-      "slug": "ch25-term-299",
-      "path": "units/terms/ch25-term-299.md",
-      "type": "term",
-      "title": "无衬线字体（ch25-term-299）"
-    },
-    {
       "slug": "ch25-term-301",
       "path": "units/terms/ch25-term-301.md",
       "type": "term",
@@ -51434,18 +49166,6 @@
       "path": "units/terms/ch25-term-304.md",
       "type": "term",
       "title": "信息图形（ch25-term-304）"
-    },
-    {
-      "slug": "ch25-term-305",
-      "path": "units/terms/ch25-term-305.md",
-      "type": "term",
-      "title": "标准化（ch25-term-305）"
-    },
-    {
-      "slug": "ch25-term-306",
-      "path": "units/terms/ch25-term-306.md",
-      "type": "term",
-      "title": "批量生产（ch25-term-306）"
     },
     {
       "slug": "ch25-term-307",
@@ -51472,24 +49192,6 @@
       "title": "公共住房计划（ch25-term-310）"
     },
     {
-      "slug": "ch25-term-311",
-      "path": "units/terms/ch25-term-311.md",
-      "type": "term",
-      "title": "钢管家具（ch25-term-311）"
-    },
-    {
-      "slug": "ch25-term-315",
-      "path": "units/terms/ch25-term-315.md",
-      "type": "term",
-      "title": "玻璃幕墙（ch25-term-315）"
-    },
-    {
-      "slug": "ch25-term-316",
-      "path": "units/terms/ch25-term-316.md",
-      "type": "term",
-      "title": "百货商店（ch25-term-316）"
-    },
-    {
       "slug": "ch25-term-317",
       "path": "units/terms/ch25-term-317.md",
       "type": "term",
@@ -51500,12 +49202,6 @@
       "path": "units/terms/ch25-term-320.md",
       "type": "term",
       "title": "铁路车（ch25-term-320）"
-    },
-    {
-      "slug": "ch25-term-321",
-      "path": "units/terms/ch25-term-321.md",
-      "type": "term",
-      "title": "钢筋混凝土（ch25-term-321）"
     },
     {
       "slug": "ch25-term-322",
@@ -51523,7 +49219,7 @@
       "slug": "ch25-term-324",
       "path": "units/terms/ch25-term-324.md",
       "type": "term",
-      "title": "胶合板（ch25-term-324）"
+      "title": "胶合板"
     },
     {
       "slug": "ch25-term-325",
@@ -51637,13 +49333,7 @@
       "slug": "ch25-term-344",
       "path": "units/terms/ch25-term-344.md",
       "type": "term",
-      "title": "平面设计师（ch25-term-344）"
-    },
-    {
-      "slug": "ch25-term-345",
-      "path": "units/terms/ch25-term-345.md",
-      "type": "term",
-      "title": "工业设计师（ch25-term-345）"
+      "title": "平面设计师"
     },
     {
       "slug": "ch25-term-346",
@@ -51694,12 +49384,6 @@
       "title": "原教旨主义（ch29-term-227）"
     },
     {
-      "slug": "ch29-term-228",
-      "path": "units/terms/ch29-term-228.md",
-      "type": "term",
-      "title": "民族主义（ch29-term-228）"
-    },
-    {
       "slug": "ch29-term-229",
       "path": "units/terms/ch29-term-229.md",
       "type": "term",
@@ -51710,12 +49394,6 @@
       "path": "units/terms/ch29-term-231.md",
       "type": "term",
       "title": "伊比利亚美洲（ch29-term-231）"
-    },
-    {
-      "slug": "ch29-term-232",
-      "path": "units/terms/ch29-term-232.md",
-      "type": "term",
-      "title": "室内设计（ch29-term-232）"
     },
     {
       "slug": "ch29-term-233",
@@ -51752,24 +49430,6 @@
       "path": "units/terms/ch29-term-238.md",
       "type": "term",
       "title": "进口替代（ch29-term-238）"
-    },
-    {
-      "slug": "ch29-term-239",
-      "path": "units/terms/ch29-term-239.md",
-      "type": "term",
-      "title": "国有化（ch29-term-239）"
-    },
-    {
-      "slug": "ch29-term-241",
-      "path": "units/terms/ch29-term-241.md",
-      "type": "term",
-      "title": "海报（ch29-term-241）"
-    },
-    {
-      "slug": "ch29-term-242",
-      "path": "units/terms/ch29-term-242.md",
-      "type": "term",
-      "title": "电影海报（ch29-term-242）"
     },
     {
       "slug": "ch29-term-243",
@@ -51916,12 +49576,6 @@
       "title": "双把犁（ch29-term-266）"
     },
     {
-      "slug": "ch29-term-267",
-      "path": "units/terms/ch29-term-267.md",
-      "type": "term",
-      "title": "拖拉机（ch29-term-267）"
-    },
-    {
       "slug": "ch29-term-268",
       "path": "units/terms/ch29-term-268.md",
       "type": "term",
@@ -51952,28 +49606,16 @@
       "title": "有轨电车（ch29-term-272）"
     },
     {
-      "slug": "ch29-term-273",
-      "path": "units/terms/ch29-term-273.md",
-      "type": "term",
-      "title": "飞机（ch29-term-273）"
-    },
-    {
       "slug": "ch29-term-274",
       "path": "units/terms/ch29-term-274.md",
       "type": "term",
-      "title": "滑翔机（ch29-term-274）"
+      "title": "滑翔机"
     },
     {
       "slug": "ch29-term-275",
       "path": "units/terms/ch29-term-275.md",
       "type": "term",
       "title": "留声机（ch29-term-275）"
-    },
-    {
-      "slug": "ch29-term-276",
-      "path": "units/terms/ch29-term-276.md",
-      "type": "term",
-      "title": "打字机（ch29-term-276）"
     },
     {
       "slug": "ch29-term-277",
@@ -51992,12 +49634,6 @@
       "path": "units/terms/ch29-term-279.md",
       "type": "term",
       "title": "收银机（ch29-term-279）"
-    },
-    {
-      "slug": "ch29-term-280",
-      "path": "units/terms/ch29-term-280.md",
-      "type": "term",
-      "title": "收割机（ch29-term-280）"
     },
     {
       "slug": "ch29-term-281",
@@ -52046,18 +49682,6 @@
       "path": "units/terms/ch29-term-288.md",
       "type": "term",
       "title": "商业艺术家（ch29-term-288）"
-    },
-    {
-      "slug": "ch29-term-289",
-      "path": "units/terms/ch29-term-289.md",
-      "type": "term",
-      "title": "艺术总监（ch29-term-289）"
-    },
-    {
-      "slug": "ch29-term-290",
-      "path": "units/terms/ch29-term-290.md",
-      "type": "term",
-      "title": "平面设计师（ch29-term-290）"
     },
     {
       "slug": "ch29-term-291",
@@ -52114,12 +49738,6 @@
       "title": "黑色宣传（ch37-term-831）"
     },
     {
-      "slug": "ch37-term-832",
-      "path": "units/terms/ch37-term-832.md",
-      "type": "term",
-      "title": "宣传（ch37-term-832）"
-    },
-    {
       "slug": "ch37-term-833",
       "path": "units/terms/ch37-term-833.md",
       "type": "term",
@@ -52132,34 +49750,10 @@
       "title": "战时紧缩（ch37-term-835）"
     },
     {
-      "slug": "ch37-term-836",
-      "path": "units/terms/ch37-term-836.md",
-      "type": "term",
-      "title": "战争债券（ch37-term-836）"
-    },
-    {
-      "slug": "ch37-term-837",
-      "path": "units/terms/ch37-term-837.md",
-      "type": "term",
-      "title": "标准化（ch37-term-837）"
-    },
-    {
-      "slug": "ch37-term-838",
-      "path": "units/terms/ch37-term-838.md",
-      "type": "term",
-      "title": "大规模生产（ch37-term-838）"
-    },
-    {
       "slug": "ch37-term-839",
       "path": "units/terms/ch37-term-839.md",
       "type": "term",
       "title": "装配线（ch37-term-839）"
-    },
-    {
-      "slug": "ch37-term-840",
-      "path": "units/terms/ch37-term-840.md",
-      "type": "term",
-      "title": "运筹学（ch37-term-840）"
     },
     {
       "slug": "ch37-term-841",
@@ -52172,12 +49766,6 @@
       "path": "units/terms/ch37-term-842.md",
       "type": "term",
       "title": "系统理论（ch37-term-842）"
-    },
-    {
-      "slug": "ch37-term-843",
-      "path": "units/terms/ch37-term-843.md",
-      "type": "term",
-      "title": "设计思维（ch37-term-843）"
     },
     {
       "slug": "ch37-term-844",
@@ -52226,12 +49814,6 @@
       "path": "units/terms/ch37-term-851.md",
       "type": "term",
       "title": "国家社会主义（ch37-term-851）"
-    },
-    {
-      "slug": "ch37-term-852",
-      "path": "units/terms/ch37-term-852.md",
-      "type": "term",
-      "title": "法西斯主义（ch37-term-852）"
     },
     {
       "slug": "ch37-term-853",
@@ -52324,12 +49906,6 @@
       "title": "胜利菜园（ch37-term-867）"
     },
     {
-      "slug": "ch37-term-868",
-      "path": "units/terms/ch37-term-868.md",
-      "type": "term",
-      "title": "坦克（ch37-term-868）"
-    },
-    {
       "slug": "ch37-term-869",
       "path": "units/terms/ch37-term-869.md",
       "type": "term",
@@ -52360,22 +49936,10 @@
       "title": "装甲车（ch37-term-873）"
     },
     {
-      "slug": "ch37-term-874",
-      "path": "units/terms/ch37-term-874.md",
-      "type": "term",
-      "title": "步枪（ch37-term-874）"
-    },
-    {
       "slug": "ch37-term-875",
       "path": "units/terms/ch37-term-875.md",
       "type": "term",
       "title": "冲锋枪（ch37-term-875）"
-    },
-    {
-      "slug": "ch37-term-876",
-      "path": "units/terms/ch37-term-876.md",
-      "type": "term",
-      "title": "机枪（ch37-term-876）"
     },
     {
       "slug": "ch37-term-877",
@@ -52400,30 +49964,6 @@
       "path": "units/terms/ch37-term-880.md",
       "type": "term",
       "title": "原子弹（ch37-term-880）"
-    },
-    {
-      "slug": "ch37-term-881",
-      "path": "units/terms/ch37-term-881.md",
-      "type": "term",
-      "title": "鱼雷（ch37-term-881）"
-    },
-    {
-      "slug": "ch37-term-882",
-      "path": "units/terms/ch37-term-882.md",
-      "type": "term",
-      "title": "地雷（ch37-term-882）"
-    },
-    {
-      "slug": "ch37-term-883",
-      "path": "units/terms/ch37-term-883.md",
-      "type": "term",
-      "title": "深水炸弹（ch37-term-883）"
-    },
-    {
-      "slug": "ch37-term-884",
-      "path": "units/terms/ch37-term-884.md",
-      "type": "term",
-      "title": "高射炮（ch37-term-884）"
     },
     {
       "slug": "ch37-term-885",
@@ -52462,34 +50002,16 @@
       "title": "运输机（ch37-term-890）"
     },
     {
-      "slug": "ch37-term-891",
-      "path": "units/terms/ch37-term-891.md",
-      "type": "term",
-      "title": "滑翔机（ch37-term-891）"
-    },
-    {
       "slug": "ch37-term-892",
       "path": "units/terms/ch37-term-892.md",
       "type": "term",
       "title": "喷气式战斗机（ch37-term-892）"
     },
     {
-      "slug": "ch37-term-893",
-      "path": "units/terms/ch37-term-893.md",
-      "type": "term",
-      "title": "单翼机（ch37-term-893）"
-    },
-    {
       "slug": "ch37-term-896",
       "path": "units/terms/ch37-term-896.md",
       "type": "term",
       "title": "航母（ch37-term-896）"
-    },
-    {
-      "slug": "ch37-term-897",
-      "path": "units/terms/ch37-term-897.md",
-      "type": "term",
-      "title": "潜艇（ch37-term-897）"
     },
     {
       "slug": "ch37-term-898",
@@ -52522,22 +50044,10 @@
       "title": "浮动船坞（ch37-term-902）"
     },
     {
-      "slug": "ch37-term-903",
-      "path": "units/terms/ch37-term-903.md",
-      "type": "term",
-      "title": "铝合金（ch37-term-903）"
-    },
-    {
       "slug": "ch37-term-904",
       "path": "units/terms/ch37-term-904.md",
       "type": "term",
       "title": "超硬铝（ch37-term-904）"
-    },
-    {
-      "slug": "ch37-term-905",
-      "path": "units/terms/ch37-term-905.md",
-      "type": "term",
-      "title": "胶合板（ch37-term-905）"
     },
     {
       "slug": "ch37-term-906",
@@ -52550,12 +50060,6 @@
       "path": "units/terms/ch37-term-907.md",
       "type": "term",
       "title": "有机玻璃（ch37-term-907）"
-    },
-    {
-      "slug": "ch37-term-908",
-      "path": "units/terms/ch37-term-908.md",
-      "type": "term",
-      "title": "塑料（ch37-term-908）"
     },
     {
       "slug": "ch37-term-909",
@@ -52582,18 +50086,6 @@
       "title": "罗马字体（ch37-term-912）"
     },
     {
-      "slug": "ch37-term-913",
-      "path": "units/terms/ch37-term-913.md",
-      "type": "term",
-      "title": "海报（ch37-term-913）"
-    },
-    {
-      "slug": "ch37-term-914",
-      "path": "units/terms/ch37-term-914.md",
-      "type": "term",
-      "title": "宣传海报（ch37-term-914）"
-    },
-    {
       "slug": "ch37-term-915",
       "path": "units/terms/ch37-term-915.md",
       "type": "term",
@@ -52604,12 +50096,6 @@
       "path": "units/terms/ch37-term-916.md",
       "type": "term",
       "title": "传单（ch37-term-916）"
-    },
-    {
-      "slug": "ch37-term-917",
-      "path": "units/terms/ch37-term-917.md",
-      "type": "term",
-      "title": "漫画（ch37-term-917）"
     },
     {
       "slug": "ch37-term-918",
@@ -52634,12 +50120,6 @@
       "path": "units/terms/ch37-term-921.md",
       "type": "term",
       "title": "摄影宣传杂志（ch37-term-921）"
-    },
-    {
-      "slug": "ch37-term-922",
-      "path": "units/terms/ch37-term-922.md",
-      "type": "term",
-      "title": "山姆大叔（ch37-term-922）"
     },
     {
       "slug": "ch37-term-924",
@@ -53020,12 +50500,6 @@
       "title": "装饰外壳（decorated sheds）"
     },
     {
-      "slug": "decorative-art",
-      "path": "units/terms/decorative-art.md",
-      "type": "term",
-      "title": "装饰艺术（decorative art）"
-    },
-    {
       "slug": "decorative-arts",
       "path": "units/terms/decorative-arts.md",
       "type": "term",
@@ -53132,12 +50606,6 @@
       "path": "units/terms/design-criticism.md",
       "type": "term",
       "title": "设计批评（design criticism）"
-    },
-    {
-      "slug": "design-culture",
-      "path": "units/terms/design-culture.md",
-      "type": "term",
-      "title": "设计文化（design culture / design cultures）"
     },
     {
       "slug": "design-education",
@@ -53410,12 +50878,6 @@
       "title": "伊红釉（eosin）"
     },
     {
-      "slug": "epistemology-of-design",
-      "path": "units/terms/epistemology-of-design.md",
-      "type": "term",
-      "title": "设计认识论（epistemology of design）"
-    },
-    {
       "slug": "ergonomics",
       "path": "units/terms/ergonomics.md",
       "type": "term",
@@ -53614,12 +51076,6 @@
       "title": "全球设计（Global Design）"
     },
     {
-      "slug": "globalisation",
-      "path": "units/terms/globalisation.md",
-      "type": "term",
-      "title": "全球化（globalisation）"
-    },
-    {
       "slug": "globalism",
       "path": "units/terms/globalism.md",
       "type": "term",
@@ -53816,12 +51272,6 @@
       "path": "units/terms/hyphenated-identities.md",
       "type": "term",
       "title": "连字符身份（hyphenated identities）"
-    },
-    {
-      "slug": "ibm-2",
-      "path": "units/terms/ibm-2.md",
-      "type": "term",
-      "title": "institution（IBM）"
     },
     {
       "slug": "iconoclasm",
@@ -54124,12 +51574,6 @@
       "title": "光瓷（Lusterware）"
     },
     {
-      "slug": "machine-aesthetics-2",
-      "path": "units/terms/machine-aesthetics-2.md",
-      "type": "term",
-      "title": "机器美学（machine aesthetics）"
-    },
-    {
       "slug": "machine-aesthetics",
       "path": "units/terms/machine-aesthetics.md",
       "type": "term",
@@ -54392,12 +51836,6 @@
       "path": "units/terms/monotheism.md",
       "type": "term",
       "title": "一神教（monotheism）"
-    },
-    {
-      "slug": "montage",
-      "path": "units/terms/montage.md",
-      "type": "term",
-      "title": "蒙太奇（montage）"
     },
     {
       "slug": "monument",
@@ -55882,12 +53320,6 @@
       "title": "纸椅子（2002-wang-shouzhi-history-of-modern-design-work-2066）"
     },
     {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-work-2070",
-      "path": "units/works/2002-wang-shouzhi-history-of-modern-design-work-2070.md",
-      "type": "work",
-      "title": "伊姆斯躺椅（2002-wang-shouzhi-history-of-modern-design-work-2070）"
-    },
-    {
       "slug": "2002-wang-shouzhi-history-of-modern-design-work-2071",
       "path": "units/works/2002-wang-shouzhi-history-of-modern-design-work-2071.md",
       "type": "work",
@@ -56914,12 +54346,6 @@
       "title": "工业圣殿（ch08-work-242）"
     },
     {
-      "slug": "ch08-work-243",
-      "path": "units/works/ch08-work-243.md",
-      "type": "work",
-      "title": "水晶宫（ch08-work-243）"
-    },
-    {
       "slug": "ch12-work-129",
       "path": "units/works/ch12-work-129.md",
       "type": "work",
@@ -56936,12 +54362,6 @@
       "path": "units/works/ch12-work-139.md",
       "type": "work",
       "title": "贝郎榭公寓（ch12-work-139）"
-    },
-    {
-      "slug": "ch12-work-140",
-      "path": "units/works/ch12-work-140.md",
-      "type": "work",
-      "title": "巴黎地铁入口（ch12-work-140）"
     },
     {
       "slug": "ch12-work-151",
@@ -57050,12 +54470,6 @@
       "path": "units/works/ch12-work-215.md",
       "type": "work",
       "title": "蜻蜓桌灯（ch12-work-215）"
-    },
-    {
-      "slug": "ch13-work-341",
-      "path": "units/works/ch13-work-341.md",
-      "type": "work",
-      "title": "纽约水晶宫（ch13-work-341）"
     },
     {
       "slug": "ch13-work-347",
@@ -57542,12 +54956,6 @@
       "path": "units/works/ch28-work-478.md",
       "type": "work",
       "title": "弗兰克·R.保罗科幻杂志插图（ch28-work-478）"
-    },
-    {
-      "slug": "ch28-work-483",
-      "path": "units/works/ch28-work-483.md",
-      "type": "work",
-      "title": "克莱斯勒大厦（ch28-work-483）"
     },
     {
       "slug": "ch28-work-485",
@@ -58808,12 +56216,6 @@
       "path": "units/works/johnson-wax-company.md",
       "type": "work",
       "title": "约翰·瓦克斯公司大厦（Johnson Wax Company）"
-    },
-    {
-      "slug": "johnston-railway-type-2",
-      "path": "units/works/johnston-railway-type-2.md",
-      "type": "work",
-      "title": "铁路体（Johnston Railway Type）"
     },
     {
       "slug": "johnston-railway-type",

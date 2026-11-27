@@ -1,5 +1,5 @@
 ---
-title: 无衬线字体（ch08-term-318）
+title: 无衬线字体
 name_en: ch08-term-318
 type: term
 sub_type: style
@@ -7,6 +7,8 @@ tags:
 - 第8章
 - term
 - style
+- 第25章
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
   location: 第8章 欧洲与美国的工业革命（行 469-469）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 207-207）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-28'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,27 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 term_original: ch08-term-318
 name_zh: 无衬线字体
 translation_status: source_established
+aliases:
+- 无衬线字体（ch25-term-299）
+- ch25-term-299
+- 无衬线字体（ch08-term-318）
 ---
 
 ## 描述
 
-印刷/字体；style
+版式/平面；concept
 
 ## 核心内容
 
 - **原文别名**: 印刷/字体
 - **报告判定**: style
 - **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 印刷/字体
+- **报告判定**: style
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 版式/平面
+- **报告判定**: concept
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 
