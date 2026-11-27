@@ -7,6 +7,9 @@ tags:
 - 帝国
 - 一战
 - 殖民体系
+- 第15章
+- polity
+- place + polity
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 67-67）
@@ -43,14 +46,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md
     chapter_id: ch32-near-middle-east
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 413-413）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -90,6 +100,10 @@ relations:
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 verification_level: L1
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 土耳其（ch15-polity-388）
+- Ottoman Empire
 ---
 
 ## 描述
@@ -102,6 +116,13 @@ verification_level: L1
 - **period_active**: —1922（一战解体；语料述其转折为一战）
 - **territory**: 非洲和中东大部分地区（一战前）
 - **result_of_wwi**: 解体为土耳其、埃及等新国家及委任政体
+- **polity_type**: empire
+- **period_active**: —1922（一战解体；语料述其转折为一战）
+- **territory**: 非洲和中东大部分地区（一战前）
+- **result_of_wwi**: 解体为土耳其、埃及等新国家及委任政体
+- **类型**: polity
+- **报告判定**: place + polity
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

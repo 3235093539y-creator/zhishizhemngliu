@@ -1,0 +1,166 @@
+{
+  "merges": [
+    {
+      "keep": "bavarian-railway-locomotive-2",
+      "drop": "bavarian-railway-locomotive"
+    },
+    {
+      "keep": "advertisement-2",
+      "drop": "advertisement"
+    },
+    {
+      "keep": "fashion-illustration-2",
+      "drop": "fashion-illustration"
+    },
+    {
+      "keep": "index-2",
+      "drop": "index"
+    },
+    {
+      "keep": "schiphol-airport-2",
+      "drop": "schiphol-airport"
+    },
+    {
+      "keep": "alchimia",
+      "drop": "alchimia-2"
+    },
+    {
+      "keep": "olivetti",
+      "drop": "olivetti-2"
+    },
+    {
+      "keep": "amsterdam-school-2",
+      "drop": "amsterdam-school"
+    },
+    {
+      "keep": "art-deco-3",
+      "drop": "art-deco"
+    },
+    {
+      "keep": "de-stijl",
+      "drop": "de-stijl-2"
+    },
+    {
+      "keep": "feminine-art-2",
+      "drop": "feminine-art"
+    },
+    {
+      "keep": "futurism-2",
+      "drop": "futurism"
+    },
+    {
+      "keep": "high-street-style",
+      "drop": "high-street-style-2"
+    },
+    {
+      "keep": "high-tech-3",
+      "drop": "high-tech-2"
+    },
+    {
+      "keep": "japonisme-2",
+      "drop": "japonisme"
+    },
+    {
+      "keep": "jugendstil",
+      "drop": "jugendstil-2"
+    },
+    {
+      "keep": "la-movida-2",
+      "drop": "la-movida"
+    },
+    {
+      "keep": "minimalism",
+      "drop": "minimalism-3"
+    },
+    {
+      "keep": "new-german-design",
+      "drop": "new-german-design-2"
+    },
+    {
+      "keep": "organic-functionalism",
+      "drop": "organic-functionalism-2"
+    },
+    {
+      "keep": "organicism-2",
+      "drop": "organicism"
+    },
+    {
+      "keep": "rationalism-2",
+      "drop": "rationalism"
+    },
+    {
+      "keep": "swedish-modern-2",
+      "drop": "swedish-modern"
+    },
+    {
+      "keep": "trans-high-tech-2",
+      "drop": "trans-high-tech"
+    },
+    {
+      "keep": "advertising-design",
+      "drop": "advertising-design-2"
+    },
+    {
+      "keep": "design-research",
+      "drop": "design-research-2"
+    },
+    {
+      "keep": "fashion-design-2",
+      "drop": "fashion-design-3"
+    },
+    {
+      "keep": "graphic-design-2",
+      "drop": "graphic-design-3"
+    },
+    {
+      "keep": "industrial-design-2",
+      "drop": "industrial-design-3"
+    },
+    {
+      "keep": "mass-production",
+      "drop": "mass-production-3"
+    },
+    {
+      "keep": "montage",
+      "drop": "montage-2"
+    },
+    {
+      "keep": "paper-construction",
+      "drop": "paper-construction-2"
+    },
+    {
+      "keep": "stage-design-2",
+      "drop": "stage-design"
+    },
+    {
+      "keep": "system-design-3",
+      "drop": "system-design-2"
+    },
+    {
+      "keep": "g-mark-2",
+      "drop": "g-mark"
+    }
+  ],
+  "renames": [
+    {
+      "slug": "world-war-i-2",
+      "title": "第一次世界大战时期（World War I period）"
+    },
+    {
+      "slug": "east-germany-3",
+      "title": "东德地区（East Germany region）"
+    },
+    {
+      "slug": "soviet-union-2",
+      "title": "苏联地区（Soviet Union region）"
+    },
+    {
+      "slug": "united-states-2",
+      "title": "美国政体（United States polity）"
+    },
+    {
+      "slug": "west-germany-3",
+      "title": "西德地区（West Germany region）"
+    }
+  ]
+}

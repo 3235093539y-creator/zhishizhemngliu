@@ -26,6 +26,15 @@ tags:
 - place
 - country
 - 设计美学（Aesthetics）
+- 第1章
+- 第2章
+- 第3章
+- 第4章
+- 第5章
+- 第7章
+- 第8章
+- 第9章
+- 第10章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第22章。
   location: 第22章（分析文档 §15.1/§15.2；原文定位待补）
@@ -85,14 +94,91 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1002-1002）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1544-1544）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2001-2001）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2596-2598）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2683-2683）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3116-3116）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3194-3194）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4998-4998）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5813-5813）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6086-6086）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7855-7878）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 19
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 ---
 
@@ -135,3 +221,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 6. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 8. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+19. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

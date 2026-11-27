@@ -12,6 +12,10 @@ tags:
 - other
 - 设计美学（Aesthetics）
 - architect
+- 第5章
+- 第7章
+- 第9章
+- 第10章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
   location: 第26章 斯堪的纳维亚（行 193-193）
@@ -48,14 +52,49 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3110-3110）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3493-3600）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4961-4961）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6332-6332）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6851-6992）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -132,3 +171,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
 5. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+10. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

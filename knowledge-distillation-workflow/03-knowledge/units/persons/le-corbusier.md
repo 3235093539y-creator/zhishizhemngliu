@@ -15,6 +15,11 @@ tags:
 - 第37章
 - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
 - architect
+- 第4章
+- 第5章
+- 第6章
+- 第8章
+- 第9章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 291-315）
@@ -65,14 +70,63 @@ sources:
     source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
     chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2614-2614）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3071-3071）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3172-3294）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3962-3962）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5822-5822）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5832-5832）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6344-6344）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 14
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 6
+version: 8
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -106,6 +160,22 @@ relations:
   relation_type: instantiates
   note: 《走向新建筑》把机器确立为设计模板
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: ../works/pavillon-de-lesprit-nouveau.md
+  relation_type: creator_of
+  note: 反向：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi）
+  evidence: 勒·柯布西耶为1925年巴黎国际装饰艺术与现代工业博览会设计
+  evidence_ref: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/vers-une-architecture.md
+  relation_type: author_of
+  note: 反向：《走向新建筑》（Vers une Architecture） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶 1923 年著
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Le Corbusier
 language_original: en
@@ -138,6 +208,8 @@ verification_level: L1
 - [新精神馆（Pavillon de l'Esprit Nouveau）](../works/pavillon-de-lesprit-nouveau.md)（所创作：设计1925年博览会“新精神馆”）
 - [现代主义（Modernism）](../movements/modernism.md)（影响：其机器美学论战成为现代主义建筑的核心表述）
 - [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（体现：《走向新建筑》把机器确立为设计模板）
+- [pavillon-de-lesprit-nouveau](../works/pavillon-de-lesprit-nouveau.md)（creator_of：反向：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi））
+- [vers-une-architecture](../publications/vers-une-architecture.md)（author_of：反向：《走向新建筑》（Vers une Architecture） → 勒·柯布西耶（Le Corbusier））
 
 ## 验证状态
 
@@ -158,3 +230,4 @@ verification_level: L1
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
 7. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
+14. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

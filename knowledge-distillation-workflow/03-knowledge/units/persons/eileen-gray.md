@@ -10,6 +10,8 @@ tags:
 - 第36章
 - person
 - other
+- 第4章
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
   location: 第22章 法国（行 46-53）
@@ -32,14 +34,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2693-2693）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2709-2725）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2760-2760）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -57,7 +80,7 @@ relations:
   relation_type: associated_person
   note: 与勒·柯布西耶同被视为1920年代末钢管家具的代表
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: associated_person
   note: 早期漆艺家具属装饰艺术奢侈品序列
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -89,7 +112,7 @@ translation_status: source_established
 
 - [现代艺术家联盟（Union des Artistes Modernes）](../institutions/union-des-artistes-modernes.md)（成员：1929年创始成员之一）
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：与勒·柯布西耶同被视为1920年代末钢管家具的代表）
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（相关人物：早期漆艺家具属装饰艺术奢侈品序列）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（相关人物：早期漆艺家具属装饰艺术奢侈品序列）
 
 ## 验证状态
 
@@ -102,3 +125,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

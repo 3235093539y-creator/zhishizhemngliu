@@ -29,7 +29,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -44,6 +44,14 @@ relations:
   note: 反向：《Konstruktionswissenschaft》 → F. 汉森（F. Hansen）
   evidence: Hansen 1974 年构造科学专著
   evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/2002-wang-shouzhi-history-of-modern-design-work-1659.md
+  relation_type: creator_of
+  note: 反向：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → F. 汉森（F. Hansen）
+  evidence: 雅科布森为 Fritz Hansen 设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -77,6 +85,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [konstruktionswissenschaft](../publications/konstruktionswissenschaft.md)（author_of：反向：《Konstruktionswissenschaft》 → F. 汉森（F. Hansen））
+- [2002-wang-shouzhi-history-of-modern-design-work-1659](../works/2002-wang-shouzhi-history-of-modern-design-work-1659.md)（creator_of：反向：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → F. 汉森（F. Hansen））
 
 ## 验证状态
 

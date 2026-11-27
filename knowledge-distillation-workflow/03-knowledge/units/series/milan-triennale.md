@@ -17,11 +17,16 @@ topic_memberships:
   role: term_anchor
 - topic: topics/design-definition-boundary.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 sub_type: exhibition_series
 tags:
 - 待人工统一口径
 - 边界例举
+- 第10章
+- series
+- exhibition_series
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 123-123）
@@ -51,14 +56,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6940-7715）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: low
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: unverified
 disambiguation: series / event / venue / organizer
 relations:
@@ -95,7 +107,7 @@ relations:
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: evidence_event
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）；topics/design-definition-boundary.md（term_anchor）
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）；topics/design-definition-boundary.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -114,3 +126,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》中译本（章节待补）。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

@@ -27,6 +27,12 @@ tags:
 - 边界例举
 - 第17章
 - 第21章
+- 第1章
+- term
+- principle
+- 第5章
+- 第6章
+- 第7章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -63,14 +69,49 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch06-renaissance-ottoman/ch06-renaissance-ottoman.md
     chapter_id: ch06-renaissance-ottoman
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 535-535）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3134-3134）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3626-3626）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4653-4653）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4942-4942）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: periods/industrial-revolution.md
@@ -126,3 +167,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第4章 中世纪欧洲和伊斯兰世界。
 5. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第6章 欧洲文艺复兴与奥斯曼帝国。
+10. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

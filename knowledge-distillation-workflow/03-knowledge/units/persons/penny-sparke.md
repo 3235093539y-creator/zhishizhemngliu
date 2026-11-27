@@ -10,6 +10,8 @@ tags:
 - other
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - historian
+- 第1章
+- theorist
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 31-31）
@@ -55,14 +57,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 569-573）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -137,3 +146,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 6. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+7. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

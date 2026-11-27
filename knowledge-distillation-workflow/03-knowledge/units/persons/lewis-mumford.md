@@ -9,6 +9,8 @@ tags:
 - 第28章
 - person
 - other
+- 第5章
+- critic
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 7-7）
@@ -31,14 +33,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3304-3304）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -48,6 +57,8 @@ topic_memberships:
 - topic: topics/margolin-global-design-history-project.md
   role: supporting_source
 - topic: topics/design-history-institutionalization.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: publications/technics-and-civilization.md
@@ -81,7 +92,7 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_person
-- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）；topics/design-history-institutionalization.md（key_person）
+- topic_memberships: topics/margolin-global-design-history-project.md（supporting_source）；topics/design-history-institutionalization.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -100,3 +111,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第1章 史前时代。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+4. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

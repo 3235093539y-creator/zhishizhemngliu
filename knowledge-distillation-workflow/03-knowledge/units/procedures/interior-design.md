@@ -31,6 +31,9 @@ tags:
 - discipline
 - 设计美学（Aesthetics）
 - profession
+- 第4章
+- procedure
+- design_method
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第22章。
   location: 第22章（分析文档 §15.1/§15.2；原文定位待补）
@@ -92,14 +95,28 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2689-2689）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2705-2707）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 7
 evidence_status: source_backed
 disambiguation: procedure / term
 ---
@@ -143,3 +160,4 @@ disambiguation: procedure / term
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第29章。
 5. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 8. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+10. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

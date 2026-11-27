@@ -7,6 +7,10 @@ tags:
 - 设计史四十年导论（Introduction to Design History at 40）
 - place
 - country
+- 第5章
+- 第6章
+- 第9章
+- 第11章
 sources:
 - citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
   location: 设计史四十年导论（Introduction to Design History at 40）（行 35-35）
@@ -22,14 +26,42 @@ sources:
     source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3221-3221）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4444-4444）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6348-6348）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8650-8696）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -64,7 +96,6 @@ Ernst 讨论设计史教育之国
 - role_in_theme: geographical_context
 - topic_memberships: topics/design-under-political-economy.md（geographical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -79,3 +110,4 @@ Ernst 讨论设计史教育之国
 ## 参考文献
 
 1. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

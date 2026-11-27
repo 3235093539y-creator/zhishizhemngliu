@@ -2,11 +2,14 @@
 title: 玛瑞安·布兰德（Marianne Brandt）
 name_en: Marianne Brandt
 type: person
-sub_type: "designer"
+sub_type: designer
 tags:
 - 包豪斯
 - 金属工作室
 - 女性设计师
+- 第6章
+- person
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 139-139）
@@ -22,14 +25,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4003-4003）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4061-4061）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4158-4158）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4413-4413）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 6
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,6 +68,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/bauhaus.md
@@ -48,7 +81,7 @@ name_original: Marianne Brandt
 language_original: en
 name_zh: 玛瑞安·布兰德
 aliases:
-- "玛丽安·布兰德"
+- 玛丽安·布兰德
 translation_status: source_established
 ---
 ## 描述
@@ -68,9 +101,8 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：金属工作室（魏玛/德绍））
@@ -86,3 +118,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

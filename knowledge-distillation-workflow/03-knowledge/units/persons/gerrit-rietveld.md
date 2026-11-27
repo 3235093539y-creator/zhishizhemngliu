@@ -7,6 +7,10 @@ tags:
 - 风格派
 - 家具
 - 施罗德住宅
+- 第5章
+- person
+- designer
+- 第11章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
   location: 第24章 西欧与南欧（行 81-96）
@@ -15,14 +19,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
     chapter_id: ch24-western-southern-europe
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3781-3781）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3852-3852）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8347-8349）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 4
+version: 7
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: C
@@ -36,10 +61,18 @@ relations:
   relation_type: member_of
   note: 1919年加入风格派，其家具与住宅成为该派形式原则的典范
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/amsterdam-school.md
+- target: movements/amsterdam-school-2.md
   relation_type: overlaps_with
   note: 以线与面的简洁形式对抗表现主义装饰
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../works/zig-zag-chair.md
+  relation_type: creator_of
+  note: 反向：曲折椅（Zig-Zag Chair） → 杰克·里特（Jack Little）
+  evidence: 里特维特设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Gerrit Rietveld
 language_original: en
@@ -65,11 +98,11 @@ verification_level: L1
 - role_in_theme: key_person
 - topic_memberships: topics/industrial-production-and-craft.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [风格派（De Stijl）](../movements/de-stijl.md)（成员：1919年加入风格派，其家具与住宅成为该派形式原则的典范）
-- [阿姆斯特丹学派（Amsterdam School）](../terms/amsterdam-school.md)（交叠于：以线与面的简洁形式对抗表现主义装饰）
+- [阿姆斯特丹学派（Amsterdam School）](../movements/amsterdam-school-2.md)（交叠于：以线与面的简洁形式对抗表现主义装饰）
+- [zig-zag-chair](../works/zig-zag-chair.md)（creator_of：反向：曲折椅（Zig-Zag Chair） → 杰克·里特（Jack Little））
 
 ## 验证状态
 
@@ -86,3 +119,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

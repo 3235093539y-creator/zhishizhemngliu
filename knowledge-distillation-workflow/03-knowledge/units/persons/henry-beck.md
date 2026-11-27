@@ -7,6 +7,9 @@ tags:
 - 地铁示意图
 - 信息设计
 - 图解
+- 第6章
+- person
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
   location: 第23章 英国（行 54-54）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch23-britain/ch23-britain.md
     chapter_id: ch23-britain
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4660-4660）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +40,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/london-underground.md
@@ -62,9 +74,8 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [伦敦地铁（London Underground）](../institutions/london-underground.md)（相关机构：受雇于地铁系统，负责线路示意图改版）
@@ -80,3 +91,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

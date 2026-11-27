@@ -1,0 +1,162 @@
+{
+  "renamed": [
+    {
+      "slug": "ch15-polity-386",
+      "title": "清帝国（Qing Empire）"
+    },
+    {
+      "slug": "ch37-polity-1089",
+      "title": "丹麦王国（Kingdom of Denmark）"
+    },
+    {
+      "slug": "ch14-polity-501",
+      "title": "加拿大自治领（Dominion of Canada）"
+    },
+    {
+      "slug": "ch11-polity-190",
+      "title": "匈牙利王国（Kingdom of Hungary）"
+    },
+    {
+      "slug": "ch37-polity-1093",
+      "title": "南斯拉夫王国（Kingdom of Yugoslavia）"
+    },
+    {
+      "slug": "ch16-polity-290",
+      "title": "英属印度（British India）"
+    },
+    {
+      "slug": "ch36-polity-605",
+      "title": "日据台湾（Taiwan under Japanese rule）"
+    },
+    {
+      "slug": "ch15-polity-388",
+      "title": "奥斯曼帝国（Ottoman Empire）"
+    },
+    {
+      "slug": "ch15-polity-389",
+      "title": "英占埃及（British-occupied Egypt）"
+    },
+    {
+      "slug": "ch37-polity-1102",
+      "title": "墨西哥共和国（Mexican Republic）"
+    },
+    {
+      "slug": "ch11-polity-189",
+      "title": "奥地利帝国（Austrian Empire）"
+    },
+    {
+      "slug": "ch37-polity-1091",
+      "title": "奥地利共和国（Republic of Austria）"
+    },
+    {
+      "slug": "ch15-polity-382",
+      "title": "巴西帝国（Empire of Brazil）"
+    },
+    {
+      "slug": "ch37-polity-1092",
+      "title": "希腊王国（Kingdom of Greece）"
+    },
+    {
+      "slug": "ch11-polity-187",
+      "title": "德意志帝国（German Empire）"
+    },
+    {
+      "slug": "ch37-polity-1088",
+      "title": "挪威王国（Kingdom of Norway）"
+    },
+    {
+      "slug": "ch37-polity-1090",
+      "title": "捷克斯洛伐克共和国（Czechoslovak Republic）"
+    },
+    {
+      "slug": "ch14-polity-503",
+      "title": "新西兰殖民地（Colony of New Zealand）"
+    },
+    {
+      "slug": "ch37-polity-1096",
+      "title": "新西兰自治领（Dominion of New Zealand）"
+    },
+    {
+      "slug": "ch15-polity-385",
+      "title": "明治日本（Meiji Japan）"
+    },
+    {
+      "slug": "ch36-polity-601",
+      "title": "日本帝国（Empire of Japan）"
+    },
+    {
+      "slug": "ch37-polity-1086",
+      "title": "比利时王国（Kingdom of Belgium）"
+    },
+    {
+      "slug": "ch37-polity-1082",
+      "title": "法兰西共和国（French Republic）"
+    },
+    {
+      "slug": "ch37-polity-1084",
+      "title": "波兰共和国（Republic of Poland）"
+    },
+    {
+      "slug": "ch14-polity-502",
+      "title": "澳大利亚联邦（Commonwealth of Australia）"
+    },
+    {
+      "slug": "ch19-polity-206",
+      "title": "罗马尼亚王国（Kingdom of Romania）"
+    },
+    {
+      "slug": "ch14-polity-504",
+      "title": "大英帝国（British Empire）"
+    },
+    {
+      "slug": "ch37-polity-1081",
+      "title": "联合王国（United Kingdom）"
+    },
+    {
+      "slug": "ch15-polity-383",
+      "title": "阿根廷共和国（Argentine Republic）"
+    },
+    {
+      "slug": "ch15-polity-390",
+      "title": "英属香港（British Hong Kong）"
+    }
+  ],
+  "merges": [
+    {
+      "keep": "ch37-polity-1102",
+      "drop": "ch15-polity-381"
+    },
+    {
+      "keep": "ch37-polity-1092",
+      "drop": "ch19-polity-207"
+    },
+    {
+      "keep": "ch37-polity-1090",
+      "drop": "ch11-polity-173"
+    },
+    {
+      "keep": "ch36-polity-601",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-polity-428"
+    },
+    {
+      "keep": "ch37-polity-1086",
+      "drop": "ch19-polity-208"
+    },
+    {
+      "keep": "ch37-polity-1082",
+      "drop": "ch19-polity-198"
+    },
+    {
+      "keep": "ch37-polity-1081",
+      "drop": "ch19-polity-203"
+    },
+    {
+      "keep": "bengal",
+      "drop": "ch16-polity-291"
+    },
+    {
+      "keep": "latin-america",
+      "drop": "ch29-polity-398"
+    }
+  ]
+}

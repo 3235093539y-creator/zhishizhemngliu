@@ -1,6 +1,6 @@
 ---
-title: "两次世界大战间期（Interwar period）"
-name_en: "Interwar period"
+title: 两次世界大战间期（Interwar period）
+name_en: Interwar period
 type: period
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,31 +10,59 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: historical_context
 topic_memberships:
-  - topic: topics/design-under-political-economy.md
-    role: historical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系以 relations 为准。"
-sub_type: "interwar"
+- topic: topics/design-under-political-economy.md
+  role: historical_context
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: historical_context
+hierarchy_scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系以 relations 为准。
+sub_type: interwar
 tags:
-- "event vs period / proces"
-- "边界例举"
-- "第25章"
+- event vs period / proces
+- 边界例举
+- 第25章
+- 第4章
+- period
+- interwar
+- 第5章
+- 第7章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第25章。"
-    location: "第25章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch25
-      chapter_id: ch25
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第25章。
+  location: 第25章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch25
+    chapter_id: ch25
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2620-2620）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3081-3081）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5283-5283）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
 ---
 
@@ -55,10 +83,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: E
 - primary_theme: E.1
-- topic_memberships: topics/design-under-political-economy.md（historical_context）
 - role_in_theme: historical_context
+- topic_memberships: topics/design-under-political-economy.md（historical_context）；topics/industrial-production-and-craft.md（historical_context）
 - scope_note: 主挂载 E.1（经济体系与帝国框架中的设计）。 跨切面关系以 relations 为准。
-
 ## 相关知识元
 
 - 待补（目标 KU 与 relation 确认后再补）
@@ -73,3 +100,4 @@ evidence_status: source_backed
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第25章。
+4. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

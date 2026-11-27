@@ -21,6 +21,9 @@ tags:
 - place vs polity
 - 边界例举
 - 第34章
+- 第16章
+- polity
+- place + polity + civilization + term
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
   location: 第34章（分析文档 §15.1/§15.2；原文定位待补）
@@ -43,14 +46,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
     chapter_id: ch34-asia-india-burma
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: places/india.md
@@ -61,19 +71,27 @@ relations:
   relation_type: ruled_by
   note: 英国殖民统治
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 印度（ch16-polity-290）
+- British India
 ---
 
 ## 描述
 
-英属印度按边界例举的主类型判为 `polity`（`colonial_territory`）。
-判定依据：殖民地政权
-例举表归属：`polity`（colonial_territory）
+place（地理）；政权 → 英属印度（polity）；文明不单独建；印度人 → term；同词四种指称，原文均出现
 
 ## 核心内容
 
 - **sub_type**: colonial_territory
 - **chapter**: 第 34 章
 - **evidence**: 第 34 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: colonial_territory
+- **chapter**: 第 34 章
+- **evidence**: 第 34 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: polity
+- **报告判定**: place + polity + civilization + term
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
 
 ## 在层级体系中的位置
 

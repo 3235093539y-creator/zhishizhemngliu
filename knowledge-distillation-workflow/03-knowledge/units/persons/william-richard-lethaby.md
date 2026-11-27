@@ -6,6 +6,9 @@ sub_type: architect
 tags:
 - 设计教育
 - 艺术工作者协会
+- 第2章
+- person
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 191-191）
@@ -21,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1828-1828）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -36,6 +46,8 @@ primary_theme: A.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/central-school-of-arts-and-crafts.md
@@ -68,9 +80,8 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-history-institutionalization.md（key_person）
+- topic_memberships: topics/design-history-institutionalization.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [中央工艺美术学校（Central School of Arts and Crafts）](../institutions/central-school-of-arts-and-crafts.md)（相关机构：1896年任联合校长）
@@ -86,3 +97,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

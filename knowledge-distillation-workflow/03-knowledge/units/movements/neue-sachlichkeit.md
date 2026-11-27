@@ -2,10 +2,13 @@
 title: 新写实主义（Neue Sachlichkeit）
 name_en: Neue Sachlichkeit
 type: movement
-sub_type: "style"
+sub_type: style
 tags:
 - 理性主义
 - 魏玛德国
+- 第6章
+- movement
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 171-172）
@@ -14,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4442-4442）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -29,6 +39,8 @@ primary_theme: E.1
 role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
 - target: events/form-ohne-ornament-exhibition-1924.md
@@ -62,9 +74,8 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-under-political-economy.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [「无装饰的形式」展（Form ohne Ornament 1924）](../events/form-ohne-ornament-exhibition-1924.md)（例证：1924年'无装饰的形式'展为其宣言式展示）
@@ -81,3 +92,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

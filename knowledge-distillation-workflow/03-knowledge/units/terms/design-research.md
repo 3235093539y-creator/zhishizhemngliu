@@ -14,6 +14,9 @@ tags:
 - 设计美学（Aesthetics）
 - 设计史四十年导论（Introduction to Design History at 40）
 - discipline
+- 第8章
+- procedure
+- design_method
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
   location: 设计师式的认知方式（Designerly Ways of Knowing）（行 113-113）
@@ -92,14 +95,21 @@ sources:
     source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5548-5548）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 11
+source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -118,17 +128,24 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design research
 name_zh: 设计研究
 translation_status: source_established
+aliases:
+- design research
 ---
 
 ## 描述
 
-近 20 年形成的探究领域
+英国皇家艺术学院建立的教学研究体系
 
 ## 核心内容
 
 - **原文别名**: design research
 - **报告判定**: term（concept）
 - **来源**: 正文 L113, L213
+- **原文别名**: design research
+- **报告判定**: term（concept）
+- **来源**: 正文 L113, L213
+- **报告判定**: procedure（design_method）
+- **章节**: 第8章 现代设计的职业化和制度化
 
 ## 在层级体系中的位置
 

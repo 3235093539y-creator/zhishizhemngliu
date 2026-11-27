@@ -36,7 +36,7 @@ relations:
   relation_type: created_by
   note: 卡桑德拉设计
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: instantiates
   note: 装饰艺术风格的代表性字体
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -67,7 +67,7 @@ name_zh: 毕弗体
 ## 相关知识元
 
 - [A.M.卡桑德拉（A.M. Cassandre）](../persons/cassandre.md)（创作者：卡桑德拉设计）
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（体现：装饰艺术风格的代表性字体）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（体现：装饰艺术风格的代表性字体）
 
 ## 验证状态
 

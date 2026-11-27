@@ -1,6 +1,6 @@
 ---
-title: "达达（Dada）"
-name_en: "Dada"
+title: 达达（Dada）
+name_en: Dada
 type: movement
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,32 +10,52 @@ primary_theme: D.1
 secondary_themes: []
 role_in_theme: term_anchor
 topic_memberships:
-  - topic: topics/print-and-exhibition-culture.md
-    role: term_anchor
-    primary: true
-hierarchy_scope_note: "主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（战争、革命与政治符号）为次要分析轴。"
-sub_type: "design_movement"
+- topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+  primary: true
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
+hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（战争、革命与政治符号）为次要分析轴。
+sub_type: design_movement
 tags:
-- "movement / style / schoo"
-- "边界例举"
-- "第21章"
-- "外部补足"
+- movement / style / schoo
+- 边界例举
+- 第21章
+- 外部补足
+- 第5章
+- movement
+- design_movement
+- 第6章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第21章。"
-    location: "第21章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: 2020-margolin-whd2-ch21-weimar
-      chapter_id: ch21
-      chunk_id: null
-      source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
+  location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    chapter_id: ch21
+    chunk_id: null
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3696-3696）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4436-4436）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
 ---
 
@@ -57,10 +77,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: D
 - primary_theme: D.1
-- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）
 - role_in_theme: term_anchor
+- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（战争、革命与政治符号）为次要分析轴。
-
 ## 相关知识元
 
 - [达达俱乐部](../institutions/dada-club.md)：运动本体与组织实体分离。
@@ -84,3 +103,4 @@ evidence_status: source_backed
 3. Naumann, Francis M. *New York Dada, 1915–23*. 1994.
 4. Lewer, Debbie. "Hugo Ball, Iconoclasm and the Origins of Dada in Zurich." *Oxford Art Journal* 31, no. 1 (2009).
 5. Wilson, Sue. "Tristan Tzara, Cabaret Voltaire and Dada." *The Yearbook of English Studies* 50 (2020).
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

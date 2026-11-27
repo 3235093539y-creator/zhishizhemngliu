@@ -175,3 +175,59 @@
 - **库状态**：relation-index 14,279→14,385；explicit 1,344→1,450；孤立 1,238→1,194。
 - **验证**：`audit_relation_consistency` 0；`audit_repo --strict` 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/relation-batch-02.md`。
+
+## v8.4 新增文献 17 类知识元分类（2026-11-27）
+
+- **新增来源**：王受之《世界现代设计史》（2002）、祝帅《中国设计研究百年》（2018）；registry 累计 45 条。
+- **王受之**：12 章、3,427 条候选；`04-processing/reports/05-世界现代设计史-十七类知识元分类.md`。
+- **祝帅**：原文提取仅完整覆盖第 1–4 章，805 条候选；`06-中国设计研究百年-十七类知识元分类.md`。
+- **跨书索引**：`07-新增两书跨书索引.md`，与马格林 37 章报告对照，只列出现，不做同指裁决。
+- **工具**：`05-scripts/merge_book_classification.py`；section 文件在 `06-runtime/checkpoints/new-books-classification/`。
+- **验证**：3,427 + 805 行均 6 列、来源为 `正文 Lx-Ly` 且落在章段内；同章零重复；`pre_commit_check` 0、`audit_repo --strict` 0。
+- **未做**：未写 KU、未建 claim、未做外部核验、未重分类马格林 37 章。
+
+## v8.5 知识蒸馏 Batch D8：两本新增设计史文献（2026-11-27）
+
+- **来源**：王受之《世界现代设计史》（2002）、祝帅《中国设计研究百年》（2018）。
+- **分类**：4,232 条候选 → 去重 3,526 个 KU 候选。
+- **写回**：新建 3,196、合并 330；KU 总数 7,309→10,505。
+- **覆盖**：王受之 12 章全覆盖；祝帅仅第 1–4 章（原文 md 缺第 5–15 章）。
+- **工具**：`05-scripts/build_book_chapters_from_report.py`；2 个 compact-v4 包均 valid。
+- **验证**：字段错误 0；层级 10,505/10,505；关系一致 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **债务**：40 组同标题重复、156 组跨类型同名、446 条标题格式；1,905 个孤立单元。
+- **报告**：`04-processing/reports/distill-batch-08.md`。
+
+## v8.6 D8 重复清理与关系 Batch R3（2026-11-27）
+
+- **重复清理**：35 组同标题合并、5 组 place/polity 与 event/period 改名消歧；KU 10,505→10,470；`duplicate_titles` 40→0。
+- **关系**：D8 新增 KU 候选 195、批准 182、写回 364 条边（含 inverse）；新–新 173、新–旧 9。
+- **库状态**：relation-index 19,348→19,712；explicit 1,450→1,814；孤立 1,903→1,738。
+- **工具**：`05-scripts/clean_book_duplicates.py`；`plan_new_unit_relations.py` 支持 `--new-yaml`。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/duplicate-cleanup-2026-11-27.md`、`relation-batch-03.md`。
+
+## v8.7 place/polity 主卡审计（2026-11-27）
+
+- **口径**：同一地名一个 polity 主卡 + 一个 place 地区卡。
+- **扫描**：44 组 place/polity 同名组。
+- **已修正 6 组**：美国、苏联、东德、西德、古巴、暹罗。
+- **待处理**：28 组 polity 待提升、4 组 place 重复待合并、6 组待人工裁决。
+- **工具**：`05-scripts/audit_place_polity.py`；报告 `04-processing/reports/place-polity-audit-2026-11-27.md`。
+- **验证**：`duplicate_titles` 0；字段、层级、关系审计 0；`pre_commit_check` 0。
+
+## v8.8 28 组 polity 待提升处理（2026-11-27）
+
+- **口径**：占位 polity 卡按原文改为具体历史政体名，不机械改成国家名。
+- **结果**：30 张改名、13 张合并（含错类卡回并 place）；KU 10,470→10,457。
+- **覆盖**：清帝国、英属印度、奥斯曼帝国、德意志帝国、日本帝国、大英帝国、英属香港、加拿大自治领等。
+- **审计**：place/polity 同名组 44→16；`duplicate_titles` 0；`cross_type_same_name` 122。
+- **工具**：`05-scripts/promote_polity_cards.py`。
+- **报告**：`04-processing/reports/polity-promotion-2026-11-27.md`。
+
+## v8.9 6 组 place/polity 人工裁决（2026-11-27）
+
+- **南肯辛顿**：polity 卡为 institution/term 混写，合并回 place。
+- **开普敦/开普殖民地、斋浦尔/斋浦尔土邦、波斯/波斯恺加王朝、瓜廖尔/瓜廖尔土邦、越南/法属印度支那**：城市或地理卡与具体政体卡分离。
+- **结果**：KU 10,457→10,456；place/polity 同名组 16→10；已修正 6、剩余 4 组 place 重复。
+- **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/polity-promotion-2026-11-27.md`。

@@ -8,6 +8,9 @@ tags:
 - 设计美学（Aesthetics）
 - procedure
 - production_system
+- 第7章
+- term
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 7-8）
@@ -135,14 +138,28 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4944-4944）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2100-2100）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 18
+source_count: 20
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 8
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -204,6 +221,9 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: mass production
 name_zh: 批量生产
 translation_status: source_established
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- mass production
 ---
 
 ## 描述
@@ -215,6 +235,12 @@ translation_status: source_established
 - **term_original**: mass production
 - **name_zh**: 批量生产
 - **definition**: 以机器与标准化工序大量制造产品的生产组织方式
+- **term_original**: mass production
+- **name_zh**: 批量生产
+- **definition**: 以机器与标准化工序大量制造产品的生产组织方式
+- **原文别名**: mass production
+- **报告判定**: procedure（production_system）
+- **章节**: 第3章 “新艺术”运动
 
 ## 在层级体系中的位置
 
@@ -256,3 +282,4 @@ translation_status: source_established
 13. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 16. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
 18. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+19. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

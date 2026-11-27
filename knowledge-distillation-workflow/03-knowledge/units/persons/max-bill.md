@@ -7,6 +7,12 @@ tags:
 - 具象艺术
 - 瑞士平面设计
 - 展览设计
+- 第1章
+- person
+- designer
+- 第8章
+- 第9章
+- 第11章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
   location: 第24章 西欧与南欧（行 505-524）
@@ -15,14 +21,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
     chapter_id: ch24-western-southern-europe
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1178-1178）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5543-5543）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6348-6348）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8153-8184）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 5
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 3
+version: 6
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +64,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: institutions/bauhaus.md
@@ -44,6 +80,14 @@ relations:
   relation_type: associated_work
   note: 以几何形式与版面秩序推进新版面在瑞士的成熟
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../works/2002-wang-shouzhi-history-of-modern-design-work-2493.md
+  relation_type: creator_of
+  note: 反向：乌尔姆设计学院校舍（2002-wang-shouzhi-history-of-modern-design-work-2493） → 马克斯·比尔（Max Bill）
+  evidence: 马克斯·比尔设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Max Bill
 language_original: en
@@ -68,14 +112,14 @@ verification_level: L1
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：1927—1928年在包豪斯学习）
 - [米兰三年展（Milan Triennale）](../series/milan-triennale.md)（相关作品：1936年为瑞士馆设计并获金奖）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（相关作品：以几何形式与版面秩序推进新版面在瑞士的成熟）
+- [2002-wang-shouzhi-history-of-modern-design-work-2493](../works/2002-wang-shouzhi-history-of-modern-design-work-2493.md)（creator_of：反向：乌尔姆设计学院校舍（2002-wang-shouzhi-history-of-modern-design-work-2493） → 马克斯·比尔（Max Bill））
 
 ## 验证状态
 
@@ -92,3 +136,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

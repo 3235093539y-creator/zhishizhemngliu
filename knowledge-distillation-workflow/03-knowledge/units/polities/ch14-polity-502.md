@@ -1,6 +1,6 @@
 ---
-title: 澳大利亚（ch14-polity-502）
-name_en: ch14-polity-502
+title: 澳大利亚联邦（Commonwealth of Australia）
+name_en: Commonwealth of Australia
 type: polity
 sub_type: place + polity
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +34,8 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 澳大利亚（ch14-polity-502）
 ---
 
 ## 描述

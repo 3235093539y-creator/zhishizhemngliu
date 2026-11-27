@@ -7,6 +7,9 @@ tags:
 - 木刻版画
 - 日本
 - 彩色印刷
+- 第3章
+- term
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
   location: 第7章 文化的交汇（行 477-477）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1975-1975）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +40,8 @@ primary_theme: D.1
 role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
 - target: procedures/woodblock-printing.md
@@ -62,9 +74,8 @@ verification_level: L1
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）
+- topic_memberships: topics/print-and-exhibition-culture.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [雕版印刷（Woodblock printing）](../procedures/woodblock-printing.md)（使用方法：彩色雕版印刷）
@@ -85,3 +96,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

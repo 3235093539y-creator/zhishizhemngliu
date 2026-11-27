@@ -7,6 +7,9 @@ tags:
 - 字体设计
 - 书法
 - 伦敦地铁
+- 第6章
+- person
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 368-385）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4602-4602）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +40,8 @@ primary_theme: D.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: works/johnston-railway-type.md
@@ -63,9 +75,8 @@ verification_level: L1
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [铁路体（Johnston's Railway type）](../works/johnston-railway-type.md)（所创作：1916年为伦敦地铁设计）
@@ -86,3 +97,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

@@ -23,13 +23,13 @@ sources:
     chapter_id: ch30-latin-america-chile-argentina
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -47,6 +47,14 @@ relations:
   relation_type: located_at
   note: 在圣地亚哥执业并主持国家美术馆
   evidence: 来源：第30章 拉丁美洲：智利、阿根廷（2020-margolin-whd2-ch30-latin-america-chile-argentina）
+- target: ../works/canterbury-tales-illustrations.md
+  relation_type: creator_of
+  note: 反向：《坎特伯雷故事》插图与版面（Canterbury Tales illustrations） → 卡米洛·莫里（Camilo Mori）
+  evidence: 莫里斯设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Camilo Mori
 language_original: en
@@ -76,6 +84,7 @@ translation_status: source_established
 
 - [智利海报设计师联盟（Unión Cartelistas de Chile）](../institutions/union-cartelistas-de-chile.md)（相关人物：1942年任联盟主席）
 - [智利（Chile）](../places/chile.md)（位于：在圣地亚哥执业并主持国家美术馆）
+- [canterbury-tales-illustrations](../works/canterbury-tales-illustrations.md)（creator_of：反向：《坎特伯雷故事》插图与版面（Canterbury Tales illustrations） → 卡米洛·莫里（Camilo Mori））
 
 ## 验证状态
 

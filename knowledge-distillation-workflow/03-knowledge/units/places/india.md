@@ -24,6 +24,9 @@ tags:
 - 边界例举
 - 第34章
 - 外部补足
+- 第5章
+- place
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
   location: 第34章（分析文档 §15.1/§15.2；原文定位待补）
@@ -60,14 +63,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md
     chapter_id: ch34-asia-india-burma
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3269-3271）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 6
 evidence_status: source_backed
 relations:
 - target: terms/damascus-steel.md
@@ -137,3 +147,4 @@ relations:
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第34章 亚洲：印度、缅甸及其他地区。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

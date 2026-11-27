@@ -344,3 +344,19 @@ sources:
   independence_group: paper_2017-lees-maffei-design-history-at-40
   status: ingested
   added_date: '2026-11-26'
+- path: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+  doc_id: 2002-wang-shouzhi-history-of-modern-design
+  citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。
+  sha256: e5b558419cf94573858e3b1a220170834af25993b885b2819343a56d2b430148
+  language: zh
+  independence_group: book_2002-wang-shouzhi-history-of-modern-design
+  status: ingested
+  added_date: '2026-11-27'
+- path: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+  doc_id: 2018-zhu-shuai-century-chinese-design-research
+  citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。
+  sha256: 5c23b3669cc30f3af9d045ceff28d5cc2ef492d66ce482605e2ac68298ec6c82
+  language: zh
+  independence_group: book_2018-zhu-shuai-century-chinese-design-research
+  status: ingested
+  added_date: '2026-11-27'

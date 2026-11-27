@@ -103,6 +103,7 @@ def base_names(unit: dict) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=OUT_DIR)
+    parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
     args = parser.parse_args()
 
     units = {}
@@ -118,23 +119,31 @@ def main() -> int:
         }
 
     new_slugs = set()
-    for doc_id in LEDGERS:
-        ledger = BASE / "04-processing" / doc_id / "candidate-ledger.jsonl"
-        if not ledger.exists():
-            continue
-        for line in ledger.read_text(encoding="utf-8").splitlines():
-            try:
-                row = json.loads(line)
-            except json.JSONDecodeError:
+    if args.new_yaml:
+        for path in args.new_yaml:
+            data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            for ku in data.get("kus") or []:
+                slug = ku.get("slug")
+                if slug in units:
+                    new_slugs.add(slug)
+    else:
+        for doc_id in LEDGERS:
+            ledger = BASE / "04-processing" / doc_id / "candidate-ledger.jsonl"
+            if not ledger.exists():
                 continue
-            if row.get("candidate_type") != "unit":
-                continue
-            payload = row.get("payload") or {}
-            if (payload.get("knowledge_match") or {}).get("status") != "novel":
-                continue
-            slug = Path(payload.get("written_to") or "").stem
-            if slug in units:
-                new_slugs.add(slug)
+            for line in ledger.read_text(encoding="utf-8").splitlines():
+                try:
+                    row = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if row.get("candidate_type") != "unit":
+                    continue
+                payload = row.get("payload") or {}
+                if (payload.get("knowledge_match") or {}).get("status") != "novel":
+                    continue
+                slug = Path(payload.get("written_to") or "").stem
+                if slug in units:
+                    new_slugs.add(slug)
 
     # name index: full names unique; person surname aliases unique
     name_map = defaultdict(set)

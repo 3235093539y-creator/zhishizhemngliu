@@ -46,7 +46,7 @@ relations:
   relation_type: associated_person
   note: 设计博览会“收藏家之家”室内
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: instantiates
   note: 被视为法国装饰艺术风格最杰出的家具工艺家
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -77,7 +77,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（相关人物：设计博览会“收藏家之家”室内）
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（体现：被视为法国装饰艺术风格最杰出的家具工艺家）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（体现：被视为法国装饰艺术风格最杰出的家具工艺家）
 
 ## 验证状态
 

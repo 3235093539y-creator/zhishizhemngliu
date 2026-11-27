@@ -7,6 +7,9 @@ tags:
 - 意大利
 - 新古典主义
 - 装饰艺术
+- 第10章
+- term
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 123-125）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7562-7572）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -45,7 +55,7 @@ relations:
   relation_type: associated_person
   note: 庞蒂为该运动设计领域的中心人物
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: terms/futurism.md
+- target: movements/futurism-2.md
   relation_type: overlaps_with
   note: 与理性主义、未来主义在三年展上竞争
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -73,11 +83,10 @@ translation_status: source_established
 - role_in_theme: term_anchor
 - topic_memberships: topics/design-definition-boundary.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [吉奥·庞蒂（Gio Ponti）](../persons/gio-ponti.md)（相关人物：庞蒂为该运动设计领域的中心人物）
-- [未来主义（Futurism）](../terms/futurism.md)（交叠于：与理性主义、未来主义在三年展上竞争）
+- [未来主义（Futurism）](../movements/futurism-2.md)（交叠于：与理性主义、未来主义在三年展上竞争）
 
 ## 验证状态
 
@@ -89,3 +98,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

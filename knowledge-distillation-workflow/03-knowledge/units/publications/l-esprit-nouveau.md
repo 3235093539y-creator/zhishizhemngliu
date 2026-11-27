@@ -6,6 +6,9 @@ sub_type: journal
 tags:
 - 纯粹主义
 - 机器美学
+- 第5章
+- publication
+- periodical
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
   location: 第22章 法国（行 69-71）
@@ -14,14 +17,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
     chapter_id: ch22-france
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3194-3194）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3229-3229）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -30,6 +47,8 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/design-definition-boundary.md
   role: source_publication
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: persons/le-corbusier.md
   relation_type: associated_person
@@ -61,9 +80,8 @@ verification_level: L1
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: source_publication
-- topic_memberships: topics/design-definition-boundary.md（source_publication）
+- topic_memberships: topics/design-definition-boundary.md（source_publication）；topics/print-and-exhibition-culture.md（key_publication）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：创办人之一）
@@ -84,3 +102,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

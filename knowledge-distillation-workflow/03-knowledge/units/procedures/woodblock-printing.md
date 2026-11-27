@@ -10,6 +10,9 @@ tags:
 - 木版印刷
 - 日本
 - 浮世绘
+- 第3章
+- procedure
+- printing
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
   location: 第5章 亚洲、非洲和美洲（行 73-79）
@@ -39,14 +42,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2127-2127）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -54,6 +64,8 @@ primary_theme: D.1
 role_in_theme: procedure
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
+  role: procedure
+- topic: topics/industrial-production-and-craft.md
   role: procedure
 relations:
 - target: procedures/printing.md
@@ -90,7 +102,7 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: procedure
-- topic_memberships: topics/print-and-exhibition-culture.md（procedure）
+- topic_memberships: topics/print-and-exhibition-culture.md（procedure）；topics/industrial-production-and-craft.md（procedure）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -110,3 +122,4 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第5章 亚洲、非洲和美洲。
 4. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第7章 文化的交汇。
+5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

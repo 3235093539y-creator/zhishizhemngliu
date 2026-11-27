@@ -16,13 +16,13 @@ sources:
     chapter_id: ch24-western-southern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +44,14 @@ relations:
   relation_type: uses_procedure
   note: 以照片与文字结合制作政治书籍封面
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../works/sevilla.md
+  relation_type: creator_of
+  note: 反向：塞维利亚 1992 年博览会海报（Sevilla'） → 理查德·保罗·洛斯（Richard Paul Lohse）
+  evidence: 卡洛斯·罗兰多设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Richard Paul Lohse
 language_original: en
@@ -76,6 +84,7 @@ verification_level: L1
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（体现：以几何秩序与照片排布实现瑞士构成主义版面）
 - [马克斯·比尔（Max Bill）](../persons/max-bill.md)（相关人物：同属苏黎世具象艺术家与安联核心）
 - [摄影（Photography）](../procedures/photography.md)（使用方法：以照片与文字结合制作政治书籍封面）
+- [sevilla](../works/sevilla.md)（creator_of：反向：塞维利亚 1992 年博览会海报（Sevilla'） → 理查德·保罗·洛斯（Richard Paul Lohse））
 
 ## 验证状态
 

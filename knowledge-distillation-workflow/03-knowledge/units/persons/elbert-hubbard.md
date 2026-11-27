@@ -7,6 +7,8 @@ tags:
 - 第13章
 - person
 - other
+- 第2章
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
   location: 第13章 美国（1840—1900）（行 237-237）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1891-1891）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -30,6 +39,8 @@ primary_theme: E.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -56,9 +67,8 @@ translation_status: source_established
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -73,3 +83,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

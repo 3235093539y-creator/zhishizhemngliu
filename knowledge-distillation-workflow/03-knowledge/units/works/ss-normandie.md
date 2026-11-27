@@ -34,7 +34,7 @@ topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: representative_work
 relations:
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: instantiates
   note: 室内采用装饰艺术与现代主义风格
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -68,7 +68,7 @@ name_zh: “诺曼底”号
 
 ## 相关知识元
 
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（体现：室内采用装饰艺术与现代主义风格）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（体现：室内采用装饰艺术与现代主义风格）
 - [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（受影响于：其装饰取向受1925年博览会推动）
 
 ## 验证状态

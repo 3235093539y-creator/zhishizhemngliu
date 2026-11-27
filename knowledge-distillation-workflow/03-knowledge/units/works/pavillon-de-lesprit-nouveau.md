@@ -7,6 +7,9 @@ tags:
 - 示范住宅
 - 标准构件
 - 博览会
+- 第5章
+- work
+- exhibition_design
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
   location: 第22章 法国（行 73-80）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md
     chapter_id: ch22-france
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3231-3231）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3249-3249）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,6 +48,8 @@ role_in_theme: representative_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: representative_work
+- topic: topics/print-and-exhibition-culture.md
+  role: key_work
 relations:
 - target: persons/le-corbusier.md
   relation_type: created_by
@@ -44,6 +63,14 @@ relations:
   relation_type: instantiates
   note: 以标准构件装配的单元住宅
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: ../persons/le-corbusier.md
+  relation_type: created_by
+  note: 新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi）
+  evidence: 勒·柯布西耶为1925年巴黎国际装饰艺术与现代工业博览会设计
+  evidence_ref: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Pavillon de l'Esprit Nouveau
 language_original: en
@@ -66,14 +93,14 @@ name_zh: 新精神馆
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: representative_work
-- topic_memberships: topics/industrial-production-and-craft.md（representative_work）
+- topic_memberships: topics/industrial-production-and-craft.md（representative_work）；topics/print-and-exhibition-culture.md（key_work）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（创作者：勒·柯布西耶设计）
 - [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（部分于：为1925年博览会而建）
 - [批量生产（mass production）](../terms/mass-production.md)（体现：以标准构件装配的单元住宅）
+- [le-corbusier](../persons/le-corbusier.md)（created_by：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi））
 
 ## 验证状态
 
@@ -85,3 +112,4 @@ name_zh: 新精神馆
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

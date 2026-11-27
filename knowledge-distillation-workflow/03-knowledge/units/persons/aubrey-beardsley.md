@@ -11,6 +11,9 @@ tags:
 - person
 - other
 - 第36章
+- 第3章
+- artist
+- 第9章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 166-177）
@@ -40,14 +43,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2514-2514）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2518-2518）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6249-6249）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -67,6 +91,14 @@ relations:
   relation_type: associated_institution
   note: 丹特委托其将凯尔姆斯哥特的书籍装饰风格用于大众读物
   evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: ../works/studio-cover.md
+  relation_type: creator_of
+  note: 反向：《工作室》首期封面（Studio cover） → 奥博利·比亚兹莱（Aubrey Beardsley）
+  evidence: 比亚兹莱 1893 年设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Aubrey Beardsley
 language_original: en
@@ -95,6 +127,7 @@ translation_status: source_established
 
 - [日本（Japan）](../places/japan.md)（受影响于：日本印刷品中修长的女性形象刺激了其风格）
 - [凯姆斯科特出版社（Kelmscott Press）](../institutions/kelmscott-press.md)（相关机构：丹特委托其将凯尔姆斯哥特的书籍装饰风格用于大众读物）
+- [studio-cover](../works/studio-cover.md)（creator_of：反向：《工作室》首期封面（Studio cover） → 奥博利·比亚兹莱（Aubrey Beardsley））
 
 ## 验证状态
 
@@ -108,3 +141,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

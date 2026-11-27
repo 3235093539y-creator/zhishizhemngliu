@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_institution
 relations:
-- target: terms/amsterdam-school.md
+- target: movements/amsterdam-school-2.md
   relation_type: overlaps_with
   note: 同一时期荷兰工艺与建筑改革的两条组织路径
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -68,7 +68,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [阿姆斯特丹学派（Amsterdam School）](../terms/amsterdam-school.md)（交叠于：同一时期荷兰工艺与建筑改革的两条组织路径）
+- [阿姆斯特丹学派（Amsterdam School）](../movements/amsterdam-school-2.md)（交叠于：同一时期荷兰工艺与建筑改革的两条组织路径）
 - [风格派（De Stijl）](../movements/de-stijl.md)（交叠于：在装饰传统与几何现代之间分流荷兰设计）
 
 ## 验证状态

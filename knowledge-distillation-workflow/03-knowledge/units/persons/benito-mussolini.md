@@ -8,6 +8,8 @@ tags:
 - 第37章
 - person
 - other
+- 第10章
+- politician
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 25-26）
@@ -44,14 +46,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7518-7564）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -69,7 +78,7 @@ relations:
   relation_type: associated_person
   note: 以大型展览强化法西斯理念，1932年革命展纪念其执政十年
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: terms/futurism.md
+- target: movements/futurism-2.md
   relation_type: associated_work
   note: 资助1919年战后首届未来主义展，对马里内蒂保持容忍
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -102,7 +111,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [法西斯革命展（Mostra della Rivoluzione Fascista 1932）](../events/mostra-della-rivoluzione-fascista-1932.md)（相关人物：以大型展览强化法西斯理念，1932年革命展纪念其执政十年）
-- [未来主义（Futurism）](../terms/futurism.md)（相关作品：资助1919年战后首届未来主义展，对马里内蒂保持容忍）
+- [未来主义（Futurism）](../movements/futurism-2.md)（相关作品：资助1919年战后首届未来主义展，对马里内蒂保持容忍）
 
 ## 验证状态
 
@@ -117,3 +126,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

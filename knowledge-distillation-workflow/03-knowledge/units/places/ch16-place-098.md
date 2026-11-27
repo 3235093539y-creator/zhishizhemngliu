@@ -1,6 +1,6 @@
 ---
-title: 越南（ch16-place-098）
-name_en: ch16-place-098
+title: 越南（Vietnam）
+name_en: Vietnam
 type: place
 sub_type: other
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,6 +37,9 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch16-place-098
 name_zh: 越南
 translation_status: source_established
+aliases:
+- 越南（ch16-place-098）
+disambiguation: 地理区域卡；政体见 ch16-polity-294。
 ---
 
 ## 描述

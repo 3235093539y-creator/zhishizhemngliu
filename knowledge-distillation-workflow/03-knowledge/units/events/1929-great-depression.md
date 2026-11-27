@@ -8,6 +8,11 @@ type: event
 sub_type: crisis
 tags:
 - 经济危机
+- 第4章
+- event
+- crisis
+- 第7章
+- 第6章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 17-18）
@@ -65,14 +70,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md
     chapter_id: ch31-commonwealth
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2958-2958）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4944-4944）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5273-5273）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4545-4545）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 12
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 6
+version: 8
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -83,6 +116,8 @@ topic_memberships:
   role: evidence_event
 - topic: topics/design-under-political-economy.md
   role: historical_context
+- topic: topics/industrial-production-and-craft.md
+  role: evidence_event
 relations:
 - target: events/stockholm-exhibition-1930.md
   relation_type: influenced
@@ -128,7 +163,7 @@ verification_level: L1
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: evidence_event
-- topic_memberships: topics/design-under-political-economy.md（evidence_event）；topics/design-under-political-economy.md（historical_context）
+- topic_memberships: topics/design-under-political-economy.md（evidence_event）；topics/design-under-political-economy.md（historical_context）；topics/industrial-production-and-craft.md（evidence_event）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -157,3 +192,4 @@ verification_level: L1
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第30章 拉丁美洲：智利、阿根廷。
 8. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+11. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

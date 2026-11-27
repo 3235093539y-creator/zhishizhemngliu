@@ -7,6 +7,9 @@ tags:
 - 丹麦家具
 - 人体工程学
 - 设计教育
+- 第10章
+- person
+- designer
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
   location: 第26章 斯堪的纳维亚（行 98-104）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6933-6933）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -63,7 +73,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/industrial-production-and-craft.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [现代主义（Modernism）](../movements/modernism.md)（影响：以工艺与理性方法替代德国现代运动的工业美学）
@@ -78,3 +87,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

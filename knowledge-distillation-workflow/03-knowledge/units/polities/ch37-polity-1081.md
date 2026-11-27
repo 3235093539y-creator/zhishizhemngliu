@@ -1,12 +1,14 @@
 ---
-title: 英国（ch37-polity-1081）
-name_en: ch37-polity-1081
+title: 联合王国（United Kingdom）
+name_en: United Kingdom
 type: polity
 sub_type: 英国、United Kingdom
 tags:
 - 第37章
 - polity
 - 英国、United Kingdom
+- 第19章
+- 英国（原文未载政体名）
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
   location: 第37章 二战时期（1939—1945）（行 11-11）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,17 +43,26 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 英国（ch19-polity-203）
+- ch19-polity-203
+- 英国（ch37-polity-1081）
 ---
 
 ## 描述
 
-nation_state；新增；与第19章已建记录复用
+nation_state；新增；与 glossary 的 place 英国分离
 
 ## 核心内容
 
 - **类型**: polity
 - **报告判定**: 英国、United Kingdom
 - **章节**: 第37章 二战时期（1939—1945）
+- **类型**: polity
+- **报告判定**: 英国、United Kingdom
+- **章节**: 第37章 二战时期（1939—1945）
+- **报告判定**: 英国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
 
 ## 在层级体系中的位置
 

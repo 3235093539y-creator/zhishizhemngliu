@@ -7,6 +7,9 @@ tags:
 - 设计史：学科现状（Design History：The State of the Art）
 - person
 - designer
+- 第1章
+- theorist
+- 第9章
 sources:
 - citation: 'Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。'
   location: 设计史：学科现状（Design History：The State of the Art）（行 103-103）
@@ -36,14 +39,28 @@ sources:
     source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 602-658）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6261-6261）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -51,6 +68,8 @@ primary_theme: A.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
+  role: key_person
+- topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
 - target: ../publications/design-for-human-scale.md
@@ -101,9 +120,8 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-history-institutionalization.md（key_person）
+- topic_memberships: topics/design-history-institutionalization.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [design-for-human-scale](../publications/design-for-human-scale.md)（author_of：反向：《为人性尺度而设计》（Design for Human Scale） → 维克多·帕帕奈克（Victor Papanek））
@@ -120,3 +138,4 @@ translation_status: source_established
 ## 参考文献
 
 1. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
+6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

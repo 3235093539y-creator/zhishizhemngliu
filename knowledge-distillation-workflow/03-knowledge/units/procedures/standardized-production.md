@@ -1,100 +1,168 @@
 ---
-title: "标准化生产（Standardized production）"
-name_en: "Standardized production"
+title: 标准化生产（Standardized production）
+name_en: Standardized production
 type: procedure
 primary_domain: world-design-history
 secondary_domains: []
 primary_dimension: C
-secondary_dimensions: [E]
+secondary_dimensions:
+- E
 primary_theme: C.1
-secondary_themes: [E.1]
+secondary_themes:
+- E.1
 role_in_theme: procedure
 topic_memberships:
-  - topic: topics/production-organization-and-standardization.md
-    role: procedure
-    primary: true
-  - topic: topics/design-under-political-economy.md
-    role: procedure
-    primary: false
-hierarchy_scope_note: "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
-sub_type: "production_system"
+- topic: topics/production-organization-and-standardization.md
+  role: procedure
+  primary: true
+- topic: topics/design-under-political-economy.md
+  role: procedure
+  primary: false
+- topic: topics/industrial-production-and-craft.md
+  role: procedure
+hierarchy_scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
+sub_type: production_system
 tags:
-- "term vs procedure"
-- "边界例举"
-- "第17章"
-- "第21章"
+- term vs procedure
+- 边界例举
+- 第17章
+- 第21章
+- 第1章
+- procedure
+- production_system
+- 第5章
+- 第6章
+- 第7章
+- 第10章
+- 第11章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第17章。"
-    location: "第17章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch17
-      chapter_id: ch17
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第21章。"
-    location: "第21章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: 2020-margolin-whd2-ch21-weimar
-      chapter_id: ch21
-      chunk_id: null
-      source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第4章。"
-    location: "第4章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch4
-      chapter_id: ch4
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第1卷，中译本，第11章。"
-    location: "第11章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch11
-      chapter_id: ch11
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第23章。"
-    location: "第23章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch23
-      chapter_id: ch23
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第24章。"
-    location: "第24章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch24
-      chapter_id: ch24
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第27章。"
-    location: "第27章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch27
-      chapter_id: ch27
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第37章。"
-    location: "第37章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch37
-      chapter_id: ch37
-      chunk_id: null
-    source_file_status: needs_precise_source_file
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第31章。"
-    location: "第31章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch31
-      chapter_id: ch31
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
+  location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch17
+    chapter_id: ch17
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
+  location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    chapter_id: ch21
+    chunk_id: null
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第4章。
+  location: 第4章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch4
+    chapter_id: ch4
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第1卷，中译本，第11章。
+  location: 第11章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch11
+    chapter_id: ch11
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第23章。
+  location: 第23章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch23
+    chapter_id: ch23
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
+  location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch24
+    chapter_id: ch24
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
+  location: 第27章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch27
+    chapter_id: ch27
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+  location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch37
+    chapter_id: ch37
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第31章。
+  location: 第31章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch31
+    chapter_id: ch31
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 535-535）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3134-3134）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3626-3626）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3954-3954）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4489-4489）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4942-4942）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7165-7293）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7968-7978）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-13'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 17
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 2
+version: 3
 evidence_status: source_backed
 ---
 
@@ -115,10 +183,9 @@ evidence_status: source_backed
 - primary_domain: world-design-history
 - primary_dimension: C
 - primary_theme: C.1
-- topic_memberships: topics/production-organization-and-standardization.md（procedure）；topics/design-under-political-economy.md（procedure）
 - role_in_theme: procedure
+- topic_memberships: topics/production-organization-and-standardization.md（procedure）；topics/design-under-political-economy.md（procedure）；topics/industrial-production-and-craft.md（procedure）
 - scope_note: 主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
-
 ## 相关知识元
 
 - 待补（目标 KU 与 relation 确认后再补）
@@ -141,3 +208,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第27章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第31章。
+17. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

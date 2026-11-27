@@ -20,12 +20,19 @@ topic_memberships:
   primary: false
 - topic: topics/print-and-exhibition-culture.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
 sub_type: exhibition_series
 tags:
 - event vs period / proces
 - 边界例举
 - 第9章
+- 第7章
+- series
+- exhibition_series
+- 第10章
+- 第11章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
   location: 第9章（分析文档 §15.1/§15.2；原文定位待补）
@@ -48,14 +55,42 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5392-5392）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5400-5400）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6925-7157）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8217-8419）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 7
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 relations:
 - target: events/1851-crystal-palace-exhibition.md
@@ -90,7 +125,7 @@ relations:
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: evidence_event
-- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/design-under-political-economy.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）
+- topic_memberships: topics/print-and-exhibition-culture.md（evidence_event）；topics/design-under-political-economy.md（evidence_event）；topics/print-and-exhibition-culture.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。
 ## 相关知识元
 
@@ -110,3 +145,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
 2. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+7. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

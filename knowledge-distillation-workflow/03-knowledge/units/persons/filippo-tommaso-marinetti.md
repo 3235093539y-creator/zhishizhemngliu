@@ -48,7 +48,7 @@ topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
 relations:
-- target: terms/futurism.md
+- target: movements/futurism-2.md
   relation_type: creator_of
   note: 未来主义运动奠基者
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -82,7 +82,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [未来主义（Futurism）](../terms/futurism.md)（所创作：未来主义运动奠基者）
+- [未来主义（Futurism）](../movements/futurism-2.md)（所创作：未来主义运动奠基者）
 - [贝尼托·墨索里尼（Benito Mussolini）](../persons/benito-mussolini.md)（相关人物：战前与墨索里尼来往甚密，战后被容忍但远离权力）
 
 ## 验证状态

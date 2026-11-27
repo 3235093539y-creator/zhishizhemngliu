@@ -7,6 +7,9 @@ tags:
 - 效率
 - 管理方法
 - 生产系统
+- 第7章
+- procedure
+- management_method
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 17-17）
@@ -22,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5360-5360）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +48,8 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: procedure
 relations:
 - target: persons/frederick-winslow-taylor.md
   relation_type: introduced_by
@@ -65,9 +77,8 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
+- topic_memberships: topics/industrial-production-and-craft.md（term_anchor）；topics/industrial-production-and-craft.md（procedure）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）](../persons/frederick-winslow-taylor.md)（提出者：泰勒系统提出并推广）
@@ -83,3 +94,4 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
+3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

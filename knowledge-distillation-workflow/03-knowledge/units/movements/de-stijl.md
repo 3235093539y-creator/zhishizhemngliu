@@ -29,6 +29,12 @@ tags:
 - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
 - movement
 - design_movement
+- 第5章
+- 第6章
+- 第9章
+- 第11章
+- term
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
   location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
@@ -65,17 +71,66 @@ sources:
     source_file: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md
     chapter_id: 2001-cross-designerly-ways-of-knowing-discipline-science
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3116-3116）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3754-3871）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3889-3889）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4408-4408）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6348-6348）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8310-8351）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8331-8351）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 12
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 7
 evidence_status: source_backed
 relations:
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: influenced
   note: 风格派的极简与几何化影响装饰艺术风格
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -95,19 +150,29 @@ relations:
   relation_type: influenced
   note: 其几何语言经新客观主义影响德国与荷兰功能主义
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: De Stijl
+name_zh: 风格派
+translation_status: source_established
+aliases:
+- De Stijl
 ---
 
 ## 描述
 
-风格派按边界例举的主类型判为 `term`（`design_movement`）。
-判定依据：运动
-例举表归属：`term`（design_movement）
+荷兰现代主义运动与几何抽象风格
 
 ## 核心内容
 
 - **sub_type**: design_movement
 - **chapter**: 第 24 章
 - **evidence**: 第 24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 24 章
+- **evidence**: 第 24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: De Stijl
+- **报告判定**: term（style）
+- **章节**: 第11章 世界现代设计（二）
 
 ## 在层级体系中的位置
 
@@ -119,7 +184,7 @@ relations:
 - scope_note: 主挂载 C.1（手工艺理想与工业生产）。 D.1（印刷与展览文化中的设计改良）为次要分析轴。
 ## 相关知识元
 
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（影响：风格派的极简与几何化影响装饰艺术风格）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（影响：风格派的极简与几何化影响装饰艺术风格）
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：勒·柯布西耶吸收其几何元素与轴测视图）
 - [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：以同名期刊传播其理论与形式原则）
 - [格里特·里特维德（Gerrit Rietveld）](../persons/gerrit-rietveld.md)（相关人物：红蓝椅与施罗德住宅成为其空间原则的范例）
@@ -138,3 +203,4 @@ relations:
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第22章 法国。
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
 5. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
+11. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

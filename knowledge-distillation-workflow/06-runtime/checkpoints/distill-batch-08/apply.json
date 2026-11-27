@@ -1,0 +1,19 @@
+{
+  "status": "applied",
+  "chapters": [
+    {
+      "doc_id": "2002-wang-shouzhi-history-of-modern-design",
+      "records": 2799,
+      "new": 2481,
+      "merged": 318,
+      "dangling": []
+    },
+    {
+      "doc_id": "2018-zhu-shuai-century-chinese-design-research",
+      "records": 727,
+      "new": 715,
+      "merged": 12,
+      "dangling": []
+    }
+  ]
+}

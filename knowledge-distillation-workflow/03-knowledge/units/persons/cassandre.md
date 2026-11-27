@@ -47,7 +47,7 @@ relations:
   relation_type: overlaps_with
   note: 以厚重无衬线字体与构成式图像回应新版式，但保留装饰性构成
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/art-deco.md
+- target: movements/art-deco-3.md
   relation_type: associated_person
   note: 其字体与海报被视为装饰艺术风格的代表
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -80,7 +80,7 @@ translation_status: source_established
 
 - [毕弗体（Bifur）](../works/bifur.md)（所创作：为德贝尔尼和佩尼奥公司设计毕弗体）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（交叠于：以厚重无衬线字体与构成式图像回应新版式，但保留装饰性构成）
-- [装饰艺术（Art Deco）](../terms/art-deco.md)（相关人物：其字体与海报被视为装饰艺术风格的代表）
+- [装饰艺术（Art Deco）](../movements/art-deco-3.md)（相关人物：其字体与海报被视为装饰艺术风格的代表）
 
 ## 验证状态
 

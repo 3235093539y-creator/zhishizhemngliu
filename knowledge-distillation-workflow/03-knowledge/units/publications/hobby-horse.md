@@ -6,6 +6,9 @@ sub_type: periodical
 tags:
 - 小杂志
 - 书籍设计
+- 第2章
+- publication
+- periodical
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 249-258）
@@ -14,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1925-1925）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -30,6 +40,8 @@ role_in_theme: representative_work
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: representative_work
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: institutions/century-guild.md
   relation_type: published_by
@@ -60,9 +72,8 @@ name_zh: 《木马》
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: representative_work
-- topic_memberships: topics/print-and-exhibition-culture.md（representative_work）
+- topic_memberships: topics/print-and-exhibition-culture.md（representative_work）；topics/print-and-exhibition-culture.md（key_publication）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [世纪行会（Century Guild）](../institutions/century-guild.md)（出版方：世纪行会1884年创刊）
@@ -78,3 +89,4 @@ name_zh: 《木马》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

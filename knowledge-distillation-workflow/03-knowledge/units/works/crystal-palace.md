@@ -20,12 +20,17 @@ topic_memberships:
   primary: false
 - topic: topics/print-and-exhibition-culture.md
   role: representative_work
+- topic: topics/industrial-production-and-craft.md
+  role: key_work
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。
 sub_type: architecture
 tags:
 - work vs place
 - 边界例举
 - 第9章
+- 第2章
+- work
+- architecture
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
   location: 第9章（分析文档 §15.1/§15.2；原文定位待补）
@@ -48,14 +53,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1561-1561）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1686-1686）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: events/1851-crystal-palace-exhibition.md
@@ -86,7 +105,7 @@ relations:
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_work
-- topic_memberships: topics/print-and-exhibition-culture.md（key_work）；topics/production-organization-and-standardization.md（key_work）；topics/print-and-exhibition-culture.md（representative_work）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_work）；topics/production-organization-and-standardization.md（key_work）；topics/print-and-exhibition-culture.md（representative_work）；topics/industrial-production-and-craft.md（key_work）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（生产组织、标准化与工业化）为次要分析轴。
 ## 相关知识元
 
@@ -104,3 +123,4 @@ relations:
 
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第9章。
 3. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

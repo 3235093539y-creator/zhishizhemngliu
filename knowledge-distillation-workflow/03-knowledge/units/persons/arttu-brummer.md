@@ -23,13 +23,13 @@ sources:
     chapter_id: ch26-scandinavia
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -49,6 +49,14 @@ relations:
   relation_type: influenced
   note: 公开批评阿尔托家具为「贵族创造」
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: ../publications/towards-an-organic-architecture.md
+  relation_type: author_of
+  note: 反向：《走向有机建筑》（Towards an Organic Architecture） → 奥托·布鲁诺（Arttu Brummer）
+  evidence: 布鲁诺·泽维著
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Arttu Brummer
 language_original: en
@@ -79,6 +87,7 @@ translation_status: source_established
 
 - [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（受影响于：与工艺美术运动及民族浪漫主义建筑师联系紧密）
 - [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（影响：公开批评阿尔托家具为「贵族创造」）
+- [towards-an-organic-architecture](../publications/towards-an-organic-architecture.md)（author_of：反向：《走向有机建筑》（Towards an Organic Architecture） → 奥托·布鲁诺（Arttu Brummer））
 
 ## 验证状态
 

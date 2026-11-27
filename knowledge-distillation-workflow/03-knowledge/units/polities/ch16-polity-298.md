@@ -1,6 +1,6 @@
 ---
-title: 斋浦尔（ch16-polity-298）
-name_en: ch16-polity-298
+title: 斋浦尔土邦（Jaipur State）
+name_en: Jaipur State
 type: polity
 sub_type: place + polity + event + institution
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +34,9 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 斋浦尔（ch16-polity-298）
+disambiguation: 政体主卡；地理区域见 ch16-place-130。
 ---
 
 ## 描述

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-26T17:42:45",
+  "timestamp": "2026-11-27T23:31:40",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 7309,
+    "total_units": 10456,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,34 +30,34 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 7309,
-    "complete_assignments": 7309,
+    "total_units": 10456,
+    "complete_assignments": 10456,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "7309/7309",
-      "primary_dimension": "7309/7309",
-      "primary_theme": "7309/7309",
-      "topic_memberships": "7309/7309"
+      "primary_domain": "10456/10456",
+      "primary_dimension": "10456/10456",
+      "primary_theme": "10456/10456",
+      "topic_memberships": "10456/10456"
     }
   },
   "counts_by_type": {
-    "persons": 1717,
-    "institutions": 1076,
-    "places": 819,
-    "polities": 579,
-    "works": 348,
-    "publications": 1026,
-    "terms": 826,
-    "procedures": 242,
-    "events": 269,
+    "persons": 2478,
+    "institutions": 1493,
+    "places": 1015,
+    "polities": 599,
+    "works": 790,
+    "publications": 1293,
+    "terms": 1166,
+    "procedures": 356,
+    "events": 477,
     "carriers": 4,
-    "devices": 137,
-    "periods": 50,
-    "movements": 170,
-    "genres": 22,
-    "symbols": 9,
-    "series": 13,
-    "infrastructures": 2
+    "devices": 253,
+    "periods": 124,
+    "movements": 260,
+    "genres": 58,
+    "symbols": 32,
+    "series": 37,
+    "infrastructures": 21
   },
   "required_field_missing": {
     "title": [],
@@ -180,7 +180,211 @@
     "source_count_mismatch": [],
     "unknown_fields": [
       {
+        "file": "03-knowledge/units/places/2002-wang-shouzhi-history-of-modern-design-place-638.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-096.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-098.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-100.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-101.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-102.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-103.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-104.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-106.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-107.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-108.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-109.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-110.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-111.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-112.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-113.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-114.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-115.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-116.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-117.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-287.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-288.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-289.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-290.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-291.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-292.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-419.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-420.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-421.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-422.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-423.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-424.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-425.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-426.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-427.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-603.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-604.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-605.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-606.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-607.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-608.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-609.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-610.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-611.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-612.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/aachen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/africa.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/albania.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/altamira.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/amsterdam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ardeche.md",
         "field": "modern_name"
       },
       {
@@ -204,6 +408,30 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/avenue-de-opera.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/baltimore.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/basel.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bengal.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bern.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bilbao.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/birmingham.md",
         "field": "modern_name"
       },
@@ -212,7 +440,27 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/bordeaux.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/boston.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/brazil.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/breda.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/breslau.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/brianza.md",
         "field": "modern_name"
       },
       {
@@ -228,7 +476,55 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/brno.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/broadway.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/brussels.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/buenos-aires.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/buffalo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bulgaria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/california-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/california.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/cambridge.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/canada.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/carcassonne.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/catalonia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/central-america.md",
         "field": "modern_name"
       },
       {
@@ -3100,11 +3396,27 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/chandigarh.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/chile.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/cincinnati.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/cologne.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/colombia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/como.md",
         "field": "modern_name"
       },
       {
@@ -3116,6 +3428,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/cordoba.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/darmstadt.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/delaware.md",
         "field": "modern_name"
       },
@@ -3124,11 +3444,35 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/detroit.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/dusseldorf.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/east-asia.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/east-germany-3.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/edinburgh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/eindhoven-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/eindhoven-3.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/eindhoven.md",
         "field": "modern_name"
       },
       {
@@ -3140,7 +3484,39 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/fifth-avenue-and.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/finland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/florence.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/florida.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/frankfurt.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/friedrichshafen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/geneva.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/genoa.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/glasgow.md",
         "field": "modern_name"
       },
       {
@@ -3148,7 +3524,31 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/granada.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/greece.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/guben.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hague.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hamburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hannover.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/harvard-2.md",
         "field": "modern_name"
       },
       {
@@ -3156,11 +3556,35 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/herrliberg.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/hertfordshire.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/hollywood.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/hong-kong.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hungary.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/iceland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/illinois.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/imatra.md",
         "field": "modern_name"
       },
       {
@@ -3169,6 +3593,10 @@
       },
       {
         "file": "03-knowledge/units/places/ireland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/isle-of-man.md",
         "field": "modern_name"
       },
       {
@@ -3188,7 +3616,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/kassel.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kent.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/korea.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kyoto.md",
         "field": "modern_name"
       },
       {
@@ -3200,7 +3640,27 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/lausanne.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/lebanon.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/leicester-square.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/leipzig.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/liege.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/limoges-2.md",
         "field": "modern_name"
       },
       {
@@ -3212,11 +3672,59 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/long-island.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/los-angeles.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lugano.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/luxor.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/madrid.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/magdeburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/mainland-china.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/manchester.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/manhattan.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/marseille.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/melbourne.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/merida.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/miami-beach.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/michigan.md",
         "field": "modern_name"
       },
       {
@@ -3228,11 +3736,63 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/modena.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/mongolia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/moscow.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/munich.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/nancy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/new-jersey.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/new-orleans.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/new-york.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/nigeria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/north-korea.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/north-vietnam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/northampton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/northern-italy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/oak-park.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ohio.md",
         "field": "modern_name"
       },
       {
@@ -3248,6 +3808,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/oxford.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/palestine.md",
         "field": "modern_name"
       },
@@ -3260,7 +3824,43 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/pasadena.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pennsylvania.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/perivale.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/philadelphia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/philae.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pittsburgh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/poissy.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/pompeii.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/portland-place.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/portland.md",
         "field": "modern_name"
       },
       {
@@ -3268,7 +3868,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/princeton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/providence.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/raincy.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/rennes.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/reus.md",
         "field": "modern_name"
       },
       {
@@ -3276,7 +3892,31 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/richmond.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/romania.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/rome.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/rotterdam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/russia-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/russia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/san-francisco.md",
         "field": "modern_name"
       },
       {
@@ -3284,11 +3924,67 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/saynatsalo.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/scandinavia.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/scotland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/seattle.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/seville.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sevres-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sicily.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/south-america.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/south-bend.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/soviet-union-2.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/spain.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/st-louis.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/st-tropez.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/stockholm.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/strasbourg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/stuttgart.md",
         "field": "modern_name"
       },
       {
@@ -3297,6 +3993,10 @@
       },
       {
         "file": "03-knowledge/units/places/switzerland.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sydenham.md",
         "field": "modern_name"
       },
       {
@@ -3316,7 +4016,31 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/tarragona.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/tel-aviv.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/thuringia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/tokyo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/toledo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/tsukuba.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/turin.md",
         "field": "modern_name"
       },
       {
@@ -3325,6 +4049,10 @@
       },
       {
         "file": "03-knowledge/units/places/uk.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ulm.md",
         "field": "modern_name"
       },
       {
@@ -3340,11 +4068,51 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/utrecht-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/utrecht.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/valencia.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/venezuela.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/venice.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/vienna.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/viipuri.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/vitebsk.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/wall-street.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/washington.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/west-berlin.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/west-germany-3.md",
         "field": "modern_name"
       },
       {
@@ -3354,6 +4122,22 @@
       {
         "file": "03-knowledge/units/places/winterthur.md",
         "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/wisconsin.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/wolfsburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/yugoslavia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/zurich.md",
+        "field": "modern_name"
       }
     ],
     "missing_conditional": [],
@@ -3361,120 +4145,120 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 794
+    "warning_count": 990
   },
   "type_body_coverage": {
     "person": {
-      "total": 1717,
+      "total": 2478,
       "coverage": {
-        "birth_death": "1/1717",
-        "nationality": "1/1717",
-        "occupation": "36/1717",
-        "contribution_scope": "25/1717",
-        "representative_works": "4/1717",
-        "associated_institutions": "0/1717"
+        "birth_death": "1/2478",
+        "nationality": "1/2478",
+        "occupation": "36/2478",
+        "contribution_scope": "25/2478",
+        "representative_works": "4/2478",
+        "associated_institutions": "0/2478"
       }
     },
     "institution": {
-      "total": 1076,
+      "total": 1493,
       "coverage": {
-        "official_name": "0/1076",
-        "institution_type": "20/1076",
-        "location": "4/1076",
-        "active_period": "4/1076",
-        "parent_institution": "0/1076",
-        "collections": "1/1076"
+        "official_name": "0/1493",
+        "institution_type": "20/1493",
+        "location": "4/1493",
+        "active_period": "4/1493",
+        "parent_institution": "0/1493",
+        "collections": "1/1493"
       }
     },
     "place": {
-      "total": 819,
+      "total": 1015,
       "coverage": {
-        "modern_name": "7/819",
-        "historical_names": "0/819",
-        "coordinates": "0/819",
-        "spatial_scope": "7/819",
-        "administrative_context": "0/819",
-        "related_events": "0/819"
+        "modern_name": "7/1015",
+        "historical_names": "0/1015",
+        "coordinates": "0/1015",
+        "spatial_scope": "7/1015",
+        "administrative_context": "0/1015",
+        "related_events": "0/1015"
       }
     },
     "polity": {
-      "total": 579,
+      "total": 599,
       "coverage": {
-        "polity_type": "2/579",
-        "period_active": "2/579",
-        "capital": "1/579",
-        "territory": "1/579",
-        "government_form": "1/579",
-        "sovereignty": "0/579",
-        "ruling_house": "0/579",
-        "predecessor": "0/579",
-        "successor": "0/579",
-        "related_peoples": "0/579",
-        "related_places": "0/579",
-        "related_events": "0/579"
+        "polity_type": "2/599",
+        "period_active": "2/599",
+        "capital": "1/599",
+        "territory": "1/599",
+        "government_form": "1/599",
+        "sovereignty": "0/599",
+        "ruling_house": "0/599",
+        "predecessor": "0/599",
+        "successor": "0/599",
+        "related_peoples": "0/599",
+        "related_places": "0/599",
+        "related_events": "0/599"
       }
     },
     "work": {
-      "total": 348,
+      "total": 790,
       "coverage": {
-        "title_original": "0/348",
-        "creator": "11/348",
-        "year": "0/348",
-        "medium": "0/348",
-        "format": "0/348",
-        "collection": "0/348",
-        "image_assets": "0/348",
-        "visual_features": "0/348"
+        "title_original": "0/790",
+        "creator": "11/790",
+        "year": "0/790",
+        "medium": "0/790",
+        "format": "0/790",
+        "collection": "0/790",
+        "image_assets": "0/790",
+        "visual_features": "0/790"
       }
     },
     "publication": {
-      "total": 1026,
+      "total": 1293,
       "coverage": {
-        "title_original": "1/1026",
-        "author": "25/1026",
-        "publication_year": "6/1026",
-        "publisher": "10/1026",
-        "doi": "0/1026",
-        "isbn": "0/1026",
-        "worldcat": "0/1026",
-        "archive_url": "0/1026",
-        "edition": "0/1026"
+        "title_original": "1/1293",
+        "author": "25/1293",
+        "publication_year": "6/1293",
+        "publisher": "10/1293",
+        "doi": "0/1293",
+        "isbn": "0/1293",
+        "worldcat": "0/1293",
+        "archive_url": "0/1293",
+        "edition": "0/1293"
       }
     },
     "term": {
-      "total": 826,
+      "total": 1166,
       "coverage": {
-        "term_original": "11/826",
-        "name_zh": "11/826",
-        "definition": "12/826",
-        "scope_note": "1/826",
-        "broader_terms": "0/826",
-        "narrower_terms": "0/826",
-        "related_terms": "2/826"
+        "term_original": "11/1166",
+        "name_zh": "11/1166",
+        "definition": "12/1166",
+        "scope_note": "1/1166",
+        "broader_terms": "0/1166",
+        "narrower_terms": "0/1166",
+        "related_terms": "2/1166"
       }
     },
     "procedure": {
-      "total": 242,
+      "total": 356,
       "coverage": {
-        "action_name": "0/242",
-        "steps": "0/242",
-        "inputs": "0/242",
-        "outputs": "0/242",
-        "constraints": "0/242",
-        "example_works": "0/242",
-        "historical_context": "0/242"
+        "action_name": "0/356",
+        "steps": "0/356",
+        "inputs": "0/356",
+        "outputs": "0/356",
+        "constraints": "0/356",
+        "example_works": "0/356",
+        "historical_context": "0/356"
       }
     },
     "event": {
-      "total": 269,
+      "total": 477,
       "coverage": {
-        "date": "15/269",
-        "location": "8/269",
-        "participants": "1/269",
-        "cause": "1/269",
-        "result": "11/269",
-        "associated_works": "0/269",
-        "source_basis": "0/269"
+        "date": "15/477",
+        "location": "8/477",
+        "participants": "1/477",
+        "cause": "1/477",
+        "result": "11/477",
+        "associated_works": "0/477",
+        "source_basis": "0/477"
       }
     },
     "carrier": {
@@ -3488,72 +4272,72 @@
       }
     },
     "device": {
-      "total": 137,
+      "total": 253,
       "coverage": {
-        "device_type": "0/137",
-        "inventor": "0/137",
-        "year": "0/137",
-        "power_source": "0/137",
-        "related_works": "0/137"
+        "device_type": "0/253",
+        "inventor": "0/253",
+        "year": "0/253",
+        "power_source": "0/253",
+        "related_works": "0/253"
       }
     },
     "period": {
-      "total": 50,
+      "total": 124,
       "coverage": {
-        "period_type": "0/50",
-        "start_year": "0/50",
-        "end_year": "0/50",
-        "region": "0/50",
-        "related_events": "0/50"
+        "period_type": "0/124",
+        "start_year": "0/124",
+        "end_year": "0/124",
+        "region": "0/124",
+        "related_events": "0/124"
       }
     },
     "movement": {
-      "total": 170,
+      "total": 260,
       "coverage": {
-        "movement_type": "0/170",
-        "period_active": "0/170",
-        "key_persons": "0/170",
-        "key_works": "0/170",
-        "key_publications": "0/170"
+        "movement_type": "0/260",
+        "period_active": "0/260",
+        "key_persons": "0/260",
+        "key_works": "0/260",
+        "key_publications": "0/260"
       }
     },
     "genre": {
-      "total": 22,
+      "total": 58,
       "coverage": {
-        "genre_type": "0/22",
-        "medium": "0/22",
-        "typical_length": "0/22",
-        "examples": "0/22"
+        "genre_type": "0/58",
+        "medium": "0/58",
+        "typical_length": "0/58",
+        "examples": "0/58"
       }
     },
     "symbol": {
-      "total": 9,
+      "total": 32,
       "coverage": {
-        "symbol_type": "1/9",
-        "creator": "1/9",
-        "year": "1/9",
-        "owner": "1/9",
-        "visual_features": "1/9"
+        "symbol_type": "1/32",
+        "creator": "1/32",
+        "year": "1/32",
+        "owner": "1/32",
+        "visual_features": "1/32"
       }
     },
     "series": {
-      "total": 13,
+      "total": 37,
       "coverage": {
-        "series_type": "0/13",
-        "start_year": "0/13",
-        "end_year": "0/13",
-        "organizer": "0/13",
-        "editions": "0/13"
+        "series_type": "0/37",
+        "start_year": "0/37",
+        "end_year": "0/37",
+        "organizer": "0/37",
+        "editions": "0/37"
       }
     },
     "infrastructure": {
-      "total": 2,
+      "total": 21,
       "coverage": {
-        "infrastructure_type": "0/2",
-        "route": "0/2",
-        "year": "0/2",
-        "operator": "0/2",
-        "related_places": "0/2"
+        "infrastructure_type": "0/21",
+        "route": "0/21",
+        "year": "0/21",
+        "operator": "0/21",
+        "related_places": "0/21"
       }
     }
   },
@@ -3571,6 +4355,176 @@
   "local_file_issues": [],
   "markdown_link_issues": [],
   "duplicate_basenames": {
+    "2002-wang-shouzhi-history-of-modern-design-person": [
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-1356.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-1375.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-1785.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-1807.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2015.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2016.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2017.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2021.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2152.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-2405.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-319.md",
+      "persons/2002-wang-shouzhi-history-of-modern-design-person-320.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-person": [
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-001.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-002.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-003.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-004.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-005.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-006.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-009.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-010.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-011.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-013.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-014.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-015.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-016.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-017.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-018.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-019.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-021.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-022.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-023.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-024.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-025.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-026.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-027.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-028.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-029.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-030.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-031.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-032.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-033.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-034.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-036.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-037.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-038.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-039.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-040.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-041.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-042.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-043.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-044.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-045.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-047.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-048.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-049.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-050.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-051.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-052.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-053.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-054.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-055.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-056.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-057.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-058.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-059.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-252.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-253.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-254.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-255.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-256.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-258.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-259.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-260.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-262.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-263.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-264.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-265.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-266.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-267.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-268.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-269.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-270.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-271.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-272.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-273.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-275.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-276.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-277.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-354.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-355.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-356.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-357.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-358.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-359.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-360.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-361.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-362.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-363.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-364.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-365.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-366.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-367.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-368.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-369.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-370.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-371.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-372.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-373.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-374.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-375.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-376.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-377.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-378.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-379.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-380.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-381.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-382.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-391.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-392.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-393.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-394.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-395.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-396.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-397.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-531.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-532.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-533.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-534.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-535.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-536.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-537.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-538.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-539.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-540.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-541.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-542.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-543.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-544.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-545.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-546.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-547.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-548.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-549.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-550.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-551.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-552.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-553.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-554.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-555.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-556.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-557.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-558.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-559.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-560.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-561.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-562.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-563.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-564.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-565.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-566.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-567.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-572.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-573.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-574.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-575.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-person-576.md"
+    ],
     "ch08-person": [
       "persons/ch08-person-067.md",
       "persons/ch08-person-068.md"
@@ -3680,6 +4634,116 @@
       "persons/ch37-person-235.md",
       "persons/ch37-person-348.md",
       "persons/ch37-person-350.md"
+    ],
+    "2002-wang-shouzhi-history-of-modern-design-institution": [
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-081.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-107.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-108.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1613.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1623.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1813.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1814.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1818.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1821.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2025.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2037.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2228.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2235.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2239.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-621.md",
+      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-875.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-institution": [
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-060.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-061.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-062.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-063.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-064.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-066.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-067.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-068.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-069.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-070.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-071.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-072.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-073.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-074.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-075.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-076.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-077.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-078.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-079.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-080.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-081.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-082.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-083.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-084.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-085.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-086.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-087.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-088.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-089.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-090.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-091.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-092.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-093.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-095.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-278.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-279.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-280.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-281.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-282.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-283.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-284.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-285.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-286.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-398.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-399.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-400.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-401.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-402.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-403.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-404.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-405.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-406.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-407.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-408.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-409.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-410.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-411.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-412.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-413.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-414.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-415.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-416.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-417.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-418.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-577.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-578.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-579.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-580.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-581.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-582.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-583.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-584.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-585.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-586.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-587.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-588.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-589.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-590.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-591.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-592.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-593.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-594.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-595.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-596.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-597.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-598.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-599.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-600.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-601.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-institution-602.md"
     ],
     "ch08-institution": [
       "institutions/ch08-institution-109.md",
@@ -4026,6 +5090,53 @@
       "institutions/ch37-institution-604.md",
       "institutions/ch37-institution-606.md",
       "institutions/ch37-institution-609.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-place": [
+      "places/2018-zhu-shuai-century-chinese-design-research-place-096.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-098.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-100.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-101.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-102.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-103.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-104.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-106.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-107.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-108.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-109.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-110.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-111.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-112.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-113.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-114.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-115.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-116.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-117.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-287.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-288.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-289.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-290.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-291.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-292.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-419.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-420.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-421.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-422.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-423.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-424.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-425.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-426.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-427.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-603.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-604.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-605.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-606.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-607.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-608.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-609.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-610.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-611.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-place-612.md"
     ],
     "ch08-place": [
       "places/ch08-place-136.md",
@@ -4772,6 +5883,26 @@
       "places/ch37-place-673.md",
       "places/ch37-place-674.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-polity": [
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2053.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2258.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2259.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2260.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2261.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2262.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2263.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2479.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2481.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2483.md",
+      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2484.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-polity": [
+      "polities/2018-zhu-shuai-century-chinese-design-research-polity-118.md",
+      "polities/2018-zhu-shuai-century-chinese-design-research-polity-119.md",
+      "polities/2018-zhu-shuai-century-chinese-design-research-polity-120.md",
+      "polities/2018-zhu-shuai-century-chinese-design-research-polity-121.md",
+      "polities/2018-zhu-shuai-century-chinese-design-research-polity-122.md"
+    ],
     "ch11-polity": [
       "polities/ch11-polity-162.md",
       "polities/ch11-polity-163.md",
@@ -4779,7 +5910,6 @@
       "polities/ch11-polity-165.md",
       "polities/ch11-polity-166.md",
       "polities/ch11-polity-170.md",
-      "polities/ch11-polity-173.md",
       "polities/ch11-polity-174.md",
       "polities/ch11-polity-176.md",
       "polities/ch11-polity-177.md",
@@ -4942,7 +6072,6 @@
       "polities/ch14-polity-534.md",
       "polities/ch14-polity-535.md",
       "polities/ch14-polity-536.md",
-      "polities/ch14-polity-537.md",
       "polities/ch14-polity-538.md"
     ],
     "ch15-polity": [
@@ -4954,14 +6083,11 @@
       "polities/ch15-polity-374.md",
       "polities/ch15-polity-375.md",
       "polities/ch15-polity-380.md",
-      "polities/ch15-polity-381.md",
       "polities/ch15-polity-382.md",
       "polities/ch15-polity-383.md",
       "polities/ch15-polity-384.md",
       "polities/ch15-polity-385.md",
-      "polities/ch15-polity-386.md",
       "polities/ch15-polity-387.md",
-      "polities/ch15-polity-388.md",
       "polities/ch15-polity-389.md",
       "polities/ch15-polity-390.md",
       "polities/ch15-polity-393.md",
@@ -5005,8 +6131,6 @@
       "polities/ch16-polity-285.md",
       "polities/ch16-polity-288.md",
       "polities/ch16-polity-289.md",
-      "polities/ch16-polity-290.md",
-      "polities/ch16-polity-291.md",
       "polities/ch16-polity-292.md",
       "polities/ch16-polity-293.md",
       "polities/ch16-polity-294.md",
@@ -5084,12 +6208,8 @@
     "ch19-polity": [
       "polities/ch19-polity-196.md",
       "polities/ch19-polity-197.md",
-      "polities/ch19-polity-198.md",
       "polities/ch19-polity-202.md",
-      "polities/ch19-polity-203.md",
       "polities/ch19-polity-206.md",
-      "polities/ch19-polity-207.md",
-      "polities/ch19-polity-208.md",
       "polities/ch19-polity-211.md",
       "polities/ch19-polity-212.md",
       "polities/ch19-polity-232.md",
@@ -5200,7 +6320,6 @@
       "polities/ch29-polity-390.md",
       "polities/ch29-polity-394.md",
       "polities/ch29-polity-397.md",
-      "polities/ch29-polity-398.md",
       "polities/ch29-polity-400.md",
       "polities/ch29-polity-401.md",
       "polities/ch29-polity-408.md",
@@ -5248,7 +6367,6 @@
       "polities/ch36-polity-597.md",
       "polities/ch36-polity-598.md",
       "polities/ch36-polity-600.md",
-      "polities/ch36-polity-601.md",
       "polities/ch36-polity-603.md",
       "polities/ch36-polity-604.md",
       "polities/ch36-polity-605.md",
@@ -5358,6 +6476,79 @@
       "polities/ch37-polity-1190.md",
       "polities/ch37-polity-1191.md",
       "polities/ch37-polity-1192.md"
+    ],
+    "2002-wang-shouzhi-history-of-modern-design-work": [
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1244.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1650.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1655.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1656.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1659.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1660.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1663.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1664.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1665.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1666.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1667.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1668.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1854.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1859.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1860.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-1861.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2061.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2062.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2063.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2064.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2066.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2070.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2071.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2074.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2075.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2076.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2264.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2265.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2266.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2267.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2270.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2272.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2273.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2275.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2276.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2277.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2279.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2282.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2293.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2493.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2498.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2500.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2503.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2504.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2507.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2508.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2514.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2515.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2526.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2705.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2737.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-2738.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-673.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-682.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-686.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-687.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-688.md",
+      "works/2002-wang-shouzhi-history-of-modern-design-work-691.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-work": [
+      "works/2018-zhu-shuai-century-chinese-design-research-work-123.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-124.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-125.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-126.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-127.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-128.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-129.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-293.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-294.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-429.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-work-430.md"
     ],
     "ch08-work": [
       "works/ch08-work-202.md",
@@ -5582,6 +6773,167 @@
       "works/ch37-work-763.md",
       "works/ch37-work-766.md",
       "works/ch37-work-767.md"
+    ],
+    "2002-wang-shouzhi-history-of-modern-design-publication": [
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-184.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-1872.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-1874.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-1877.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2083.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2084.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2294.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2297.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2298.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2299.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2530.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2535.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2748.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
+      "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-publication": [
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-130.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-131.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-132.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-133.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-134.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-135.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-136.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-137.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-138.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-139.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-140.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-141.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-142.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-143.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-144.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-145.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-146.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-147.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-148.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-149.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-150.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-151.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-152.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-153.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-154.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-157.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-158.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-159.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-160.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-161.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-162.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-163.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-164.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-165.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-166.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-167.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-168.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-169.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-170.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-171.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-172.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-173.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-174.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-295.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-296.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-297.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-298.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-299.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-300.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-301.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-302.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-303.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-304.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-305.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-306.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-307.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-308.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-309.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-310.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-311.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-312.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-313.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-431.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-432.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-433.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-434.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-435.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-436.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-437.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-438.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-439.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-440.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-441.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-442.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-443.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-445.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-446.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-447.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-448.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-449.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-450.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-451.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-452.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-453.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-454.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-455.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-456.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-457.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-458.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-459.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-460.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-461.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-462.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-463.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-464.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-465.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-466.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-613.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-614.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-615.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-616.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-617.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-618.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-619.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-620.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-621.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-622.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-623.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-624.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-625.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-626.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-627.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-628.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-629.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-630.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-631.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-632.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-633.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-634.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-635.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-636.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-637.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-638.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-639.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-640.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-641.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-642.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-643.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-644.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-645.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-646.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-647.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-648.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-649.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-650.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-651.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-652.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-653.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-654.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-publication-655.md"
     ],
     "ch08-publication": [
       "publications/ch08-publication-244.md",
@@ -6255,6 +7607,122 @@
       "publications/ch37-publication-824.md",
       "publications/ch37-publication-826.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-term": [
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-1677.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-1682.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-1697.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-1879.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-1891.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-2088.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-2089.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-2312.md",
+      "terms/2002-wang-shouzhi-history-of-modern-design-term-2550.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-term": [
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-175.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-176.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-177.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-178.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-179.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-180.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-181.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-182.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-184.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-185.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-186.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-187.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-188.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-189.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-190.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-191.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-193.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-194.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-195.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-196.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-197.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-198.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-199.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-200.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-201.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-202.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-203.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-314.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-315.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-316.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-317.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-318.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-320.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-321.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-322.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-323.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-324.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-325.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-326.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-327.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-328.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-329.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-330.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-331.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-332.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-333.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-334.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-335.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-468.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-469.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-470.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-471.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-472.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-473.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-474.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-475.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-476.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-477.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-478.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-479.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-480.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-481.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-482.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-484.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-485.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-486.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-487.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-488.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-489.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-490.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-491.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-656.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-657.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-658.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-659.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-660.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-662.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-663.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-664.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-665.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-666.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-667.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-668.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-669.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-670.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-671.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-672.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-673.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-674.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-675.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-676.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-677.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-678.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-679.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-680.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-682.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-683.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-684.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-685.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-686.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-687.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-688.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-term-689.md"
+    ],
     "ch08-term": [
       "terms/ch08-term-277.md",
       "terms/ch08-term-278.md",
@@ -6758,6 +8226,51 @@
       "terms/ch37-term-927.md",
       "terms/ch37-term-928.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-procedure": [
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1706.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1918.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1919.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1925.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1926.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1927.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2108.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2109.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2110.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2326.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2327.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2328.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2329.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2779.md",
+      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2780.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-procedure": [
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-204.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-205.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-206.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-207.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-208.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-209.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-210.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-211.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-212.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-336.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-337.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-338.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-339.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-492.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-493.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-494.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-495.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-496.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-497.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-498.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-499.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-690.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-692.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-693.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-694.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-695.md"
+    ],
     "ch08-procedure": [
       "procedures/ch08-procedure-365.md",
       "procedures/ch08-procedure-367.md",
@@ -6962,6 +8475,114 @@
       "procedures/ch37-procedure-966.md",
       "procedures/ch37-procedure-967.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-event": [
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1715.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1718.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1720.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1721.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1722.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1724.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1725.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1726.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1930.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1934.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-1935.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2113.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2114.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2115.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2118.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2119.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2120.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2121.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2330.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2331.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2332.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2333.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2334.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2335.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2336.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2337.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2338.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2339.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2340.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2342.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2344.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2345.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2346.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2347.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2348.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2351.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2353.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2354.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2355.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2357.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2555.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2556.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2558.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2559.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2560.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2561.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2562.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2563.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2564.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2565.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2566.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2567.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2568.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2569.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2570.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2572.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2573.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2574.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2576.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2782.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2783.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2784.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2785.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2786.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2787.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2788.md",
+      "events/2002-wang-shouzhi-history-of-modern-design-event-2789.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-event": [
+      "events/2018-zhu-shuai-century-chinese-design-research-event-213.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-214.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-215.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-216.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-217.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-218.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-219.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-220.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-221.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-222.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-223.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-224.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-225.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-226.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-227.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-229.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-340.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-341.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-342.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-343.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-344.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-345.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-500.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-501.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-502.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-503.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-696.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-697.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-698.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-699.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-700.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-701.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-702.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-703.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-704.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-705.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-event-706.md"
+    ],
     "ch08-event": [
       "events/ch08-event-406.md",
       "events/ch08-event-416.md",
@@ -7157,6 +8778,20 @@
       "events/ch37-event-986.md",
       "events/ch37-event-992.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-device": [
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-1742.md",
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-1749.md",
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-1947.md",
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-2124.md",
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-2132.md",
+      "devices/2002-wang-shouzhi-history-of-modern-design-device-2133.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-device": [
+      "devices/2018-zhu-shuai-century-chinese-design-research-device-504.md",
+      "devices/2018-zhu-shuai-century-chinese-design-research-device-505.md",
+      "devices/2018-zhu-shuai-century-chinese-design-research-device-506.md",
+      "devices/2018-zhu-shuai-century-chinese-design-research-device-507.md"
+    ],
     "ch08-device": [
       "devices/ch08-device-434.md",
       "devices/ch08-device-435.md",
@@ -7267,6 +8902,57 @@
       "devices/ch37-device-1269.md",
       "devices/ch37-device-1287.md"
     ],
+    "2002-wang-shouzhi-history-of-modern-design-period": [
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-1750.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-1751.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-1954.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-1955.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-1956.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2136.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2137.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2138.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2139.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2140.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2369.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2370.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2371.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2372.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2373.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2582.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2583.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2584.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2585.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2586.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2791.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-2792.md",
+      "periods/2002-wang-shouzhi-history-of-modern-design-period-744.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-period": [
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-230.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-231.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-232.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-233.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-234.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-235.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-236.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-346.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-347.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-508.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-509.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-510.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-511.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-512.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-707.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-708.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-709.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-710.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-711.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-712.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-713.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-714.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-715.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-period-716.md"
+    ],
     "ch11-period": [
       "periods/ch11-period-245.md",
       "periods/ch11-period-246.md",
@@ -7295,6 +8981,21 @@
       "periods/paper-period-078.md",
       "periods/paper-period-289.md",
       "periods/paper-period-290.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-movement": [
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-237.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-238.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-239.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-240.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-348.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-350.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-351.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-513.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-514.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-516.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-518.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-519.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-movement-717.md"
     ],
     "ch08-movement": [
       "movements/ch08-movement-461.md",
@@ -7442,16 +9143,66 @@
       "movements/ch36-movement-664.md",
       "movements/ch36-movement-665.md",
       "movements/ch36-movement-666.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-genre": [
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-241.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-242.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-243.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-244.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-352.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-353.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-520.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-521.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-522.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-523.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-524.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-525.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-526.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-527.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-718.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-719.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-720.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-genre-722.md"
+    ],
+    "2002-wang-shouzhi-history-of-modern-design-symbol": [
+      "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-1758.md",
+      "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-2387.md",
+      "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-766.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-series": [
+      "series/2018-zhu-shuai-century-chinese-design-research-series-245.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-247.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-248.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-249.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-250.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-251.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-528.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-529.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-530.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-723.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-724.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-725.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-726.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-series-727.md"
+    ],
+    "2002-wang-shouzhi-history-of-modern-design-infrastructure": [
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-1767.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2147.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2148.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2149.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2592.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2594.md",
+      "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2596.md"
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 140,
-    "duplicates_with_disambiguation": 0,
-    "duplicates_without_disambiguation": 3592
+    "duplicate_basenames": 166,
+    "duplicates_with_disambiguation": 15,
+    "duplicates_without_disambiguation": 4492
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 140,
+    "duplicate_basename_groups": 166,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -7471,9 +9222,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 7307,
+    "sources_with_evidence_ref": 10454,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 7205,
+    "evidence_ref_resolvable": 10352,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -7487,8 +9238,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1450,
-    "explicit_relations_with_evidence": 1450
+    "explicit_relations": 1814,
+    "explicit_relations_with_evidence": 1814
   },
   "source_hash": {
     "total_sources": 0,
@@ -7511,7 +9262,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 47,
+    "total_chapters": 49,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -7521,7 +9272,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 47,
+    "total_chapters": 49,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -7530,11 +9281,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 47,
+    "total_packages": 49,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 47,
+    "accepted_with_findings": 49,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -7553,6 +9304,14 @@
         "source_version": "sha256:6766fa057e76d81f26d794c3a329b6c3f4ff0a0d64368d5ab75e8cb9458f3e8f",
         "omission_count": 0,
         "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2002-wang-shouzhi-history-of-modern-design",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:884f0e18a75f4d56a69085fd0991043d4e207e4060fbfd1cff1c0dd55a51aebb",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2009-lees-maffei-production-consumption-mediation",
@@ -7601,6 +9360,14 @@
         "source_version": "sha256:7c8332466cba2b7c23233633233c7d2db2a4bd4961ac30ae3961de607e91336c",
         "omission_count": 0,
         "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/2018-zhu-shuai-century-chinese-design-research",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:235b9d40d5ff7af060fe23616c7c9ca8cc85d62047dd28b0cc5f91bfe5483085",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2020-margolin-whd1-ch01-prehistory",
@@ -7929,54 +9696,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1717,
+      "total": 2478,
       "coverage": {
-        "name_original": "1717/1717",
-        "language_original": "1716/1717",
-        "name_zh": "1717/1717",
-        "translation_status": "1716/1717"
+        "name_original": "2478/2478",
+        "language_original": "2477/2478",
+        "name_zh": "2478/2478",
+        "translation_status": "2477/2478"
       }
     },
     "institutions": {
-      "total": 1076,
+      "total": 1493,
       "coverage": {
-        "name_original": "1065/1076",
-        "language_original": "1065/1076",
-        "name_zh": "1065/1076",
-        "translation_status": "1065/1076"
+        "name_original": "1482/1493",
+        "language_original": "1482/1493",
+        "name_zh": "1482/1493",
+        "translation_status": "1482/1493"
       }
     },
     "works": {
-      "total": 348,
+      "total": 790,
       "coverage": {
-        "title_original": "339/348",
-        "language_original": "339/348",
-        "name_zh": "339/348"
+        "title_original": "781/790",
+        "language_original": "781/790",
+        "name_zh": "781/790"
       }
     },
     "publications": {
-      "total": 1026,
+      "total": 1293,
       "coverage": {
-        "title_original": "1018/1026",
-        "language_original": "1018/1026",
-        "name_zh": "1018/1026"
+        "title_original": "1285/1293",
+        "language_original": "1285/1293",
+        "name_zh": "1285/1293"
       }
     },
     "terms": {
-      "total": 826,
+      "total": 1166,
       "coverage": {
-        "term_original": "807/826",
-        "language_original": "0/826",
-        "name_zh": "807/826",
-        "translation_status": "807/826"
+        "term_original": "1147/1166",
+        "language_original": "0/1166",
+        "name_zh": "1147/1166",
+        "translation_status": "1147/1166"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 4993,
-    "indexed": 4993,
-    "declared_total": 4993,
+    "expected": 7220,
+    "indexed": 7220,
+    "declared_total": 7220,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -7984,9 +9751,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 14385,
-    "explicit_relation_count": 1450,
-    "inferred_relation_count": 12935,
+    "relation_index_total": 19684,
+    "explicit_relation_count": 1814,
+    "inferred_relation_count": 17870,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -8045,52 +9812,52 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 7309,
+    "total_units": 10456,
     "source_count_distribution": {
-      "multi_source": 1046,
-      "single_source": 6261,
+      "multi_source": 1703,
+      "single_source": 8751,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 7303
+      "medium": 10450
     },
     "consensus_distribution": {
-      "tentative": 7309
+      "tentative": 10456
     },
     "evidence_status_distribution": {
-      "partially_verified": 109,
-      "source_backed": 7195,
+      "partially_verified": 108,
+      "source_backed": 10343,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1194,
+      "count": 1738,
       "sample": [
         "persons/king-minos.md",
-        "publications/a-c-2.md",
-        "publications/a-c.md",
-        "publications/a-h.md",
-        "publications/abou-naddara.md",
-        "publications/aesthetics-of-design.md",
-        "publications/aesthetics-of-imagination-in-design.md",
-        "publications/age-of-homespun.md",
-        "publications/american-design-adventure.md",
-        "publications/american-design-ethic.md",
-        "publications/american-plastic.md",
-        "publications/analysing-design-activity.md",
-        "publications/anti-aesthetic.md",
-        "publications/architects-journal.md",
-        "publications/architecture-machine.md",
-        "publications/artifacts-and-the-american-past.md",
-        "publications/arts-and-humanities-in-higher-education.md",
-        "publications/as-aventuras-de-nho-quim.md",
-        "publications/as-aventuras-de-ze-caipora.md",
-        "publications/at-home-with-the-georgians.md",
-        "publications/authority-of-everyday-objects.md",
-        "publications/automated-architect.md",
-        "publications/avant-garde-design-and-the-law.md",
-        "publications/bauhaus-light-2.md",
-        "publications/bauhaus-reassessed.md"
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-184.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1872.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1874.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1877.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2083.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2084.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2294.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2297.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2298.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2299.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2530.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2535.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
+        "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-130.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-131.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-132.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-133.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-134.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-135.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-136.md",
+        "publications/2018-zhu-shuai-century-chinese-design-research-publication-137.md"
       ]
     },
     "candidate_debt": {
@@ -8116,8 +9883,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 6261,
-      "tentative_units": 7309,
+      "single_source_units": 8751,
+      "tentative_units": 10456,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -8130,9 +9897,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 393,
+    "title_format_issues": 446,
     "duplicate_titles": 0,
-    "cross_type_same_name": 46,
+    "cross_type_same_name": 122,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -8140,7 +9907,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 7309,
-    "total_findings": 439
+    "total_files": 10456,
+    "total_findings": 568
   }
 }

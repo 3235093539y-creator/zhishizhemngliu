@@ -1,12 +1,14 @@
 ---
-title: 南肯辛顿（ch14-place-271）
-name_en: ch14-place-271
+title: 南肯辛顿（South Kensington）
+name_en: South Kensington
 type: place
 sub_type: other
 tags:
 - 第14章
 - place
 - other
+- polity
+- institution + term
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
   location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 209-209）
@@ -16,13 +18,13 @@ sources:
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +39,27 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch14-place-271
 name_zh: 南肯辛顿
 translation_status: source_established
+aliases:
+- 南肯辛顿（ch14-polity-537）
+- ch14-polity-537
+- 南肯辛顿（ch14-place-271）
+disambiguation: 地名卡；原文另涉博物馆/学校（institution）与教学模式（term），不建 polity。
 ---
 
 ## 描述
 
-街区；设计教育模式发源地
+博物馆/学校 → institution；教学模式 → term（concept）；机构与模式分离
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **类型**: polity
+- **报告判定**: institution + term
 
 ## 在层级体系中的位置
 

@@ -21,6 +21,9 @@ tags:
 - place vs polity
 - 边界例举
 - 第35章
+- 第15章
+- polity
+- place + polity + dynasty
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
   location: 第35章（分析文档 §15.1/§15.2；原文定位待补）
@@ -43,14 +46,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md
     chapter_id: ch07-cultural-exchange
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: terms/blue-and-white-porcelain.md
@@ -61,19 +71,28 @@ relations:
   relation_type: uses_procedure
   note: 清代陶瓷工匠建成精细的生产流水线
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 中国（ch15-polity-386）
+- Qing Empire
+disambiguation: 原文兼涉中华民国；本卡以清帝国为主，中华民国另建。
 ---
 
 ## 描述
 
-清帝国按边界例举的主类型判为 `polity`（`empire`）。
-判定依据：王朝国家政权
-例举表归属：`polity`（empire）
+place；政权 → 清帝国／中华民国；朝代 → 清朝；地理、政权、朝代三分
 
 ## 核心内容
 
 - **sub_type**: empire
 - **chapter**: 第 35 章
 - **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: empire
+- **chapter**: 第 35 章
+- **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: polity
+- **报告判定**: place + polity + dynasty
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/print-and-exhibition-culture.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: procedure
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
 sub_type: craft
 tags:
@@ -22,6 +24,10 @@ tags:
 - 边界例举
 - 第21章
 - 第11章
+- 第5章
+- procedure
+- graphic_technique
+- 第6章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -58,14 +64,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md
     chapter_id: ch24-western-southern-europe
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3708-3708）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3995-3995）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4753-4753）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 disambiguation: procedure / term
 relations:
@@ -102,7 +129,7 @@ relations:
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: procedure
-- topic_memberships: topics/print-and-exhibition-culture.md（procedure）；topics/print-and-exhibition-culture.md（term_anchor）
+- topic_memberships: topics/print-and-exhibition-culture.md（procedure）；topics/print-and-exhibition-culture.md（term_anchor）；topics/industrial-production-and-craft.md（procedure）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
 ## 相关知识元
 
@@ -123,3 +150,4 @@ relations:
 1. 维克多·马格林：《世界设计史》第1卷，中译本，第11章。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
+8. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

@@ -1,13 +1,18 @@
 ---
 title: 魏森霍夫国际建筑展（Weissenhof Exhibition 1927）
 name_en: Weissenhof Exhibition
-aliases: ["1927 年魏森霍夫住宅展（Weissenhof Estate Exhibition 1927）", "Weissenhof Estate Exhibition 1927"]
+aliases:
+- 1927 年魏森霍夫住宅展（Weissenhof Estate Exhibition 1927）
+- Weissenhof Estate Exhibition 1927
 type: event
-sub_type: "exhibition"
+sub_type: exhibition
 tags:
 - 制造联盟
 - 住宅展
 - 现代建筑
+- 第5章
+- event
+- exhibition
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 331-356）
@@ -16,14 +21,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3352-3352）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -31,6 +43,8 @@ primary_theme: E.1
 role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: evidence_event
+- topic: topics/industrial-production-and-craft.md
   role: evidence_event
 relations:
 - target: persons/mies-van-der-rohe.md
@@ -41,6 +55,14 @@ relations:
   relation_type: associated_institution
   note: 展上钢管椅展示令托尼特发现潜在市场
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../places/stuttgart.md
+  relation_type: occurred_at
+  note: 魏森霍夫国际建筑展（Weissenhof Exhibition 1927） → 斯图加特（Stuttgart）
+  evidence: 在斯图加特举办
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ---
 
@@ -61,13 +83,13 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: evidence_event
-- topic_memberships: topics/design-under-political-economy.md（evidence_event）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（evidence_event）；topics/industrial-production-and-craft.md（evidence_event）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [米斯·凡·德·罗（Mies van der Rohe）](../persons/mies-van-der-rohe.md)（相关人物：展览主持与艺术指导）
 - [托尼特公司（Thonet）](../institutions/thonet.md)（相关机构：展上钢管椅展示令托尼特发现潜在市场）
+- [stuttgart](../places/stuttgart.md)（occurred_at：魏森霍夫国际建筑展（Weissenhof Exhibition 1927） → 斯图加特（Stuttgart））
 
 ## 验证状态
 
@@ -80,3 +102,4 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

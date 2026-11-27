@@ -6,6 +6,9 @@ sub_type: architecture
 tags:
 - 住宅建筑
 - 艺术与手工艺
+- 第2章
+- work
+- architecture
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
   location: 第10章 手工艺理想与艺术运动：英国及其他地区（行 43-45）
@@ -21,14 +24,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch10-arts-and-crafts/ch10-arts-and-crafts.md
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1755-1755）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1766-1766）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +54,8 @@ role_in_theme: representative_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: representative_work
+- topic: topics/industrial-production-and-craft.md
+  role: key_work
 relations:
 - target: persons/philip-webb.md
   relation_type: created_by
@@ -72,9 +91,8 @@ name_zh: 红屋
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: representative_work
-- topic_memberships: topics/industrial-production-and-craft.md（representative_work）
+- topic_memberships: topics/industrial-production-and-craft.md（representative_work）；topics/industrial-production-and-craft.md（key_work）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [菲利普·韦伯（Philip Webb）](../persons/philip-webb.md)（创作者：韦伯1859年设计）
@@ -91,3 +109,4 @@ name_zh: 红屋
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第10章 手工艺理想与艺术运动：英国及其他地区。
+4. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。

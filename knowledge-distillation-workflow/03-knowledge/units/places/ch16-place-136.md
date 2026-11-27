@@ -1,6 +1,6 @@
 ---
-title: 开普敦（ch16-place-136）
-name_en: ch16-place-136
+title: 开普敦（Cape Town）
+name_en: Cape Town
 type: place
 sub_type: other
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,6 +37,9 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch16-place-136
 name_zh: 开普敦
 translation_status: source_established
+aliases:
+- 开普敦（ch16-place-136）
+disambiguation: 地理区域卡；政体见 ch16-polity-293。
 ---
 
 ## 描述
