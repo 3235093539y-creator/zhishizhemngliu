@@ -1,6 +1,6 @@
 ---
-title: "墨西哥（Mexico）"
-name_en: "Mexico"
+title: 墨西哥（Mexico）
+name_en: Mexico
 type: place
 primary_domain: world-design-history
 secondary_domains: []
@@ -10,41 +10,67 @@ primary_theme: E.1
 secondary_themes: []
 role_in_theme: geographical_context
 topic_memberships:
-  - topic: topics/empires-colonies-and-nation-states.md
-    role: geographical_context
-    primary: true
-hierarchy_scope_note: "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-sub_type: "country"
+- topic: topics/empires-colonies-and-nation-states.md
+  role: geographical_context
+  primary: true
+hierarchy_scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
+sub_type: country
 tags:
-- "待人工统一口径"
-- "边界例举"
-- "第37章"
+- 待人工统一口径
+- 边界例举
+- 第37章
+- 第15章
+- place
+- other
+- 第18章
 sources:
-  - citation: "维克多·马格林：《世界设计史》第2卷，中译本，第37章。"
-    location: "第37章（分析文档 §15.1/§15.2；原文定位待补）"
-    evidence_ref:
-      doc_id: world-design-history-ch37
-      chapter_id: ch37
-      chunk_id: null
-    source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
+  location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
+  evidence_ref:
+    doc_id: world-design-history-ch37
+    chapter_id: ch37
+    chunk_id: null
+  source_file_status: needs_precise_source_file
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 22-22）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 90-90）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
 created: '2026-11-11'
-updated: 2026-11-26
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: 2026-11-26
 review_due: '2027-11-11'
-version: 8
+version: 10
 evidence_status: partially_verified
-disambiguation: "place / polity"
+disambiguation: place / polity
 verification_level: L1
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch15-place-116
+name_zh: 墨西哥
+translation_status: source_established
+aliases:
+- 墨西哥（ch15-place-116）
+- ch15-place-116
+- 墨西哥（ch18-place-032）
+- ch18-place-032
 ---
 
 ## 描述
 
-墨西哥按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理义归 place；政权义另加国号。
-例举表归属：同上；战时政权加国号
+国家/区域；阿波利奈尔之弟在墨西哥
 
 ## 核心内容
 
@@ -52,6 +78,25 @@ verification_level: L1
 - **chapter**: 第 37 章
 - **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
 
 ## 在层级体系中的位置
 

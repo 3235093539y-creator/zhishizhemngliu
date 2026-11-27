@@ -7,6 +7,9 @@ tags:
 - 第2章
 - place
 - city
+- 第8章
+- other
+- 第13章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1583-1583）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 658-658）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 131-131）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +54,36 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Baltimore
 name_zh: 巴尔的摩
 translation_status: source_established
+aliases:
+- 巴尔的摩（ch08-place-190）
+- ch08-place-190
+- 巴尔的摩（ch13-place-308）
+- ch13-place-308
 ---
 
 ## 描述
 
-美国城市
+城市；巴尔的摩设计学校
 
 ## 核心内容
 
 - **原文别名**: Baltimore
 - **报告判定**: place（city）
 - **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Baltimore
+- **报告判定**: place（city）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Baltimore
+- **报告判定**: place（city）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Baltimore
+- **报告判定**: place（city）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第13章 美国（1840—1900）
 
 ## 在层级体系中的位置
 

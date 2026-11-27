@@ -7,6 +7,8 @@ tags:
 - 第3章
 - place
 - city
+- 第12章
+- other
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2200-2200）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 39-39）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +46,25 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Brussels
 name_zh: 布鲁塞尔
 translation_status: source_established
+aliases:
+- 布鲁塞尔（ch12-place-091）
+- ch12-place-091
 ---
 
 ## 描述
 
-比利时首都
+城市；塔赛尔公馆、斯托克雷特宫、刚果展
 
 ## 核心内容
 
 - **原文别名**: Brussels
 - **报告判定**: place（city）
 - **章节**: 第3章 “新艺术”运动
+- **原文别名**: Brussels
+- **报告判定**: place（city）
+- **章节**: 第3章 “新艺术”运动
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

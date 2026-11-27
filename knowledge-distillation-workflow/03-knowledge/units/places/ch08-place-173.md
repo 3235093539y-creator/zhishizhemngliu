@@ -7,6 +7,9 @@ tags:
 - 第8章
 - place
 - other
+- 第12章
+- 第18章
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
   location: 第8章 欧洲与美国的工业革命（行 606-606）
@@ -15,14 +18,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 213-213）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 179-179）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 19-19）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +61,52 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch08-place-173
 name_zh: 布拉格
 translation_status: source_established
+aliases:
+- 布拉格（ch12-place-106）
+- ch12-place-106
+- 布拉格（ch18-place-040）
+- ch18-place-040
+- 布拉格（ch25-place-008）
+- ch25-place-008
 ---
 
 ## 描述
 
-城市；1517—1519 年斯拉夫文《圣经》
+城市；应用艺术学院、德夫采勒、巴塔百货、城堡
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

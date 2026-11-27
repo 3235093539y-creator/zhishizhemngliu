@@ -1,7 +1,6 @@
 {
   "summary": {
-    "已修正": 6,
-    "place 重复待合并": 4
+    "已修正": 6
   },
   "groups": [
     {
@@ -32,44 +31,6 @@
       "proper_place": true,
       "proper_polity": true,
       "region": true
-    },
-    {
-      "name": "南非",
-      "status": "place 重复待合并",
-      "places": [
-        {
-          "slug": "ch14-place-251",
-          "type": "place",
-          "title": "南非（ch14-place-251）",
-          "en": "ch14-place-251",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch16-place-097",
-          "type": "place",
-          "title": "南非（ch16-place-097）",
-          "en": "ch16-place-097",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "polities": [
-        {
-          "slug": "ch16-polity-292",
-          "type": "polity",
-          "title": "南非（ch16-polity-292）",
-          "en": "ch16-polity-292",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "proper_place": false,
-      "proper_polity": false,
-      "region": false
     },
     {
       "name": "古巴",
@@ -108,174 +69,6 @@
       "proper_place": true,
       "proper_polity": true,
       "region": true
-    },
-    {
-      "name": "塞尔维亚",
-      "status": "place 重复待合并",
-      "places": [
-        {
-          "slug": "ch19-place-081",
-          "type": "place",
-          "title": "塞尔维亚（ch19-place-081）",
-          "en": "ch19-place-081",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch25-place-030",
-          "type": "place",
-          "title": "塞尔维亚（ch25-place-030）",
-          "en": "ch25-place-030",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "polities": [
-        {
-          "slug": "ch19-polity-211",
-          "type": "polity",
-          "title": "塞尔维亚（ch19-polity-211）",
-          "en": "ch19-polity-211",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "proper_place": false,
-      "proper_polity": false,
-      "region": false
-    },
-    {
-      "name": "意大利",
-      "status": "place 重复待合并",
-      "places": [
-        {
-          "slug": "ch08-place-166",
-          "type": "place",
-          "title": "意大利（ch08-place-166）",
-          "en": "ch08-place-166",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch12-place-081",
-          "type": "place",
-          "title": "意大利（ch12-place-081）",
-          "en": "ch12-place-081",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch15-place-127",
-          "type": "place",
-          "title": "意大利（ch15-place-127）",
-          "en": "ch15-place-127",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch18-place-022",
-          "type": "place",
-          "title": "意大利（ch18-place-022）",
-          "en": "ch18-place-022",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch25-place-058",
-          "type": "place",
-          "title": "意大利（ch25-place-058）",
-          "en": "ch25-place-058",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch36-place-360",
-          "type": "place",
-          "title": "意大利（ch36-place-360）",
-          "en": "ch36-place-360",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "italy",
-          "type": "place",
-          "title": "意大利（Italy）",
-          "en": "Italy",
-          "dis": "",
-          "sources": 12,
-          "relations": 0
-        }
-      ],
-      "polities": [
-        {
-          "slug": "ch11-polity-188",
-          "type": "polity",
-          "title": "意大利（ch11-polity-188）",
-          "en": "ch11-polity-188",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "fascist-italy",
-          "type": "polity",
-          "title": "意大利（Fascist Italy）",
-          "en": "Fascist Italy",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "proper_place": true,
-      "proper_polity": true,
-      "region": false
-    },
-    {
-      "name": "捷克",
-      "status": "place 重复待合并",
-      "places": [
-        {
-          "slug": "ch12-place-074",
-          "type": "place",
-          "title": "捷克（ch12-place-074）",
-          "en": "ch12-place-074",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch18-place-029",
-          "type": "place",
-          "title": "捷克（ch18-place-029）",
-          "en": "ch18-place-029",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "polities": [
-        {
-          "slug": "ch11-polity-191",
-          "type": "polity",
-          "title": "捷克（ch11-polity-191）",
-          "en": "ch11-polity-191",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "proper_place": false,
-      "proper_polity": false,
-      "region": false
     },
     {
       "name": "暹罗",
@@ -320,130 +113,13 @@
       "status": "已修正",
       "places": [
         {
-          "slug": "2018-zhu-shuai-century-chinese-design-research-place-111",
-          "type": "place",
-          "title": "美国（2018-zhu-shuai-century-chinese-design-research-place-111）",
-          "en": "2018-zhu-shuai-century-chinese-design-research-place-111",
-          "dis": "",
-          "sources": 3,
-          "relations": 0
-        },
-        {
-          "slug": "ch08-place-180",
-          "type": "place",
-          "title": "美国（ch08-place-180）",
-          "en": "ch08-place-180",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch12-place-062",
-          "type": "place",
-          "title": "美国（ch12-place-062）",
-          "en": "ch12-place-062",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch13-place-286",
-          "type": "place",
-          "title": "美国（ch13-place-286）",
-          "en": "ch13-place-286",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch14-place-238",
-          "type": "place",
-          "title": "美国（ch14-place-238）",
-          "en": "ch14-place-238",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch15-place-123",
-          "type": "place",
-          "title": "美国（ch15-place-123）",
-          "en": "ch15-place-123",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch16-place-116",
-          "type": "place",
-          "title": "美国（ch16-place-116）",
-          "en": "ch16-place-116",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch18-place-026",
-          "type": "place",
-          "title": "美国（ch18-place-026）",
-          "en": "ch18-place-026",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch20-place-053",
-          "type": "place",
-          "title": "美国（ch20-place-053）",
-          "en": "ch20-place-053",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch25-place-068",
-          "type": "place",
-          "title": "美国（ch25-place-068）",
-          "en": "ch25-place-068",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch28-place-410",
-          "type": "place",
-          "title": "美国（ch28-place-410）",
-          "en": "ch28-place-410",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch36-place-355",
-          "type": "place",
-          "title": "美国（ch36-place-355）",
-          "en": "ch36-place-355",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "united-states",
           "type": "place",
           "title": "美国地区（United States region）",
           "en": "United States (region)",
           "dis": "同名异指：本卡为美国地理区域；政体见 united-states-2。",
-          "sources": 35,
+          "sources": 51,
           "relations": 2
-        },
-        {
-          "slug": "usa",
-          "type": "place",
-          "title": "美国（USA）",
-          "en": "USA",
-          "dis": "",
-          "sources": 2,
-          "relations": 0
         }
       ],
       "polities": [
@@ -511,39 +187,12 @@
       "status": "已修正",
       "places": [
         {
-          "slug": "ch20-place-045",
-          "type": "place",
-          "title": "苏联（ch20-place-045）",
-          "en": "ch20-place-045",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch25-place-056",
-          "type": "place",
-          "title": "苏联（ch25-place-056）",
-          "en": "ch25-place-056",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ch36-place-359",
-          "type": "place",
-          "title": "苏联（ch36-place-359）",
-          "en": "ch36-place-359",
-          "dis": "",
-          "sources": 1,
-          "relations": 0
-        },
-        {
           "slug": "soviet-union-2",
           "type": "place",
           "title": "苏联地区（Soviet Union region）",
           "en": "Soviet Union (region)",
           "dis": "同名异指：本卡为苏联地理区域；政体见 soviet-union。",
-          "sources": 4,
+          "sources": 7,
           "relations": 0
         }
       ],

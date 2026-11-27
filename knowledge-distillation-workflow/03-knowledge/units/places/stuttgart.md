@@ -12,6 +12,8 @@ tags:
 - 第9章
 - 第11章
 - 第12章
+- other
+- 第25章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 840-840）
@@ -69,14 +71,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 313-313）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 221-221）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -94,22 +110,49 @@ relations:
   relation_source: explicit
   confidence: medium
   review_status: evidence_backed_relation
+- target: ../events/weissenhof-housing-project.md
+  relation_type: scene_of
+  note: 反向：1927 年威森霍夫现代住宅建筑展（Weissenhof Housing Project） → 斯图加特（Stuttgart）
+  evidence: 国际主义设计源于现代主义建筑设计，早在1927年，美国建筑家飞利浦·约翰逊就注意到在德国斯图加特市近郊举办的威森霍夫现代住宅建筑展(Weissenhof Housing Project, Stuttgart, 1927)的这种风格，他认为这种风格会成为一种国际流行的建筑风格，因此称之为国际主义风格，当时他称这种单纯、理性、冷漠、机械式的风格为“国际风格”(International Style)。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L6303-L6307
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Stuttgart
 name_zh: 斯图加特
 translation_status: source_established
+aliases:
+- 斯图加特（ch12-place-101）
+- ch12-place-101
+- 斯图加特（ch25-place-051）
+- ch25-place-051
 ---
 
 ## 描述
 
-德国城市；乌尔姆学院支持方
+城市；白院聚落、奥地利制造联盟参照
 
 ## 核心内容
 
 - **原文别名**: Stuttgart
 - **报告判定**: place（city）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Stuttgart
+- **报告判定**: place（city）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Stuttgart
+- **报告判定**: place（city）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Stuttgart
+- **报告判定**: place（city）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 
@@ -124,6 +167,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [weissenhof-exhibition-1927](../events/weissenhof-exhibition-1927.md)（scene_of：反向：魏森霍夫国际建筑展（Weissenhof Exhibition 1927） → 斯图加特（Stuttgart））
+- [weissenhof-housing-project](../events/weissenhof-housing-project.md)（scene_of：反向：1927 年威森霍夫现代住宅建筑展（Weissenhof Housing Project） → 斯图加特（Stuttgart））
 
 ## 验证状态
 

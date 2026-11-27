@@ -30,7 +30,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -55,6 +55,14 @@ relations:
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../movements/internationalism.md
+  relation_type: instantiates
+  note: SK4 型收音唱机（Braun SK） → 国际主义风格（Internationalism）
+  evidence: "jpg)  \n德国设计家兰姆斯（Dieter Rams）1956年为布劳恩公司设计的SK4型收音——唱机，典型的国际主义风格。"
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L6208-L6212
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
@@ -87,6 +95,7 @@ name_zh: SK4 型收音唱机
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [hans-gugelot](../persons/hans-gugelot.md)（created_by：SK4 型收音唱机（Braun SK） → 汉斯·古格洛特（Hans Gugelot））
 - [dieter-rams](../persons/dieter-rams.md)（created_by：SK4 型收音唱机（Braun SK） → 迪特·兰姆斯（Dieter Rams））
+- [internationalism](../movements/internationalism.md)（instantiates：SK4 型收音唱机（Braun SK） → 国际主义风格（Internationalism））
 
 ## 验证状态
 

@@ -7,6 +7,8 @@ tags:
 - 第4章
 - place
 - city
+- 第8章
+- other
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2988-2988）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 113-113）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +46,25 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Cambridge
 name_zh: 剑桥
 translation_status: source_established
+aliases:
+- 剑桥（ch08-place-151）
+- ch08-place-151
 ---
 
 ## 描述
 
-城市
+城市；剑桥大学，巴斯克维尔印《圣经》
 
 ## 核心内容
 
 - **原文别名**: Cambridge
 - **报告判定**: place（city）
 - **章节**: 第4章 “装饰艺术”运动
+- **原文别名**: Cambridge
+- **报告判定**: place（city）
+- **章节**: 第4章 “装饰艺术”运动
+- **类型**: place
+- **章节**: 第8章 欧洲与美国的工业革命
 
 ## 在层级体系中的位置
 

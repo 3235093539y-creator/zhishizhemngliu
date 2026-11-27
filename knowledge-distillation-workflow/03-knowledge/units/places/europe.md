@@ -9,6 +9,18 @@ tags:
 - region
 - 设计美学（Aesthetics）
 - 第7章
+- 第2章
+- 第3章
+- 第8章
+- other
+- 第12章
+- 第14章
+- 第15章
+- 第16章
+- 第18章
+- 第19章
+- 第36章
+- 第37章
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -56,14 +68,91 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 462-462）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 578-578）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 1-1）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 5-5）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 431-431）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 13-13）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 19-19）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 17
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 13
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -78,17 +167,4642 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 modern_name: Europe
 name_zh: 欧洲
 translation_status: source_established
+aliases:
+- 欧洲（2018-zhu-shuai-century-chinese-design-research-place-292）
+- 2018-zhu-shuai-century-chinese-design-research-place-292
+- 欧洲（ch08-place-177）
+- ch08-place-177
+- 欧洲（ch12-place-061）
+- ch12-place-061
+- 欧洲（ch14-place-249）
+- ch14-place-249
+- 欧洲（ch15-place-142）
+- ch15-place-142
+- 欧洲（ch16-place-092）
+- ch16-place-092
+- 欧洲（ch18-place-017）
+- ch18-place-017
+- 欧洲（ch19-place-078）
+- ch19-place-078
+- 欧洲（ch36-place-354）
+- ch36-place-354
+- 欧洲（ch37-place-610）
+- ch37-place-610
 ---
 
 ## 描述
 
-区域
+欧洲；大区域
 
 ## 核心内容
 
 - **原文别名**: Europe；European
 - **报告判定**: place（region）
 - **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **原文别名**: Europe；European
+- **报告判定**: place（region）
+- **来源**: 正文 L9, L83, L85, L87
+- **类型**: place
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

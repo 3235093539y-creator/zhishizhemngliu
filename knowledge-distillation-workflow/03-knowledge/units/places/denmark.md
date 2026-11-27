@@ -29,6 +29,8 @@ tags:
 - 第7章
 - 第9章
 - 第10章
+- 第12章
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
   location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
@@ -79,23 +81,36 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 499-499）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 disambiguation: place / polity
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch12-place-078
+name_zh: 丹麦
+translation_status: source_established
+aliases:
+- 丹麦（ch12-place-078）
+- ch12-place-078
 ---
 
 ## 描述
 
-丹麦按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理义 place；参战国政权另加国号
-例举表归属：地理义 place；参战国政权另加国号
+国家/区域；“在丹麦，托瓦尔·宾德斯波尔……”
 
 ## 核心内容
 
@@ -103,6 +118,13 @@ disambiguation: place / polity
 - **chapter**: 第 37 章
 - **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 
 ## 在层级体系中的位置
 

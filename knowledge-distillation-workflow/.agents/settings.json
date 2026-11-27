@@ -15,6 +15,7 @@
       "Bash(python 05-scripts/audit_duplicate_units.py *)",
       "Bash(python 05-scripts/audit_place_polity.py *)",
       "Bash(python 05-scripts/plan_new_unit_relations.py *)",
+      "Bash(python 05-scripts/plan_source_relations.py *)",
       "Bash(python 05-scripts/summarize_relation_review_queue.py *)",
       "Bash(python 05-scripts/build_isolated_unit_ledger.py *)",
       "Bash(python 05-scripts/skill_registry.py *)",

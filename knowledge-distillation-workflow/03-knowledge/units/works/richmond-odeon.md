@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
-relations: []
+relations:
+- target: ../places/richmond.md
+  relation_type: located_at
+  note: 里奇蒙奥迪安电影院（Richmond Odeon） → 里奇蒙（Richmond）
+  evidence: 另外一座位于里奇蒙的奥迪安电影院(Richmond Odeon)则采用北非的摩尔人风格(Moorish style)进行设计装饰，充满异域风情，很受欢迎。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L2996-L3000
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Richmond Odeon
@@ -61,6 +69,7 @@ name_zh: 里奇蒙奥迪安电影院
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [richmond](../places/richmond.md)（located_at：里奇蒙奥迪安电影院（Richmond Odeon） → 里奇蒙（Richmond））
 
 ## 验证状态
 

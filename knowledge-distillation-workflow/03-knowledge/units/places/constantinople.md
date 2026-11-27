@@ -7,6 +7,9 @@ tags:
 - 拜占庭
 - 君士坦丁堡
 - 战略要地
+- 第18章
+- place
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第3章 古典时期和早期拜占庭。
   location: 第3章 古典时期和早期拜占庭（行 132-132）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md
     chapter_id: ch03-classical-byzantium
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 454-454）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -40,6 +50,10 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 modern_name: Constantinople
 name_zh: 君士坦丁堡
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 君士坦丁堡（ch18-place-049）
+- ch18-place-049
 ---
 
 ## 描述
@@ -51,6 +65,12 @@ translation_status: source_established
 - **founded**: 前667年（希腊殖民者，以拜占斯命名）
 - **renamed**: 337年更名君士坦丁堡
 - **end**: 1453年奥斯曼进攻
+- **founded**: 前667年（希腊殖民者，以拜占斯命名）
+- **renamed**: 337年更名君士坦丁堡
+- **end**: 1453年奥斯曼进攻
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
 
 ## 在层级体系中的位置
 

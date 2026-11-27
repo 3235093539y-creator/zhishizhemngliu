@@ -1,0 +1,1869 @@
+{
+  "merges": [
+    {
+      "keep": "china",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-096",
+      "base": "中国"
+    },
+    {
+      "keep": "china",
+      "drop": "ch08-place-200",
+      "base": "中国"
+    },
+    {
+      "keep": "china",
+      "drop": "ch15-place-135",
+      "base": "中国"
+    },
+    {
+      "keep": "china",
+      "drop": "ch16-place-119",
+      "base": "中国"
+    },
+    {
+      "keep": "china",
+      "drop": "ch36-place-325",
+      "base": "中国"
+    },
+    {
+      "keep": "2018-zhu-shuai-century-chinese-design-research-place-097",
+      "drop": "ch15-place-177",
+      "base": "南京"
+    },
+    {
+      "keep": "germany",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-100",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch08-place-162",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch12-place-065",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch13-place-335",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch15-place-126",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch16-place-114",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch18-place-023",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch20-place-056",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch25-place-047",
+      "base": "德国"
+    },
+    {
+      "keep": "germany",
+      "drop": "ch36-place-358",
+      "base": "德国"
+    },
+    {
+      "keep": "shanghai",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-106",
+      "base": "上海"
+    },
+    {
+      "keep": "shanghai",
+      "drop": "ch15-place-171",
+      "base": "上海"
+    },
+    {
+      "keep": "shanghai",
+      "drop": "ch36-place-336",
+      "base": "上海"
+    },
+    {
+      "keep": "2018-zhu-shuai-century-chinese-design-research-place-110",
+      "drop": "ch15-place-175",
+      "base": "广州"
+    },
+    {
+      "keep": "united-states",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-111",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch08-place-180",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch12-place-062",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch13-place-286",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch14-place-238",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch15-place-123",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch16-place-116",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch18-place-026",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch20-place-053",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch25-place-068",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch28-place-410",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "ch36-place-355",
+      "base": "美国"
+    },
+    {
+      "keep": "united-states",
+      "drop": "usa",
+      "base": "美国"
+    },
+    {
+      "keep": "france",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-112",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch08-place-152",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch12-place-064",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch13-place-336",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch14-place-240",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch15-place-125",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch16-place-112",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch18-place-021",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch20-place-055",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch25-place-054",
+      "base": "法国"
+    },
+    {
+      "keep": "france",
+      "drop": "ch36-place-357",
+      "base": "法国"
+    },
+    {
+      "keep": "japan",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-113",
+      "base": "日本"
+    },
+    {
+      "keep": "japan",
+      "drop": "ch15-place-134",
+      "base": "日本"
+    },
+    {
+      "keep": "japan",
+      "drop": "ch16-place-120",
+      "base": "日本"
+    },
+    {
+      "keep": "japan",
+      "drop": "ch18-place-033",
+      "base": "日本"
+    },
+    {
+      "keep": "japan",
+      "drop": "ch36-place-312",
+      "base": "日本"
+    },
+    {
+      "keep": "2018-zhu-shuai-century-chinese-design-research-place-116",
+      "drop": "ch15-place-162",
+      "base": "横滨"
+    },
+    {
+      "keep": "oxford",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-290",
+      "base": "牛津"
+    },
+    {
+      "keep": "venice",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-291",
+      "base": "威尼斯"
+    },
+    {
+      "keep": "europe",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-292",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch08-place-177",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch12-place-061",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch14-place-249",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch15-place-142",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch16-place-092",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch18-place-017",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch19-place-078",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch36-place-354",
+      "base": "欧洲"
+    },
+    {
+      "keep": "europe",
+      "drop": "ch37-place-610",
+      "base": "欧洲"
+    },
+    {
+      "keep": "2018-zhu-shuai-century-chinese-design-research-place-420",
+      "drop": "ch15-place-176",
+      "base": "天津"
+    },
+    {
+      "keep": "taiwan",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-422",
+      "base": "台湾"
+    },
+    {
+      "keep": "taiwan",
+      "drop": "ch36-place-327",
+      "base": "台湾"
+    },
+    {
+      "keep": "taiwan",
+      "drop": "ch37-place-654",
+      "base": "台湾"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-place-423",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "britain",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch08-place-136",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch12-place-068",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch13-place-337",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch14-place-239",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch15-place-124",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch16-place-111",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch18-place-025",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch20-place-054",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch25-place-073",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "ch36-place-356",
+      "base": "英国"
+    },
+    {
+      "keep": "united-kingdom",
+      "drop": "uk",
+      "base": "英国"
+    },
+    {
+      "keep": "africa",
+      "drop": "ch08-place-179",
+      "base": "非洲"
+    },
+    {
+      "keep": "africa",
+      "drop": "ch16-place-091",
+      "base": "非洲"
+    },
+    {
+      "keep": "africa",
+      "drop": "ch19-place-080",
+      "base": "非洲"
+    },
+    {
+      "keep": "africa",
+      "drop": "ch37-place-612",
+      "base": "非洲"
+    },
+    {
+      "keep": "amsterdam",
+      "drop": "ch12-place-119",
+      "base": "阿姆斯特丹"
+    },
+    {
+      "keep": "amsterdam",
+      "drop": "ch37-place-667",
+      "base": "阿姆斯特丹"
+    },
+    {
+      "keep": "argentina",
+      "drop": "ch15-place-118",
+      "base": "阿根廷"
+    },
+    {
+      "keep": "argentina",
+      "drop": "ch25-place-079",
+      "base": "阿根廷"
+    },
+    {
+      "keep": "auckland",
+      "drop": "ch14-place-278",
+      "base": "奥克兰"
+    },
+    {
+      "keep": "australia",
+      "drop": "ch14-place-253",
+      "base": "澳大利亚"
+    },
+    {
+      "keep": "austria",
+      "drop": "ch08-place-164",
+      "base": "奥地利"
+    },
+    {
+      "keep": "austria",
+      "drop": "ch12-place-071",
+      "base": "奥地利"
+    },
+    {
+      "keep": "austria",
+      "drop": "ch25-place-040",
+      "base": "奥地利"
+    },
+    {
+      "keep": "baltimore",
+      "drop": "ch08-place-190",
+      "base": "巴尔的摩"
+    },
+    {
+      "keep": "baltimore",
+      "drop": "ch13-place-308",
+      "base": "巴尔的摩"
+    },
+    {
+      "keep": "barcelona",
+      "drop": "ch12-place-123",
+      "base": "巴塞罗那"
+    },
+    {
+      "keep": "barcelona",
+      "drop": "ch18-place-044",
+      "base": "巴塞罗那"
+    },
+    {
+      "keep": "barcelona",
+      "drop": "ch25-place-076",
+      "base": "巴塞罗那"
+    },
+    {
+      "keep": "belgium",
+      "drop": "ch12-place-063",
+      "base": "比利时"
+    },
+    {
+      "keep": "belgium",
+      "drop": "ch15-place-132",
+      "base": "比利时"
+    },
+    {
+      "keep": "belgium",
+      "drop": "ch16-place-115",
+      "base": "比利时"
+    },
+    {
+      "keep": "bengal",
+      "drop": "ch16-place-096",
+      "base": "孟加拉"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch12-place-097",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch18-place-039",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch20-place-050",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch25-place-048",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch28-place-437",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch36-place-343",
+      "base": "柏林"
+    },
+    {
+      "keep": "berlin",
+      "drop": "ch37-place-623",
+      "base": "柏林"
+    },
+    {
+      "keep": "birmingham",
+      "drop": "ch08-place-139",
+      "base": "伯明翰"
+    },
+    {
+      "keep": "birmingham",
+      "drop": "ch13-place-324",
+      "base": "伯明翰"
+    },
+    {
+      "keep": "birmingham",
+      "drop": "ch14-place-270",
+      "base": "伯明翰"
+    },
+    {
+      "keep": "birmingham",
+      "drop": "ch16-place-144",
+      "base": "伯明翰"
+    },
+    {
+      "keep": "boston",
+      "drop": "ch08-place-187",
+      "base": "波士顿"
+    },
+    {
+      "keep": "boston",
+      "drop": "ch13-place-304",
+      "base": "波士顿"
+    },
+    {
+      "keep": "boston",
+      "drop": "ch14-place-242",
+      "base": "波士顿"
+    },
+    {
+      "keep": "brazil",
+      "drop": "ch15-place-117",
+      "base": "巴西"
+    },
+    {
+      "keep": "brisbane",
+      "drop": "ch14-place-263",
+      "base": "布里斯班"
+    },
+    {
+      "keep": "brno",
+      "drop": "ch25-place-009",
+      "base": "布尔诺"
+    },
+    {
+      "keep": "brussels",
+      "drop": "ch12-place-091",
+      "base": "布鲁塞尔"
+    },
+    {
+      "keep": "buenos-aires",
+      "drop": "ch15-place-153",
+      "base": "布宜诺斯艾利斯"
+    },
+    {
+      "keep": "bulgaria",
+      "drop": "ch18-place-031",
+      "base": "保加利亚"
+    },
+    {
+      "keep": "bulgaria",
+      "drop": "ch25-place-042",
+      "base": "保加利亚"
+    },
+    {
+      "keep": "california",
+      "drop": "ch13-place-319",
+      "base": "加利福尼亚"
+    },
+    {
+      "keep": "california",
+      "drop": "ch37-place-664",
+      "base": "加利福尼亚"
+    },
+    {
+      "keep": "cambridge",
+      "drop": "ch08-place-151",
+      "base": "剑桥"
+    },
+    {
+      "keep": "canada",
+      "drop": "ch14-place-222",
+      "base": "加拿大"
+    },
+    {
+      "keep": "ch08-place-140",
+      "drop": "ch14-place-269",
+      "base": "斯塔福德郡"
+    },
+    {
+      "keep": "london",
+      "drop": "ch08-place-142",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch12-place-094",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch13-place-322",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch14-place-272",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch15-place-155",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch16-place-142",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch18-place-041",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch25-place-074",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch28-place-440",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch36-place-344",
+      "base": "伦敦"
+    },
+    {
+      "keep": "london",
+      "drop": "ch37-place-628",
+      "base": "伦敦"
+    },
+    {
+      "keep": "manchester",
+      "drop": "ch08-place-148",
+      "base": "曼彻斯特"
+    },
+    {
+      "keep": "manchester",
+      "drop": "ch13-place-292",
+      "base": "曼彻斯特"
+    },
+    {
+      "keep": "manchester",
+      "drop": "ch16-place-145",
+      "base": "曼彻斯特"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch08-place-156",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch12-place-089",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch13-place-323",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch14-place-273",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch15-place-156",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch16-place-143",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch18-place-034",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch19-place-083",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch20-place-052",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch25-place-055",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch28-place-435",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch36-place-342",
+      "base": "巴黎"
+    },
+    {
+      "keep": "paris",
+      "drop": "ch37-place-625",
+      "base": "巴黎"
+    },
+    {
+      "keep": "ch08-place-158",
+      "drop": "ch37-place-627",
+      "base": "里昂"
+    },
+    {
+      "keep": "pompeii",
+      "drop": "ch08-place-160",
+      "base": "庞贝"
+    },
+    {
+      "keep": "rome",
+      "drop": "ch08-place-161",
+      "base": "罗马"
+    },
+    {
+      "keep": "rome",
+      "drop": "ch37-place-669",
+      "base": "罗马"
+    },
+    {
+      "keep": "ch08-place-163",
+      "drop": "ch12-place-088",
+      "base": "莱茵兰"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch08-place-165",
+      "base": "维也纳"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch12-place-103",
+      "base": "维也纳"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch15-place-158",
+      "base": "维也纳"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch18-place-038",
+      "base": "维也纳"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch25-place-041",
+      "base": "维也纳"
+    },
+    {
+      "keep": "vienna",
+      "drop": "ch28-place-436",
+      "base": "维也纳"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch08-place-166",
+      "base": "意大利"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch12-place-081",
+      "base": "意大利"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch15-place-127",
+      "base": "意大利"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch18-place-022",
+      "base": "意大利"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch25-place-058",
+      "base": "意大利"
+    },
+    {
+      "keep": "italy",
+      "drop": "ch36-place-360",
+      "base": "意大利"
+    },
+    {
+      "keep": "ch08-place-168",
+      "drop": "ch12-place-076",
+      "base": "俄罗斯"
+    },
+    {
+      "keep": "ch08-place-168",
+      "drop": "ch14-place-252",
+      "base": "俄罗斯"
+    },
+    {
+      "keep": "ch08-place-169",
+      "drop": "ch12-place-111",
+      "base": "圣彼得堡"
+    },
+    {
+      "keep": "ch08-place-169",
+      "drop": "ch20-place-046",
+      "base": "圣彼得堡"
+    },
+    {
+      "keep": "moscow",
+      "drop": "ch08-place-170",
+      "base": "莫斯科"
+    },
+    {
+      "keep": "moscow",
+      "drop": "ch12-place-112",
+      "base": "莫斯科"
+    },
+    {
+      "keep": "moscow",
+      "drop": "ch20-place-047",
+      "base": "莫斯科"
+    },
+    {
+      "keep": "moscow",
+      "drop": "ch25-place-057",
+      "base": "莫斯科"
+    },
+    {
+      "keep": "moscow",
+      "drop": "ch37-place-640",
+      "base": "莫斯科"
+    },
+    {
+      "keep": "ch08-place-172",
+      "drop": "ch25-place-016",
+      "base": "克拉科夫"
+    },
+    {
+      "keep": "ch08-place-173",
+      "drop": "ch12-place-106",
+      "base": "布拉格"
+    },
+    {
+      "keep": "ch08-place-173",
+      "drop": "ch18-place-040",
+      "base": "布拉格"
+    },
+    {
+      "keep": "ch08-place-173",
+      "drop": "ch25-place-008",
+      "base": "布拉格"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch08-place-174",
+      "base": "荷兰"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch12-place-066",
+      "base": "荷兰"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch15-place-130",
+      "base": "荷兰"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch16-place-113",
+      "base": "荷兰"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch19-place-089",
+      "base": "荷兰"
+    },
+    {
+      "keep": "netherlands",
+      "drop": "ch25-place-077",
+      "base": "荷兰"
+    },
+    {
+      "keep": "scotland",
+      "drop": "ch08-place-175",
+      "base": "苏格兰"
+    },
+    {
+      "keep": "scotland",
+      "drop": "ch12-place-070",
+      "base": "苏格兰"
+    },
+    {
+      "keep": "scotland",
+      "drop": "ch13-place-339",
+      "base": "苏格兰"
+    },
+    {
+      "keep": "scotland",
+      "drop": "ch14-place-241",
+      "base": "苏格兰"
+    },
+    {
+      "keep": "sweden",
+      "drop": "ch08-place-176",
+      "base": "瑞典"
+    },
+    {
+      "keep": "sweden",
+      "drop": "ch12-place-079",
+      "base": "瑞典"
+    },
+    {
+      "keep": "sweden",
+      "drop": "ch25-place-064",
+      "base": "瑞典"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch14-place-250",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch15-place-143",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch16-place-090",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch19-place-079",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch36-place-351",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ch08-place-178",
+      "drop": "ch37-place-611",
+      "base": "亚洲"
+    },
+    {
+      "keep": "ohio",
+      "drop": "ch08-place-185",
+      "base": "俄亥俄州"
+    },
+    {
+      "keep": "ohio",
+      "drop": "ch28-place-431",
+      "base": "俄亥俄州"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch08-place-186",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch13-place-302",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch14-place-243",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch15-place-157",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch25-place-070",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch28-place-412",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "chicago",
+      "drop": "ch36-place-341",
+      "base": "芝加哥"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch08-place-188",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch12-place-125",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch13-place-291",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch14-place-244",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch18-place-042",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch25-place-069",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch28-place-411",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch36-place-345",
+      "base": "纽约"
+    },
+    {
+      "keep": "new-york",
+      "drop": "ch37-place-661",
+      "base": "纽约"
+    },
+    {
+      "keep": "philadelphia",
+      "drop": "ch08-place-189",
+      "base": "费城"
+    },
+    {
+      "keep": "philadelphia",
+      "drop": "ch13-place-303",
+      "base": "费城"
+    },
+    {
+      "keep": "philadelphia",
+      "drop": "ch14-place-245",
+      "base": "费城"
+    },
+    {
+      "keep": "philadelphia",
+      "drop": "ch28-place-416",
+      "base": "费城"
+    },
+    {
+      "keep": "philadelphia",
+      "drop": "ch37-place-660",
+      "base": "费城"
+    },
+    {
+      "keep": "ch08-place-195",
+      "drop": "ch19-place-088",
+      "base": "大西洋"
+    },
+    {
+      "keep": "ch08-place-195",
+      "drop": "ch37-place-618",
+      "base": "大西洋"
+    },
+    {
+      "keep": "india",
+      "drop": "ch08-place-196",
+      "base": "印度"
+    },
+    {
+      "keep": "india",
+      "drop": "ch13-place-326",
+      "base": "印度"
+    },
+    {
+      "keep": "india",
+      "drop": "ch16-place-095",
+      "base": "印度"
+    },
+    {
+      "keep": "egypt",
+      "drop": "ch08-place-199",
+      "base": "埃及"
+    },
+    {
+      "keep": "egypt",
+      "drop": "ch15-place-138",
+      "base": "埃及"
+    },
+    {
+      "keep": "egypt",
+      "drop": "ch25-place-078",
+      "base": "埃及"
+    },
+    {
+      "keep": "england",
+      "drop": "ch12-place-069",
+      "base": "英格兰"
+    },
+    {
+      "keep": "england",
+      "drop": "ch14-place-286",
+      "base": "英格兰"
+    },
+    {
+      "keep": "hungary",
+      "drop": "ch12-place-072",
+      "base": "匈牙利"
+    },
+    {
+      "keep": "hungary",
+      "drop": "ch25-place-025",
+      "base": "匈牙利"
+    },
+    {
+      "keep": "hungary",
+      "drop": "ch36-place-362",
+      "base": "匈牙利"
+    },
+    {
+      "keep": "ch12-place-074",
+      "drop": "ch18-place-029",
+      "base": "捷克"
+    },
+    {
+      "keep": "poland",
+      "drop": "ch12-place-075",
+      "base": "波兰"
+    },
+    {
+      "keep": "poland",
+      "drop": "ch25-place-014",
+      "base": "波兰"
+    },
+    {
+      "keep": "poland",
+      "drop": "ch36-place-361",
+      "base": "波兰"
+    },
+    {
+      "keep": "finland",
+      "drop": "ch12-place-077",
+      "base": "芬兰"
+    },
+    {
+      "keep": "denmark",
+      "drop": "ch12-place-078",
+      "base": "丹麦"
+    },
+    {
+      "keep": "scandinavia",
+      "drop": "ch12-place-080",
+      "base": "斯堪的纳维亚"
+    },
+    {
+      "keep": "scandinavia",
+      "drop": "ch36-place-364",
+      "base": "斯堪的纳维亚"
+    },
+    {
+      "keep": "spain",
+      "drop": "ch12-place-082",
+      "base": "西班牙"
+    },
+    {
+      "keep": "spain",
+      "drop": "ch15-place-128",
+      "base": "西班牙"
+    },
+    {
+      "keep": "spain",
+      "drop": "ch16-place-117",
+      "base": "西班牙"
+    },
+    {
+      "keep": "spain",
+      "drop": "ch25-place-075",
+      "base": "西班牙"
+    },
+    {
+      "keep": "ch12-place-085",
+      "drop": "ch16-place-152",
+      "base": "爪哇"
+    },
+    {
+      "keep": "glasgow",
+      "drop": "ch12-place-095",
+      "base": "格拉斯哥"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch12-place-096",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch18-place-037",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch25-place-049",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch28-place-438",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch36-place-349",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "munich",
+      "drop": "ch37-place-624",
+      "base": "慕尼黑"
+    },
+    {
+      "keep": "ch12-place-098",
+      "drop": "ch18-place-036",
+      "base": "德累斯顿"
+    },
+    {
+      "keep": "ch12-place-099",
+      "drop": "ch20-place-051",
+      "base": "达姆施塔特"
+    },
+    {
+      "keep": "stuttgart",
+      "drop": "ch12-place-101",
+      "base": "斯图加特"
+    },
+    {
+      "keep": "stuttgart",
+      "drop": "ch25-place-051",
+      "base": "斯图加特"
+    },
+    {
+      "keep": "leipzig",
+      "drop": "ch12-place-102",
+      "base": "莱比锡"
+    },
+    {
+      "keep": "ch12-place-104",
+      "drop": "ch25-place-026",
+      "base": "布达佩斯"
+    },
+    {
+      "keep": "ch12-place-104",
+      "drop": "ch28-place-441",
+      "base": "布达佩斯"
+    },
+    {
+      "keep": "ch12-place-107",
+      "drop": "ch25-place-017",
+      "base": "华沙"
+    },
+    {
+      "keep": "ch12-place-113",
+      "drop": "ch20-place-049",
+      "base": "斯摩棱斯克"
+    },
+    {
+      "keep": "helsinki",
+      "drop": "ch12-place-115",
+      "base": "赫尔辛基"
+    },
+    {
+      "keep": "helsinki",
+      "drop": "ch28-place-442",
+      "base": "赫尔辛基"
+    },
+    {
+      "keep": "ch12-place-116",
+      "drop": "ch25-place-067",
+      "base": "哥本哈根"
+    },
+    {
+      "keep": "milan",
+      "drop": "ch12-place-120",
+      "base": "米兰"
+    },
+    {
+      "keep": "milan",
+      "drop": "ch18-place-035",
+      "base": "米兰"
+    },
+    {
+      "keep": "milan",
+      "drop": "ch25-place-061",
+      "base": "米兰"
+    },
+    {
+      "keep": "milan",
+      "drop": "ch37-place-668",
+      "base": "米兰"
+    },
+    {
+      "keep": "turin",
+      "drop": "ch12-place-121",
+      "base": "都灵"
+    },
+    {
+      "keep": "turin",
+      "drop": "ch25-place-060",
+      "base": "都灵"
+    },
+    {
+      "keep": "istanbul",
+      "drop": "ch12-place-124",
+      "base": "伊斯坦布尔"
+    },
+    {
+      "keep": "istanbul",
+      "drop": "ch15-place-166",
+      "base": "伊斯坦布尔"
+    },
+    {
+      "keep": "istanbul",
+      "drop": "ch36-place-348",
+      "base": "伊斯坦布尔"
+    },
+    {
+      "keep": "ch12-place-126",
+      "drop": "ch18-place-045",
+      "base": "佛罗伦萨"
+    },
+    {
+      "keep": "ch13-place-287",
+      "drop": "ch28-place-446",
+      "base": "夏威夷"
+    },
+    {
+      "keep": "ch13-place-300",
+      "drop": "ch28-place-420",
+      "base": "大急流城"
+    },
+    {
+      "keep": "ch13-place-301",
+      "drop": "ch28-place-430",
+      "base": "密歇根州"
+    },
+    {
+      "keep": "ch13-place-317",
+      "drop": "ch28-place-419",
+      "base": "密尔沃基"
+    },
+    {
+      "keep": "san-francisco",
+      "drop": "ch13-place-318",
+      "base": "旧金山"
+    },
+    {
+      "keep": "san-francisco",
+      "drop": "ch28-place-417",
+      "base": "旧金山"
+    },
+    {
+      "keep": "washington",
+      "drop": "ch13-place-321",
+      "base": "华盛顿"
+    },
+    {
+      "keep": "washington",
+      "drop": "ch28-place-427",
+      "base": "华盛顿"
+    },
+    {
+      "keep": "washington",
+      "drop": "ch37-place-662",
+      "base": "华盛顿"
+    },
+    {
+      "keep": "ch13-place-329",
+      "drop": "ch15-place-120",
+      "base": "波多黎各"
+    },
+    {
+      "keep": "russia-2",
+      "drop": "ch13-place-334",
+      "base": "俄国"
+    },
+    {
+      "keep": "russia-2",
+      "drop": "ch15-place-131",
+      "base": "俄国"
+    },
+    {
+      "keep": "russia-2",
+      "drop": "ch18-place-024",
+      "base": "俄国"
+    },
+    {
+      "keep": "russia-2",
+      "drop": "ch20-place-043",
+      "base": "俄国"
+    },
+    {
+      "keep": "switzerland",
+      "drop": "ch13-place-338",
+      "base": "瑞士"
+    },
+    {
+      "keep": "switzerland",
+      "drop": "ch18-place-027",
+      "base": "瑞士"
+    },
+    {
+      "keep": "switzerland",
+      "drop": "ch19-place-090",
+      "base": "瑞士"
+    },
+    {
+      "keep": "switzerland",
+      "drop": "ch36-place-363",
+      "base": "瑞士"
+    },
+    {
+      "keep": "ch13-place-340",
+      "drop": "ch25-place-031",
+      "base": "克罗地亚"
+    },
+    {
+      "keep": "ch14-place-227",
+      "drop": "ch37-place-665",
+      "base": "多伦多"
+    },
+    {
+      "keep": "south-america",
+      "drop": "ch14-place-248",
+      "base": "南美洲"
+    },
+    {
+      "keep": "south-america",
+      "drop": "ch15-place-141",
+      "base": "南美洲"
+    },
+    {
+      "keep": "ch14-place-251",
+      "drop": "ch16-place-097",
+      "base": "南非"
+    },
+    {
+      "keep": "sydney",
+      "drop": "ch14-place-260",
+      "base": "悉尼"
+    },
+    {
+      "keep": "sydney",
+      "drop": "ch37-place-666",
+      "base": "悉尼"
+    },
+    {
+      "keep": "melbourne",
+      "drop": "ch14-place-261",
+      "base": "墨尔本"
+    },
+    {
+      "keep": "new-zealand",
+      "drop": "ch14-place-274",
+      "base": "新西兰"
+    },
+    {
+      "keep": "otago",
+      "drop": "ch14-place-275",
+      "base": "奥塔哥"
+    },
+    {
+      "keep": "mexico",
+      "drop": "ch15-place-116",
+      "base": "墨西哥"
+    },
+    {
+      "keep": "mexico",
+      "drop": "ch18-place-032",
+      "base": "墨西哥"
+    },
+    {
+      "keep": "chile",
+      "drop": "ch15-place-121",
+      "base": "智利"
+    },
+    {
+      "keep": "colombia",
+      "drop": "ch15-place-122",
+      "base": "哥伦比亚"
+    },
+    {
+      "keep": "portugal",
+      "drop": "ch15-place-129",
+      "base": "葡萄牙"
+    },
+    {
+      "keep": "portugal",
+      "drop": "ch16-place-118",
+      "base": "葡萄牙"
+    },
+    {
+      "keep": "turkey",
+      "drop": "ch15-place-137",
+      "base": "土耳其"
+    },
+    {
+      "keep": "turkey",
+      "drop": "ch18-place-030",
+      "base": "土耳其"
+    },
+    {
+      "keep": "latin-america",
+      "drop": "ch15-place-140",
+      "base": "拉丁美洲"
+    },
+    {
+      "keep": "latin-america",
+      "drop": "ch37-place-616",
+      "base": "拉丁美洲"
+    },
+    {
+      "keep": "ch15-place-150",
+      "drop": "ch28-place-445",
+      "base": "里约热内卢"
+    },
+    {
+      "keep": "sao-paulo",
+      "drop": "ch15-place-152",
+      "base": "圣保罗"
+    },
+    {
+      "keep": "tokyo",
+      "drop": "ch15-place-161",
+      "base": "东京"
+    },
+    {
+      "keep": "tokyo",
+      "drop": "ch36-place-313",
+      "base": "东京"
+    },
+    {
+      "keep": "tokyo",
+      "drop": "ch37-place-648",
+      "base": "东京"
+    },
+    {
+      "keep": "ch15-place-163",
+      "drop": "ch36-place-318",
+      "base": "神户"
+    },
+    {
+      "keep": "izmir",
+      "drop": "ch15-place-167",
+      "base": "伊兹密尔"
+    },
+    {
+      "keep": "hong-kong",
+      "drop": "ch15-place-178",
+      "base": "香港"
+    },
+    {
+      "keep": "ch16-place-094",
+      "drop": "ch36-place-365",
+      "base": "澳洲"
+    },
+    {
+      "keep": "nigeria",
+      "drop": "ch16-place-106",
+      "base": "尼日利亚"
+    },
+    {
+      "keep": "ch16-place-123",
+      "drop": "ch37-place-670",
+      "base": "突尼斯"
+    },
+    {
+      "keep": "western-europe",
+      "drop": "ch18-place-018",
+      "base": "西欧"
+    },
+    {
+      "keep": "western-europe",
+      "drop": "ch37-place-613",
+      "base": "西欧"
+    },
+    {
+      "keep": "romania",
+      "drop": "ch18-place-028",
+      "base": "罗马尼亚"
+    },
+    {
+      "keep": "romania",
+      "drop": "ch25-place-027",
+      "base": "罗马尼亚"
+    },
+    {
+      "keep": "zurich",
+      "drop": "ch18-place-043",
+      "base": "苏黎世"
+    },
+    {
+      "keep": "zurich",
+      "drop": "ch25-place-063",
+      "base": "苏黎世"
+    },
+    {
+      "keep": "constantinople",
+      "drop": "ch18-place-049",
+      "base": "君士坦丁堡"
+    },
+    {
+      "keep": "ch19-place-081",
+      "drop": "ch25-place-030",
+      "base": "塞尔维亚"
+    },
+    {
+      "keep": "dessau",
+      "drop": "ch19-place-084",
+      "base": "德绍"
+    },
+    {
+      "keep": "dessau",
+      "drop": "ch25-place-052",
+      "base": "德绍"
+    },
+    {
+      "keep": "dessau",
+      "drop": "ch28-place-439",
+      "base": "德绍"
+    },
+    {
+      "keep": "dessau",
+      "drop": "ch36-place-347",
+      "base": "德绍"
+    },
+    {
+      "keep": "soviet-union-2",
+      "drop": "ch20-place-045",
+      "base": "苏联"
+    },
+    {
+      "keep": "soviet-union-2",
+      "drop": "ch25-place-056",
+      "base": "苏联"
+    },
+    {
+      "keep": "soviet-union-2",
+      "drop": "ch36-place-359",
+      "base": "苏联"
+    },
+    {
+      "keep": "ch20-place-057",
+      "drop": "ch25-place-044",
+      "base": "拉脱维亚"
+    },
+    {
+      "keep": "czechoslovakia",
+      "drop": "ch25-place-002",
+      "base": "捷克斯洛伐克"
+    },
+    {
+      "keep": "yugoslavia",
+      "drop": "ch25-place-029",
+      "base": "南斯拉夫"
+    },
+    {
+      "keep": "cologne",
+      "drop": "ch25-place-050",
+      "base": "科隆"
+    },
+    {
+      "keep": "weimar",
+      "drop": "ch25-place-053",
+      "base": "魏玛"
+    },
+    {
+      "keep": "weimar",
+      "drop": "ch36-place-346",
+      "base": "魏玛"
+    },
+    {
+      "keep": "stockholm",
+      "drop": "ch25-place-065",
+      "base": "斯德哥尔摩"
+    },
+    {
+      "keep": "pasadena",
+      "drop": "ch25-place-071",
+      "base": "帕萨迪纳"
+    },
+    {
+      "keep": "pasadena",
+      "drop": "ch28-place-422",
+      "base": "帕萨迪纳"
+    },
+    {
+      "keep": "palestine",
+      "drop": "ch25-place-080",
+      "base": "巴勒斯坦"
+    },
+    {
+      "keep": "detroit",
+      "drop": "ch28-place-413",
+      "base": "底特律"
+    },
+    {
+      "keep": "pittsburgh",
+      "drop": "ch28-place-414",
+      "base": "匹兹堡"
+    },
+    {
+      "keep": "los-angeles",
+      "drop": "ch28-place-415",
+      "base": "洛杉矶"
+    },
+    {
+      "keep": "toledo",
+      "drop": "ch28-place-418",
+      "base": "托莱多"
+    },
+    {
+      "keep": "long-island",
+      "drop": "ch28-place-426",
+      "base": "长岛"
+    },
+    {
+      "keep": "hollywood",
+      "drop": "ch28-place-428",
+      "base": "好莱坞"
+    },
+    {
+      "keep": "kyoto",
+      "drop": "ch36-place-314",
+      "base": "京都"
+    },
+    {
+      "keep": "kyoto",
+      "drop": "ch37-place-649",
+      "base": "京都"
+    },
+    {
+      "keep": "ch36-place-315",
+      "drop": "ch37-place-647",
+      "base": "大阪"
+    },
+    {
+      "keep": "ch36-place-320",
+      "drop": "ch37-place-659",
+      "base": "长崎"
+    },
+    {
+      "keep": "ch36-place-326",
+      "drop": "ch37-place-651",
+      "base": "中国东北"
+    },
+    {
+      "keep": "korea",
+      "drop": "ch36-place-331",
+      "base": "韩国"
+    },
+    {
+      "keep": "ch36-place-340",
+      "drop": "ch37-place-657",
+      "base": "珍珠港"
+    },
+    {
+      "keep": "hannover",
+      "drop": "ch36-place-350",
+      "base": "汉诺威"
+    },
+    {
+      "keep": "east-asia",
+      "drop": "ch36-place-353",
+      "base": "东亚"
+    },
+    {
+      "keep": "sicily",
+      "drop": "ch37-place-638",
+      "base": "西西里岛"
+    },
+    {
+      "keep": "mongolia",
+      "drop": "ch37-place-652",
+      "base": "蒙古"
+    },
+    {
+      "keep": "frankfurt",
+      "drop": "frankfurt-am-main",
+      "base": "法兰克福"
+    }
+  ]
+}

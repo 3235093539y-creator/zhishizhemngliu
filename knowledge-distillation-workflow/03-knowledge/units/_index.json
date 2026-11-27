@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-27",
-  "total": 10456,
+  "generated": "2026-11-28",
+  "total": 10079,
   "counts_by_type": {
     "carrier": 4,
     "device": 253,
-    "event": 477,
+    "event": 476,
     "genre": 58,
     "infrastructure": 21,
     "institution": 1493,
     "movement": 260,
     "period": 124,
     "person": 2478,
-    "place": 1015,
-    "polity": 599,
+    "place": 641,
+    "polity": 597,
     "procedure": 356,
     "publication": 1293,
     "series": 37,
@@ -1886,12 +1886,6 @@
       "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2563.md",
       "type": "event",
       "title": "布鲁塞尔世界博览会（2002-wang-shouzhi-history-of-modern-design-event-2563）"
-    },
-    {
-      "slug": "2002-wang-shouzhi-history-of-modern-design-event-2564",
-      "path": "units/events/2002-wang-shouzhi-history-of-modern-design-event-2564.md",
-      "type": "event",
-      "title": "慕尼黑奥林匹克运动会（2002-wang-shouzhi-history-of-modern-design-event-2564）"
     },
     {
       "slug": "2002-wang-shouzhi-history-of-modern-design-event-2565",
@@ -31036,12 +31030,6 @@
       "title": "莫斯科郊外（2002-wang-shouzhi-history-of-modern-design-place-638）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-096",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-096.md",
-      "type": "place",
-      "title": "中国（2018-zhu-shuai-century-chinese-design-research-place-096）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-097",
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
       "type": "place",
@@ -31052,12 +31040,6 @@
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-098.md",
       "type": "place",
       "title": "北京（2018-zhu-shuai-century-chinese-design-research-place-098）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-100",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-100.md",
-      "type": "place",
-      "title": "德国（2018-zhu-shuai-century-chinese-design-research-place-100）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-101",
@@ -31084,12 +31066,6 @@
       "title": "成都（2018-zhu-shuai-century-chinese-design-research-place-104）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-106",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-106.md",
-      "type": "place",
-      "title": "上海（2018-zhu-shuai-century-chinese-design-research-place-106）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-107",
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-107.md",
       "type": "place",
@@ -31112,24 +31088,6 @@
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-110.md",
       "type": "place",
       "title": "广州（2018-zhu-shuai-century-chinese-design-research-place-110）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-111",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-111.md",
-      "type": "place",
-      "title": "美国（2018-zhu-shuai-century-chinese-design-research-place-111）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-112",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-112.md",
-      "type": "place",
-      "title": "法国（2018-zhu-shuai-century-chinese-design-research-place-112）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-113",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-113.md",
-      "type": "place",
-      "title": "日本（2018-zhu-shuai-century-chinese-design-research-place-113）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-114",
@@ -31174,24 +31132,6 @@
       "title": "蒙自（2018-zhu-shuai-century-chinese-design-research-place-289）"
     },
     {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-290",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-290.md",
-      "type": "place",
-      "title": "牛津（2018-zhu-shuai-century-chinese-design-research-place-290）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-291",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-291.md",
-      "type": "place",
-      "title": "威尼斯（2018-zhu-shuai-century-chinese-design-research-place-291）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-292",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-292.md",
-      "type": "place",
-      "title": "欧洲（2018-zhu-shuai-century-chinese-design-research-place-292）"
-    },
-    {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-419",
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-419.md",
       "type": "place",
@@ -31208,18 +31148,6 @@
       "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-421.md",
       "type": "place",
       "title": "重庆（2018-zhu-shuai-century-chinese-design-research-place-421）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-422",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-422.md",
-      "type": "place",
-      "title": "台湾（2018-zhu-shuai-century-chinese-design-research-place-422）"
-    },
-    {
-      "slug": "2018-zhu-shuai-century-chinese-design-research-place-423",
-      "path": "units/places/2018-zhu-shuai-century-chinese-design-research-place-423.md",
-      "type": "place",
-      "title": "英国（2018-zhu-shuai-century-chinese-design-research-place-423）"
     },
     {
       "slug": "2018-zhu-shuai-century-chinese-design-research-place-424",
@@ -31492,12 +31420,6 @@
       "title": "布里斯托（Bristol）"
     },
     {
-      "slug": "britain",
-      "path": "units/places/britain.md",
-      "type": "place",
-      "title": "英国（Britain / United Kingdom）"
-    },
-    {
       "slug": "brno",
       "path": "units/places/brno.md",
       "type": "place",
@@ -31576,12 +31498,6 @@
       "title": "中美洲（Central America）"
     },
     {
-      "slug": "ch08-place-136",
-      "path": "units/places/ch08-place-136.md",
-      "type": "place",
-      "title": "英国（ch08-place-136）"
-    },
-    {
       "slug": "ch08-place-137",
       "path": "units/places/ch08-place-137.md",
       "type": "place",
@@ -31594,12 +31510,6 @@
       "title": "煤溪谷（ch08-place-138）"
     },
     {
-      "slug": "ch08-place-139",
-      "path": "units/places/ch08-place-139.md",
-      "type": "place",
-      "title": "伯明翰（ch08-place-139）"
-    },
-    {
       "slug": "ch08-place-140",
       "path": "units/places/ch08-place-140.md",
       "type": "place",
@@ -31610,12 +31520,6 @@
       "path": "units/places/ch08-place-141.md",
       "type": "place",
       "title": "德比郡（ch08-place-141）"
-    },
-    {
-      "slug": "ch08-place-142",
-      "path": "units/places/ch08-place-142.md",
-      "type": "place",
-      "title": "伦敦（ch08-place-142）"
     },
     {
       "slug": "ch08-place-143",
@@ -31648,12 +31552,6 @@
       "title": "利物浦（ch08-place-147）"
     },
     {
-      "slug": "ch08-place-148",
-      "path": "units/places/ch08-place-148.md",
-      "type": "place",
-      "title": "曼彻斯特（ch08-place-148）"
-    },
-    {
       "slug": "ch08-place-149",
       "path": "units/places/ch08-place-149.md",
       "type": "place",
@@ -31664,18 +31562,6 @@
       "path": "units/places/ch08-place-150.md",
       "type": "place",
       "title": "潘尼达伦铁矿场（ch08-place-150）"
-    },
-    {
-      "slug": "ch08-place-151",
-      "path": "units/places/ch08-place-151.md",
-      "type": "place",
-      "title": "剑桥（ch08-place-151）"
-    },
-    {
-      "slug": "ch08-place-152",
-      "path": "units/places/ch08-place-152.md",
-      "type": "place",
-      "title": "法国（ch08-place-152）"
     },
     {
       "slug": "ch08-place-153",
@@ -31696,12 +31582,6 @@
       "title": "麦森（ch08-place-155）"
     },
     {
-      "slug": "ch08-place-156",
-      "path": "units/places/ch08-place-156.md",
-      "type": "place",
-      "title": "巴黎（ch08-place-156）"
-    },
-    {
       "slug": "ch08-place-157",
       "path": "units/places/ch08-place-157.md",
       "type": "place",
@@ -31720,46 +31600,10 @@
       "title": "赫库兰尼姆（ch08-place-159）"
     },
     {
-      "slug": "ch08-place-160",
-      "path": "units/places/ch08-place-160.md",
-      "type": "place",
-      "title": "庞贝（ch08-place-160）"
-    },
-    {
-      "slug": "ch08-place-161",
-      "path": "units/places/ch08-place-161.md",
-      "type": "place",
-      "title": "罗马（ch08-place-161）"
-    },
-    {
-      "slug": "ch08-place-162",
-      "path": "units/places/ch08-place-162.md",
-      "type": "place",
-      "title": "德国（ch08-place-162）"
-    },
-    {
       "slug": "ch08-place-163",
       "path": "units/places/ch08-place-163.md",
       "type": "place",
       "title": "莱茵兰（ch08-place-163）"
-    },
-    {
-      "slug": "ch08-place-164",
-      "path": "units/places/ch08-place-164.md",
-      "type": "place",
-      "title": "奥地利（ch08-place-164）"
-    },
-    {
-      "slug": "ch08-place-165",
-      "path": "units/places/ch08-place-165.md",
-      "type": "place",
-      "title": "维也纳（ch08-place-165）"
-    },
-    {
-      "slug": "ch08-place-166",
-      "path": "units/places/ch08-place-166.md",
-      "type": "place",
-      "title": "意大利（ch08-place-166）"
     },
     {
       "slug": "ch08-place-167",
@@ -31780,12 +31624,6 @@
       "title": "圣彼得堡（ch08-place-169）"
     },
     {
-      "slug": "ch08-place-170",
-      "path": "units/places/ch08-place-170.md",
-      "type": "place",
-      "title": "莫斯科（ch08-place-170）"
-    },
-    {
       "slug": "ch08-place-171",
       "path": "units/places/ch08-place-171.md",
       "type": "place",
@@ -31804,46 +31642,10 @@
       "title": "布拉格（ch08-place-173）"
     },
     {
-      "slug": "ch08-place-174",
-      "path": "units/places/ch08-place-174.md",
-      "type": "place",
-      "title": "荷兰（ch08-place-174）"
-    },
-    {
-      "slug": "ch08-place-175",
-      "path": "units/places/ch08-place-175.md",
-      "type": "place",
-      "title": "苏格兰（ch08-place-175）"
-    },
-    {
-      "slug": "ch08-place-176",
-      "path": "units/places/ch08-place-176.md",
-      "type": "place",
-      "title": "瑞典（ch08-place-176）"
-    },
-    {
-      "slug": "ch08-place-177",
-      "path": "units/places/ch08-place-177.md",
-      "type": "place",
-      "title": "欧洲（ch08-place-177）"
-    },
-    {
       "slug": "ch08-place-178",
       "path": "units/places/ch08-place-178.md",
       "type": "place",
       "title": "亚洲（ch08-place-178）"
-    },
-    {
-      "slug": "ch08-place-179",
-      "path": "units/places/ch08-place-179.md",
-      "type": "place",
-      "title": "非洲（ch08-place-179）"
-    },
-    {
-      "slug": "ch08-place-180",
-      "path": "units/places/ch08-place-180.md",
-      "type": "place",
-      "title": "美国（ch08-place-180）"
     },
     {
       "slug": "ch08-place-181",
@@ -31870,42 +31672,6 @@
       "title": "德克萨斯州（ch08-place-184）"
     },
     {
-      "slug": "ch08-place-185",
-      "path": "units/places/ch08-place-185.md",
-      "type": "place",
-      "title": "俄亥俄州（ch08-place-185）"
-    },
-    {
-      "slug": "ch08-place-186",
-      "path": "units/places/ch08-place-186.md",
-      "type": "place",
-      "title": "芝加哥（ch08-place-186）"
-    },
-    {
-      "slug": "ch08-place-187",
-      "path": "units/places/ch08-place-187.md",
-      "type": "place",
-      "title": "波士顿（ch08-place-187）"
-    },
-    {
-      "slug": "ch08-place-188",
-      "path": "units/places/ch08-place-188.md",
-      "type": "place",
-      "title": "纽约（ch08-place-188）"
-    },
-    {
-      "slug": "ch08-place-189",
-      "path": "units/places/ch08-place-189.md",
-      "type": "place",
-      "title": "费城（ch08-place-189）"
-    },
-    {
-      "slug": "ch08-place-190",
-      "path": "units/places/ch08-place-190.md",
-      "type": "place",
-      "title": "巴尔的摩（ch08-place-190）"
-    },
-    {
       "slug": "ch08-place-191",
       "path": "units/places/ch08-place-191.md",
       "type": "place",
@@ -31930,12 +31696,6 @@
       "title": "大西洋（ch08-place-195）"
     },
     {
-      "slug": "ch08-place-196",
-      "path": "units/places/ch08-place-196.md",
-      "type": "place",
-      "title": "印度（ch08-place-196）"
-    },
-    {
       "slug": "ch08-place-197",
       "path": "units/places/ch08-place-197.md",
       "type": "place",
@@ -31948,142 +31708,16 @@
       "title": "澳大利亚维多利亚州（ch08-place-198）"
     },
     {
-      "slug": "ch08-place-199",
-      "path": "units/places/ch08-place-199.md",
-      "type": "place",
-      "title": "埃及（ch08-place-199）"
-    },
-    {
-      "slug": "ch08-place-200",
-      "path": "units/places/ch08-place-200.md",
-      "type": "place",
-      "title": "中国（ch08-place-200）"
-    },
-    {
-      "slug": "ch12-place-061",
-      "path": "units/places/ch12-place-061.md",
-      "type": "place",
-      "title": "欧洲（ch12-place-061）"
-    },
-    {
-      "slug": "ch12-place-062",
-      "path": "units/places/ch12-place-062.md",
-      "type": "place",
-      "title": "美国（ch12-place-062）"
-    },
-    {
-      "slug": "ch12-place-063",
-      "path": "units/places/ch12-place-063.md",
-      "type": "place",
-      "title": "比利时（ch12-place-063）"
-    },
-    {
-      "slug": "ch12-place-064",
-      "path": "units/places/ch12-place-064.md",
-      "type": "place",
-      "title": "法国（ch12-place-064）"
-    },
-    {
-      "slug": "ch12-place-065",
-      "path": "units/places/ch12-place-065.md",
-      "type": "place",
-      "title": "德国（ch12-place-065）"
-    },
-    {
-      "slug": "ch12-place-066",
-      "path": "units/places/ch12-place-066.md",
-      "type": "place",
-      "title": "荷兰（ch12-place-066）"
-    },
-    {
       "slug": "ch12-place-067",
       "path": "units/places/ch12-place-067.md",
       "type": "place",
       "title": "尼德兰（ch12-place-067）"
     },
     {
-      "slug": "ch12-place-068",
-      "path": "units/places/ch12-place-068.md",
-      "type": "place",
-      "title": "英国（ch12-place-068）"
-    },
-    {
-      "slug": "ch12-place-069",
-      "path": "units/places/ch12-place-069.md",
-      "type": "place",
-      "title": "英格兰（ch12-place-069）"
-    },
-    {
-      "slug": "ch12-place-070",
-      "path": "units/places/ch12-place-070.md",
-      "type": "place",
-      "title": "苏格兰（ch12-place-070）"
-    },
-    {
-      "slug": "ch12-place-071",
-      "path": "units/places/ch12-place-071.md",
-      "type": "place",
-      "title": "奥地利（ch12-place-071）"
-    },
-    {
-      "slug": "ch12-place-072",
-      "path": "units/places/ch12-place-072.md",
-      "type": "place",
-      "title": "匈牙利（ch12-place-072）"
-    },
-    {
       "slug": "ch12-place-074",
       "path": "units/places/ch12-place-074.md",
       "type": "place",
-      "title": "捷克（ch12-place-074）"
-    },
-    {
-      "slug": "ch12-place-075",
-      "path": "units/places/ch12-place-075.md",
-      "type": "place",
-      "title": "波兰（ch12-place-075）"
-    },
-    {
-      "slug": "ch12-place-076",
-      "path": "units/places/ch12-place-076.md",
-      "type": "place",
-      "title": "俄罗斯（ch12-place-076）"
-    },
-    {
-      "slug": "ch12-place-077",
-      "path": "units/places/ch12-place-077.md",
-      "type": "place",
-      "title": "芬兰（ch12-place-077）"
-    },
-    {
-      "slug": "ch12-place-078",
-      "path": "units/places/ch12-place-078.md",
-      "type": "place",
-      "title": "丹麦（ch12-place-078）"
-    },
-    {
-      "slug": "ch12-place-079",
-      "path": "units/places/ch12-place-079.md",
-      "type": "place",
-      "title": "瑞典（ch12-place-079）"
-    },
-    {
-      "slug": "ch12-place-080",
-      "path": "units/places/ch12-place-080.md",
-      "type": "place",
-      "title": "斯堪的纳维亚（ch12-place-080）"
-    },
-    {
-      "slug": "ch12-place-081",
-      "path": "units/places/ch12-place-081.md",
-      "type": "place",
-      "title": "意大利（ch12-place-081）"
-    },
-    {
-      "slug": "ch12-place-082",
-      "path": "units/places/ch12-place-082.md",
-      "type": "place",
-      "title": "西班牙（ch12-place-082）"
+      "title": "捷克（Czechia）"
     },
     {
       "slug": "ch12-place-083",
@@ -32116,28 +31750,10 @@
       "title": "黑森林（ch12-place-087）"
     },
     {
-      "slug": "ch12-place-088",
-      "path": "units/places/ch12-place-088.md",
-      "type": "place",
-      "title": "莱茵兰（ch12-place-088）"
-    },
-    {
-      "slug": "ch12-place-089",
-      "path": "units/places/ch12-place-089.md",
-      "type": "place",
-      "title": "巴黎（ch12-place-089）"
-    },
-    {
       "slug": "ch12-place-090",
       "path": "units/places/ch12-place-090.md",
       "type": "place",
       "title": "南锡（ch12-place-090）"
-    },
-    {
-      "slug": "ch12-place-091",
-      "path": "units/places/ch12-place-091.md",
-      "type": "place",
-      "title": "布鲁塞尔（ch12-place-091）"
     },
     {
       "slug": "ch12-place-092",
@@ -32150,30 +31766,6 @@
       "path": "units/places/ch12-place-093.md",
       "type": "place",
       "title": "于克勒（ch12-place-093）"
-    },
-    {
-      "slug": "ch12-place-094",
-      "path": "units/places/ch12-place-094.md",
-      "type": "place",
-      "title": "伦敦（ch12-place-094）"
-    },
-    {
-      "slug": "ch12-place-095",
-      "path": "units/places/ch12-place-095.md",
-      "type": "place",
-      "title": "格拉斯哥（ch12-place-095）"
-    },
-    {
-      "slug": "ch12-place-096",
-      "path": "units/places/ch12-place-096.md",
-      "type": "place",
-      "title": "慕尼黑（ch12-place-096）"
-    },
-    {
-      "slug": "ch12-place-097",
-      "path": "units/places/ch12-place-097.md",
-      "type": "place",
-      "title": "柏林（ch12-place-097）"
     },
     {
       "slug": "ch12-place-098",
@@ -32194,24 +31786,6 @@
       "title": "盖斯林根（ch12-place-100）"
     },
     {
-      "slug": "ch12-place-101",
-      "path": "units/places/ch12-place-101.md",
-      "type": "place",
-      "title": "斯图加特（ch12-place-101）"
-    },
-    {
-      "slug": "ch12-place-102",
-      "path": "units/places/ch12-place-102.md",
-      "type": "place",
-      "title": "莱比锡（ch12-place-102）"
-    },
-    {
-      "slug": "ch12-place-103",
-      "path": "units/places/ch12-place-103.md",
-      "type": "place",
-      "title": "维也纳（ch12-place-103）"
-    },
-    {
       "slug": "ch12-place-104",
       "path": "units/places/ch12-place-104.md",
       "type": "place",
@@ -32222,12 +31796,6 @@
       "path": "units/places/ch12-place-105.md",
       "type": "place",
       "title": "葛德乐（ch12-place-105）"
-    },
-    {
-      "slug": "ch12-place-106",
-      "path": "units/places/ch12-place-106.md",
-      "type": "place",
-      "title": "布拉格（ch12-place-106）"
     },
     {
       "slug": "ch12-place-107",
@@ -32254,18 +31822,6 @@
       "title": "贝西涅（ch12-place-110）"
     },
     {
-      "slug": "ch12-place-111",
-      "path": "units/places/ch12-place-111.md",
-      "type": "place",
-      "title": "圣彼得堡（ch12-place-111）"
-    },
-    {
-      "slug": "ch12-place-112",
-      "path": "units/places/ch12-place-112.md",
-      "type": "place",
-      "title": "莫斯科（ch12-place-112）"
-    },
-    {
       "slug": "ch12-place-113",
       "path": "units/places/ch12-place-113.md",
       "type": "place",
@@ -32276,12 +31832,6 @@
       "path": "units/places/ch12-place-114.md",
       "type": "place",
       "title": "波尔沃（ch12-place-114）"
-    },
-    {
-      "slug": "ch12-place-115",
-      "path": "units/places/ch12-place-115.md",
-      "type": "place",
-      "title": "赫尔辛基（ch12-place-115）"
     },
     {
       "slug": "ch12-place-116",
@@ -32296,46 +31846,10 @@
       "title": "乌特斯莱乌（ch12-place-117）"
     },
     {
-      "slug": "ch12-place-119",
-      "path": "units/places/ch12-place-119.md",
-      "type": "place",
-      "title": "阿姆斯特丹（ch12-place-119）"
-    },
-    {
-      "slug": "ch12-place-120",
-      "path": "units/places/ch12-place-120.md",
-      "type": "place",
-      "title": "米兰（ch12-place-120）"
-    },
-    {
-      "slug": "ch12-place-121",
-      "path": "units/places/ch12-place-121.md",
-      "type": "place",
-      "title": "都灵（ch12-place-121）"
-    },
-    {
       "slug": "ch12-place-122",
       "path": "units/places/ch12-place-122.md",
       "type": "place",
       "title": "巴勒莫（ch12-place-122）"
-    },
-    {
-      "slug": "ch12-place-123",
-      "path": "units/places/ch12-place-123.md",
-      "type": "place",
-      "title": "巴塞罗那（ch12-place-123）"
-    },
-    {
-      "slug": "ch12-place-124",
-      "path": "units/places/ch12-place-124.md",
-      "type": "place",
-      "title": "伊斯坦布尔（ch12-place-124）"
-    },
-    {
-      "slug": "ch12-place-125",
-      "path": "units/places/ch12-place-125.md",
-      "type": "place",
-      "title": "纽约（ch12-place-125）"
     },
     {
       "slug": "ch12-place-126",
@@ -32356,12 +31870,6 @@
       "title": "拉文纳（ch12-place-128）"
     },
     {
-      "slug": "ch13-place-286",
-      "path": "units/places/ch13-place-286.md",
-      "type": "place",
-      "title": "美国（ch13-place-286）"
-    },
-    {
       "slug": "ch13-place-287",
       "path": "units/places/ch13-place-287.md",
       "type": "place",
@@ -32372,18 +31880,6 @@
       "path": "units/places/ch13-place-288.md",
       "type": "place",
       "title": "阿拉斯加（ch13-place-288）"
-    },
-    {
-      "slug": "ch13-place-291",
-      "path": "units/places/ch13-place-291.md",
-      "type": "place",
-      "title": "纽约（ch13-place-291）"
-    },
-    {
-      "slug": "ch13-place-292",
-      "path": "units/places/ch13-place-292.md",
-      "type": "place",
-      "title": "曼彻斯特（ch13-place-292）"
     },
     {
       "slug": "ch13-place-293",
@@ -32434,24 +31930,6 @@
       "title": "密歇根州（ch13-place-301）"
     },
     {
-      "slug": "ch13-place-302",
-      "path": "units/places/ch13-place-302.md",
-      "type": "place",
-      "title": "芝加哥（ch13-place-302）"
-    },
-    {
-      "slug": "ch13-place-303",
-      "path": "units/places/ch13-place-303.md",
-      "type": "place",
-      "title": "费城（ch13-place-303）"
-    },
-    {
-      "slug": "ch13-place-304",
-      "path": "units/places/ch13-place-304.md",
-      "type": "place",
-      "title": "波士顿（ch13-place-304）"
-    },
-    {
       "slug": "ch13-place-305",
       "path": "units/places/ch13-place-305.md",
       "type": "place",
@@ -32468,12 +31946,6 @@
       "path": "units/places/ch13-place-307.md",
       "type": "place",
       "title": "新泽西州（ch13-place-307）"
-    },
-    {
-      "slug": "ch13-place-308",
-      "path": "units/places/ch13-place-308.md",
-      "type": "place",
-      "title": "巴尔的摩（ch13-place-308）"
     },
     {
       "slug": "ch13-place-311",
@@ -32518,58 +31990,16 @@
       "title": "密尔沃基（ch13-place-317）"
     },
     {
-      "slug": "ch13-place-318",
-      "path": "units/places/ch13-place-318.md",
-      "type": "place",
-      "title": "旧金山（ch13-place-318）"
-    },
-    {
-      "slug": "ch13-place-319",
-      "path": "units/places/ch13-place-319.md",
-      "type": "place",
-      "title": "加利福尼亚（ch13-place-319）"
-    },
-    {
       "slug": "ch13-place-320",
       "path": "units/places/ch13-place-320.md",
       "type": "place",
       "title": "亚拉巴马州（ch13-place-320）"
     },
     {
-      "slug": "ch13-place-321",
-      "path": "units/places/ch13-place-321.md",
-      "type": "place",
-      "title": "华盛顿（ch13-place-321）"
-    },
-    {
-      "slug": "ch13-place-322",
-      "path": "units/places/ch13-place-322.md",
-      "type": "place",
-      "title": "伦敦（ch13-place-322）"
-    },
-    {
-      "slug": "ch13-place-323",
-      "path": "units/places/ch13-place-323.md",
-      "type": "place",
-      "title": "巴黎（ch13-place-323）"
-    },
-    {
-      "slug": "ch13-place-324",
-      "path": "units/places/ch13-place-324.md",
-      "type": "place",
-      "title": "伯明翰（ch13-place-324）"
-    },
-    {
       "slug": "ch13-place-325",
       "path": "units/places/ch13-place-325.md",
       "type": "place",
       "title": "利兹（ch13-place-325）"
-    },
-    {
-      "slug": "ch13-place-326",
-      "path": "units/places/ch13-place-326.md",
-      "type": "place",
-      "title": "印度（ch13-place-326）"
     },
     {
       "slug": "ch13-place-327",
@@ -32614,52 +32044,10 @@
       "title": "达荷美（ch13-place-333）"
     },
     {
-      "slug": "ch13-place-334",
-      "path": "units/places/ch13-place-334.md",
-      "type": "place",
-      "title": "俄国（ch13-place-334）"
-    },
-    {
-      "slug": "ch13-place-335",
-      "path": "units/places/ch13-place-335.md",
-      "type": "place",
-      "title": "德国（ch13-place-335）"
-    },
-    {
-      "slug": "ch13-place-336",
-      "path": "units/places/ch13-place-336.md",
-      "type": "place",
-      "title": "法国（ch13-place-336）"
-    },
-    {
-      "slug": "ch13-place-337",
-      "path": "units/places/ch13-place-337.md",
-      "type": "place",
-      "title": "英国（ch13-place-337）"
-    },
-    {
-      "slug": "ch13-place-338",
-      "path": "units/places/ch13-place-338.md",
-      "type": "place",
-      "title": "瑞士（ch13-place-338）"
-    },
-    {
-      "slug": "ch13-place-339",
-      "path": "units/places/ch13-place-339.md",
-      "type": "place",
-      "title": "苏格兰（ch13-place-339）"
-    },
-    {
       "slug": "ch13-place-340",
       "path": "units/places/ch13-place-340.md",
       "type": "place",
       "title": "克罗地亚（ch13-place-340）"
-    },
-    {
-      "slug": "ch14-place-222",
-      "path": "units/places/ch14-place-222.md",
-      "type": "place",
-      "title": "加拿大（ch14-place-222）"
     },
     {
       "slug": "ch14-place-223",
@@ -32752,54 +32140,6 @@
       "title": "北极和亚北极地区（ch14-place-237）"
     },
     {
-      "slug": "ch14-place-238",
-      "path": "units/places/ch14-place-238.md",
-      "type": "place",
-      "title": "美国（ch14-place-238）"
-    },
-    {
-      "slug": "ch14-place-239",
-      "path": "units/places/ch14-place-239.md",
-      "type": "place",
-      "title": "英国（ch14-place-239）"
-    },
-    {
-      "slug": "ch14-place-240",
-      "path": "units/places/ch14-place-240.md",
-      "type": "place",
-      "title": "法国（ch14-place-240）"
-    },
-    {
-      "slug": "ch14-place-241",
-      "path": "units/places/ch14-place-241.md",
-      "type": "place",
-      "title": "苏格兰（ch14-place-241）"
-    },
-    {
-      "slug": "ch14-place-242",
-      "path": "units/places/ch14-place-242.md",
-      "type": "place",
-      "title": "波士顿（ch14-place-242）"
-    },
-    {
-      "slug": "ch14-place-243",
-      "path": "units/places/ch14-place-243.md",
-      "type": "place",
-      "title": "芝加哥（ch14-place-243）"
-    },
-    {
-      "slug": "ch14-place-244",
-      "path": "units/places/ch14-place-244.md",
-      "type": "place",
-      "title": "纽约（ch14-place-244）"
-    },
-    {
-      "slug": "ch14-place-245",
-      "path": "units/places/ch14-place-245.md",
-      "type": "place",
-      "title": "费城（ch14-place-245）"
-    },
-    {
       "slug": "ch14-place-246",
       "path": "units/places/ch14-place-246.md",
       "type": "place",
@@ -32812,40 +32152,10 @@
       "title": "小亚细亚（ch14-place-247）"
     },
     {
-      "slug": "ch14-place-248",
-      "path": "units/places/ch14-place-248.md",
-      "type": "place",
-      "title": "南美洲（ch14-place-248）"
-    },
-    {
-      "slug": "ch14-place-249",
-      "path": "units/places/ch14-place-249.md",
-      "type": "place",
-      "title": "欧洲（ch14-place-249）"
-    },
-    {
-      "slug": "ch14-place-250",
-      "path": "units/places/ch14-place-250.md",
-      "type": "place",
-      "title": "亚洲（ch14-place-250）"
-    },
-    {
       "slug": "ch14-place-251",
       "path": "units/places/ch14-place-251.md",
       "type": "place",
-      "title": "南非（ch14-place-251）"
-    },
-    {
-      "slug": "ch14-place-252",
-      "path": "units/places/ch14-place-252.md",
-      "type": "place",
-      "title": "俄罗斯（ch14-place-252）"
-    },
-    {
-      "slug": "ch14-place-253",
-      "path": "units/places/ch14-place-253.md",
-      "type": "place",
-      "title": "澳大利亚（ch14-place-253）"
+      "title": "南非（South Africa）"
     },
     {
       "slug": "ch14-place-254",
@@ -32884,28 +32194,10 @@
       "title": "昆士兰（ch14-place-259）"
     },
     {
-      "slug": "ch14-place-260",
-      "path": "units/places/ch14-place-260.md",
-      "type": "place",
-      "title": "悉尼（ch14-place-260）"
-    },
-    {
-      "slug": "ch14-place-261",
-      "path": "units/places/ch14-place-261.md",
-      "type": "place",
-      "title": "墨尔本（ch14-place-261）"
-    },
-    {
       "slug": "ch14-place-262",
       "path": "units/places/ch14-place-262.md",
       "type": "place",
       "title": "阿德莱德（ch14-place-262）"
-    },
-    {
-      "slug": "ch14-place-263",
-      "path": "units/places/ch14-place-263.md",
-      "type": "place",
-      "title": "布里斯班（ch14-place-263）"
     },
     {
       "slug": "ch14-place-264",
@@ -32938,46 +32230,10 @@
       "title": "加多利（ch14-place-268）"
     },
     {
-      "slug": "ch14-place-269",
-      "path": "units/places/ch14-place-269.md",
-      "type": "place",
-      "title": "斯塔福德郡（ch14-place-269）"
-    },
-    {
-      "slug": "ch14-place-270",
-      "path": "units/places/ch14-place-270.md",
-      "type": "place",
-      "title": "伯明翰（ch14-place-270）"
-    },
-    {
       "slug": "ch14-place-271",
       "path": "units/places/ch14-place-271.md",
       "type": "place",
       "title": "南肯辛顿（South Kensington）"
-    },
-    {
-      "slug": "ch14-place-272",
-      "path": "units/places/ch14-place-272.md",
-      "type": "place",
-      "title": "伦敦（ch14-place-272）"
-    },
-    {
-      "slug": "ch14-place-273",
-      "path": "units/places/ch14-place-273.md",
-      "type": "place",
-      "title": "巴黎（ch14-place-273）"
-    },
-    {
-      "slug": "ch14-place-274",
-      "path": "units/places/ch14-place-274.md",
-      "type": "place",
-      "title": "新西兰（ch14-place-274）"
-    },
-    {
-      "slug": "ch14-place-275",
-      "path": "units/places/ch14-place-275.md",
-      "type": "place",
-      "title": "奥塔哥（ch14-place-275）"
     },
     {
       "slug": "ch14-place-276",
@@ -32990,12 +32246,6 @@
       "path": "units/places/ch14-place-277.md",
       "type": "place",
       "title": "惠灵顿（ch14-place-277）"
-    },
-    {
-      "slug": "ch14-place-278",
-      "path": "units/places/ch14-place-278.md",
-      "type": "place",
-      "title": "奥克兰（ch14-place-278）"
     },
     {
       "slug": "ch14-place-279",
@@ -33040,112 +32290,10 @@
       "title": "波利尼西亚（ch14-place-285）"
     },
     {
-      "slug": "ch14-place-286",
-      "path": "units/places/ch14-place-286.md",
-      "type": "place",
-      "title": "英格兰（ch14-place-286）"
-    },
-    {
-      "slug": "ch15-place-116",
-      "path": "units/places/ch15-place-116.md",
-      "type": "place",
-      "title": "墨西哥（ch15-place-116）"
-    },
-    {
-      "slug": "ch15-place-117",
-      "path": "units/places/ch15-place-117.md",
-      "type": "place",
-      "title": "巴西（ch15-place-117）"
-    },
-    {
-      "slug": "ch15-place-118",
-      "path": "units/places/ch15-place-118.md",
-      "type": "place",
-      "title": "阿根廷（ch15-place-118）"
-    },
-    {
       "slug": "ch15-place-119",
       "path": "units/places/ch15-place-119.md",
       "type": "place",
       "title": "古巴地区（Cuba region）"
-    },
-    {
-      "slug": "ch15-place-120",
-      "path": "units/places/ch15-place-120.md",
-      "type": "place",
-      "title": "波多黎各（ch15-place-120）"
-    },
-    {
-      "slug": "ch15-place-121",
-      "path": "units/places/ch15-place-121.md",
-      "type": "place",
-      "title": "智利（ch15-place-121）"
-    },
-    {
-      "slug": "ch15-place-122",
-      "path": "units/places/ch15-place-122.md",
-      "type": "place",
-      "title": "哥伦比亚（ch15-place-122）"
-    },
-    {
-      "slug": "ch15-place-123",
-      "path": "units/places/ch15-place-123.md",
-      "type": "place",
-      "title": "美国（ch15-place-123）"
-    },
-    {
-      "slug": "ch15-place-124",
-      "path": "units/places/ch15-place-124.md",
-      "type": "place",
-      "title": "英国（ch15-place-124）"
-    },
-    {
-      "slug": "ch15-place-125",
-      "path": "units/places/ch15-place-125.md",
-      "type": "place",
-      "title": "法国（ch15-place-125）"
-    },
-    {
-      "slug": "ch15-place-126",
-      "path": "units/places/ch15-place-126.md",
-      "type": "place",
-      "title": "德国（ch15-place-126）"
-    },
-    {
-      "slug": "ch15-place-127",
-      "path": "units/places/ch15-place-127.md",
-      "type": "place",
-      "title": "意大利（ch15-place-127）"
-    },
-    {
-      "slug": "ch15-place-128",
-      "path": "units/places/ch15-place-128.md",
-      "type": "place",
-      "title": "西班牙（ch15-place-128）"
-    },
-    {
-      "slug": "ch15-place-129",
-      "path": "units/places/ch15-place-129.md",
-      "type": "place",
-      "title": "葡萄牙（ch15-place-129）"
-    },
-    {
-      "slug": "ch15-place-130",
-      "path": "units/places/ch15-place-130.md",
-      "type": "place",
-      "title": "荷兰（ch15-place-130）"
-    },
-    {
-      "slug": "ch15-place-131",
-      "path": "units/places/ch15-place-131.md",
-      "type": "place",
-      "title": "俄国（ch15-place-131）"
-    },
-    {
-      "slug": "ch15-place-132",
-      "path": "units/places/ch15-place-132.md",
-      "type": "place",
-      "title": "比利时（ch15-place-132）"
     },
     {
       "slug": "ch15-place-133",
@@ -33154,64 +32302,16 @@
       "title": "朝鲜（ch15-place-133）"
     },
     {
-      "slug": "ch15-place-134",
-      "path": "units/places/ch15-place-134.md",
-      "type": "place",
-      "title": "日本（ch15-place-134）"
-    },
-    {
-      "slug": "ch15-place-135",
-      "path": "units/places/ch15-place-135.md",
-      "type": "place",
-      "title": "中国（ch15-place-135）"
-    },
-    {
       "slug": "ch15-place-136",
       "path": "units/places/ch15-place-136.md",
       "type": "place",
       "title": "波斯（Persia）"
     },
     {
-      "slug": "ch15-place-137",
-      "path": "units/places/ch15-place-137.md",
-      "type": "place",
-      "title": "土耳其（ch15-place-137）"
-    },
-    {
-      "slug": "ch15-place-138",
-      "path": "units/places/ch15-place-138.md",
-      "type": "place",
-      "title": "埃及（ch15-place-138）"
-    },
-    {
       "slug": "ch15-place-139",
       "path": "units/places/ch15-place-139.md",
       "type": "place",
       "title": "阿拉伯世界（ch15-place-139）"
-    },
-    {
-      "slug": "ch15-place-140",
-      "path": "units/places/ch15-place-140.md",
-      "type": "place",
-      "title": "拉丁美洲（ch15-place-140）"
-    },
-    {
-      "slug": "ch15-place-141",
-      "path": "units/places/ch15-place-141.md",
-      "type": "place",
-      "title": "南美洲（ch15-place-141）"
-    },
-    {
-      "slug": "ch15-place-142",
-      "path": "units/places/ch15-place-142.md",
-      "type": "place",
-      "title": "欧洲（ch15-place-142）"
-    },
-    {
-      "slug": "ch15-place-143",
-      "path": "units/places/ch15-place-143.md",
-      "type": "place",
-      "title": "亚洲（ch15-place-143）"
     },
     {
       "slug": "ch15-place-145",
@@ -33256,46 +32356,10 @@
       "title": "累西腓（ch15-place-151）"
     },
     {
-      "slug": "ch15-place-152",
-      "path": "units/places/ch15-place-152.md",
-      "type": "place",
-      "title": "圣保罗（ch15-place-152）"
-    },
-    {
-      "slug": "ch15-place-153",
-      "path": "units/places/ch15-place-153.md",
-      "type": "place",
-      "title": "布宜诺斯艾利斯（ch15-place-153）"
-    },
-    {
       "slug": "ch15-place-154",
       "path": "units/places/ch15-place-154.md",
       "type": "place",
       "title": "哈瓦那（ch15-place-154）"
-    },
-    {
-      "slug": "ch15-place-155",
-      "path": "units/places/ch15-place-155.md",
-      "type": "place",
-      "title": "伦敦（ch15-place-155）"
-    },
-    {
-      "slug": "ch15-place-156",
-      "path": "units/places/ch15-place-156.md",
-      "type": "place",
-      "title": "巴黎（ch15-place-156）"
-    },
-    {
-      "slug": "ch15-place-157",
-      "path": "units/places/ch15-place-157.md",
-      "type": "place",
-      "title": "芝加哥（ch15-place-157）"
-    },
-    {
-      "slug": "ch15-place-158",
-      "path": "units/places/ch15-place-158.md",
-      "type": "place",
-      "title": "维也纳（ch15-place-158）"
     },
     {
       "slug": "ch15-place-159",
@@ -33308,18 +32372,6 @@
       "path": "units/places/ch15-place-160.md",
       "type": "place",
       "title": "江户（ch15-place-160）"
-    },
-    {
-      "slug": "ch15-place-161",
-      "path": "units/places/ch15-place-161.md",
-      "type": "place",
-      "title": "东京（ch15-place-161）"
-    },
-    {
-      "slug": "ch15-place-162",
-      "path": "units/places/ch15-place-162.md",
-      "type": "place",
-      "title": "横滨（ch15-place-162）"
     },
     {
       "slug": "ch15-place-163",
@@ -33340,18 +32392,6 @@
       "title": "香川（ch15-place-165）"
     },
     {
-      "slug": "ch15-place-166",
-      "path": "units/places/ch15-place-166.md",
-      "type": "place",
-      "title": "伊斯坦布尔（ch15-place-166）"
-    },
-    {
-      "slug": "ch15-place-167",
-      "path": "units/places/ch15-place-167.md",
-      "type": "place",
-      "title": "伊兹密尔（ch15-place-167）"
-    },
-    {
       "slug": "ch15-place-168",
       "path": "units/places/ch15-place-168.md",
       "type": "place",
@@ -33368,12 +32408,6 @@
       "path": "units/places/ch15-place-170.md",
       "type": "place",
       "title": "孟菲斯（ch15-place-170）"
-    },
-    {
-      "slug": "ch15-place-171",
-      "path": "units/places/ch15-place-171.md",
-      "type": "place",
-      "title": "上海（ch15-place-171）"
     },
     {
       "slug": "ch15-place-172",
@@ -33394,52 +32428,10 @@
       "title": "厦门（ch15-place-174）"
     },
     {
-      "slug": "ch15-place-175",
-      "path": "units/places/ch15-place-175.md",
-      "type": "place",
-      "title": "广州（ch15-place-175）"
-    },
-    {
-      "slug": "ch15-place-176",
-      "path": "units/places/ch15-place-176.md",
-      "type": "place",
-      "title": "天津（ch15-place-176）"
-    },
-    {
-      "slug": "ch15-place-177",
-      "path": "units/places/ch15-place-177.md",
-      "type": "place",
-      "title": "南京（ch15-place-177）"
-    },
-    {
-      "slug": "ch15-place-178",
-      "path": "units/places/ch15-place-178.md",
-      "type": "place",
-      "title": "香港（ch15-place-178）"
-    },
-    {
       "slug": "ch15-place-179",
       "path": "units/places/ch15-place-179.md",
       "type": "place",
       "title": "德黑兰（ch15-place-179）"
-    },
-    {
-      "slug": "ch16-place-090",
-      "path": "units/places/ch16-place-090.md",
-      "type": "place",
-      "title": "亚洲（ch16-place-090）"
-    },
-    {
-      "slug": "ch16-place-091",
-      "path": "units/places/ch16-place-091.md",
-      "type": "place",
-      "title": "非洲（ch16-place-091）"
-    },
-    {
-      "slug": "ch16-place-092",
-      "path": "units/places/ch16-place-092.md",
-      "type": "place",
-      "title": "欧洲（ch16-place-092）"
     },
     {
       "slug": "ch16-place-093",
@@ -33452,24 +32444,6 @@
       "path": "units/places/ch16-place-094.md",
       "type": "place",
       "title": "澳洲（ch16-place-094）"
-    },
-    {
-      "slug": "ch16-place-095",
-      "path": "units/places/ch16-place-095.md",
-      "type": "place",
-      "title": "印度（ch16-place-095）"
-    },
-    {
-      "slug": "ch16-place-096",
-      "path": "units/places/ch16-place-096.md",
-      "type": "place",
-      "title": "孟加拉（ch16-place-096）"
-    },
-    {
-      "slug": "ch16-place-097",
-      "path": "units/places/ch16-place-097.md",
-      "type": "place",
-      "title": "南非（ch16-place-097）"
     },
     {
       "slug": "ch16-place-098",
@@ -33520,12 +32494,6 @@
       "title": "菲律宾（ch16-place-105）"
     },
     {
-      "slug": "ch16-place-106",
-      "path": "units/places/ch16-place-106.md",
-      "type": "place",
-      "title": "尼日利亚（ch16-place-106）"
-    },
-    {
       "slug": "ch16-place-107",
       "path": "units/places/ch16-place-107.md",
       "type": "place",
@@ -33548,66 +32516,6 @@
       "path": "units/places/ch16-place-110.md",
       "type": "place",
       "title": "利比亚（ch16-place-110）"
-    },
-    {
-      "slug": "ch16-place-111",
-      "path": "units/places/ch16-place-111.md",
-      "type": "place",
-      "title": "英国（ch16-place-111）"
-    },
-    {
-      "slug": "ch16-place-112",
-      "path": "units/places/ch16-place-112.md",
-      "type": "place",
-      "title": "法国（ch16-place-112）"
-    },
-    {
-      "slug": "ch16-place-113",
-      "path": "units/places/ch16-place-113.md",
-      "type": "place",
-      "title": "荷兰（ch16-place-113）"
-    },
-    {
-      "slug": "ch16-place-114",
-      "path": "units/places/ch16-place-114.md",
-      "type": "place",
-      "title": "德国（ch16-place-114）"
-    },
-    {
-      "slug": "ch16-place-115",
-      "path": "units/places/ch16-place-115.md",
-      "type": "place",
-      "title": "比利时（ch16-place-115）"
-    },
-    {
-      "slug": "ch16-place-116",
-      "path": "units/places/ch16-place-116.md",
-      "type": "place",
-      "title": "美国（ch16-place-116）"
-    },
-    {
-      "slug": "ch16-place-117",
-      "path": "units/places/ch16-place-117.md",
-      "type": "place",
-      "title": "西班牙（ch16-place-117）"
-    },
-    {
-      "slug": "ch16-place-118",
-      "path": "units/places/ch16-place-118.md",
-      "type": "place",
-      "title": "葡萄牙（ch16-place-118）"
-    },
-    {
-      "slug": "ch16-place-119",
-      "path": "units/places/ch16-place-119.md",
-      "type": "place",
-      "title": "中国（ch16-place-119）"
-    },
-    {
-      "slug": "ch16-place-120",
-      "path": "units/places/ch16-place-120.md",
-      "type": "place",
-      "title": "日本（ch16-place-120）"
     },
     {
       "slug": "ch16-place-121",
@@ -33730,30 +32638,6 @@
       "title": "三宝垄（ch16-place-141）"
     },
     {
-      "slug": "ch16-place-142",
-      "path": "units/places/ch16-place-142.md",
-      "type": "place",
-      "title": "伦敦（ch16-place-142）"
-    },
-    {
-      "slug": "ch16-place-143",
-      "path": "units/places/ch16-place-143.md",
-      "type": "place",
-      "title": "巴黎（ch16-place-143）"
-    },
-    {
-      "slug": "ch16-place-144",
-      "path": "units/places/ch16-place-144.md",
-      "type": "place",
-      "title": "伯明翰（ch16-place-144）"
-    },
-    {
-      "slug": "ch16-place-145",
-      "path": "units/places/ch16-place-145.md",
-      "type": "place",
-      "title": "曼彻斯特（ch16-place-145）"
-    },
-    {
       "slug": "ch16-place-146",
       "path": "units/places/ch16-place-146.md",
       "type": "place",
@@ -33790,28 +32674,10 @@
       "title": "东印度群岛（ch16-place-151）"
     },
     {
-      "slug": "ch16-place-152",
-      "path": "units/places/ch16-place-152.md",
-      "type": "place",
-      "title": "爪哇（ch16-place-152）"
-    },
-    {
       "slug": "ch16-place-153",
       "path": "units/places/ch16-place-153.md",
       "type": "place",
       "title": "苏门答腊（ch16-place-153）"
-    },
-    {
-      "slug": "ch18-place-017",
-      "path": "units/places/ch18-place-017.md",
-      "type": "place",
-      "title": "欧洲（ch18-place-017）"
-    },
-    {
-      "slug": "ch18-place-018",
-      "path": "units/places/ch18-place-018.md",
-      "type": "place",
-      "title": "西欧（ch18-place-018）"
     },
     {
       "slug": "ch18-place-019",
@@ -33824,156 +32690,6 @@
       "path": "units/places/ch18-place-020.md",
       "type": "place",
       "title": "黑海（ch18-place-020）"
-    },
-    {
-      "slug": "ch18-place-021",
-      "path": "units/places/ch18-place-021.md",
-      "type": "place",
-      "title": "法国（ch18-place-021）"
-    },
-    {
-      "slug": "ch18-place-022",
-      "path": "units/places/ch18-place-022.md",
-      "type": "place",
-      "title": "意大利（ch18-place-022）"
-    },
-    {
-      "slug": "ch18-place-023",
-      "path": "units/places/ch18-place-023.md",
-      "type": "place",
-      "title": "德国（ch18-place-023）"
-    },
-    {
-      "slug": "ch18-place-024",
-      "path": "units/places/ch18-place-024.md",
-      "type": "place",
-      "title": "俄国（ch18-place-024）"
-    },
-    {
-      "slug": "ch18-place-025",
-      "path": "units/places/ch18-place-025.md",
-      "type": "place",
-      "title": "英国（ch18-place-025）"
-    },
-    {
-      "slug": "ch18-place-026",
-      "path": "units/places/ch18-place-026.md",
-      "type": "place",
-      "title": "美国（ch18-place-026）"
-    },
-    {
-      "slug": "ch18-place-027",
-      "path": "units/places/ch18-place-027.md",
-      "type": "place",
-      "title": "瑞士（ch18-place-027）"
-    },
-    {
-      "slug": "ch18-place-028",
-      "path": "units/places/ch18-place-028.md",
-      "type": "place",
-      "title": "罗马尼亚（ch18-place-028）"
-    },
-    {
-      "slug": "ch18-place-029",
-      "path": "units/places/ch18-place-029.md",
-      "type": "place",
-      "title": "捷克（ch18-place-029）"
-    },
-    {
-      "slug": "ch18-place-030",
-      "path": "units/places/ch18-place-030.md",
-      "type": "place",
-      "title": "土耳其（ch18-place-030）"
-    },
-    {
-      "slug": "ch18-place-031",
-      "path": "units/places/ch18-place-031.md",
-      "type": "place",
-      "title": "保加利亚（ch18-place-031）"
-    },
-    {
-      "slug": "ch18-place-032",
-      "path": "units/places/ch18-place-032.md",
-      "type": "place",
-      "title": "墨西哥（ch18-place-032）"
-    },
-    {
-      "slug": "ch18-place-033",
-      "path": "units/places/ch18-place-033.md",
-      "type": "place",
-      "title": "日本（ch18-place-033）"
-    },
-    {
-      "slug": "ch18-place-034",
-      "path": "units/places/ch18-place-034.md",
-      "type": "place",
-      "title": "巴黎（ch18-place-034）"
-    },
-    {
-      "slug": "ch18-place-035",
-      "path": "units/places/ch18-place-035.md",
-      "type": "place",
-      "title": "米兰（ch18-place-035）"
-    },
-    {
-      "slug": "ch18-place-036",
-      "path": "units/places/ch18-place-036.md",
-      "type": "place",
-      "title": "德累斯顿（ch18-place-036）"
-    },
-    {
-      "slug": "ch18-place-037",
-      "path": "units/places/ch18-place-037.md",
-      "type": "place",
-      "title": "慕尼黑（ch18-place-037）"
-    },
-    {
-      "slug": "ch18-place-038",
-      "path": "units/places/ch18-place-038.md",
-      "type": "place",
-      "title": "维也纳（ch18-place-038）"
-    },
-    {
-      "slug": "ch18-place-039",
-      "path": "units/places/ch18-place-039.md",
-      "type": "place",
-      "title": "柏林（ch18-place-039）"
-    },
-    {
-      "slug": "ch18-place-040",
-      "path": "units/places/ch18-place-040.md",
-      "type": "place",
-      "title": "布拉格（ch18-place-040）"
-    },
-    {
-      "slug": "ch18-place-041",
-      "path": "units/places/ch18-place-041.md",
-      "type": "place",
-      "title": "伦敦（ch18-place-041）"
-    },
-    {
-      "slug": "ch18-place-042",
-      "path": "units/places/ch18-place-042.md",
-      "type": "place",
-      "title": "纽约（ch18-place-042）"
-    },
-    {
-      "slug": "ch18-place-043",
-      "path": "units/places/ch18-place-043.md",
-      "type": "place",
-      "title": "苏黎世（ch18-place-043）"
-    },
-    {
-      "slug": "ch18-place-044",
-      "path": "units/places/ch18-place-044.md",
-      "type": "place",
-      "title": "巴塞罗那（ch18-place-044）"
-    },
-    {
-      "slug": "ch18-place-045",
-      "path": "units/places/ch18-place-045.md",
-      "type": "place",
-      "title": "佛罗伦萨（ch18-place-045）"
     },
     {
       "slug": "ch18-place-046",
@@ -33994,12 +32710,6 @@
       "title": "阿德里亚诺波利斯（ch18-place-048）"
     },
     {
-      "slug": "ch18-place-049",
-      "path": "units/places/ch18-place-049.md",
-      "type": "place",
-      "title": "君士坦丁堡（ch18-place-049）"
-    },
-    {
       "slug": "ch18-place-050",
       "path": "units/places/ch18-place-050.md",
       "type": "place",
@@ -34012,46 +32722,16 @@
       "title": "匹加勒区（ch18-place-051）"
     },
     {
-      "slug": "ch19-place-078",
-      "path": "units/places/ch19-place-078.md",
-      "type": "place",
-      "title": "欧洲（ch19-place-078）"
-    },
-    {
-      "slug": "ch19-place-079",
-      "path": "units/places/ch19-place-079.md",
-      "type": "place",
-      "title": "亚洲（ch19-place-079）"
-    },
-    {
-      "slug": "ch19-place-080",
-      "path": "units/places/ch19-place-080.md",
-      "type": "place",
-      "title": "非洲（ch19-place-080）"
-    },
-    {
       "slug": "ch19-place-081",
       "path": "units/places/ch19-place-081.md",
       "type": "place",
-      "title": "塞尔维亚（ch19-place-081）"
+      "title": "塞尔维亚（Serbia）"
     },
     {
       "slug": "ch19-place-082",
       "path": "units/places/ch19-place-082.md",
       "type": "place",
       "title": "萨拉热窝（ch19-place-082）"
-    },
-    {
-      "slug": "ch19-place-083",
-      "path": "units/places/ch19-place-083.md",
-      "type": "place",
-      "title": "巴黎（ch19-place-083）"
-    },
-    {
-      "slug": "ch19-place-084",
-      "path": "units/places/ch19-place-084.md",
-      "type": "place",
-      "title": "德绍（ch19-place-084）"
     },
     {
       "slug": "ch19-place-085",
@@ -34072,106 +32752,16 @@
       "title": "英吉利海峡（ch19-place-087）"
     },
     {
-      "slug": "ch19-place-088",
-      "path": "units/places/ch19-place-088.md",
-      "type": "place",
-      "title": "大西洋（ch19-place-088）"
-    },
-    {
-      "slug": "ch19-place-089",
-      "path": "units/places/ch19-place-089.md",
-      "type": "place",
-      "title": "荷兰（ch19-place-089）"
-    },
-    {
-      "slug": "ch19-place-090",
-      "path": "units/places/ch19-place-090.md",
-      "type": "place",
-      "title": "瑞士（ch19-place-090）"
-    },
-    {
-      "slug": "ch20-place-043",
-      "path": "units/places/ch20-place-043.md",
-      "type": "place",
-      "title": "俄国（ch20-place-043）"
-    },
-    {
       "slug": "ch20-place-044",
       "path": "units/places/ch20-place-044.md",
       "type": "place",
       "title": "苏俄（ch20-place-044）"
     },
     {
-      "slug": "ch20-place-045",
-      "path": "units/places/ch20-place-045.md",
-      "type": "place",
-      "title": "苏联（ch20-place-045）"
-    },
-    {
-      "slug": "ch20-place-046",
-      "path": "units/places/ch20-place-046.md",
-      "type": "place",
-      "title": "圣彼得堡（ch20-place-046）"
-    },
-    {
-      "slug": "ch20-place-047",
-      "path": "units/places/ch20-place-047.md",
-      "type": "place",
-      "title": "莫斯科（ch20-place-047）"
-    },
-    {
       "slug": "ch20-place-048",
       "path": "units/places/ch20-place-048.md",
       "type": "place",
       "title": "维特伯斯克（ch20-place-048）"
-    },
-    {
-      "slug": "ch20-place-049",
-      "path": "units/places/ch20-place-049.md",
-      "type": "place",
-      "title": "斯摩棱斯克（ch20-place-049）"
-    },
-    {
-      "slug": "ch20-place-050",
-      "path": "units/places/ch20-place-050.md",
-      "type": "place",
-      "title": "柏林（ch20-place-050）"
-    },
-    {
-      "slug": "ch20-place-051",
-      "path": "units/places/ch20-place-051.md",
-      "type": "place",
-      "title": "达姆施塔特（ch20-place-051）"
-    },
-    {
-      "slug": "ch20-place-052",
-      "path": "units/places/ch20-place-052.md",
-      "type": "place",
-      "title": "巴黎（ch20-place-052）"
-    },
-    {
-      "slug": "ch20-place-053",
-      "path": "units/places/ch20-place-053.md",
-      "type": "place",
-      "title": "美国（ch20-place-053）"
-    },
-    {
-      "slug": "ch20-place-054",
-      "path": "units/places/ch20-place-054.md",
-      "type": "place",
-      "title": "英国（ch20-place-054）"
-    },
-    {
-      "slug": "ch20-place-055",
-      "path": "units/places/ch20-place-055.md",
-      "type": "place",
-      "title": "法国（ch20-place-055）"
-    },
-    {
-      "slug": "ch20-place-056",
-      "path": "units/places/ch20-place-056.md",
-      "type": "place",
-      "title": "德国（ch20-place-056）"
     },
     {
       "slug": "ch20-place-057",
@@ -34228,12 +32818,6 @@
       "title": "中欧和东欧（ch25-place-001）"
     },
     {
-      "slug": "ch25-place-002",
-      "path": "units/places/ch25-place-002.md",
-      "type": "place",
-      "title": "捷克斯洛伐克（ch25-place-002）"
-    },
-    {
       "slug": "ch25-place-003",
       "path": "units/places/ch25-place-003.md",
       "type": "place",
@@ -34264,18 +32848,6 @@
       "title": "西里西亚（ch25-place-007）"
     },
     {
-      "slug": "ch25-place-008",
-      "path": "units/places/ch25-place-008.md",
-      "type": "place",
-      "title": "布拉格（ch25-place-008）"
-    },
-    {
-      "slug": "ch25-place-009",
-      "path": "units/places/ch25-place-009.md",
-      "type": "place",
-      "title": "布尔诺（ch25-place-009）"
-    },
-    {
       "slug": "ch25-place-010",
       "path": "units/places/ch25-place-010.md",
       "type": "place",
@@ -34300,28 +32872,10 @@
       "title": "塔特拉山（ch25-place-013）"
     },
     {
-      "slug": "ch25-place-014",
-      "path": "units/places/ch25-place-014.md",
-      "type": "place",
-      "title": "波兰（ch25-place-014）"
-    },
-    {
       "slug": "ch25-place-015",
       "path": "units/places/ch25-place-015.md",
       "type": "place",
       "title": "加利西亚（ch25-place-015）"
-    },
-    {
-      "slug": "ch25-place-016",
-      "path": "units/places/ch25-place-016.md",
-      "type": "place",
-      "title": "克拉科夫（ch25-place-016）"
-    },
-    {
-      "slug": "ch25-place-017",
-      "path": "units/places/ch25-place-017.md",
-      "type": "place",
-      "title": "华沙（ch25-place-017）"
     },
     {
       "slug": "ch25-place-018",
@@ -34366,46 +32920,10 @@
       "title": "维尔纽斯（ch25-place-024）"
     },
     {
-      "slug": "ch25-place-025",
-      "path": "units/places/ch25-place-025.md",
-      "type": "place",
-      "title": "匈牙利（ch25-place-025）"
-    },
-    {
-      "slug": "ch25-place-026",
-      "path": "units/places/ch25-place-026.md",
-      "type": "place",
-      "title": "布达佩斯（ch25-place-026）"
-    },
-    {
-      "slug": "ch25-place-027",
-      "path": "units/places/ch25-place-027.md",
-      "type": "place",
-      "title": "罗马尼亚（ch25-place-027）"
-    },
-    {
       "slug": "ch25-place-028",
       "path": "units/places/ch25-place-028.md",
       "type": "place",
       "title": "布加勒斯特（ch25-place-028）"
-    },
-    {
-      "slug": "ch25-place-029",
-      "path": "units/places/ch25-place-029.md",
-      "type": "place",
-      "title": "南斯拉夫（ch25-place-029）"
-    },
-    {
-      "slug": "ch25-place-030",
-      "path": "units/places/ch25-place-030.md",
-      "type": "place",
-      "title": "塞尔维亚（ch25-place-030）"
-    },
-    {
-      "slug": "ch25-place-031",
-      "path": "units/places/ch25-place-031.md",
-      "type": "place",
-      "title": "克罗地亚（ch25-place-031）"
     },
     {
       "slug": "ch25-place-032",
@@ -34456,34 +32974,10 @@
       "title": "里雅斯特（ch25-place-039）"
     },
     {
-      "slug": "ch25-place-040",
-      "path": "units/places/ch25-place-040.md",
-      "type": "place",
-      "title": "奥地利（ch25-place-040）"
-    },
-    {
-      "slug": "ch25-place-041",
-      "path": "units/places/ch25-place-041.md",
-      "type": "place",
-      "title": "维也纳（ch25-place-041）"
-    },
-    {
-      "slug": "ch25-place-042",
-      "path": "units/places/ch25-place-042.md",
-      "type": "place",
-      "title": "保加利亚（ch25-place-042）"
-    },
-    {
       "slug": "ch25-place-043",
       "path": "units/places/ch25-place-043.md",
       "type": "place",
       "title": "爱沙尼亚（ch25-place-043）"
-    },
-    {
-      "slug": "ch25-place-044",
-      "path": "units/places/ch25-place-044.md",
-      "type": "place",
-      "title": "拉脱维亚（ch25-place-044）"
     },
     {
       "slug": "ch25-place-045",
@@ -34498,142 +32992,10 @@
       "title": "塔林（ch25-place-046）"
     },
     {
-      "slug": "ch25-place-047",
-      "path": "units/places/ch25-place-047.md",
-      "type": "place",
-      "title": "德国（ch25-place-047）"
-    },
-    {
-      "slug": "ch25-place-048",
-      "path": "units/places/ch25-place-048.md",
-      "type": "place",
-      "title": "柏林（ch25-place-048）"
-    },
-    {
-      "slug": "ch25-place-049",
-      "path": "units/places/ch25-place-049.md",
-      "type": "place",
-      "title": "慕尼黑（ch25-place-049）"
-    },
-    {
-      "slug": "ch25-place-050",
-      "path": "units/places/ch25-place-050.md",
-      "type": "place",
-      "title": "科隆（ch25-place-050）"
-    },
-    {
-      "slug": "ch25-place-051",
-      "path": "units/places/ch25-place-051.md",
-      "type": "place",
-      "title": "斯图加特（ch25-place-051）"
-    },
-    {
-      "slug": "ch25-place-052",
-      "path": "units/places/ch25-place-052.md",
-      "type": "place",
-      "title": "德绍（ch25-place-052）"
-    },
-    {
-      "slug": "ch25-place-053",
-      "path": "units/places/ch25-place-053.md",
-      "type": "place",
-      "title": "魏玛（ch25-place-053）"
-    },
-    {
-      "slug": "ch25-place-054",
-      "path": "units/places/ch25-place-054.md",
-      "type": "place",
-      "title": "法国（ch25-place-054）"
-    },
-    {
-      "slug": "ch25-place-055",
-      "path": "units/places/ch25-place-055.md",
-      "type": "place",
-      "title": "巴黎（ch25-place-055）"
-    },
-    {
-      "slug": "ch25-place-056",
-      "path": "units/places/ch25-place-056.md",
-      "type": "place",
-      "title": "苏联（ch25-place-056）"
-    },
-    {
-      "slug": "ch25-place-057",
-      "path": "units/places/ch25-place-057.md",
-      "type": "place",
-      "title": "莫斯科（ch25-place-057）"
-    },
-    {
-      "slug": "ch25-place-058",
-      "path": "units/places/ch25-place-058.md",
-      "type": "place",
-      "title": "意大利（ch25-place-058）"
-    },
-    {
       "slug": "ch25-place-059",
       "path": "units/places/ch25-place-059.md",
       "type": "place",
       "title": "蒙扎（ch25-place-059）"
-    },
-    {
-      "slug": "ch25-place-060",
-      "path": "units/places/ch25-place-060.md",
-      "type": "place",
-      "title": "都灵（ch25-place-060）"
-    },
-    {
-      "slug": "ch25-place-061",
-      "path": "units/places/ch25-place-061.md",
-      "type": "place",
-      "title": "米兰（ch25-place-061）"
-    },
-    {
-      "slug": "ch25-place-063",
-      "path": "units/places/ch25-place-063.md",
-      "type": "place",
-      "title": "苏黎世（ch25-place-063）"
-    },
-    {
-      "slug": "ch25-place-064",
-      "path": "units/places/ch25-place-064.md",
-      "type": "place",
-      "title": "瑞典（ch25-place-064）"
-    },
-    {
-      "slug": "ch25-place-065",
-      "path": "units/places/ch25-place-065.md",
-      "type": "place",
-      "title": "斯德哥尔摩（ch25-place-065）"
-    },
-    {
-      "slug": "ch25-place-067",
-      "path": "units/places/ch25-place-067.md",
-      "type": "place",
-      "title": "哥本哈根（ch25-place-067）"
-    },
-    {
-      "slug": "ch25-place-068",
-      "path": "units/places/ch25-place-068.md",
-      "type": "place",
-      "title": "美国（ch25-place-068）"
-    },
-    {
-      "slug": "ch25-place-069",
-      "path": "units/places/ch25-place-069.md",
-      "type": "place",
-      "title": "纽约（ch25-place-069）"
-    },
-    {
-      "slug": "ch25-place-070",
-      "path": "units/places/ch25-place-070.md",
-      "type": "place",
-      "title": "芝加哥（ch25-place-070）"
-    },
-    {
-      "slug": "ch25-place-071",
-      "path": "units/places/ch25-place-071.md",
-      "type": "place",
-      "title": "帕萨迪纳（ch25-place-071）"
     },
     {
       "slug": "ch25-place-072",
@@ -34642,136 +33004,16 @@
       "title": "雪城（ch25-place-072）"
     },
     {
-      "slug": "ch25-place-073",
-      "path": "units/places/ch25-place-073.md",
-      "type": "place",
-      "title": "英国（ch25-place-073）"
-    },
-    {
-      "slug": "ch25-place-074",
-      "path": "units/places/ch25-place-074.md",
-      "type": "place",
-      "title": "伦敦（ch25-place-074）"
-    },
-    {
-      "slug": "ch25-place-075",
-      "path": "units/places/ch25-place-075.md",
-      "type": "place",
-      "title": "西班牙（ch25-place-075）"
-    },
-    {
-      "slug": "ch25-place-076",
-      "path": "units/places/ch25-place-076.md",
-      "type": "place",
-      "title": "巴塞罗那（ch25-place-076）"
-    },
-    {
-      "slug": "ch25-place-077",
-      "path": "units/places/ch25-place-077.md",
-      "type": "place",
-      "title": "荷兰（ch25-place-077）"
-    },
-    {
-      "slug": "ch25-place-078",
-      "path": "units/places/ch25-place-078.md",
-      "type": "place",
-      "title": "埃及（ch25-place-078）"
-    },
-    {
-      "slug": "ch25-place-079",
-      "path": "units/places/ch25-place-079.md",
-      "type": "place",
-      "title": "阿根廷（ch25-place-079）"
-    },
-    {
-      "slug": "ch25-place-080",
-      "path": "units/places/ch25-place-080.md",
-      "type": "place",
-      "title": "巴勒斯坦（ch25-place-080）"
-    },
-    {
       "slug": "ch25-place-081",
       "path": "units/places/ch25-place-081.md",
       "type": "place",
       "title": "巴尔干半岛（ch25-place-081）"
     },
     {
-      "slug": "ch28-place-410",
-      "path": "units/places/ch28-place-410.md",
-      "type": "place",
-      "title": "美国（ch28-place-410）"
-    },
-    {
-      "slug": "ch28-place-411",
-      "path": "units/places/ch28-place-411.md",
-      "type": "place",
-      "title": "纽约（ch28-place-411）"
-    },
-    {
-      "slug": "ch28-place-412",
-      "path": "units/places/ch28-place-412.md",
-      "type": "place",
-      "title": "芝加哥（ch28-place-412）"
-    },
-    {
-      "slug": "ch28-place-413",
-      "path": "units/places/ch28-place-413.md",
-      "type": "place",
-      "title": "底特律（ch28-place-413）"
-    },
-    {
-      "slug": "ch28-place-414",
-      "path": "units/places/ch28-place-414.md",
-      "type": "place",
-      "title": "匹兹堡（ch28-place-414）"
-    },
-    {
-      "slug": "ch28-place-415",
-      "path": "units/places/ch28-place-415.md",
-      "type": "place",
-      "title": "洛杉矶（ch28-place-415）"
-    },
-    {
-      "slug": "ch28-place-416",
-      "path": "units/places/ch28-place-416.md",
-      "type": "place",
-      "title": "费城（ch28-place-416）"
-    },
-    {
-      "slug": "ch28-place-417",
-      "path": "units/places/ch28-place-417.md",
-      "type": "place",
-      "title": "旧金山（ch28-place-417）"
-    },
-    {
-      "slug": "ch28-place-418",
-      "path": "units/places/ch28-place-418.md",
-      "type": "place",
-      "title": "托莱多（ch28-place-418）"
-    },
-    {
-      "slug": "ch28-place-419",
-      "path": "units/places/ch28-place-419.md",
-      "type": "place",
-      "title": "密尔沃基（ch28-place-419）"
-    },
-    {
-      "slug": "ch28-place-420",
-      "path": "units/places/ch28-place-420.md",
-      "type": "place",
-      "title": "大急流城（ch28-place-420）"
-    },
-    {
       "slug": "ch28-place-421",
       "path": "units/places/ch28-place-421.md",
       "type": "place",
       "title": "布卢姆菲尔德山（ch28-place-421）"
-    },
-    {
-      "slug": "ch28-place-422",
-      "path": "units/places/ch28-place-422.md",
-      "type": "place",
-      "title": "帕萨迪纳（ch28-place-422）"
     },
     {
       "slug": "ch28-place-423",
@@ -34792,106 +33034,16 @@
       "title": "克利夫兰（ch28-place-425）"
     },
     {
-      "slug": "ch28-place-426",
-      "path": "units/places/ch28-place-426.md",
-      "type": "place",
-      "title": "长岛（ch28-place-426）"
-    },
-    {
-      "slug": "ch28-place-427",
-      "path": "units/places/ch28-place-427.md",
-      "type": "place",
-      "title": "华盛顿（ch28-place-427）"
-    },
-    {
-      "slug": "ch28-place-428",
-      "path": "units/places/ch28-place-428.md",
-      "type": "place",
-      "title": "好莱坞（ch28-place-428）"
-    },
-    {
       "slug": "ch28-place-429",
       "path": "units/places/ch28-place-429.md",
       "type": "place",
       "title": "圣巴巴拉（ch28-place-429）"
     },
     {
-      "slug": "ch28-place-430",
-      "path": "units/places/ch28-place-430.md",
-      "type": "place",
-      "title": "密歇根州（ch28-place-430）"
-    },
-    {
-      "slug": "ch28-place-431",
-      "path": "units/places/ch28-place-431.md",
-      "type": "place",
-      "title": "俄亥俄州（ch28-place-431）"
-    },
-    {
-      "slug": "ch28-place-435",
-      "path": "units/places/ch28-place-435.md",
-      "type": "place",
-      "title": "巴黎（ch28-place-435）"
-    },
-    {
-      "slug": "ch28-place-436",
-      "path": "units/places/ch28-place-436.md",
-      "type": "place",
-      "title": "维也纳（ch28-place-436）"
-    },
-    {
-      "slug": "ch28-place-437",
-      "path": "units/places/ch28-place-437.md",
-      "type": "place",
-      "title": "柏林（ch28-place-437）"
-    },
-    {
-      "slug": "ch28-place-438",
-      "path": "units/places/ch28-place-438.md",
-      "type": "place",
-      "title": "慕尼黑（ch28-place-438）"
-    },
-    {
-      "slug": "ch28-place-439",
-      "path": "units/places/ch28-place-439.md",
-      "type": "place",
-      "title": "德绍（ch28-place-439）"
-    },
-    {
-      "slug": "ch28-place-440",
-      "path": "units/places/ch28-place-440.md",
-      "type": "place",
-      "title": "伦敦（ch28-place-440）"
-    },
-    {
-      "slug": "ch28-place-441",
-      "path": "units/places/ch28-place-441.md",
-      "type": "place",
-      "title": "布达佩斯（ch28-place-441）"
-    },
-    {
-      "slug": "ch28-place-442",
-      "path": "units/places/ch28-place-442.md",
-      "type": "place",
-      "title": "赫尔辛基（ch28-place-442）"
-    },
-    {
       "slug": "ch28-place-444",
       "path": "units/places/ch28-place-444.md",
       "type": "place",
       "title": "巴西利亚（ch28-place-444）"
-    },
-    {
-      "slug": "ch28-place-445",
-      "path": "units/places/ch28-place-445.md",
-      "type": "place",
-      "title": "里约热内卢（ch28-place-445）"
-    },
-    {
-      "slug": "ch28-place-446",
-      "path": "units/places/ch28-place-446.md",
-      "type": "place",
-      "title": "夏威夷（ch28-place-446）"
     },
     {
       "slug": "ch28-place-447",
@@ -35170,24 +33322,6 @@
       "title": "地区（ch29-place-055）"
     },
     {
-      "slug": "ch36-place-312",
-      "path": "units/places/ch36-place-312.md",
-      "type": "place",
-      "title": "日本（ch36-place-312）"
-    },
-    {
-      "slug": "ch36-place-313",
-      "path": "units/places/ch36-place-313.md",
-      "type": "place",
-      "title": "东京（ch36-place-313）"
-    },
-    {
-      "slug": "ch36-place-314",
-      "path": "units/places/ch36-place-314.md",
-      "type": "place",
-      "title": "京都（ch36-place-314）"
-    },
-    {
       "slug": "ch36-place-315",
       "path": "units/places/ch36-place-315.md",
       "type": "place",
@@ -35204,12 +33338,6 @@
       "path": "units/places/ch36-place-317.md",
       "type": "place",
       "title": "群马县（ch36-place-317）"
-    },
-    {
-      "slug": "ch36-place-318",
-      "path": "units/places/ch36-place-318.md",
-      "type": "place",
-      "title": "神户（ch36-place-318）"
     },
     {
       "slug": "ch36-place-319",
@@ -35248,22 +33376,10 @@
       "title": "札幌（ch36-place-324）"
     },
     {
-      "slug": "ch36-place-325",
-      "path": "units/places/ch36-place-325.md",
-      "type": "place",
-      "title": "中国（ch36-place-325）"
-    },
-    {
       "slug": "ch36-place-326",
       "path": "units/places/ch36-place-326.md",
       "type": "place",
       "title": "中国东北（ch36-place-326）"
-    },
-    {
-      "slug": "ch36-place-327",
-      "path": "units/places/ch36-place-327.md",
-      "type": "place",
-      "title": "台湾（ch36-place-327）"
     },
     {
       "slug": "ch36-place-328",
@@ -35282,12 +33398,6 @@
       "path": "units/places/ch36-place-330.md",
       "type": "place",
       "title": "高雄（ch36-place-330）"
-    },
-    {
-      "slug": "ch36-place-331",
-      "path": "units/places/ch36-place-331.md",
-      "type": "place",
-      "title": "韩国（ch36-place-331）"
     },
     {
       "slug": "ch36-place-332",
@@ -35314,12 +33424,6 @@
       "title": "洪城（ch36-place-335）"
     },
     {
-      "slug": "ch36-place-336",
-      "path": "units/places/ch36-place-336.md",
-      "type": "place",
-      "title": "上海（ch36-place-336）"
-    },
-    {
       "slug": "ch36-place-337",
       "path": "units/places/ch36-place-337.md",
       "type": "place",
@@ -35344,178 +33448,10 @@
       "title": "珍珠港（ch36-place-340）"
     },
     {
-      "slug": "ch36-place-341",
-      "path": "units/places/ch36-place-341.md",
-      "type": "place",
-      "title": "芝加哥（ch36-place-341）"
-    },
-    {
-      "slug": "ch36-place-342",
-      "path": "units/places/ch36-place-342.md",
-      "type": "place",
-      "title": "巴黎（ch36-place-342）"
-    },
-    {
-      "slug": "ch36-place-343",
-      "path": "units/places/ch36-place-343.md",
-      "type": "place",
-      "title": "柏林（ch36-place-343）"
-    },
-    {
-      "slug": "ch36-place-344",
-      "path": "units/places/ch36-place-344.md",
-      "type": "place",
-      "title": "伦敦（ch36-place-344）"
-    },
-    {
-      "slug": "ch36-place-345",
-      "path": "units/places/ch36-place-345.md",
-      "type": "place",
-      "title": "纽约（ch36-place-345）"
-    },
-    {
-      "slug": "ch36-place-346",
-      "path": "units/places/ch36-place-346.md",
-      "type": "place",
-      "title": "魏玛（ch36-place-346）"
-    },
-    {
-      "slug": "ch36-place-347",
-      "path": "units/places/ch36-place-347.md",
-      "type": "place",
-      "title": "德绍（ch36-place-347）"
-    },
-    {
-      "slug": "ch36-place-348",
-      "path": "units/places/ch36-place-348.md",
-      "type": "place",
-      "title": "伊斯坦布尔（ch36-place-348）"
-    },
-    {
-      "slug": "ch36-place-349",
-      "path": "units/places/ch36-place-349.md",
-      "type": "place",
-      "title": "慕尼黑（ch36-place-349）"
-    },
-    {
-      "slug": "ch36-place-350",
-      "path": "units/places/ch36-place-350.md",
-      "type": "place",
-      "title": "汉诺威（ch36-place-350）"
-    },
-    {
-      "slug": "ch36-place-351",
-      "path": "units/places/ch36-place-351.md",
-      "type": "place",
-      "title": "亚洲（ch36-place-351）"
-    },
-    {
       "slug": "ch36-place-352",
       "path": "units/places/ch36-place-352.md",
       "type": "place",
       "title": "南亚（ch36-place-352）"
-    },
-    {
-      "slug": "ch36-place-353",
-      "path": "units/places/ch36-place-353.md",
-      "type": "place",
-      "title": "东亚（ch36-place-353）"
-    },
-    {
-      "slug": "ch36-place-354",
-      "path": "units/places/ch36-place-354.md",
-      "type": "place",
-      "title": "欧洲（ch36-place-354）"
-    },
-    {
-      "slug": "ch36-place-355",
-      "path": "units/places/ch36-place-355.md",
-      "type": "place",
-      "title": "美国（ch36-place-355）"
-    },
-    {
-      "slug": "ch36-place-356",
-      "path": "units/places/ch36-place-356.md",
-      "type": "place",
-      "title": "英国（ch36-place-356）"
-    },
-    {
-      "slug": "ch36-place-357",
-      "path": "units/places/ch36-place-357.md",
-      "type": "place",
-      "title": "法国（ch36-place-357）"
-    },
-    {
-      "slug": "ch36-place-358",
-      "path": "units/places/ch36-place-358.md",
-      "type": "place",
-      "title": "德国（ch36-place-358）"
-    },
-    {
-      "slug": "ch36-place-359",
-      "path": "units/places/ch36-place-359.md",
-      "type": "place",
-      "title": "苏联（ch36-place-359）"
-    },
-    {
-      "slug": "ch36-place-360",
-      "path": "units/places/ch36-place-360.md",
-      "type": "place",
-      "title": "意大利（ch36-place-360）"
-    },
-    {
-      "slug": "ch36-place-361",
-      "path": "units/places/ch36-place-361.md",
-      "type": "place",
-      "title": "波兰（ch36-place-361）"
-    },
-    {
-      "slug": "ch36-place-362",
-      "path": "units/places/ch36-place-362.md",
-      "type": "place",
-      "title": "匈牙利（ch36-place-362）"
-    },
-    {
-      "slug": "ch36-place-363",
-      "path": "units/places/ch36-place-363.md",
-      "type": "place",
-      "title": "瑞士（ch36-place-363）"
-    },
-    {
-      "slug": "ch36-place-364",
-      "path": "units/places/ch36-place-364.md",
-      "type": "place",
-      "title": "斯堪的纳维亚（ch36-place-364）"
-    },
-    {
-      "slug": "ch36-place-365",
-      "path": "units/places/ch36-place-365.md",
-      "type": "place",
-      "title": "澳洲（ch36-place-365）"
-    },
-    {
-      "slug": "ch37-place-610",
-      "path": "units/places/ch37-place-610.md",
-      "type": "place",
-      "title": "欧洲（ch37-place-610）"
-    },
-    {
-      "slug": "ch37-place-611",
-      "path": "units/places/ch37-place-611.md",
-      "type": "place",
-      "title": "亚洲（ch37-place-611）"
-    },
-    {
-      "slug": "ch37-place-612",
-      "path": "units/places/ch37-place-612.md",
-      "type": "place",
-      "title": "非洲（ch37-place-612）"
-    },
-    {
-      "slug": "ch37-place-613",
-      "path": "units/places/ch37-place-613.md",
-      "type": "place",
-      "title": "西欧（ch37-place-613）"
     },
     {
       "slug": "ch37-place-614",
@@ -35530,22 +33466,10 @@
       "title": "北非（ch37-place-615）"
     },
     {
-      "slug": "ch37-place-616",
-      "path": "units/places/ch37-place-616.md",
-      "type": "place",
-      "title": "拉丁美洲（ch37-place-616）"
-    },
-    {
       "slug": "ch37-place-617",
       "path": "units/places/ch37-place-617.md",
       "type": "place",
       "title": "太平洋（ch37-place-617）"
-    },
-    {
-      "slug": "ch37-place-618",
-      "path": "units/places/ch37-place-618.md",
-      "type": "place",
-      "title": "大西洋（ch37-place-618）"
     },
     {
       "slug": "ch37-place-619",
@@ -35572,40 +33496,10 @@
       "title": "埃森（ch37-place-622）"
     },
     {
-      "slug": "ch37-place-623",
-      "path": "units/places/ch37-place-623.md",
-      "type": "place",
-      "title": "柏林（ch37-place-623）"
-    },
-    {
-      "slug": "ch37-place-624",
-      "path": "units/places/ch37-place-624.md",
-      "type": "place",
-      "title": "慕尼黑（ch37-place-624）"
-    },
-    {
-      "slug": "ch37-place-625",
-      "path": "units/places/ch37-place-625.md",
-      "type": "place",
-      "title": "巴黎（ch37-place-625）"
-    },
-    {
       "slug": "ch37-place-626",
       "path": "units/places/ch37-place-626.md",
       "type": "place",
       "title": "维希（ch37-place-626）"
-    },
-    {
-      "slug": "ch37-place-627",
-      "path": "units/places/ch37-place-627.md",
-      "type": "place",
-      "title": "里昂（ch37-place-627）"
-    },
-    {
-      "slug": "ch37-place-628",
-      "path": "units/places/ch37-place-628.md",
-      "type": "place",
-      "title": "伦敦（ch37-place-628）"
     },
     {
       "slug": "ch37-place-629",
@@ -35662,22 +33556,10 @@
       "title": "克里特岛（ch37-place-637）"
     },
     {
-      "slug": "ch37-place-638",
-      "path": "units/places/ch37-place-638.md",
-      "type": "place",
-      "title": "西西里岛（ch37-place-638）"
-    },
-    {
       "slug": "ch37-place-639",
       "path": "units/places/ch37-place-639.md",
       "type": "place",
       "title": "卑尔根（ch37-place-639）"
-    },
-    {
-      "slug": "ch37-place-640",
-      "path": "units/places/ch37-place-640.md",
-      "type": "place",
-      "title": "莫斯科（ch37-place-640）"
     },
     {
       "slug": "ch37-place-641",
@@ -35716,40 +33598,10 @@
       "title": "乌拉尔山（ch37-place-646）"
     },
     {
-      "slug": "ch37-place-647",
-      "path": "units/places/ch37-place-647.md",
-      "type": "place",
-      "title": "大阪（ch37-place-647）"
-    },
-    {
-      "slug": "ch37-place-648",
-      "path": "units/places/ch37-place-648.md",
-      "type": "place",
-      "title": "东京（ch37-place-648）"
-    },
-    {
-      "slug": "ch37-place-649",
-      "path": "units/places/ch37-place-649.md",
-      "type": "place",
-      "title": "京都（ch37-place-649）"
-    },
-    {
       "slug": "ch37-place-650",
       "path": "units/places/ch37-place-650.md",
       "type": "place",
       "title": "横须贺（ch37-place-650）"
-    },
-    {
-      "slug": "ch37-place-651",
-      "path": "units/places/ch37-place-651.md",
-      "type": "place",
-      "title": "中国东北（ch37-place-651）"
-    },
-    {
-      "slug": "ch37-place-652",
-      "path": "units/places/ch37-place-652.md",
-      "type": "place",
-      "title": "蒙古（ch37-place-652）"
     },
     {
       "slug": "ch37-place-653",
@@ -35758,22 +33610,10 @@
       "title": "诺门罕（ch37-place-653）"
     },
     {
-      "slug": "ch37-place-654",
-      "path": "units/places/ch37-place-654.md",
-      "type": "place",
-      "title": "台湾（ch37-place-654）"
-    },
-    {
       "slug": "ch37-place-656",
       "path": "units/places/ch37-place-656.md",
       "type": "place",
       "title": "冲绳（ch37-place-656）"
-    },
-    {
-      "slug": "ch37-place-657",
-      "path": "units/places/ch37-place-657.md",
-      "type": "place",
-      "title": "珍珠港（ch37-place-657）"
     },
     {
       "slug": "ch37-place-658",
@@ -35782,76 +33622,10 @@
       "title": "广岛（ch37-place-658）"
     },
     {
-      "slug": "ch37-place-659",
-      "path": "units/places/ch37-place-659.md",
-      "type": "place",
-      "title": "长崎（ch37-place-659）"
-    },
-    {
-      "slug": "ch37-place-660",
-      "path": "units/places/ch37-place-660.md",
-      "type": "place",
-      "title": "费城（ch37-place-660）"
-    },
-    {
-      "slug": "ch37-place-661",
-      "path": "units/places/ch37-place-661.md",
-      "type": "place",
-      "title": "纽约（ch37-place-661）"
-    },
-    {
-      "slug": "ch37-place-662",
-      "path": "units/places/ch37-place-662.md",
-      "type": "place",
-      "title": "华盛顿（ch37-place-662）"
-    },
-    {
       "slug": "ch37-place-663",
       "path": "units/places/ch37-place-663.md",
       "type": "place",
       "title": "代顿（ch37-place-663）"
-    },
-    {
-      "slug": "ch37-place-664",
-      "path": "units/places/ch37-place-664.md",
-      "type": "place",
-      "title": "加利福尼亚（ch37-place-664）"
-    },
-    {
-      "slug": "ch37-place-665",
-      "path": "units/places/ch37-place-665.md",
-      "type": "place",
-      "title": "多伦多（ch37-place-665）"
-    },
-    {
-      "slug": "ch37-place-666",
-      "path": "units/places/ch37-place-666.md",
-      "type": "place",
-      "title": "悉尼（ch37-place-666）"
-    },
-    {
-      "slug": "ch37-place-667",
-      "path": "units/places/ch37-place-667.md",
-      "type": "place",
-      "title": "阿姆斯特丹（ch37-place-667）"
-    },
-    {
-      "slug": "ch37-place-668",
-      "path": "units/places/ch37-place-668.md",
-      "type": "place",
-      "title": "米兰（ch37-place-668）"
-    },
-    {
-      "slug": "ch37-place-669",
-      "path": "units/places/ch37-place-669.md",
-      "type": "place",
-      "title": "罗马（ch37-place-669）"
-    },
-    {
-      "slug": "ch37-place-670",
-      "path": "units/places/ch37-place-670.md",
-      "type": "place",
-      "title": "突尼斯（ch37-place-670）"
     },
     {
       "slug": "ch37-place-671",
@@ -36074,12 +33848,6 @@
       "path": "units/places/france.md",
       "type": "place",
       "title": "法国（France）"
-    },
-    {
-      "slug": "frankfurt-am-main",
-      "path": "units/places/frankfurt-am-main.md",
-      "type": "place",
-      "title": "法兰克福（Frankfurt am Main）"
     },
     {
       "slug": "frankfurt",
@@ -36964,12 +34732,6 @@
       "title": "土耳其（Turkey）"
     },
     {
-      "slug": "uk",
-      "path": "units/places/uk.md",
-      "type": "place",
-      "title": "英国（UK）"
-    },
-    {
       "slug": "ulm",
       "path": "units/places/ulm.md",
       "type": "place",
@@ -36998,18 +34760,6 @@
       "path": "units/places/uruguay.md",
       "type": "place",
       "title": "乌拉圭（Uruguay）"
-    },
-    {
-      "slug": "usa",
-      "path": "units/places/usa.md",
-      "type": "place",
-      "title": "美国（USA）"
-    },
-    {
-      "slug": "utrecht-2",
-      "path": "units/places/utrecht-2.md",
-      "type": "place",
-      "title": "乌特列支（Utrecht）"
     },
     {
       "slug": "utrecht",
@@ -37351,7 +35101,7 @@
       "slug": "ch11-polity-188",
       "path": "units/polities/ch11-polity-188.md",
       "type": "polity",
-      "title": "意大利（ch11-polity-188）"
+      "title": "意大利王国（Kingdom of Italy）"
     },
     {
       "slug": "ch11-polity-189",
@@ -37364,12 +35114,6 @@
       "path": "units/polities/ch11-polity-190.md",
       "type": "polity",
       "title": "匈牙利王国（Kingdom of Hungary）"
-    },
-    {
-      "slug": "ch11-polity-191",
-      "path": "units/polities/ch11-polity-191.md",
-      "type": "polity",
-      "title": "捷克（ch11-polity-191）"
     },
     {
       "slug": "ch11-polity-192",
@@ -38557,7 +36301,7 @@
       "slug": "ch16-polity-292",
       "path": "units/polities/ch16-polity-292.md",
       "type": "polity",
-      "title": "南非（ch16-polity-292）"
+      "title": "南非联邦（Union of South Africa）"
     },
     {
       "slug": "ch16-polity-293",
@@ -39002,12 +36746,6 @@
       "path": "units/polities/ch19-polity-206.md",
       "type": "polity",
       "title": "罗马尼亚王国（Kingdom of Romania）"
-    },
-    {
-      "slug": "ch19-polity-211",
-      "path": "units/polities/ch19-polity-211.md",
-      "type": "polity",
-      "title": "塞尔维亚（ch19-polity-211）"
     },
     {
       "slug": "ch19-polity-212",
@@ -40567,7 +38305,7 @@
       "slug": "fascist-italy",
       "path": "units/polities/fascist-italy.md",
       "type": "polity",
-      "title": "意大利（Fascist Italy）"
+      "title": "法西斯意大利（Fascist Italy）"
     },
     {
       "slug": "first-french-empire",

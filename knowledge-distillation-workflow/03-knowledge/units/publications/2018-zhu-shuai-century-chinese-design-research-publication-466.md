@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -39,6 +39,14 @@ relations:
   evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/2018-zhu-shuai-century-chinese-design-research-institution-418.md
+  relation_type: published_by
+  note: 《中国近代摄影艺术美学文选》（2018-zhu-shuai-century-chinese-design-research-publication-466） → 天津人民美术出版社（2018-zhu-shuai-century-chinese-design-research-institution-418）
+  evidence: 1988 年天津人民美术出版社出版
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
@@ -70,6 +78,7 @@ name_zh: 《中国近代摄影艺术美学文选》
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2018-zhu-shuai-century-chinese-design-research-person-393](../persons/2018-zhu-shuai-century-chinese-design-research-person-393.md)（authored_by：《中国近代摄影艺术美学文选》（2018-zhu-shuai-century-chinese-design-research-publication-466） → 龙熹祖（2018-zhu-shuai-century-chinese-design-research-person-393））
+- [2018-zhu-shuai-century-chinese-design-research-institution-418](../institutions/2018-zhu-shuai-century-chinese-design-research-institution-418.md)（published_by：《中国近代摄影艺术美学文选》（2018-zhu-shuai-century-chinese-design-research-publication-466） → 天津人民美术出版社（2018-zhu-shuai-century-chinese-design-research-institution-418））
 
 ## 验证状态
 

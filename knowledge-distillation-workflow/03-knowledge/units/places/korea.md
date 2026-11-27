@@ -10,6 +10,8 @@ tags:
 - 第1章
 - 第3章
 - 第8章
+- 第36章
+- other
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -40,14 +42,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 119-119）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -62,17 +71,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 modern_name: Korea
 name_zh: 韩国
 translation_status: source_established
+aliases:
+- 韩国（ch36-place-331）
+- ch36-place-331
 ---
 
 ## 描述
 
-国别案例
+国家/地区；原文用“韩国”，指朝鲜半岛；1910 年被日本吞并
 
 ## 核心内容
 
 - **原文别名**: Korea
 - **报告判定**: place（country）
 - **来源**: 正文 L109
+- **原文别名**: Korea
+- **报告判定**: place（country）
+- **来源**: 正文 L109
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

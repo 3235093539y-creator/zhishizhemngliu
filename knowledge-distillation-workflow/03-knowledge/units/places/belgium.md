@@ -29,6 +29,10 @@ tags:
 - 第5章
 - 第7章
 - 第8章
+- 第12章
+- other
+- 第15章
+- 第16章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
   location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
@@ -86,23 +90,54 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 366-366）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 158-158）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 11
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 7
 evidence_status: source_backed
 disambiguation: place / polity
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch12-place-063
+name_zh: 比利时
+translation_status: source_established
+aliases:
+- 比利时（ch12-place-063）
+- ch12-place-063
+- 比利时（ch15-place-132）
+- ch15-place-132
+- 比利时（ch16-place-115）
+- ch16-place-115
 ---
 
 ## 描述
 
-比利时按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理义 place；参战国政权另加国号
-例举表归属：地理义 place；参战国政权另加国号
+国家；同上
 
 ## 核心内容
 
@@ -110,6 +145,49 @@ disambiguation: place / polity
 - **chapter**: 第 37 章
 - **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
 
 ## 在层级体系中的位置
 

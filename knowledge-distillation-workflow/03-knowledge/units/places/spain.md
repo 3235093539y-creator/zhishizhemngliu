@@ -12,6 +12,11 @@ tags:
 - 第5章
 - 第9章
 - 第11章
+- 第12章
+- other
+- 第15章
+- 第16章
+- 第25章
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -71,14 +76,42 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 528-528）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 10-10）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 38-38）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -87,23 +120,116 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/2002-wang-shouzhi-history-of-modern-design-event-2574.md
+  relation_type: scene_of
+  note: 反向：1992 年巴塞罗那奥运会（2002-wang-shouzhi-history-of-modern-design-event-2574） → 西班牙（Spain）
+  evidence: 90年代以来，有好些重大的国际事件在西班牙举行，如1992年的巴塞罗那世界奥林匹克运动会、1992年在西维尔的世界博览会(The World Expoin Seville)、在马德里举办的欧洲首都庆典(the European Cultural Capital celebrations for Madrid)、格拉纳达的大庆典(the Quincentenary festival for Granada)等等，这些事件都把西班牙推到世界的注意焦点上，对于西班牙人来说，则是信心重振的大事件，对于国家经济力量振兴的调动有相当的刺激作用。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L8417-L8423
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../events/world-expo-in-seville.md
+  relation_type: scene_of
+  note: 反向：1992 年塞维利亚世界博览会（World Expo in Seville） → 西班牙（Spain）
+  evidence: 90年代以来，有好些重大的国际事件在西班牙举行，如1992年的巴塞罗那世界奥林匹克运动会、1992年在西维尔的世界博览会(The World Expoin Seville)、在马德里举办的欧洲首都庆典(the European Cultural Capital celebrations for Madrid)、格拉纳达的大庆典(the Quincentenary festival for Granada)等等，这些事件都把西班牙推到世界的注意焦点上，对于西班牙人来说，则是信心重振的大事件，对于国家经济力量振兴的调动有相当的刺激作用。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L8417-L8421
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: Spain
 name_zh: 西班牙
 translation_status: source_established
+aliases:
+- 西班牙（ch12-place-082）
+- ch12-place-082
+- 西班牙（ch15-place-128）
+- ch15-place-128
+- 西班牙（ch16-place-117）
+- ch16-place-117
+- 西班牙（ch25-place-075）
+- ch25-place-075
 ---
 
 ## 描述
 
-国别案例
+国家；巴塞罗那世博会
 
 ## 核心内容
 
 - **原文别名**: Spain；Spanish
 - **报告判定**: place（country）
 - **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **原文别名**: Spain；Spanish
+- **报告判定**: place（country）
+- **来源**: 正文 L9, L87
+- **类型**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 
@@ -116,6 +242,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [2002-wang-shouzhi-history-of-modern-design-event-2574](../events/2002-wang-shouzhi-history-of-modern-design-event-2574.md)（scene_of：反向：1992 年巴塞罗那奥运会（2002-wang-shouzhi-history-of-modern-design-event-2574） → 西班牙（Spain））
+- [world-expo-in-seville](../events/world-expo-in-seville.md)（scene_of：反向：1992 年塞维利亚世界博览会（World Expo in Seville） → 西班牙（Spain））
 
 ## 验证状态
 

@@ -11,6 +11,11 @@ tags:
 - 第6章
 - 第9章
 - 第11章
+- 第13章
+- other
+- 第18章
+- 第19章
+- 第36章
 sources:
 - citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
   location: 设计史四十年导论（Introduction to Design History at 40）（行 35-35）
@@ -54,14 +59,42 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 78-78）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 485-485）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
+  location: 第19章 第一次世界大战（1914—1918）（行 49-49）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch19-world-war-one
+    source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
+    chapter_id: ch19-world-war-one
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 376-376）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -76,17 +109,94 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 modern_name: Switzerland
 name_zh: 瑞士
 translation_status: source_established
+aliases:
+- 瑞士（ch13-place-338）
+- ch13-place-338
+- 瑞士（ch18-place-027）
+- ch18-place-027
+- 瑞士（ch19-place-090）
+- ch19-place-090
+- 瑞士（ch36-place-363）
+- ch36-place-363
 ---
 
 ## 描述
 
-Ernst 讨论设计史教育之国
+国家；赫伯特·拜耶旅行海报（原文作“瑞士旅行海报”）
 
 ## 核心内容
 
 - **原文别名**: Switzerland
 - **报告判定**: place（country）
 - **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **原文别名**: Switzerland
+- **报告判定**: place（country）
+- **来源**: 正文 L35；L37
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

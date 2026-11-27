@@ -68,13 +68,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -83,7 +83,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../works/braun-sk.md
+  relation_type: exemplified_by
+  note: 反向：SK4 型收音唱机（Braun SK） → 国际主义风格（Internationalism）
+  evidence: "jpg)  \n德国设计家兰姆斯（Dieter Rams）1956年为布劳恩公司设计的SK4型收音——唱机，典型的国际主义风格。"
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L6208-L6212
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -110,6 +118,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [braun-sk](../works/braun-sk.md)（exemplified_by：反向：SK4 型收音唱机（Braun SK） → 国际主义风格（Internationalism））
 
 ## 验证状态
 

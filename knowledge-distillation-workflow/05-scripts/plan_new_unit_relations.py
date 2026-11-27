@@ -44,7 +44,14 @@ AUTHOR_PATTERNS = [
 ]
 
 PERSON_REL_PATTERNS = [
-    ("person", "associated_institution", r"(?:任教于|任职于|工作于|教授于|执教于)\s*([^，。；;]{2,30})", "tier2"),
+    ("person", "associated_institution", r"(?:任教于|任职于|工作于|教授于|执教于|任教|任职|执教)\s*([^，。；;]{2,30})", "tier2"),
+    ("person", "influenced_by", r"受([^，。；;]{2,20})影响", "tier2"),
+    ("person", "influenced", r"影响([^，。；;]{2,20})", "tier2"),
+]
+
+PUBLICATION_PATTERNS = [
+    ("publication", "published_by", r"([^，。；;]{2,30})(?:出版社|出版)", "tier2"),
+    ("publication", "cites", r"(?:引用|参见)\s*([^，。；;]{2,30})", "tier2"),
 ]
 
 INSTITUTION_PATTERNS = [
@@ -178,7 +185,7 @@ def main() -> int:
         found = []
         for token in split_names(fragment):
             slug = unique_names.get(norm(token))
-            if slug and units[slug]["type"] == expected_type:
+            if slug and (expected_type is None or units[slug]["type"] == expected_type):
                 found.append(slug)
         if found:
             return list(dict.fromkeys(found))
@@ -186,7 +193,7 @@ def main() -> int:
         haystack = norm(fragment)
         for name in sorted(unique_names, key=len, reverse=True):
             slug = unique_names[name]
-            if units[slug]["type"] != expected_type or len(name) < 2:
+            if (expected_type is not None and units[slug]["type"] != expected_type) or len(name) < 2:
                 continue
             if name in haystack:
                 found.append(slug)
@@ -204,7 +211,7 @@ def main() -> int:
         doc_id = ref.get("doc_id")
         source_file = ref.get("source_file")
         patterns = []
-        for source_type, relation_type, regex, tier in AUTHOR_PATTERNS + INSTITUTION_PATTERNS:
+        for source_type, relation_type, regex, tier in AUTHOR_PATTERNS + INSTITUTION_PATTERNS + PUBLICATION_PATTERNS:
             if unit["type"] == source_type:
                 patterns.append((relation_type, regex, tier))
         if unit["type"] == "person":
@@ -216,6 +223,8 @@ def main() -> int:
                     "authored_by": "person", "created_by": "person", "introduced_by": "person",
                     "associated_institution": "institution", "located_at": "place",
                     "occurred_at": "place", "instantiates": "movement",
+                    "published_by": "institution", "influenced_by": None, "cites": "publication",
+                    "influenced": None,
                 }.get(relation_type)
                 for target_slug in resolve(fragment, target_type):
                     key = (slug, target_slug, relation_type)

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,18 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/chicago.md
+  relation_type: occurred_at
+  note: 1893 年芝加哥哥伦比亚世纪博览会（World's Columbian Exposition） → 芝加哥（Chicago）
+  evidence: '对于美国的“工艺美术”运动是否从英国影响过来的，理论界有不同的看法，比如美国理论家罗伯特·可拉克(Robert Judson Clark)在他的著作《美国的“工艺美术”运动1878-1916》(American Arts & Crafts, 1878-1916)中提出，早在1878年美国的“工艺美术”运动已经有了苗头，他认为美国“工艺美术”运动的重要转折是在1893年，这年在芝加哥举办了哥伦比亚世纪博览会(World''s Columbian Exposition)，美国设计家和建筑家佛兰克·赖特设计了具有典型工艺美术风格的家
+
+
+    !'
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1864-L1868
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -58,6 +69,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [chicago](../places/chicago.md)（occurred_at：1893 年芝加哥哥伦比亚世纪博览会（World's Columbian Exposition） → 芝加哥（Chicago））
 
 ## 验证状态
 

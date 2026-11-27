@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
 relations:
-- target: places/frankfurt-am-main.md
+- target: places/frankfurt.md
   relation_type: located_at
   note: 法兰克福市政计划
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -69,7 +69,7 @@ verification_level: L1
 
 ## 相关知识元
 
-- [法兰克福（Frankfurt am Main）](../places/frankfurt-am-main.md)（位于：法兰克福市政计划）
+- [法兰克福（Frankfurt am Main）](../places/frankfurt.md)（位于：法兰克福市政计划）
 - [恩斯特·梅（Ernst May）](../persons/ernst-may.md)（相关人物：总规划师与团队组建者）
 
 ## 验证状态

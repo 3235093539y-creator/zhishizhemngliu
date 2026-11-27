@@ -12,6 +12,9 @@ tags:
 - 第5章
 - 第11章
 - 第12章
+- other
+- 第18章
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-33）
@@ -63,14 +66,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 530-530）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 56-56）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 89-89）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -81,8 +105,27 @@ topic_memberships:
   role: geographical_context
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/barcelona-world-s-fair.md
+  relation_type: scene_of
+  note: 反向：1929 年巴塞罗那世界博览会（Barcelona World's Fair） → 巴塞罗那（Barcelona）
+  evidence: 他在彼得·贝伦斯的设计事务所工作，受到他很大的影响，通过自己的努力，逐步奠立了自己在建筑界的地位，1929年为在巴塞罗那举办的世界博览会中设计的德国馆，以及内部的家具、室内，进一步稳定了他的大师地位。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L3296-L3300
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch12-place-123
+name_zh: 巴塞罗那
+translation_status: source_established
+aliases:
+- 巴塞罗那（ch12-place-123）
+- ch12-place-123
+- 巴塞罗那（ch18-place-044）
+- ch18-place-044
+- 巴塞罗那（ch25-place-076）
+- ch25-place-076
 ---
 
 ## 描述
@@ -93,6 +136,35 @@ hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 - **modern_name**: Barcelona
 - **spatial_scope**: 城市
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **modern_name**: Barcelona
+- **spatial_scope**: 城市
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 
@@ -105,6 +177,7 @@ hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
+- [barcelona-world-s-fair](../events/barcelona-world-s-fair.md)（scene_of：反向：1929 年巴塞罗那世界博览会（Barcelona World's Fair） → 巴塞罗那（Barcelona））
 
 ## 验证状态
 

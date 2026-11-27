@@ -16,13 +16,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/2018-zhu-shuai-century-chinese-design-research-place-419.md
+  relation_type: occurred_at
+  note: 光社第一次摄影作品展览（2018-zhu-shuai-century-chinese-design-research-event-500） → 中央公园（2018-zhu-shuai-century-chinese-design-research-place-419）
+  evidence: 北京“光社”1924 年 6 月 15日在中央公园举办的第一次社员摄影作品展览，仅仅两天内就有五六千人参观了展览，此时摄影术已经不像刚传入中国之时由商贾匠人作为谋生的手段，而是发展成一种市民阶层的兴趣爱好了。
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L546-L550
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -58,6 +66,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [2018-zhu-shuai-century-chinese-design-research-place-419](../places/2018-zhu-shuai-century-chinese-design-research-place-419.md)（occurred_at：光社第一次摄影作品展览（2018-zhu-shuai-century-chinese-design-research-event-500） → 中央公园（2018-zhu-shuai-century-chinese-design-research-place-419））
 
 ## 验证状态
 

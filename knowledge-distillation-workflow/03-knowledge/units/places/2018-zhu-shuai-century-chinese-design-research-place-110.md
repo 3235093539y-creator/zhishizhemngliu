@@ -8,6 +8,8 @@ tags:
 - place
 - city
 - 第3章
+- 第15章
+- other
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 350-350）
@@ -23,14 +25,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 352-352）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -45,17 +54,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: 2018-zhu-shuai-century-chinese-design-research-place-110
 name_zh: 广州
 translation_status: source_established
+aliases:
+- 广州（ch15-place-175）
+- ch15-place-175
 ---
 
 ## 描述
 
-中山纪念堂所在地
+城市；五口通商口岸之一；鸦片贸易
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place（city）
 - **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **类型**: place
+- **报告判定**: place（city）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

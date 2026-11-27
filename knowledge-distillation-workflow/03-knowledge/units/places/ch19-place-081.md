@@ -1,12 +1,15 @@
 ---
-title: 塞尔维亚（ch19-place-081）
-name_en: ch19-place-081
+title: 塞尔维亚（Serbia）
+name_en: Serbia
 type: place
 sub_type: other
 tags:
 - 第19章
 - place
 - other
+- 第25章
+- polity
+- place（本章无政权行为）
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第19章 第一次世界大战（1914—1918）。
   location: 第19章 第一次世界大战（1914—1918）（行 7-7）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md
     chapter_id: ch19-world-war-one
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +47,37 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch19-place-081
 name_zh: 塞尔维亚
 translation_status: source_established
+aliases:
+- 塞尔维亚（ch25-place-030）
+- ch25-place-030
+- 塞尔维亚（ch19-polity-211）
+- ch19-polity-211
+- 塞尔维亚（ch19-place-081）
+disambiguation: 地名卡；原文未以政权行为讨论，不另建 polity。
 ---
 
 ## 描述
 
-塞尔维亚；国家/区域
+place（本章无政权行为）
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第19章 第一次世界大战（1914—1918）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **类型**: polity
+- **报告判定**: place（本章无政权行为）
 
 ## 在层级体系中的位置
 

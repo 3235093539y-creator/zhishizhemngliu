@@ -7,6 +7,7 @@ tags:
 - 第12章
 - place
 - other
+- 第20章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
   location: 第12章 新艺术和装饰的冲动（1890—1914）（行 265-265）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第20章 苏联（1905—1928） 十七类知识元细分。
+  location: 第20章 苏联（1905—1928） 十七类知识元细分（行 86-86）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch20-soviet-union
+    source_file: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md
+    chapter_id: ch20-soviet-union
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +45,24 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch12-place-099
 name_zh: 达姆施塔特
 translation_status: source_established
+aliases:
+- 达姆施塔特（ch20-place-051）
+- ch20-place-051
 ---
 
 ## 描述
 
-城市；艺术家村、大公宫殿
+城市；利西茨基战前研究建筑
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
 
 ## 在层级体系中的位置
 

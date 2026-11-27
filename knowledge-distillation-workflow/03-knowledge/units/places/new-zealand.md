@@ -24,6 +24,8 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - place
 - country
+- 第14章
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
   location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
@@ -47,14 +49,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 1-1）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 disambiguation: place / polity
 relations:
@@ -66,13 +75,18 @@ relations:
   relation_type: influenced_by
   note: 英国工艺美术运动经艺术学校影响本国手工艺与家居设计
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch14-place-274
+name_zh: 新西兰
+translation_status: source_established
+aliases:
+- 新西兰（ch14-place-274）
+- ch14-place-274
 ---
 
 ## 描述
 
-新西兰按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理义归 place；政权义另加国号。
-例举表归属：同上；战时政权加国号
+国家；章节标题；跨章新见
 
 ## 核心内容
 
@@ -80,6 +94,13 @@ relations:
 - **chapter**: 第 37 章
 - **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
 
 ## 在层级体系中的位置
 

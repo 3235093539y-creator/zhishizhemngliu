@@ -16,6 +16,8 @@ tags:
 - 设计史：学科现状（Design History：The State of the Art）
 - 第7章
 - 第9章
+- 第14章
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
   location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 248-264）
@@ -96,14 +98,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 1-1）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 11
+source_count: 12
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -126,6 +135,10 @@ modern_name: Australia
 name_zh: 澳大利亚
 translation_status: source_established
 verification_level: L1
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 澳大利亚（ch14-place-253）
+- ch14-place-253
 ---
 
 ## 描述
@@ -137,6 +150,12 @@ verification_level: L1
 - **federation**: 1901
 - **policy**: 白澳政策（1901年移民控制法）
 - **export**: 羊毛、金属
+- **federation**: 1901
+- **policy**: 白澳政策（1901年移民控制法）
+- **export**: 羊毛、金属
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
 
 ## 在层级体系中的位置
 

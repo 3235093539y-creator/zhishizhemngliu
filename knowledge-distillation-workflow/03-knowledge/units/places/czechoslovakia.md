@@ -28,6 +28,8 @@ tags:
 - 第9章
 - 第7章
 - 第8章
+- 第25章
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
   location: 第37章（分析文档 §15.1/§15.2；原文定位待补）
@@ -71,23 +73,36 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 7-7）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 4
+version: 5
 evidence_status: source_backed
 disambiguation: place / polity
+relations: []
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch25-place-002
+name_zh: 捷克斯洛伐克
+translation_status: source_established
+aliases:
+- 捷克斯洛伐克（ch25-place-002）
+- ch25-place-002
 ---
 
 ## 描述
 
-捷克斯洛伐克按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理义归 place；政权义另加国号。
-例举表归属：同上；战时政权加国号
+国家；全章；与捷克斯洛伐克共和国（polity）分离
 
 ## 核心内容
 
@@ -95,6 +110,13 @@ disambiguation: place / polity
 - **chapter**: 第 37 章
 - **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: place / polity
+- **sub_type**: country
+- **chapter**: 第 37 章
+- **evidence**: 第 37 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: place / polity
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

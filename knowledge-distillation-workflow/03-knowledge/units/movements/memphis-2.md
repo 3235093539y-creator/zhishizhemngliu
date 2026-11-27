@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,18 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../works/carlton-bookcase.md
+  relation_type: exemplified_by
+  note: 反向：卡尔顿书架（Carlton bookcase） → 孟菲斯（Memphis）
+  evidence: '比如杰拉尔德·库别斯设计的桌子(Gerald Kuipers, Desiree Verstraete Lounge table, 1983)，结构基本上是“高科技”风格的，金属桌子框架，加上厚玻璃台面，非常严肃，但是在桌子台面以下则加了一块夹有瑕
+
+
+    当代工业设计产品举例：意大利激进设计集团『孟菲斯』（Memphis）的领导人物索扎斯1981年设计的最代表孟菲斯风格的书架『卡尔顿』（Ettore Sottsass: Carlton bookcase, 1981）。'
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L9417-L9421
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -58,6 +69,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [carlton-bookcase](../works/carlton-bookcase.md)（exemplified_by：反向：卡尔顿书架（Carlton bookcase） → 孟菲斯（Memphis））
 
 ## 验证状态
 

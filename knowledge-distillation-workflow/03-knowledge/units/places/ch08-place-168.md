@@ -7,6 +7,8 @@ tags:
 - 第8章
 - place
 - other
+- 第12章
+- 第14章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
   location: 第8章 欧洲与美国的工业革命（行 587-587）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第12章 新艺术和装饰的冲动（1890—1914）。
+  location: 第12章 新艺术和装饰的冲动（1890—1914）（行 457-457）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch12-art-nouveau
+    source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
+    chapter_id: ch12-art-nouveau
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 47-47）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +53,34 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch08-place-168
 name_zh: 俄罗斯
 translation_status: source_established
+aliases:
+- 俄罗斯（ch12-place-076）
+- ch12-place-076
+- 俄罗斯（ch14-place-252）
+- ch14-place-252
 ---
 
 ## 描述
 
-国家/区域；俄罗斯一节
+国家；梅西-哈里斯代理
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
 
 ## 在层级体系中的位置
 

@@ -10,6 +10,7 @@ tags:
 - 第16章
 - polity
 - place + term + event
+- other
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 6186-6186）
@@ -32,7 +33,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -50,6 +51,8 @@ translation_status: source_established
 aliases:
 - 孟加拉（ch16-polity-291）
 - ch16-polity-291
+- 孟加拉（ch16-place-096）
+- ch16-place-096
 ---
 
 ## 描述
@@ -67,6 +70,16 @@ aliases:
 - **类型**: polity
 - **报告判定**: place + term + event
 - **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **原文别名**: Bengal
+- **报告判定**: place（region）
+- **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Bengal
+- **报告判定**: place（region）
+- **章节**: 第9章 丰裕社会与国际主义风格
+- **类型**: polity
+- **报告判定**: place + term + event
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **类型**: place
 
 ## 在层级体系中的位置
 

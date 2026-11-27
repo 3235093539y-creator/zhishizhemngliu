@@ -27,6 +27,10 @@ tags:
 - 第4章
 - place
 - country
+- 第8章
+- other
+- 第15章
+- 第25章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
   location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
@@ -77,14 +81,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 45-45）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 417-417）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 190-190）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 8
 evidence_status: source_backed
 relations:
 - target: terms/hieroglyphs.md
@@ -107,19 +132,64 @@ relations:
   relation_type: contains
   note: 1932年由埃及银行创办的国家航空公司
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch08-place-199
+name_zh: 埃及
+translation_status: source_established
+aliases:
+- 埃及（ch08-place-199）
+- ch08-place-199
+- 埃及（ch15-place-138）
+- ch15-place-138
+- 埃及（ch25-place-078）
+- ch25-place-078
 ---
 
 ## 描述
 
-埃及按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理区域；文明是结构节点，王国是 polity
-例举表归属：`place`
+国家/区域；拿破仑远征、穆罕默德·阿里、布拉奇印刷所；跨章复用（第 2、32 章）
 
 ## 核心内容
 
 - **sub_type**: country
 - **chapter**: 第 2、32 章
 - **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 2、32 章
+- **evidence**: 第 2、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
 
 ## 在层级体系中的位置
 

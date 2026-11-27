@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -31,7 +31,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../works/stewart.md
+  relation_type: location_of
+  note: 反向：斯图华特公司大厦（Stewart） → 第五大道与56街（Fifth Avenue and）
+  evidence: 纽约具有最为华贵的“装饰艺术”风格立面的建筑是1929年由建筑师沃伦和威特莫尔(the Warren & Wetmore)设计的斯图华特公司大厦(the Stewart & Company Building)，位于第五大道与56街交界处。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L2921-L2925
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Fifth Avenue and
@@ -61,6 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [stewart](../works/stewart.md)（location_of：反向：斯图华特公司大厦（Stewart） → 第五大道与56街（Fifth Avenue and））
 
 ## 验证状态
 

@@ -7,6 +7,8 @@ tags:
 - 第3章
 - place
 - city
+- 第15章
+- other
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 586-586）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 362-362）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +46,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: 2018-zhu-shuai-century-chinese-design-research-place-420
 name_zh: 天津
 translation_status: source_established
+aliases:
+- 天津（ch15-place-176）
+- ch15-place-176
 ---
 
 ## 描述
 
-天津人民美术出版社所在地
+城市；天津机械厂
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place（city）
 - **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **报告判定**: place（city）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

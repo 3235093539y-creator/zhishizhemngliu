@@ -11,6 +11,8 @@ tags:
 - 第9章
 - 第11章
 - 第12章
+- 地理上下文
+- 新法兰克福
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 881-881）
@@ -47,14 +49,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+  location: 第21章 魏玛德国（行 305-329）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch21-weimar
+    source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
+    chapter_id: ch21-weimar
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -69,17 +78,26 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Frankfurt
 name_zh: 法兰克福
 translation_status: source_established
+aliases:
+- 法兰克福（Frankfurt am Main）
+- Frankfurt am Main
 ---
 
 ## 描述
 
-德国设计中心
+魏玛理性建筑与设计的展示窗口之一（与柏林、斯图加特并立）：恩斯特·梅的'新法兰克福'市政设计计划所在地——大型住宅项目、法兰克福厨房、《法兰克福记录者》目录与城市视觉系统；克莱默、舒斯特、许特·利霍茨基、德雷赛尔、罗尔等在此工作；法兰克福工艺美术学校亦为设计教育重镇。
 
 ## 核心内容
 
 - **原文别名**: Frankfurt
 - **报告判定**: place（city）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Frankfurt
+- **报告判定**: place（city）
+- **章节**: 第1章 现代设计和现代设计教育
+- **modern_name**: Frankfurt am Main
+- **spatial_scope**: 城市
+- **events**: 新法兰克福计划（1920年代中后期）
 
 ## 在层级体系中的位置
 

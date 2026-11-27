@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/stuttgart.md
+  relation_type: occurred_at
+  note: 1927 年威森霍夫现代住宅建筑展（Weissenhof Housing Project） → 斯图加特（Stuttgart）
+  evidence: 国际主义设计源于现代主义建筑设计，早在1927年，美国建筑家飞利浦·约翰逊就注意到在德国斯图加特市近郊举办的威森霍夫现代住宅建筑展(Weissenhof Housing Project, Stuttgart, 1927)的这种风格，他认为这种风格会成为一种国际流行的建筑风格，因此称之为国际主义风格，当时他称这种单纯、理性、冷漠、机械式的风格为“国际风格”(International Style)。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L6303-L6307
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -58,6 +66,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [stuttgart](../places/stuttgart.md)（occurred_at：1927 年威森霍夫现代住宅建筑展（Weissenhof Housing Project） → 斯图加特（Stuttgart））
 
 ## 验证状态
 

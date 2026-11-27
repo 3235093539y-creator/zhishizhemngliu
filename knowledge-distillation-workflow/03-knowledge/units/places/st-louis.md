@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -31,7 +31,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../works/pruitt-igoe.md
+  relation_type: location_of
+  note: 反向：普鲁蒂-艾戈住宅区（Pruitt-Igoe） → 圣路易（St. Louis）
+  evidence: 后现代主义主要理论家查尔斯·詹克斯(Charles Jencks)常常利用日本设计家山崎宾(Minoru Yamasaki)1954年设计的，位于美国中部城市圣路易(St.
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L8883-L8927
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: St. Louis
@@ -61,6 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [pruitt-igoe](../works/pruitt-igoe.md)（location_of：反向：普鲁蒂-艾戈住宅区（Pruitt-Igoe） → 圣路易（St. Louis））
 
 ## 验证状态
 

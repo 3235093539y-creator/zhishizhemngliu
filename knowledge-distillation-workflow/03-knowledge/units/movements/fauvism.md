@@ -16,13 +16,13 @@ sources:
     chapter_id: ch18-avant-garde
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/andre-lhote.md
+  relation_type: influenced
+  note: 反向：安德烈·洛德（Andre Lhote） → 野兽派（Fauvism）
+  evidence: 受立体主义与野兽派影响
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 ---
@@ -58,6 +66,7 @@ term 组表：运动/主义
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [andre-lhote](../persons/andre-lhote.md)（influenced：反向：安德烈·洛德（Andre Lhote） → 野兽派（Fauvism））
 
 ## 验证状态
 

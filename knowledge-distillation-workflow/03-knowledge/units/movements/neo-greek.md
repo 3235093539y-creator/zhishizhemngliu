@@ -23,13 +23,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,7 +38,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../works/brandenburg-gate.md
+  relation_type: exemplified_by
+  note: 反向：布兰登堡城门（Brandenburg Gate） → 新希腊主义（Neo-Greek）
+  evidence: 比如德国就有类似的设计探索，如德国建筑家卡尔·兰格汉斯(Carl Gotthard Langhans, 1732-1808)为佛里德里克大帝在柏林设计的布兰登堡城门(Brandenburg Gate, 1788-1791)，是典型的新希腊主义风格。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1574-L1578
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -65,6 +73,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [brandenburg-gate](../works/brandenburg-gate.md)（exemplified_by：反向：布兰登堡城门（Brandenburg Gate） → 新希腊主义（Neo-Greek））
 
 ## 验证状态
 

@@ -27,6 +27,10 @@ tags:
 - 第5章
 - place
 - country
+- 第8章
+- other
+- 第13章
+- 第16章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第34章。
   location: 第34章（分析文档 §15.1/§15.2；原文定位待补）
@@ -70,14 +74,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+  location: 第8章 欧洲与美国的工业革命（行 39-39）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch08-industrial-revolution
+    source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
+    chapter_id: ch08-industrial-revolution
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
+  location: 第13章 美国（1840—1900）（行 458-458）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch13-america
+    source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
+    chapter_id: ch13-america
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 9-9）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 9
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 9
 evidence_status: source_backed
 relations:
 - target: terms/damascus-steel.md
@@ -100,6 +125,17 @@ relations:
   relation_type: ruled_by
   note: 1900—1945年间为英属印度
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch08-place-196
+name_zh: 印度
+translation_status: source_established
+aliases:
+- 印度（ch08-place-196）
+- ch08-place-196
+- 印度（ch13-place-326）
+- ch13-place-326
+- 印度（ch16-place-095）
+- ch16-place-095
 ---
 
 ## 描述
@@ -110,6 +146,35 @@ relations:
 
 - **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
 - **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第13章 美国（1840—1900）
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **基本事实**：面积 3,287,263 km²（世界第 7，水域约 9.6%）；人口约 14.8 亿（2026 年估计，世界第 1；2011 年普查 12.1 亿）；联邦议会制共和国；官方语言印地语与英语；1947 年独立，1950 年成为共和国。
+- **设计史语境**：本章涉及印度手工艺、纺织、印刷、殖民时期设计机构与市场；地理区域（place）与政权（polity）、族群（term）分离。
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
 
 ## 在层级体系中的位置
 

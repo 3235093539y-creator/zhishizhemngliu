@@ -7,6 +7,8 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - place
 - region
+- 第14章
+- other
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -16,14 +18,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 295-295）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -38,17 +47,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 modern_name: Otago
 name_zh: 奥塔哥
 translation_status: source_established
+aliases:
+- 奥塔哥（ch14-place-275）
+- ch14-place-275
 ---
 
 ## 描述
 
-区域（奥塔哥大学）
+地区；密尔顿陶瓷厂、奥塔哥艺术学校
 
 ## 核心内容
 
 - **原文别名**: Otago
 - **报告判定**: place（region）
 - **来源**: 正文 L105
+- **原文别名**: Otago
+- **报告判定**: place（region）
+- **来源**: 正文 L105
+- **类型**: place
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
 
 ## 在层级体系中的位置
 

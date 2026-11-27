@@ -7,6 +7,9 @@ tags:
 - 第10章
 - place
 - city
+- 第36章
+- other
+- 第37章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 7208-7208）
@@ -15,14 +18,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 123-123）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
+  location: 第37章 二战时期（1939—1945）（行 348-348）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch37-world-war-two
+    source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
+    chapter_id: ch37-world-war-two
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +54,36 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Kyoto
 name_zh: 京都
 translation_status: source_established
+aliases:
+- 京都（ch36-place-314）
+- ch36-place-314
+- 京都（ch37-place-649）
+- ch37-place-649
 ---
 
 ## 描述
 
-日本城市；京都纺织学院所在地
+京都；城市
 
 ## 核心内容
 
 - **原文别名**: Kyoto
 - **报告判定**: place（city）
 - **章节**: 第10章 世界现代设计（一）
+- **原文别名**: Kyoto
+- **报告判定**: place（city）
+- **章节**: 第10章 世界现代设计（一）
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Kyoto
+- **报告判定**: place（city）
+- **章节**: 第10章 世界现代设计（一）
+- **原文别名**: Kyoto
+- **报告判定**: place（city）
+- **章节**: 第10章 世界现代设计（一）
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
 
 ## 在层级体系中的位置
 

@@ -1,5 +1,5 @@
 ---
-title: 意大利（Fascist Italy）
+title: 法西斯意大利（Fascist Italy）
 name_en: Fascist Italy
 type: polity
 sub_type: regime
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-27'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -34,6 +34,9 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 意大利（Fascist Italy）
+disambiguation: 政体主卡；意大利王国见 ch11-polity-188；地理区域见 italy。
 ---
 
 ## 描述

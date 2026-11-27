@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -39,6 +39,14 @@ relations:
   evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/2018-zhu-shuai-century-chinese-design-research-institution-076.md
+  relation_type: published_by
+  note: 《新编摄影术》（2018-zhu-shuai-century-chinese-design-research-publication-456） → 商务印书馆（2018-zhu-shuai-century-chinese-design-research-institution-076）
+  evidence: 早在1911年，杜就田就在《东方杂志》连载《摄影术发明之略史及现今之方法》的长文，以介绍小型镜箱为主，后又将其充实完善后由商务印书馆出版成专著《新编摄影术》。
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L548-L552
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
@@ -70,6 +78,7 @@ name_zh: 《新编摄影术》
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2018-zhu-shuai-century-chinese-design-research-person-375](../persons/2018-zhu-shuai-century-chinese-design-research-person-375.md)（authored_by：《新编摄影术》（2018-zhu-shuai-century-chinese-design-research-publication-456） → 杜就田（2018-zhu-shuai-century-chinese-design-research-person-375））
+- [2018-zhu-shuai-century-chinese-design-research-institution-076](../institutions/2018-zhu-shuai-century-chinese-design-research-institution-076.md)（published_by：《新编摄影术》（2018-zhu-shuai-century-chinese-design-research-publication-456） → 商务印书馆（2018-zhu-shuai-century-chinese-design-research-institution-076））
 
 ## 验证状态
 

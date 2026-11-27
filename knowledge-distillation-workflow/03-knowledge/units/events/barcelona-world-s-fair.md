@@ -31,13 +31,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -46,7 +46,15 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/barcelona.md
+  relation_type: occurred_at
+  note: 1929 年巴塞罗那世界博览会（Barcelona World's Fair） → 巴塞罗那（Barcelona）
+  evidence: 他在彼得·贝伦斯的设计事务所工作，受到他很大的影响，通过自己的努力，逐步奠立了自己在建筑界的地位，1929年为在巴塞罗那举办的世界博览会中设计的德国馆，以及内部的家具、室内，进一步稳定了他的大师地位。
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L3296-L3300
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -73,6 +81,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [barcelona](../places/barcelona.md)（occurred_at：1929 年巴塞罗那世界博览会（Barcelona World's Fair） → 巴塞罗那（Barcelona））
 
 ## 验证状态
 

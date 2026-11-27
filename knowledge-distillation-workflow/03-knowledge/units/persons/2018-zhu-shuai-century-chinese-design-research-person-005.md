@@ -30,7 +30,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -47,6 +47,14 @@ relations:
   evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/2018-zhu-shuai-century-chinese-design-research-institution-280.md
+  relation_type: associated_institution
+  note: 闻一多（2018-zhu-shuai-century-chinese-design-research-person-005） → 国立西南联合大学（2018-zhu-shuai-century-chinese-design-research-institution-280）
+  evidence: 由于时局的原因，抗日战争爆发后，闻一多开始一种“游牧”的生活方式，经长沙步行至云南，再由蒙自迁回昆明，任教于国立西南联合大学。
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L428-L474
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
@@ -79,6 +87,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2018-zhu-shuai-century-chinese-design-research-publication-301](../publications/2018-zhu-shuai-century-chinese-design-research-publication-301.md)（author_of：反向：《匡斋尺牍》（2018-zhu-shuai-century-chinese-design-research-publication-301） → 闻一多（2018-zhu-shuai-century-chinese-design-research-person-005））
+- [2018-zhu-shuai-century-chinese-design-research-institution-280](../institutions/2018-zhu-shuai-century-chinese-design-research-institution-280.md)（associated_institution：闻一多（2018-zhu-shuai-century-chinese-design-research-person-005） → 国立西南联合大学（2018-zhu-shuai-century-chinese-design-research-institution-280））
 
 ## 验证状态
 

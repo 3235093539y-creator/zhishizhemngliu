@@ -37,7 +37,7 @@ consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -127,6 +127,14 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../persons/violet-le-duc.md
+  relation_type: influenced_by
+  note: 反向：瓦列特-勒-杜克（Violet-le-Duc） → 安东尼·高蒂（Antoni Gaudi）
+  evidence: 影响高蒂
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Antoni Gaudi
@@ -167,6 +175,7 @@ translation_status: source_established
 - [mataro-workers-operative](../works/mataro-workers-operative.md)（creator_of：反向：玛塔罗工人集体住宅（Mataro Workers' Operative） → 安东尼·高蒂（Antoni Gaudi））
 - [sagrada-familia](../works/sagrada-familia.md)（creator_of：反向：圣家族教堂（Sagrada Familia） → 安东尼·高蒂（Antoni Gaudi））
 - [school-of-the-order-of-st-theresa](../works/school-of-the-order-of-st-theresa.md)（creator_of：反向：圣特蕾萨修道院（school of the Order of St. Theresa） → 安东尼·高蒂（Antoni Gaudi））
+- [violet-le-duc](../persons/violet-le-duc.md)（influenced_by：反向：瓦列特-勒-杜克（Violet-le-Duc） → 安东尼·高蒂（Antoni Gaudi））
 
 ## 验证状态
 

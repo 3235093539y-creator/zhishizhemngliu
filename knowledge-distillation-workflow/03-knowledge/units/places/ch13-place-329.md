@@ -7,6 +7,7 @@ tags:
 - 第13章
 - place
 - other
+- 第15章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第13章 美国（1840—1900）。
   location: 第13章 美国（1840—1900）（行 458-458）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md
     chapter_id: ch13-america
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 10-10）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,17 +45,24 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch13-place-329
 name_zh: 波多黎各
 translation_status: source_established
+aliases:
+- 波多黎各（ch15-place-120）
+- ch15-place-120
 ---
 
 ## 描述
 
-岛屿；1893 章末殖民地叙述
+地区/岛屿；“除了古巴和波多黎各之外”
 
 ## 核心内容
 
 - **类型**: place
 - **报告判定**: place
 - **章节**: 第13章 美国（1840—1900）
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

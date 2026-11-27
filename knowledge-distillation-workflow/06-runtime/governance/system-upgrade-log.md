@@ -231,3 +231,37 @@
 - **结果**：KU 10,457→10,456；place/polity 同名组 16→10；已修正 6、剩余 4 组 place 重复。
 - **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/polity-promotion-2026-11-27.md`。
+
+## v9.0 同名 place 去重（2026-11-27）
+
+- **范围**：151 组同名 place，合并 373 张重复卡。
+- **方法**：优先保留非占位、sources+relations 更多的 place；吸收来源/关系/别名；引用重定向后删除重复文件。
+- **收尾**：南非、塞尔维亚、捷克、意大利 4 组 place/polity 修正；place/polity 同名组全部已修正。
+- **结果**：KU 10,456→10,081；place 卡 1,015→642；`duplicate_titles` 0；`cross_type_same_name` 122。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/place-dedup-2026-11-27.md`。
+
+## v9.1 关系 Batch R4：D8 扩展关系（2026-11-28）
+
+- **范围**：D8 现存 3,435 个 KU；R3 之后仍有 3,000+ 空关系。
+- **新增规则**：任教/任职、受 X 影响、影响 X、出版社、举行地、属于运动、位于。
+- **结果**：40 候选、10 批准、19 条边；`published_by` 6、`influenced_by` 2、`influenced` 1、`associated_institution` 1。
+- **库状态**：relation-index 18,934→18,953；explicit 1,814→1,833；孤立 1,738→1,735。
+- **验证**：关系一致 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/relation-batch-04.md`。
+
+## v9.2 关系 Batch R5：来源段落补证（2026-11-28）
+
+- **方法**：按 KU 来源行号读取原文段落，用带捕获组的明确句式提取关系；目标名必须在捕获片段内。
+- **复核**：174 候选 → 38 通过、136 拒绝；写回 75 条边（38 对 + 37 inverse）。
+- **类型**：`located_at` 13、`occurred_at` 12、`published_by` 9、`instantiates` 3、`associated_institution` 1。
+- **库状态**：relation-index 18,953→19,028；explicit 1,833→1,908；孤立 1,735→1,723。
+- **权威记录**：Wikidata API 连接超时，本轮未使用；仅用本地原文。
+- **报告**：`04-processing/reports/relation-batch-05.md`。
+
+## v9.3 两组疑似重复 KU 合并（2026-11-28）
+
+- **munich-olympics** ← `2002-wang-shouzhi-history-of-modern-design-event-2564`（1972 慕尼黑奥运会）
+- **utrecht** ← `utrecht-2`（乌特列支）
+- **结果**：KU 10,081→10,079；引用重定向，重复关系去重。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。

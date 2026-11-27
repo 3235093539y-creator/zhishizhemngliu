@@ -7,6 +7,9 @@ tags:
 - 拉丁美洲
 - 进口替代
 - 商业艺术
+- 第15章
+- place
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第30章 拉丁美洲：智利、阿根廷。
   location: 第30章 拉丁美洲：智利、阿根廷（行 279-301）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch30-latin-america-chile-argentina/ch30-latin-america-chile-argentina.md
     chapter_id: ch30-latin-america-chile-argentina
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 22-22）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -45,6 +55,10 @@ modern_name: Colombia
 name_zh: 哥伦比亚
 translation_status: source_established
 verification_level: L1
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+aliases:
+- 哥伦比亚（ch15-place-122）
+- ch15-place-122
 ---
 
 ## 描述
@@ -55,6 +69,11 @@ verification_level: L1
 
 - **period**: 1900—1945
 - **export**: 咖啡、巴拿马帽
+- **period**: 1900—1945
+- **export**: 咖啡、巴拿马帽
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 
 ## 在层级体系中的位置
 

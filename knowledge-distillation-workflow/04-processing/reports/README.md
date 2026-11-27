@@ -36,5 +36,8 @@
 | `relation-batch-03.md` | D8 新增 KU 关系 Batch R3 | 195 候选、182 批准、364 边；孤立 1903→1738 |
 | `place-polity-audit-2026-11-27.md` | place/polity 主卡审计 | 44 组；6 已修正、28 polity 待提升、4 place 重复、6 待裁决 |
 | `polity-promotion-2026-11-27.md` | 28 组 polity 待提升 + 6 组人工裁决 | 30 改名、14 合并；KU 10470→10456 |
+| `place-dedup-2026-11-27.md` | 同名 place 去重 | 151 组、373 合并；KU 10456→10081 |
+| `relation-batch-04.md` | D8 新增 KU 扩展关系 R4 | 40 候选、10 批准、19 边；孤立 1738→1735 |
+| `relation-batch-05.md` | D8 来源段落补证 R5 | 174 候选、38 批准、75 边；孤立 1735→1723 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

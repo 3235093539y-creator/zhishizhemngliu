@@ -11,6 +11,9 @@ tags:
 - city
 - 第5章
 - 第6章
+- 第25章
+- other
+- 第36章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 9-11）
@@ -61,14 +64,28 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第25章 中欧和东欧 十七类知识元细分。
+  location: 第25章 中欧和东欧 十七类知识元细分（行 60-60）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch25-central-eastern-europe
+    source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
+    chapter_id: ch25-central-eastern-europe
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 57-57）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 9
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -85,6 +102,13 @@ relations:
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_zh: 魏玛
 translation_status: source_established
+uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
+modern_name: ch25-place-053
+aliases:
+- 魏玛（ch25-place-053）
+- ch25-place-053
+- 魏玛（ch36-place-346）
+- ch36-place-346
 ---
 
 ## 描述
@@ -96,6 +120,22 @@ translation_status: source_established
 - **modern_name**: Weimar
 - **spatial_scope**: 城市（图林根）
 - **events**: 魏玛宪法制定；包豪斯建校与1923年校展
+- **modern_name**: Weimar
+- **spatial_scope**: 城市（图林根）
+- **events**: 魏玛宪法制定；包豪斯建校与1923年校展
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **modern_name**: Weimar
+- **spatial_scope**: 城市（图林根）
+- **events**: 魏玛宪法制定；包豪斯建校与1923年校展
+- **modern_name**: Weimar
+- **spatial_scope**: 城市（图林根）
+- **events**: 魏玛宪法制定；包豪斯建校与1923年校展
+- **类型**: place
+- **报告判定**: place
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

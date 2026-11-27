@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../movements/cubism.md
+  relation_type: influenced_by
+  note: 安德烈·洛德（Andre Lhote） → 立体主义（Cubism）
+  evidence: 受立体主义与野兽派影响
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../movements/fauvism.md
+  relation_type: influenced_by
+  note: 安德烈·洛德（Andre Lhote） → 野兽派（Fauvism）
+  evidence: 受立体主义与野兽派影响
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Andre Lhote
@@ -62,6 +78,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [cubism](../movements/cubism.md)（influenced_by：安德烈·洛德（Andre Lhote） → 立体主义（Cubism））
+- [fauvism](../movements/fauvism.md)（influenced_by：安德烈·洛德（Andre Lhote） → 野兽派（Fauvism））
 
 ## 验证状态
 

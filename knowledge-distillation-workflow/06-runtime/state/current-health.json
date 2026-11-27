@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T23:31:40",
+  "timestamp": "2026-11-28T00:25:47",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 10456,
+    "total_units": 10079,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,26 +30,26 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 10456,
-    "complete_assignments": 10456,
+    "total_units": 10079,
+    "complete_assignments": 10079,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "10456/10456",
-      "primary_dimension": "10456/10456",
-      "primary_theme": "10456/10456",
-      "topic_memberships": "10456/10456"
+      "primary_domain": "10079/10079",
+      "primary_dimension": "10079/10079",
+      "primary_theme": "10079/10079",
+      "topic_memberships": "10079/10079"
     }
   },
   "counts_by_type": {
     "persons": 2478,
     "institutions": 1493,
-    "places": 1015,
-    "polities": 599,
+    "places": 641,
+    "polities": 597,
     "works": 790,
     "publications": 1293,
     "terms": 1166,
     "procedures": 356,
-    "events": 477,
+    "events": 476,
     "carriers": 4,
     "devices": 253,
     "periods": 124,
@@ -184,19 +184,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-096.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-098.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-100.md",
         "field": "modern_name"
       },
       {
@@ -216,10 +208,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-106.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-107.md",
         "field": "modern_name"
       },
@@ -233,18 +221,6 @@
       },
       {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-110.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-111.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-112.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-113.md",
         "field": "modern_name"
       },
       {
@@ -276,18 +252,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-290.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-291.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-292.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-419.md",
         "field": "modern_name"
       },
@@ -297,14 +261,6 @@
       },
       {
         "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-421.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-422.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-place-423.md",
         "field": "modern_name"
       },
       {
@@ -408,6 +364,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/austria.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/avenue-de-opera.md",
         "field": "modern_name"
       },
@@ -416,11 +376,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/barcelona.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/basel.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/belgium.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/bengal.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/berlin.md",
         "field": "modern_name"
       },
       {
@@ -469,10 +441,6 @@
       },
       {
         "file": "03-knowledge/units/places/bristol.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/britain.md",
         "field": "modern_name"
       },
       {
@@ -528,10 +496,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-136.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-137.md",
         "field": "modern_name"
       },
@@ -540,19 +504,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-139.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-140.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch08-place-141.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-142.md",
         "field": "modern_name"
       },
       {
@@ -576,23 +532,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-148.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-149.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch08-place-150.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-151.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-152.md",
         "field": "modern_name"
       },
       {
@@ -608,10 +552,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-156.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-157.md",
         "field": "modern_name"
       },
@@ -624,31 +564,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-160.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-161.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-162.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-163.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-164.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-165.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-166.md",
         "field": "modern_name"
       },
       {
@@ -664,10 +580,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-170.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-171.md",
         "field": "modern_name"
       },
@@ -680,31 +592,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-174.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-175.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-176.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-177.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-178.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-179.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-180.md",
         "field": "modern_name"
       },
       {
@@ -724,30 +612,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-185.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-186.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-187.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-188.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-189.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-190.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-191.md",
         "field": "modern_name"
       },
@@ -764,10 +628,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-196.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch08-place-197.md",
         "field": "modern_name"
       },
@@ -776,95 +636,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch08-place-199.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch08-place-200.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-061.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-062.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-063.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-064.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-065.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-066.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-067.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch12-place-068.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-069.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-070.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-071.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-072.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-074.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-075.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-076.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-077.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-078.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-079.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-080.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-081.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-082.md",
         "field": "modern_name"
       },
       {
@@ -888,19 +664,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch12-place-088.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-089.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-090.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-091.md",
         "field": "modern_name"
       },
       {
@@ -909,22 +673,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch12-place-093.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-094.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-095.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-096.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-097.md",
         "field": "modern_name"
       },
       {
@@ -940,27 +688,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch12-place-101.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-102.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-103.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-104.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch12-place-105.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-106.md",
         "field": "modern_name"
       },
       {
@@ -980,23 +712,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch12-place-111.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-112.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-113.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch12-place-114.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-115.md",
         "field": "modern_name"
       },
       {
@@ -1008,31 +728,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch12-place-119.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-120.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-121.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch12-place-122.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-123.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-124.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch12-place-125.md",
         "field": "modern_name"
       },
       {
@@ -1048,23 +744,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch13-place-286.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch13-place-287.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch13-place-288.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-291.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-292.md",
         "field": "modern_name"
       },
       {
@@ -1100,18 +784,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch13-place-302.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-303.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-304.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch13-place-305.md",
         "field": "modern_name"
       },
@@ -1121,10 +793,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch13-place-307.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-308.md",
         "field": "modern_name"
       },
       {
@@ -1156,39 +824,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch13-place-318.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-319.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch13-place-320.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch13-place-321.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-322.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-323.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-324.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch13-place-325.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-326.md",
         "field": "modern_name"
       },
       {
@@ -1220,35 +860,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch13-place-334.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-335.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-336.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-337.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-338.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch13-place-339.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch13-place-340.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-222.md",
         "field": "modern_name"
       },
       {
@@ -1312,38 +924,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch14-place-238.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-239.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-240.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-241.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-242.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-243.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-244.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-245.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch14-place-246.md",
         "field": "modern_name"
       },
@@ -1352,27 +932,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch14-place-248.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-249.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-250.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch14-place-251.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-252.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-253.md",
         "field": "modern_name"
       },
       {
@@ -1400,19 +960,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch14-place-260.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-261.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch14-place-262.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-263.md",
         "field": "modern_name"
       },
       {
@@ -1436,31 +984,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch14-place-269.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-270.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch14-place-271.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-272.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-273.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-274.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-275.md",
         "field": "modern_name"
       },
       {
@@ -1469,10 +993,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch14-place-277.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch14-place-278.md",
         "field": "modern_name"
       },
       {
@@ -1504,75 +1024,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch14-place-286.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-116.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-117.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-118.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-119.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-120.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-121.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-122.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-123.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-124.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-125.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-126.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-127.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-128.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-129.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-130.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-131.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-132.md",
         "field": "modern_name"
       },
       {
@@ -1580,43 +1032,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch15-place-134.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-135.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-136.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch15-place-137.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-138.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-139.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-140.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-141.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-142.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-143.md",
         "field": "modern_name"
       },
       {
@@ -1648,31 +1068,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch15-place-152.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-153.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-154.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-155.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-156.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-157.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-158.md",
         "field": "modern_name"
       },
       {
@@ -1681,14 +1077,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch15-place-160.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-161.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-162.md",
         "field": "modern_name"
       },
       {
@@ -1704,14 +1092,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch15-place-166.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-167.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-168.md",
         "field": "modern_name"
       },
@@ -1721,10 +1101,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch15-place-170.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-171.md",
         "field": "modern_name"
       },
       {
@@ -1740,35 +1116,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch15-place-175.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-176.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-177.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch15-place-178.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch15-place-179.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-090.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-091.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-092.md",
         "field": "modern_name"
       },
       {
@@ -1777,18 +1125,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch16-place-094.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-095.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-096.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-097.md",
         "field": "modern_name"
       },
       {
@@ -1824,10 +1160,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch16-place-106.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch16-place-107.md",
         "field": "modern_name"
       },
@@ -1841,46 +1173,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch16-place-110.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-111.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-112.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-113.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-114.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-115.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-116.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-117.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-118.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-119.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-120.md",
         "field": "modern_name"
       },
       {
@@ -1964,22 +1256,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch16-place-142.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-143.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-144.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch16-place-145.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch16-place-146.md",
         "field": "modern_name"
       },
@@ -2004,19 +1280,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch16-place-152.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch16-place-153.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-017.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-018.md",
         "field": "modern_name"
       },
       {
@@ -2025,106 +1289,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch18-place-020.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-021.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-022.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-023.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-024.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-025.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-026.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-027.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-028.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-029.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-030.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-031.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-032.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-033.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-034.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-035.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-036.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-037.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-038.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-039.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-040.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-041.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-042.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-043.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-044.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch18-place-045.md",
         "field": "modern_name"
       },
       {
@@ -2140,10 +1304,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch18-place-049.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch18-place-050.md",
         "field": "modern_name"
       },
@@ -2152,31 +1312,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch19-place-078.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-079.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-080.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch19-place-081.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/ch19-place-082.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-083.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-084.md",
         "field": "modern_name"
       },
       {
@@ -2192,71 +1332,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch19-place-088.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-089.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch19-place-090.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-043.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch20-place-044.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch20-place-045.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-046.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-047.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch20-place-048.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-049.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-050.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-051.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-052.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-053.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-054.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-055.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch20-place-056.md",
         "field": "modern_name"
       },
       {
@@ -2296,10 +1376,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-002.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-003.md",
         "field": "modern_name"
       },
@@ -2320,14 +1396,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-008.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-009.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-010.md",
         "field": "modern_name"
       },
@@ -2344,19 +1412,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-014.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-015.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-016.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-017.md",
         "field": "modern_name"
       },
       {
@@ -2388,31 +1444,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-025.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-026.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-027.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-028.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-029.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-030.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-031.md",
         "field": "modern_name"
       },
       {
@@ -2448,23 +1480,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-040.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-041.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-042.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-043.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-044.md",
         "field": "modern_name"
       },
       {
@@ -2476,95 +1492,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-047.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-048.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-049.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-050.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-051.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-052.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-053.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-054.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-055.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-056.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-057.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-058.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-059.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-060.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-061.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-063.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-064.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-065.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-067.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-068.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-069.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-070.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-071.md",
         "field": "modern_name"
       },
       {
@@ -2572,91 +1500,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch25-place-073.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-074.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-075.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-076.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-077.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-078.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-079.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch25-place-080.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch25-place-081.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch28-place-410.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-411.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-412.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-413.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-414.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-415.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-416.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-417.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-418.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-419.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-420.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch28-place-421.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-422.md",
         "field": "modern_name"
       },
       {
@@ -2672,71 +1520,11 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch28-place-426.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-427.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-428.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch28-place-429.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch28-place-430.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-431.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-435.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-436.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-437.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-438.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-439.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-440.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-441.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-442.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch28-place-444.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-445.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch28-place-446.md",
         "field": "modern_name"
       },
       {
@@ -2924,18 +1712,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch36-place-312.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-313.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-314.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch36-place-315.md",
         "field": "modern_name"
       },
@@ -2945,10 +1721,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch36-place-317.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-318.md",
         "field": "modern_name"
       },
       {
@@ -2976,15 +1748,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch36-place-325.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch36-place-326.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-327.md",
         "field": "modern_name"
       },
       {
@@ -2997,10 +1761,6 @@
       },
       {
         "file": "03-knowledge/units/places/ch36-place-330.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-331.md",
         "field": "modern_name"
       },
       {
@@ -3020,10 +1780,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch36-place-336.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch36-place-337.md",
         "field": "modern_name"
       },
@@ -3040,119 +1796,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch36-place-341.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-342.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-343.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-344.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-345.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-346.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-347.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-348.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-349.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-350.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-351.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch36-place-352.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-353.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-354.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-355.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-356.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-357.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-358.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-359.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-360.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-361.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-362.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-363.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-364.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch36-place-365.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-610.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-611.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-612.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-613.md",
         "field": "modern_name"
       },
       {
@@ -3164,15 +1808,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-616.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-617.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-618.md",
         "field": "modern_name"
       },
       {
@@ -3192,27 +1828,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-623.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-624.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-625.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-626.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-627.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-628.md",
         "field": "modern_name"
       },
       {
@@ -3252,15 +1868,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-638.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-639.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-640.md",
         "field": "modern_name"
       },
       {
@@ -3288,27 +1896,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-647.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-648.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-649.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-650.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-651.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-652.md",
         "field": "modern_name"
       },
       {
@@ -3316,15 +1904,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-654.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-656.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-657.md",
         "field": "modern_name"
       },
       {
@@ -3332,51 +1912,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ch37-place-659.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-660.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-661.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-662.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/ch37-place-663.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-664.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-665.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-666.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-667.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-668.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-669.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/ch37-place-670.md",
         "field": "modern_name"
       },
       {
@@ -3400,7 +1936,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/chicago.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/chile.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/china.md",
         "field": "modern_name"
       },
       {
@@ -3432,6 +1976,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/czechoslovakia.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/darmstadt.md",
         "field": "modern_name"
       },
@@ -3441,6 +1989,14 @@
       },
       {
         "file": "03-knowledge/units/places/delft.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/denmark.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/dessau.md",
         "field": "modern_name"
       },
       {
@@ -3461,6 +2017,10 @@
       },
       {
         "file": "03-knowledge/units/places/edinburgh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/egypt.md",
         "field": "modern_name"
       },
       {
@@ -3500,6 +2060,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/france.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/frankfurt.md",
         "field": "modern_name"
       },
@@ -3513,6 +2077,10 @@
       },
       {
         "file": "03-knowledge/units/places/genoa.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/germany.md",
         "field": "modern_name"
       },
       {
@@ -3588,6 +2156,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/india.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/iran.md",
         "field": "modern_name"
       },
@@ -3609,6 +2181,10 @@
       },
       {
         "file": "03-knowledge/units/places/izmir.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/japan.md",
         "field": "modern_name"
       },
       {
@@ -3720,6 +2296,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/mexico.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/miami-beach.md",
         "field": "modern_name"
       },
@@ -3756,6 +2336,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/netherlands.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/new-jersey.md",
         "field": "modern_name"
       },
@@ -3765,6 +2349,10 @@
       },
       {
         "file": "03-knowledge/units/places/new-york.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/new-zealand.md",
         "field": "modern_name"
       },
       {
@@ -3849,6 +2437,10 @@
       },
       {
         "file": "03-knowledge/units/places/poissy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/poland.md",
         "field": "modern_name"
       },
       {
@@ -3945,6 +2537,10 @@
       },
       {
         "file": "03-knowledge/units/places/sevres-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/shanghai.md",
         "field": "modern_name"
       },
       {
@@ -4048,11 +2644,15 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/uk.md",
+        "file": "03-knowledge/units/places/ulm.md",
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/ulm.md",
+        "file": "03-knowledge/units/places/united-kingdom.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/united-states.md",
         "field": "modern_name"
       },
       {
@@ -4061,14 +2661,6 @@
       },
       {
         "file": "03-knowledge/units/places/uruguay.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/usa.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/utrecht-2.md",
         "field": "modern_name"
       },
       {
@@ -4105,6 +2697,10 @@
       },
       {
         "file": "03-knowledge/units/places/washington.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/weimar.md",
         "field": "modern_name"
       },
       {
@@ -4145,7 +2741,7 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 990
+    "warning_count": 639
   },
   "type_body_coverage": {
     "person": {
@@ -4171,31 +2767,31 @@
       }
     },
     "place": {
-      "total": 1015,
+      "total": 641,
       "coverage": {
-        "modern_name": "7/1015",
-        "historical_names": "0/1015",
-        "coordinates": "0/1015",
-        "spatial_scope": "7/1015",
-        "administrative_context": "0/1015",
-        "related_events": "0/1015"
+        "modern_name": "7/641",
+        "historical_names": "0/641",
+        "coordinates": "0/641",
+        "spatial_scope": "7/641",
+        "administrative_context": "0/641",
+        "related_events": "0/641"
       }
     },
     "polity": {
-      "total": 599,
+      "total": 597,
       "coverage": {
-        "polity_type": "2/599",
-        "period_active": "2/599",
-        "capital": "1/599",
-        "territory": "1/599",
-        "government_form": "1/599",
-        "sovereignty": "0/599",
-        "ruling_house": "0/599",
-        "predecessor": "0/599",
-        "successor": "0/599",
-        "related_peoples": "0/599",
-        "related_places": "0/599",
-        "related_events": "0/599"
+        "polity_type": "2/597",
+        "period_active": "2/597",
+        "capital": "1/597",
+        "territory": "1/597",
+        "government_form": "1/597",
+        "sovereignty": "0/597",
+        "ruling_house": "0/597",
+        "predecessor": "0/597",
+        "successor": "0/597",
+        "related_peoples": "0/597",
+        "related_places": "0/597",
+        "related_events": "0/597"
       }
     },
     "work": {
@@ -4250,15 +2846,15 @@
       }
     },
     "event": {
-      "total": 477,
+      "total": 476,
       "coverage": {
-        "date": "15/477",
-        "location": "8/477",
-        "participants": "1/477",
-        "cause": "1/477",
-        "result": "11/477",
-        "associated_works": "0/477",
-        "source_basis": "0/477"
+        "date": "15/476",
+        "location": "8/476",
+        "participants": "1/476",
+        "cause": "1/476",
+        "result": "11/476",
+        "associated_works": "0/476",
+        "source_basis": "0/476"
       }
     },
     "carrier": {
@@ -5092,22 +3688,16 @@
       "institutions/ch37-institution-609.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-place": [
-      "places/2018-zhu-shuai-century-chinese-design-research-place-096.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-098.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-100.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-101.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-102.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-103.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-104.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-106.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-107.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-108.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-109.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-110.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-111.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-112.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-113.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-114.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-115.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-116.md",
@@ -5115,14 +3705,9 @@
       "places/2018-zhu-shuai-century-chinese-design-research-place-287.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-288.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-289.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-290.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-291.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-292.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-419.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-420.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-421.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-422.md",
-      "places/2018-zhu-shuai-century-chinese-design-research-place-423.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-424.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-425.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-426.md",
@@ -5139,145 +3724,74 @@
       "places/2018-zhu-shuai-century-chinese-design-research-place-612.md"
     ],
     "ch08-place": [
-      "places/ch08-place-136.md",
       "places/ch08-place-137.md",
       "places/ch08-place-138.md",
-      "places/ch08-place-139.md",
       "places/ch08-place-140.md",
       "places/ch08-place-141.md",
-      "places/ch08-place-142.md",
       "places/ch08-place-143.md",
       "places/ch08-place-144.md",
       "places/ch08-place-145.md",
       "places/ch08-place-146.md",
       "places/ch08-place-147.md",
-      "places/ch08-place-148.md",
       "places/ch08-place-149.md",
       "places/ch08-place-150.md",
-      "places/ch08-place-151.md",
-      "places/ch08-place-152.md",
       "places/ch08-place-153.md",
       "places/ch08-place-154.md",
       "places/ch08-place-155.md",
-      "places/ch08-place-156.md",
       "places/ch08-place-157.md",
       "places/ch08-place-158.md",
       "places/ch08-place-159.md",
-      "places/ch08-place-160.md",
-      "places/ch08-place-161.md",
-      "places/ch08-place-162.md",
       "places/ch08-place-163.md",
-      "places/ch08-place-164.md",
-      "places/ch08-place-165.md",
-      "places/ch08-place-166.md",
       "places/ch08-place-167.md",
       "places/ch08-place-168.md",
       "places/ch08-place-169.md",
-      "places/ch08-place-170.md",
       "places/ch08-place-171.md",
       "places/ch08-place-172.md",
       "places/ch08-place-173.md",
-      "places/ch08-place-174.md",
-      "places/ch08-place-175.md",
-      "places/ch08-place-176.md",
-      "places/ch08-place-177.md",
       "places/ch08-place-178.md",
-      "places/ch08-place-179.md",
-      "places/ch08-place-180.md",
       "places/ch08-place-181.md",
       "places/ch08-place-182.md",
       "places/ch08-place-183.md",
       "places/ch08-place-184.md",
-      "places/ch08-place-185.md",
-      "places/ch08-place-186.md",
-      "places/ch08-place-187.md",
-      "places/ch08-place-188.md",
-      "places/ch08-place-189.md",
-      "places/ch08-place-190.md",
       "places/ch08-place-191.md",
       "places/ch08-place-193.md",
       "places/ch08-place-194.md",
       "places/ch08-place-195.md",
-      "places/ch08-place-196.md",
       "places/ch08-place-197.md",
-      "places/ch08-place-198.md",
-      "places/ch08-place-199.md",
-      "places/ch08-place-200.md"
+      "places/ch08-place-198.md"
     ],
     "ch12-place": [
-      "places/ch12-place-061.md",
-      "places/ch12-place-062.md",
-      "places/ch12-place-063.md",
-      "places/ch12-place-064.md",
-      "places/ch12-place-065.md",
-      "places/ch12-place-066.md",
       "places/ch12-place-067.md",
-      "places/ch12-place-068.md",
-      "places/ch12-place-069.md",
-      "places/ch12-place-070.md",
-      "places/ch12-place-071.md",
-      "places/ch12-place-072.md",
       "places/ch12-place-074.md",
-      "places/ch12-place-075.md",
-      "places/ch12-place-076.md",
-      "places/ch12-place-077.md",
-      "places/ch12-place-078.md",
-      "places/ch12-place-079.md",
-      "places/ch12-place-080.md",
-      "places/ch12-place-081.md",
-      "places/ch12-place-082.md",
       "places/ch12-place-083.md",
       "places/ch12-place-084.md",
       "places/ch12-place-085.md",
       "places/ch12-place-086.md",
       "places/ch12-place-087.md",
-      "places/ch12-place-088.md",
-      "places/ch12-place-089.md",
       "places/ch12-place-090.md",
-      "places/ch12-place-091.md",
       "places/ch12-place-092.md",
       "places/ch12-place-093.md",
-      "places/ch12-place-094.md",
-      "places/ch12-place-095.md",
-      "places/ch12-place-096.md",
-      "places/ch12-place-097.md",
       "places/ch12-place-098.md",
       "places/ch12-place-099.md",
       "places/ch12-place-100.md",
-      "places/ch12-place-101.md",
-      "places/ch12-place-102.md",
-      "places/ch12-place-103.md",
       "places/ch12-place-104.md",
       "places/ch12-place-105.md",
-      "places/ch12-place-106.md",
       "places/ch12-place-107.md",
       "places/ch12-place-108.md",
       "places/ch12-place-109.md",
       "places/ch12-place-110.md",
-      "places/ch12-place-111.md",
-      "places/ch12-place-112.md",
       "places/ch12-place-113.md",
       "places/ch12-place-114.md",
-      "places/ch12-place-115.md",
       "places/ch12-place-116.md",
       "places/ch12-place-117.md",
-      "places/ch12-place-119.md",
-      "places/ch12-place-120.md",
-      "places/ch12-place-121.md",
       "places/ch12-place-122.md",
-      "places/ch12-place-123.md",
-      "places/ch12-place-124.md",
-      "places/ch12-place-125.md",
       "places/ch12-place-126.md",
       "places/ch12-place-127.md",
       "places/ch12-place-128.md"
     ],
     "ch13-place": [
-      "places/ch13-place-286.md",
       "places/ch13-place-287.md",
       "places/ch13-place-288.md",
-      "places/ch13-place-291.md",
-      "places/ch13-place-292.md",
       "places/ch13-place-293.md",
       "places/ch13-place-294.md",
       "places/ch13-place-295.md",
@@ -5286,13 +3800,9 @@
       "places/ch13-place-299.md",
       "places/ch13-place-300.md",
       "places/ch13-place-301.md",
-      "places/ch13-place-302.md",
-      "places/ch13-place-303.md",
-      "places/ch13-place-304.md",
       "places/ch13-place-305.md",
       "places/ch13-place-306.md",
       "places/ch13-place-307.md",
-      "places/ch13-place-308.md",
       "places/ch13-place-311.md",
       "places/ch13-place-312.md",
       "places/ch13-place-313.md",
@@ -5300,15 +3810,8 @@
       "places/ch13-place-315.md",
       "places/ch13-place-316.md",
       "places/ch13-place-317.md",
-      "places/ch13-place-318.md",
-      "places/ch13-place-319.md",
       "places/ch13-place-320.md",
-      "places/ch13-place-321.md",
-      "places/ch13-place-322.md",
-      "places/ch13-place-323.md",
-      "places/ch13-place-324.md",
       "places/ch13-place-325.md",
-      "places/ch13-place-326.md",
       "places/ch13-place-327.md",
       "places/ch13-place-328.md",
       "places/ch13-place-329.md",
@@ -5316,16 +3819,9 @@
       "places/ch13-place-331.md",
       "places/ch13-place-332.md",
       "places/ch13-place-333.md",
-      "places/ch13-place-334.md",
-      "places/ch13-place-335.md",
-      "places/ch13-place-336.md",
-      "places/ch13-place-337.md",
-      "places/ch13-place-338.md",
-      "places/ch13-place-339.md",
       "places/ch13-place-340.md"
     ],
     "ch14-place": [
-      "places/ch14-place-222.md",
       "places/ch14-place-223.md",
       "places/ch14-place-224.md",
       "places/ch14-place-225.md",
@@ -5341,85 +3837,37 @@
       "places/ch14-place-235.md",
       "places/ch14-place-236.md",
       "places/ch14-place-237.md",
-      "places/ch14-place-238.md",
-      "places/ch14-place-239.md",
-      "places/ch14-place-240.md",
-      "places/ch14-place-241.md",
-      "places/ch14-place-242.md",
-      "places/ch14-place-243.md",
-      "places/ch14-place-244.md",
-      "places/ch14-place-245.md",
       "places/ch14-place-246.md",
       "places/ch14-place-247.md",
-      "places/ch14-place-248.md",
-      "places/ch14-place-249.md",
-      "places/ch14-place-250.md",
       "places/ch14-place-251.md",
-      "places/ch14-place-252.md",
-      "places/ch14-place-253.md",
       "places/ch14-place-254.md",
       "places/ch14-place-255.md",
       "places/ch14-place-256.md",
       "places/ch14-place-257.md",
       "places/ch14-place-258.md",
       "places/ch14-place-259.md",
-      "places/ch14-place-260.md",
-      "places/ch14-place-261.md",
       "places/ch14-place-262.md",
-      "places/ch14-place-263.md",
       "places/ch14-place-264.md",
       "places/ch14-place-265.md",
       "places/ch14-place-266.md",
       "places/ch14-place-267.md",
       "places/ch14-place-268.md",
-      "places/ch14-place-269.md",
-      "places/ch14-place-270.md",
       "places/ch14-place-271.md",
-      "places/ch14-place-272.md",
-      "places/ch14-place-273.md",
-      "places/ch14-place-274.md",
-      "places/ch14-place-275.md",
       "places/ch14-place-276.md",
       "places/ch14-place-277.md",
-      "places/ch14-place-278.md",
       "places/ch14-place-279.md",
       "places/ch14-place-280.md",
       "places/ch14-place-281.md",
       "places/ch14-place-282.md",
       "places/ch14-place-283.md",
       "places/ch14-place-284.md",
-      "places/ch14-place-285.md",
-      "places/ch14-place-286.md"
+      "places/ch14-place-285.md"
     ],
     "ch15-place": [
-      "places/ch15-place-116.md",
-      "places/ch15-place-117.md",
-      "places/ch15-place-118.md",
       "places/ch15-place-119.md",
-      "places/ch15-place-120.md",
-      "places/ch15-place-121.md",
-      "places/ch15-place-122.md",
-      "places/ch15-place-123.md",
-      "places/ch15-place-124.md",
-      "places/ch15-place-125.md",
-      "places/ch15-place-126.md",
-      "places/ch15-place-127.md",
-      "places/ch15-place-128.md",
-      "places/ch15-place-129.md",
-      "places/ch15-place-130.md",
-      "places/ch15-place-131.md",
-      "places/ch15-place-132.md",
       "places/ch15-place-133.md",
-      "places/ch15-place-134.md",
-      "places/ch15-place-135.md",
       "places/ch15-place-136.md",
-      "places/ch15-place-137.md",
-      "places/ch15-place-138.md",
       "places/ch15-place-139.md",
-      "places/ch15-place-140.md",
-      "places/ch15-place-141.md",
-      "places/ch15-place-142.md",
-      "places/ch15-place-143.md",
       "places/ch15-place-145.md",
       "places/ch15-place-146.md",
       "places/ch15-place-147.md",
@@ -5427,44 +3875,23 @@
       "places/ch15-place-149.md",
       "places/ch15-place-150.md",
       "places/ch15-place-151.md",
-      "places/ch15-place-152.md",
-      "places/ch15-place-153.md",
       "places/ch15-place-154.md",
-      "places/ch15-place-155.md",
-      "places/ch15-place-156.md",
-      "places/ch15-place-157.md",
-      "places/ch15-place-158.md",
       "places/ch15-place-159.md",
       "places/ch15-place-160.md",
-      "places/ch15-place-161.md",
-      "places/ch15-place-162.md",
       "places/ch15-place-163.md",
       "places/ch15-place-164.md",
       "places/ch15-place-165.md",
-      "places/ch15-place-166.md",
-      "places/ch15-place-167.md",
       "places/ch15-place-168.md",
       "places/ch15-place-169.md",
       "places/ch15-place-170.md",
-      "places/ch15-place-171.md",
       "places/ch15-place-172.md",
       "places/ch15-place-173.md",
       "places/ch15-place-174.md",
-      "places/ch15-place-175.md",
-      "places/ch15-place-176.md",
-      "places/ch15-place-177.md",
-      "places/ch15-place-178.md",
       "places/ch15-place-179.md"
     ],
     "ch16-place": [
-      "places/ch16-place-090.md",
-      "places/ch16-place-091.md",
-      "places/ch16-place-092.md",
       "places/ch16-place-093.md",
       "places/ch16-place-094.md",
-      "places/ch16-place-095.md",
-      "places/ch16-place-096.md",
-      "places/ch16-place-097.md",
       "places/ch16-place-098.md",
       "places/ch16-place-099.md",
       "places/ch16-place-100.md",
@@ -5473,21 +3900,10 @@
       "places/ch16-place-103.md",
       "places/ch16-place-104.md",
       "places/ch16-place-105.md",
-      "places/ch16-place-106.md",
       "places/ch16-place-107.md",
       "places/ch16-place-108.md",
       "places/ch16-place-109.md",
       "places/ch16-place-110.md",
-      "places/ch16-place-111.md",
-      "places/ch16-place-112.md",
-      "places/ch16-place-113.md",
-      "places/ch16-place-114.md",
-      "places/ch16-place-115.md",
-      "places/ch16-place-116.md",
-      "places/ch16-place-117.md",
-      "places/ch16-place-118.md",
-      "places/ch16-place-119.md",
-      "places/ch16-place-120.md",
       "places/ch16-place-121.md",
       "places/ch16-place-122.md",
       "places/ch16-place-123.md",
@@ -5508,86 +3924,33 @@
       "places/ch16-place-139.md",
       "places/ch16-place-140.md",
       "places/ch16-place-141.md",
-      "places/ch16-place-142.md",
-      "places/ch16-place-143.md",
-      "places/ch16-place-144.md",
-      "places/ch16-place-145.md",
       "places/ch16-place-146.md",
       "places/ch16-place-147.md",
       "places/ch16-place-148.md",
       "places/ch16-place-149.md",
       "places/ch16-place-150.md",
       "places/ch16-place-151.md",
-      "places/ch16-place-152.md",
       "places/ch16-place-153.md"
     ],
     "ch18-place": [
-      "places/ch18-place-017.md",
-      "places/ch18-place-018.md",
       "places/ch18-place-019.md",
       "places/ch18-place-020.md",
-      "places/ch18-place-021.md",
-      "places/ch18-place-022.md",
-      "places/ch18-place-023.md",
-      "places/ch18-place-024.md",
-      "places/ch18-place-025.md",
-      "places/ch18-place-026.md",
-      "places/ch18-place-027.md",
-      "places/ch18-place-028.md",
-      "places/ch18-place-029.md",
-      "places/ch18-place-030.md",
-      "places/ch18-place-031.md",
-      "places/ch18-place-032.md",
-      "places/ch18-place-033.md",
-      "places/ch18-place-034.md",
-      "places/ch18-place-035.md",
-      "places/ch18-place-036.md",
-      "places/ch18-place-037.md",
-      "places/ch18-place-038.md",
-      "places/ch18-place-039.md",
-      "places/ch18-place-040.md",
-      "places/ch18-place-041.md",
-      "places/ch18-place-042.md",
-      "places/ch18-place-043.md",
-      "places/ch18-place-044.md",
-      "places/ch18-place-045.md",
       "places/ch18-place-046.md",
       "places/ch18-place-047.md",
       "places/ch18-place-048.md",
-      "places/ch18-place-049.md",
       "places/ch18-place-050.md",
       "places/ch18-place-051.md"
     ],
     "ch19-place": [
-      "places/ch19-place-078.md",
-      "places/ch19-place-079.md",
-      "places/ch19-place-080.md",
       "places/ch19-place-081.md",
       "places/ch19-place-082.md",
-      "places/ch19-place-083.md",
-      "places/ch19-place-084.md",
       "places/ch19-place-085.md",
       "places/ch19-place-086.md",
-      "places/ch19-place-087.md",
-      "places/ch19-place-088.md",
-      "places/ch19-place-089.md",
-      "places/ch19-place-090.md"
+      "places/ch19-place-087.md"
     ],
     "ch20-place": [
-      "places/ch20-place-043.md",
       "places/ch20-place-044.md",
-      "places/ch20-place-045.md",
-      "places/ch20-place-046.md",
-      "places/ch20-place-047.md",
       "places/ch20-place-048.md",
-      "places/ch20-place-049.md",
-      "places/ch20-place-050.md",
-      "places/ch20-place-051.md",
-      "places/ch20-place-052.md",
-      "places/ch20-place-053.md",
-      "places/ch20-place-054.md",
-      "places/ch20-place-055.md",
-      "places/ch20-place-056.md",
       "places/ch20-place-057.md",
       "places/ch20-place-058.md",
       "places/ch20-place-059.md",
@@ -5599,22 +3962,16 @@
     ],
     "ch25-place": [
       "places/ch25-place-001.md",
-      "places/ch25-place-002.md",
       "places/ch25-place-003.md",
       "places/ch25-place-004.md",
       "places/ch25-place-005.md",
       "places/ch25-place-006.md",
       "places/ch25-place-007.md",
-      "places/ch25-place-008.md",
-      "places/ch25-place-009.md",
       "places/ch25-place-010.md",
       "places/ch25-place-011.md",
       "places/ch25-place-012.md",
       "places/ch25-place-013.md",
-      "places/ch25-place-014.md",
       "places/ch25-place-015.md",
-      "places/ch25-place-016.md",
-      "places/ch25-place-017.md",
       "places/ch25-place-018.md",
       "places/ch25-place-019.md",
       "places/ch25-place-020.md",
@@ -5622,13 +3979,7 @@
       "places/ch25-place-022.md",
       "places/ch25-place-023.md",
       "places/ch25-place-024.md",
-      "places/ch25-place-025.md",
-      "places/ch25-place-026.md",
-      "places/ch25-place-027.md",
       "places/ch25-place-028.md",
-      "places/ch25-place-029.md",
-      "places/ch25-place-030.md",
-      "places/ch25-place-031.md",
       "places/ch25-place-032.md",
       "places/ch25-place-033.md",
       "places/ch25-place-034.md",
@@ -5637,81 +3988,20 @@
       "places/ch25-place-037.md",
       "places/ch25-place-038.md",
       "places/ch25-place-039.md",
-      "places/ch25-place-040.md",
-      "places/ch25-place-041.md",
-      "places/ch25-place-042.md",
       "places/ch25-place-043.md",
-      "places/ch25-place-044.md",
       "places/ch25-place-045.md",
       "places/ch25-place-046.md",
-      "places/ch25-place-047.md",
-      "places/ch25-place-048.md",
-      "places/ch25-place-049.md",
-      "places/ch25-place-050.md",
-      "places/ch25-place-051.md",
-      "places/ch25-place-052.md",
-      "places/ch25-place-053.md",
-      "places/ch25-place-054.md",
-      "places/ch25-place-055.md",
-      "places/ch25-place-056.md",
-      "places/ch25-place-057.md",
-      "places/ch25-place-058.md",
       "places/ch25-place-059.md",
-      "places/ch25-place-060.md",
-      "places/ch25-place-061.md",
-      "places/ch25-place-063.md",
-      "places/ch25-place-064.md",
-      "places/ch25-place-065.md",
-      "places/ch25-place-067.md",
-      "places/ch25-place-068.md",
-      "places/ch25-place-069.md",
-      "places/ch25-place-070.md",
-      "places/ch25-place-071.md",
       "places/ch25-place-072.md",
-      "places/ch25-place-073.md",
-      "places/ch25-place-074.md",
-      "places/ch25-place-075.md",
-      "places/ch25-place-076.md",
-      "places/ch25-place-077.md",
-      "places/ch25-place-078.md",
-      "places/ch25-place-079.md",
-      "places/ch25-place-080.md",
       "places/ch25-place-081.md"
     ],
     "ch28-place": [
-      "places/ch28-place-410.md",
-      "places/ch28-place-411.md",
-      "places/ch28-place-412.md",
-      "places/ch28-place-413.md",
-      "places/ch28-place-414.md",
-      "places/ch28-place-415.md",
-      "places/ch28-place-416.md",
-      "places/ch28-place-417.md",
-      "places/ch28-place-418.md",
-      "places/ch28-place-419.md",
-      "places/ch28-place-420.md",
       "places/ch28-place-421.md",
-      "places/ch28-place-422.md",
       "places/ch28-place-423.md",
       "places/ch28-place-424.md",
       "places/ch28-place-425.md",
-      "places/ch28-place-426.md",
-      "places/ch28-place-427.md",
-      "places/ch28-place-428.md",
       "places/ch28-place-429.md",
-      "places/ch28-place-430.md",
-      "places/ch28-place-431.md",
-      "places/ch28-place-435.md",
-      "places/ch28-place-436.md",
-      "places/ch28-place-437.md",
-      "places/ch28-place-438.md",
-      "places/ch28-place-439.md",
-      "places/ch28-place-440.md",
-      "places/ch28-place-441.md",
-      "places/ch28-place-442.md",
       "places/ch28-place-444.md",
-      "places/ch28-place-445.md",
-      "places/ch28-place-446.md",
       "places/ch28-place-447.md"
     ],
     "ch29-place": [
@@ -5762,81 +4052,38 @@
       "places/ch29-place-055.md"
     ],
     "ch36-place": [
-      "places/ch36-place-312.md",
-      "places/ch36-place-313.md",
-      "places/ch36-place-314.md",
       "places/ch36-place-315.md",
       "places/ch36-place-316.md",
       "places/ch36-place-317.md",
-      "places/ch36-place-318.md",
       "places/ch36-place-319.md",
       "places/ch36-place-320.md",
       "places/ch36-place-321.md",
       "places/ch36-place-322.md",
       "places/ch36-place-323.md",
       "places/ch36-place-324.md",
-      "places/ch36-place-325.md",
       "places/ch36-place-326.md",
-      "places/ch36-place-327.md",
       "places/ch36-place-328.md",
       "places/ch36-place-329.md",
       "places/ch36-place-330.md",
-      "places/ch36-place-331.md",
       "places/ch36-place-332.md",
       "places/ch36-place-333.md",
       "places/ch36-place-334.md",
       "places/ch36-place-335.md",
-      "places/ch36-place-336.md",
       "places/ch36-place-337.md",
       "places/ch36-place-338.md",
       "places/ch36-place-339.md",
       "places/ch36-place-340.md",
-      "places/ch36-place-341.md",
-      "places/ch36-place-342.md",
-      "places/ch36-place-343.md",
-      "places/ch36-place-344.md",
-      "places/ch36-place-345.md",
-      "places/ch36-place-346.md",
-      "places/ch36-place-347.md",
-      "places/ch36-place-348.md",
-      "places/ch36-place-349.md",
-      "places/ch36-place-350.md",
-      "places/ch36-place-351.md",
-      "places/ch36-place-352.md",
-      "places/ch36-place-353.md",
-      "places/ch36-place-354.md",
-      "places/ch36-place-355.md",
-      "places/ch36-place-356.md",
-      "places/ch36-place-357.md",
-      "places/ch36-place-358.md",
-      "places/ch36-place-359.md",
-      "places/ch36-place-360.md",
-      "places/ch36-place-361.md",
-      "places/ch36-place-362.md",
-      "places/ch36-place-363.md",
-      "places/ch36-place-364.md",
-      "places/ch36-place-365.md"
+      "places/ch36-place-352.md"
     ],
     "ch37-place": [
-      "places/ch37-place-610.md",
-      "places/ch37-place-611.md",
-      "places/ch37-place-612.md",
-      "places/ch37-place-613.md",
       "places/ch37-place-614.md",
       "places/ch37-place-615.md",
-      "places/ch37-place-616.md",
       "places/ch37-place-617.md",
-      "places/ch37-place-618.md",
       "places/ch37-place-619.md",
       "places/ch37-place-620.md",
       "places/ch37-place-621.md",
       "places/ch37-place-622.md",
-      "places/ch37-place-623.md",
-      "places/ch37-place-624.md",
-      "places/ch37-place-625.md",
       "places/ch37-place-626.md",
-      "places/ch37-place-627.md",
-      "places/ch37-place-628.md",
       "places/ch37-place-629.md",
       "places/ch37-place-630.md",
       "places/ch37-place-631.md",
@@ -5846,38 +4093,18 @@
       "places/ch37-place-635.md",
       "places/ch37-place-636.md",
       "places/ch37-place-637.md",
-      "places/ch37-place-638.md",
       "places/ch37-place-639.md",
-      "places/ch37-place-640.md",
       "places/ch37-place-641.md",
       "places/ch37-place-642.md",
       "places/ch37-place-643.md",
       "places/ch37-place-644.md",
       "places/ch37-place-645.md",
       "places/ch37-place-646.md",
-      "places/ch37-place-647.md",
-      "places/ch37-place-648.md",
-      "places/ch37-place-649.md",
       "places/ch37-place-650.md",
-      "places/ch37-place-651.md",
-      "places/ch37-place-652.md",
       "places/ch37-place-653.md",
-      "places/ch37-place-654.md",
       "places/ch37-place-656.md",
-      "places/ch37-place-657.md",
       "places/ch37-place-658.md",
-      "places/ch37-place-659.md",
-      "places/ch37-place-660.md",
-      "places/ch37-place-661.md",
-      "places/ch37-place-662.md",
       "places/ch37-place-663.md",
-      "places/ch37-place-664.md",
-      "places/ch37-place-665.md",
-      "places/ch37-place-666.md",
-      "places/ch37-place-667.md",
-      "places/ch37-place-668.md",
-      "places/ch37-place-669.md",
-      "places/ch37-place-670.md",
       "places/ch37-place-671.md",
       "places/ch37-place-672.md",
       "places/ch37-place-673.md",
@@ -5923,7 +4150,6 @@
       "polities/ch11-polity-188.md",
       "polities/ch11-polity-189.md",
       "polities/ch11-polity-190.md",
-      "polities/ch11-polity-191.md",
       "polities/ch11-polity-192.md",
       "polities/ch11-polity-193.md",
       "polities/ch11-polity-194.md",
@@ -6210,7 +4436,6 @@
       "polities/ch19-polity-197.md",
       "polities/ch19-polity-202.md",
       "polities/ch19-polity-206.md",
-      "polities/ch19-polity-211.md",
       "polities/ch19-polity-212.md",
       "polities/ch19-polity-232.md",
       "polities/ch19-polity-233.md",
@@ -8524,7 +6749,6 @@
       "events/2002-wang-shouzhi-history-of-modern-design-event-2561.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2562.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2563.md",
-      "events/2002-wang-shouzhi-history-of-modern-design-event-2564.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2565.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2566.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2567.md",
@@ -9197,8 +7421,8 @@
   },
   "disambiguation": {
     "duplicate_basenames": 166,
-    "duplicates_with_disambiguation": 15,
-    "duplicates_without_disambiguation": 4492
+    "duplicates_with_disambiguation": 20,
+    "duplicates_without_disambiguation": 4115
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
@@ -9222,9 +7446,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 10454,
+    "sources_with_evidence_ref": 10077,
     "sources_without_evidence_ref": 2,
-    "evidence_ref_resolvable": 10352,
+    "evidence_ref_resolvable": 9975,
     "evidence_ref_broken": 102
   },
   "claim_traceability": {
@@ -9238,8 +7462,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1814,
-    "explicit_relations_with_evidence": 1814
+    "explicit_relations": 1906,
+    "explicit_relations_with_evidence": 1906
   },
   "source_hash": {
     "total_sources": 0,
@@ -9751,9 +7975,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 19684,
-    "explicit_relation_count": 1814,
-    "inferred_relation_count": 17870,
+    "relation_index_total": 19022,
+    "explicit_relation_count": 1906,
+    "inferred_relation_count": 17116,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -9812,26 +8036,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 10456,
+    "total_units": 10079,
     "source_count_distribution": {
-      "multi_source": 1703,
-      "single_source": 8751,
+      "multi_source": 1769,
+      "single_source": 8308,
       "zero": 2
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 10450
+      "medium": 10073
     },
     "consensus_distribution": {
-      "tentative": 10456
+      "tentative": 10079
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 10343,
+      "source_backed": 9966,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1738,
+      "count": 1723,
       "sample": [
         "persons/king-minos.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
@@ -9883,8 +8107,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 8751,
-      "tentative_units": 10456,
+      "single_source_units": 8308,
+      "tentative_units": 10079,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -9907,7 +8131,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 10456,
+    "total_files": 10079,
     "total_findings": 568
   }
 }

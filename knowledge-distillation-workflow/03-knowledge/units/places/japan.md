@@ -38,6 +38,10 @@ tags:
 - 第8章
 - 第9章
 - 第10章
+- 第15章
+- other
+- 第16章
+- 第18章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第36章。
   location: 第36章（分析文档 §15.1/§15.2；原文定位待补）
@@ -173,14 +177,49 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 334-334）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第15章 其他各个地区的初步工业化（1750—1900）。
+  location: 第15章 其他各个地区的初步工业化（1750—1900）（行 8-8）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch15-early-industrialization
+    source_file: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md
+    chapter_id: ch15-early-industrialization
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第16章 亚非地区及前工业化国家（1750—1900）。
+  location: 第16章 亚非地区及前工业化国家（1750—1900）（行 209-209）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch16-asia-africa-preindustrial
+    source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
+    chapter_id: ch16-asia-africa-preindustrial
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第18章 先锋派的艺术与文学（1897—1918）。
+  location: 第18章 先锋派的艺术与文学（1897—1918）（行 458-458）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch18-avant-garde
+    source_file: 02-sources/2020-margolin-whd1-ch18-avant-garde/ch18-avant-garde.md
+    chapter_id: ch18-avant-garde
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
+  location: 第36章 亚洲：日本（1900—1937）（行 3-3）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch36-asia-japan
+    source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
+    chapter_id: ch36-asia-japan
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 19
+source_count: 24
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 7
+version: 12
 evidence_status: source_backed
 relations:
 - target: places/china.md
@@ -203,19 +242,188 @@ relations:
   relation_type: influenced
   note: 克兰玩具书插图显示与日本版画的密切关系
   evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+modern_name: 2018-zhu-shuai-century-chinese-design-research-place-113
+name_zh: 日本
+translation_status: source_established
+aliases:
+- 日本（2018-zhu-shuai-century-chinese-design-research-place-113）
+- 2018-zhu-shuai-century-chinese-design-research-place-113
+- 日本（ch15-place-134）
+- ch15-place-134
+- 日本（ch16-place-120）
+- ch16-place-120
+- 日本（ch18-place-033）
+- ch18-place-033
+- 日本（ch36-place-312）
+- ch36-place-312
 ---
 
 ## 描述
 
-日本按边界例举的主类型判为 `place`（`country`）。
-判定依据：地理区域
-例举表归属：`place`
+国家；章节标题与全章；跨章复用
 
 ## 核心内容
 
 - **sub_type**: country
 - **chapter**: 第 36、32 章
 - **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: country
+- **chapter**: 第 36、32 章
+- **evidence**: 第 36、32 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: place
+- **报告判定**: place（country）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第16章 亚非地区及前工业化国家（1750—1900）
+- **章节**: 第18章 先锋派的艺术与文学（1897—1918）
+- **章节**: 第36章 亚洲：日本（1900—1937）
 
 ## 在层级体系中的位置
 

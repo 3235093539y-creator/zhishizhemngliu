@@ -26,13 +26,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -52,6 +52,14 @@ relations:
   relation_type: associated_institution
   note: 受皮克委托为地铁系统设计字体与标志
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
+- target: ../institutions/royal-college-of-art.md
+  relation_type: associated_institution
+  note: 爱德华·约翰斯顿（Edward Johnston） → 皇家艺术学院（Royal College of Art）
+  evidence: 任教皇家艺术学院
+  evidence_ref: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Edward Johnston
 language_original: en
@@ -81,6 +89,7 @@ verification_level: L1
 
 - [铁路体（Johnston's Railway type）](../works/johnston-railway-type.md)（所创作：1916年为伦敦地铁设计）
 - [伦敦地铁（London Underground）](../institutions/london-underground.md)（相关机构：受皮克委托为地铁系统设计字体与标志）
+- [royal-college-of-art](../institutions/royal-college-of-art.md)（associated_institution：爱德华·约翰斯顿（Edward Johnston） → 皇家艺术学院（Royal College of Art））
 
 ## 验证状态
 
