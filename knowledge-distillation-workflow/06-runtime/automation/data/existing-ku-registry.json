@@ -960,12 +960,6 @@
   "name_en": "computer"
  },
  {
-  "path": "devices/computer-3.md",
-  "type": "device",
-  "title": "电脑（computer）",
-  "name_en": "computer"
- },
- {
   "path": "devices/concorde.md",
   "type": "device",
   "title": "协和式飞机（Concorde）",
@@ -1612,12 +1606,6 @@
   "type": "device",
   "title": "贝尔的电话（telephone）",
   "name_en": "telephone"
- },
- {
-  "path": "devices/television-2.md",
-  "type": "device",
-  "title": "电视机（television）",
-  "name_en": "television"
  },
  {
   "path": "devices/television-3.md",
@@ -4284,12 +4272,6 @@
   "name_en": "German currency reform"
  },
  {
-  "path": "events/great-exhibition-2.md",
-  "type": "event",
-  "title": "1851 年万国工业品博览会（Great Exhibition）",
-  "name_en": "Great Exhibition"
- },
- {
   "path": "events/great-exhibition-of.md",
   "type": "event",
   "title": "1851 年伦敦世界博览会（Great Exhibition of）",
@@ -5517,12 +5499,6 @@
   "path": "infrastructures/internet-2.md",
   "type": "infrastructure",
   "title": "因特网（Internet）",
-  "name_en": "Internet"
- },
- {
-  "path": "infrastructures/internet.md",
-  "type": "infrastructure",
-  "title": "互联网（Internet）",
   "name_en": "Internet"
  },
  {
@@ -17481,7 +17457,7 @@
   "path": "periods/early-2.md",
   "type": "period",
   "title": "20世纪前半（early）",
-  "name_en": "early"
+  "name_en": "first half of the 20th century"
  },
  {
   "path": "periods/early-christian.md",
@@ -17517,7 +17493,7 @@
   "path": "periods/early.md",
   "type": "period",
   "title": "20世纪早期（early）",
-  "name_en": "early"
+  "name_en": "early 20th century"
  },
  {
   "path": "periods/edo-period.md",
@@ -17583,7 +17559,7 @@
   "path": "periods/late-3.md",
   "type": "period",
   "title": "20 世纪末（late）",
-  "name_en": "late"
+  "name_en": "late 20th century"
  },
  {
   "path": "periods/late-4.md",
@@ -17595,19 +17571,13 @@
   "path": "periods/late-6.md",
   "type": "period",
   "title": "20 世纪 70 年代末至 80 年代初（late）",
-  "name_en": "late"
- },
- {
-  "path": "periods/late-7.md",
-  "type": "period",
-  "title": "20 世纪后期（late）",
-  "name_en": "late"
+  "name_en": "late 1970s to early 1980s"
  },
  {
   "path": "periods/late-8.md",
   "type": "period",
   "title": "20 世纪 90 年代后期（late）",
-  "name_en": "late"
+  "name_en": "late 1990s"
  },
  {
   "path": "periods/late.md",
@@ -17811,7 +17781,7 @@
   "path": "periods/th-2.md",
   "type": "period",
   "title": "16—18 世纪（th）",
-  "name_en": "th"
+  "name_en": "16th-18th century"
  },
  {
   "path": "periods/th-century.md",
@@ -17823,7 +17793,7 @@
   "path": "periods/th.md",
   "type": "period",
   "title": "19—20世纪（th）",
-  "name_en": "th"
+  "name_en": "19th-20th century"
  },
  {
   "path": "periods/the-10.md",
@@ -17844,16 +17814,10 @@
   "name_en": "1970s"
  },
  {
-  "path": "periods/the-4.md",
-  "type": "period",
-  "title": "20 世纪 70 年代（the）",
-  "name_en": "the"
- },
- {
   "path": "periods/the-5.md",
   "type": "period",
   "title": "21 世纪（the）",
-  "name_en": "the"
+  "name_en": "21st century"
  },
  {
   "path": "periods/the-6.md",
@@ -17877,7 +17841,7 @@
   "path": "periods/the-9.md",
   "type": "period",
   "title": "20 世纪六七十年代（the）",
-  "name_en": "the"
+  "name_en": "1960s-1970s"
  },
  {
   "path": "periods/the.md",
@@ -17902,12 +17866,6 @@
   "type": "period",
   "title": "二十世纪（twentieth century）",
   "name_en": "twentieth century"
- },
- {
-  "path": "periods/victorian-era-3.md",
-  "type": "period",
-  "title": "维多利亚时代（Victorian era）",
-  "name_en": "Victorian era"
  },
  {
   "path": "periods/victorian-era.md",
@@ -65574,12 +65532,6 @@
   "name_en": "BRC"
  },
  {
-  "path": "works/breuer-tubular-steel-chair-2.md",
-  "type": "work",
-  "title": "布劳耶钢管椅（Breuer tubular steel chair）",
-  "name_en": "Breuer tubular steel chair"
- },
- {
   "path": "works/breuer-tubular-steel-chair.md",
   "type": "work",
   "title": "布鲁耶钢管椅（Breuer tubular steel chair）",
@@ -69114,12 +69066,6 @@
   "name_en": "Richmond Odeon"
  },
  {
-  "path": "works/rietveld-chair-2.md",
-  "type": "work",
-  "title": "里特维尔德椅子（Rietveld chair）",
-  "name_en": "Rietveld chair"
- },
- {
   "path": "works/rietveld-chair.md",
   "type": "work",
   "title": "里特维特椅子（Rietveld chair）",
@@ -69628,12 +69574,6 @@
   "type": "work",
   "title": "布劳恩 TG-50 磁带录音机",
   "name_en": "TG"
- },
- {
-  "path": "works/thonet-chair-2.md",
-  "type": "work",
-  "title": "托内椅（Thonet chair）",
-  "name_en": "Thonet chair"
  },
  {
   "path": "works/thonet-chair.md",

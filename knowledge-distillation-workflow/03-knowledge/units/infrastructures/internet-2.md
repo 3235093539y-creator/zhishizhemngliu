@@ -8,6 +8,7 @@ tags:
 - infrastructure
 - communication
 - 第87篇
+- 第64篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 3631-3631）
@@ -23,14 +24,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2082-2082）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -42,17 +50,24 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 互联网（Internet）
+- Internet
 ---
 
 ## 描述
 
-信息时代的设计与营销基础
+现场摄像机等远程传播的基础网络
 
 ## 核心内容
 
 - **原文别名**: Internet
 - **报告判定**: infrastructure（communication）
 - **章节**: 第80篇 德国设计：管理与营销的相互作用
+- **原文别名**: Internet
+- **报告判定**: infrastructure（communication）
+- **章节**: 第80篇 德国设计：管理与营销的相互作用
+- **章节**: 第64篇 世界时间——同保罗·维里利奥的谈话
 
 ## 在层级体系中的位置
 

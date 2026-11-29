@@ -7,6 +7,7 @@ tags:
 - 第29篇
 - work
 - furniture
+- 第33篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 3636-3636）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3986-3988）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +45,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Rietveld chair
 language_original: en
 name_zh: 里特维特椅子
+aliases:
+- 里特维尔德椅子（Rietveld chair）
+- Rietveld chair
 ---
 
 ## 描述
 
-结构主义风格的不适用艺术品
+纯粹几何抽象、不为舒适
 
 ## 核心内容
 
 - **原文别名**: Rietveld chair
 - **报告判定**: work（furniture）
 - **章节**: 第29篇 包豪斯与乌尔姆
+- **原文别名**: Rietveld chair
+- **报告判定**: work（furniture）
+- **章节**: 第29篇 包豪斯与乌尔姆
+- **章节**: 第33篇 工业设计的影响
 
 ## 在层级体系中的位置
 

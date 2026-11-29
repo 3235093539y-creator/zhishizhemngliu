@@ -5277,44 +5277,10 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "machine",
-      "source_count": "6",
-      "evidence_status": "source_backed",
-      "description": "设计工具，不是完整过程",
-      "path": "devices/computer-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "representative_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "representative_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "devices:computer-3",
-      "title": "电脑（computer）",
-      "name_en": "computer",
-      "type": "device",
-      "type_zh": "device",
-      "color": "#9CA3AF",
-      "tags": [
-        "第13篇",
-        "device",
-        "machine",
-        "第64篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "machine",
-      "source_count": "2",
+      "source_count": "8",
       "evidence_status": "source_backed",
       "description": "直接完成综合性制造的工具",
-      "path": "devices/computer-3.md",
+      "path": "devices/computer-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -8927,41 +8893,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "devices:television-2",
-      "title": "电视机（television）",
-      "name_en": "television",
-      "type": "device",
-      "type_zh": "device",
-      "color": "#9CA3AF",
-      "tags": [
-        "第61篇",
-        "device",
-        "machine",
-        "生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）",
-        "appliance，候选"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "machine",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "家庭中的物质器物",
-      "path": "devices/television-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "representative_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "representative_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "devices:television-3",
       "title": "电视（television）",
       "name_en": "television",
@@ -8978,9 +8909,9 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "machine",
-      "source_count": "4",
+      "source_count": "5",
       "evidence_status": "source_backed",
-      "description": "中介渠道/媒介",
+      "description": "家庭中的物质器物",
       "path": "devices/television-3.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -23657,39 +23588,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "events:great-exhibition-2",
-      "title": "1851 年万国工业品博览会（Great Exhibition）",
-      "name_en": "Great Exhibition",
-      "type": "event",
-      "type_zh": "事件",
-      "color": "#EF4444",
-      "tags": [
-        "第17篇",
-        "event",
-        "exhibition"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "exhibition",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "水晶宫举办的世界博览会",
-      "path": "events/great-exhibition-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "D",
-      "primary_theme": "D.1",
-      "secondary_themes": [],
-      "role_in_theme": "evidence_event",
-      "topic_memberships": [
-        {
-          "topic": "topics/print-and-exhibition-culture.md",
-          "role": "evidence_event"
-        }
-      ],
-      "hierarchy_scope_note": "D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "events:great-exhibition-of",
       "title": "1851 年伦敦世界博览会（Great Exhibition of）",
       "name_en": "Great Exhibition of",
@@ -23732,14 +23630,15 @@
       "tags": [
         "第7篇",
         "event",
-        "exhibition"
+        "exhibition",
+        "第17篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "exhibition",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "亚伯特王子开幕演讲，分四大主题类别",
+      "description": "水晶宫举办的世界博览会",
       "path": "events/great-exhibition.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -30520,48 +30419,16 @@
         "第80篇",
         "infrastructure",
         "communication",
-        "第87篇"
+        "第87篇",
+        "第64篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "communication",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "信息时代的设计与营销基础",
-      "path": "infrastructures/internet-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "infrastructures:internet",
-      "title": "互联网（Internet）",
-      "name_en": "Internet",
-      "type": "infrastructure",
-      "type_zh": "infrastructure",
-      "color": "#9CA3AF",
-      "tags": [
-        "第64篇",
-        "infrastructure",
-        "communication"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "communication",
-      "source_count": "1",
+      "source_count": "3",
       "evidence_status": "source_backed",
       "description": "现场摄像机等远程传播的基础网络",
-      "path": "infrastructures/internet.md",
+      "path": "infrastructures/internet-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -97155,7 +97022,7 @@
     {
       "id": "periods:early-2",
       "title": "20世纪前半（early）",
-      "name_en": "early",
+      "name_en": "first half of the 20th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -97354,7 +97221,7 @@
     {
       "id": "periods:early",
       "title": "20世纪早期（early）",
-      "name_en": "early",
+      "name_en": "early 20th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -97743,7 +97610,7 @@
     {
       "id": "periods:late-3",
       "title": "20 世纪末（late）",
-      "name_en": "late",
+      "name_en": "late 20th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -97757,9 +97624,9 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "era",
-      "source_count": "3",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "本文讨论的时代背景",
+      "description": "机器美学最真实表达期",
       "path": "periods/late-3.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -97813,7 +97680,7 @@
     {
       "id": "periods:late-6",
       "title": "20 世纪 70 年代末至 80 年代初（late）",
-      "name_en": "late",
+      "name_en": "late 1970s to early 1980s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -97844,42 +97711,9 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "periods:late-7",
-      "title": "20 世纪后期（late）",
-      "name_en": "late",
-      "type": "period",
-      "type_zh": "period",
-      "color": "#9CA3AF",
-      "tags": [
-        "第69篇",
-        "period",
-        "era"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "era",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "机器美学最真实表达期",
-      "path": "periods/late-7.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "historical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "periods:late-8",
       "title": "20 世纪 90 年代后期（late）",
-      "name_en": "late",
+      "name_en": "late 1990s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -99021,7 +98855,7 @@
     {
       "id": "periods:th-2",
       "title": "16—18 世纪（th）",
-      "name_en": "th",
+      "name_en": "16th-18th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -99089,7 +98923,7 @@
     {
       "id": "periods:th",
       "title": "19—20世纪（th）",
-      "name_en": "th",
+      "name_en": "19th-20th century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -99205,45 +99039,10 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "decade",
-      "source_count": "5",
-      "evidence_status": "source_backed",
-      "description": "英国设计史兴起年代",
-      "path": "periods/the-3.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "historical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "periods:the-4",
-      "title": "20 世纪 70 年代（the）",
-      "name_en": "the",
-      "type": "period",
-      "type_zh": "period",
-      "color": "#9CA3AF",
-      "tags": [
-        "第70篇",
-        "period",
-        "era",
-        "第71篇",
-        "第72篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "era",
-      "source_count": "6",
+      "source_count": "11",
       "evidence_status": "source_backed",
       "description": "前卫设计仅被专业人士欣赏期",
-      "path": "periods/the-4.md",
+      "path": "periods/the-3.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -99261,7 +99060,7 @@
     {
       "id": "periods:the-5",
       "title": "21 世纪（the）",
-      "name_en": "the",
+      "name_en": "21st century",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -99398,7 +99197,7 @@
     {
       "id": "periods:the-9",
       "title": "20 世纪六七十年代（the）",
-      "name_en": "the",
+      "name_en": "1960s-1970s",
       "type": "period",
       "type_zh": "period",
       "color": "#9CA3AF",
@@ -99569,41 +99368,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "periods:victorian-era-3",
-      "title": "维多利亚时代（Victorian era）",
-      "name_en": "Victorian era",
-      "type": "period",
-      "type_zh": "period",
-      "color": "#9CA3AF",
-      "tags": [
-        "第36篇",
-        "period",
-        "era",
-        "place",
-        "other"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "era",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "拉斯金角色论的时代",
-      "path": "periods/victorian-era-3.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "historical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "periods:victorian-era",
       "title": "维多利亚时期（Victorian era）",
       "name_en": "Victorian era",
@@ -99613,14 +99377,16 @@
       "tags": [
         "第7篇",
         "period",
-        "era"
+        "era",
+        "第36篇",
+        "place"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "era",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "设计被视为造型与风格",
+      "description": "拉斯金角色论的时代",
       "path": "periods/victorian-era.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -364808,39 +364574,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "works:breuer-tubular-steel-chair-2",
-      "title": "布劳耶钢管椅（Breuer tubular steel chair）",
-      "name_en": "Breuer tubular steel chair",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第60篇",
-        "work",
-        "furniture"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "furniture",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "第一个镀铬金属家具样品",
-      "path": "works/breuer-tubular-steel-chair-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "works:breuer-tubular-steel-chair",
       "title": "布鲁耶钢管椅（Breuer tubular steel chair）",
       "name_en": "Breuer tubular steel chair",
@@ -364850,14 +364583,15 @@
       "tags": [
         "第38篇",
         "work",
-        "furniture"
+        "furniture",
+        "第60篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "furniture",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "1928 年设计，被“优秀设计”原封推广的例子",
+      "description": "第一个镀铬金属家具样品",
       "path": "works/breuer-tubular-steel-chair.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -384393,39 +384127,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "works:rietveld-chair-2",
-      "title": "里特维尔德椅子（Rietveld chair）",
-      "name_en": "Rietveld chair",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第33篇",
-        "work",
-        "furniture"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "furniture",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "纯粹几何抽象、不为舒适",
-      "path": "works/rietveld-chair-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "works:rietveld-chair",
       "title": "里特维特椅子（Rietveld chair）",
       "name_en": "Rietveld chair",
@@ -384435,14 +384136,15 @@
       "tags": [
         "第29篇",
         "work",
-        "furniture"
+        "furniture",
+        "第33篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "furniture",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "结构主义风格的不适用艺术品",
+      "description": "纯粹几何抽象、不为舒适",
       "path": "works/rietveld-chair.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -387242,39 +386944,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "works:thonet-chair-2",
-      "title": "托内椅（Thonet chair）",
-      "name_en": "Thonet chair",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第66篇",
-        "work",
-        "furniture"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "furniture",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "格尔齐茨视为智慧设计的启蒙对象",
-      "path": "works/thonet-chair-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "works:thonet-chair",
       "title": "瑟耐特椅子（Thonet chair）",
       "name_en": "Thonet chair",
@@ -387284,14 +386953,15 @@
       "tags": [
         "第43篇",
         "work",
-        "furniture"
+        "furniture",
+        "第66篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "furniture",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "圆形直接来自弯曲、塑造木料的新技术",
+      "description": "格尔齐茨视为智慧设计的启蒙对象",
       "path": "works/thonet-chair.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -415110,34 +414780,34 @@
     ]
   },
   "stats": {
-    "total_nodes": 11696,
+    "total_nodes": 11686,
     "total_links": 2717,
-    "relation_index_total": 21794,
-    "skipped_non_unit_relations": 19077,
+    "relation_index_total": 21780,
+    "skipped_non_unit_relations": 19063,
     "by_type": {
       "person": 2970,
       "institution": 1617,
       "place": 735,
       "polity": 535,
-      "work": 1020,
+      "work": 1017,
       "publication": 1424,
       "term": 1548,
       "procedure": 392,
-      "event": 541,
+      "event": 540,
       "carrier": 5,
-      "device": 290,
+      "device": 288,
       "genre": 62,
-      "infrastructure": 40,
+      "infrastructure": 39,
       "movement": 254,
-      "period": 183,
+      "period": 180,
       "series": 38,
       "symbol": 42
     },
     "hierarchy": {
-      "domain_assigned": 11696,
-      "dimension_assigned": 11696,
-      "theme_assigned": 11696,
-      "topic_assigned": 11696
+      "domain_assigned": 11686,
+      "dimension_assigned": 11686,
+      "theme_assigned": 11686,
+      "topic_assigned": 11686
     },
     "structure_nodes": {
       "domains": 1,

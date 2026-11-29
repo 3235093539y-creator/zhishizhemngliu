@@ -344,3 +344,11 @@
 - **库状态**：relation-index 21,788→21,794；explicit 2,109→2,115；孤立 1,994→1,992。
 - **验证**：关系一致 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/relation-batch-07.md`。
+
+## v10.3 剩余重复清理（2026-11-30）
+
+- **同类型**：12 组同 `name_en` → 10 组合并、10 张补 `name_en`；同类型同名组 **0**。
+- **跨类型**：183 张卡补 `disambiguation`；166 组全部有消歧，不再合并。
+- **结果**：KU 11,696→11,686；关系 21,794→21,780；孤立 1,992→1,989。
+- **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/remaining-duplicates-cleanup-2026-11-29.md`。

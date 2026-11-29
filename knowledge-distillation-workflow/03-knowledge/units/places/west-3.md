@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: West
 name_zh: 西方
 translation_status: source_established
+disambiguation: '同名异指：本卡为 西方（West）；同组另有 west（《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》）；west-2（《West 86th St》创刊/改版），不是同一对象。'
 ---
 
 ## 描述

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: Rosenthal
 language_original: en
 name_zh: 罗森塔尔
 translation_status: source_established
+disambiguation: 同名异指：本卡为 罗森塔尔（Rosenthal）；同组另有 rosenthal（罗维 2000 系列餐具（Rosenthal）），不是同一对象。
 ---
 
 ## 描述

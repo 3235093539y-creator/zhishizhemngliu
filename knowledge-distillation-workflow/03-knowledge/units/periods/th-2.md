@@ -1,6 +1,6 @@
 ---
 title: 16—18 世纪（th）
-name_en: th
+name_en: 16th-18th century
 type: period
 sub_type: era
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

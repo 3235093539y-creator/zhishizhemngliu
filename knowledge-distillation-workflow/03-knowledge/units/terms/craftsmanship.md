@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -47,6 +47,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: craftsmanship
 name_zh: 工艺
 translation_status: source_established
+disambiguation: 同名异指：本卡为 工艺（craftsmanship）；同组另有 craftsmanship-2（手工技艺（craftsmanship）），不是同一对象。
 ---
 
 ## 描述

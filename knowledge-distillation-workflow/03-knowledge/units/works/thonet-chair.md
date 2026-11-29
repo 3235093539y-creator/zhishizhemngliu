@@ -7,6 +7,7 @@ tags:
 - 第43篇
 - work
 - furniture
+- 第66篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 528-528）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2175-2175）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +45,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Thonet chair
 language_original: en
 name_zh: 瑟耐特椅子
+aliases:
+- 托内椅（Thonet chair）
+- Thonet chair
 ---
 
 ## 描述
 
-圆形直接来自弯曲、塑造木料的新技术
+格尔齐茨视为智慧设计的启蒙对象
 
 ## 核心内容
 
 - **原文别名**: Thonet chair（“小酒吧椅子”）
 - **报告判定**: work（furniture）
 - **章节**: 第43篇 传统理性的让位
+- **原文别名**: Thonet chair（“小酒吧椅子”）
+- **报告判定**: work（furniture）
+- **章节**: 第43篇 传统理性的让位
+- **章节**: 第66篇 工业让设计接近现实——康斯坦丁·格尔齐茨采访记
 
 ## 在层级体系中的位置
 

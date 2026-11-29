@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -45,6 +45,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: anti-design
 name_zh: 反设计
 translation_status: source_established
+disambiguation: 同名异指：本卡为 反设计（anti-design）；同组另有 anti-design（反设计（Anti Design）），不是同一对象。
 ---
 
 ## 描述

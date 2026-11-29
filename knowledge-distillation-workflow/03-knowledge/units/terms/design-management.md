@@ -52,13 +52,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -75,6 +75,7 @@ name_zh: 设计管理
 translation_status: source_established
 aliases:
 - design management
+disambiguation: 同名异指：本卡为 设计管理（design management）；同组另有 design-management-3（《设计管理》杂志（Design Management）），不是同一对象。
 ---
 
 ## 描述

@@ -12,6 +12,8 @@ tags:
 - 第83篇
 - 第85篇
 - 第87篇
+- 第13篇
+- 第64篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 1871-1871）
@@ -55,14 +57,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2011-2023）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2082-2082）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -74,17 +90,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 电脑（computer）
+- computer
+disambiguation: 同名异指：本卡为 计算机（computer）；同组另有 computer（《Computer》），不是同一对象。
 ---
 
 ## 描述
 
-设计工具，不是完整过程
+直接完成综合性制造的工具
 
 ## 核心内容
 
 - **原文别名**: computer
 - **报告判定**: device（machine）
 - **章节**: 第11篇 设计的基本问题
+- **原文别名**: computer
+- **报告判定**: device（machine）
+- **章节**: 第11篇 设计的基本问题
+- **章节**: 第13篇 设计与非物质性：后工业社会中设计是什么样子？
 
 ## 在层级体系中的位置
 

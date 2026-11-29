@@ -88,13 +88,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -111,6 +111,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: styling
 name_zh: 造型设计
 translation_status: source_established
+disambiguation: 同名异指：本卡为 造型设计（styling）；同组另有 styling-2（式样主义（styling）），不是同一对象。
 ---
 
 ## 描述

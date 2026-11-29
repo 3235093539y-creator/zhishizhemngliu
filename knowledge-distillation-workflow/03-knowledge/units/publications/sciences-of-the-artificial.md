@@ -61,13 +61,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -82,6 +82,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Sciences of the Artificial
 language_original: en
 name_zh: 《The Sciences of the Artificial》
+disambiguation: 同名异指：本卡为 《The Sciences of the Artificial》；同组另有 sciences-of-the-artificial-2（人工科学（sciences of the artificial）），不是同一对象。
 ---
 
 ## 描述

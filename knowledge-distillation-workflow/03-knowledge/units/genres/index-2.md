@@ -18,13 +18,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,6 +41,7 @@ name_zh: 索引
 translation_status: source_established
 aliases:
 - Index
+disambiguation: 同名异指：本卡为 索引（Index）；同组另有 index（指示符号（index）），不是同一对象。
 ---
 
 ## 描述

@@ -32,13 +32,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -55,6 +55,7 @@ name_zh: 过渡高科技风格
 translation_status: source_established
 aliases:
 - Trans High Tech
+disambiguation: 同名异指：本卡为 过渡高科技风格（Trans High Tech）；同组另有 trans-high-tech（准高技派（Trans-High-Tech）），不是同一对象。
 ---
 
 ## 描述

@@ -25,13 +25,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -54,6 +54,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Computer
 language_original: en
 name_zh: 《Computer》
+disambiguation: 同名异指：本卡为 《Computer》；同组另有 computer-2（计算机（computer）），不是同一对象。
 ---
 
 ## 描述

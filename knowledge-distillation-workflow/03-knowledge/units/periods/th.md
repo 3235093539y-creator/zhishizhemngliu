@@ -1,6 +1,6 @@
 ---
 title: 19—20世纪（th）
-name_en: th
+name_en: 19th-20th century
 type: period
 sub_type: era
 tags:
@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

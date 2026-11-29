@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,6 +45,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: rationalism
 name_zh: 理性主义 / 实证主义
 translation_status: source_established
+disambiguation: 同名异指：本卡为 理性主义 / 实证主义（rationalism）；同组另有 rationalism-2（理性主义（rationalism）），不是同一对象。
 ---
 
 ## 描述

@@ -32,13 +32,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -53,6 +53,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 波普设计（Pop Design）
 - Pop Design
+disambiguation: 同名异指：本卡为 波普设计运动（Pop design）；同组另有 pop-design-2（波普设计（Pop design）），不是同一对象。
 ---
 
 ## 描述

@@ -41,13 +41,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -68,6 +68,7 @@ relations:
   note: 为批量生产与流水线提供管理基础
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
+disambiguation: 同名异指：本卡为 科学管理（Scientific management）；同组另有 scientific-management-2（科学管理（scientific management）），不是同一对象。
 ---
 
 ## 描述

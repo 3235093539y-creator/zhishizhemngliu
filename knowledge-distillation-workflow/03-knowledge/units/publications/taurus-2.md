@@ -24,13 +24,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -56,6 +56,7 @@ name_zh: 《金牛——挽救了福特公司的汽车的开发制造》
 aliases:
 - 《金牛——挽救了福特公司的汽车》（Taurus）
 - Taurus
+disambiguation: 同名异指：本卡为 《金牛——挽救了福特公司的汽车的开发制造》（Taurus）；同组另有 taurus（陶纳斯（Taurus）），不是同一对象。
 ---
 
 ## 描述

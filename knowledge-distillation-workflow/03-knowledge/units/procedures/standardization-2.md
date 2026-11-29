@@ -41,13 +41,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -62,6 +62,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 标准化（ch37-procedure-964）
 - ch37-procedure-964
+disambiguation: 同名异指：本卡为 标准化（standardization）；同组另有 standardization（标准化（Standardization）），不是同一对象。
 ---
 
 ## 描述

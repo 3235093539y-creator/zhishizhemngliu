@@ -42,13 +42,13 @@ sources:
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -67,6 +67,7 @@ aliases:
 - ch15-movement-438
 - 象征主义（ch25-movement-478）
 - ch25-movement-478
+disambiguation: 同名异指：本卡为 象征主义（Symbolism）；同组另有 symbolism-2（象征主义（symbolism）），不是同一对象。
 ---
 
 ## 描述

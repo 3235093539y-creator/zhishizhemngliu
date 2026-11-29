@@ -25,13 +25,13 @@ sources:
     chapter_id: ch11-exhibition-era-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -49,6 +49,7 @@ translation_status: source_established
 aliases:
 - 字体排印（ch11-term-014）
 - ch11-term-014
+disambiguation: 同名异指：本卡为 字体排印（typography）；同组另有 typography-2（字型设计（typography）），不是同一对象。
 ---
 
 ## 描述

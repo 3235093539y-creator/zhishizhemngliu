@@ -1,5 +1,5 @@
 generated: '2026-11-29'
-total: 8579
+total: 8576
 index:
 - slug: persons/2002-wang-shouzhi-history-of-modern-design-person-1356
   type: persons
@@ -19467,8 +19467,8 @@ index:
   language_original: ''
 - slug: terms/automobile
   type: terms
-  name_en: '"Automobile"'
-  title: '"汽车（Automobile）"'
+  name_en: Automobile
+  title: 汽车（Automobile）
   name_original: ''
   language_original: ''
 - slug: terms/avant-garde-2
@@ -37171,12 +37171,6 @@ index:
   title: 班塔姆 BRC
   name_original: BRC
   language_original: en
-- slug: works/breuer-tubular-steel-chair-2
-  type: works
-  name_en: Breuer tubular steel chair
-  title: 布劳耶钢管椅（Breuer tubular steel chair）
-  name_original: Breuer tubular steel chair
-  language_original: en
 - slug: works/breuer-tubular-steel-chair
   type: works
   name_en: Breuer tubular steel chair
@@ -40711,12 +40705,6 @@ index:
   title: 里奇蒙奥迪安电影院（Richmond Odeon）
   name_original: Richmond Odeon
   language_original: en
-- slug: works/rietveld-chair-2
-  type: works
-  name_en: Rietveld chair
-  title: 里特维尔德椅子（Rietveld chair）
-  name_original: Rietveld chair
-  language_original: en
 - slug: works/rietveld-chair
   type: works
   name_en: Rietveld chair
@@ -41226,12 +41214,6 @@ index:
   name_en: TG
   title: 布劳恩 TG-50 磁带录音机
   name_original: TG
-  language_original: en
-- slug: works/thonet-chair-2
-  type: works
-  name_en: Thonet chair
-  title: 托内椅（Thonet chair）
-  name_original: Thonet chair
   language_original: en
 - slug: works/thonet-chair
   type: works

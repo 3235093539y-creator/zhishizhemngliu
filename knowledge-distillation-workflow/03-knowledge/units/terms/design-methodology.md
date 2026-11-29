@@ -62,13 +62,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -88,6 +88,7 @@ translation_status: source_established
 aliases:
 - 设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）
 - 2018-zhu-shuai-century-chinese-design-research-term-672
+disambiguation: 同名异指：本卡为 设计方法论（design methodology）；同组另有 design-methodology-2（设计方法学（design methodology）），不是同一对象。
 ---
 
 ## 描述

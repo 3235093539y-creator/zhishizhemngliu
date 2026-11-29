@@ -24,13 +24,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -48,6 +48,7 @@ translation_status: source_established
 aliases:
 - 设计方法（2018-zhu-shuai-century-chinese-design-research-term-671）
 - 2018-zhu-shuai-century-chinese-design-research-term-671
+disambiguation: '同名异指：本卡为 设计方法（design methods）；同组另有 design-methods（《设计方法：人类未来的种子》（Design Methods: Seeds of Human Futures）），不是同一对象。'
 ---
 
 ## 描述

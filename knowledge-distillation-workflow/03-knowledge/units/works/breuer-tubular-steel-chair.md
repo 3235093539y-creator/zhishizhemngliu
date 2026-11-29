@@ -7,6 +7,7 @@ tags:
 - 第38篇
 - work
 - furniture
+- 第60篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 196-196）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1886-1910）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +45,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Breuer tubular steel chair
 language_original: en
 name_zh: 布鲁耶钢管椅
+aliases:
+- 布劳耶钢管椅（Breuer tubular steel chair）
+- Breuer tubular steel chair
 ---
 
 ## 描述
 
-1928 年设计，被“优秀设计”原封推广的例子
+第一个镀铬金属家具样品
 
 ## 核心内容
 
 - **原文别名**: Breuer tubular steel chair（1928）
 - **报告判定**: work（furniture）
 - **章节**: 第38篇 设计与消费者——对“优秀设计”的社会文化背景的分析
+- **原文别名**: Breuer tubular steel chair（1928）
+- **报告判定**: work（furniture）
+- **章节**: 第38篇 设计与消费者——对“优秀设计”的社会文化背景的分析
+- **章节**: 第60篇 室内设计与家具
 
 ## 在层级体系中的位置
 

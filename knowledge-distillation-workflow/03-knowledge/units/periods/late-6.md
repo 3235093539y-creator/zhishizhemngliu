@@ -1,6 +1,6 @@
 ---
 title: 20 世纪 70 年代末至 80 年代初（late）
-name_en: late
+name_en: late 1970s to early 1980s
 type: period
 sub_type: era
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

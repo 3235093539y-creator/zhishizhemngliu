@@ -42,13 +42,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -72,6 +72,7 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: Rationalization
 name_zh: 合理化
 translation_status: source_established
+disambiguation: 同名异指：本卡为 合理化（Rationalization）；同组另有 rationalization-2（理性化方法（rationalization）），不是同一对象。
 ---
 
 ## 描述

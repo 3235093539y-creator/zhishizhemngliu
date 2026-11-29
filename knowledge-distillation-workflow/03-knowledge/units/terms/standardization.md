@@ -196,13 +196,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 21
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 11
+version: 13
 evidence_status: source_backed
 relations:
 - target: periods/industrial-revolution.md
@@ -230,6 +230,7 @@ aliases:
 - ch25-term-305
 - 标准化（ch37-term-837）
 - ch37-term-837
+disambiguation: 同名异指：本卡为 标准化（Standardization）；同组另有 standardization-2（标准化（standardization）），不是同一对象。
 ---
 
 ## 描述

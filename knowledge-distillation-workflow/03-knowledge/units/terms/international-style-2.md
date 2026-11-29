@@ -48,13 +48,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -73,6 +73,7 @@ aliases:
 - 国际式风格（International Style）
 - International Style
 - 国际主义风格（International Style）
+disambiguation: 同名异指：本卡为 国际式（International Style）；同组另有 international-style（国际风格（International Style）），不是同一对象。
 ---
 
 ## 描述

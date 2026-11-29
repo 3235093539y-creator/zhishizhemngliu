@@ -44,19 +44,20 @@ sources:
     chapter_id: ch35-asia-china-siam
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: polities/republic-of-china.md
   relation_type: successor_of
   note: 辛亥革命后中华民国取代清王朝
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
+disambiguation: 同名异指：本卡为 清王朝（Qing dynasty）；同组另有 qing-dynasty-2（清代（Qing dynasty）），不是同一对象。
 ---
 
 ## 描述

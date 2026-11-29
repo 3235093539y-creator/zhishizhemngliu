@@ -49,13 +49,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 6
+version: 8
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -84,6 +84,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 《新精神》（ch25-publication-199）
 - ch25-publication-199
+disambiguation: 同名异指：本卡为 《新精神》（L'Esprit Nouveau）；同组另有 l-esprit-nouveau-2（新精神（L'Esprit Nouveau）），不是同一对象。
 ---
 
 ## 描述

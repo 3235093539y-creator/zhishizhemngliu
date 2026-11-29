@@ -10,6 +10,8 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - term
 - medium
+- 第61篇
+- appliance，候选
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 3090-3090）
@@ -39,14 +41,21 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1950-1968）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -63,11 +72,14 @@ name_zh: 电视
 translation_status: source_established
 aliases:
 - television
+- 电视机（television set）
+- television set
+- 电视机（television）
 ---
 
 ## 描述
 
-中介渠道/媒介
+家庭中的物质器物
 
 ## 核心内容
 
@@ -80,6 +92,20 @@ aliases:
 - **原文别名**: TV; television
 - **报告判定**: term（medium）
 - **来源**: 正文 L181、L203、L257
+- **原文别名**: television
+- **报告判定**: device（machine）
+- **章节**: 第78篇 视觉图像在信息交流中的地位
+- **原文别名**: television
+- **报告判定**: device（machine）
+- **章节**: 第78篇 视觉图像在信息交流中的地位
+- **原文别名**: TV; television
+- **报告判定**: term（medium）
+- **来源**: 正文 L181、L203、L257
+- **章节**: 第61篇 椅子和电视机
+- **章节**: 第61篇 椅子和电视机
+- **原文别名**: television; TV
+- **报告判定**: device（appliance，候选）
+- **来源**: 正文 L257
 
 ## 在层级体系中的位置
 

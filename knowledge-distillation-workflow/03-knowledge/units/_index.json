@@ -1,15 +1,15 @@
 {
   "generated": "2026-11-29",
-  "total": 11696,
+  "total": 11686,
   "counts_by_type": {
     "carrier": 5,
-    "device": 290,
-    "event": 541,
+    "device": 288,
+    "event": 540,
     "genre": 62,
-    "infrastructure": 40,
+    "infrastructure": 39,
     "institution": 1617,
     "movement": 254,
-    "period": 183,
+    "period": 180,
     "person": 2970,
     "place": 735,
     "polity": 535,
@@ -18,7 +18,7 @@
     "series": 38,
     "symbol": 42,
     "term": 1548,
-    "work": 1020
+    "work": 1017
   },
   "items": [
     {
@@ -982,12 +982,6 @@
       "title": "计算机（computer）"
     },
     {
-      "slug": "computer-3",
-      "path": "units/devices/computer-3.md",
-      "type": "device",
-      "title": "电脑（computer）"
-    },
-    {
       "slug": "concorde",
       "path": "units/devices/concorde.md",
       "type": "device",
@@ -1634,12 +1628,6 @@
       "path": "units/devices/telephone.md",
       "type": "device",
       "title": "贝尔的电话（telephone）"
-    },
-    {
-      "slug": "television-2",
-      "path": "units/devices/television-2.md",
-      "type": "device",
-      "title": "电视机（television）"
     },
     {
       "slug": "television-3",
@@ -4306,12 +4294,6 @@
       "title": "1923 年德国货币改革（German currency reform）"
     },
     {
-      "slug": "great-exhibition-2",
-      "path": "units/events/great-exhibition-2.md",
-      "type": "event",
-      "title": "1851 年万国工业品博览会（Great Exhibition）"
-    },
-    {
       "slug": "great-exhibition-of",
       "path": "units/events/great-exhibition-of.md",
       "type": "event",
@@ -5540,12 +5522,6 @@
       "path": "units/infrastructures/internet-2.md",
       "type": "infrastructure",
       "title": "因特网（Internet）"
-    },
-    {
-      "slug": "internet",
-      "path": "units/infrastructures/internet.md",
-      "type": "infrastructure",
-      "title": "互联网（Internet）"
     },
     {
       "slug": "london-underground-lines",
@@ -17620,12 +17596,6 @@
       "title": "20 世纪 70 年代末至 80 年代初（late）"
     },
     {
-      "slug": "late-7",
-      "path": "units/periods/late-7.md",
-      "type": "period",
-      "title": "20 世纪后期（late）"
-    },
-    {
       "slug": "late-8",
       "path": "units/periods/late-8.md",
       "type": "period",
@@ -17866,12 +17836,6 @@
       "title": "1970 年代（1970s）"
     },
     {
-      "slug": "the-4",
-      "path": "units/periods/the-4.md",
-      "type": "period",
-      "title": "20 世纪 70 年代（the）"
-    },
-    {
       "slug": "the-5",
       "path": "units/periods/the-5.md",
       "type": "period",
@@ -17924,12 +17888,6 @@
       "path": "units/periods/twentieth-century.md",
       "type": "period",
       "title": "二十世纪（twentieth century）"
-    },
-    {
-      "slug": "victorian-era-3",
-      "path": "units/periods/victorian-era-3.md",
-      "type": "period",
-      "title": "维多利亚时代（Victorian era）"
     },
     {
       "slug": "victorian-era",
@@ -65596,12 +65554,6 @@
       "title": "班塔姆 BRC"
     },
     {
-      "slug": "breuer-tubular-steel-chair-2",
-      "path": "units/works/breuer-tubular-steel-chair-2.md",
-      "type": "work",
-      "title": "布劳耶钢管椅（Breuer tubular steel chair）"
-    },
-    {
       "slug": "breuer-tubular-steel-chair",
       "path": "units/works/breuer-tubular-steel-chair.md",
       "type": "work",
@@ -69136,12 +69088,6 @@
       "title": "里奇蒙奥迪安电影院（Richmond Odeon）"
     },
     {
-      "slug": "rietveld-chair-2",
-      "path": "units/works/rietveld-chair-2.md",
-      "type": "work",
-      "title": "里特维尔德椅子（Rietveld chair）"
-    },
-    {
       "slug": "rietveld-chair",
       "path": "units/works/rietveld-chair.md",
       "type": "work",
@@ -69650,12 +69596,6 @@
       "path": "units/works/tg.md",
       "type": "work",
       "title": "布劳恩 TG-50 磁带录音机"
-    },
-    {
-      "slug": "thonet-chair-2",
-      "path": "units/works/thonet-chair-2.md",
-      "type": "work",
-      "title": "托内椅（Thonet chair）"
     },
     {
       "slug": "thonet-chair",

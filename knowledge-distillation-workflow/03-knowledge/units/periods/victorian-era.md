@@ -7,6 +7,9 @@ tags:
 - 第7篇
 - period
 - era
+- 第36篇
+- place
+- other
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 1467-1481）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 4253-4253）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +44,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+modern_name: Victorian era
+name_zh: 维多利亚时代
+translation_status: source_established
+aliases:
+- Victorian era
+- 维多利亚时代（Victorian era）
 ---
 
 ## 描述
 
-设计被视为造型与风格
+拉斯金角色论的时代
 
 ## 核心内容
 
 - **原文别名**: Victorian era
 - **报告判定**: period（era）
 - **章节**: 第7篇 设计的本源和目的
+- **原文别名**: Victorian era
+- **报告判定**: period（era）
+- **章节**: 第7篇 设计的本源和目的
+- **章节**: 第36篇 父权制的产物：一种关于妇女和设计的女性主义分析
+- **章节**: 第36篇 父权制的产物：一种关于妇女和设计的女性主义分析
+- **报告判定**: place（period）
 
 ## 在层级体系中的位置
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: Pininfarina
 language_original: en
 name_zh: 皮尼尼法里纳
 translation_status: source_established
+disambiguation: 同名异指：本卡为 皮尼尼法里纳（Pininfarina）；同组另有 pininfarina（平尼法利纳（Pininfarina）），不是同一对象。
 ---
 
 ## 描述

@@ -35,13 +35,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -61,6 +61,7 @@ name_zh: 《乌尔姆》杂志
 aliases:
 - 《乌尔姆》杂志（2002-wang-shouzhi-history-of-modern-design-publication-2530）
 - 2002-wang-shouzhi-history-of-modern-design-publication-2530
+disambiguation: 同名异指：本卡为 《乌尔姆》杂志（ulm）；同组另有 ulm（乌尔姆（Ulm）），不是同一对象。
 ---
 
 ## 描述

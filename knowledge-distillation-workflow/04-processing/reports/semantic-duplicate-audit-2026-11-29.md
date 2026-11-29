@@ -1,13 +1,13 @@
 # 语义重复审计
 
 > 日期：2026-11-29
-> 范围：11696 个 KU；同类型同 `name_en` 组 12；跨类型同名组 172。
+> 范围：11686 个 KU；同类型同 `name_en` 组 0；跨类型同名组 172。
 > 只读审计；`true_duplicate` 建议合并，`false_duplicate` 补 `name_en`，跨类型默认不合并。
 
 ## 摘要
 
 - 真重复候选：**0** 组
-- 假重复（name_en 截断/不同型号年份）：**12** 组
+- 假重复（name_en 截断/不同型号年份）：**0** 组
 - 跨类型同名：**172** 组
 
 ## A. 真重复候选
@@ -19,18 +19,6 @@
 
 | 类型 | name_en | 标题 | slugs |
 |---|---|---|---|
-| device | computer | 计算机（computer）；电脑（computer） | computer-2 / computer-3 |
-| device | television | 电视（television）；电视机（television） | television-3 / television-2 |
-| event | Great Exhibition | 1851年英国伦敦大展览（Great Exhibition）；1851 年万国工业品博览会（Great Exhibition） | great-exhibition / great-exhibition-2 |
-| infrastructure | Internet | 因特网（Internet）；互联网（Internet） | internet-2 / internet |
-| period | early | 20世纪早期（early）；20世纪前半（early） | early / early-2 |
-| period | late | 20 世纪末（late）；20 世纪 70 年代末至 80 年代初（late）；20 世纪后期（late）；20 世纪 90 年代后期（late） | late-3 / late-6 / late-7 / late-8 |
-| period | th | 19—20世纪（th）；16—18 世纪（th） | th / th-2 |
-| period | the | 20 世纪 70 年代（the）；21 世纪（the）；20 世纪六七十年代（the） | the-4 / the-5 / the-9 |
-| period | Victorian era | 维多利亚时期（Victorian era）；维多利亚时代（Victorian era） | victorian-era / victorian-era-3 |
-| work | Breuer tubular steel chair | 布鲁耶钢管椅（Breuer tubular steel chair）；布劳耶钢管椅（Breuer tubular steel chair） | breuer-tubular-steel-chair / breuer-tubular-steel-chair-2 |
-| work | Rietveld chair | 里特维特椅子（Rietveld chair）；里特维尔德椅子（Rietveld chair） | rietveld-chair / rietveld-chair-2 |
-| work | Thonet chair | 瑟耐特椅子（Thonet chair）；托内椅（Thonet chair） | thonet-chair / thonet-chair-2 |
 
 ## C. 跨类型同名（默认不合并）
 
@@ -61,7 +49,7 @@
 | Braun | institution/symbol | braun / braun-2 |
 | Chrysler | institution/work | chrysler / chrysler-2 |
 | Coca-Cola | institution/symbol | coca-cola / coca-cola-2 |
-| computer | device/publication | computer-2 / computer-3 / computer |
+| computer | device/publication | computer-2 / computer |
 | computer-aided design | procedure/term | computer-aided-design-2 / computer-aided-design |
 | Condé Nast | institution/person | conde-nast-2 / conde-nast |
 | Conference on Design Methods | event/publication | conference-on-design-methods-2 / conference-on-design-methods |

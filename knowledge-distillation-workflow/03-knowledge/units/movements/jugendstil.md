@@ -88,13 +88,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -113,6 +113,7 @@ aliases:
 - Jugendstil
 - 青年风格（ch11-movement-251）
 - ch11-movement-251
+disambiguation: 同名异指：本卡为 青年风格（Jugendstil）；同组另有 jugendstil-2（青春艺术风格（Jugendstil）），不是同一对象。
 ---
 
 ## 描述

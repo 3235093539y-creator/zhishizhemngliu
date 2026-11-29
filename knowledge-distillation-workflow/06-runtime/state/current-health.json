@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T23:40:31",
+  "timestamp": "2026-11-29T23:57:58",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 11696,
+    "total_units": 11686,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,14 +30,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 11696,
-    "complete_assignments": 11696,
+    "total_units": 11686,
+    "complete_assignments": 11686,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "11696/11696",
-      "primary_dimension": "11696/11696",
-      "primary_theme": "11696/11696",
-      "topic_memberships": "11696/11696"
+      "primary_domain": "11686/11686",
+      "primary_dimension": "11686/11686",
+      "primary_theme": "11686/11686",
+      "topic_memberships": "11686/11686"
     }
   },
   "counts_by_type": {
@@ -45,19 +45,19 @@
     "institutions": 1617,
     "places": 735,
     "polities": 535,
-    "works": 1020,
+    "works": 1017,
     "publications": 1424,
     "terms": 1548,
     "procedures": 392,
-    "events": 541,
+    "events": 540,
     "carriers": 5,
-    "devices": 290,
-    "periods": 183,
+    "devices": 288,
+    "periods": 180,
     "movements": 254,
     "genres": 62,
     "symbols": 42,
     "series": 38,
-    "infrastructures": 40
+    "infrastructures": 39
   },
   "required_field_missing": {
     "title": [],
@@ -3120,7 +3120,7 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/periods/victorian-era-3.md",
+        "file": "03-knowledge/units/periods/victorian-era.md",
         "field": "modern_name"
       }
     ],
@@ -3183,16 +3183,16 @@
       }
     },
     "work": {
-      "total": 1020,
+      "total": 1017,
       "coverage": {
-        "title_original": "0/1020",
-        "creator": "11/1020",
-        "year": "0/1020",
-        "medium": "0/1020",
-        "format": "0/1020",
-        "collection": "0/1020",
-        "image_assets": "0/1020",
-        "visual_features": "0/1020"
+        "title_original": "0/1017",
+        "creator": "11/1017",
+        "year": "0/1017",
+        "medium": "0/1017",
+        "format": "0/1017",
+        "collection": "0/1017",
+        "image_assets": "0/1017",
+        "visual_features": "0/1017"
       }
     },
     "publication": {
@@ -3234,15 +3234,15 @@
       }
     },
     "event": {
-      "total": 541,
+      "total": 540,
       "coverage": {
-        "date": "15/541",
-        "location": "8/541",
-        "participants": "1/541",
-        "cause": "1/541",
-        "result": "11/541",
-        "associated_works": "0/541",
-        "source_basis": "0/541"
+        "date": "15/540",
+        "location": "8/540",
+        "participants": "1/540",
+        "cause": "1/540",
+        "result": "11/540",
+        "associated_works": "0/540",
+        "source_basis": "0/540"
       }
     },
     "carrier": {
@@ -3256,23 +3256,23 @@
       }
     },
     "device": {
-      "total": 290,
+      "total": 288,
       "coverage": {
-        "device_type": "0/290",
-        "inventor": "0/290",
-        "year": "0/290",
-        "power_source": "0/290",
-        "related_works": "0/290"
+        "device_type": "0/288",
+        "inventor": "0/288",
+        "year": "0/288",
+        "power_source": "0/288",
+        "related_works": "0/288"
       }
     },
     "period": {
-      "total": 183,
+      "total": 180,
       "coverage": {
-        "period_type": "0/183",
-        "start_year": "0/183",
-        "end_year": "0/183",
-        "region": "0/183",
-        "related_events": "0/183"
+        "period_type": "0/180",
+        "start_year": "0/180",
+        "end_year": "0/180",
+        "region": "0/180",
+        "related_events": "0/180"
       }
     },
     "movement": {
@@ -3315,13 +3315,13 @@
       }
     },
     "infrastructure": {
-      "total": 40,
+      "total": 39,
       "coverage": {
-        "infrastructure_type": "0/40",
-        "route": "0/40",
-        "year": "0/40",
-        "operator": "0/40",
-        "related_places": "0/40"
+        "infrastructure_type": "0/39",
+        "route": "0/39",
+        "year": "0/39",
+        "operator": "0/39",
+        "related_places": "0/39"
       }
     }
   },
@@ -7996,9 +7996,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 11695,
+    "sources_with_evidence_ref": 11685,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 11594,
+    "evidence_ref_resolvable": 11584,
     "evidence_ref_broken": 101
   },
   "claim_traceability": {
@@ -8504,11 +8504,11 @@
       }
     },
     "works": {
-      "total": 1020,
+      "total": 1017,
       "coverage": {
-        "title_original": "1013/1020",
-        "language_original": "1013/1020",
-        "name_zh": "1013/1020"
+        "title_original": "1010/1017",
+        "language_original": "1010/1017",
+        "name_zh": "1010/1017"
       }
     },
     "publications": {
@@ -8531,9 +8531,9 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 8579,
-    "indexed": 8579,
-    "declared_total": 8579,
+    "expected": 8576,
+    "indexed": 8576,
+    "declared_total": 8576,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -8541,9 +8541,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 21794,
+    "relation_index_total": 21780,
     "explicit_relation_count": 2115,
-    "inferred_relation_count": 19679,
+    "inferred_relation_count": 19665,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -8602,26 +8602,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 11696,
+    "total_units": 11686,
     "source_count_distribution": {
-      "multi_source": 2283,
-      "single_source": 9412,
+      "multi_source": 2285,
+      "single_source": 9400,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 11690
+      "medium": 11680
     },
     "consensus_distribution": {
-      "tentative": 11696
+      "tentative": 11686
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 11583,
+      "source_backed": 11573,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1992,
+      "count": 1989,
       "sample": [
         "persons/king-minos.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
@@ -8673,8 +8673,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 9412,
-      "tentative_units": 11696,
+      "single_source_units": 9400,
+      "tentative_units": 11686,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -8697,7 +8697,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 11696,
+    "total_files": 11686,
     "total_findings": 759
   }
 }

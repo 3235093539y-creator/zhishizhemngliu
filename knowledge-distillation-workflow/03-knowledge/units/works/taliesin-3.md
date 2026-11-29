@@ -18,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -43,6 +43,7 @@ modern_name: Taliesin
 translation_status: source_established
 aliases:
 - Taliesin
+disambiguation: 同名异指：本卡为 塔里埃森（Taliesin）；同组另有 taliesin（塔利埃森（Taliesin）），不是同一对象。
 ---
 
 ## 描述

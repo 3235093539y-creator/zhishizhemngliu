@@ -241,13 +241,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 31
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 12
+version: 14
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -303,6 +303,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 工艺美术运动（ch13-movement-583）
 - ch13-movement-583
+disambiguation: 同名异指：本卡为 工艺美术运动（Arts and Crafts movement）；同组另有 arts-and-crafts-movement-2（工艺美术运动（Arts and Crafts Movement）），不是同一对象。
 ---
 
 ## 描述

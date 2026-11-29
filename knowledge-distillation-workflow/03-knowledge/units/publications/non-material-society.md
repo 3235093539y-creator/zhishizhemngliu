@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -53,6 +53,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Non-Material Society
 language_original: en
 name_zh: 《非物质社会——后工业世界的设计、文化与技术》
+disambiguation: 同名异指：本卡为 《非物质社会——后工业世界的设计、文化与技术》（Non-Material Society）；同组另有 non-material-society-2（非物质社会 / 非物质性（non-material society）），不是同一对象。
 ---
 
 ## 描述

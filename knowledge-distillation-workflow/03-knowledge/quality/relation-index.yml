@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-29
-# total: 21794
-# sources: {'inferred_by_rule': 19679, 'explicit': 2115}
+# total: 21780
+# sources: {'inferred_by_rule': 19665, 'explicit': 2115}
 
 - source: persons/2002-wang-shouzhi-history-of-modern-design-person-1356.md
   source_type: person
@@ -214333,28 +214333,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: events/great-exhibition-2.md
-  source_type: event
-  target: structure/themes/d1-print-exhibition-and-design-culture.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/great-exhibition-2.md
-  source_type: event
-  target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: evidence_event'
-  evidence: 'hierarchy.topic_memberships.role: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: events/great-exhibition-of.md
   source_type: event
   target: structure/themes/d1-print-exhibition-and-design-culture.md
@@ -221174,28 +221152,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: devices/computer-3.md
-  source_type: device
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: devices/computer-3.md
-  source_type: device
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: representative_work'
-  evidence: 'hierarchy.topic_memberships.role: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: devices/concorde.md
   source_type: device
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -223609,28 +223565,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: devices/telephone.md
-  source_type: device
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: representative_work'
-  evidence: 'hierarchy.topic_memberships.role: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: devices/television-2.md
-  source_type: device
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: devices/television-2.md
   source_type: device
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -227069,28 +227003,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: periods/late-7.md
-  source_type: period
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/late-7.md
-  source_type: period
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: periods/late-8.md
   source_type: period
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -227971,28 +227883,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: periods/the-4.md
-  source_type: period
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/the-4.md
-  source_type: period
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: periods/the-5.md
   source_type: period
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -228181,28 +228071,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: periods/twentieth-century.md
-  source_type: period
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/victorian-era-3.md
-  source_type: period
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/victorian-era-3.md
   source_type: period
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -239067,28 +238935,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: infrastructures/internet-2.md
-  source_type: infrastructure
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: infrastructures/internet.md
-  source_type: infrastructure
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: infrastructures/internet.md
   source_type: infrastructure
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
