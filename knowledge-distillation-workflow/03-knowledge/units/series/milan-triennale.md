@@ -28,6 +28,8 @@ tags:
 - series
 - exhibition_series
 - 第7章
+- 第44篇
+- 第67篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 123-123）
@@ -71,14 +73,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 634-634）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2248-2252）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-26'
 confidence: low
 consensus: tentative
-source_count: 6
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 6
 evidence_status: unverified
 disambiguation: series / event / venue / organizer
 relations:
@@ -98,11 +114,13 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 米兰三年展（Milan Triennales）
 - Milan Triennales
+- 米兰三年展（Triennale di Milano）
+- Triennale di Milano
 ---
 
 ## 描述
 
-意大利米兰定期设计展系列
+兰普尼亚尼任学科咨询机构成员的系列展
 
 ## 核心内容
 
@@ -117,6 +135,19 @@ aliases:
 - **原文别名**: the Milan Triennales
 - **报告判定**: series（exhibition_series）
 - **章节**: 第7章 工业设计的兴起
+- **sub_type**: concept
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: series / event / venue / organizer
+- **sub_type**: concept
+- **chapter**: 待补
+- **evidence**: 待补（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: series / event / venue / organizer
+- **原文别名**: the Milan Triennales
+- **报告判定**: series（exhibition_series）
+- **章节**: 第7章 工业设计的兴起
+- **原文别名**: Triennale di Milano
+- **章节**: 第44篇 日用品刍议
 
 ## 在层级体系中的位置
 

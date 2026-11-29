@@ -10,6 +10,10 @@ tags:
 - 第1章
 - 第5章
 - 第7章
+- 第4篇
+- 第21篇
+- 第49篇
+- 第69篇
 sources:
 - citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
   location: 设计美学（Aesthetics）（行 62-62）
@@ -39,14 +43,42 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1037-1037）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2951-2951）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1058-1058）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2349-2349）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -98,3 +130,5 @@ translation_status: source_established
 
 1. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
 4. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+5. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+7. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

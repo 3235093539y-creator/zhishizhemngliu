@@ -36,7 +36,7 @@ relations:
   relation_type: located_at
   note: 巴黎，凡尔赛宫主要家具制作者
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: influenced
   note: 20世纪20年代法国家具工匠将其风格搬上流水线
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
@@ -68,7 +68,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [法国（France）](../places/france.md)（位于：巴黎，凡尔赛宫主要家具制作者）
-- [批量生产（mass production）](../terms/mass-production.md)（影响：20世纪20年代法国家具工匠将其风格搬上流水线）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（影响：20世纪20年代法国家具工匠将其风格搬上流水线）
 
 ## 验证状态
 

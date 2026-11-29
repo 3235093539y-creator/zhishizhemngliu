@@ -7,6 +7,7 @@ tags:
 - 把设计发展为一门学科（Developing Design as a Discipline）
 - term
 - concept
+- 第7篇
 sources:
 - citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
   location: 把设计发展为一门学科（Developing Design as a Discipline）（行 105-105）
@@ -22,14 +23,21 @@ sources:
     source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1333-1333）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -44,17 +52,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design ability
 name_zh: 设计能力
 translation_status: source_established
+aliases:
+- 设计能力（design capability）
+- design capability
 ---
 
 ## 描述
 
-概念
+有赖于设计意识觉醒的能力
 
 ## 核心内容
 
 - **原文别名**: design ability
 - **报告判定**: term（concept）
 - **来源**: 正文 L105, L117
+- **原文别名**: design ability
+- **报告判定**: term（concept）
+- **来源**: 正文 L105, L117
+- **原文别名**: design capability
+- **章节**: 第7篇 设计的本源和目的
 
 ## 在层级体系中的位置
 

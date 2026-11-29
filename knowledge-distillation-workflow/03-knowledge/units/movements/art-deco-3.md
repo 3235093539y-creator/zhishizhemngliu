@@ -17,6 +17,16 @@ tags:
 - 第28章
 - 第29章
 - 第33章
+- 第3章
+- 第4章
+- 第5章
+- 第6章
+- 第7章
+- 第9章
+- 第29篇
+- 第43篇
+- design_movement
+- 第55篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 8619-8619）
@@ -74,14 +84,91 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch33-africa/ch33-africa.md
     chapter_id: ch33-africa
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 1975-1975）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2596-2598）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2667-2669）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3065-3065）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3966-3966）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4981-4981）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5012-5012）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6247-6247）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3672-3672）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 568-568）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1696-1696）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 19
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -119,6 +206,7 @@ aliases:
 - ch29-movement-482
 - 装饰艺术（ch33-movement-156）
 - ch33-movement-156
+- 装饰艺术运动（Art Deco）
 ---
 
 ## 描述
@@ -286,6 +374,166 @@ aliases:
 - **章节**: 第28章 美国（1917—1941）
 - **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 - **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Art Deco
+- **报告判定**: movement（style）
+- **章节**: 第11章 世界现代设计（二）
+- **period**: 1920—1930年代
+- **命名**: 术语至1960年代才出现
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **章节**: 第33章 非洲（1900—1945）十七类知识元细分
+- **章节**: 第3章 “新艺术”运动
 
 ## 在层级体系中的位置
 
@@ -295,7 +543,6 @@ aliases:
 - role_in_theme: term_anchor
 - topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -310,3 +557,5 @@ aliases:
 ## 参考文献
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+17. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+19. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

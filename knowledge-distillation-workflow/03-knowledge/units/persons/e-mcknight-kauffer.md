@@ -59,7 +59,7 @@ relations:
   relation_type: associated_institution
   note: 为壳牌与英国石油设计现代主义招贴
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以隐喻与几何构成改造英国商业海报语言
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -96,7 +96,7 @@ translation_status: source_established
 
 - [伦敦地铁（London Underground）](../institutions/london-underground.md)（相关机构：1921年起长期为其设计海报）
 - [壳牌公司（Shell Mex）](../institutions/shell-mex.md)（相关机构：为壳牌与英国石油设计现代主义招贴）
-- [海报（Poster）](../terms/poster.md)（体现：以隐喻与几何构成改造英国商业海报语言）
+- [海报（Poster）](../genres/poster-2.md)（体现：以隐喻与几何构成改造英国商业海报语言）
 - [摄影（Photography）](../procedures/photography.md)（使用方法：1930年代起以摄影与照片蒙太奇作封面与广告）
 
 ## 验证状态

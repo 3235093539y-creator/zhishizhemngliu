@@ -43,7 +43,7 @@ relations:
   relation_type: associated_institution
   note: 任局长，领导其全部媒介活动
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: associated_person
   note: 以海报为主要宣传媒介，并主张委托专业艺术家
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -75,7 +75,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [帝国营销管理局（Empire Marketing Board）](../institutions/empire-marketing-board.md)（相关机构：任局长，领导其全部媒介活动）
-- [海报（Poster）](../terms/poster.md)（相关人物：以海报为主要宣传媒介，并主张委托专业艺术家）
+- [海报（Poster）](../genres/poster-2.md)（相关人物：以海报为主要宣传媒介，并主张委托专业艺术家）
 
 ## 验证状态
 

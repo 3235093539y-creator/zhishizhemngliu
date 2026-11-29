@@ -40,7 +40,7 @@ relations:
   relation_type: overlaps_with
   note: 乌鲁克文化与早期苏美尔文明重叠，确立了苏美尔的城市和政治模式
   evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 快轮制陶是产量与高效机器关系的早期认识，斜沿碗是早期批量生产的例证
   evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
@@ -74,7 +74,7 @@ verification_level: L1
 
 - [美索不达米亚（Mesopotamia）](../places/mesopotamia.md)（位于：乌鲁克文化出现于美索不达米亚南部）
 - [苏美尔人（Sumerians）](../terms/sumerians.md)（交叠于：乌鲁克文化与早期苏美尔文明重叠，确立了苏美尔的城市和政治模式）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：快轮制陶是产量与高效机器关系的早期认识，斜沿碗是早期批量生产的例证）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：快轮制陶是产量与高效机器关系的早期认识，斜沿碗是早期批量生产的例证）
 
 ## 验证状态
 

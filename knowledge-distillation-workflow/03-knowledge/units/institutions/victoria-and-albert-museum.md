@@ -9,6 +9,7 @@ tags:
 - museum
 - 设计史：学科现状（Design History：The State of the Art）
 - 第2章
+- 第67篇
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -39,14 +40,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2225-2225）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -54,6 +62,8 @@ primary_theme: A.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
+  role: key_institution
+- topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations: []
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -80,7 +90,7 @@ translation_status: source_established
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: key_institution
-- topic_memberships: topics/design-history-institutionalization.md（key_institution）
+- topic_memberships: topics/design-history-institutionalization.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -98,3 +108,4 @@ translation_status: source_established
 1. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 3. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
 4. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+5. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

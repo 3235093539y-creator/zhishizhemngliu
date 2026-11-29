@@ -7,6 +7,8 @@ tags:
 - 第11章
 - place
 - region
+- 第71篇
+- country
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 7902-8257）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2437-2437）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-27'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -39,18 +48,25 @@ name_zh: 东德
 translation_status: source_established
 aliases:
 - 东德（East Germany）
+- 民主德国（East Germany）
+- East Germany (region)
 disambiguation: 同名异指：本卡为东德地理区域；政体见 east-germany-2。
 ---
 
 ## 描述
 
-德国东部地区
+同样朝单一化方向发展
 
 ## 核心内容
 
 - **原文别名**: East Germany；德意志民主共和国
 - **报告判定**: place（region）
 - **章节**: 第11章 世界现代设计（二）
+- **原文别名**: East Germany；德意志民主共和国
+- **报告判定**: place（region）
+- **章节**: 第11章 世界现代设计（二）
+- **报告判定**: place（country）
+- **章节**: 第71篇 在过去 15 年中的德国设计理论
 
 ## 在层级体系中的位置
 

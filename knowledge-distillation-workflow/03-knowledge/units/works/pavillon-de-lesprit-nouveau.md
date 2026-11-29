@@ -59,7 +59,7 @@ relations:
   relation_type: member_of
   note: 为1925年博览会而建
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 以标准构件装配的单元住宅
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -99,7 +99,7 @@ name_zh: 新精神馆
 
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（创作者：勒·柯布西耶设计）
 - [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（部分于：为1925年博览会而建）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：以标准构件装配的单元住宅）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：以标准构件装配的单元住宅）
 - [le-corbusier](../persons/le-corbusier.md)（created_by：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi））
 
 ## 验证状态

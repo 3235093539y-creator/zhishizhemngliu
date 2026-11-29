@@ -52,7 +52,7 @@ relations:
   relation_type: associated_person
   note: 科尔圈中好友，受聘任教
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: influenced
   note: 格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
@@ -89,7 +89,7 @@ translation_status: source_established
 
 - [《装饰法则》（The Grammar of Ornament）](../publications/grammar-of-ornament.md)（作者：1856年出版《装饰法则》）
 - [亨利·科尔（Henry Cole）](../persons/henry-cole.md)（相关人物：科尔圈中好友，受聘任教）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（影响：格罗皮乌斯在1919年包豪斯创建宣言中赞同其'装饰源自建筑'的主张）
 - [克里斯托弗·德雷瑟（Christopher Dresser）](../persons/christopher-dresser.md)（相关人物：德雷瑟为《装饰法则》绘制植物图谱）
 
 ## 验证状态

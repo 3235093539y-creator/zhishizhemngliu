@@ -10,6 +10,7 @@ tags:
 - 第10章
 - person
 - entrepreneur
+- 第17篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
   location: 第27章 意大利、德国、苏联和葡萄牙（行 234-251）
@@ -25,14 +26,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2615-2615）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -52,7 +60,7 @@ relations:
   relation_type: influenced_by
   note: 以贝伦斯AEG设计总监实践为先例并超越之
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 以美国理性化方法重组打字机生产
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -85,7 +93,7 @@ translation_status: source_established
 
 - [奥利维蒂公司（Olivetti）](../institutions/olivetti.md)（相关机构：1929年起任奥利维蒂总经理）
 - [彼得·贝伦斯（Peter Behrens）](../persons/peter-behrens.md)（受影响于：以贝伦斯AEG设计总监实践为先例并超越之）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：以美国理性化方法重组打字机生产）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以美国理性化方法重组打字机生产）
 
 ## 验证状态
 
@@ -98,3 +106,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
 2. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+3. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

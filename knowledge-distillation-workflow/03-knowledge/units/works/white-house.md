@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: White House
 language_original: en
 name_zh: 白宫
+disambiguation: 同名异指：本卡为 白宫（White House）；同组另有 whitehouse（D. 怀特豪斯（D. Whitehouse）），不是同一对象。
 ---
 
 ## 描述

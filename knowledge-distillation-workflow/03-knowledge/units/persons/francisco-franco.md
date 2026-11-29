@@ -53,7 +53,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_person
 relations:
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: has_subject
   note: 成为内战共和党宣传海报的主要敌对形象
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -88,7 +88,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [海报（Poster）](../terms/poster.md)（论及：成为内战共和党宣传海报的主要敌对形象）
+- [海报（Poster）](../genres/poster-2.md)（论及：成为内战共和党宣传海报的主要敌对形象）
 - [蒙太奇（photomontage）](../terms/photomontage.md)（论及：雷诺等以照片合成将其军队与盟国作为攻击对象）
 
 ## 验证状态

@@ -32,13 +32,13 @@ sources:
     chapter_id: ch13-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -57,6 +57,7 @@ translation_status: source_established
 aliases:
 - 贝尔电话公司（Bell Telephone Company）
 - Bell Telephone Company
+disambiguation: 同名异指：本卡为 贝尔电话公司（Bell Telephone）；同组另有 bell-telephone-2（贝尔电话机（Bell telephone）），不是同一对象。
 ---
 
 ## 描述

@@ -7,6 +7,7 @@ tags:
 - 第8章
 - person
 - designer
+- 第9章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5535-5535）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6753-6753）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,24 @@ name_original: Zdenek Kovar
 language_original: en
 name_zh: 科瓦尔
 translation_status: source_established
+aliases:
+- 柯瓦（Zdenek Kovar）
+- Zdenek Kovar
 ---
 
 ## 描述
 
-捷克雕塑家、工业艺术学校教员，人体工程学剪刀柄设计者
+捷克设计师，人体工程学剪刀柄设计者
 
 ## 核心内容
 
 - **原文别名**: Zdenek Kovar，1917-
 - **报告判定**: person（designer）
 - **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Zdenek Kovar，1917-
+- **报告判定**: person（designer）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **章节**: 第9章 丰裕社会与国际主义风格
 
 ## 在层级体系中的位置
 

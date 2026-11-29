@@ -31,7 +31,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 陶器/金属工作室毕业生（弗里德兰德-维尔登海恩、佩特里）成为其设计主力
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -63,7 +63,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：陶器/金属工作室毕业生（弗里德兰德-维尔登海恩、佩特里）成为其设计主力）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：陶器/金属工作室毕业生（弗里德兰德-维尔登海恩、佩特里）成为其设计主力）
 
 ## 验证状态
 

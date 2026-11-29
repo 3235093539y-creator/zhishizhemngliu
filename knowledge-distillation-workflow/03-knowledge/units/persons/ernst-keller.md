@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
 relations:
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: associated_person
   note: 以严谨的手势图像与刻字形成个人海报语言
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -68,7 +68,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [海报（Poster）](../terms/poster.md)（相关人物：以严谨的手势图像与刻字形成个人海报语言）
+- [海报（Poster）](../genres/poster-2.md)（相关人物：以严谨的手势图像与刻字形成个人海报语言）
 - [马克斯·比尔（Max Bill）](../persons/max-bill.md)（交叠于：同处苏黎世平面设计教育网络，但方法一为方法训练、一为具象理论）
 
 ## 验证状态

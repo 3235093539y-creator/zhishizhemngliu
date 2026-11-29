@@ -14,6 +14,8 @@ tags:
 - architect
 - 第6章
 - 第11章
+- 第29篇
+- 第31篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 229-229）
@@ -71,14 +73,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3670-3670）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3870-3870）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -90,7 +106,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 第二任校长（1928—1930）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -127,7 +143,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：第二任校长（1928—1930））
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：第二任校长（1928—1930））
 - [苏联（Soviet Union）](../polities/soviet-union.md)（交叠于：1930年被迫辞职后率'包豪斯旅'赴苏参加第一个五年计划项目）
 
 ## 验证状态
@@ -143,3 +159,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
 8. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+10. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

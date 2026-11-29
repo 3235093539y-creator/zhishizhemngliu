@@ -72,7 +72,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 金属工作室（魏玛/德绍）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -105,7 +105,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：金属工作室（魏玛/德绍））
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：金属工作室（魏玛/德绍））
 
 ## 验证状态
 

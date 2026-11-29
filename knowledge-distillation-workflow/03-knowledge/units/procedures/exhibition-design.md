@@ -16,7 +16,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: procedure
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
-sub_type: craft
+sub_type: craft+concept
 tags:
 - 待人工统一口径
 - 边界例举
@@ -30,6 +30,9 @@ tags:
 - other
 - 第28章
 - 第37章
+- 第7章
+- term
+- profession
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -143,16 +146,23 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4961-4961）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 16
+source_count: 17
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 7
 evidence_status: source_backed
-disambiguation: procedure / term
+disambiguation: 保留主类 procedure；原 term 小类 concept 已并入本卡。
 relations: []
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
@@ -162,11 +172,16 @@ aliases:
 - ch28-procedure-604
 - 展览设计（ch37-procedure-953）
 - ch37-procedure-953
+- 展示设计（exhibition design）
+- exhibition design
+term_original: exhibition design
+name_zh: 展示设计
+translation_status: source_established
 ---
 
 ## 描述
 
-展陈设计、展览策划
+美国第一代设计师的职业背景之一
 
 ## 核心内容
 
@@ -217,6 +232,56 @@ aliases:
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
 - **章节**: 第28章 美国（1917—1941）
 - **章节**: 第37章 二战时期（1939—1945）
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、22、23、25、26、27、28、37、20 章
+- **evidence**: 第 21、22、23、25、26、27、28、37、20 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第28章 美国（1917—1941）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: exhibition design
+- **报告判定**: term（profession）
+- **章节**: 第7章 工业设计的兴起
 
 ## 在层级体系中的位置
 

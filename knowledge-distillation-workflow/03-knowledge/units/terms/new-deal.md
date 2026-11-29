@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: New Deal
 name_zh: 新政
 translation_status: source_established
+disambiguation: 同名异指：本卡为 新政（New Deal）；同组另有 new-deal-2（1933 年罗斯福新政启动（New Deal）），不是同一对象。
 ---
 
 ## 描述

@@ -10,6 +10,7 @@ tags:
 - 第7章
 - procedure
 - management_method
+- 第14篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 17-17）
@@ -32,14 +33,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2079-2079）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -55,7 +63,7 @@ relations:
   relation_type: introduced_by
   note: 泰勒系统提出并推广
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: procedure_used_by
   note: 为批量生产与流水线提供管理基础
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
@@ -82,7 +90,7 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 ## 相关知识元
 
 - [弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）](../persons/frederick-winslow-taylor.md)（提出者：泰勒系统提出并推广）
-- [批量生产（mass production）](../terms/mass-production.md)（方法用于：为批量生产与流水线提供管理基础）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（方法用于：为批量生产与流水线提供管理基础）
 
 ## 验证状态
 
@@ -95,3 +103,4 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
 3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+4. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

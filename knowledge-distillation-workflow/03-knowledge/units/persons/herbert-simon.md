@@ -9,6 +9,10 @@ tags:
 - theorist
 - 把设计发展为一门学科（Developing Design as a Discipline）
 - 设计师式的认知方式（Designerly Ways of Knowing）
+- 第1篇
+- other
+- 第12篇
+- 第14篇
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 15-15）
@@ -73,14 +77,35 @@ sources:
     source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
     chapter_id: 1982-cross-designerly-ways-of-knowing
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 184-198）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1901-1905）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2087-2089）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -91,7 +116,23 @@ topic_memberships:
   role: key_person
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-006.md
+  relation_type: author_of
+  note: 反向：《人工模型》（2006-li-yanzu-foreign-design-classics-vol1-publication-006） → 赫伯特·西蒙（Herbert Simon）
+  evidence: 西蒙著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/administrative-behavior.md
+  relation_type: author_of
+  note: 反向：《管理行为》（Administrative Behavior） → 赫伯特·西蒙（Herbert Simon）
+  evidence: 西蒙组织管理研究著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Herbert Simon
@@ -129,6 +170,8 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-006](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-006.md)（author_of：反向：《人工模型》（2006-li-yanzu-foreign-design-classics-vol1-publication-006） → 赫伯特·西蒙（Herbert Simon））
+- [administrative-behavior](../publications/administrative-behavior.md)（author_of：反向：《管理行为》（Administrative Behavior） → 赫伯特·西蒙（Herbert Simon））
 
 ## 验证状态
 
@@ -141,3 +184,4 @@ aliases:
 
 1. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
 6. Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。
+12. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

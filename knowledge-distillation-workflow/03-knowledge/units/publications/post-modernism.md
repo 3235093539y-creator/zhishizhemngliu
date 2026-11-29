@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -45,6 +45,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Post Modernism
 language_original: en
 name_zh: 《后现代主义》
+disambiguation: 同名异指：后现代主义：运动/概念 vs 出版物；对应卡见 postmodernism。
 ---
 
 ## 描述

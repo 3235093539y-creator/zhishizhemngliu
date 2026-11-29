@@ -1,6 +1,6 @@
 ---
 title: 《广告学 ABC》
-name_en: ABC
+name_en: Advertising ABC
 type: publication
 sub_type: monograph
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D

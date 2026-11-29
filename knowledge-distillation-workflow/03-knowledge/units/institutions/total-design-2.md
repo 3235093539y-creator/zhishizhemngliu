@@ -7,6 +7,7 @@ tags:
 - 第1章
 - institution
 - design_firm
+- 第11章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 934-934）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8300-8407）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +46,25 @@ name_original: Total Design
 language_original: en
 name_zh: “全部”设计事务所
 translation_status: source_established
+aliases:
+- 完全设计事务所（Total Design）
+- Total Design
+disambiguation: '同名异指：本卡为 “全部”设计事务所（Total Design）；同组另有 total-design（《Total Design: Integrated Methods for Successful Product Engineering》），不是同一对象。'
 ---
 
 ## 描述
 
-荷兰设计事务所
+荷兰私人设计事务所
 
 ## 核心内容
 
 - **原文别名**: Total Design
 - **报告判定**: institution（design_firm）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Total Design
+- **报告判定**: institution（design_firm）
+- **章节**: 第1章 现代设计和现代设计教育
+- **章节**: 第11章 世界现代设计（二）
 
 ## 在层级体系中的位置
 

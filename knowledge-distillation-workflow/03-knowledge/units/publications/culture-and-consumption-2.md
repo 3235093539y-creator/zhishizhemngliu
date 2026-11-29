@@ -1,6 +1,6 @@
 ---
 title: '《文化与消费：商品文化意义结构运动的理论说明》（“Culture and Consumption: A Theoretical Account...”）'
-name_en: Culture and Consumption
+name_en: 'Culture and Consumption: A Theoretical Account of the Structure and Movement of the Cultural Meaning of Goods'
 type: publication
 sub_type: article
 tags:
@@ -23,13 +23,13 @@ sources:
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D

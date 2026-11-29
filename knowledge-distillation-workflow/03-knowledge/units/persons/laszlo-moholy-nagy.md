@@ -98,7 +98,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 教员（1923—1928）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -151,7 +151,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：教员（1923—1928））
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：教员（1923—1928））
 - [约翰内斯·伊顿（Johannes Itten）](../persons/johannes-itten.md)（接替：1923年接管伊顿基础课程）
 - [帝国航空公司（Imperial Airways）](../institutions/imperial-airways.md)（相关机构：1935年设计“帝国航空”巡回展）
 - [Isokon 有限责任公司（Isokon Ltd.）](../institutions/isokon.md)（相关机构：为 Isokon 设计宣传传单）

@@ -1,6 +1,6 @@
 ---
 title: 《亚当与夏娃》（Tamara de Lempicka）
-name_en: Tamara de Lempicka
+name_en: Adam and Eve (Tamara de Lempicka)
 type: work
 sub_type: image
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

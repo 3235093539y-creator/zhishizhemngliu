@@ -1,0 +1,5696 @@
+{
+  "summary": {
+    "true_duplicate": 0,
+    "false_duplicate": 12
+  },
+  "groups": [
+    {
+      "type": "device",
+      "name_en": "computer",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "computer-2",
+          "path": "03-knowledge/units/devices/computer-2.md",
+          "type": "device",
+          "title": "计算机（computer）",
+          "en": "computer",
+          "aliases": [],
+          "sources": 6,
+          "relations": 0
+        },
+        {
+          "slug": "computer-3",
+          "path": "03-knowledge/units/devices/computer-3.md",
+          "type": "device",
+          "title": "电脑（computer）",
+          "en": "computer",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "name_en": "television",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "television-3",
+          "path": "03-knowledge/units/devices/television-3.md",
+          "type": "device",
+          "title": "电视（television）",
+          "en": "television",
+          "aliases": [
+            "television"
+          ],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "television-2",
+          "path": "03-knowledge/units/devices/television-2.md",
+          "type": "device",
+          "title": "电视机（television）",
+          "en": "television",
+          "aliases": [
+            "电视机（television set）",
+            "television set"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "name_en": "Great Exhibition",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "great-exhibition",
+          "path": "03-knowledge/units/events/great-exhibition.md",
+          "type": "event",
+          "title": "1851年英国伦敦大展览（Great Exhibition）",
+          "en": "Great Exhibition",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "great-exhibition-2",
+          "path": "03-knowledge/units/events/great-exhibition-2.md",
+          "type": "event",
+          "title": "1851 年万国工业品博览会（Great Exhibition）",
+          "en": "Great Exhibition",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "infrastructure",
+      "name_en": "Internet",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "internet-2",
+          "path": "03-knowledge/units/infrastructures/internet-2.md",
+          "type": "infrastructure",
+          "title": "因特网（Internet）",
+          "en": "Internet",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "internet",
+          "path": "03-knowledge/units/infrastructures/internet.md",
+          "type": "infrastructure",
+          "title": "互联网（Internet）",
+          "en": "Internet",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "period",
+      "name_en": "early",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "early",
+          "path": "03-knowledge/units/periods/early.md",
+          "type": "period",
+          "title": "20世纪早期（early）",
+          "en": "early",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "early-2",
+          "path": "03-knowledge/units/periods/early-2.md",
+          "type": "period",
+          "title": "20世纪前半（early）",
+          "en": "early",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "period",
+      "name_en": "late",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "late-3",
+          "path": "03-knowledge/units/periods/late-3.md",
+          "type": "period",
+          "title": "20 世纪末（late）",
+          "en": "late",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "late-6",
+          "path": "03-knowledge/units/periods/late-6.md",
+          "type": "period",
+          "title": "20 世纪 70 年代末至 80 年代初（late）",
+          "en": "late",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "late-7",
+          "path": "03-knowledge/units/periods/late-7.md",
+          "type": "period",
+          "title": "20 世纪后期（late）",
+          "en": "late",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "late-8",
+          "path": "03-knowledge/units/periods/late-8.md",
+          "type": "period",
+          "title": "20 世纪 90 年代后期（late）",
+          "en": "late",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "period",
+      "name_en": "th",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "th",
+          "path": "03-knowledge/units/periods/th.md",
+          "type": "period",
+          "title": "19—20世纪（th）",
+          "en": "th",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "th-2",
+          "path": "03-knowledge/units/periods/th-2.md",
+          "type": "period",
+          "title": "16—18 世纪（th）",
+          "en": "th",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "period",
+      "name_en": "the",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "the-4",
+          "path": "03-knowledge/units/periods/the-4.md",
+          "type": "period",
+          "title": "20 世纪 70 年代（the）",
+          "en": "the",
+          "aliases": [],
+          "sources": 6,
+          "relations": 0
+        },
+        {
+          "slug": "the-5",
+          "path": "03-knowledge/units/periods/the-5.md",
+          "type": "period",
+          "title": "21 世纪（the）",
+          "en": "the",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "the-9",
+          "path": "03-knowledge/units/periods/the-9.md",
+          "type": "period",
+          "title": "20 世纪六七十年代（the）",
+          "en": "the",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "period",
+      "name_en": "Victorian era",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "victorian-era",
+          "path": "03-knowledge/units/periods/victorian-era.md",
+          "type": "period",
+          "title": "维多利亚时期（Victorian era）",
+          "en": "Victorian era",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "victorian-era-3",
+          "path": "03-knowledge/units/periods/victorian-era-3.md",
+          "type": "period",
+          "title": "维多利亚时代（Victorian era）",
+          "en": "Victorian era",
+          "aliases": [
+            "Victorian era"
+          ],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "name_en": "Breuer tubular steel chair",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "breuer-tubular-steel-chair",
+          "path": "03-knowledge/units/works/breuer-tubular-steel-chair.md",
+          "type": "work",
+          "title": "布鲁耶钢管椅（Breuer tubular steel chair）",
+          "en": "Breuer tubular steel chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "breuer-tubular-steel-chair-2",
+          "path": "03-knowledge/units/works/breuer-tubular-steel-chair-2.md",
+          "type": "work",
+          "title": "布劳耶钢管椅（Breuer tubular steel chair）",
+          "en": "Breuer tubular steel chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "name_en": "Rietveld chair",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "rietveld-chair",
+          "path": "03-knowledge/units/works/rietveld-chair.md",
+          "type": "work",
+          "title": "里特维特椅子（Rietveld chair）",
+          "en": "Rietveld chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "rietveld-chair-2",
+          "path": "03-knowledge/units/works/rietveld-chair-2.md",
+          "type": "work",
+          "title": "里特维尔德椅子（Rietveld chair）",
+          "en": "Rietveld chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "type": "work",
+      "name_en": "Thonet chair",
+      "status": "false_duplicate",
+      "items": [
+        {
+          "slug": "thonet-chair",
+          "path": "03-knowledge/units/works/thonet-chair.md",
+          "type": "work",
+          "title": "瑟耐特椅子（Thonet chair）",
+          "en": "Thonet chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "thonet-chair-2",
+          "path": "03-knowledge/units/works/thonet-chair-2.md",
+          "type": "work",
+          "title": "托内椅（Thonet chair）",
+          "en": "Thonet chair",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    }
+  ],
+  "cross_type": [
+    {
+      "name_en": "AIS",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "ais-2",
+          "path": "03-knowledge/units/events/ais-2.md",
+          "type": "event",
+          "title": "AIS/Design 成立",
+          "en": "AIS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ais",
+          "path": "03-knowledge/units/institutions/ais.md",
+          "type": "institution",
+          "title": "AIS/Design",
+          "en": "AIS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Alfa Romeo",
+      "types": [
+        "device",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "alfa-romeo-4",
+          "path": "03-knowledge/units/devices/alfa-romeo-4.md",
+          "type": "device",
+          "title": "阿尔法·罗密欧 55 型（Alfa Romeo）",
+          "en": "Alfa Romeo",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "alfa-romeo",
+          "path": "03-knowledge/units/institutions/alfa-romeo.md",
+          "type": "institution",
+          "title": "阿尔发·罗密欧公司（Alfa Romeo）",
+          "en": "Alfa Romeo",
+          "aliases": [
+            "阿尔法·罗密欧公司（Alfa Romeo）",
+            "Alfa Romeo",
+            "阿尔法·罗密欧（Alfa Romeo）"
+          ],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Anti Design",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "anti-design",
+          "path": "03-knowledge/units/movements/anti-design.md",
+          "type": "movement",
+          "title": "反设计（Anti Design）",
+          "en": "Anti Design",
+          "aliases": [
+            "反设计（anti-design）",
+            "anti-design"
+          ],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "anti-design-2",
+          "path": "03-knowledge/units/terms/anti-design-2.md",
+          "type": "term",
+          "title": "反设计（anti-design）",
+          "en": "anti-design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Archetypes",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "archetypes-2",
+          "path": "03-knowledge/units/movements/archetypes-2.md",
+          "type": "movement",
+          "title": "原型主义（Archetypes）",
+          "en": "Archetypes",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "archetypes",
+          "path": "03-knowledge/units/terms/archetypes.md",
+          "type": "term",
+          "title": "建筑风格（Archetypes）",
+          "en": "Archetypes",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Art",
+      "types": [
+        "institution",
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "art",
+          "path": "03-knowledge/units/institutions/art.md",
+          "type": "institution",
+          "title": "艺术合作社（Art）",
+          "en": "Art",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "art-2",
+          "path": "03-knowledge/units/publications/art-2.md",
+          "type": "publication",
+          "title": "《艺术》（Art）",
+          "en": "Art",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "art-3",
+          "path": "03-knowledge/units/terms/art-3.md",
+          "type": "term",
+          "title": "艺术（art）",
+          "en": "art",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Art Center College of Design",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "art-center-college-of-design",
+          "path": "03-knowledge/units/institutions/art-center-college-of-design.md",
+          "type": "institution",
+          "title": "艺术中心设计学院（Art Center College of Design）",
+          "en": "Art Center College of Design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "art-center-college-of-design-3",
+          "path": "03-knowledge/units/works/art-center-college-of-design-3.md",
+          "type": "work",
+          "title": "洛杉矶艺术中心设计学院大楼（Art Center College of Design）",
+          "en": "Art Center College of Design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Art Nouveau",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "art-nouveau",
+          "path": "03-knowledge/units/movements/art-nouveau.md",
+          "type": "movement",
+          "title": "新艺术运动（Art Nouveau）",
+          "en": "Art Nouveau",
+          "aliases": [
+            "新艺术运动（ch11-movement-250）",
+            "ch11-movement-250",
+            "新艺术运动（ch13-movement-584）",
+            "ch13-movement-584",
+            "新艺术运动（ch25-movement-469）",
+            "ch25-movement-469",
+            "新艺术运动（ch29-movement-477）",
+            "ch29-movement-477"
+          ],
+          "sources": 27,
+          "relations": 8
+        },
+        {
+          "slug": "art-nouveau-2",
+          "path": "03-knowledge/units/publications/art-nouveau-2.md",
+          "type": "publication",
+          "title": "《新艺术》（Art Nouveau）",
+          "en": "Art Nouveau",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Arts and Crafts Movement",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "arts-and-crafts-movement",
+          "path": "03-knowledge/units/movements/arts-and-crafts-movement.md",
+          "type": "movement",
+          "title": "工艺美术运动（Arts and Crafts movement）",
+          "en": "Arts and Crafts Movement",
+          "aliases": [
+            "工艺美术运动（ch13-movement-583）",
+            "ch13-movement-583"
+          ],
+          "sources": 31,
+          "relations": 7
+        },
+        {
+          "slug": "arts-and-crafts-movement-2",
+          "path": "03-knowledge/units/terms/arts-and-crafts-movement-2.md",
+          "type": "term",
+          "title": "工艺美术运动（Arts and Crafts Movement）",
+          "en": "Arts and Crafts Movement",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Arusu",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "arusu",
+          "path": "03-knowledge/units/institutions/arusu.md",
+          "type": "institution",
+          "title": "Arusu",
+          "en": "Arusu",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "arusu-2",
+          "path": "03-knowledge/units/works/arusu-2.md",
+          "type": "work",
+          "title": "恩地孝四郎 Arusu 版欧洲文学译本装帧",
+          "en": "Arusu",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "ASME",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "asme-2",
+          "path": "03-knowledge/units/events/asme-2.md",
+          "type": "event",
+          "title": "1992 年 ASME 设计方法论会议",
+          "en": "ASME",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "asme",
+          "path": "03-knowledge/units/institutions/asme.md",
+          "type": "institution",
+          "title": "美国机械工程师学会（ASME）",
+          "en": "ASME",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Aspen Design Conference",
+      "types": [
+        "event",
+        "series"
+      ],
+      "items": [
+        {
+          "slug": "aspen-design-conference",
+          "path": "03-knowledge/units/events/aspen-design-conference.md",
+          "type": "event",
+          "title": "1961 年亚斯本设计研讨会（Aspen Design Conference）",
+          "en": "Aspen Design Conference",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "aspen-design-conference-2",
+          "path": "03-knowledge/units/series/aspen-design-conference-2.md",
+          "type": "series",
+          "title": "亚斯本设计研讨会（Aspen Design Conference）",
+          "en": "Aspen Design Conference",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "AT",
+      "types": [
+        "device",
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "at",
+          "path": "03-knowledge/units/devices/at.md",
+          "type": "device",
+          "title": "AT-2（DC2）客机",
+          "en": "AT",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "at-2",
+          "path": "03-knowledge/units/institutions/at-2.md",
+          "type": "institution",
+          "title": "美国电报电话公司（AT）",
+          "en": "AT",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "at-3",
+          "path": "03-knowledge/units/works/at-3.md",
+          "type": "work",
+          "title": "美国电报电话公司大厦（AT）",
+          "en": "AT",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "AUDAC",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "audac-2",
+          "path": "03-knowledge/units/events/audac-2.md",
+          "type": "event",
+          "title": "AUDAC 第一次展览",
+          "en": "AUDAC",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "audac",
+          "path": "03-knowledge/units/institutions/audac.md",
+          "type": "institution",
+          "title": "美国装饰艺术和手工艺联合会（AUDAC）",
+          "en": "AUDAC",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Audi A",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "audi-a",
+          "path": "03-knowledge/units/devices/audi-a.md",
+          "type": "device",
+          "title": "奥迪 A6 2.7T（Audi A）",
+          "en": "Audi A",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "audi-a-2",
+          "path": "03-knowledge/units/works/audi-a-2.md",
+          "type": "work",
+          "title": "奥迪 A6（Audi A）",
+          "en": "Audi A",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "automobile",
+      "types": [
+        "device",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "automobile-2",
+          "path": "03-knowledge/units/devices/automobile-2.md",
+          "type": "device",
+          "title": "汽车（automobile）",
+          "en": "automobile",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "automobile",
+          "path": "03-knowledge/units/terms/automobile.md",
+          "type": "term",
+          "title": "汽车（Automobile）",
+          "en": "Automobile",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Ballets Russes",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "ballets-russes-2",
+          "path": "03-knowledge/units/events/ballets-russes-2.md",
+          "type": "event",
+          "title": "1909 年俄国芭蕾舞团演出季（Ballets Russes）",
+          "en": "Ballets Russes",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ballets-russes",
+          "path": "03-knowledge/units/institutions/ballets-russes.md",
+          "type": "institution",
+          "title": "俄罗斯芭蕾舞团（Ballets Russes）",
+          "en": "Ballets Russes",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Baltars",
+      "types": [
+        "event",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "baltars-2",
+          "path": "03-knowledge/units/events/baltars-2.md",
+          "type": "event",
+          "title": "Baltars 瓷器车间创建",
+          "en": "Baltars",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "baltars",
+          "path": "03-knowledge/units/works/baltars.md",
+          "type": "work",
+          "title": "Baltars 现代陶瓷茶具与盘子",
+          "en": "Baltars",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Bank of England",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "bank-of-england",
+          "path": "03-knowledge/units/institutions/bank-of-england.md",
+          "type": "institution",
+          "title": "英国银行（Bank of England）",
+          "en": "Bank of England",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bank-of-england-2",
+          "path": "03-knowledge/units/works/bank-of-england-2.md",
+          "type": "work",
+          "title": "英国银行本部（Bank of England）",
+          "en": "Bank of England",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Baroque",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "baroque",
+          "path": "03-knowledge/units/movements/baroque.md",
+          "type": "movement",
+          "title": "巴罗克风格（Baroque）",
+          "en": "Baroque",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "baroque-2",
+          "path": "03-knowledge/units/terms/baroque-2.md",
+          "type": "term",
+          "title": "巴洛克（Baroque）",
+          "en": "Baroque",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Bauhaus",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "bauhaus-6",
+          "path": "03-knowledge/units/movements/bauhaus-6.md",
+          "type": "movement",
+          "title": "包豪斯（Bauhaus）",
+          "en": "Bauhaus",
+          "aliases": [
+            "包豪斯（ch37-institution-609）",
+            "ch37-institution-609",
+            "Bauhaus",
+            "包豪斯运动（Bauhaus movement）",
+            "Bauhaus movement",
+            "包豪斯运动（Bauhaus）"
+          ],
+          "sources": 51,
+          "relations": 11
+        },
+        {
+          "slug": "bauhaus-2",
+          "path": "03-knowledge/units/publications/bauhaus-2.md",
+          "type": "publication",
+          "title": "《包豪斯》（Bauhaus）",
+          "en": "Bauhaus",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Bauhaus-Light",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "bauhaus-light-2",
+          "path": "03-knowledge/units/publications/bauhaus-light-2.md",
+          "type": "publication",
+          "title": "《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）",
+          "en": "Bauhaus-Light",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bauhaus-light",
+          "path": "03-knowledge/units/works/bauhaus-light.md",
+          "type": "work",
+          "title": "包豪斯灯（Bauhaus-Light）",
+          "en": "Bauhaus-Light",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Bell Telephone",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "bell-telephone",
+          "path": "03-knowledge/units/institutions/bell-telephone.md",
+          "type": "institution",
+          "title": "贝尔电话公司（Bell Telephone）",
+          "en": "Bell Telephone",
+          "aliases": [
+            "贝尔电话公司（Bell Telephone Company）",
+            "Bell Telephone Company"
+          ],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "bell-telephone-2",
+          "path": "03-knowledge/units/works/bell-telephone-2.md",
+          "type": "work",
+          "title": "贝尔电话机（Bell telephone）",
+          "en": "Bell telephone",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Braun",
+      "types": [
+        "institution",
+        "symbol"
+      ],
+      "items": [
+        {
+          "slug": "braun",
+          "path": "03-knowledge/units/institutions/braun.md",
+          "type": "institution",
+          "title": "布劳恩公司（Braun）",
+          "en": "Braun",
+          "aliases": [],
+          "sources": 15,
+          "relations": 0
+        },
+        {
+          "slug": "braun-2",
+          "path": "03-knowledge/units/symbols/braun-2.md",
+          "type": "symbol",
+          "title": "布劳恩品牌（Braun）",
+          "en": "Braun",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Chrysler",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "chrysler",
+          "path": "03-knowledge/units/institutions/chrysler.md",
+          "type": "institution",
+          "title": "克莱斯勒汽车公司（Chrysler）",
+          "en": "Chrysler",
+          "aliases": [],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "chrysler-2",
+          "path": "03-knowledge/units/works/chrysler-2.md",
+          "type": "work",
+          "title": "克莱斯勒汽车（Chrysler）",
+          "en": "Chrysler",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Coca-Cola",
+      "types": [
+        "institution",
+        "symbol"
+      ],
+      "items": [
+        {
+          "slug": "coca-cola",
+          "path": "03-knowledge/units/institutions/coca-cola.md",
+          "type": "institution",
+          "title": "可口可乐公司（Coca-Cola）",
+          "en": "Coca-Cola",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "coca-cola-2",
+          "path": "03-knowledge/units/symbols/coca-cola-2.md",
+          "type": "symbol",
+          "title": "可口可乐品牌（Coca-Cola）",
+          "en": "Coca-Cola",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "computer",
+      "types": [
+        "device",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "computer-2",
+          "path": "03-knowledge/units/devices/computer-2.md",
+          "type": "device",
+          "title": "计算机（computer）",
+          "en": "computer",
+          "aliases": [],
+          "sources": 6,
+          "relations": 0
+        },
+        {
+          "slug": "computer-3",
+          "path": "03-knowledge/units/devices/computer-3.md",
+          "type": "device",
+          "title": "电脑（computer）",
+          "en": "computer",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "computer",
+          "path": "03-knowledge/units/publications/computer.md",
+          "type": "publication",
+          "title": "《Computer》",
+          "en": "Computer",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "computer-aided design",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "computer-aided-design-2",
+          "path": "03-knowledge/units/procedures/computer-aided-design-2.md",
+          "type": "procedure",
+          "title": "电脑辅助设计（computer-aided design）",
+          "en": "computer-aided design",
+          "aliases": [
+            "计算机辅助设计（computer aided design）",
+            "computer aided design"
+          ],
+          "sources": 9,
+          "relations": 0
+        },
+        {
+          "slug": "computer-aided-design",
+          "path": "03-knowledge/units/terms/computer-aided-design.md",
+          "type": "term",
+          "title": "CAD（computer-aided design）",
+          "en": "computer-aided design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Condé Nast",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "conde-nast-2",
+          "path": "03-knowledge/units/institutions/conde-nast-2.md",
+          "type": "institution",
+          "title": "康泰纳仕出版集团（Condé Nast）",
+          "en": "Condé Nast",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "conde-nast",
+          "path": "03-knowledge/units/persons/conde-nast.md",
+          "type": "person",
+          "title": "康泰·纳仕（Condé Nast）",
+          "en": "Condé Nast",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Conference on Design Methods",
+      "types": [
+        "event",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "conference-on-design-methods-2",
+          "path": "03-knowledge/units/events/conference-on-design-methods-2.md",
+          "type": "event",
+          "title": "设计方法会议（Conference on Design Methods）",
+          "en": "Conference on Design Methods",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "conference-on-design-methods",
+          "path": "03-knowledge/units/publications/conference-on-design-methods.md",
+          "type": "publication",
+          "title": "《Conference on Design Methods》",
+          "en": "Conference on Design Methods",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Consumer Society",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "consumer-society",
+          "path": "03-knowledge/units/publications/consumer-society.md",
+          "type": "publication",
+          "title": "《消费社会》（The Consumer Society: Myths and Structures）",
+          "en": "Consumer Society",
+          "aliases": [],
+          "sources": 3,
+          "relations": 1
+        },
+        {
+          "slug": "consumer-society-2",
+          "path": "03-knowledge/units/terms/consumer-society-2.md",
+          "type": "term",
+          "title": "消费社会（consumer society）",
+          "en": "consumer society",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Consumption",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "consumption",
+          "path": "03-knowledge/units/publications/consumption.md",
+          "type": "publication",
+          "title": "《消费、接受、趣味》（“Consumption, Reception, Taste”）",
+          "en": "Consumption",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "consumption-2",
+          "path": "03-knowledge/units/terms/consumption-2.md",
+          "type": "term",
+          "title": "消费（consumption）",
+          "en": "consumption",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "craftsmanship",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "craftsmanship-2",
+          "path": "03-knowledge/units/procedures/craftsmanship-2.md",
+          "type": "procedure",
+          "title": "手工技艺（craftsmanship）",
+          "en": "craftsmanship",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "craftsmanship",
+          "path": "03-knowledge/units/terms/craftsmanship.md",
+          "type": "term",
+          "title": "工艺（craftsmanship）",
+          "en": "craftsmanship",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Cult Object",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "cult-object-2",
+          "path": "03-knowledge/units/publications/cult-object-2.md",
+          "type": "publication",
+          "title": "《热门主题》（Cult Object）",
+          "en": "Cult Object",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "cult-object",
+          "path": "03-knowledge/units/terms/cult-object.md",
+          "type": "term",
+          "title": "邪典物（cult object）",
+          "en": "cult object",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Cultural Biography of Things",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "cultural-biography-of-things",
+          "path": "03-knowledge/units/publications/cultural-biography-of-things.md",
+          "type": "publication",
+          "title": "《物的文化传记》（“The Cultural Biography of Things”）",
+          "en": "Cultural Biography of Things",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "cultural-biography-of-things-2",
+          "path": "03-knowledge/units/terms/cultural-biography-of-things-2.md",
+          "type": "term",
+          "title": "物的文化传记（cultural biography of things）",
+          "en": "cultural biography of things",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "cultural studies",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "cultural-studies-3",
+          "path": "03-knowledge/units/movements/cultural-studies-3.md",
+          "type": "movement",
+          "title": "文化研究（cultural studies）",
+          "en": "cultural studies",
+          "aliases": [
+            "cultural studies"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "cultural-studies",
+          "path": "03-knowledge/units/publications/cultural-studies.md",
+          "type": "publication",
+          "title": "《文化研究》（Cultural Studies）",
+          "en": "Cultural Studies",
+          "aliases": [],
+          "sources": 8,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "degenerate art",
+      "types": [
+        "event",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "degenerate-art-2",
+          "path": "03-knowledge/units/events/degenerate-art-2.md",
+          "type": "event",
+          "title": "黑画展（degenerate art）",
+          "en": "degenerate art",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        },
+        {
+          "slug": "degenerate-art",
+          "path": "03-knowledge/units/terms/degenerate-art.md",
+          "type": "term",
+          "title": "堕落艺术（degenerate art）",
+          "en": "degenerate art",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Dekorative Schrift",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "dekorative-schrift-2",
+          "path": "03-knowledge/units/publications/dekorative-schrift-2.md",
+          "type": "publication",
+          "title": "艾克曼字体手册（Dekorative Schrift）",
+          "en": "Dekorative Schrift",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "dekorative-schrift",
+          "path": "03-knowledge/units/works/dekorative-schrift.md",
+          "type": "work",
+          "title": "艾克曼字体手册封面（Dekorative Schrift）",
+          "en": "Dekorative Schrift",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design",
+          "path": "03-knowledge/units/publications/design.md",
+          "type": "publication",
+          "title": "《Design:Science:Method》",
+          "en": "Design",
+          "aliases": [],
+          "sources": 12,
+          "relations": 0
+        },
+        {
+          "slug": "design-4",
+          "path": "03-knowledge/units/terms/design-4.md",
+          "type": "term",
+          "title": "设计（design）",
+          "en": "design",
+          "aliases": [
+            "迪扎因（design）",
+            "design"
+          ],
+          "sources": 7,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design and Culture",
+      "types": [
+        "event",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "design-and-culture-2",
+          "path": "03-knowledge/units/events/design-and-culture-2.md",
+          "type": "event",
+          "title": "《Design and Culture》创刊",
+          "en": "Design and Culture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-and-culture",
+          "path": "03-knowledge/units/publications/design-and-culture.md",
+          "type": "publication",
+          "title": "《Design and Culture》",
+          "en": "Design and Culture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Anthropology",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-anthropology",
+          "path": "03-knowledge/units/publications/design-anthropology.md",
+          "type": "publication",
+          "title": "《Design Anthropology: Object Culture in the 21st Century》",
+          "en": "Design Anthropology",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "design-anthropology-2",
+          "path": "03-knowledge/units/terms/design-anthropology-2.md",
+          "type": "term",
+          "title": "设计人类学（design anthropology）",
+          "en": "design anthropology",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Cognition",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-cognition",
+          "path": "03-knowledge/units/publications/design-cognition.md",
+          "type": "publication",
+          "title": "克罗斯 2001b 章节（Design Cognition）",
+          "en": "Design Cognition",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "design-cognition-2",
+          "path": "03-knowledge/units/terms/design-cognition-2.md",
+          "type": "term",
+          "title": "设计认知（design cognition）",
+          "en": "design cognition",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Expertise",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-expertise",
+          "path": "03-knowledge/units/publications/design-expertise.md",
+          "type": "publication",
+          "title": "《设计专长》（Design Expertise）",
+          "en": "Design Expertise",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "design-expertise-2",
+          "path": "03-knowledge/units/terms/design-expertise-2.md",
+          "type": "term",
+          "title": "设计专长（design expertise）",
+          "en": "design expertise",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design History Workshop Japan",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "design-history-workshop-japan-2",
+          "path": "03-knowledge/units/events/design-history-workshop-japan-2.md",
+          "type": "event",
+          "title": "日本设计史研究会成立（Design History Workshop Japan）",
+          "en": "Design History Workshop Japan",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-history-workshop-japan",
+          "path": "03-knowledge/units/institutions/design-history-workshop-japan.md",
+          "type": "institution",
+          "title": "日本设计史研究会（Design History Workshop Japan）",
+          "en": "Design History Workshop Japan",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Management",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-management-3",
+          "path": "03-knowledge/units/publications/design-management-3.md",
+          "type": "publication",
+          "title": "《设计管理》杂志（Design Management）",
+          "en": "Design Management",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-management",
+          "path": "03-knowledge/units/terms/design-management.md",
+          "type": "term",
+          "title": "设计管理（design management）",
+          "en": "design management",
+          "aliases": [
+            "design management"
+          ],
+          "sources": 5,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Method",
+      "types": [
+        "event",
+        "procedure",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "design-method-3",
+          "path": "03-knowledge/units/events/design-method-3.md",
+          "type": "event",
+          "title": "“The Design Method”会议",
+          "en": "Design Method",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-method-2",
+          "path": "03-knowledge/units/procedures/design-method-2.md",
+          "type": "procedure",
+          "title": "设计方法（design method）",
+          "en": "design method",
+          "aliases": [
+            "设计方法（2006-li-yanzu-foreign-design-classics-vol1-procedure-1072）",
+            "2006-li-yanzu-foreign-design-classics-vol1-procedure-1072"
+          ],
+          "sources": 7,
+          "relations": 0
+        },
+        {
+          "slug": "design-method",
+          "path": "03-knowledge/units/publications/design-method.md",
+          "type": "publication",
+          "title": "《The Design Method》",
+          "en": "Design Method",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "design methodology",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-methodology-2",
+          "path": "03-knowledge/units/procedures/design-methodology-2.md",
+          "type": "procedure",
+          "title": "设计方法学（design methodology）",
+          "en": "design methodology",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-methodology",
+          "path": "03-knowledge/units/terms/design-methodology.md",
+          "type": "term",
+          "title": "设计方法论（design methodology）",
+          "en": "design methodology",
+          "aliases": [
+            "设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）",
+            "2018-zhu-shuai-century-chinese-design-research-term-672"
+          ],
+          "sources": 7,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Methods",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-methods",
+          "path": "03-knowledge/units/publications/design-methods.md",
+          "type": "publication",
+          "title": "《设计方法：人类未来的种子》（Design Methods: Seeds of Human Futures）",
+          "en": "Design Methods",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "design-methods-2",
+          "path": "03-knowledge/units/terms/design-methods-2.md",
+          "type": "term",
+          "title": "设计方法（design methods）",
+          "en": "design methods",
+          "aliases": [
+            "设计方法（2018-zhu-shuai-century-chinese-design-research-term-671）",
+            "2018-zhu-shuai-century-chinese-design-research-term-671"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Participation",
+      "types": [
+        "event",
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-participation-3",
+          "path": "03-knowledge/units/events/design-participation-3.md",
+          "type": "event",
+          "title": "1971 年\"设计参与\"国际会议（Design Participation）",
+          "en": "Design Participation",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "design-participation",
+          "path": "03-knowledge/units/publications/design-participation.md",
+          "type": "publication",
+          "title": "《设计参与》（Design Participation）",
+          "en": "Design Participation",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "design-participation-2",
+          "path": "03-knowledge/units/terms/design-participation-2.md",
+          "type": "term",
+          "title": "设计参与（design participation）",
+          "en": "design participation",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "design process",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-process",
+          "path": "03-knowledge/units/procedures/design-process.md",
+          "type": "procedure",
+          "title": "设计过程（design process）",
+          "en": "design process",
+          "aliases": [],
+          "sources": 6,
+          "relations": 0
+        },
+        {
+          "slug": "design-process-2",
+          "path": "03-knowledge/units/terms/design-process-2.md",
+          "type": "term",
+          "title": "设计程序（design process）",
+          "en": "design process",
+          "aliases": [
+            "设计程序（2018-zhu-shuai-century-chinese-design-research-term-670）",
+            "2018-zhu-shuai-century-chinese-design-research-term-670"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Science",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "design-science",
+          "path": "03-knowledge/units/publications/design-science.md",
+          "type": "publication",
+          "title": "《Design Science》",
+          "en": "Design Science",
+          "aliases": [],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "design-science-2",
+          "path": "03-knowledge/units/terms/design-science-2.md",
+          "type": "term",
+          "title": "设计科学（design science）",
+          "en": "design science",
+          "aliases": [],
+          "sources": 4,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Design Studies",
+      "types": [
+        "publication",
+        "series"
+      ],
+      "items": [
+        {
+          "slug": "design-studies",
+          "path": "03-knowledge/units/publications/design-studies.md",
+          "type": "publication",
+          "title": "《Design Studies》",
+          "en": "Design Studies",
+          "aliases": [],
+          "sources": 16,
+          "relations": 0
+        },
+        {
+          "slug": "design-studies-2",
+          "path": "03-knowledge/units/series/design-studies-2.md",
+          "type": "series",
+          "title": "《Design Studies》“设计作为学科”系列论文",
+          "en": "Design Studies",
+          "aliases": [],
+          "sources": 13,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "DMWD",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "dmwd-2",
+          "path": "03-knowledge/units/events/dmwd-2.md",
+          "type": "event",
+          "title": "DMWD 成立",
+          "en": "DMWD",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "dmwd",
+          "path": "03-knowledge/units/institutions/dmwd.md",
+          "type": "institution",
+          "title": "海军部杂项武器发展董事局（DMWD）",
+          "en": "DMWD",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "documenta",
+      "types": [
+        "event",
+        "series"
+      ],
+      "items": [
+        {
+          "slug": "documenta-2",
+          "path": "03-knowledge/units/events/documenta-2.md",
+          "type": "event",
+          "title": "1955 年首届文件展（documenta）",
+          "en": "documenta",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "documenta",
+          "path": "03-knowledge/units/series/documenta.md",
+          "type": "series",
+          "title": "文件大展（Documenta）",
+          "en": "Documenta",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Douglas DC-2",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "douglas-dc",
+          "path": "03-knowledge/units/devices/douglas-dc.md",
+          "type": "device",
+          "title": "DC-2（Douglas DC）",
+          "en": "Douglas DC-2",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "dc",
+          "path": "03-knowledge/units/works/dc.md",
+          "type": "work",
+          "title": "道格拉斯 DC-2",
+          "en": "Douglas DC-2",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Duralex",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "duralex",
+          "path": "03-knowledge/units/institutions/duralex.md",
+          "type": "institution",
+          "title": "杜拉莱克斯（Duralex）",
+          "en": "Duralex",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "duralex-2",
+          "path": "03-knowledge/units/works/duralex-2.md",
+          "type": "work",
+          "title": "杜拉莱克斯杯（Duralex）",
+          "en": "Duralex",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Eames Lounge Chair",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "eames-lounge-chair-2",
+          "path": "03-knowledge/units/publications/eames-lounge-chair-2.md",
+          "type": "publication",
+          "title": "《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair）",
+          "en": "Eames Lounge Chair",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "eames-lounge-chair",
+          "path": "03-knowledge/units/works/eames-lounge-chair.md",
+          "type": "work",
+          "title": "伊姆斯躺椅（Eames Lounge Chair）",
+          "en": "Eames Lounge Chair",
+          "aliases": [
+            "伊姆斯躺椅（2002-wang-shouzhi-history-of-modern-design-work-2070）",
+            "2002-wang-shouzhi-history-of-modern-design-work-2070"
+          ],
+          "sources": 3,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Encoding",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "encoding",
+          "path": "03-knowledge/units/publications/encoding.md",
+          "type": "publication",
+          "title": "《编码，解码》（“Encoding, Decoding”）",
+          "en": "Encoding",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "encoding-2",
+          "path": "03-knowledge/units/terms/encoding-2.md",
+          "type": "term",
+          "title": "编码/解码（encoding/decoding）",
+          "en": "encoding",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Engineering Design",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "engineering-design",
+          "path": "03-knowledge/units/publications/engineering-design.md",
+          "type": "publication",
+          "title": "《Engineering Design》",
+          "en": "Engineering Design",
+          "aliases": [],
+          "sources": 4,
+          "relations": 1
+        },
+        {
+          "slug": "engineering-design-2",
+          "path": "03-knowledge/units/terms/engineering-design-2.md",
+          "type": "term",
+          "title": "工程设计（engineering design）",
+          "en": "engineering design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Forbidden City",
+      "types": [
+        "place",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "forbidden-city",
+          "path": "03-knowledge/units/places/forbidden-city.md",
+          "type": "place",
+          "title": "故宫（Forbidden City）",
+          "en": "Forbidden City",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "forbidden-city-2",
+          "path": "03-knowledge/units/works/forbidden-city-2.md",
+          "type": "work",
+          "title": "紫禁城（Forbidden City）",
+          "en": "Forbidden City",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Ford Ka",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "ford-ka",
+          "path": "03-knowledge/units/devices/ford-ka.md",
+          "type": "device",
+          "title": "福特 Ka（Ford Ka）",
+          "en": "Ford Ka",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ford-ka-2",
+          "path": "03-knowledge/units/works/ford-ka-2.md",
+          "type": "work",
+          "title": "Ka 型车（Ford Ka）",
+          "en": "Ford Ka",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "FORM",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "form",
+          "path": "03-knowledge/units/publications/form.md",
+          "type": "publication",
+          "title": "〈FORM/female FOLLOWS FUNCTION/male: Feminist Critiques of Design〉",
+          "en": "FORM",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "form-2",
+          "path": "03-knowledge/units/terms/form-2.md",
+          "type": "term",
+          "title": "形式（Form）",
+          "en": "Form",
+          "aliases": [
+            "形态（form）",
+            "form"
+          ],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Formes Utiles",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "formes-utiles-2",
+          "path": "03-knowledge/units/events/formes-utiles-2.md",
+          "type": "event",
+          "title": "1949 年实用形式组成立（Formes Utiles）",
+          "en": "Formes Utiles",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "formes-utiles",
+          "path": "03-knowledge/units/institutions/formes-utiles.md",
+          "type": "institution",
+          "title": "实用形式组（Formes Utiles）",
+          "en": "Formes Utiles",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Franz Schneider",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "franz-schneider-2",
+          "path": "03-knowledge/units/institutions/franz-schneider-2.md",
+          "type": "institution",
+          "title": "弗兰茨·施奈德公司（Franz Schneider）",
+          "en": "Franz Schneider",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "franz-schneider",
+          "path": "03-knowledge/units/persons/franz-schneider.md",
+          "type": "person",
+          "title": "弗朗茨·施耐德（Franz Schneider）",
+          "en": "Franz Schneider",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "functionalism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "functionalism",
+          "path": "03-knowledge/units/movements/functionalism.md",
+          "type": "movement",
+          "title": "功能主义（functionalism）",
+          "en": "functionalism",
+          "aliases": [
+            "功能主义（ch25-movement-464）",
+            "ch25-movement-464",
+            "功能主义（ch12-term-273）",
+            "ch12-term-273",
+            "功能主义（Functionalism）",
+            "Functionalism",
+            "functionalism"
+          ],
+          "sources": 33,
+          "relations": 0
+        },
+        {
+          "slug": "functionalism-3",
+          "path": "03-knowledge/units/terms/functionalism-3.md",
+          "type": "term",
+          "title": "机能主义（functionalism）",
+          "en": "functionalism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Gender",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "gender",
+          "path": "03-knowledge/units/publications/gender.md",
+          "type": "publication",
+          "title": "《Gender, Taste and Material Culture in Britain and North America, 1700-1830》",
+          "en": "Gender",
+          "aliases": [],
+          "sources": 2,
+          "relations": 2
+        },
+        {
+          "slug": "gender-2",
+          "path": "03-knowledge/units/terms/gender-2.md",
+          "type": "term",
+          "title": "社会性别（gender）",
+          "en": "gender",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "George Edmund Street",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "george-edmund-street-2",
+          "path": "03-knowledge/units/institutions/george-edmund-street-2.md",
+          "type": "institution",
+          "title": "乔治·斯特里特设计事务所（George Edmund Street）",
+          "en": "George Edmund Street",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "george-edmund-street",
+          "path": "03-knowledge/units/persons/george-edmund-street.md",
+          "type": "person",
+          "title": "乔治·斯特里特（George Edmund Street）",
+          "en": "George Edmund Street",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Gothic",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "gothic-2",
+          "path": "03-knowledge/units/movements/gothic-2.md",
+          "type": "movement",
+          "title": "哥特（Gothic）",
+          "en": "Gothic",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "gothic",
+          "path": "03-knowledge/units/terms/gothic.md",
+          "type": "term",
+          "title": "哥特式（Gothic）",
+          "en": "Gothic",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Graphic Design",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "graphic-design",
+          "path": "03-knowledge/units/publications/graphic-design.md",
+          "type": "publication",
+          "title": "《Graphic Design: A New History》",
+          "en": "Graphic Design",
+          "aliases": [],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "graphic-design-2",
+          "path": "03-knowledge/units/terms/graphic-design-2.md",
+          "type": "term",
+          "title": "平面设计（graphic design）",
+          "en": "graphic design",
+          "aliases": [
+            "graphic design",
+            "平面设计（ch20-term-096）",
+            "ch20-term-096"
+          ],
+          "sources": 8,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Helvetica",
+      "types": [
+        "symbol",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "helvetica-2",
+          "path": "03-knowledge/units/symbols/helvetica-2.md",
+          "type": "symbol",
+          "title": "赫维提卡体标志性字体形象（Helvetica）",
+          "en": "Helvetica",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "helvetica",
+          "path": "03-knowledge/units/works/helvetica.md",
+          "type": "work",
+          "title": "赫维提卡体（Helvetica）",
+          "en": "Helvetica",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Henry Kaiser",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "henry-kaiser-2",
+          "path": "03-knowledge/units/institutions/henry-kaiser-2.md",
+          "type": "institution",
+          "title": "亨利·凯泽工程公司（Henry Kaiser）",
+          "en": "Henry Kaiser",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "henry-kaiser",
+          "path": "03-knowledge/units/persons/henry-kaiser.md",
+          "type": "person",
+          "title": "亨利·凯泽（Henry Kaiser）",
+          "en": "Henry Kaiser",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "High Tech",
+      "types": [
+        "movement",
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "high-tech-3",
+          "path": "03-knowledge/units/movements/high-tech-3.md",
+          "type": "movement",
+          "title": "高科技风格（High Tech）",
+          "en": "High Tech",
+          "aliases": [
+            "High Tech",
+            "高科技风格（high-tech style）",
+            "high-tech style"
+          ],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "high-tech",
+          "path": "03-knowledge/units/publications/high-tech.md",
+          "type": "publication",
+          "title": "《高科技》（High Tech）",
+          "en": "High Tech",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        },
+        {
+          "slug": "high-tech-2",
+          "path": "03-knowledge/units/terms/high-tech-2.md",
+          "type": "term",
+          "title": "高技派（High-Tech）",
+          "en": "High-Tech",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "house style manual",
+      "types": [
+        "genre",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "house-style-manual-2",
+          "path": "03-knowledge/units/genres/house-style-manual-2.md",
+          "type": "genre",
+          "title": "设计手册（house style manual）",
+          "en": "house style manual",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "house-style-manual",
+          "path": "03-knowledge/units/publications/house-style-manual.md",
+          "type": "publication",
+          "title": "飞利浦 House Style Manual",
+          "en": "House Style Manual",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "IBM typewriter",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "ibm-typewriter",
+          "path": "03-knowledge/units/devices/ibm-typewriter.md",
+          "type": "device",
+          "title": "IBM 字球式电动打字机（IBM typewriter）",
+          "en": "IBM typewriter",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ibm-typewriter-2",
+          "path": "03-knowledge/units/works/ibm-typewriter-2.md",
+          "type": "work",
+          "title": "IBM 打字机（IBM typewriter）",
+          "en": "IBM typewriter",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Icograda",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "icograda-2",
+          "path": "03-knowledge/units/events/icograda-2.md",
+          "type": "event",
+          "title": "Icograda 年会",
+          "en": "Icograda",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "icograda",
+          "path": "03-knowledge/units/institutions/icograda.md",
+          "type": "institution",
+          "title": "国际平面设计社团联合会（Icograda）",
+          "en": "Icograda",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "ICSID",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "icsid-2",
+          "path": "03-knowledge/units/events/icsid-2.md",
+          "type": "event",
+          "title": "世界设计协会联合会成立（ICSID）",
+          "en": "ICSID",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "icsid",
+          "path": "03-knowledge/units/institutions/icsid.md",
+          "type": "institution",
+          "title": "世界工业设计学会联合会（ICSID）",
+          "en": "ICSID",
+          "aliases": [
+            "国际工业协会联合会（ICSID）",
+            "ICSID"
+          ],
+          "sources": 4,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Index",
+      "types": [
+        "genre",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "index-2",
+          "path": "03-knowledge/units/genres/index-2.md",
+          "type": "genre",
+          "title": "索引（Index）",
+          "en": "Index",
+          "aliases": [
+            "Index"
+          ],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "index",
+          "path": "03-knowledge/units/terms/index.md",
+          "type": "term",
+          "title": "指示符号（index）",
+          "en": "index",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Industrial Design",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "industrial-design",
+          "path": "03-knowledge/units/publications/industrial-design.md",
+          "type": "publication",
+          "title": "《工业设计》（Industrial Design）",
+          "en": "Industrial Design",
+          "aliases": [],
+          "sources": 11,
+          "relations": 2
+        },
+        {
+          "slug": "industrial-design-2",
+          "path": "03-knowledge/units/terms/industrial-design-2.md",
+          "type": "term",
+          "title": "工业设计（industrial design）",
+          "en": "industrial design",
+          "aliases": [
+            "industrial design",
+            "工业设计（ch20-term-095）",
+            "ch20-term-095"
+          ],
+          "sources": 13,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "industrial production",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "industrial-production",
+          "path": "03-knowledge/units/procedures/industrial-production.md",
+          "type": "procedure",
+          "title": "工业生产（industrial production）",
+          "en": "industrial production",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "industrial-production-3",
+          "path": "03-knowledge/units/terms/industrial-production-3.md",
+          "type": "term",
+          "title": "工业化生产（industrial production）",
+          "en": "industrial production",
+          "aliases": [
+            "industrial production"
+          ],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Intel micro-processor",
+      "types": [
+        "device",
+        "event"
+      ],
+      "items": [
+        {
+          "slug": "intel-micro-processor-2",
+          "path": "03-knowledge/units/devices/intel-micro-processor-2.md",
+          "type": "device",
+          "title": "因特尔首部微型处理机（Intel micro-processor）",
+          "en": "Intel micro-processor",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "intel-micro-processor",
+          "path": "03-knowledge/units/events/intel-micro-processor.md",
+          "type": "event",
+          "title": "1971 年第一部微型处理机（Intel micro-processor）",
+          "en": "Intel micro-processor",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Interior design",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "interior-design",
+          "path": "03-knowledge/units/procedures/interior-design.md",
+          "type": "procedure",
+          "title": "室内设计（Interior design）",
+          "en": "Interior design",
+          "aliases": [
+            "室内设计（ch29-term-232）",
+            "ch29-term-232",
+            "室内设计（interior design）",
+            "interior design"
+          ],
+          "sources": 13,
+          "relations": 0
+        },
+        {
+          "slug": "interior-design-2",
+          "path": "03-knowledge/units/terms/interior-design-2.md",
+          "type": "term",
+          "title": "室内设计（interior design）",
+          "en": "interior design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "International Style",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "international-style",
+          "path": "03-knowledge/units/movements/international-style.md",
+          "type": "movement",
+          "title": "国际风格（International Style）",
+          "en": "International Style",
+          "aliases": [],
+          "sources": 12,
+          "relations": 0
+        },
+        {
+          "slug": "international-style-2",
+          "path": "03-knowledge/units/terms/international-style-2.md",
+          "type": "term",
+          "title": "国际式（International Style）",
+          "en": "International Style",
+          "aliases": [
+            "国际式风格（International Style）",
+            "International Style",
+            "国际主义风格（International Style）"
+          ],
+          "sources": 5,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Jean Dupas",
+      "types": [
+        "person",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "jean-dupas",
+          "path": "03-knowledge/units/persons/jean-dupas.md",
+          "type": "person",
+          "title": "让·杜巴斯（Jean Dupas）",
+          "en": "Jean Dupas",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "jean-dupas-2",
+          "path": "03-knowledge/units/works/jean-dupas-2.md",
+          "type": "work",
+          "title": "1928 年两张法国海报（Jean Dupas）",
+          "en": "Jean Dupas",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "JIDA",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "jida",
+          "path": "03-knowledge/units/events/jida.md",
+          "type": "event",
+          "title": "日本工业设计协会成立（JIDA）",
+          "en": "JIDA",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "jida-2",
+          "path": "03-knowledge/units/institutions/jida-2.md",
+          "type": "institution",
+          "title": "日本工业设计师协会（JIDA）",
+          "en": "JIDA",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "John Hutchison",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "john-hutchison-2",
+          "path": "03-knowledge/units/institutions/john-hutchison-2.md",
+          "type": "institution",
+          "title": "约翰·饭奇逊建筑事务所（John Hutchison）",
+          "en": "John Hutchison",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "john-hutchison",
+          "path": "03-knowledge/units/persons/john-hutchison.md",
+          "type": "person",
+          "title": "约翰·饭奇逊（John Hutchison）",
+          "en": "John Hutchison",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Jugendstil",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "jugendstil",
+          "path": "03-knowledge/units/movements/jugendstil.md",
+          "type": "movement",
+          "title": "青年风格（Jugendstil）",
+          "en": "Jugendstil",
+          "aliases": [
+            "Jugendstil",
+            "青年风格（ch11-movement-251）",
+            "ch11-movement-251"
+          ],
+          "sources": 10,
+          "relations": 0
+        },
+        {
+          "slug": "jugendstil-2",
+          "path": "03-knowledge/units/terms/jugendstil-2.md",
+          "type": "term",
+          "title": "青春艺术风格（Jugendstil）",
+          "en": "Jugendstil",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Karakuri",
+      "types": [
+        "device",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "karakuri-2",
+          "path": "03-knowledge/units/devices/karakuri-2.md",
+          "type": "device",
+          "title": "司茶木偶（Karakuri）",
+          "en": "Karakuri",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "karakuri",
+          "path": "03-knowledge/units/terms/karakuri.md",
+          "type": "term",
+          "title": "自动装置（Karakuri）",
+          "en": "Karakuri",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "La Pavoni",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "la-pavoni",
+          "path": "03-knowledge/units/institutions/la-pavoni.md",
+          "type": "institution",
+          "title": "拉帕沃尼公司（La Pavoni）",
+          "en": "La Pavoni",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "la-pavoni-2",
+          "path": "03-knowledge/units/works/la-pavoni-2.md",
+          "type": "work",
+          "title": "帕沃尼咖啡机（La Pavoni）",
+          "en": "La Pavoni",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Larousse",
+      "types": [
+        "institution",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "larousse",
+          "path": "03-knowledge/units/institutions/larousse.md",
+          "type": "institution",
+          "title": "拉鲁斯出版社（Larousse）",
+          "en": "Larousse",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "larousse-2",
+          "path": "03-knowledge/units/publications/larousse-2.md",
+          "type": "publication",
+          "title": "《拉罗斯百科全书》（Larousse）",
+          "en": "Larousse",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "lecture",
+      "types": [
+        "genre",
+        "procedure"
+      ],
+      "items": [
+        {
+          "slug": "lecture-2",
+          "path": "03-knowledge/units/genres/lecture-2.md",
+          "type": "genre",
+          "title": "演讲（lecture）",
+          "en": "lecture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "lecture",
+          "path": "03-knowledge/units/procedures/lecture.md",
+          "type": "procedure",
+          "title": "讲座—研讨—辅导制（lecture, seminar and tutorial）",
+          "en": "lecture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "L'Esprit Nouveau",
+      "types": [
+        "movement",
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "l-esprit-nouveau-3",
+          "path": "03-knowledge/units/movements/l-esprit-nouveau-3.md",
+          "type": "movement",
+          "title": "新精神运动（L'Esprit Nouveau）",
+          "en": "L'Esprit Nouveau",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "l-esprit-nouveau",
+          "path": "03-knowledge/units/publications/l-esprit-nouveau.md",
+          "type": "publication",
+          "title": "《新精神》（L'Esprit Nouveau）",
+          "en": "L'Esprit Nouveau",
+          "aliases": [
+            "《新精神》（ch25-publication-199）",
+            "ch25-publication-199"
+          ],
+          "sources": 5,
+          "relations": 2
+        },
+        {
+          "slug": "l-esprit-nouveau-2",
+          "path": "03-knowledge/units/terms/l-esprit-nouveau-2.md",
+          "type": "term",
+          "title": "新精神（L'Esprit Nouveau）",
+          "en": "L'Esprit Nouveau",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Limoges",
+      "types": [
+        "institution",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "limoges",
+          "path": "03-knowledge/units/institutions/limoges.md",
+          "type": "institution",
+          "title": "李蒙日官窑（Limoges）",
+          "en": "Limoges",
+          "aliases": [
+            "里莫日陶瓷工厂（Limoges）",
+            "Limoges"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "limoges-2",
+          "path": "03-knowledge/units/places/limoges-2.md",
+          "type": "place",
+          "title": "李蒙日（Limoges）",
+          "en": "Limoges",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Lord",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "lord",
+          "path": "03-knowledge/units/institutions/lord.md",
+          "type": "institution",
+          "title": "洛德与泰勒时装公司（Lord）",
+          "en": "Lord",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "lord-2",
+          "path": "03-knowledge/units/works/lord-2.md",
+          "type": "work",
+          "title": "洛德与泰勒时装店（Lord）",
+          "en": "Lord",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Lucky Strike",
+      "types": [
+        "person",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "lucky-strike-2",
+          "path": "03-knowledge/units/persons/lucky-strike-2.md",
+          "type": "person",
+          "title": "鲁基·斯特里克（Lucky Strike）",
+          "en": "Lucky Strike",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "lucky-strike",
+          "path": "03-knowledge/units/works/lucky-strike.md",
+          "type": "work",
+          "title": "幸运香烟包装（Lucky Strike）",
+          "en": "Lucky Strike",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Lyonel Feininger",
+      "types": [
+        "person",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "lyonel-feininger",
+          "path": "03-knowledge/units/persons/lyonel-feininger.md",
+          "type": "person",
+          "title": "里昂·费宁格（Lyonel Feininger）",
+          "en": "Lyonel Feininger",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "lyonel-feininger-2",
+          "path": "03-knowledge/units/publications/lyonel-feininger-2.md",
+          "type": "publication",
+          "title": "《费宁格》（Lyonel Feininger）",
+          "en": "Lyonel Feininger",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Machine Art",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "machine-art",
+          "path": "03-knowledge/units/publications/machine-art.md",
+          "type": "publication",
+          "title": "《机械艺术》（Machine Art）",
+          "en": "Machine Art",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "machine-art-2",
+          "path": "03-knowledge/units/terms/machine-art-2.md",
+          "type": "term",
+          "title": "机器艺术（machine art）",
+          "en": "machine art",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Macintosh",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "macintosh",
+          "path": "03-knowledge/units/devices/macintosh.md",
+          "type": "device",
+          "title": "苹果 Macintosh 电脑",
+          "en": "Macintosh",
+          "aliases": [
+            "苹果 Macintosh",
+            "Macintosh"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "macintosh-2",
+          "path": "03-knowledge/units/works/macintosh-2.md",
+          "type": "work",
+          "title": "麦金塔电脑（Macintosh）",
+          "en": "Macintosh",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "marketing",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "marketing-2",
+          "path": "03-knowledge/units/procedures/marketing-2.md",
+          "type": "procedure",
+          "title": "营销（marketing）",
+          "en": "marketing",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "marketing",
+          "path": "03-knowledge/units/terms/marketing.md",
+          "type": "term",
+          "title": "市场营销（marketing）",
+          "en": "marketing",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Memphis",
+      "types": [
+        "institution",
+        "movement"
+      ],
+      "items": [
+        {
+          "slug": "memphis",
+          "path": "03-knowledge/units/institutions/memphis.md",
+          "type": "institution",
+          "title": "孟菲斯集团（Memphis）",
+          "en": "Memphis",
+          "aliases": [],
+          "sources": 8,
+          "relations": 0
+        },
+        {
+          "slug": "memphis-2",
+          "path": "03-knowledge/units/movements/memphis-2.md",
+          "type": "movement",
+          "title": "孟菲斯（Memphis）",
+          "en": "Memphis",
+          "aliases": [],
+          "sources": 4,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Metabolism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "metabolism-2",
+          "path": "03-knowledge/units/movements/metabolism-2.md",
+          "type": "movement",
+          "title": "新陈代谢运动（Metabolism）",
+          "en": "Metabolism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "metabolism",
+          "path": "03-knowledge/units/terms/metabolism.md",
+          "type": "term",
+          "title": "新陈代谢（Metabolism）",
+          "en": "Metabolism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "microprocessor",
+      "types": [
+        "device",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "microprocessor",
+          "path": "03-knowledge/units/devices/microprocessor.md",
+          "type": "device",
+          "title": "微处理器（microprocessor）",
+          "en": "microprocessor",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "micro-processor",
+          "path": "03-knowledge/units/terms/micro-processor.md",
+          "type": "term",
+          "title": "微型处理机（micro-processor）",
+          "en": "micro-processor",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Minimalism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "minimalism",
+          "path": "03-knowledge/units/movements/minimalism.md",
+          "type": "movement",
+          "title": "减少主义（Minimalism）",
+          "en": "Minimalism",
+          "aliases": [
+            "Minimalism",
+            "减少风格（minimalism）",
+            "minimalism",
+            "减少主义（Reductionism）",
+            "Reductionism"
+          ],
+          "sources": 9,
+          "relations": 0
+        },
+        {
+          "slug": "minimalism-3",
+          "path": "03-knowledge/units/terms/minimalism-3.md",
+          "type": "term",
+          "title": "极少主义（Minimalism）",
+          "en": "Minimalism",
+          "aliases": [
+            "极简抽象主义（minimalism）",
+            "minimalism"
+          ],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "MIT",
+      "types": [
+        "event",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "mit-2",
+          "path": "03-knowledge/units/events/mit-2.md",
+          "type": "event",
+          "title": "1999 年 MIT 设计思维研究会议",
+          "en": "MIT",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "mit",
+          "path": "03-knowledge/units/places/mit.md",
+          "type": "place",
+          "title": "麻省理工学院（MIT）",
+          "en": "MIT",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "monograph",
+      "types": [
+        "genre",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "monograph",
+          "path": "03-knowledge/units/genres/monograph.md",
+          "type": "genre",
+          "title": "专著（monograph）",
+          "en": "monograph",
+          "aliases": [
+            "专著（2018-zhu-shuai-century-chinese-design-research-genre-525）",
+            "2018-zhu-shuai-century-chinese-design-research-genre-525"
+          ],
+          "sources": 13,
+          "relations": 0
+        },
+        {
+          "slug": "monograph-2",
+          "path": "03-knowledge/units/terms/monograph-2.md",
+          "type": "term",
+          "title": "专论（monograph）",
+          "en": "monograph",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "NDRC",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "ndrc-2",
+          "path": "03-knowledge/units/events/ndrc-2.md",
+          "type": "event",
+          "title": "NDRC 成立",
+          "en": "NDRC",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ndrc",
+          "path": "03-knowledge/units/institutions/ndrc.md",
+          "type": "institution",
+          "title": "国家发展改革委员会（NDRC）",
+          "en": "NDRC",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "New Architecture",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "new-architecture",
+          "path": "03-knowledge/units/movements/new-architecture.md",
+          "type": "movement",
+          "title": "新建筑运动（New Architecture）",
+          "en": "New Architecture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "new-architecture-2",
+          "path": "03-knowledge/units/terms/new-architecture-2.md",
+          "type": "term",
+          "title": "新建筑（new architecture）",
+          "en": "new architecture",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "new cultural history",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "new-cultural-history-2",
+          "path": "03-knowledge/units/movements/new-cultural-history-2.md",
+          "type": "movement",
+          "title": "新文化史（new cultural history）",
+          "en": "new cultural history",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "new-cultural-history",
+          "path": "03-knowledge/units/publications/new-cultural-history.md",
+          "type": "publication",
+          "title": "《新文化史》（The New Cultural History）",
+          "en": "New Cultural History",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "New Deal",
+      "types": [
+        "event",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "new-deal-2",
+          "path": "03-knowledge/units/events/new-deal-2.md",
+          "type": "event",
+          "title": "1933 年罗斯福新政启动（New Deal）",
+          "en": "New Deal",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "new-deal",
+          "path": "03-knowledge/units/terms/new-deal.md",
+          "type": "term",
+          "title": "新政（New Deal）",
+          "en": "New Deal",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "New York Times",
+      "types": [
+        "institution",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "new-york-times",
+          "path": "03-knowledge/units/institutions/new-york-times.md",
+          "type": "institution",
+          "title": "纽约时报（New York Times）",
+          "en": "New York Times",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "new-york-times-2",
+          "path": "03-knowledge/units/publications/new-york-times-2.md",
+          "type": "publication",
+          "title": "《纽约时报》（New York Times）",
+          "en": "New York Times",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Nikke",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "nikke",
+          "path": "03-knowledge/units/institutions/nikke.md",
+          "type": "institution",
+          "title": "日本毛织股份有限公司（Nikke）",
+          "en": "Nikke",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "nikke-2",
+          "path": "03-knowledge/units/works/nikke-2.md",
+          "type": "work",
+          "title": "冈山义八郎 日本毛织（Nikke）羊毛产品海报",
+          "en": "Nikke",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Non-Material Society",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "non-material-society",
+          "path": "03-knowledge/units/publications/non-material-society.md",
+          "type": "publication",
+          "title": "《非物质社会——后工业世界的设计、文化与技术》（Non-Material Society）",
+          "en": "Non-Material Society",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "non-material-society-2",
+          "path": "03-knowledge/units/terms/non-material-society-2.md",
+          "type": "term",
+          "title": "非物质社会 / 非物质性（non-material society）",
+          "en": "non-material society",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Noten",
+      "types": [
+        "event",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "noten-2",
+          "path": "03-knowledge/units/events/noten-2.md",
+          "type": "event",
+          "title": "诺滕（Noten）年度展览创办",
+          "en": "Noten",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "noten",
+          "path": "03-knowledge/units/terms/noten.md",
+          "type": "term",
+          "title": "帝国博览会、诺滕（Noten）年度展览",
+          "en": "Noten",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "NS",
+      "types": [
+        "infrastructure",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "ns-2",
+          "path": "03-knowledge/units/infrastructures/ns-2.md",
+          "type": "infrastructure",
+          "title": "荷兰国家铁路系统（NS）",
+          "en": "NS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ns",
+          "path": "03-knowledge/units/institutions/ns.md",
+          "type": "institution",
+          "title": "荷兰国家铁路公司（NS）",
+          "en": "NS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "NSU",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "nsu",
+          "path": "03-knowledge/units/institutions/nsu.md",
+          "type": "institution",
+          "title": "NSU 联合公司",
+          "en": "NSU",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "nsu-2",
+          "path": "03-knowledge/units/works/nsu-2.md",
+          "type": "work",
+          "title": "NSU 楔形汽车",
+          "en": "NSU",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Offenbach",
+      "types": [
+        "institution",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "offenbach",
+          "path": "03-knowledge/units/institutions/offenbach.md",
+          "type": "institution",
+          "title": "奥芬巴赫造型艺术学院（Offenbach）",
+          "en": "Offenbach",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "offenbach-2",
+          "path": "03-knowledge/units/places/offenbach-2.md",
+          "type": "place",
+          "title": "奥芬巴赫（Offenbach）",
+          "en": "Offenbach",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Olivetti",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "olivetti-3",
+          "path": "03-knowledge/units/publications/olivetti-3.md",
+          "type": "publication",
+          "title": "《奥里维蒂》（Olivetti）",
+          "en": "Olivetti",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        },
+        {
+          "slug": "olivetti-2",
+          "path": "03-knowledge/units/works/olivetti-2.md",
+          "type": "work",
+          "title": "奥利弗蒂打字机（Olivetti）",
+          "en": "Olivetti",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "optimization",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "optimization",
+          "path": "03-knowledge/units/procedures/optimization.md",
+          "type": "procedure",
+          "title": "最优化方法（optimization）",
+          "en": "optimization",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "optimization-2",
+          "path": "03-knowledge/units/terms/optimization-2.md",
+          "type": "term",
+          "title": "最优化（optimization）",
+          "en": "optimization",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "OSRD",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "osrd-2",
+          "path": "03-knowledge/units/events/osrd-2.md",
+          "type": "event",
+          "title": "OSRD 成立",
+          "en": "OSRD",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "osrd",
+          "path": "03-knowledge/units/institutions/osrd.md",
+          "type": "institution",
+          "title": "科学研究与发展局（OSRD）",
+          "en": "OSRD",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "past",
+      "types": [
+        "period",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "past-2",
+          "path": "03-knowledge/units/periods/past-2.md",
+          "type": "period",
+          "title": "过去 15 年（past）",
+          "en": "past",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "past",
+          "path": "03-knowledge/units/publications/past.md",
+          "type": "publication",
+          "title": "《Past, Present and Future: The Public Value of the Social Sciences and Humanities》",
+          "en": "Past",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Pfaff",
+      "types": [
+        "device",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "pfaff-2",
+          "path": "03-knowledge/units/devices/pfaff-2.md",
+          "type": "device",
+          "title": "法夫缝纫机（Pfaff）",
+          "en": "Pfaff",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "pfaff",
+          "path": "03-knowledge/units/institutions/pfaff.md",
+          "type": "institution",
+          "title": "法夫公司（Pfaff）",
+          "en": "Pfaff",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "P H",
+      "types": [
+        "person",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "p-h",
+          "path": "03-knowledge/units/persons/p-h.md",
+          "type": "person",
+          "title": "P H 莱文",
+          "en": "P H",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "ph",
+          "path": "03-knowledge/units/works/ph.md",
+          "type": "work",
+          "title": "PH4-3 台灯",
+          "en": "PH",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Philips",
+      "types": [
+        "institution",
+        "publication",
+        "symbol"
+      ],
+      "items": [
+        {
+          "slug": "philips",
+          "path": "03-knowledge/units/institutions/philips.md",
+          "type": "institution",
+          "title": "飞利浦公司（Philips）",
+          "en": "Philips",
+          "aliases": [],
+          "sources": 8,
+          "relations": 2
+        },
+        {
+          "slug": "philips-2",
+          "path": "03-knowledge/units/publications/philips-2.md",
+          "type": "publication",
+          "title": "《飞利浦公司：设计的企业管理研究》（Philips）",
+          "en": "Philips",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "philips-3",
+          "path": "03-knowledge/units/symbols/philips-3.md",
+          "type": "symbol",
+          "title": "飞利浦品牌（Philips）",
+          "en": "Philips",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Pininfarina",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "pininfarina-2",
+          "path": "03-knowledge/units/institutions/pininfarina-2.md",
+          "type": "institution",
+          "title": "皮尼尼法里纳（Pininfarina）",
+          "en": "Pininfarina",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "pininfarina",
+          "path": "03-knowledge/units/persons/pininfarina.md",
+          "type": "person",
+          "title": "平尼法利纳（Pininfarina）",
+          "en": "Pininfarina",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Pop design",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "pop-design",
+          "path": "03-knowledge/units/movements/pop-design.md",
+          "type": "movement",
+          "title": "波普设计运动（Pop design）",
+          "en": "Pop design",
+          "aliases": [
+            "波普设计（Pop Design）",
+            "Pop Design"
+          ],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "pop-design-2",
+          "path": "03-knowledge/units/terms/pop-design-2.md",
+          "type": "term",
+          "title": "波普设计（Pop design）",
+          "en": "Pop design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Porsche",
+      "types": [
+        "device",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "porsche-2",
+          "path": "03-knowledge/units/devices/porsche-2.md",
+          "type": "device",
+          "title": "保时捷赛车（Porsche）",
+          "en": "Porsche",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "porsche",
+          "path": "03-knowledge/units/institutions/porsche.md",
+          "type": "institution",
+          "title": "保时捷公司（Porsche）",
+          "en": "Porsche",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Postmodern design",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "postmodern-design",
+          "path": "03-knowledge/units/movements/postmodern-design.md",
+          "type": "movement",
+          "title": "后现代设计（Postmodern design）",
+          "en": "Postmodern design",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "postmodern-design-2",
+          "path": "03-knowledge/units/terms/postmodern-design-2.md",
+          "type": "term",
+          "title": "后现代设计（postmodern design）",
+          "en": "postmodern design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "postmodernism",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "postmodernism",
+          "path": "03-knowledge/units/movements/postmodernism.md",
+          "type": "movement",
+          "title": "后现代主义（postmodernism）",
+          "en": "postmodernism",
+          "aliases": [
+            "后现代主义（Post-Modernism）",
+            "Post-Modernism",
+            "postmodernism"
+          ],
+          "sources": 30,
+          "relations": 0
+        },
+        {
+          "slug": "post-modernism",
+          "path": "03-knowledge/units/publications/post-modernism.md",
+          "type": "publication",
+          "title": "《后现代主义》（Post Modernism）",
+          "en": "Post Modernism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Product Design",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "product-design",
+          "path": "03-knowledge/units/publications/product-design.md",
+          "type": "publication",
+          "title": "《产品设计：基础与方法》（Product Design: Fundamentals and Methods）",
+          "en": "Product Design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "product-design-2",
+          "path": "03-knowledge/units/terms/product-design-2.md",
+          "type": "term",
+          "title": "产品造型（product design）",
+          "en": "product design",
+          "aliases": [
+            "产品设计（product design）",
+            "product design"
+          ],
+          "sources": 4,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Public Sphere",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "public-sphere",
+          "path": "03-knowledge/units/publications/public-sphere.md",
+          "type": "publication",
+          "title": "《公共领域》（“The Public Sphere”）",
+          "en": "Public Sphere",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "public-sphere-2",
+          "path": "03-knowledge/units/terms/public-sphere-2.md",
+          "type": "term",
+          "title": "公共领域（public sphere）",
+          "en": "public sphere",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Qing dynasty",
+      "types": [
+        "period",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "qing-dynasty-2",
+          "path": "03-knowledge/units/periods/qing-dynasty-2.md",
+          "type": "period",
+          "title": "清代（Qing dynasty）",
+          "en": "Qing dynasty",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "qing-dynasty",
+          "path": "03-knowledge/units/terms/qing-dynasty.md",
+          "type": "term",
+          "title": "清王朝（Qing dynasty）",
+          "en": "Qing dynasty",
+          "aliases": [],
+          "sources": 3,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Rationalism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "rationalism-2",
+          "path": "03-knowledge/units/movements/rationalism-2.md",
+          "type": "movement",
+          "title": "理性主义（rationalism）",
+          "en": "Rationalism",
+          "aliases": [
+            "rationalism",
+            "理性主义（ch33-movement-160）",
+            "ch33-movement-160"
+          ],
+          "sources": 11,
+          "relations": 0
+        },
+        {
+          "slug": "rationalism",
+          "path": "03-knowledge/units/terms/rationalism.md",
+          "type": "term",
+          "title": "理性主义 / 实证主义（rationalism）",
+          "en": "rationalism",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "rationalization",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "rationalization-2",
+          "path": "03-knowledge/units/procedures/rationalization-2.md",
+          "type": "procedure",
+          "title": "理性化方法（rationalization）",
+          "en": "rationalization",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "rationalization",
+          "path": "03-knowledge/units/terms/rationalization.md",
+          "type": "term",
+          "title": "合理化（Rationalization）",
+          "en": "Rationalization",
+          "aliases": [],
+          "sources": 4,
+          "relations": 2
+        }
+      ]
+    },
+    {
+      "name_en": "Renaissance",
+      "types": [
+        "movement",
+        "period"
+      ],
+      "items": [
+        {
+          "slug": "renaissance-2",
+          "path": "03-knowledge/units/movements/renaissance-2.md",
+          "type": "movement",
+          "title": "文艺复兴式（Renaissance）",
+          "en": "Renaissance",
+          "aliases": [
+            "文艺复兴式（ch14-movement-567）",
+            "ch14-movement-567"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "renaissance",
+          "path": "03-knowledge/units/periods/renaissance.md",
+          "type": "period",
+          "title": "文艺复兴时期（Renaissance）",
+          "en": "Renaissance",
+          "aliases": [],
+          "sources": 7,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "retro",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "retro-2",
+          "path": "03-knowledge/units/movements/retro-2.md",
+          "type": "movement",
+          "title": "复古风格（retro）",
+          "en": "retro",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "retro",
+          "path": "03-knowledge/units/publications/retro.md",
+          "type": "publication",
+          "title": "《复古：复兴的文化》（Retro: The Culture of Revival）",
+          "en": "Retro",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Romanticism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "romanticism",
+          "path": "03-knowledge/units/movements/romanticism.md",
+          "type": "movement",
+          "title": "浪漫主义 / 理性主义（Romanticism）",
+          "en": "Romanticism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "romanticism-2",
+          "path": "03-knowledge/units/terms/romanticism-2.md",
+          "type": "term",
+          "title": "浪漫主义（Romanticism）",
+          "en": "Romanticism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Rosenthal",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "rosenthal-2",
+          "path": "03-knowledge/units/institutions/rosenthal-2.md",
+          "type": "institution",
+          "title": "罗森塔尔（Rosenthal）",
+          "en": "Rosenthal",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "rosenthal",
+          "path": "03-knowledge/units/works/rosenthal.md",
+          "type": "work",
+          "title": "罗维 2000 系列餐具（Rosenthal）",
+          "en": "Rosenthal",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Sapporo",
+      "types": [
+        "institution",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "sapporo",
+          "path": "03-knowledge/units/institutions/sapporo.md",
+          "type": "institution",
+          "title": "三宝乐啤酒（Sapporo）",
+          "en": "Sapporo",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "sapporo-2",
+          "path": "03-knowledge/units/places/sapporo-2.md",
+          "type": "place",
+          "title": "札幌（Sapporo）",
+          "en": "Sapporo",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Scandinavian design",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "scandinavian-design-2",
+          "path": "03-knowledge/units/movements/scandinavian-design-2.md",
+          "type": "movement",
+          "title": "斯堪的纳维亚设计（Scandinavian design）",
+          "en": "Scandinavian design",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "scandinavian-design",
+          "path": "03-knowledge/units/publications/scandinavian-design.md",
+          "type": "publication",
+          "title": "《Scandinavian Design: Alternative Histories》",
+          "en": "Scandinavian Design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Sciences of the Artificial",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "sciences-of-the-artificial",
+          "path": "03-knowledge/units/publications/sciences-of-the-artificial.md",
+          "type": "publication",
+          "title": "《The Sciences of the Artificial》",
+          "en": "Sciences of the Artificial",
+          "aliases": [],
+          "sources": 7,
+          "relations": 0
+        },
+        {
+          "slug": "sciences-of-the-artificial-2",
+          "path": "03-knowledge/units/terms/sciences-of-the-artificial-2.md",
+          "type": "term",
+          "title": "人工科学（sciences of the artificial）",
+          "en": "sciences of the artificial",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Scientific management",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "scientific-management",
+          "path": "03-knowledge/units/procedures/scientific-management.md",
+          "type": "procedure",
+          "title": "科学管理（Scientific management）",
+          "en": "Scientific management",
+          "aliases": [],
+          "sources": 4,
+          "relations": 2
+        },
+        {
+          "slug": "scientific-management-2",
+          "path": "03-knowledge/units/terms/scientific-management-2.md",
+          "type": "term",
+          "title": "科学管理（scientific management）",
+          "en": "scientific management",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Secession",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "secession-2",
+          "path": "03-knowledge/units/movements/secession-2.md",
+          "type": "movement",
+          "title": "脱离派（Secession）",
+          "en": "Secession",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "secession",
+          "path": "03-knowledge/units/terms/secession.md",
+          "type": "term",
+          "title": "分离派（Secession，运动/学派义）",
+          "en": "Secession",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Sevres",
+      "types": [
+        "institution",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "sevres",
+          "path": "03-knowledge/units/institutions/sevres.md",
+          "type": "institution",
+          "title": "西维尔官窑（Sevres）",
+          "en": "Sevres",
+          "aliases": [
+            "西维尔陶瓷工厂（Sevres）",
+            "Sevres"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "sevres-2",
+          "path": "03-knowledge/units/places/sevres-2.md",
+          "type": "place",
+          "title": "西维尔（Sevres）",
+          "en": "Sevres",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "socio-design",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "socio-design-2",
+          "path": "03-knowledge/units/procedures/socio-design-2.md",
+          "type": "procedure",
+          "title": "社会设计（socio-design）",
+          "en": "socio-design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "socio-design",
+          "path": "03-knowledge/units/terms/socio-design.md",
+          "type": "term",
+          "title": "社会设计（Socio-design）",
+          "en": "Socio-design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "SONY",
+      "types": [
+        "institution",
+        "symbol"
+      ],
+      "items": [
+        {
+          "slug": "sony-2",
+          "path": "03-knowledge/units/institutions/sony-2.md",
+          "type": "institution",
+          "title": "索尼公司（SONY）",
+          "en": "SONY",
+          "aliases": [
+            "索尼电器公司（Sony）",
+            "Sony"
+          ],
+          "sources": 5,
+          "relations": 0
+        },
+        {
+          "slug": "sony-3",
+          "path": "03-knowledge/units/symbols/sony-3.md",
+          "type": "symbol",
+          "title": "索尼品牌标志（SONY）",
+          "en": "SONY",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "standardization",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "standardization-2",
+          "path": "03-knowledge/units/procedures/standardization-2.md",
+          "type": "procedure",
+          "title": "标准化（standardization）",
+          "en": "standardization",
+          "aliases": [
+            "标准化（ch37-procedure-964）",
+            "ch37-procedure-964"
+          ],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "standardization",
+          "path": "03-knowledge/units/terms/standardization.md",
+          "type": "term",
+          "title": "标准化（Standardization）",
+          "en": "Standardization",
+          "aliases": [
+            "标准化（ch08-term-282）",
+            "ch08-term-282",
+            "标准化（ch11-term-019）",
+            "ch11-term-019",
+            "标准化（ch25-term-305）",
+            "ch25-term-305",
+            "标准化（ch37-term-837）",
+            "ch37-term-837"
+          ],
+          "sources": 21,
+          "relations": 3
+        }
+      ]
+    },
+    {
+      "name_en": "Streamlining",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "streamlined-design",
+          "path": "03-knowledge/units/movements/streamlined-design.md",
+          "type": "movement",
+          "title": "流线型设计（streamlining）",
+          "en": "Streamlining",
+          "aliases": [
+            "流线型（streamlining）",
+            "streamlining"
+          ],
+          "sources": 16,
+          "relations": 9
+        },
+        {
+          "slug": "streamlining",
+          "path": "03-knowledge/units/terms/streamlining.md",
+          "type": "term",
+          "title": "流线形（streamlining）",
+          "en": "streamlining",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Strøget",
+      "types": [
+        "infrastructure",
+        "place"
+      ],
+      "items": [
+        {
+          "slug": "str-get-2",
+          "path": "03-knowledge/units/infrastructures/str-get-2.md",
+          "type": "infrastructure",
+          "title": "斯特鲁根步行街（Strøget）",
+          "en": "Strøget",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "str-get",
+          "path": "03-knowledge/units/places/str-get.md",
+          "type": "place",
+          "title": "斯特鲁根（Strøget）",
+          "en": "Strøget",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Studebaker",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "studebaker",
+          "path": "03-knowledge/units/institutions/studebaker.md",
+          "type": "institution",
+          "title": "斯蒂庞克公司（Studebaker）",
+          "en": "Studebaker",
+          "aliases": [],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "studebaker-2",
+          "path": "03-knowledge/units/works/studebaker-2.md",
+          "type": "work",
+          "title": "斯蒂庞克汽车（Studebaker）",
+          "en": "Studebaker",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "styling",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "styling-2",
+          "path": "03-knowledge/units/movements/styling-2.md",
+          "type": "movement",
+          "title": "式样主义（styling）",
+          "en": "styling",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "styling",
+          "path": "03-knowledge/units/terms/styling.md",
+          "type": "term",
+          "title": "造型设计（styling）",
+          "en": "styling",
+          "aliases": [],
+          "sources": 10,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Sueet Mare",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "sueet-mare",
+          "path": "03-knowledge/units/institutions/sueet-mare.md",
+          "type": "institution",
+          "title": "苏与玛尔公司（Sueet Mare）",
+          "en": "Sueet Mare",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "sueet-mare-2",
+          "path": "03-knowledge/units/works/sueet-mare-2.md",
+          "type": "work",
+          "title": "1925 年餐厅家具（Sueet Mare）",
+          "en": "Sueet Mare",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "SVOMAS",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "svomas-2",
+          "path": "03-knowledge/units/events/svomas-2.md",
+          "type": "event",
+          "title": "SVOMAS 成立",
+          "en": "SVOMAS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "svomas",
+          "path": "03-knowledge/units/institutions/svomas.md",
+          "type": "institution",
+          "title": "第一和第二自由艺术工作室（SVOMAS）",
+          "en": "SVOMAS",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Switzerland",
+      "types": [
+        "place",
+        "polity"
+      ],
+      "items": [
+        {
+          "slug": "switzerland",
+          "path": "03-knowledge/units/places/switzerland.md",
+          "type": "place",
+          "title": "瑞士（Switzerland）",
+          "en": "Switzerland",
+          "aliases": [
+            "瑞士（ch13-place-338）",
+            "ch13-place-338",
+            "瑞士（ch18-place-027）",
+            "ch18-place-027",
+            "瑞士（ch19-place-090）",
+            "ch19-place-090",
+            "瑞士（ch36-place-363）",
+            "ch36-place-363"
+          ],
+          "sources": 17,
+          "relations": 0
+        },
+        {
+          "slug": "switzerland-2",
+          "path": "03-knowledge/units/polities/switzerland-2.md",
+          "type": "polity",
+          "title": "瑞士联邦（Switzerland）",
+          "en": "Switzerland",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Symbolism",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "symbolism",
+          "path": "03-knowledge/units/movements/symbolism.md",
+          "type": "movement",
+          "title": "象征主义（Symbolism）",
+          "en": "Symbolism",
+          "aliases": [
+            "象征主义（ch12-movement-388）",
+            "ch12-movement-388",
+            "象征主义（ch15-movement-438）",
+            "ch15-movement-438",
+            "象征主义（ch25-movement-478）",
+            "ch25-movement-478"
+          ],
+          "sources": 4,
+          "relations": 0
+        },
+        {
+          "slug": "symbolism-2",
+          "path": "03-knowledge/units/terms/symbolism-2.md",
+          "type": "term",
+          "title": "象征主义（symbolism）",
+          "en": "symbolism",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Taliesin",
+      "types": [
+        "institution",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "taliesin",
+          "path": "03-knowledge/units/institutions/taliesin.md",
+          "type": "institution",
+          "title": "塔利埃森（Taliesin）",
+          "en": "Taliesin",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "taliesin-3",
+          "path": "03-knowledge/units/works/taliesin-3.md",
+          "type": "work",
+          "title": "塔里埃森（Taliesin）",
+          "en": "Taliesin",
+          "aliases": [
+            "Taliesin"
+          ],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Taurus",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "taurus-2",
+          "path": "03-knowledge/units/publications/taurus-2.md",
+          "type": "publication",
+          "title": "《金牛——挽救了福特公司的汽车的开发制造》（Taurus）",
+          "en": "Taurus",
+          "aliases": [
+            "《金牛——挽救了福特公司的汽车》（Taurus）",
+            "Taurus"
+          ],
+          "sources": 2,
+          "relations": 1
+        },
+        {
+          "slug": "taurus",
+          "path": "03-knowledge/units/works/taurus.md",
+          "type": "work",
+          "title": "陶纳斯（Taurus）",
+          "en": "Taurus",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Team",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "team-2",
+          "path": "03-knowledge/units/events/team-2.md",
+          "type": "event",
+          "title": "1962 年小组 10 会议（Team）",
+          "en": "Team",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "team",
+          "path": "03-knowledge/units/institutions/team.md",
+          "type": "institution",
+          "title": "小组 10（Team）",
+          "en": "Team",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Time",
+      "types": [
+        "institution",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "time",
+          "path": "03-knowledge/units/institutions/time.md",
+          "type": "institution",
+          "title": "时代杂志（Time）",
+          "en": "Time",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "time-2",
+          "path": "03-knowledge/units/publications/time-2.md",
+          "type": "publication",
+          "title": "《时代》周刊（Time）",
+          "en": "Time",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Total Design",
+      "types": [
+        "institution",
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "total-design-2",
+          "path": "03-knowledge/units/institutions/total-design-2.md",
+          "type": "institution",
+          "title": "“全部”设计事务所（Total Design）",
+          "en": "Total Design",
+          "aliases": [
+            "完全设计事务所（Total Design）",
+            "Total Design"
+          ],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "total-design",
+          "path": "03-knowledge/units/publications/total-design.md",
+          "type": "publication",
+          "title": "《Total Design: Integrated Methods for Successful Product Engineering》",
+          "en": "Total Design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        },
+        {
+          "slug": "total-design-3",
+          "path": "03-knowledge/units/terms/total-design-3.md",
+          "type": "term",
+          "title": "全方位设计（total design）",
+          "en": "total design",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Trans High Tech",
+      "types": [
+        "movement",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "trans-high-tech-2",
+          "path": "03-knowledge/units/movements/trans-high-tech-2.md",
+          "type": "movement",
+          "title": "过渡高科技风格（Trans High Tech）",
+          "en": "Trans High Tech",
+          "aliases": [
+            "Trans High Tech"
+          ],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "trans-high-tech",
+          "path": "03-knowledge/units/terms/trans-high-tech.md",
+          "type": "term",
+          "title": "准高技派（Trans-High-Tech）",
+          "en": "Trans-High-Tech",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Tupperware",
+      "types": [
+        "publication",
+        "symbol"
+      ],
+      "items": [
+        {
+          "slug": "tupperware",
+          "path": "03-knowledge/units/publications/tupperware.md",
+          "type": "publication",
+          "title": "《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）",
+          "en": "Tupperware",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "tupperware-2",
+          "path": "03-knowledge/units/symbols/tupperware-2.md",
+          "type": "symbol",
+          "title": "特百惠（Tupperware）",
+          "en": "Tupperware",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Turk",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "turk-2",
+          "path": "03-knowledge/units/devices/turk-2.md",
+          "type": "device",
+          "title": "自动下国际象棋的人（Turk）",
+          "en": "Turk",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "turk",
+          "path": "03-knowledge/units/works/turk.md",
+          "type": "work",
+          "title": "“自动下国际象棋的人”（Turk）",
+          "en": "Turk",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "typography",
+      "types": [
+        "procedure",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "typography-2",
+          "path": "03-knowledge/units/procedures/typography-2.md",
+          "type": "procedure",
+          "title": "字型设计（typography）",
+          "en": "typography",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "typography",
+          "path": "03-knowledge/units/terms/typography.md",
+          "type": "term",
+          "title": "字体排印（typography）",
+          "en": "typography",
+          "aliases": [
+            "字体排印（ch11-term-014）",
+            "ch11-term-014"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Ulm",
+      "types": [
+        "place",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "ulm",
+          "path": "03-knowledge/units/places/ulm.md",
+          "type": "place",
+          "title": "乌尔姆（Ulm）",
+          "en": "Ulm",
+          "aliases": [],
+          "sources": 7,
+          "relations": 0
+        },
+        {
+          "slug": "ulm-2",
+          "path": "03-knowledge/units/publications/ulm-2.md",
+          "type": "publication",
+          "title": "《乌尔姆》杂志（ulm）",
+          "en": "ulm",
+          "aliases": [
+            "《乌尔姆》杂志（2002-wang-shouzhi-history-of-modern-design-publication-2530）",
+            "2002-wang-shouzhi-history-of-modern-design-publication-2530"
+          ],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "United Kingdom",
+      "types": [
+        "place",
+        "polity"
+      ],
+      "items": [
+        {
+          "slug": "united-kingdom",
+          "path": "03-knowledge/units/places/united-kingdom.md",
+          "type": "place",
+          "title": "英国（United Kingdom）",
+          "en": "United Kingdom",
+          "aliases": [
+            "英国（2018-zhu-shuai-century-chinese-design-research-place-423）",
+            "2018-zhu-shuai-century-chinese-design-research-place-423",
+            "英国（Britain / United Kingdom）",
+            "Britain",
+            "英国（ch08-place-136）",
+            "ch08-place-136",
+            "英国（ch12-place-068）",
+            "ch12-place-068",
+            "英国（ch13-place-337）",
+            "ch13-place-337",
+            "英国（ch14-place-239）",
+            "ch14-place-239",
+            "英国（ch15-place-124）",
+            "ch15-place-124",
+            "英国（ch16-place-111）",
+            "ch16-place-111",
+            "英国（ch18-place-025）",
+            "ch18-place-025",
+            "英国（ch20-place-054）",
+            "ch20-place-054",
+            "英国（ch25-place-073）",
+            "ch25-place-073",
+            "英国（ch36-place-356）",
+            "ch36-place-356",
+            "英国（UK）",
+            "UK"
+          ],
+          "sources": 68,
+          "relations": 2
+        },
+        {
+          "slug": "ch37-polity-1081",
+          "path": "03-knowledge/units/polities/ch37-polity-1081.md",
+          "type": "polity",
+          "title": "联合王国（United Kingdom）",
+          "en": "United Kingdom",
+          "aliases": [
+            "英国（ch19-polity-203）",
+            "ch19-polity-203",
+            "英国（ch37-polity-1081）"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Vaucanson's duck",
+      "types": [
+        "device",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "vaucanson-s-duck-2",
+          "path": "03-knowledge/units/devices/vaucanson-s-duck-2.md",
+          "type": "device",
+          "title": "沃康松的鸭子（Vaucanson's duck）",
+          "en": "Vaucanson's duck",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "vaucanson-s-duck",
+          "path": "03-knowledge/units/works/vaucanson-s-duck.md",
+          "type": "work",
+          "title": "沃康松的“鸭子”（Vaucanson's duck）",
+          "en": "Vaucanson's duck",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Visual Culture",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "visual-culture",
+          "path": "03-knowledge/units/publications/visual-culture.md",
+          "type": "publication",
+          "title": "〈Visual Culture, Art History and the Humanities〉",
+          "en": "Visual Culture",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "visual-culture-2",
+          "path": "03-knowledge/units/terms/visual-culture-2.md",
+          "type": "term",
+          "title": "视觉文化（visual culture）",
+          "en": "visual culture",
+          "aliases": [
+            "视觉文化（2018-zhu-shuai-century-chinese-design-research-term-484）",
+            "2018-zhu-shuai-century-chinese-design-research-term-484"
+          ],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Walls",
+      "types": [
+        "institution",
+        "person"
+      ],
+      "items": [
+        {
+          "slug": "walls-2",
+          "path": "03-knowledge/units/institutions/walls-2.md",
+          "type": "institution",
+          "title": "华尔·吉培尔建筑事务所（Walls）",
+          "en": "Walls",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "walls",
+          "path": "03-knowledge/units/persons/walls.md",
+          "type": "person",
+          "title": "华尔·吉培尔（Walls）",
+          "en": "Walls",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Walsh St House",
+      "types": [
+        "event",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "walsh-st-house-2",
+          "path": "03-knowledge/units/events/walsh-st-house-2.md",
+          "type": "event",
+          "title": "墨尔本 Walsh St House 研讨会",
+          "en": "Walsh St House",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "walsh-st-house",
+          "path": "03-knowledge/units/works/walsh-st-house.md",
+          "type": "work",
+          "title": "沃尔什街住宅（Walsh St House）",
+          "en": "Walsh St House",
+          "aliases": [],
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Weimar Republic",
+      "types": [
+        "period",
+        "polity"
+      ],
+      "items": [
+        {
+          "slug": "weimar-republic-2",
+          "path": "03-knowledge/units/periods/weimar-republic-2.md",
+          "type": "period",
+          "title": "魏玛共和国时期（Weimar Republic）",
+          "en": "Weimar Republic",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "weimar-republic",
+          "path": "03-knowledge/units/polities/weimar-republic.md",
+          "type": "polity",
+          "title": "魏玛共和国（Weimar Republic）",
+          "en": "Weimar Republic",
+          "aliases": [
+            "魏玛共和国（ch37-polity-1076）",
+            "ch37-polity-1076"
+          ],
+          "sources": 7,
+          "relations": 3
+        }
+      ]
+    },
+    {
+      "name_en": "West",
+      "types": [
+        "event",
+        "place",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "west-2",
+          "path": "03-knowledge/units/events/west-2.md",
+          "type": "event",
+          "title": "《West 86th St》创刊/改版",
+          "en": "West",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "west-3",
+          "path": "03-knowledge/units/places/west-3.md",
+          "type": "place",
+          "title": "西方（West）",
+          "en": "West",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "west",
+          "path": "03-knowledge/units/publications/west.md",
+          "type": "publication",
+          "title": "《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》",
+          "en": "West",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "West Germany",
+      "types": [
+        "place",
+        "polity"
+      ],
+      "items": [
+        {
+          "slug": "west-germany-2",
+          "path": "03-knowledge/units/places/west-germany-2.md",
+          "type": "place",
+          "title": "西德（West Germany）",
+          "en": "West Germany",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "west-germany",
+          "path": "03-knowledge/units/polities/west-germany.md",
+          "type": "polity",
+          "title": "联邦德国（West Germany）",
+          "en": "West Germany",
+          "aliases": [
+            "西德（West Germany）",
+            "West Germany"
+          ],
+          "sources": 4,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Whitehouse",
+      "types": [
+        "person",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "whitehouse",
+          "path": "03-knowledge/units/persons/whitehouse.md",
+          "type": "person",
+          "title": "D. 怀特豪斯（D. Whitehouse）",
+          "en": "Whitehouse",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "white-house",
+          "path": "03-knowledge/units/works/white-house.md",
+          "type": "work",
+          "title": "白宫（White House）",
+          "en": "White House",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "WPA",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "wpa-2",
+          "path": "03-knowledge/units/events/wpa-2.md",
+          "type": "event",
+          "title": "设计实验室失去 WPA 支持",
+          "en": "WPA",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "wpa",
+          "path": "03-knowledge/units/institutions/wpa.md",
+          "type": "institution",
+          "title": "公共事业振兴署（WPA）",
+          "en": "WPA",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    }
+  ]
+}

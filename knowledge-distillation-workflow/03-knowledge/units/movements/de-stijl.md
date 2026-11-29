@@ -35,6 +35,12 @@ tags:
 - 第11章
 - term
 - style
+- 第3篇
+- 第15篇
+- 第29篇
+- 第33篇
+- 第76篇
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
   location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
@@ -120,14 +126,56 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 773-773）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2193-2193）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3632-3652）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3986-3988）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2813-2813）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3986-3986）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 12
+source_count: 18
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 7
+version: 10
 evidence_status: source_backed
 relations:
 - target: movements/art-deco-3.md
@@ -146,7 +194,7 @@ relations:
   relation_type: associated_person
   note: 红蓝椅与施罗德住宅成为其空间原则的范例
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: influenced
   note: 其几何语言经新客观主义影响德国与荷兰功能主义
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -160,7 +208,7 @@ aliases:
 
 ## 描述
 
-荷兰现代主义运动与几何抽象风格
+荷兰艺术运动及其椅子
 
 ## 核心内容
 
@@ -173,6 +221,17 @@ aliases:
 - **原文别名**: De Stijl
 - **报告判定**: term（style）
 - **章节**: 第11章 世界现代设计（二）
+- **sub_type**: design_movement
+- **chapter**: 第 24 章
+- **evidence**: 第 24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: design_movement
+- **chapter**: 第 24 章
+- **evidence**: 第 24 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: De Stijl
+- **报告判定**: term（style）
+- **章节**: 第11章 世界现代设计（二）
+- **报告判定**: term（movement）
+- **章节**: 第33篇 工业设计的影响
 
 ## 在层级体系中的位置
 
@@ -188,7 +247,7 @@ aliases:
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：勒·柯布西耶吸收其几何元素与轴测视图）
 - [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：以同名期刊传播其理论与形式原则）
 - [格里特·里特维德（Gerrit Rietveld）](../persons/gerrit-rietveld.md)（相关人物：红蓝椅与施罗德住宅成为其空间原则的范例）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：其几何语言经新客观主义影响德国与荷兰功能主义）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（影响：其几何语言经新客观主义影响德国与荷兰功能主义）
 
 ## 验证状态
 
@@ -204,3 +263,5 @@ aliases:
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
 5. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
 11. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+16. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+17. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

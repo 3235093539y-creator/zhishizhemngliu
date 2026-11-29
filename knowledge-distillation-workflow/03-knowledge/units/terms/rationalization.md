@@ -10,6 +10,8 @@ tags:
 - 第7章
 - term
 - principle
+- 第3篇
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 27-27）
@@ -32,14 +34,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 857-881）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -55,7 +64,7 @@ relations:
   relation_type: introduced_by
   note: 委员会倡导并在全国推行
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 与批量生产效率改进相伴的生产组织体系
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -87,7 +96,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [德国标准委员会（German Standards Committee / DIN）](../institutions/german-standards-committee.md)（提出者：委员会倡导并在全国推行）
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：与批量生产效率改进相伴的生产组织体系）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：与批量生产效率改进相伴的生产组织体系）
 
 ## 验证状态
 
@@ -101,3 +110,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+4. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

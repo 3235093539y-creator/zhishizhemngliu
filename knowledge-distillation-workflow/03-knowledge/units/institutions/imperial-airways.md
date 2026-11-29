@@ -36,7 +36,7 @@ relations:
   relation_type: associated_person
   note: 1935年设计巡回近两年的“帝国航空”展
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以速度与奢华并重的方式组织广告
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -74,7 +74,7 @@ verification_level: L1
 ## 相关知识元
 
 - [拉兹洛·莫霍利-纳吉（László Moholy-Nagy）](../persons/laszlo-moholy-nagy.md)（相关人物：1935年设计巡回近两年的“帝国航空”展）
-- [海报（Poster）](../terms/poster.md)（体现：以速度与奢华并重的方式组织广告）
+- [海报（Poster）](../genres/poster-2.md)（体现：以速度与奢华并重的方式组织广告）
 - [流线型设计（streamlining）](../movements/streamlined-design.md)（体现：S23 以流线型船体与美式流线型列车并置）
 
 ## 验证状态

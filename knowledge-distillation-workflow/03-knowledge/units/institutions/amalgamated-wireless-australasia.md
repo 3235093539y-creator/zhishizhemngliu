@@ -36,7 +36,7 @@ relations:
   relation_type: located_at
   note: 总部在悉尼，生产与广播网络遍及全国
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 1930年代高关税下的批量收音机生产促成其自设设计部门
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
@@ -69,7 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [澳大利亚（Australia）](../places/australia.md)（位于：总部在悉尼，生产与广播网络遍及全国）
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：1930年代高关税下的批量收音机生产促成其自设设计部门）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：1930年代高关税下的批量收音机生产促成其自设设计部门）
 
 ## 验证状态
 

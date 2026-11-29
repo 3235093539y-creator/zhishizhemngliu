@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/design-history-institutionalization.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 sub_type: museum
 tags:
@@ -29,6 +31,9 @@ tags:
 - MoMA、Museum of Modern Art、现代艺术博物馆
 - 第37章
 - MoMA、Museum of Modern Art、纽约现代艺术博物馆
+- 第29篇
+- 第38篇
+- 第66篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第28章。
   location: 第28章（分析文档 §15.1/§15.2；原文定位待补）
@@ -79,14 +84,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3650-3650）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 170-170）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2156-2156）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 10
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 7
 evidence_status: source_backed
 relations: []
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
@@ -121,7 +147,7 @@ museum；institution；跨章复用，_glossary 已登记
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_institution
-- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_institution）；topics/design-history-institutionalization.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -139,3 +165,5 @@ museum；institution；跨章复用，_glossary 已登记
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第28章。
 3. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+8. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+10. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

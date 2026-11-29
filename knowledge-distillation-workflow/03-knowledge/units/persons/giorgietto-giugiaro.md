@@ -7,6 +7,7 @@ tags:
 - 第1章
 - person
 - designer
+- 第11章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 875-875）
@@ -29,14 +30,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8225-8225）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -52,17 +60,24 @@ name_original: Giorgietto Giugiaro
 language_original: en
 name_zh: 乔治托·吉奥杰罗
 translation_status: source_established
+aliases:
+- 乔治托·吉奥几亚罗（Giorgietto Giugiaro）
+- Giorgietto Giugiaro
 ---
 
 ## 描述
 
-意大利汽车设计师
+意大利汽车设计师；为德国公司设计
 
 ## 核心内容
 
 - **原文别名**: Giorgietto Giugiaro
 - **报告判定**: person（designer）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Giorgietto Giugiaro
+- **报告判定**: person（designer）
+- **章节**: 第1章 现代设计和现代设计教育
+- **章节**: 第11章 世界现代设计（二）
 
 ## 在层级体系中的位置
 

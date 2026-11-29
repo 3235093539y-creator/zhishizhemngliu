@@ -2,7 +2,7 @@
 title: 流线型设计（streamlining）
 name_en: Streamlining
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 美国
 - 工业设计
@@ -12,6 +12,9 @@ tags:
 - style
 - 第4章
 - 第7章
+- 第10章
+- term
+- 第10篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 17-18）
@@ -111,14 +114,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7523-7523）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1835-1835）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 14
+source_count: 16
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 7
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -162,7 +179,7 @@ relations:
   relation_type: associated_institution
   note: 1934年菲亚特1500受克莱斯勒气流影响引入流线型
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 流线型外观与美苏大批量制造结合
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -170,6 +187,11 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: streamlining
 name_zh: 流线型设计
 translation_status: source_established
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 流线型（streamlining）
+- streamlining
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
@@ -182,6 +204,13 @@ translation_status: source_established
 - **name_zh**: 流线型设计
 - **definition**: 以空气动力学意象营造乐观与消费欲望的产品语言
 - **context**: 1929年股市崩溃与大萧条后的美国
+- **term_original**: streamlining / streamlined product language
+- **name_zh**: 流线型设计
+- **definition**: 以空气动力学意象营造乐观与消费欲望的产品语言
+- **context**: 1929年股市崩溃与大萧条后的美国
+- **原文别名**: streamlining
+- **报告判定**: term（style）
+- **章节**: 第10章 世界现代设计（一）
 
 ## 在层级体系中的位置
 
@@ -201,7 +230,7 @@ translation_status: source_established
 - [帝国航空公司（Imperial Airways）](../institutions/imperial-airways.md)（例证：S23 帝国飞行体以流线型船体呈现）
 - [现代主义（Modernism）](../movements/modernism.md)（交叠于：伊莱克斯30年代末委任罗维做流线型产品设计，销量猛增）
 - [菲亚特公司（Fiat）](../institutions/fiat.md)（相关机构：1934年菲亚特1500受克莱斯勒气流影响引入流线型）
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：流线型外观与美苏大批量制造结合）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：流线型外观与美苏大批量制造结合）
 
 ## 验证状态
 
@@ -220,3 +249,4 @@ translation_status: source_established
 6. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
 9. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
 14. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+16. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

@@ -11,6 +11,11 @@ tags:
 - 第13章
 - other
 - 第37章
+- 第4章
+- 第10章
+- 第11章
+- 第80篇
+- 第83篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1341-1341）
@@ -40,14 +45,56 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2893-2893）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2937-2941）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6979-6979）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8778-8780）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3617-3617）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3803-3803）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -67,11 +114,13 @@ aliases:
 - ch13-place-319
 - 加利福尼亚（ch37-place-664）
 - ch37-place-664
+- 加利福尼亚州（California）
+- California
 ---
 
 ## 描述
 
-加利福尼亚；州/区域
+州/大区域
 
 ## 核心内容
 
@@ -92,6 +141,24 @@ aliases:
 - **类型**: place
 - **章节**: 第13章 美国（1840—1900）
 - **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: California
+- **报告判定**: place（region）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: California
+- **报告判定**: place（region）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: California
+- **报告判定**: place（region）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: California
+- **报告判定**: place（region）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: place
+- **章节**: 第13章 美国（1840—1900）
+- **章节**: 第37章 二战时期（1939—1945）
+- **章节**: 第4章 “装饰艺术”运动
 
 ## 在层级体系中的位置
 
@@ -101,7 +168,6 @@ aliases:
 - role_in_theme: geographical_context
 - topic_memberships: topics/design-under-political-economy.md（geographical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -116,3 +182,4 @@ aliases:
 ## 参考文献
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+10. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

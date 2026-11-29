@@ -74,7 +74,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 基础课程导师（1919—1923）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -111,7 +111,7 @@ translation_status: source_established
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：基础课程导师（1919—1923））
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：基础课程导师（1919—1923））
 - [拉兹洛·莫霍利·纳吉（László Moholy-Nagy）](../persons/laszlo-moholy-nagy.md)（接替：1923年由莫霍利·纳吉接管其基础课程）
 
 ## 验证状态

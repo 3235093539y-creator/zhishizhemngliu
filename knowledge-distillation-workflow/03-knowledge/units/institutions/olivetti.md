@@ -14,6 +14,7 @@ tags:
 - 第8章
 - 第9章
 - 第10章
+- 第3篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 412-418）
@@ -71,14 +72,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 667-667）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 9
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -96,7 +104,7 @@ relations:
   relation_type: associated_person
   note: 阿德里亚诺1929年起主导设计转型
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: influenced_by
   note: 吸纳包豪斯出身的沙文斯基设计海报与标志
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -136,7 +144,7 @@ aliases:
 
 - [卡米约·奥利维蒂（Camillo Olivetti）](../persons/camillo-olivetti.md)（相关人物：创始人）
 - [阿德里亚诺·奥利维蒂（Adriano Olivetti）](../persons/adriano-olivetti.md)（相关人物：阿德里亚诺1929年起主导设计转型）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（受影响于：吸纳包豪斯出身的沙文斯基设计海报与标志）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（受影响于：吸纳包豪斯出身的沙文斯基设计海报与标志）
 
 ## 验证状态
 
@@ -149,3 +157,4 @@ aliases:
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第27章 意大利、德国、苏联和葡萄牙。
+9. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

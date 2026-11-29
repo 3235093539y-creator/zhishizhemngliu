@@ -360,3 +360,19 @@ sources:
   independence_group: book_2018-zhu-shuai-century-chinese-design-research
   status: ingested
   added_date: '2026-11-27'
+- path: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+  doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+  citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。
+  sha256: 2f221e51ac0ca4048a0ecd3c7aa59c335b8a57c71a283da53e14d6cd4bc92acc
+  language: zh
+  independence_group: book_2006-li-yanzu-foreign-design-classics-vol1
+  status: ingested
+  added_date: '2026-11-29'
+- path: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+  doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+  citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。
+  sha256: 483c478c2780e7caad639c7225889a3d78f5de462b65924ea941756da4ee3708
+  language: zh
+  independence_group: book_2006-li-yanzu-foreign-design-classics-vol2
+  status: ingested
+  added_date: '2026-11-29'

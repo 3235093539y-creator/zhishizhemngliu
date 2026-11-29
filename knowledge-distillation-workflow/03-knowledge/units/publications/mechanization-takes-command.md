@@ -2,9 +2,12 @@
 title: 《机械至上》（Mechanization Takes Command）
 name_en: Mechanization Takes Command
 type: publication
-sub_type: "monograph"
+sub_type: monograph
 tags:
 - 设计史早期叙述
+- 第54篇
+- publication
+- monograph
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 29-29）
@@ -13,14 +16,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md
     chapter_id: general-introduction
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1672-1672）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -29,6 +39,8 @@ role_in_theme: source_publication
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: source_publication
+- topic: topics/print-and-exhibition-culture.md
+  role: key_publication
 relations:
 - target: persons/siegfried-giedion.md
   relation_type: authored_by
@@ -59,9 +71,8 @@ name_zh: 《机械至上》
 - primary_dimension: A
 - primary_theme: A.1
 - role_in_theme: source_publication
-- topic_memberships: topics/design-history-institutionalization.md（source_publication）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-history-institutionalization.md（source_publication）；topics/print-and-exhibition-culture.md（key_publication）
+- scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [齐格弗里德·吉迪恩（Siegfried Giedion）](../persons/siegfried-giedion.md)（作者为：作者）
@@ -77,3 +88,4 @@ name_zh: 《机械至上》
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
+2. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

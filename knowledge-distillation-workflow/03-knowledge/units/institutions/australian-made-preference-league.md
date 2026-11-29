@@ -36,7 +36,7 @@ relations:
   relation_type: located_at
   note: 全国性制造业主联盟，活动集中于新南威尔士
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 以关税保护与国货运动扩大本国批量制造的市场
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
@@ -70,7 +70,7 @@ verification_level: L1
 ## 相关知识元
 
 - [澳大利亚（Australia）](../places/australia.md)（位于：全国性制造业主联盟，活动集中于新南威尔士）
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：以关税保护与国货运动扩大本国批量制造的市场）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：以关税保护与国货运动扩大本国批量制造的市场）
 
 ## 验证状态
 

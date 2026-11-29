@@ -43,7 +43,7 @@ relations:
   relation_type: derived_from
   note: 战败国德国比任何国家更热情追求现代性
   evidence: 来源：导论（2020-margolin-whd2-introduction）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 德国最积极以批量生产为经济发展战略
   evidence: 来源：导论（2020-margolin-whd2-introduction）
@@ -79,7 +79,7 @@ verification_level: L1
 - [扬·奇肖尔德（Jan Tschichold）](../persons/jan-tschichold.md)（相关人物：其新印刷体为范本三方面之一）
 - [现代性（modernity）](../terms/modernity.md)（体现：设计如何成就现代国家的范本）
 - [第一次世界大战（First World War）](../events/world-war-i.md)（派生于：战败国德国比任何国家更热情追求现代性）
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：德国最积极以批量生产为经济发展战略）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：德国最积极以批量生产为经济发展战略）
 
 ## 验证状态
 

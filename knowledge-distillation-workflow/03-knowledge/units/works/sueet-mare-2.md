@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Sueet Mare
 language_original: en
 name_zh: 1925 年餐厅家具
+disambiguation: 同名异指：本卡为 1925 年餐厅家具（Sueet Mare）；同组另有 sueet-mare（苏与玛尔公司（Sueet Mare）），不是同一对象。
 ---
 
 ## 描述

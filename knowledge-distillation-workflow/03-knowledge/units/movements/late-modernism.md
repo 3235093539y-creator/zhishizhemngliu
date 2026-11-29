@@ -2,12 +2,13 @@
 title: 晚期现代主义（Late Modernism）
 name_en: Late Modernism
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 第1章
 - movement
 - style
 - 第12章
+- term
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 545-545）
@@ -24,13 +25,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -42,17 +43,30 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: late-Modernism
+name_zh: 晚期现代主义
+translation_status: source_established
+aliases:
+- 晚期现代主义（late-Modernism）
+- late-Modernism
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-现代主义之后的流派
+将现代主义技术特征推向极端的设计倾向
 
 ## 核心内容
 
 - **原文别名**: Late Modernism
 - **报告判定**: movement（style）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Late Modernism
+- **报告判定**: movement（style）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: late-Modernism
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
 
 ## 在层级体系中的位置
 

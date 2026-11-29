@@ -1,0 +1,19 @@
+{
+  "status": "applied",
+  "chapters": [
+    {
+      "doc_id": "2006-li-yanzu-foreign-design-classics-vol1",
+      "records": 1563,
+      "new": 1231,
+      "merged": 332,
+      "dangling": []
+    },
+    {
+      "doc_id": "2006-li-yanzu-foreign-design-classics-vol2",
+      "records": 1492,
+      "new": 1098,
+      "merged": 393,
+      "dangling": []
+    }
+  ]
+}

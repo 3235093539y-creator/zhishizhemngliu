@@ -7,6 +7,9 @@ tags:
 - 瑞典
 - 设计协会
 - 制造联盟影响
+- 第84篇
+- institution
+- association
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
   location: 第26章 斯堪的纳维亚（行 13-21）
@@ -29,14 +32,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch26-scandinavia/ch26-scandinavia.md
     chapter_id: ch26-scandinavia
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3811-3811）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -44,6 +54,8 @@ primary_theme: C.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
+  role: key_institution
+- topic: topics/design-history-institutionalization.md
   role: key_institution
 relations:
 - target: institutions/deutscher-werkbund.md
@@ -80,9 +92,8 @@ translation_status: source_established
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_institution
-- topic_memberships: topics/industrial-production-and-craft.md（key_institution）
+- topic_memberships: topics/industrial-production-and-craft.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（受影响于：协会方向受制造联盟重新定位）
@@ -99,3 +110,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第26章 斯堪的纳维亚。
+4. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

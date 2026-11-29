@@ -48,13 +48,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -69,6 +69,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: “The Cultural Biography of Things”
 language_original: en
 name_zh: 《物的文化传记》
+disambiguation: 同名异指：本卡为 《物的文化传记》（“The Cultural Biography of Things”）；同组另有 cultural-biography-of-things-2（物的文化传记（cultural biography of things）），不是同一对象。
 ---
 
 ## 描述

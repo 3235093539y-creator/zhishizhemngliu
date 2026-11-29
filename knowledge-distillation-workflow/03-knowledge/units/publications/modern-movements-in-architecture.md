@@ -7,9 +7,17 @@ tags:
 - 第5章
 - publication
 - monograph
+- 第12章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3302-3302）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8885-8950）
   evidence_ref:
     doc_id: 2002-wang-shouzhi-history-of-modern-design
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
@@ -19,10 +27,10 @@ created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -45,17 +53,24 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Modern Movements in Architecture
 language_original: en
 name_zh: 《现代建筑运动》
+aliases:
+- 《建筑上的现代主义运动》（Modern Movements in Architecture）
+- Modern Movements in Architecture
 ---
 
 ## 描述
 
-查尔斯·詹克斯著作
+詹克斯著作
 
 ## 核心内容
 
 - **原文别名**: Modern Movements in Architecture
 - **报告判定**: publication（monograph）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Modern Movements in Architecture
+- **报告判定**: publication（monograph）
+- **章节**: 第5章 现代主义设计的萌起
+- **章节**: 第12章 现代主义之后的设计
 
 ## 在层级体系中的位置
 

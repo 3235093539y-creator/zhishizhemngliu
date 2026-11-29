@@ -36,7 +36,7 @@ relations:
   relation_type: creator_of
   note: 创立并经营雪铁龙公司
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 1919年推出欧洲首批流水线汽车
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -73,7 +73,7 @@ verification_level: L1
 ## 相关知识元
 
 - [雪铁龙公司（Citroën）](../institutions/citroen.md)（所创作：创立并经营雪铁龙公司）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：1919年推出欧洲首批流水线汽车）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：1919年推出欧洲首批流水线汽车）
 - [福特 T 型车（Ford Model T）](../works/ford-model-t.md)（受影响于：生产方式与车型命名均追随福特）
 
 ## 验证状态

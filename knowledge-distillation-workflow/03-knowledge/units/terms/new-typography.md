@@ -128,7 +128,7 @@ relations:
   relation_type: associated_person
   note: 荷兰主要信徒，以建筑式版面实践
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: derived_from
   note: 经包豪斯与瑞士路线传入意大利现代平面设计
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -166,7 +166,7 @@ translation_status: source_established
 - [查尔斯·佩尼奥（Charles Peignot）](../persons/charles-peignot.md)（相关人物：佩尼奥的排版观与其决裂式主张不同）
 - [扬·奇肖尔德（Jan Tschichold）](../persons/jan-tschichold.md)（所创作：奇肖尔德系统化其原则并推广）
 - [皮特·兹瓦特（Piet Zwart）](../persons/piet-zwart.md)（相关人物：荷兰主要信徒，以建筑式版面实践）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（派生于：经包豪斯与瑞士路线传入意大利现代平面设计）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（派生于：经包豪斯与瑞士路线传入意大利现代平面设计）
 
 ## 验证状态
 

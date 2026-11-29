@@ -40,7 +40,7 @@ relations:
   relation_type: authored_by
   note: 波尔森联合署名
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: has_subject
   note: 以标准化与大批量生产为核心议题
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -73,7 +73,7 @@ verification_level: L1
 
 - [1930年斯德哥尔摩展览（Stockholm Exhibition 1930）](../events/stockholm-exhibition-1930.md)（继起于：作为1930年斯德哥尔摩展览的后续理论升温）
 - [格雷戈尔·波尔森（Gregor Paulsson）](../persons/gregor-paulsson.md)（作者为：波尔森联合署名）
-- [批量生产（mass production）](../terms/mass-production.md)（论及：以标准化与大批量生产为核心议题）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（论及：以标准化与大批量生产为核心议题）
 
 ## 验证状态
 

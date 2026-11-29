@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "groups": 8,
+    "pair_counts": {
+      "institution/publication": 2,
+      "movement/publication": 2,
+      "publication/term": 4
+    },
+    "recommendations": {
+      "disambiguate": 8
+    },
+    "missing_disambiguation": 0
+  },
+  "groups": [
+    {
+      "key": "包豪斯bauhaus",
+      "types": [
+        "institution",
+        "publication"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "bauhaus",
+          "type": "institution",
+          "title": "包豪斯（Bauhaus）",
+          "en": "Bauhaus",
+          "disambiguation": "同名异指：包豪斯：学校/机构 vs 出版物；对应卡见 bauhaus-2。",
+          "sources": 31,
+          "relations": 11
+        },
+        {
+          "slug": "bauhaus-2",
+          "type": "publication",
+          "title": "《包豪斯》（Bauhaus）",
+          "en": "Bauhaus",
+          "disambiguation": "同名异指：包豪斯：学校/机构 vs 出版物；对应卡见 bauhaus。",
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "key": "纽约时报newyorktimes",
+      "types": [
+        "institution",
+        "publication"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "new-york-times",
+          "type": "institution",
+          "title": "纽约时报（New York Times）",
+          "en": "New York Times",
+          "disambiguation": "同名异指：纽约时报：机构 vs 出版物；对应卡见 new-york-times-2。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "new-york-times-2",
+          "type": "publication",
+          "title": "《纽约时报》（New York Times）",
+          "en": "New York Times",
+          "disambiguation": "同名异指：纽约时报：机构 vs 出版物；对应卡见 new-york-times。",
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "文化研究culturalstudies",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "cultural-studies-3",
+          "type": "movement",
+          "title": "文化研究（cultural studies）",
+          "en": "cultural studies",
+          "disambiguation": "同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "cultural-studies",
+          "type": "publication",
+          "title": "《文化研究》（Cultural Studies）",
+          "en": "Cultural Studies",
+          "disambiguation": "同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies-3。",
+          "sources": 8,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "后现代主义postmodernism",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "postmodernism",
+          "type": "movement",
+          "title": "后现代主义（postmodernism）",
+          "en": "postmodernism",
+          "disambiguation": "同名异指：后现代主义：运动/概念 vs 出版物；对应卡见 post-modernism。",
+          "sources": 15,
+          "relations": 0
+        },
+        {
+          "slug": "post-modernism",
+          "type": "publication",
+          "title": "《后现代主义》（Post Modernism）",
+          "en": "Post Modernism",
+          "disambiguation": "同名异指：后现代主义：运动/概念 vs 出版物；对应卡见 postmodernism。",
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
+      "key": "设计专长designexpertise",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "design-expertise",
+          "type": "publication",
+          "title": "《设计专长》（Design Expertise）",
+          "en": "Design Expertise",
+          "disambiguation": "同名异指：设计专长：出版物 vs 概念；对应卡见 design-expertise-2。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "design-expertise-2",
+          "type": "term",
+          "title": "设计专长（design expertise）",
+          "en": "design expertise",
+          "disambiguation": "同名异指：设计专长：出版物 vs 概念；对应卡见 design-expertise。",
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "设计参与designparticipation",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "design-participation",
+          "type": "publication",
+          "title": "《设计参与》（Design Participation）",
+          "en": "Design Participation",
+          "disambiguation": "同名异指：设计参与：出版物 vs 概念；对应卡见 design-participation-2。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "design-participation-2",
+          "type": "term",
+          "title": "设计参与（design participation）",
+          "en": "design participation",
+          "disambiguation": "同名异指：设计参与：出版物 vs 概念；对应卡见 design-participation。",
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "编码解码encodingdecoding",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "encoding",
+          "type": "publication",
+          "title": "《编码，解码》（“Encoding, Decoding”）",
+          "en": "Encoding",
+          "disambiguation": "同名异指：编码/解码：出版物 vs 概念；对应卡见 encoding-2。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "encoding-2",
+          "type": "term",
+          "title": "编码/解码（encoding/decoding）",
+          "en": "encoding",
+          "disambiguation": "同名异指：编码/解码：出版物 vs 概念；对应卡见 encoding。",
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "工业设计industrialdesign",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "industrial-design",
+          "type": "publication",
+          "title": "《工业设计》（Industrial Design）",
+          "en": "Industrial Design",
+          "disambiguation": "同名异指：工业设计：出版物 vs 概念；对应卡见 industrial-design-2。",
+          "sources": 11,
+          "relations": 2
+        },
+        {
+          "slug": "industrial-design-2",
+          "type": "term",
+          "title": "工业设计（industrial design）",
+          "en": "industrial design",
+          "disambiguation": "同名异指：工业设计：出版物 vs 概念；对应卡见 industrial-design。",
+          "sources": 5,
+          "relations": 0
+        }
+      ]
+    }
+  ]
+}

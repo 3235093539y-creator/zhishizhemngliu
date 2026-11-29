@@ -17,13 +17,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -38,6 +38,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Design and Culture
 language_original: en
 name_zh: 《Design and Culture》
+disambiguation: 同名异指：本卡为 《Design and Culture》；同组另有 design-and-culture-2（《Design and Culture》创刊），不是同一对象。
 ---
 
 ## 描述

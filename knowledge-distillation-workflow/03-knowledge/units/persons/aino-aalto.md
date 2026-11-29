@@ -64,7 +64,7 @@ relations:
   relation_type: creator_of
   note: 1935年联合创立并长期管理阿尔泰克
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 波纹状容器为可批量生产的压制玻璃
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -97,7 +97,7 @@ translation_status: source_established
 
 - [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（相关人物：夫妻合作设计）
 - [阿尔泰克公司（Artek）](../institutions/artek.md)（所创作：1935年联合创立并长期管理阿尔泰克）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：波纹状容器为可批量生产的压制玻璃）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：波纹状容器为可批量生产的压制玻璃）
 
 ## 验证状态
 

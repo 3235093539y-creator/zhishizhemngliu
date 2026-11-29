@@ -16,13 +16,13 @@ sources:
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Baltars
 language_original: en
 name_zh: Baltars 现代陶瓷茶具与盘子
+disambiguation: 同名异指：本卡为 Baltars 现代陶瓷茶具与盘子；同组另有 baltars-2（Baltars 瓷器车间创建），不是同一对象。
 ---
 
 ## 描述

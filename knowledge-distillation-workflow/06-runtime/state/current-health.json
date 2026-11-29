@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T00:38:43",
+  "timestamp": "2026-11-29T23:40:31",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 9646,
+    "total_units": 11696,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,34 +30,34 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 9646,
-    "complete_assignments": 9646,
+    "total_units": 11696,
+    "complete_assignments": 11696,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "9646/9646",
-      "primary_dimension": "9646/9646",
-      "primary_theme": "9646/9646",
-      "topic_memberships": "9646/9646"
+      "primary_domain": "11696/11696",
+      "primary_dimension": "11696/11696",
+      "primary_theme": "11696/11696",
+      "topic_memberships": "11696/11696"
     }
   },
   "counts_by_type": {
-    "persons": 2448,
-    "institutions": 1462,
-    "places": 641,
-    "polities": 534,
-    "works": 784,
-    "publications": 1250,
-    "terms": 1061,
-    "procedures": 302,
-    "events": 453,
-    "carriers": 4,
-    "devices": 253,
-    "periods": 110,
-    "movements": 200,
-    "genres": 56,
-    "symbols": 32,
-    "series": 35,
-    "infrastructures": 21
+    "persons": 2970,
+    "institutions": 1617,
+    "places": 735,
+    "polities": 535,
+    "works": 1020,
+    "publications": 1424,
+    "terms": 1548,
+    "procedures": 392,
+    "events": 541,
+    "carriers": 5,
+    "devices": 290,
+    "periods": 183,
+    "movements": 254,
+    "genres": 62,
+    "symbols": 42,
+    "series": 38,
+    "infrastructures": 40
   },
   "required_field_missing": {
     "title": [],
@@ -181,6 +181,22 @@
     "unknown_fields": [
       {
         "file": "03-knowledge/units/places/2002-wang-shouzhi-history-of-modern-design-place-638.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-li-yanzu-foreign-design-classics-vol1-place-1199.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-li-yanzu-foreign-design-classics-vol1-place-1201.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-li-yanzu-foreign-design-classics-vol1-place-624.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-li-yanzu-foreign-design-classics-vol1-place-625.md",
         "field": "modern_name"
       },
       {
@@ -332,11 +348,31 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/alexandria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/algiers.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/altamira.md",
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/amazon-rainforest.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/american-indian.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/amsterdam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/angola.md",
         "field": "modern_name"
       },
       {
@@ -348,7 +384,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/arles.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/asia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/aspen.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/athens.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/atlanta.md",
         "field": "modern_name"
       },
       {
@@ -357,6 +409,10 @@
       },
       {
         "file": "03-knowledge/units/places/auditorium-cave.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/augsburg.md",
         "field": "modern_name"
       },
       {
@@ -381,6 +437,10 @@
       },
       {
         "file": "03-knowledge/units/places/basel.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/beijing.md",
         "field": "modern_name"
       },
       {
@@ -444,6 +504,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/brittany.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/brno.md",
         "field": "modern_name"
       },
@@ -468,7 +532,15 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/california-2.md",
+        "file": "03-knowledge/units/places/burma.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/burslem.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/calgary.md",
         "field": "modern_name"
       },
       {
@@ -484,7 +556,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/canary-wharf.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/carcassonne.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/carnaby-street.md",
         "field": "modern_name"
       },
       {
@@ -493,6 +573,10 @@
       },
       {
         "file": "03-knowledge/units/places/central-america.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/central-park.md",
         "field": "modern_name"
       },
       {
@@ -1936,6 +2020,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/charing-cross-station.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/chartres.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/chicago.md",
         "field": "modern_name"
       },
@@ -1972,7 +2064,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/copenhagen.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/cordoba.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/coventry.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/curitiba.md",
         "field": "modern_name"
       },
       {
@@ -1981,6 +2085,10 @@
       },
       {
         "file": "03-knowledge/units/places/darmstadt.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/dearborn.md",
         "field": "modern_name"
       },
       {
@@ -2012,11 +2120,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/east-berlin.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/east-germany-3.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/edinburgh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/edo.md",
         "field": "modern_name"
       },
       {
@@ -2028,15 +2144,15 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/eindhoven-3.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/eindhoven.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/england.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/estonia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/europa.md",
         "field": "modern_name"
       },
       {
@@ -2044,7 +2160,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/ferrara.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/fifth-avenue-and.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/fifth-avenue.md",
         "field": "modern_name"
       },
       {
@@ -2060,6 +2184,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/forbidden-city.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/fragrant-hills.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/france.md",
         "field": "modern_name"
       },
@@ -2069,6 +2201,10 @@
       },
       {
         "file": "03-knowledge/units/places/friedrichshafen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/garches.md",
         "field": "modern_name"
       },
       {
@@ -2084,6 +2220,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/glacier-national-park.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/glasgow.md",
         "field": "modern_name"
       },
@@ -2093,6 +2233,10 @@
       },
       {
         "file": "03-knowledge/units/places/granada.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/grand-canyon.md",
         "field": "modern_name"
       },
       {
@@ -2137,6 +2281,10 @@
       },
       {
         "file": "03-knowledge/units/places/hong-kong.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/honolulu.md",
         "field": "modern_name"
       },
       {
@@ -2192,6 +2340,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/karelia.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/kassel.md",
         "field": "modern_name"
       },
@@ -2204,7 +2356,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/koritschen.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/kyoto.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/la-chaux-de-fonds.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lake-como.md",
         "field": "modern_name"
       },
       {
@@ -2232,6 +2396,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/liege-2.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/liege.md",
         "field": "modern_name"
       },
@@ -2240,7 +2408,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/lingering-garden.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/lisbon.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/little-fenton.md",
         "field": "modern_name"
       },
       {
@@ -2264,11 +2440,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/lyon.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/madrid.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/magdeburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/maggiore.md",
         "field": "modern_name"
       },
       {
@@ -2284,7 +2468,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/marlborough.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/marseille.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/master-of-the-nets-garden.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/medieval-europe.md",
         "field": "modern_name"
       },
       {
@@ -2304,6 +2500,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/miami.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/michigan.md",
         "field": "modern_name"
       },
@@ -2316,11 +2516,27 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/minneapolis.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/mit.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/modena.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/mongolia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/montreal.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/morocco.md",
         "field": "modern_name"
       },
       {
@@ -2332,7 +2548,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/nagoya.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/nancy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/naples.md",
         "field": "modern_name"
       },
       {
@@ -2360,7 +2584,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/north-america.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/north-korea.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/north-sea-oil-field.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/north-sea.md",
         "field": "modern_name"
       },
       {
@@ -2372,6 +2608,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/northern-europe.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/northern-italy.md",
         "field": "modern_name"
       },
@@ -2380,11 +2620,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/offenbach-2.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/ohio.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/olduvai-gorge.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/osaka.md",
         "field": "modern_name"
       },
       {
@@ -2397,6 +2645,10 @@
       },
       {
         "file": "03-knowledge/units/places/oxford.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/paimio.md",
         "field": "modern_name"
       },
       {
@@ -2424,11 +2676,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/peru.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/philadelphia.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/philae.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pisa.md",
         "field": "modern_name"
       },
       {
@@ -2460,11 +2720,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/potsdam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pre-columbian.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/princeton.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/providence.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/prussia.md",
         "field": "modern_name"
       },
       {
@@ -2496,6 +2768,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/ronchamp.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/rotterdam.md",
         "field": "modern_name"
       },
@@ -2504,7 +2780,15 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/russia.md",
+        "file": "03-knowledge/units/places/saaremaa.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sahara.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/san-diego.md",
         "field": "modern_name"
       },
       {
@@ -2513,6 +2797,10 @@
       },
       {
         "file": "03-knowledge/units/places/sao-paulo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sapporo-2.md",
         "field": "modern_name"
       },
       {
@@ -2532,6 +2820,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/setagaya.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/seville.md",
         "field": "modern_name"
       },
@@ -2548,11 +2840,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/silicon-valley.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/singapore.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/south-america.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/south-bend.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/south-sea-islands.md",
         "field": "modern_name"
       },
       {
@@ -2564,6 +2868,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/st-germain-des-pres.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/st-louis.md",
         "field": "modern_name"
       },
@@ -2572,7 +2880,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/staffordshire.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/stockholm.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/str-get.md",
         "field": "modern_name"
       },
       {
@@ -2581,6 +2897,14 @@
       },
       {
         "file": "03-knowledge/units/places/stuttgart.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/sumida-river.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/summer-palace.md",
         "field": "modern_name"
       },
       {
@@ -2629,6 +2953,14 @@
       },
       {
         "file": "03-knowledge/units/places/toledo.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/toronto.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/toulouse.md",
         "field": "modern_name"
       },
       {
@@ -2692,7 +3024,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/vogtland.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/wall-street.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/walthamstow.md",
         "field": "modern_name"
       },
       {
@@ -2704,7 +3044,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/west-3.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/west-berlin.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/west-germany-2.md",
         "field": "modern_name"
       },
       {
@@ -2713,6 +3061,14 @@
       },
       {
         "file": "03-knowledge/units/places/western-europe.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/western-society.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/winnipeg.md",
         "field": "modern_name"
       },
       {
@@ -2728,11 +3084,43 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/wolverhampton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/wuhan.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/yamato.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/yellowstone.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/yuanmingyuan.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/yugoslavia.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/zurich.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/works/taliesin-3.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/periods/ancient-egypt.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/periods/victorian-era-3.md",
         "field": "modern_name"
       }
     ],
@@ -2741,199 +3129,199 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 639
+    "warning_count": 736
   },
   "type_body_coverage": {
     "person": {
-      "total": 2448,
+      "total": 2970,
       "coverage": {
-        "birth_death": "1/2448",
-        "nationality": "1/2448",
-        "occupation": "36/2448",
-        "contribution_scope": "25/2448",
-        "representative_works": "4/2448",
-        "associated_institutions": "0/2448"
+        "birth_death": "1/2970",
+        "nationality": "1/2970",
+        "occupation": "36/2970",
+        "contribution_scope": "25/2970",
+        "representative_works": "4/2970",
+        "associated_institutions": "0/2970"
       }
     },
     "institution": {
-      "total": 1462,
+      "total": 1617,
       "coverage": {
-        "official_name": "0/1462",
-        "institution_type": "20/1462",
-        "location": "4/1462",
-        "active_period": "4/1462",
-        "parent_institution": "0/1462",
-        "collections": "1/1462"
+        "official_name": "0/1617",
+        "institution_type": "19/1617",
+        "location": "4/1617",
+        "active_period": "4/1617",
+        "parent_institution": "0/1617",
+        "collections": "1/1617"
       }
     },
     "place": {
-      "total": 641,
+      "total": 735,
       "coverage": {
-        "modern_name": "7/641",
-        "historical_names": "0/641",
-        "coordinates": "0/641",
-        "spatial_scope": "7/641",
-        "administrative_context": "0/641",
-        "related_events": "0/641"
+        "modern_name": "7/735",
+        "historical_names": "0/735",
+        "coordinates": "0/735",
+        "spatial_scope": "7/735",
+        "administrative_context": "0/735",
+        "related_events": "0/735"
       }
     },
     "polity": {
-      "total": 534,
+      "total": 535,
       "coverage": {
-        "polity_type": "2/534",
-        "period_active": "2/534",
-        "capital": "1/534",
-        "territory": "1/534",
-        "government_form": "1/534",
-        "sovereignty": "0/534",
-        "ruling_house": "0/534",
-        "predecessor": "0/534",
-        "successor": "0/534",
-        "related_peoples": "0/534",
-        "related_places": "0/534",
-        "related_events": "0/534"
+        "polity_type": "2/535",
+        "period_active": "2/535",
+        "capital": "1/535",
+        "territory": "1/535",
+        "government_form": "1/535",
+        "sovereignty": "0/535",
+        "ruling_house": "0/535",
+        "predecessor": "0/535",
+        "successor": "0/535",
+        "related_peoples": "0/535",
+        "related_places": "0/535",
+        "related_events": "0/535"
       }
     },
     "work": {
-      "total": 784,
+      "total": 1020,
       "coverage": {
-        "title_original": "0/784",
-        "creator": "11/784",
-        "year": "0/784",
-        "medium": "0/784",
-        "format": "0/784",
-        "collection": "0/784",
-        "image_assets": "0/784",
-        "visual_features": "0/784"
+        "title_original": "0/1020",
+        "creator": "11/1020",
+        "year": "0/1020",
+        "medium": "0/1020",
+        "format": "0/1020",
+        "collection": "0/1020",
+        "image_assets": "0/1020",
+        "visual_features": "0/1020"
       }
     },
     "publication": {
-      "total": 1250,
+      "total": 1424,
       "coverage": {
-        "title_original": "1/1250",
-        "author": "25/1250",
-        "publication_year": "6/1250",
-        "publisher": "10/1250",
-        "doi": "0/1250",
-        "isbn": "0/1250",
-        "worldcat": "0/1250",
-        "archive_url": "0/1250",
-        "edition": "0/1250"
+        "title_original": "1/1424",
+        "author": "25/1424",
+        "publication_year": "6/1424",
+        "publisher": "10/1424",
+        "doi": "0/1424",
+        "isbn": "0/1424",
+        "worldcat": "0/1424",
+        "archive_url": "0/1424",
+        "edition": "0/1424"
       }
     },
     "term": {
-      "total": 1061,
+      "total": 1548,
       "coverage": {
-        "term_original": "11/1061",
-        "name_zh": "11/1061",
-        "definition": "12/1061",
-        "scope_note": "1/1061",
-        "broader_terms": "0/1061",
-        "narrower_terms": "0/1061",
-        "related_terms": "2/1061"
+        "term_original": "10/1548",
+        "name_zh": "10/1548",
+        "definition": "11/1548",
+        "scope_note": "1/1548",
+        "broader_terms": "0/1548",
+        "narrower_terms": "0/1548",
+        "related_terms": "2/1548"
       }
     },
     "procedure": {
-      "total": 302,
+      "total": 392,
       "coverage": {
-        "action_name": "0/302",
-        "steps": "0/302",
-        "inputs": "0/302",
-        "outputs": "0/302",
-        "constraints": "0/302",
-        "example_works": "0/302",
-        "historical_context": "0/302"
+        "action_name": "0/392",
+        "steps": "0/392",
+        "inputs": "0/392",
+        "outputs": "0/392",
+        "constraints": "0/392",
+        "example_works": "0/392",
+        "historical_context": "0/392"
       }
     },
     "event": {
-      "total": 453,
+      "total": 541,
       "coverage": {
-        "date": "15/453",
-        "location": "8/453",
-        "participants": "1/453",
-        "cause": "1/453",
-        "result": "11/453",
-        "associated_works": "0/453",
-        "source_basis": "0/453"
+        "date": "15/541",
+        "location": "8/541",
+        "participants": "1/541",
+        "cause": "1/541",
+        "result": "11/541",
+        "associated_works": "0/541",
+        "source_basis": "0/541"
       }
     },
     "carrier": {
-      "total": 4,
+      "total": 5,
       "coverage": {
-        "carrier_type": "0/4",
-        "material": "0/4",
-        "inscribed_text": "0/4",
-        "collection": "0/4",
-        "dimensions": "0/4"
+        "carrier_type": "0/5",
+        "material": "0/5",
+        "inscribed_text": "0/5",
+        "collection": "0/5",
+        "dimensions": "0/5"
       }
     },
     "device": {
-      "total": 253,
+      "total": 290,
       "coverage": {
-        "device_type": "0/253",
-        "inventor": "0/253",
-        "year": "0/253",
-        "power_source": "0/253",
-        "related_works": "0/253"
+        "device_type": "0/290",
+        "inventor": "0/290",
+        "year": "0/290",
+        "power_source": "0/290",
+        "related_works": "0/290"
       }
     },
     "period": {
-      "total": 110,
+      "total": 183,
       "coverage": {
-        "period_type": "0/110",
-        "start_year": "0/110",
-        "end_year": "0/110",
-        "region": "0/110",
-        "related_events": "0/110"
+        "period_type": "0/183",
+        "start_year": "0/183",
+        "end_year": "0/183",
+        "region": "0/183",
+        "related_events": "0/183"
       }
     },
     "movement": {
-      "total": 200,
+      "total": 254,
       "coverage": {
-        "movement_type": "0/200",
-        "period_active": "0/200",
-        "key_persons": "0/200",
-        "key_works": "0/200",
-        "key_publications": "0/200"
+        "movement_type": "0/254",
+        "period_active": "0/254",
+        "key_persons": "0/254",
+        "key_works": "0/254",
+        "key_publications": "0/254"
       }
     },
     "genre": {
-      "total": 56,
+      "total": 62,
       "coverage": {
-        "genre_type": "0/56",
-        "medium": "0/56",
-        "typical_length": "0/56",
-        "examples": "0/56"
+        "genre_type": "0/62",
+        "medium": "0/62",
+        "typical_length": "0/62",
+        "examples": "0/62"
       }
     },
     "symbol": {
-      "total": 32,
+      "total": 42,
       "coverage": {
-        "symbol_type": "1/32",
-        "creator": "1/32",
-        "year": "1/32",
-        "owner": "1/32",
-        "visual_features": "1/32"
+        "symbol_type": "1/42",
+        "creator": "1/42",
+        "year": "1/42",
+        "owner": "1/42",
+        "visual_features": "1/42"
       }
     },
     "series": {
-      "total": 35,
+      "total": 38,
       "coverage": {
-        "series_type": "0/35",
-        "start_year": "0/35",
-        "end_year": "0/35",
-        "organizer": "0/35",
-        "editions": "0/35"
+        "series_type": "0/38",
+        "start_year": "0/38",
+        "end_year": "0/38",
+        "organizer": "0/38",
+        "editions": "0/38"
       }
     },
     "infrastructure": {
-      "total": 21,
+      "total": 40,
       "coverage": {
-        "infrastructure_type": "0/21",
-        "route": "0/21",
-        "year": "0/21",
-        "operator": "0/21",
-        "related_places": "0/21"
+        "infrastructure_type": "0/40",
+        "route": "0/40",
+        "year": "0/40",
+        "operator": "0/40",
+        "related_places": "0/40"
       }
     }
   },
@@ -2971,6 +3359,28 @@
       "persons/2002-wang-shouzhi-history-of-modern-design-person-319.md",
       "persons/2002-wang-shouzhi-history-of-modern-design-person-320.md"
     ],
+    "2006-li-yanzu-foreign-design-classics-vol1-person": [
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1041.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1042.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1080.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1234.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1278.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-605.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol1-person-615.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-person": [
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-028.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-077.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-079.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-083.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-1078.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-1079.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-1087.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-1395.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-1436.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-408.md",
+      "persons/2006-li-yanzu-foreign-design-classics-vol2-person-417.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-person": [
       "persons/2018-zhu-shuai-century-chinese-design-research-person-002.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-004.md",
@@ -2985,7 +3395,6 @@
       "persons/2018-zhu-shuai-century-chinese-design-research-person-018.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-019.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-021.md",
-      "persons/2018-zhu-shuai-century-chinese-design-research-person-022.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-023.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-024.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-026.md",
@@ -3221,7 +3630,6 @@
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1613.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1623.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1813.md",
-      "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1814.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1818.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-1821.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2025.md",
@@ -3231,6 +3639,57 @@
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-2239.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-621.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-875.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-institution": [
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-055.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-057.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1016.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1017.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1044.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1045.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1141.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1142.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1143.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1197.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1244.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1292.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1407.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-1441.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-152.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-153.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-249.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-251.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-252.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-372.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-397.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-471.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-710.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-711.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-712.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-716.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-718.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-719.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-720.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-721.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-722.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-723.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-724.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-726.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol1-institution-727.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-institution": [
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1001.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1333.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1359.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1360.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1402.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1403.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1420.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1421.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1422.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1438.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-787.md",
+      "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-885.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-institution": [
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-060.md",
@@ -3506,7 +3965,6 @@
       "institutions/ch36-institution-205.md",
       "institutions/ch36-institution-207.md",
       "institutions/ch36-institution-208.md",
-      "institutions/ch36-institution-209.md",
       "institutions/ch36-institution-215.md",
       "institutions/ch36-institution-216.md",
       "institutions/ch36-institution-217.md",
@@ -3599,7 +4057,6 @@
       "institutions/ch37-institution-460.md",
       "institutions/ch37-institution-462.md",
       "institutions/ch37-institution-464.md",
-      "institutions/ch37-institution-465.md",
       "institutions/ch37-institution-466.md",
       "institutions/ch37-institution-468.md",
       "institutions/ch37-institution-469.md",
@@ -3659,6 +4116,12 @@
       "institutions/ch37-institution-602.md",
       "institutions/ch37-institution-603.md",
       "institutions/ch37-institution-606.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-place": [
+      "places/2006-li-yanzu-foreign-design-classics-vol1-place-1199.md",
+      "places/2006-li-yanzu-foreign-design-classics-vol1-place-1201.md",
+      "places/2006-li-yanzu-foreign-design-classics-vol1-place-624.md",
+      "places/2006-li-yanzu-foreign-design-classics-vol1-place-625.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-place": [
       "places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
@@ -4089,7 +4552,6 @@
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2260.md",
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2261.md",
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2262.md",
-      "polities/2002-wang-shouzhi-history-of-modern-design-polity-2479.md",
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2481.md",
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2483.md",
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2484.md"
@@ -4100,7 +4562,6 @@
     ],
     "ch11-polity": [
       "polities/ch11-polity-162.md",
-      "polities/ch11-polity-163.md",
       "polities/ch11-polity-164.md",
       "polities/ch11-polity-174.md",
       "polities/ch11-polity-176.md",
@@ -4629,7 +5090,6 @@
       "works/2002-wang-shouzhi-history-of-modern-design-work-1861.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2061.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2062.md",
-      "works/2002-wang-shouzhi-history-of-modern-design-work-2063.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2064.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2066.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2071.md",
@@ -4659,7 +5119,6 @@
       "works/2002-wang-shouzhi-history-of-modern-design-work-2514.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2515.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2526.md",
-      "works/2002-wang-shouzhi-history-of-modern-design-work-2705.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2737.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-2738.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-673.md",
@@ -4668,6 +5127,98 @@
       "works/2002-wang-shouzhi-history-of-modern-design-work-687.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-688.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-691.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-work": [
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-077.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-079.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-080.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-081.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1027.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1028.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1029.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1110.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1111.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1112.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1147.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1148.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1204.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1205.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1248.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1250.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1252.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1304.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1307.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1309.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1412.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1490.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1497.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-1498.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-160.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-161.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-377.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-378.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-380.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-381.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-437.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-438.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-439.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-440.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-441.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-442.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-587.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-588.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-589.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-626.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-627.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-628.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-629.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-630.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-745.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-746.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-747.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-749.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-750.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-751.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-752.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-753.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-754.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-826.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-854.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-855.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-884.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-885.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-951.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-993.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-994.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-995.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol1-work-996.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-work": [
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-038.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1038.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1100.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1101.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1102.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1103.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1104.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1105.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1106.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1200.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1202.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1203.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1204.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1205.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1207.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1208.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-1209.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-127.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-128.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-386.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-806.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-807.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-842.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-845.md",
+      "works/2006-li-yanzu-foreign-design-classics-vol2-work-968.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-work": [
       "works/2018-zhu-shuai-century-chinese-design-research-work-123.md",
@@ -4899,7 +5450,6 @@
       "works/ch37-work-755.md",
       "works/ch37-work-758.md",
       "works/ch37-work-763.md",
-      "works/ch37-work-766.md",
       "works/ch37-work-767.md"
     ],
     "2002-wang-shouzhi-history-of-modern-design-publication": [
@@ -4914,12 +5464,109 @@
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2297.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2298.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2299.md",
-      "publications/2002-wang-shouzhi-history-of-modern-design-publication-2530.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2535.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2748.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-publication": [
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-006.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-084.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-085.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-086.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-087.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-088.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-089.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-090.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1054.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1055.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1056.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1057.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1058.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1059.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1120.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1149.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1150.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1206.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1207.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1352.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1355.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1358.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1419.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1420.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1421.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1443.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-358.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-359.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-444.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-445.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-447.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-448.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-449.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-495.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-496.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-537.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-538.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-539.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-591.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-592.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-594.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-636.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-637.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-638.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-639.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-640.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-755.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-756.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-757.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-758.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-759.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-760.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-761.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-762.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-763.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-764.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-765.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-766.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-767.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-768.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-769.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-770.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-771.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-772.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-773.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-829.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-886.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-887.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-888.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-889.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-890.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-publication": [
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-068.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-093.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-094.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-095.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1010.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1011.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1012.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1013.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1150.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1213.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1254.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1255.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-130.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-131.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1337.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1339.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1340.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1341.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-1361.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-536.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-641.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-666.md",
+      "publications/2006-li-yanzu-foreign-design-classics-vol2-publication-848.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-publication": [
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-130.md",
@@ -5454,7 +6101,6 @@
       "publications/ch29-publication-137.md",
       "publications/ch29-publication-139.md",
       "publications/ch29-publication-140.md",
-      "publications/ch29-publication-141.md",
       "publications/ch29-publication-142.md",
       "publications/ch29-publication-143.md",
       "publications/ch29-publication-144.md",
@@ -5678,7 +6324,6 @@
       "publications/ch37-publication-809.md",
       "publications/ch37-publication-810.md",
       "publications/ch37-publication-811.md",
-      "publications/ch37-publication-812.md",
       "publications/ch37-publication-813.md",
       "publications/ch37-publication-814.md",
       "publications/ch37-publication-815.md",
@@ -5701,18 +6346,149 @@
       "terms/2002-wang-shouzhi-history-of-modern-design-term-2312.md",
       "terms/2002-wang-shouzhi-history-of-modern-design-term-2550.md"
     ],
+    "2006-li-yanzu-foreign-design-classics-vol1-term": [
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-099.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1001.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1002.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1004.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1007.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1032.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1061.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1062.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1063.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1064.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1065.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1066.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1067.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1068.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1069.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1070.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1124.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1126.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1127.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1129.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1154.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1155.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1156.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1157.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1158.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1208.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1213.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1214.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1259.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1263.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1267.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1268.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1313.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1423.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1447.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-1457.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-180.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-384.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-390.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-455.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-514.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-518.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-519.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-547.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-648.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-651.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-652.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-653.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-655.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-656.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-775.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-776.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-777.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-778.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-779.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-780.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-781.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-782.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-783.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-784.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-785.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-786.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-787.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-788.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-789.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-830.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-832.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-834.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-858.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-859.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-861.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-862.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-865.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-866.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-895.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-896.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-897.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-898.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-899.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-903.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-904.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-905.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-906.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-907.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-956.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-958.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-976.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-977.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-978.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-982.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-983.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-984.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-985.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-986.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-987.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol1-term-999.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-term": [
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-098.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1015.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1019.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1020.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-103.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1039.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1046.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1052.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1064.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1113.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1114.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1127.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1128.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1131.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1132.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1266.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1345.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1368.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-138.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1424.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1425.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1426.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1427.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1444.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1446.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1447.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-1479.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-272.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-894.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-897.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-901.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-923.md",
+      "terms/2006-li-yanzu-foreign-design-classics-vol2-term-979.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-term": [
       "terms/2018-zhu-shuai-century-chinese-design-research-term-175.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-176.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-177.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-178.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-179.md",
-      "terms/2018-zhu-shuai-century-chinese-design-research-term-180.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-181.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-182.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-184.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-185.md",
-      "terms/2018-zhu-shuai-century-chinese-design-research-term-186.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-187.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-188.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-190.md",
@@ -5773,11 +6549,8 @@
       "terms/2018-zhu-shuai-century-chinese-design-research-term-662.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-663.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-664.md",
-      "terms/2018-zhu-shuai-century-chinese-design-research-term-665.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-666.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-668.md",
-      "terms/2018-zhu-shuai-century-chinese-design-research-term-670.md",
-      "terms/2018-zhu-shuai-century-chinese-design-research-term-671.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-673.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-674.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-675.md",
@@ -5793,7 +6566,6 @@
     ],
     "ch08-term": [
       "terms/ch08-term-277.md",
-      "terms/ch08-term-278.md",
       "terms/ch08-term-279.md",
       "terms/ch08-term-280.md",
       "terms/ch08-term-281.md",
@@ -5873,7 +6645,6 @@
     "ch11-term": [
       "terms/ch11-term-002.md",
       "terms/ch11-term-003.md",
-      "terms/ch11-term-004.md",
       "terms/ch11-term-008.md",
       "terms/ch11-term-009.md",
       "terms/ch11-term-012.md",
@@ -6032,7 +6803,6 @@
       "terms/ch25-term-289.md",
       "terms/ch25-term-290.md",
       "terms/ch25-term-291.md",
-      "terms/ch25-term-292.md",
       "terms/ch25-term-293.md",
       "terms/ch25-term-294.md",
       "terms/ch25-term-295.md",
@@ -6217,7 +6987,6 @@
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1706.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1918.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1919.md",
-      "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1925.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1926.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1927.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2108.md",
@@ -6229,6 +6998,52 @@
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2329.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2779.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2780.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-procedure": [
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-101.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1035.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1071.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1159.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1160.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1161.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1458.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1558.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-1559.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-289.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-290.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-522.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-523.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-658.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-659.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-660.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-661.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-662.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-663.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-664.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-665.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-666.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-667.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-791.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-792.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-793.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-794.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-795.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-867.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-908.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-909.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-procedure": [
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1048.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1273.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1350.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1430.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1431.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1432.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1448.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-1484.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-981.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-983.md",
+      "procedures/2006-li-yanzu-foreign-design-classics-vol2-procedure-984.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-procedure": [
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-204.md",
@@ -6400,7 +7215,6 @@
       "procedures/ch37-procedure-950.md",
       "procedures/ch37-procedure-957.md",
       "procedures/ch37-procedure-963.md",
-      "procedures/ch37-procedure-964.md",
       "procedures/ch37-procedure-965.md",
       "procedures/ch37-procedure-966.md"
     ],
@@ -6469,6 +7283,80 @@
       "events/2002-wang-shouzhi-history-of-modern-design-event-2787.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2788.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2789.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-event": [
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-022.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-023.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-103.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-104.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-105.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-106.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-107.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-108.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1162.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1217.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1270.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1271.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1272.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1316.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1370.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1372.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-1459.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-184.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-293.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-294.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-295.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-296.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-297.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-298.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-299.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-333.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-457.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-458.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-459.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-460.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-504.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-797.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-798.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-799.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-800.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-801.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-838.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol1-event-868.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-event": [
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1021.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1022.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1023.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1024.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1049.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1230.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1318.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1319.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1352.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1353.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1369.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1393.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1394.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1413.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1414.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-142.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-143.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1449.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-1486.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-357.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-358.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-398.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-503.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-544.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-682.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-695.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-696.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-724.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-813.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-902.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-903.md",
+      "events/2006-li-yanzu-foreign-design-classics-vol2-event-904.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-event": [
       "events/2018-zhu-shuai-century-chinese-design-research-event-213.md",
@@ -6687,6 +7575,10 @@
       "events/ch37-event-985.md",
       "events/ch37-event-986.md"
     ],
+    "stockholm-exhibition": [
+      "events/stockholm-exhibition-1930.md",
+      "events/stockholm-exhibition.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-device": [
       "devices/2002-wang-shouzhi-history-of-modern-design-device-1742.md",
       "devices/2002-wang-shouzhi-history-of-modern-design-device-1749.md",
@@ -6695,6 +7587,16 @@
       "devices/2002-wang-shouzhi-history-of-modern-design-device-2132.md",
       "devices/2002-wang-shouzhi-history-of-modern-design-device-2133.md"
     ],
+    "2006-li-yanzu-foreign-design-classics-vol1-device": [
+      "devices/2006-li-yanzu-foreign-design-classics-vol1-device-1134.md",
+      "devices/2006-li-yanzu-foreign-design-classics-vol1-device-525.md",
+      "devices/2006-li-yanzu-foreign-design-classics-vol1-device-602.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-device": [
+      "devices/2006-li-yanzu-foreign-design-classics-vol2-device-1450.md",
+      "devices/2006-li-yanzu-foreign-design-classics-vol2-device-1451.md",
+      "devices/2006-li-yanzu-foreign-design-classics-vol2-device-1452.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-device": [
       "devices/2018-zhu-shuai-century-chinese-design-research-device-504.md",
       "devices/2018-zhu-shuai-century-chinese-design-research-device-505.md",
@@ -6702,7 +7604,6 @@
       "devices/2018-zhu-shuai-century-chinese-design-research-device-507.md"
     ],
     "ch08-device": [
-      "devices/ch08-device-434.md",
       "devices/ch08-device-435.md",
       "devices/ch08-device-437.md",
       "devices/ch08-device-438.md",
@@ -6834,6 +7735,48 @@
       "periods/2002-wang-shouzhi-history-of-modern-design-period-2586.md",
       "periods/2002-wang-shouzhi-history-of-modern-design-period-744.md"
     ],
+    "2006-li-yanzu-foreign-design-classics-vol1-period": [
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-024.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-1317.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-1318.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-1432.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-1460.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-1461.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-185.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-186.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-300.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-301.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-302.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-303.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-391.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-407.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-408.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-461.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-462.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-463.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-527.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-564.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-671.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-672.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol1-period-869.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-period": [
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-049.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-050.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-146.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-275.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-467.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-504.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-631.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-632.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-650.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-673.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-683.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-698.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-767.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-769.md",
+      "periods/2006-li-yanzu-foreign-design-classics-vol2-period-814.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-period": [
       "periods/2018-zhu-shuai-century-chinese-design-research-period-230.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-231.md",
@@ -6847,14 +7790,12 @@
       "periods/2018-zhu-shuai-century-chinese-design-research-period-511.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-512.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-707.md",
-      "periods/2018-zhu-shuai-century-chinese-design-research-period-708.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-709.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-710.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-711.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-712.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-713.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-714.md",
-      "periods/2018-zhu-shuai-century-chinese-design-research-period-715.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-716.md"
     ],
     "ch11-period": [
@@ -6871,6 +7812,13 @@
     "paper-period": [
       "periods/paper-period-078.md",
       "periods/paper-period-290.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol1-movement": [
+      "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-1073.md",
+      "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-117.md",
+      "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-1433.md",
+      "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-675.md",
+      "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-808.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-movement": [
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-237.md",
@@ -6921,13 +7869,10 @@
       "movements/ch13-movement-592.md"
     ],
     "ch14-movement": [
-      "movements/ch14-movement-564.md",
       "movements/ch14-movement-565.md",
-      "movements/ch14-movement-567.md",
       "movements/ch14-movement-569.md"
     ],
     "ch20-movement": [
-      "movements/ch20-movement-195.md",
       "movements/ch20-movement-197.md",
       "movements/ch20-movement-199.md",
       "movements/ch20-movement-200.md"
@@ -6942,7 +7887,6 @@
       "movements/ch25-movement-476.md",
       "movements/ch25-movement-477.md",
       "movements/ch25-movement-480.md",
-      "movements/ch25-movement-482.md",
       "movements/ch25-movement-483.md",
       "movements/ch25-movement-484.md",
       "movements/ch25-movement-485.md",
@@ -7015,16 +7959,24 @@
       "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2592.md",
       "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2594.md",
       "infrastructures/2002-wang-shouzhi-history-of-modern-design-infrastructure-2596.md"
+    ],
+    "2006-li-yanzu-foreign-design-classics-vol2-infrastructure": [
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1321.md",
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1370.md",
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1371.md",
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1434.md",
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1435.md",
+      "infrastructures/2006-li-yanzu-foreign-design-classics-vol2-infrastructure-1453.md"
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 156,
-    "duplicates_with_disambiguation": 21,
-    "duplicates_without_disambiguation": 3726
+    "duplicate_basenames": 178,
+    "duplicates_with_disambiguation": 22,
+    "duplicates_without_disambiguation": 4245
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 156,
+    "duplicate_basename_groups": 178,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -7044,10 +7996,10 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 9645,
+    "sources_with_evidence_ref": 11695,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 9543,
-    "evidence_ref_broken": 102
+    "evidence_ref_resolvable": 11594,
+    "evidence_ref_broken": 101
   },
   "claim_traceability": {
     "claim_registry_exists": true,
@@ -7060,8 +8012,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 1906,
-    "explicit_relations_with_evidence": 1906
+    "explicit_relations": 2115,
+    "explicit_relations_with_evidence": 2115
   },
   "source_hash": {
     "total_sources": 0,
@@ -7084,7 +8036,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 49,
+    "total_chapters": 51,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -7094,7 +8046,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 49,
+    "total_chapters": 51,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -7103,11 +8055,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 49,
+    "total_packages": 51,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 49,
+    "accepted_with_findings": 51,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -7132,6 +8084,22 @@
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:884f0e18a75f4d56a69085fd0991043d4e207e4060fbfd1cff1c0dd55a51aebb",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2006-li-yanzu-foreign-design-classics-vol1",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:6775ffbb11c081c07bbfc4d72d0c7077015ac4b0d03cf0dc7d5adfccef83afb2",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2006-li-yanzu-foreign-design-classics-vol2",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:221d290af80616aa8ef19596e74fafee5c082eccae7b76a4ba72a5b4eb76b769",
         "omission_count": 0,
         "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
@@ -7518,54 +8486,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 2448,
+      "total": 2970,
       "coverage": {
-        "name_original": "2448/2448",
-        "language_original": "2447/2448",
-        "name_zh": "2448/2448",
-        "translation_status": "2447/2448"
+        "name_original": "2970/2970",
+        "language_original": "2969/2970",
+        "name_zh": "2970/2970",
+        "translation_status": "2969/2970"
       }
     },
     "institutions": {
-      "total": 1462,
+      "total": 1617,
       "coverage": {
-        "name_original": "1453/1462",
-        "language_original": "1453/1462",
-        "name_zh": "1453/1462",
-        "translation_status": "1453/1462"
+        "name_original": "1608/1617",
+        "language_original": "1608/1617",
+        "name_zh": "1608/1617",
+        "translation_status": "1608/1617"
       }
     },
     "works": {
-      "total": 784,
+      "total": 1020,
       "coverage": {
-        "title_original": "777/784",
-        "language_original": "777/784",
-        "name_zh": "777/784"
+        "title_original": "1013/1020",
+        "language_original": "1013/1020",
+        "name_zh": "1013/1020"
       }
     },
     "publications": {
-      "total": 1250,
+      "total": 1424,
       "coverage": {
-        "title_original": "1246/1250",
-        "language_original": "1246/1250",
-        "name_zh": "1246/1250"
+        "title_original": "1420/1424",
+        "language_original": "1420/1424",
+        "name_zh": "1420/1424"
       }
     },
     "terms": {
-      "total": 1061,
+      "total": 1548,
       "coverage": {
-        "term_original": "1046/1061",
-        "language_original": "0/1061",
-        "name_zh": "1046/1061",
-        "translation_status": "1046/1061"
+        "term_original": "1533/1548",
+        "language_original": "2/1548",
+        "name_zh": "1533/1548",
+        "translation_status": "1533/1548"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 7005,
-    "indexed": 7005,
-    "declared_total": 7005,
+    "expected": 8579,
+    "indexed": 8579,
+    "declared_total": 8579,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -7573,9 +8541,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 18251,
-    "explicit_relation_count": 1906,
-    "inferred_relation_count": 16345,
+    "relation_index_total": 21794,
+    "explicit_relation_count": 2115,
+    "inferred_relation_count": 19679,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -7634,26 +8602,26 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 9646,
+    "total_units": 11696,
     "source_count_distribution": {
-      "multi_source": 1939,
-      "single_source": 7706,
+      "multi_source": 2283,
+      "single_source": 9412,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 9640
+      "medium": 11690
     },
     "consensus_distribution": {
-      "tentative": 9646
+      "tentative": 11696
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 9533,
+      "source_backed": 11583,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1675,
+      "count": 1992,
       "sample": [
         "persons/king-minos.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
@@ -7667,19 +8635,19 @@
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-2297.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-2298.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-2299.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2530.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-2535.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
         "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-130.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-131.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-132.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-133.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-134.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-135.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-136.md",
-        "publications/2018-zhu-shuai-century-chinese-design-research-publication-138.md"
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-084.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-085.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-087.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-088.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-089.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1054.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1055.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1056.md",
+        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1057.md"
       ]
     },
     "candidate_debt": {
@@ -7705,8 +8673,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 7706,
-      "tentative_units": 9646,
+      "single_source_units": 9412,
+      "tentative_units": 11696,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -7719,9 +8687,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 549,
+    "title_format_issues": 593,
     "duplicate_titles": 0,
-    "cross_type_same_name": 120,
+    "cross_type_same_name": 166,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -7729,7 +8697,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 9646,
-    "total_findings": 669
+    "total_files": 11696,
+    "total_findings": 759
   }
 }

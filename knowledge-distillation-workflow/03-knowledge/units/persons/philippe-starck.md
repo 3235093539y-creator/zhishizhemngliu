@@ -10,6 +10,10 @@ tags:
 - 第8章
 - 第10章
 - 第12章
+- 第57篇
+- other
+- 第61篇
+- 第70篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 992-992）
@@ -46,14 +50,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1782-1782）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1950-1950）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2385-2385）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -68,6 +93,22 @@ relations:
   note: 反向：普拉发尔椅子（Pratfall armchair） → 飞利浦·斯塔克（Philippe Starck）
   evidence: 斯塔克设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/jim-nature-television.md
+  relation_type: creator_of
+  note: 反向：斯塔克电视机（Jim Nature television） → 飞利浦·斯塔克（Philippe Starck）
+  evidence: 斯塔克为沙巴法国公司设计
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/louis.md
+  relation_type: creator_of
+  note: 反向：“路易20”椅（Louis） → 飞利浦·斯塔克（Philippe Starck）
+  evidence: 斯塔克设计
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -97,11 +138,12 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/industrial-production-and-craft.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [pratfall-armchair](../works/pratfall-armchair.md)（creator_of：反向：普拉发尔椅子（Pratfall armchair） → 飞利浦·斯塔克（Philippe Starck））
+- [jim-nature-television](../works/jim-nature-television.md)（creator_of：反向：斯塔克电视机（Jim Nature television） → 飞利浦·斯塔克（Philippe Starck））
+- [louis](../works/louis.md)（creator_of：反向：“路易20”椅（Louis） → 飞利浦·斯塔克（Philippe Starck））
 
 ## 验证状态
 
@@ -113,3 +155,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+8. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

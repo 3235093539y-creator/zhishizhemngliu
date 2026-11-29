@@ -8,6 +8,7 @@ tags:
 - person
 - designer
 - 第10章
+- 第7章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 950-950）
@@ -23,14 +24,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5406-5406）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5415-5415）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -46,17 +61,25 @@ name_original: Arne Jacobsen
 language_original: en
 name_zh: 安尼·雅科布森
 translation_status: source_established
+aliases:
+- 阿尔内·雅科布森（Arne Jacobsen）
+- Arne Jacobsen
 ---
 
 ## 描述
 
-丹麦工业设计师，建筑出身
+丹麦设计师，7 号椅、茶壶设计者
 
 ## 核心内容
 
 - **原文别名**: Arne Jacobsen
 - **报告判定**: person（designer）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Arne Jacobsen
+- **报告判定**: person（designer）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Arne Jacobsen；原文“雅科布森”
+- **章节**: 第7章 工业设计的兴起
 
 ## 在层级体系中的位置
 

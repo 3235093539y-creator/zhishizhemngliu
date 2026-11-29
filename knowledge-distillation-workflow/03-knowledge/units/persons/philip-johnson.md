@@ -11,6 +11,9 @@ tags:
 - architect
 - 第9章
 - 第12章
+- 第44篇
+- 第61篇
+- 第69篇
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 57-57）
@@ -61,14 +64,35 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 642-642）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1958-1958）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2361-2361）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -91,6 +115,14 @@ relations:
   note: 反向：水晶大教堂（Crystal Cathedral） → 杰拉尔德·飞利浦（Gerald Philips）
   evidence: 飞利浦·约翰逊设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol2-publication-666.md
+  relation_type: author_of
+  note: 反向：《台阶、椅子和公共广场》（2006-li-yanzu-foreign-design-classics-vol2-publication-666） → 菲利普·约翰逊（Philip Johnson）
+  evidence: 菲利普·约翰逊著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -125,6 +157,7 @@ MoMA 策展人
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [at-3](../works/at-3.md)（creator_of：反向：美国电报电话公司大厦（AT） → 杰拉尔德·飞利浦（Gerald Philips））
 - [crystal-cathedral](../works/crystal-cathedral.md)（creator_of：反向：水晶大教堂（Crystal Cathedral） → 杰拉尔德·飞利浦（Gerald Philips））
+- [2006-li-yanzu-foreign-design-classics-vol2-publication-666](../publications/2006-li-yanzu-foreign-design-classics-vol2-publication-666.md)（author_of：反向：《台阶、椅子和公共广场》（2006-li-yanzu-foreign-design-classics-vol2-publication-666） → 菲利普·约翰逊（Philip Johnson））
 
 ## 验证状态
 
@@ -137,3 +170,4 @@ MoMA 策展人
 
 1. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 7. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+8. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

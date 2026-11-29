@@ -7,6 +7,7 @@ tags:
 - 第3章
 - institution
 - manufacturer
+- 第4章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2137-2137）
@@ -15,14 +16,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 2746-2746）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -38,17 +46,25 @@ name_original: Limoges
 language_original: en
 name_zh: 李蒙日官窑
 translation_status: source_established
+aliases:
+- 里莫日陶瓷工厂（Limoges）
+- Limoges
+disambiguation: 同名异指：本卡为 李蒙日官窑（Limoges）；同组另有 limoges-2（李蒙日（Limoges）），不是同一对象。
 ---
 
 ## 描述
 
-法国政府资助的陶瓷窑
+法国陶瓷厂
 
 ## 核心内容
 
 - **原文别名**: Limoges
 - **报告判定**: institution（manufacturer）
 - **章节**: 第3章 “新艺术”运动
+- **原文别名**: Limoges
+- **报告判定**: institution（manufacturer）
+- **章节**: 第3章 “新艺术”运动
+- **章节**: 第4章 “装饰艺术”运动
 
 ## 在层级体系中的位置
 

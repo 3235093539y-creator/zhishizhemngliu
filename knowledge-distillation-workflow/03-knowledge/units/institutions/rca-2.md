@@ -1,6 +1,6 @@
 ---
 title: RCA 设计教育单位（Design Education Unit）
-name_en: RCA
+name_en: RCA Design Education Unit
 type: institution
 sub_type: research_body
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,7 +38,7 @@ name_original: Design Education Unit
 language_original: en
 name_zh: RCA 设计教育单位
 translation_status: source_established
-disambiguation: "同名缩写/字段相近：本卡为 RCA 设计教育单位（Design Education Unit）；与同组 rca（RCA 设计研究系（Design Research Department）） 不是同一对象。"
+disambiguation: 同名缩写/字段相近：本卡为 RCA 设计教育单位（Design Education Unit）；与同组 rca（RCA 设计研究系（Design Research Department）） 不是同一对象。
 ---
 
 ## 描述

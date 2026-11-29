@@ -76,7 +76,7 @@ relations:
   relation_type: author_of
   note: 1931年联合五建筑师发布《接受》宣言
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 以批量化生产共享美的形式为核心主张
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -111,7 +111,7 @@ translation_status: source_established
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（受影响于：在德国吸收制造联盟与穆特修斯思想）
 - [1930年斯德哥尔摩展览（Stockholm Exhibition 1930）](../events/stockholm-exhibition-1930.md)（主办：1930年领导组织斯德哥尔摩展览）
 - [《接受》宣言（Acceptera）](../publications/acceptera.md)（作者：1931年联合五建筑师发布《接受》宣言）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：以批量化生产共享美的形式为核心主张）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以批量化生产共享美的形式为核心主张）
 
 ## 验证状态
 

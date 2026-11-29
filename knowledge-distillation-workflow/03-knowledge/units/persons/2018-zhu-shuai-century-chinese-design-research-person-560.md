@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,14 @@ relations:
   note: 反向：《技术美学》（2018-zhu-shuai-century-chinese-design-research-publication-633） → 徐恒醇（2018-zhu-shuai-century-chinese-design-research-person-560）
   evidence: 徐恒醇等著
   evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-888.md
+  relation_type: author_of
+  note: 反向：《广义符号学及其在设计中的应用》（2006-li-yanzu-foreign-design-classics-vol1-publication-888） → 徐恒醇（2018-zhu-shuai-century-chinese-design-research-person-560）
+  evidence: 徐恒醇编
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -71,6 +79,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2018-zhu-shuai-century-chinese-design-research-publication-633](../publications/2018-zhu-shuai-century-chinese-design-research-publication-633.md)（author_of：反向：《技术美学》（2018-zhu-shuai-century-chinese-design-research-publication-633） → 徐恒醇（2018-zhu-shuai-century-chinese-design-research-person-560））
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-888](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-888.md)（author_of：反向：《广义符号学及其在设计中的应用》（2006-li-yanzu-foreign-design-classics-vol1-publication-888） → 徐恒醇（2018-zhu-shuai-century-chinese-design-research-person-560））
 
 ## 验证状态
 

@@ -7,9 +7,17 @@ tags:
 - 第9章
 - person
 - architect
+- 第1章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 6364-6364）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 950-950）
   evidence_ref:
     doc_id: 2002-wang-shouzhi-history-of-modern-design
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
@@ -19,10 +27,10 @@ created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -32,7 +40,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: ../works/2002-wang-shouzhi-history-of-modern-design-work-2063.md
+- target: ../works/sydney-opera-house.md
   relation_type: creator_of
   note: 反向：悉尼歌剧院（2002-wang-shouzhi-history-of-modern-design-work-2063） → 约翰·乌藏（Jorn Utzon）
   evidence: 乌藏设计
@@ -46,17 +54,24 @@ name_original: Jorn Utzon
 language_original: en
 name_zh: 约翰·乌藏
 translation_status: source_established
+aliases:
+- 约翰·乌宗（Jorn Utzon）
+- Jorn Utzon
 ---
 
 ## 描述
 
-丹麦建筑师，悉尼歌剧院设计者
+丹麦建筑师
 
 ## 核心内容
 
 - **原文别名**: Jorn Utzon；原文“约翰·乌藏”
 - **报告判定**: person（architect）
 - **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Jorn Utzon；原文“约翰·乌藏”
+- **报告判定**: person（architect）
+- **章节**: 第9章 丰裕社会与国际主义风格
+- **章节**: 第1章 现代设计和现代设计教育
 
 ## 在层级体系中的位置
 
@@ -70,7 +85,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
-- [2002-wang-shouzhi-history-of-modern-design-work-2063](../works/2002-wang-shouzhi-history-of-modern-design-work-2063.md)（creator_of：反向：悉尼歌剧院（2002-wang-shouzhi-history-of-modern-design-work-2063） → 约翰·乌藏（Jorn Utzon））
+- [2002-wang-shouzhi-history-of-modern-design-work-2063](../works/sydney-opera-house.md)（creator_of：反向：悉尼歌剧院（2002-wang-shouzhi-history-of-modern-design-work-2063） → 约翰·乌藏（Jorn Utzon））
 
 ## 验证状态
 

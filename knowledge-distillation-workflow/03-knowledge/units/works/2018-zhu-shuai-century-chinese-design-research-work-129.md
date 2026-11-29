@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
 relations:
-- target: ../persons/2018-zhu-shuai-century-chinese-design-research-person-022.md
+- target: ../persons/liang-sicheng.md
   relation_type: created_by
   note: 国徽图案（2018-zhu-shuai-century-chinese-design-research-work-129） → 梁思成（2018-zhu-shuai-century-chinese-design-research-person-022）
   evidence: 梁思成参与设计
@@ -69,7 +69,7 @@ name_zh: 国徽图案
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
-- [2018-zhu-shuai-century-chinese-design-research-person-022](../persons/2018-zhu-shuai-century-chinese-design-research-person-022.md)（created_by：国徽图案（2018-zhu-shuai-century-chinese-design-research-work-129） → 梁思成（2018-zhu-shuai-century-chinese-design-research-person-022））
+- [2018-zhu-shuai-century-chinese-design-research-person-022](../persons/liang-sicheng.md)（created_by：国徽图案（2018-zhu-shuai-century-chinese-design-research-work-129） → 梁思成（2018-zhu-shuai-century-chinese-design-research-person-022））
 
 ## 验证状态
 

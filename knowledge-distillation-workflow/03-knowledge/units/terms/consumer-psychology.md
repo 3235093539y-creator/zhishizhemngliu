@@ -7,6 +7,8 @@ tags:
 - 第1章
 - term
 - concept
+- 第8章
+- discipline
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 504-504）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5513-5513）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +46,25 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: consumer psychology
 name_zh: 消费心理
 translation_status: source_established
+aliases:
+- 消费心理学（consumer psychology）
+- consumer psychology
 ---
 
 ## 描述
 
-设计约束学科
+研究购买行为的边缘学科
 
 ## 核心内容
 
 - **原文别名**: consumer psychology
 - **报告判定**: term（concept）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: consumer psychology
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **报告判定**: term（discipline）
+- **章节**: 第8章 现代设计的职业化和制度化
 
 ## 在层级体系中的位置
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,6 +45,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Art Center College of Design
 language_original: en
 name_zh: 洛杉矶艺术中心设计学院大楼
+disambiguation: 同名异指：本卡为 洛杉矶艺术中心设计学院大楼（Art Center College of Design）；同组另有 art-center-college-of-design（艺术中心设计学院（Art Center College of Design）），不是同一对象。
 ---
 
 ## 描述

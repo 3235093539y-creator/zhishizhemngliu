@@ -53,7 +53,7 @@ relations:
   relation_type: associated_person
   note: 生产阿尔瓦设计的瓷盥洗盆
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 以自动化与时间研究支撑3万种产品的量产
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -84,7 +84,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [阿尔瓦·阿尔托（Alvar Aalto）](../persons/alvar-aalto.md)（相关人物：生产阿尔瓦设计的瓷盥洗盆）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：以自动化与时间研究支撑3万种产品的量产）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以自动化与时间研究支撑3万种产品的量产）
 
 ## 验证状态
 

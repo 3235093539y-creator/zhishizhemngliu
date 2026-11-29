@@ -68,7 +68,7 @@ relations:
   relation_type: created_by
   note: 宣言作者
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 包豪斯建校宣言
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -99,7 +99,7 @@ name_zh: 包豪斯宣言
 ## 相关知识元
 
 - [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（创作者：宣言作者）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：包豪斯建校宣言）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：包豪斯建校宣言）
 
 ## 验证状态
 

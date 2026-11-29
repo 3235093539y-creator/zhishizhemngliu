@@ -2,7 +2,7 @@
 title: 新古典主义（neoclassicism）
 name_en: neoclassicism
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 设计美学（Aesthetics）
 - movement
@@ -11,6 +11,8 @@ tags:
 - 第5章
 - 第12章
 - 第8章
+- term
+- 第22篇
 sources:
 - citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
   location: 设计美学（Aesthetics）（行 57-57）
@@ -54,14 +56,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3024-3024）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -76,11 +85,17 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 aliases:
 - 新古典主义（ch08-movement-462）
 - ch08-movement-462
+- 新古典主义（Neoclassicism）
+- Neoclassicism
+term_original: Neoclassicism
+name_zh: 新古典主义
+translation_status: source_established
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-term 组表：时期/风格
+后现代复古取向的形式来源
 
 ## 核心内容
 
@@ -93,6 +108,18 @@ term 组表：时期/风格
 - **类型**: movement
 - **报告判定**: style
 - **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: neoclassicism; neoclassical
+- **报告判定**: movement（style）
+- **来源**: 正文 L57, L74
+- **原文别名**: neoclassicism; neoclassical
+- **报告判定**: movement（style）
+- **来源**: 正文 L57, L74
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Neoclassicism
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
 
 ## 在层级体系中的位置
 
@@ -117,3 +144,4 @@ term 组表：时期/风格
 
 1. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
 5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+7. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

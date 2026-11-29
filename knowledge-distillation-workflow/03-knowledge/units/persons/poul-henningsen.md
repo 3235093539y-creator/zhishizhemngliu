@@ -48,7 +48,7 @@ relations:
   relation_type: associated_institution
   note: PH灯具受德国制造联盟与新法兰克福计划设计者推崇
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 致力于设计可大批量生产的灯具
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -79,7 +79,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（相关机构：PH灯具受德国制造联盟与新法兰克福计划设计者推崇）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：致力于设计可大批量生产的灯具）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：致力于设计可大批量生产的灯具）
 
 ## 验证状态
 

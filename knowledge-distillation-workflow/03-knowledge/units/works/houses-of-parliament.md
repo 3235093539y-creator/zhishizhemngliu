@@ -7,6 +7,9 @@ tags:
 - 哥特复兴
 - 建筑
 - 伦敦
+- 第22篇
+- work
+- architecture
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
   location: 第9章 博览会时代：英国（行 57-57）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3024-3024）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -31,6 +41,8 @@ role_in_theme: representative_work
 topic_memberships:
 - topic: topics/design-definition-boundary.md
   role: representative_work
+- topic: topics/industrial-production-and-craft.md
+  role: key_work
 relations:
 - target: persons/a-w-n-pugin.md
   relation_type: created_by
@@ -63,9 +75,8 @@ verification_level: L1
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: representative_work
-- topic_memberships: topics/design-definition-boundary.md（representative_work）
+- topic_memberships: topics/design-definition-boundary.md（representative_work）；topics/industrial-production-and-craft.md（key_work）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [A.W.N.普金（Augustus Welby Northmore Pugin）](../persons/a-w-n-pugin.md)（创作者：普金负责哥特式装潢与上议院室内装修）
@@ -86,3 +97,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第9章 博览会时代：英国。
+2. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

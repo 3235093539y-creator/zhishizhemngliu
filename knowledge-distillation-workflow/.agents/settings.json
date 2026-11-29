@@ -14,6 +14,8 @@
       "Bash(python 05-scripts/audit_relation_consistency.py *)",
       "Bash(python 05-scripts/audit_duplicate_units.py *)",
       "Bash(python 05-scripts/audit_place_polity.py *)",
+      "Bash(python 05-scripts/audit_semantic_duplicates.py *)",
+      "Bash(python 05-scripts/audit_fuzzy_boundaries.py *)",
       "Bash(python 05-scripts/plan_new_unit_relations.py *)",
       "Bash(python 05-scripts/plan_source_relations.py *)",
       "Bash(python 05-scripts/summarize_relation_review_queue.py *)",

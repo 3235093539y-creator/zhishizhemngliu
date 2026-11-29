@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Arusu
 language_original: en
 name_zh: 恩地孝四郎 Arusu 版欧洲文学译本装帧
+disambiguation: 同名异指：本卡为 恩地孝四郎 Arusu 版欧洲文学译本装帧；同组另有 arusu（Arusu），不是同一对象。
 ---
 
 ## 描述

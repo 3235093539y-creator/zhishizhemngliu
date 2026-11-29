@@ -40,7 +40,7 @@ relations:
   relation_type: overlaps_with
   note: 同处加泰罗尼亚，构成装饰传统与理性主义的两极
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 《A.C.》以照片与版面承担宣传功能
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -74,7 +74,7 @@ translation_status: source_established
 
 - [巴塞罗那德国馆（Barcelona Pavilion）](../works/barcelona-pavilion.md)（相关作品：以密斯德国馆的家具为理性主义室内范式）
 - [装饰艺术推广协会（FAD）](../institutions/fad-spain.md)（交叠于：同处加泰罗尼亚，构成装饰传统与理性主义的两极）
-- [海报（Poster）](../terms/poster.md)（体现：《A.C.》以照片与版面承担宣传功能）
+- [海报（Poster）](../genres/poster-2.md)（体现：《A.C.》以照片与版面承担宣传功能）
 
 ## 验证状态
 

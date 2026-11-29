@@ -147,7 +147,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 广告与印刷工作室导师（德绍）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -184,7 +184,7 @@ translation_status: source_established
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：广告与印刷工作室导师（德绍））
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：广告与印刷工作室导师（德绍））
 - [纳粹德国（Nazi Germany）](../polities/nazi-regime.md)（相关机构：1933—1938年为纳粹贸易工业展览设计三部曲，1938年赴美）
 
 ## 验证状态

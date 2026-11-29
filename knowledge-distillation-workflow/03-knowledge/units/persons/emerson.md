@@ -7,6 +7,8 @@ tags:
 - 第3章
 - person
 - photographer
+- 第18篇
+- writer
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 578-578）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2643-2643）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -30,6 +39,8 @@ primary_theme: C.1
 role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -56,9 +67,8 @@ translation_status: source_established
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_person
-- topic_memberships: topics/industrial-production-and-craft.md（key_person）
+- topic_memberships: topics/industrial-production-and-craft.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -73,3 +83,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+2. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

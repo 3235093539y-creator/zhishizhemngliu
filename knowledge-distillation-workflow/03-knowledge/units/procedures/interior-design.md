@@ -18,7 +18,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
 hierarchy_scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系以 relations 为准。
-sub_type: craft
+sub_type: craft+concept
 tags:
 - 待人工统一口径
 - 边界例举
@@ -34,6 +34,11 @@ tags:
 - 第4章
 - procedure
 - design_method
+- 第1章
+- concept
+- 第7章
+- 第29章
+- interior design
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第22章。
   location: 第22章（分析文档 §15.1/§15.2；原文定位待补）
@@ -109,23 +114,52 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 521-521）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5372-5372）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 78-78）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 13
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 7
+version: 8
 evidence_status: source_backed
-disambiguation: procedure / term
+disambiguation: 保留主类 procedure；原 term 小类 concept 已并入本卡。
+relations: []
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: interior design
+name_zh: 室内设计
+translation_status: source_established
+aliases:
+- 室内设计（ch29-term-232）
+- ch29-term-232
+- 室内设计（interior design）
+- interior design
 ---
 
 ## 描述
 
-室内设计按边界例举的主类型判为 `procedure`（`craft`）。
-判定依据：按建议裁决记录主类型；另一义见 disambiguation。
-例举表归属：同上
+概念；interior design
 
 ## 核心内容
 
@@ -133,6 +167,19 @@ disambiguation: procedure / term
 - **chapter**: 第 22、23、29 章
 - **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
 - **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: 概念
+- **报告判定**: interior design
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

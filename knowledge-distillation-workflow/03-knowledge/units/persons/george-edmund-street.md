@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: George Edmund Street
 language_original: en
 name_zh: 乔治·斯特里特
 translation_status: source_established
+disambiguation: 同名异指：本卡为 乔治·斯特里特（George Edmund Street）；同组另有 george-edmund-street-2（乔治·斯特里特设计事务所（George Edmund Street）），不是同一对象。
 ---
 
 ## 描述

@@ -1,6 +1,6 @@
 ---
 title: 1939-1940 年纽约世界博览会（New York World's Fair）
-name_en: New York World's Fair
+name_en: New York World's Fair 1939-1940
 type: event
 sub_type: exhibition
 tags:
@@ -30,13 +30,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

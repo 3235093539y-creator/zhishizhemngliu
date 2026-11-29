@@ -102,13 +102,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 11
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -136,6 +136,7 @@ hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不�
 title_original: Industrial Design
 language_original: en
 name_zh: 《工业设计》
+disambiguation: 同名异指：工业设计：出版物 vs 概念；对应卡见 industrial-design-2。
 ---
 
 ## 描述

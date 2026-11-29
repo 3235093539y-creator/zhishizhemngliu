@@ -46,7 +46,7 @@ relations:
   relation_type: located_at
   note: 面向加拿大西部草原的农具制造与销售网络
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 第21号联合收割机以批量化生产替代紧缺的农村劳动力
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
@@ -78,7 +78,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [加拿大（Canada）](../places/canada.md)（位于：面向加拿大西部草原的农具制造与销售网络）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：第21号联合收割机以批量化生产替代紧缺的农村劳动力）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：第21号联合收割机以批量化生产替代紧缺的农村劳动力）
 
 ## 验证状态
 

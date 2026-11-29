@@ -47,7 +47,7 @@ relations:
   relation_type: member_of
   note: 中国陶瓷出口的代表品种
   evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 70名工匠分工的流水线产品
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
@@ -78,7 +78,7 @@ translation_status: original
 
 - [景德镇（Jingdezhen）](../places/jingdezhen.md)（位于：14世纪青花技术首先出现在景德镇）
 - [中国（China）](../places/china.md)（部分于：中国陶瓷出口的代表品种）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：70名工匠分工的流水线产品）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：70名工匠分工的流水线产品）
 
 ## 验证状态
 

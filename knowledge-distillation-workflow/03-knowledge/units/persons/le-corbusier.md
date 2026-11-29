@@ -20,6 +20,19 @@ tags:
 - 第6章
 - 第8章
 - 第9章
+- 第15篇
+- 第16篇
+- 第17篇
+- 第19篇
+- 第22篇
+- 第26篇
+- 第27篇
+- 第31篇
+- 第32篇
+- 第43篇
+- 第48篇
+- 第69篇
+- 第77篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 291-315）
@@ -119,14 +132,105 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2217-2217）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2289-2289）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2401-2465）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2737-2787）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3044-3048）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3294-3340）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3372-3398）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3872-3872）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3926-3926）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 598-598）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 924-928）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2339-2339）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2901-2947）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 14
+source_count: 27
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 8
+version: 16
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -176,6 +280,46 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-768.md
+  relation_type: author_of
+  note: 反向：《罗马的教训》（2006-li-yanzu-foreign-design-classics-vol1-publication-768） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-769.md
+  relation_type: author_of
+  note: 反向：《当大教堂是白色的时候》（2006-li-yanzu-foreign-design-classics-vol1-publication-769） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-770.md
+  relation_type: author_of
+  note: 反向：《一种新的建筑学》（2006-li-yanzu-foreign-design-classics-vol1-publication-770） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-771.md
+  relation_type: author_of
+  note: 反向：《城市规划》（2006-li-yanzu-foreign-design-classics-vol1-publication-771） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/ministry-of-education-and-health.md
+  relation_type: creator_of
+  note: 反向：巴西教育卫生部办公大楼（Ministry of Education and Health） → 勒·柯布西耶（Le Corbusier）
+  evidence: 柯布西耶参与指导设计
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Le Corbusier
 language_original: en
@@ -210,6 +354,11 @@ verification_level: L1
 - [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（体现：《走向新建筑》把机器确立为设计模板）
 - [pavillon-de-lesprit-nouveau](../works/pavillon-de-lesprit-nouveau.md)（creator_of：反向：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi））
 - [vers-une-architecture](../publications/vers-une-architecture.md)（author_of：反向：《走向新建筑》（Vers une Architecture） → 勒·柯布西耶（Le Corbusier））
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-768](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-768.md)（author_of：反向：《罗马的教训》（2006-li-yanzu-foreign-design-classics-vol1-publication-768） → 勒·柯布西耶（Le Corbusier））
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-769](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-769.md)（author_of：反向：《当大教堂是白色的时候》（2006-li-yanzu-foreign-design-classics-vol1-publication-769） → 勒·柯布西耶（Le Corbusier））
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-770](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-770.md)（author_of：反向：《一种新的建筑学》（2006-li-yanzu-foreign-design-classics-vol1-publication-770） → 勒·柯布西耶（Le Corbusier））
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-771](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-771.md)（author_of：反向：《城市规划》（2006-li-yanzu-foreign-design-classics-vol1-publication-771） → 勒·柯布西耶（Le Corbusier））
+- [ministry-of-education-and-health](../works/ministry-of-education-and-health.md)（creator_of：反向：巴西教育卫生部办公大楼（Ministry of Education and Health） → 勒·柯布西耶（Le Corbusier））
 
 ## 验证状态
 
@@ -231,3 +380,5 @@ verification_level: L1
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
 7. Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。
 14. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+15. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+26. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

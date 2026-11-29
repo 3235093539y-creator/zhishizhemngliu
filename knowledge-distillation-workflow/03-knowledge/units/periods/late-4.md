@@ -1,6 +1,6 @@
 ---
 title: 19 世纪末 20 世纪初（late）
-name_en: late
+name_en: late 19th to early 20th century
 type: period
 sub_type: era
 tags:
@@ -32,13 +32,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

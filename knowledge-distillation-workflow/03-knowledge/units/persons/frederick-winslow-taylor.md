@@ -10,6 +10,8 @@ tags:
 - 科学管理
 - 效率
 - 时间研究
+- 第32篇
+- theorist
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
   location: 第36章 亚洲：日本（1900—1937）（行 47-47）
@@ -25,14 +27,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md
     chapter_id: ch17-euro-american-modern
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3906-3906）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -56,6 +65,8 @@ verification_level: L1
 aliases:
 - 弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）
 - Frederick Winslow Taylor
+- 泰勒（Taylor）
+- Taylor
 ---
 
 ## 描述
@@ -72,6 +83,16 @@ aliases:
 - **章节**: 第36章 亚洲：日本（1900—1937）
 - **dates**: 1865—1915
 - **works**: 《科学管理的原则》（1911）
+- **原文别名**: Frederick Winslow Taylor
+- **报告判定**: person（theorist）；跨章复用
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Frederick Winslow Taylor
+- **报告判定**: person（theorist）；跨章复用
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **dates**: 1865—1915
+- **works**: 《科学管理的原则》（1911）
+- **原文别名**: Taylor
+- **章节**: 第32篇 一个批判理论的形成
 
 ## 在层级体系中的位置
 

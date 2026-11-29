@@ -25,13 +25,13 @@ sources:
     chapter_id: ch19-world-war-one
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-27'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -47,6 +47,7 @@ aliases:
 - 英国（ch19-polity-203）
 - ch19-polity-203
 - 英国（ch37-polity-1081）
+disambiguation: 同名异指：本卡为 联合王国（United Kingdom）；同组另有 united-kingdom（英国（United Kingdom）），不是同一对象。
 ---
 
 ## 描述

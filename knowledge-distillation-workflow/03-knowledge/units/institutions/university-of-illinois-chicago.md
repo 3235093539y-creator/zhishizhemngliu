@@ -2,9 +2,12 @@
 title: 芝加哥伊利诺伊大学（University of Illinois Chicago）
 name_en: University of Illinois Chicago
 type: institution
-sub_type: "university"
+sub_type: university
 tags:
 - 设计史教学
+- 第42篇
+- institution
+- university
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-33）
@@ -20,14 +23,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-frontmatter/personal-afterword.md
     chapter_id: personal-afterword
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 404-404）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -46,16 +56,25 @@ name_original: University of Illinois Chicago
 language_original: en
 name_zh: 芝加哥伊利诺伊大学
 translation_status: source_established
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 芝加哥伊利诺伊大学（University of Illinois at Chicago）
+- University of Illinois at Chicago
 ---
 
 ## 描述
 
-马格林在此教授二十多年设计史；《设计问题》1984年由该校首次出版。
+都娜任建筑和设计系设计顾问
 
 ## 核心内容
 
 - **institution_type**: 大学
 - **location**: 芝加哥
+- **institution_type**: 大学
+- **location**: 芝加哥
+- **原文别名**: University of Illinois at Chicago
+- **报告判定**: institution（university）
+- **章节**: 第42篇 看不见的设计
 
 ## 在层级体系中的位置
 

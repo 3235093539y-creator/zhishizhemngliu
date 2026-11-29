@@ -73,13 +73,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -96,6 +96,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Cultural Studies
 language_original: en
 name_zh: 《文化研究》
+disambiguation: 同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies-3。
 ---
 
 ## 描述

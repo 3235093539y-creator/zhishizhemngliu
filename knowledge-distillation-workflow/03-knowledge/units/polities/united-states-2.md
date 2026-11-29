@@ -16,6 +16,7 @@ tags:
 - 美国（政权义）
 - 第37章
 - 美国、United States
+- 第11章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1587-1587）
@@ -59,14 +60,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md
     chapter_id: ch37-world-war-two
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8698-8784）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -91,6 +99,8 @@ aliases:
 - ch29-polity-390
 - 美国（ch37-polity-1080）
 - ch37-polity-1080
+- 美利坚合众国（United States）
+- United States
 disambiguation: 同名异指：本卡为美国政体；地理区域见 united-states。
 ---
 
@@ -270,6 +280,177 @@ disambiguation: 同名异指：本卡为美国政体；地理区域见 united-st
 - **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 - **报告判定**: 美国、United States
 - **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第28章 美国（1917—1941）
+- **报告判定**: 美国（政权义）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: United States
+- **报告判定**: polity（nation_state）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: polity
+- **报告判定**: place + polity + term
+- **章节**: 第13章 美国（1840—1900）
+- **报告判定**: 美国（原文未载政体名）
+- **章节**: 第19章 第一次世界大战（1914—1918）
+- **章节**: 第28章 美国（1917—1941）
+- **报告判定**: 美国（政权义）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **报告判定**: 美国、United States
+- **章节**: 第37章 二战时期（1939—1945）
+- **章节**: 第11章 世界现代设计（二）
 
 ## 在层级体系中的位置
 

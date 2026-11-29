@@ -31,7 +31,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_institution
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 魏玛包豪斯陶器工作室主管马克斯1928年出任校长，多位学生随往
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -64,7 +64,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：魏玛包豪斯陶器工作室主管马克斯1928年出任校长，多位学生随往）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：魏玛包豪斯陶器工作室主管马克斯1928年出任校长，多位学生随往）
 
 ## 验证状态
 

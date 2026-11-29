@@ -36,7 +36,7 @@ relations:
   relation_type: associated_person
   note: 为其与英国石油设计现代主义招贴
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以系列旅行海报建立品牌忠诚
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -69,7 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [麦克莱特·考福尔（E. McKnight Kauffer）](../persons/e-mcknight-kauffer.md)（相关人物：为其与英国石油设计现代主义招贴）
-- [海报（Poster）](../terms/poster.md)（体现：以系列旅行海报建立品牌忠诚）
+- [海报（Poster）](../genres/poster-2.md)（体现：以系列旅行海报建立品牌忠诚）
 
 ## 验证状态
 

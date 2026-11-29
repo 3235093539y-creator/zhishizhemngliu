@@ -42,7 +42,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: influenced
   note: 哥特大教堂建造为普金、莫里斯、格罗皮乌斯等后世设计师带来灵感，格罗皮乌斯在包豪斯宣言中引教堂为匠人合作的典范
   evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
@@ -71,7 +71,7 @@ translation_status: source_established
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：哥特大教堂建造为普金、莫里斯、格罗皮乌斯等后世设计师带来灵感，格罗皮乌斯在包豪斯宣言中引教堂为匠人合作的典范）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（影响：哥特大教堂建造为普金、莫里斯、格罗皮乌斯等后世设计师带来灵感，格罗皮乌斯在包豪斯宣言中引教堂为匠人合作的典范）
 
 ## 验证状态
 

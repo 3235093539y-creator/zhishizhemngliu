@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: procedure
 relations:
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: predecessor_of
   note: 中国模块化生产是批量生产概念的先声
   evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
@@ -67,7 +67,7 @@ hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不�
 
 ## 相关知识元
 
-- [批量生产（mass production）](../terms/mass-production.md)（先于：中国模块化生产是批量生产概念的先声）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（先于：中国模块化生产是批量生产概念的先声）
 - [秦始皇陵兵马俑（Qin Terracotta Army）](../works/qin-terracotta-army.md)（例证：兵马俑为其最著名实例）
 - [特奥蒂瓦坎陶土模具群（Teotihuacan clay molds）](../devices/teotihuacan-clay-molds.md)（交叠于：特奥蒂瓦坎陶器模具属同类思维）
 

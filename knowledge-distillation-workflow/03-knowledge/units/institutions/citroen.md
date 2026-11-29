@@ -64,7 +64,7 @@ relations:
   relation_type: creator_of
   note: 1934年推出7型车
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 接近福特式大批量制造模式
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -97,7 +97,7 @@ verification_level: L1
 
 - [安德烈·雪铁龙（André Citroën）](../persons/andre-citroen.md)（相关人物：创始人）
 - [雪铁龙7型车（Traction Avant）](../works/citroen-traction-avent.md)（所创作：1934年推出7型车）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：接近福特式大批量制造模式）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：接近福特式大批量制造模式）
 
 ## 验证状态
 

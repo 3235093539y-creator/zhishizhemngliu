@@ -79,6 +79,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=OUT_DIR)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
     args = parser.parse_args()
 
     units = {}
@@ -93,7 +94,7 @@ def main() -> int:
             "desc": desc.group(1).strip() if desc else "",
         }
     new_slugs = set()
-    for path in D8_YAML:
+    for path in (args.new_yaml or D8_YAML):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for ku in data.get("kus") or []:
             if ku.get("slug") in units:

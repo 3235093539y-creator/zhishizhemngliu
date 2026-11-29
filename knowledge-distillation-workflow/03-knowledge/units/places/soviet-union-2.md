@@ -13,6 +13,7 @@ tags:
 - other
 - 第25章
 - 第36章
+- 第32篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3640-3640）
@@ -63,14 +64,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3890-3914）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -93,12 +101,13 @@ aliases:
 - ch25-place-056
 - 苏联（ch36-place-359）
 - ch36-place-359
+- Soviet Union (region)
 disambiguation: 同名异指：本卡为苏联地理区域；政体见 soviet-union。
 ---
 
 ## 描述
 
-国家；结构主义、1917 年革命；跨章复用
+非竞争性社会设计分析对象
 
 ## 核心内容
 
@@ -137,6 +146,42 @@ disambiguation: 同名异指：本卡为苏联地理区域；政体见 soviet-un
 - **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
 - **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: place
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: place
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: place
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Soviet Union、USSR
+- **报告判定**: place（country）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: place
+- **章节**: 第20章 苏联（1905—1928） 十七类知识元细分
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第32篇 一个批判理论的形成
 
 ## 在层级体系中的位置
 

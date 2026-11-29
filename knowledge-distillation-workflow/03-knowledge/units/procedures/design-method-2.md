@@ -10,6 +10,7 @@ tags:
 - 把设计发展为一门学科（Developing Design as a Discipline）
 - term
 - concept
+- 第26篇
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 13-13）
@@ -53,14 +54,21 @@ sources:
     source_file: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3320-3332）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -74,17 +82,26 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+disambiguation: 同名异指：本卡为 设计方法（design method）；同组另有 design-method（《The Design Method》）；design-method-3（“The Design Method”会议），不是同一对象。
+aliases:
+- 设计方法（2006-li-yanzu-foreign-design-classics-vol1-procedure-1072）
+- 2006-li-yanzu-foreign-design-classics-vol1-procedure-1072
 ---
 
 ## 描述
 
-可执行的设计方法/程序，区别于作为研究领域的设计方法论
+造型方法；传统继承的路径
 
 ## 核心内容
 
 - **原文别名**: design method；design methods
 - **报告判定**: procedure（design_method）
 - **来源**: 正文 L13, L41, L49
+- **原文别名**: design method；design methods
+- **报告判定**: procedure（design_method）
+- **来源**: 正文 L13, L41, L49
+- **类型**: procedure
+- **章节**: 第26篇 传统和创造
 
 ## 在层级体系中的位置
 

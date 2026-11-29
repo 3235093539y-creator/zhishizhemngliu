@@ -275,3 +275,72 @@
 - **债务**：`title_format` 446→549（保留卡去占位后缺规范英文）。
 - **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/same-type-dedup-2026-11-28.md`。
+
+## v9.5 新增文献分类：《外国设计艺术经典论著选读》（2026-11-29）
+
+- **来源**：李砚祖编著《外国设计艺术经典论著选读》上、下册（清华大学出版社，2006）；registry 累计 47 条。
+- **分类**：4 个 part 并行分类，跨 part 续篇合并；87 篇、3,649 条 17 类候选。
+- **报告**：`04-processing/reports/08-外国设计艺术经典论著选读-十七类知识元分类.md`、`09-...跨篇索引.md`。
+- **工具**：`05-scripts/merge_anthology_classification.py`。
+- **验证**：89 个 section 篇 → 合并为 87 篇；6 列、来源 `正文 Lx-Ly`、行号均在对应 part 范围内；未写 KU。
+- **未做**：未蒸馏、未外部核验、未提交 Git。
+
+## v9.6 语义重复审计与清理（2026-11-29）
+
+- **审计**：同类型同 `name_en` 90 组，真重复 58、假重复 32；跨类型同名 126 组。
+- **合并**：66 组真重复（含补字段后发现的 DC-3、1920s、late 19th century）。
+- **字段**：补 74 个 `name_en`（机型、事件届次、年代、文献 Part、作品名）。
+- **结果**：KU 9,646→9,580；同类型同名组 0；`cross_type_same_name` 120→113；关系 18,251→18,122。
+- **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/semantic-duplicate-audit-2026-11-29.md`、`semantic-duplicate-cleanup-2026-11-29.md`。
+
+## v9.7 跨类型模糊边界审计（2026-11-29）
+
+- **范围**：9,580 个 KU；按标题/英文名跨类型归组，得到 20 组高信号边界组。
+- **类型分布**：movement/term 7、publication/term 4、procedure/term 3、institution/publication 2、genre/term 1、movement/publication 1、period/term 1、多类型 1。
+- **建议**：7 组 `merge_to_movement`、3 组 procedure/term 待裁决、10 组补 `disambiguation`。
+- **现状**：20 组全部缺 `disambiguation`。
+- **报告**：`04-processing/reports/fuzzy-boundary-audit-2026-11-29.md`。
+
+## v9.8 模糊边界清理：留大类、归位小类（2026-11-29）
+
+- **合并**：13 组同指 term 并入主类（movement 8、procedure 3、genre 1、period 1）；`sub_type` 追加 `+concept`。
+- **消歧**：8 组出版物 vs 概念/机构保留双卡，补 `disambiguation`。
+- **结果**：KU 9,580→9,567；模糊边界组 20→8（全部已消歧）；缺 disambiguation 0；`cross_type_same_name` 113→103；关系 18,122→18,095。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/fuzzy-boundary-cleanup-2026-11-29.md`。
+
+## v9.9 全部模糊边界检查（2026-11-29）
+
+- **范围**：按标题与 `name_en` 并集归组，跨类型同名/近义 **100 组**。
+- **合并**：15 组同指 term 继续并入主类（procedure 7、period 2、movement 6），`sub_type` 追加 `+concept`。
+- **消歧**：135 张卡补 `disambiguation`；100 组全部已有消歧。
+- **结果**：KU 9,567→9,552；`cross_type_same_name` 103→89；关系 18,095→18,062；缺 disambiguation 0。
+- **报告**：`04-processing/reports/fuzzy-boundary-full-audit-2026-11-29.md`。
+
+## v10.0 知识蒸馏 Batch D9：外国设计艺术经典论著选读（2026-11-29）
+
+- **来源**：李砚祖《外国设计艺术经典论著选读》上、下册（2006）；分类 87 篇、3,649 条候选。
+- **写回**：3,055 去重 KU、2,329 新建、725 合并； KU 9,552→11,696。
+- **清理**：写回后合并 185 组（同类型 97、跨类型 33、剩余映射 16、语义真重复 39）。
+- **关系**：relation-index 18,062→21,584（主要为新增卡 member_of）。
+- **验证**：2/2 处理包 valid；字段/层级/关系审计 0；`duplicate_titles` 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/distill-batch-09.md`。
+
+## v10.1 关系 Batch R6：D9 新增 KU 关系（2026-11-29）
+
+- **范围**：D9《外国设计艺术经典论著选读》新增 KU。
+- **候选/复核**：141 候选，102 通过、39 拒绝；写回 204 条边（102 对 + inverse）。
+- **类型**：authored_by 79、created_by 13、influenced 4、introduced_by 4、published_by 1、occurred_at 1。
+- **库状态**：relation-index 21,584→21,788；explicit 1,905→2,109；孤立 2,084→1,994。
+- **验证**：关系一致 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/relation-batch-06.md`。
+
+## v10.2 关系 Batch R7：D9 来源段落补关系（2026-11-29）
+
+- **方法**：同 R5，读取 KU 来源行号段落，捕获明确句式。
+- **结果**：21 候选、3 通过、18 拒绝；写回 6 条边（3 对 + inverse）。
+- **通过**：木户崎住宅→东京世田谷、美国国家美术馆东馆→华盛顿、阿莱西公司→马焦雷湖（均 `located_at`）。
+- **库状态**：relation-index 21,788→21,794；explicit 2,109→2,115；孤立 1,994→1,992。
+- **验证**：关系一致 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/relation-batch-07.md`。

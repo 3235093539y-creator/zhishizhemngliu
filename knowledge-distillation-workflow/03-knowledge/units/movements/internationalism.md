@@ -2,7 +2,7 @@
 title: 国际主义风格（Internationalism）
 name_en: Internationalism
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 第1章
 - movement
@@ -11,6 +11,11 @@ tags:
 - 第6章
 - 第9章
 - 第28章
+- term
+- ideology
+- 第11章
+- 第10章
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 588-588）
@@ -75,14 +80,35 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
     chapter_id: ch28-america
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 4889-4889）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8310-8331）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6860-6887）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -105,11 +131,19 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 国际主义风格（ch28-movement-755）
 - ch28-movement-755
+- 国际主义设计（Internationalism）
+- Internationalism
+- 国际主义（internationalism）
+- internationalism
+term_original: internationalism
+name_zh: 国际主义
+translation_status: source_established
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-term 组表：风格/运动
+战后以中性、功能化形式服务国际市场的设计取向
 
 ## 核心内容
 
@@ -122,6 +156,24 @@ term 组表：风格/运动
 - **类型**: movement
 - **报告判定**: style
 - **章节**: 第28章 美国（1917—1941）
+- **原文别名**: Internationalism
+- **报告判定**: movement（style）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Internationalism
+- **报告判定**: movement（style）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: internationalism
+- **报告判定**: term（ideology）
+- **章节**: 第6章 包豪斯
+- **原文别名**: internationalism
+- **报告判定**: term（ideology）
+- **章节**: 第6章 包豪斯
+- **原文别名**: Internationalism；国际主义
+- **报告判定**: term（concept）
+- **章节**: 第10章 世界现代设计（一）
 
 ## 在层级体系中的位置
 

@@ -7,6 +7,7 @@ tags:
 - 第3章
 - infrastructure
 - transport
+- 第7章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2030-2030）
@@ -22,14 +23,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5000-5000）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,17 +49,24 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 巴黎地下铁道（Paris Metro）
+- Paris Metro
 ---
 
 ## 描述
 
-吉马德设计入口的交通系统
+罗维成长年代巴黎现代化设施
 
 ## 核心内容
 
 - **原文别名**: Paris Metro（大都会地铁）
 - **报告判定**: infrastructure（transport）
 - **章节**: 第3章 “新艺术”运动
+- **原文别名**: Paris Metro（大都会地铁）
+- **报告判定**: infrastructure（transport）
+- **章节**: 第3章 “新艺术”运动
+- **章节**: 第7章 工业设计的兴起
 
 ## 在层级体系中的位置
 

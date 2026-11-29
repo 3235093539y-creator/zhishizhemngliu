@@ -1,6 +1,6 @@
 ---
 title: 意大利理性主义（Rationalism）
-name_en: Rationalism
+name_en: Italian Rationalism
 type: movement
 sub_type: design_movement
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

@@ -11,6 +11,7 @@ tags:
 - artist
 - 第6章
 - 第11章
+- 第29篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 131-131）
@@ -82,14 +83,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3642-3656）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 11
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -100,11 +108,21 @@ topic_memberships:
   role: key_person
 - topic: topics/design-history-institutionalization.md
   role: key_person
+- topic: topics/industrial-production-and-craft.md
+  role: key_person
 relations:
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 魏玛/德绍时期教员
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1206.md
+  relation_type: author_of
+  note: 反向：《艺术的精神面》（2006-li-yanzu-foreign-design-classics-vol1-publication-1206） → 瓦西里·康定斯基（Wassily Kandinsky）
+  evidence: 康定斯基理论著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Wassily Kandinsky
 language_original: en
@@ -140,11 +158,12 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_person
-- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-history-institutionalization.md（key_person）
+- topic_memberships: topics/design-under-political-economy.md（key_person）；topics/design-history-institutionalization.md（key_person）；topics/industrial-production-and-craft.md（key_person）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：魏玛/德绍时期教员）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：魏玛/德绍时期教员）
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-1206](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1206.md)（author_of：反向：《艺术的精神面》（2006-li-yanzu-foreign-design-classics-vol1-publication-1206） → 瓦西里·康定斯基（Wassily Kandinsky））
 
 ## 验证状态
 
@@ -158,3 +177,4 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 6. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+11. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

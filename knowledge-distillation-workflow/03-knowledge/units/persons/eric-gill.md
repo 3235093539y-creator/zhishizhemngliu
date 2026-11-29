@@ -12,6 +12,8 @@ tags:
 - 第6章
 - person
 - designer
+- 第2篇
+- other
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
   location: 第23章 英国（行 286-301）
@@ -34,14 +36,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 503-505）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -53,6 +62,8 @@ topic_memberships:
 - topic: topics/design-definition-boundary.md
   role: key_person
 - topic: topics/industrial-production-and-craft.md
+  role: key_person
+- topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
 - target: institutions/monotype-corporation.md
@@ -71,6 +82,14 @@ relations:
   relation_type: overlaps_with
   note: 受托管政府委托为阿拉伯语排版设计字体，技术上成功而书家抵制
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-086.md
+  relation_type: author_of
+  note: 反向：《探索美本身》（2006-li-yanzu-foreign-design-classics-vol1-publication-086） → 埃里克·吉尔（Eric Gill）
+  evidence: 埃里克·吉尔著
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Eric Gill
 language_original: en
@@ -94,7 +113,7 @@ translation_status: source_established
 - primary_dimension: D
 - primary_theme: D.1
 - role_in_theme: key_person
-- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/design-definition-boundary.md（key_person）；topics/industrial-production-and-craft.md（key_person）
+- topic_memberships: topics/print-and-exhibition-culture.md（key_person）；topics/design-definition-boundary.md（key_person）；topics/industrial-production-and-craft.md（key_person）；topics/design-history-institutionalization.md（key_person）
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -102,6 +121,7 @@ translation_status: source_established
 - [斯坦利·莫里森（Stanley Morison）](../persons/stanley-morison.md)（相关人物：由莫里森延聘并与其在印刷观念上相别）
 - [巴勒斯坦（Palestine）](../places/palestine.md)（位于：1934年与1937年两度到耶路撒冷）
 - [殖民主义（colonialism）](../terms/colonialism.md)（交叠于：受托管政府委托为阿拉伯语排版设计字体，技术上成功而书家抵制）
+- [2006-li-yanzu-foreign-design-classics-vol1-publication-086](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-086.md)（author_of：反向：《探索美本身》（2006-li-yanzu-foreign-design-classics-vol1-publication-086） → 埃里克·吉尔（Eric Gill））
 
 ## 验证状态
 
@@ -115,3 +135,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
 2. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第32章 近东及中东地区。
 3. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+4. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

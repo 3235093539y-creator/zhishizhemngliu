@@ -7,6 +7,8 @@ tags:
 - 第10章
 - person
 - designer
+- 第82篇
+- other
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 7332-7429）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3711-3713）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,25 @@ name_original: Kenji Ekuan
 language_original: en
 name_zh: 荣久庵宪司
 translation_status: source_established
+aliases:
+- 荣久庵宪司（2006-li-yanzu-foreign-design-classics-vol2-person-1354）
+- 2006-li-yanzu-foreign-design-classics-vol2-person-1354
 ---
 
 ## 描述
 
-日本工业设计师；GK 设计公司创办人
+GK 工业设计合作公司总裁；ICSID 前主席；本篇作者
 
 ## 核心内容
 
 - **原文别名**: Kenji Ekuan
 - **报告判定**: person（designer）
 - **章节**: 第10章 世界现代设计（一）
+- **原文别名**: Kenji Ekuan
+- **报告判定**: person（designer）
+- **章节**: 第10章 世界现代设计（一）
+- **类型**: person
+- **章节**: 第82篇 21 世纪的工业设计（荣久庵宪司）
 
 ## 在层级体系中的位置
 

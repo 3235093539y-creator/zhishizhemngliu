@@ -25,13 +25,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -47,6 +47,7 @@ name_original: D. Whitehouse
 language_original: en
 name_zh: D. 怀特豪斯
 translation_status: source_established
+disambiguation: 同名异指：本卡为 D. 怀特豪斯（D. Whitehouse）；同组另有 white-house（白宫（White House）），不是同一对象。
 ---
 
 ## 描述

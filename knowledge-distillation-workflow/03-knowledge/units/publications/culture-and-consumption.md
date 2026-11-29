@@ -1,6 +1,6 @@
 ---
 title: '《消费文化：物的符号性质新论》（Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities）'
-name_en: Culture and Consumption
+name_en: 'Culture and Consumption: New Approaches to the Symbolic Character of Consumer Goods and Activities'
 type: publication
 sub_type: monograph
 tags:
@@ -23,13 +23,13 @@ sources:
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D

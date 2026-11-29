@@ -8,6 +8,7 @@ tags:
 - movement
 - design_movement
 - 第9章
+- 第10章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 973-973）
@@ -23,14 +24,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 6962-7825）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -42,17 +50,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 波普设计（Pop Design）
+- Pop Design
 ---
 
 ## 描述
 
-1960 年代英国前卫设计
+1960 年代大众文化设计运动
 
 ## 核心内容
 
 - **原文别名**: Pop design
 - **报告判定**: movement（design_movement）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Pop design
+- **报告判定**: movement（design_movement）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Pop Design
+- **章节**: 第10章 世界现代设计（一）
 
 ## 在层级体系中的位置
 

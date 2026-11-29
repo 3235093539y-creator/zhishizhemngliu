@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: representative_work
 relations:
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 以低价小汽车实现英国式的大众生产与消费
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -63,7 +63,7 @@ name_zh: 奥斯汀7
 
 ## 相关知识元
 
-- [批量生产（mass production）](../terms/mass-production.md)（体现：以低价小汽车实现英国式的大众生产与消费）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：以低价小汽车实现英国式的大众生产与消费）
 
 ## 验证状态
 

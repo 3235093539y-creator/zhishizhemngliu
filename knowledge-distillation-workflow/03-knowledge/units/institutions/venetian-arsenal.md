@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations:
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: predecessor_of
   note: 移动生产线早于亨利·福特数世纪
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
@@ -69,7 +69,7 @@ verification_level: L1
 
 ## 相关知识元
 
-- [批量生产（mass production）](../terms/mass-production.md)（先于：移动生产线早于亨利·福特数世纪）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（先于：移动生产线早于亨利·福特数世纪）
 - [标准化（Standardization）](../terms/standardization.md)（使用方法：采用标准件制造与劳动分工）
 
 ## 验证状态

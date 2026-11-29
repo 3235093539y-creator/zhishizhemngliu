@@ -2,44 +2,27 @@
 title: 室内设计（interior design）
 name_en: interior design
 type: term
-sub_type: concept
+sub_type: profession
 tags:
-- 第1章
+- 第82篇
 - term
-- concept
-- 第7章
-- 第29章
-- interior design
+- profession
 sources:
-- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
-  location: 王受之《世界现代设计史》（行 521-521）
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3739-3739）
   evidence_ref:
-    doc_id: 2002-wang-shouzhi-history-of-modern-design
-    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
-    chapter_id: 2002-wang-shouzhi-history-of-modern-design
-    chunk_id: null
-- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
-  location: 王受之《世界现代设计史》（行 5372-5372）
-  evidence_ref:
-    doc_id: 2002-wang-shouzhi-history-of-modern-design
-    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
-    chapter_id: 2002-wang-shouzhi-history-of-modern-design
-    chunk_id: null
-- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
-  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 78-78）
-  evidence_ref:
-    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
-    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
-    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 1
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -54,26 +37,17 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: interior design
 name_zh: 室内设计
 translation_status: source_established
-aliases:
-- 室内设计（ch29-term-232）
-- ch29-term-232
 ---
 
 ## 描述
 
-概念；interior design
+以建筑技术创造空间艺术
 
 ## 核心内容
 
 - **原文别名**: interior design
-- **报告判定**: term（concept）
-- **章节**: 第1章 现代设计和现代设计教育
-- **原文别名**: interior design
-- **报告判定**: term（concept）
-- **章节**: 第1章 现代设计和现代设计教育
-- **原文别名**: 概念
-- **报告判定**: interior design
-- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **报告判定**: term（profession）
+- **章节**: 第82篇 21 世纪的工业设计（荣久庵宪司）
 
 ## 在层级体系中的位置
 
@@ -92,9 +66,9 @@ aliases:
 
 - evidence_status: source_backed
 - last_verified: 2026-11-17
-- no-data: 本条目仅基于单一来源（《世界设计史》第一卷王受之《世界现代设计史》），未执行外部权威核验
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷李砚祖《外国设计艺术经典论著选读》下册），未执行外部权威核验
 - limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
 
 ## 参考文献
 
-1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+1. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

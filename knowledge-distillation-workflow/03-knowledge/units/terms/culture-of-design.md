@@ -11,6 +11,7 @@ tags:
 - 第4章
 - term
 - concept
+- 第5篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 67-67）
@@ -40,14 +41,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1263-1263）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 5
+version: 6
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -58,6 +66,8 @@ topic_memberships:
   role: term_anchor
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 relations:
 - target: persons/guy-julier.md
   relation_type: introduced_by
@@ -113,7 +123,7 @@ aliases:
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-definition-boundary.md（term_anchor）；topics/print-and-exhibition-culture.md（key_publication）
+- topic_memberships: topics/design-definition-boundary.md（term_anchor）；topics/print-and-exhibition-culture.md（key_publication）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
@@ -135,3 +145,4 @@ aliases:
 
 1. 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020）。
 3. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
+5. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

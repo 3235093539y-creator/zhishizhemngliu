@@ -1,6 +1,6 @@
 ---
 title: Vkhutemas 关闭
-name_en: Vkhutemas
+name_en: Vkhutemas closure
 type: event
 sub_type: other
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch20-soviet-union
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,7 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
-disambiguation: "同名异指：本卡为 Vkhutemas 关闭；同组另有 vkhutemas（莫斯科高等艺术暨技术学院（Vkhutemas））；vkhutemas-2（Vkhutemas 建立法令），不是同一对象。"
+disambiguation: 同名异指：本卡为 Vkhutemas 关闭；同组另有 vkhutemas（莫斯科高等艺术暨技术学院（Vkhutemas））；vkhutemas-2（Vkhutemas 建立法令），不是同一对象。
 ---
 
 ## 描述

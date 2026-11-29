@@ -65,7 +65,7 @@ relations:
   relation_type: associated_person
   note: 1933年启用贝克设计的线路示意图
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以目的地意象组织系列海报
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -96,7 +96,7 @@ relations:
 - [弗兰克·皮克（Frank Pick）](../persons/frank-pick.md)（相关人物：皮克自1909年起掌管其可视化环境）
 - [铁路体（Johnston's Railway type）](../works/johnston-railway-type.md)（相关作品：1916年起采用的公司字体）
 - [亨利·贝克（Henry Beck）](../persons/henry-beck.md)（相关人物：1933年启用贝克设计的线路示意图）
-- [海报（Poster）](../terms/poster.md)（体现：以目的地意象组织系列海报）
+- [海报（Poster）](../genres/poster-2.md)（体现：以目的地意象组织系列海报）
 
 ## 验证状态
 

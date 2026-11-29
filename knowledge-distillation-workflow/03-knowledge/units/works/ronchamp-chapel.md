@@ -9,6 +9,8 @@ tags:
 - architecture
 - 第8章
 - 第9章
+- 第48篇
+- 第26篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3292-3292）
@@ -31,14 +33,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 926-926）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3340-3340）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -53,17 +69,36 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Ronchamp Chapel
 language_original: en
 name_zh: 朗香教堂
+aliases:
+- 朗香教堂（Notre-Dame du Haut）
+- Notre-Dame du Haut
+- 朗香教堂（Ronchamp）
+- Ronchamp
 ---
 
 ## 描述
 
-法国宗教建筑
+柯布西耶表现之例
 
 ## 核心内容
 
 - **原文别名**: Ronchamp Chapel
 - **报告判定**: work（architecture）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Ronchamp Chapel
+- **报告判定**: work（architecture）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Notre-Dame du Haut（1950—1955）
+- **章节**: 第48篇 走向新建筑（节选）
+- **原文别名**: Ronchamp Chapel
+- **报告判定**: work（architecture）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Ronchamp Chapel
+- **报告判定**: work（architecture）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: Notre-Dame du Haut（1950—1955）
+- **章节**: 第48篇 走向新建筑（节选）
+- **章节**: 第26篇 传统和创造
 
 ## 在层级体系中的位置
 

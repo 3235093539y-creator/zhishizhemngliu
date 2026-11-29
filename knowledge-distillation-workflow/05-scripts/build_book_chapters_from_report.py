@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 BASE = Path(__file__).resolve().parents[1]
-CHAPTER_RE = re.compile(r"^## 第\s*([0-9一二三四五六七八九十百]+)\s*章\s*(.*)$")
+CHAPTER_RE = re.compile(r"^## 第\s*([0-9一二三四五六七八九十百]+)\s*[章篇]\s*(.*)$")
 TYPE_RE = re.compile(r"^###\s+(?:\d+\.\s*|[一二三四五六七八九十]+、\s*)?([a-z_]+)(?:\s|（|$)")
 TYPES = {
     "person", "institution", "place", "polity", "work", "publication", "term",
@@ -25,6 +25,7 @@ DEFAULTS = {
     "movement": "design_movement", "genre": "other", "symbol": "other",
     "series": "other", "infrastructure": "other",
 }
+PART_OFFSETS = {"vol1-part1": 0, "vol1-part2": 2302, "vol2-part1": 0, "vol2-part2": 2176}
 
 
 def helpers():
@@ -68,9 +69,15 @@ def parse_report(path: Path) -> list[dict]:
     for line in path.read_text(encoding="utf-8").splitlines():
         m = CHAPTER_RE.match(line)
         if m:
-            current = {"number": m.group(1), "title": m.group(2).strip(), "rows": []}
+            current = {"number": m.group(1), "title": m.group(2).strip(), "volume": "", "rows": []}
             chapters.append(current)
             current_type = None
+            continue
+        if current is not None and line.startswith("> 卷："):
+            current["volume"] = line.split("：", 1)[1].strip()
+            continue
+        if current is not None and line.startswith("> 部分："):
+            current["part"] = line.split("：", 1)[1].strip()
             continue
         m = TYPE_RE.match(line)
         if m and m.group(1) in TYPES:
@@ -118,11 +125,14 @@ def main() -> int:
     parser.add_argument("--pkg-file", required=True)
     parser.add_argument("--citation", required=True)
     parser.add_argument("--title", required=True)
+    parser.add_argument("--volume", default="")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
     h = helpers()
     chapters = parse_report(args.report)
+    if args.volume:
+        chapters = [c for c in chapters if c.get("volume") == args.volume]
     source_path = BASE / "02-sources" / args.doc_id / args.pkg_file
     source = source_path.read_text(encoding="utf-8-sig").splitlines()
     blocks = h.build_blocks(source)
@@ -149,16 +159,19 @@ def main() -> int:
     used = set(existing_slugs)
     buckets: dict[tuple[str, str], dict] = {}
     for chapter in chapters:
+        unit = "篇" if chapter.get("volume") else "章"
         for row in chapter["rows"]:
             key = (row["type"], h.norm(row["standard"]))
             spans = parse_spans(row["source"])
+            offset = PART_OFFSETS.get(chapter.get("part", ""), 0)
+            spans = [[a + offset, b + offset] for a, b in spans]
             if key in buckets:
                 item = buckets[key]
                 for span in spans:
                     if span not in item["src"]:
                         item["src"].append(span)
-                if f"第{chapter['number']}章" not in item["tags"]:
-                    item["tags"].append(f"第{chapter['number']}章")
+                if f"第{chapter['number']}{unit}" not in item["tags"]:
+                    item["tags"].append(f"第{chapter['number']}{unit}")
                 continue
             type_name = row["type"]
             en = h.english(row["alias"]) or h.english(row["standard"])
@@ -183,8 +196,8 @@ def main() -> int:
                 "desc": h.clean(row["identity"]) or h.clean(row["judgment"]) or title,
                 "core": [["原文别名", row["alias"]] if row["alias"] not in ("", "—") else ["类型", type_name],
                          ["报告判定", h.clean(row["judgment"]) or type_name],
-                         ["章节", f"第{chapter['number']}章 {chapter['title']}"]],
-                "tags": [f"第{chapter['number']}章", type_name, sub],
+                         ["章节", f"第{chapter['number']}{unit} {chapter['title']}"]],
+                "tags": [f"第{chapter['number']}{unit}", type_name, sub],
                 "src": spans or [[1, 1]], "dim": dim, "theme": theme, "role": role,
                 "topics": [[topic, role]], "rel": [], "su": [su_id],
                 "uncertainty": "候选来自分类报告，desc 未逐条回核原文",
@@ -193,7 +206,7 @@ def main() -> int:
     kus = list(buckets.values())
     data = {
         "meta": {
-            "doc_id": args.doc_id, "volume": 1, "chapter_no": 0,
+            "doc_id": args.doc_id, "volume": 2 if args.volume == "下册" else 1, "chapter_no": 0,
             "chapter_zh": args.title, "pkg_file": args.pkg_file,
             "file_prefix": "book", "citation": args.citation,
             "acceptance_note": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。",

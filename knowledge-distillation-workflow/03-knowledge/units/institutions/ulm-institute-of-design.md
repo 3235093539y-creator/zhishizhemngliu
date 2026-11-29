@@ -10,6 +10,7 @@ tags:
 - 第8章
 - 第9章
 - 第11章
+- 第15篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 840-840）
@@ -60,14 +61,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2179-2211）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -83,17 +91,25 @@ name_original: Ulm Institute of Design
 language_original: en
 name_zh: 乌尔姆设计学院
 translation_status: source_established
+aliases:
+- 乌尔姆设计学院（Hochschule für Gestaltung d'Ulm）
+- Hochschule für Gestaltung d'Ulm
 ---
 
 ## 描述
 
-1953 年成立、1968 年关闭的德国设计学院
+信息设计概念主要发展地
 
 ## 核心内容
 
 - **原文别名**: Ulm Institute of Design / Hochschule für Gestaltung
 - **报告判定**: institution（design_school）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Ulm Institute of Design / Hochschule für Gestaltung
+- **报告判定**: institution（design_school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Hochschule für Gestaltung d'Ulm
+- **章节**: 第15篇 设计美学
 
 ## 在层级体系中的位置
 

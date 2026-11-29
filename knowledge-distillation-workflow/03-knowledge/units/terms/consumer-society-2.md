@@ -31,13 +31,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -54,6 +54,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: consumer society
 name_zh: 消费社会
 translation_status: source_established
+disambiguation: '同名异指：本卡为 消费社会（consumer society）；同组另有 consumer-society（《消费社会》（The Consumer Society: Myths and Structures）），不是同一对象。'
 ---
 
 ## 描述

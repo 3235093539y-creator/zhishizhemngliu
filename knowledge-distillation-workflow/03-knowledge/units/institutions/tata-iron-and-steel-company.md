@@ -36,7 +36,7 @@ relations:
   relation_type: created_by
   note: 贾姆谢特吉·塔塔1899年规划创立
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 印度大生产的标志性企业
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
@@ -73,7 +73,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata）](../persons/jamshedji-tata.md)（创作者：贾姆谢特吉·塔塔1899年规划创立）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：印度大生产的标志性企业）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：印度大生产的标志性企业）
 - [英属印度（British India）](../polities/british-india.md)（位于：英属印度詹谢普尔）
 
 ## 验证状态

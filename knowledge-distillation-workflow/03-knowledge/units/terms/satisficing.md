@@ -7,6 +7,9 @@ tags:
 - 设计师式的认知方式（Designerly Ways of Knowing）
 - term
 - concept
+- 第1篇
+- procedure
+- design_method
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
   location: 设计师式的认知方式（Designerly Ways of Knowing）（行 123-123）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/1982-cross-designerly-ways-of-knowing/1982-cross-designerly-ways-of-knowing.md
     chapter_id: 1982-cross-designerly-ways-of-knowing
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 275-287）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,17 +47,24 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: satisficing
 name_zh: 满意化
 translation_status: source_established
+aliases:
+- satisficing
 ---
 
 ## 描述
 
-Simon 术语：求满意解而非最优解
+寻求可接受而非最优方案
 
 ## 核心内容
 
 - **原文别名**: satisficing
 - **报告判定**: term（concept）
 - **来源**: 正文 L123
+- **原文别名**: satisficing
+- **报告判定**: term（concept）
+- **来源**: 正文 L123
+- **报告判定**: procedure（design_method）
+- **章节**: 第1篇 设计科学：创造人工物
 
 ## 在层级体系中的位置
 

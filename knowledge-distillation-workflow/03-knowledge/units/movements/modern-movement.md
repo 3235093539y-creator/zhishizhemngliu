@@ -10,6 +10,7 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - 把设计发展为一门学科（Developing Design as a Discipline）
 - 设计美学（Aesthetics）
+- 第45篇
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 11-11）
@@ -39,14 +40,21 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 664-664）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -58,17 +66,25 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+aliases:
+- 现代主义运动（Modernist movement）
+- Modernist movement
 ---
 
 ## 描述
 
-20 世纪追求客观性与理性的设计运动
+文中称其清教徒主义之后出现表现性设计
 
 ## 核心内容
 
 - **原文别名**: the Modern Movement；20th-Century modern movement of design
 - **报告判定**: movement（design_movement）
 - **来源**: 正文 L11
+- **原文别名**: the Modern Movement；20th-Century modern movement of design
+- **报告判定**: movement（design_movement）
+- **来源**: 正文 L11
+- **原文别名**: Modernist movement
+- **章节**: 第45篇 设计与激情
 
 ## 在层级体系中的位置
 

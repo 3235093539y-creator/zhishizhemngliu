@@ -7,6 +7,9 @@ tags:
 - 埃及
 - 书写系统
 - 象形文字
+- 第78篇
+- term
+- concept
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第2章 早期文明。
   location: 第2章 早期文明（行 107-109）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch02-early-civilizations/ch02-early-civilizations.md
     chapter_id: ch02-early-civilizations
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3118-3124）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +54,10 @@ hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不�
 term_original: Hieroglyphs
 name_zh: 象形文字
 translation_status: source_established
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 象形文字（pictograph）
+- pictograph
 ---
 
 ## 描述
@@ -55,6 +69,12 @@ translation_status: source_established
 - **earliest_attestation**: 前3100年左右第一王朝早期
 - **latest_attestation**: 公元前394年
 - **cursive_forms**: 祭祀体（hieratic）、世俗体（demotic）
+- **earliest_attestation**: 前3100年左右第一王朝早期
+- **latest_attestation**: 公元前394年
+- **cursive_forms**: 祭祀体（hieratic）、世俗体（demotic）
+- **原文别名**: pictograph
+- **报告判定**: term（concept）
+- **章节**: 第78篇 视觉图像在信息交流中的地位
 
 ## 在层级体系中的位置
 

@@ -36,7 +36,7 @@ relations:
   relation_type: overlaps_with
   note: 作为制造商与消费者之间的媒介，作用与德意志制造联盟类似
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: has_subject
   note: 以大批量制造的家居用品为展示对象
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -69,7 +69,7 @@ verification_level: L1
 ## 相关知识元
 
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（交叠于：作为制造商与消费者之间的媒介，作用与德意志制造联盟类似）
-- [批量生产（mass production）](../terms/mass-production.md)（论及：以大批量制造的家居用品为展示对象）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（论及：以大批量制造的家居用品为展示对象）
 
 ## 验证状态
 

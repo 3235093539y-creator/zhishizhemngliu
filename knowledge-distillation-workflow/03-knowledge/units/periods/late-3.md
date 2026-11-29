@@ -1,25 +1,41 @@
 ---
-title: 19 世纪下半叶（late）
+title: 20 世纪末（late）
 name_en: late
 type: period
 sub_type: era
 tags:
-- 第2章
+- 第39篇
 - period
 - era
+- 第42篇
+- 第64篇
 sources:
-- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
-  location: 王受之《世界现代设计史》（行 1648-1648）
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 238-238）
   evidence_ref:
-    doc_id: 2002-wang-shouzhi-history-of-modern-design
-    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
-    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 446-446）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2078-2096）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
 version: 1
@@ -38,13 +54,13 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 
 ## 描述
 
-工艺美术运动时期
+本文讨论的时代背景
 
 ## 核心内容
 
-- **原文别名**: late 19th century
+- **原文别名**: late 20th century
 - **报告判定**: period（era）
-- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **章节**: 第39篇 设计和谐
 
 ## 在层级体系中的位置
 
@@ -63,9 +79,9 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 
 - evidence_status: source_backed
 - last_verified: 2026-11-17
-- no-data: 本条目仅基于单一来源（《世界设计史》第一卷王受之《世界现代设计史》），未执行外部权威核验
+- no-data: 本条目仅基于单一来源（《世界设计史》第二卷李砚祖《外国设计艺术经典论著选读》下册），未执行外部权威核验
 - limits: consensus 保持 tentative；机构沿革、人物生卒、作品纪年等待 verify 流程外部核验后晋升
 
 ## 参考文献
 
-1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+1. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

@@ -2,11 +2,13 @@
 title: 面条风格（noodle style）
 name_en: noodle style
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 第3章
 - movement
 - style
+- term
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2200-2200）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +36,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: noodle style
+name_zh: 面条风格/蠕虫风格
+translation_status: source_established
+aliases:
+- 面条风格/蠕虫风格（noodle style）
+- noodle style
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-德国对曲线装饰的戏称
+评论家对新艺术曲线的揶揄
 
 ## 核心内容
 
 - **原文别名**: noodle style
 - **报告判定**: movement（style）
 - **章节**: 第3章 “新艺术”运动
+- **原文别名**: noodle style
+- **报告判定**: movement（style）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: noodle style / worm style
+- **报告判定**: term（concept）
 
 ## 在层级体系中的位置
 

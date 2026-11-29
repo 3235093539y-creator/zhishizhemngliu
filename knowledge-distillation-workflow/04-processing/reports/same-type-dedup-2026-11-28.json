@@ -1,2596 +1,586 @@
 {
   "merges": [
     {
-      "keep": "1917-russian-revolution",
-      "drop": "ch18-event-171",
-      "type": "event",
-      "base": "俄国革命"
+      "keep": "spinning-jenny",
+      "drop": "ch08-device-434",
+      "type": "device",
+      "base": "珍妮纺纱机"
     },
     {
-      "keep": "1936-spanish-civil-war",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-event-2572",
-      "type": "event",
-      "base": "西班牙内战"
+      "keep": "pc",
+      "drop": "personal-computer-2",
+      "type": "device",
+      "base": "个人电脑"
     },
     {
-      "keep": "meiji-restoration",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-event-2334",
-      "type": "event",
-      "base": "明治维新"
+      "keep": "television-2",
+      "drop": "television-set",
+      "type": "device",
+      "base": "电视机"
     },
     {
-      "keep": "meiji-restoration",
-      "drop": "ch15-event-310",
+      "keep": "barcelona-world-s-fair",
+      "drop": "barcelona-world-exposition",
       "type": "event",
-      "base": "明治维新"
-    },
-    {
-      "keep": "2002-wang-shouzhi-history-of-modern-design-event-2336",
-      "drop": "ch15-event-324",
-      "type": "event",
-      "base": "日俄战争"
-    },
-    {
-      "keep": "2002-wang-shouzhi-history-of-modern-design-event-2336",
-      "drop": "ch36-event-525",
-      "type": "event",
-      "base": "日俄战争"
-    },
-    {
-      "keep": "2002-wang-shouzhi-history-of-modern-design-event-2556",
-      "drop": "ch37-event-992",
-      "type": "event",
-      "base": "希特勒上台"
-    },
-    {
-      "keep": "may-fourth-movement",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-event-340",
-      "type": "event",
-      "base": "五四运动"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-event-343",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "ch18-event-172",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "ch19-event-176",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "ch20-event-142",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "ch33-event-131",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "ch36-event-526",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "world-war-i",
-      "drop": "first-world-war",
-      "type": "event",
-      "base": "第一次世界大战"
-    },
-    {
-      "keep": "association-of-art-historians-conference",
-      "drop": "conference-of-the-association-of-art-historians-in",
-      "type": "event",
-      "base": "1977 年艺术史学家协会会议"
-    },
-    {
-      "keep": "french-revolution",
-      "drop": "ch08-event-406",
-      "type": "event",
-      "base": "法国大革命"
-    },
-    {
-      "keep": "french-revolution",
-      "drop": "ch11-event-083",
-      "type": "event",
-      "base": "法国大革命"
-    },
-    {
-      "keep": "ch11-event-086",
-      "drop": "ch19-event-178",
-      "type": "event",
-      "base": "普法战争"
+      "base": "1929 年巴塞罗那世界博览会"
     },
     {
       "keep": "world-war-ii",
-      "drop": "ch33-event-132",
+      "drop": "wwii",
       "type": "event",
       "base": "第二次世界大战"
     },
     {
-      "keep": "world-war-ii",
-      "drop": "ch37-event-968",
-      "type": "event",
-      "base": "第二次世界大战"
+      "keep": "philips-design",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-institution-1814",
+      "type": "institution",
+      "base": "飞利浦设计中心"
     },
     {
-      "keep": "world-war-ii",
-      "drop": "second-world-war",
-      "type": "event",
-      "base": "第二次世界大战"
+      "keep": "weimar-academy-of-fine-arts",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-institution-1140",
+      "type": "institution",
+      "base": "魏玛美术学院"
     },
     {
-      "keep": "design-history-society-in",
-      "drop": "founding-of-the-design-history-society",
-      "type": "event",
-      "base": "设计史学会成立"
+      "keep": "hfg-ulm",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-institution-154",
+      "type": "institution",
+      "base": "乌尔姆造型学院"
     },
     {
-      "keep": "manifesto",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-genre-352",
-      "type": "genre",
-      "base": "宣言"
+      "keep": "hfg-ulm",
+      "drop": "ulm-school-of-design-2",
+      "type": "institution",
+      "base": "乌尔姆造型学院"
     },
     {
-      "keep": "monograph",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-genre-525",
-      "type": "genre",
-      "base": "专著"
+      "keep": "nihon-dezain-gakkai",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-institution-1334",
+      "type": "institution",
+      "base": "日本设计学会"
+    },
+    {
+      "keep": "german-design-council",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-institution-1335",
+      "type": "institution",
+      "base": "德国设计委员会"
     },
     {
       "keep": "central-academy-of-arts-and-design",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-institution-107",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-institution-1437",
       "type": "institution",
       "base": "中央工艺美术学院"
     },
     {
-      "keep": "central-academy-of-arts-and-design",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-institution-066",
+      "keep": "alchimia",
+      "drop": "studio-alchymia",
       "type": "institution",
-      "base": "中央工艺美术学院"
+      "base": "阿基米亚"
     },
     {
-      "keep": "harvard",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-institution-091",
+      "keep": "university-of-tokyo",
+      "drop": "ch36-institution-209",
+      "type": "institution",
+      "base": "东京大学"
+    },
+    {
+      "keep": "royal-society",
+      "drop": "ch37-institution-465",
+      "type": "institution",
+      "base": "皇家学会"
+    },
+    {
+      "keep": "conran-design-group",
+      "drop": "conran-design",
+      "type": "institution",
+      "base": "康兰设计集团"
+    },
+    {
+      "keep": "design-centre",
+      "drop": "london-design-centre",
+      "type": "institution",
+      "base": "伦敦设计中心"
+    },
+    {
+      "keep": "harvard-university",
+      "drop": "harvard",
       "type": "institution",
       "base": "哈佛大学"
     },
     {
-      "keep": "academy-of-art",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-institution-577",
+      "keep": "ulm-institute-of-design",
+      "drop": "hochschule-fur-gestaltung-d-ulm",
       "type": "institution",
-      "base": "清华大学美术学院"
+      "base": "乌尔姆设计学院"
     },
     {
-      "keep": "monbush",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-institution-599",
+      "keep": "idsa",
+      "drop": "society-of-industrial-design",
       "type": "institution",
-      "base": "教育部"
+      "base": "美国工业设计协会"
     },
     {
-      "keep": "china-industrial-design-association",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-institution-600",
+      "keep": "idz-2",
+      "drop": "idz",
       "type": "institution",
-      "base": "中国工业设计协会"
+      "base": "柏林国际设计中心"
     },
     {
-      "keep": "alco",
-      "drop": "american-locomotive-company",
+      "keep": "institute-of-contemporary-arts-in-london",
+      "drop": "institute-of-contemporary-arts",
       "type": "institution",
-      "base": "美国机车公司"
+      "base": "伦敦现代艺术学院"
     },
     {
-      "keep": "art-and-color-section",
-      "drop": "art-and-colour-section",
+      "keep": "peter-behrens-office",
+      "drop": "peter-behrens-studio",
       "type": "institution",
-      "base": "通用汽车艺术与色彩部"
+      "base": "彼得·贝伦斯设计事务所"
     },
     {
-      "keep": "art-institute-of-chicago",
-      "drop": "school-of-the-art-institute-of-chicago",
+      "keep": "university-of-illinois-chicago",
+      "drop": "university-of-illinois-at-chicago",
       "type": "institution",
-      "base": "芝加哥艺术学院"
+      "base": "芝加哥伊利诺伊大学"
     },
     {
-      "keep": "bauhaus",
-      "drop": "ch37-institution-609",
-      "type": "institution",
-      "base": "包豪斯"
-    },
-    {
-      "keep": "bell-labs",
-      "drop": "bell-telephone-laboratories",
-      "type": "institution",
-      "base": "贝尔电话实验室"
-    },
-    {
-      "keep": "bell-telephone",
-      "drop": "bell-telephone-company",
-      "type": "institution",
-      "base": "贝尔电话公司"
-    },
-    {
-      "keep": "board-of-trade",
-      "drop": "ch36-institution-181",
-      "type": "institution",
-      "base": "贸易部"
-    },
-    {
-      "keep": "british-east-india-company",
-      "drop": "east-india-company",
-      "type": "institution",
-      "base": "英国东印度公司"
-    },
-    {
-      "keep": "guild-of-handicraft",
-      "drop": "ch13-institution-222",
-      "type": "institution",
-      "base": "手工艺行会"
-    },
-    {
-      "keep": "ch19-institution-064",
-      "drop": "ch37-institution-604",
-      "type": "institution",
-      "base": "同盟国"
-    },
-    {
-      "keep": "ch36-institution-274",
-      "drop": "ch37-institution-507",
-      "type": "institution",
-      "base": "横须贺海军航空技术厂"
-    },
-    {
-      "keep": "ciba-corning",
-      "drop": "corning",
-      "type": "institution",
-      "base": "康宁公司"
-    },
-    {
-      "keep": "deutscher-werkbund",
-      "drop": "werkbund",
-      "type": "institution",
-      "base": "德意志制造联盟"
-    },
-    {
-      "keep": "eastman-kodak",
-      "drop": "eastman-kodak-company",
-      "type": "institution",
-      "base": "伊士曼柯达公司"
-    },
-    {
-      "keep": "ford",
-      "drop": "ford-motor-company",
-      "type": "institution",
-      "base": "福特汽车公司"
-    },
-    {
-      "keep": "general-electric",
-      "drop": "general-electric-company",
-      "type": "institution",
-      "base": "通用电气公司"
-    },
-    {
-      "keep": "great-britain-western-railway",
-      "drop": "great-western-railway",
-      "type": "institution",
-      "base": "大西部铁路公司"
-    },
-    {
-      "keep": "la-maison-art-nouveau",
-      "drop": "l-art-nouveau",
-      "type": "institution",
-      "base": "新艺术之家"
-    },
-    {
-      "keep": "massachusetts-institute-of-technology",
-      "drop": "mit",
-      "type": "institution",
-      "base": "麻省理工学院"
-    },
-    {
-      "keep": "milan-polytechnic",
-      "drop": "politecnico-di-milano",
-      "type": "institution",
-      "base": "米兰理工大学"
-    },
-    {
-      "keep": "mir-iskusstva",
-      "drop": "world-of-art",
-      "type": "institution",
-      "base": "艺术世界"
-    },
-    {
-      "keep": "museum-of-modern-art",
-      "drop": "moma",
-      "type": "institution",
-      "base": "现代艺术博物馆"
-    },
-    {
-      "keep": "parsons-school-of-design",
-      "drop": "parsons-the-new-school-of-design",
-      "type": "institution",
-      "base": "帕森斯设计学院"
-    },
-    {
-      "keep": "schneider-et-cie",
-      "drop": "schneider",
-      "type": "institution",
-      "base": "施耐德公司"
-    },
-    {
-      "keep": "wheeler-and-wilson",
-      "drop": "wheeler",
-      "type": "institution",
-      "base": "惠勒威尔森公司"
-    },
-    {
-      "keep": "modernism",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-movement-518",
+      "keep": "aestheticism",
+      "drop": "ch14-movement-564",
       "type": "movement",
-      "base": "现代主义"
+      "base": "唯美主义"
     },
     {
-      "keep": "modernism",
-      "drop": "ch25-movement-470",
+      "keep": "avant-garde",
+      "drop": "avant-garde-4",
       "type": "movement",
-      "base": "现代主义"
+      "base": "先锋派"
     },
     {
-      "keep": "modernism",
-      "drop": "ch28-movement-751",
+      "keep": "bauhaus-4",
+      "drop": "bauhaus-movement",
       "type": "movement",
-      "base": "现代主义"
+      "base": "包豪斯运动"
     },
     {
-      "keep": "modernism",
-      "drop": "ch29-movement-476",
+      "keep": "renaissance-2",
+      "drop": "ch14-movement-567",
       "type": "movement",
-      "base": "现代主义"
+      "base": "文艺复兴式"
     },
     {
-      "keep": "modernism",
-      "drop": "ch33-movement-157",
+      "keep": "suprematism",
+      "drop": "ch20-movement-195",
       "type": "movement",
-      "base": "现代主义"
+      "base": "至上主义"
     },
     {
-      "keep": "modernism",
-      "drop": "ch36-movement-650",
+      "keep": "neo-baroque",
+      "drop": "ch25-movement-482",
       "type": "movement",
-      "base": "现代主义"
+      "base": "新巴洛克"
     },
     {
-      "keep": "modernism",
-      "drop": "modernisme",
+      "keep": "high-tech-3",
+      "drop": "high-tech-style-2",
       "type": "movement",
-      "base": "现代主义"
+      "base": "高科技风格"
     },
     {
-      "keep": "art-deco-3",
-      "drop": "ch25-movement-481",
+      "keep": "minimalism",
+      "drop": "reductionism",
       "type": "movement",
-      "base": "装饰艺术"
+      "base": "减少主义"
     },
     {
-      "keep": "art-deco-3",
-      "drop": "ch28-movement-753",
+      "keep": "modern-movement",
+      "drop": "modernist-movement",
       "type": "movement",
-      "base": "装饰艺术"
-    },
-    {
-      "keep": "art-deco-3",
-      "drop": "ch29-movement-482",
-      "type": "movement",
-      "base": "装饰艺术"
-    },
-    {
-      "keep": "art-deco-3",
-      "drop": "ch33-movement-156",
-      "type": "movement",
-      "base": "装饰艺术"
-    },
-    {
-      "keep": "art-nouveau",
-      "drop": "ch11-movement-250",
-      "type": "movement",
-      "base": "新艺术运动"
-    },
-    {
-      "keep": "art-nouveau",
-      "drop": "ch13-movement-584",
-      "type": "movement",
-      "base": "新艺术运动"
-    },
-    {
-      "keep": "art-nouveau",
-      "drop": "ch25-movement-469",
-      "type": "movement",
-      "base": "新艺术运动"
-    },
-    {
-      "keep": "art-nouveau",
-      "drop": "ch29-movement-477",
-      "type": "movement",
-      "base": "新艺术运动"
-    },
-    {
-      "keep": "arts-and-crafts-movement",
-      "drop": "ch13-movement-583",
-      "type": "movement",
-      "base": "工艺美术运动"
-    },
-    {
-      "keep": "neoclassicism",
-      "drop": "ch08-movement-462",
-      "type": "movement",
-      "base": "新古典主义"
-    },
-    {
-      "keep": "rococo",
-      "drop": "ch08-movement-463",
-      "type": "movement",
-      "base": "洛可可"
-    },
-    {
-      "keep": "ch08-movement-464",
-      "drop": "ch14-movement-566",
-      "type": "movement",
-      "base": "哥特式"
-    },
-    {
-      "keep": "empire-style",
-      "drop": "ch08-movement-466",
-      "type": "movement",
-      "base": "帝国风格"
+      "base": "现代主义运动"
     },
     {
       "keep": "romantic-movement",
-      "drop": "ch08-movement-467",
+      "drop": "romanticism-3",
       "type": "movement",
       "base": "浪漫主义"
     },
     {
-      "keep": "classicism",
-      "drop": "ch08-movement-468",
-      "type": "movement",
-      "base": "古典主义"
-    },
-    {
-      "keep": "jugendstil",
-      "drop": "ch11-movement-251",
-      "type": "movement",
-      "base": "青年风格"
-    },
-    {
-      "keep": "ch11-movement-257",
-      "drop": "ch12-movement-391",
-      "type": "movement",
-      "base": "历史主义"
-    },
-    {
-      "keep": "ch11-movement-257",
-      "drop": "ch25-movement-479",
-      "type": "movement",
-      "base": "历史主义"
-    },
-    {
-      "keep": "ch11-movement-260",
-      "drop": "ch15-movement-440",
-      "type": "movement",
-      "base": "东方主义"
-    },
-    {
-      "keep": "ch11-movement-260",
-      "drop": "ch36-movement-666",
-      "type": "movement",
-      "base": "东方主义"
-    },
-    {
-      "keep": "ch11-movement-264",
-      "drop": "ch20-movement-198",
-      "type": "movement",
-      "base": "现实主义"
-    },
-    {
-      "keep": "glasgow-style",
-      "drop": "ch12-movement-381",
-      "type": "movement",
-      "base": "格拉斯哥风格"
-    },
-    {
-      "keep": "symbolism",
-      "drop": "ch12-movement-388",
-      "type": "movement",
-      "base": "象征主义"
-    },
-    {
-      "keep": "symbolism",
-      "drop": "ch15-movement-438",
-      "type": "movement",
-      "base": "象征主义"
-    },
-    {
-      "keep": "symbolism",
-      "drop": "ch25-movement-478",
-      "type": "movement",
-      "base": "象征主义"
-    },
-    {
-      "keep": "ch12-movement-389",
-      "drop": "ch14-movement-568",
-      "type": "movement",
-      "base": "印象主义"
-    },
-    {
-      "keep": "futurism-2",
-      "drop": "ch19-movement-278",
-      "type": "movement",
-      "base": "未来主义"
-    },
-    {
-      "keep": "futurism-2",
-      "drop": "ch25-movement-468",
-      "type": "movement",
-      "base": "未来主义"
-    },
-    {
-      "keep": "futurism-2",
-      "drop": "ch29-movement-478",
-      "type": "movement",
-      "base": "未来主义"
-    },
-    {
-      "keep": "futurism-2",
-      "drop": "ch36-movement-653",
-      "type": "movement",
-      "base": "未来主义"
-    },
-    {
-      "keep": "cubism",
-      "drop": "ch19-movement-279",
-      "type": "movement",
-      "base": "立体主义"
-    },
-    {
-      "keep": "cubism",
-      "drop": "ch29-movement-486",
-      "type": "movement",
-      "base": "立体主义"
-    },
-    {
-      "keep": "cubism",
-      "drop": "ch36-movement-661",
-      "type": "movement",
-      "base": "立体主义"
-    },
-    {
-      "keep": "constructivism-2",
-      "drop": "ch20-movement-194",
-      "type": "movement",
-      "base": "构成主义"
-    },
-    {
-      "keep": "constructivism-2",
-      "drop": "ch25-movement-465",
-      "type": "movement",
-      "base": "构成主义"
-    },
-    {
-      "keep": "constructivism-2",
-      "drop": "ch29-movement-481",
-      "type": "movement",
-      "base": "构成主义"
-    },
-    {
-      "keep": "russian-futurism",
-      "drop": "ch20-movement-196",
-      "type": "movement",
-      "base": "俄国未来主义"
-    },
-    {
-      "keep": "functionalism",
-      "drop": "ch25-movement-464",
-      "type": "movement",
-      "base": "功能主义"
-    },
-    {
-      "keep": "surrealism",
-      "drop": "ch25-movement-466",
-      "type": "movement",
-      "base": "超现实主义"
-    },
-    {
-      "keep": "surrealism",
-      "drop": "ch29-movement-480",
-      "type": "movement",
-      "base": "超现实主义"
-    },
-    {
-      "keep": "surrealism",
-      "drop": "ch36-movement-654",
-      "type": "movement",
-      "base": "超现实主义"
-    },
-    {
-      "keep": "ch25-movement-467",
-      "drop": "ch29-movement-479",
-      "type": "movement",
-      "base": "达达主义"
-    },
-    {
-      "keep": "ch25-movement-467",
-      "drop": "ch36-movement-652",
-      "type": "movement",
-      "base": "达达主义"
-    },
-    {
-      "keep": "ch25-movement-471",
-      "drop": "ch28-movement-750",
-      "type": "movement",
-      "base": "流线型"
-    },
-    {
-      "keep": "ch25-movement-480",
-      "drop": "ch36-movement-659",
-      "type": "movement",
-      "base": "分离主义"
-    },
-    {
-      "keep": "internationalism",
-      "drop": "ch28-movement-755",
-      "type": "movement",
-      "base": "国际主义风格"
-    },
-    {
-      "keep": "expressionism",
-      "drop": "ch29-movement-487",
-      "type": "movement",
-      "base": "表现主义"
-    },
-    {
-      "keep": "expressionism",
-      "drop": "ch36-movement-662",
-      "type": "movement",
-      "base": "表现主义"
-    },
-    {
-      "keep": "nieuwe-kunst",
-      "drop": "ch33-movement-159",
-      "type": "movement",
-      "base": "新艺术"
-    },
-    {
-      "keep": "nieuwe-kunst",
-      "drop": "ch36-movement-657",
-      "type": "movement",
-      "base": "新艺术"
-    },
-    {
-      "keep": "rationalism-2",
-      "drop": "ch33-movement-160",
-      "type": "movement",
-      "base": "理性主义"
-    },
-    {
-      "keep": "structuralism",
-      "drop": "ch36-movement-660",
-      "type": "movement",
-      "base": "结构主义"
-    },
-    {
-      "keep": "stile-liberty",
-      "drop": "style-of-liberty",
-      "type": "movement",
-      "base": "自由风格"
-    },
-    {
-      "keep": "paper-period-290",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-period-2791",
+      "keep": "2002-wang-shouzhi-history-of-modern-design-period-2136",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-period-1273",
       "type": "period",
-      "base": "1980 年代"
+      "base": "60 年代"
     },
     {
-      "keep": "paper-period-290",
-      "drop": "the-4",
+      "keep": "2002-wang-shouzhi-history-of-modern-design-period-2138",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-period-670",
       "type": "period",
-      "base": "1980 年代"
+      "base": "机械时代"
     },
     {
-      "keep": "nineties",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-period-2792",
+      "keep": "the-10",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-period-211",
       "type": "period",
-      "base": "1990 年代"
+      "base": "20 世纪 30 年代"
     },
     {
-      "keep": "nineties",
-      "drop": "the-5",
+      "keep": "2006-li-yanzu-foreign-design-classics-vol2-period-504",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-period-708",
       "type": "period",
-      "base": "1990 年代"
+      "base": "20 世纪 50—70 年代"
     },
     {
-      "keep": "late-4",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-period-233",
+      "keep": "the-7",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-period-649",
       "type": "period",
-      "base": "19 世纪末 20 世纪初"
+      "base": "20 世纪 20—30 年代"
     },
     {
       "keep": "the-8",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-period-236",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-period-768",
       "type": "period",
       "base": "20 世纪 80 年代"
     },
     {
-      "keep": "the-9",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-period-347",
+      "keep": "years",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-period-715",
       "type": "period",
-      "base": "20 世纪 20 年代"
+      "base": "近 40 年"
     },
     {
-      "keep": "industrial-revolution",
-      "drop": "ch08-period-460",
+      "keep": "industrial-era",
+      "drop": "industrial-age",
       "type": "period",
-      "base": "工业革命"
+      "base": "工业时代"
     },
     {
-      "keep": "nineteenth-century",
-      "drop": "ch11-period-248",
+      "keep": "late",
+      "drop": "late-5",
       "type": "period",
-      "base": "19 世纪"
-    },
-    {
-      "keep": "ch15-period-427",
-      "drop": "ch36-period-645",
-      "type": "period",
-      "base": "江户时代"
-    },
-    {
-      "keep": "interwar-period",
-      "drop": "ch25-period-461",
-      "type": "period",
-      "base": "两次世界大战间期"
-    },
-    {
-      "keep": "machine-age",
-      "drop": "ch28-period-749",
-      "type": "period",
-      "base": "机器时代"
+      "base": "19 世纪末"
     },
     {
       "keep": "post-war-period",
-      "drop": "ch36-period-649",
+      "drop": "postwar-2",
       "type": "period",
       "base": "战后时期"
     },
     {
-      "keep": "the-3",
-      "drop": "paper-period-289",
+      "keep": "post-war-period",
+      "drop": "postwar",
       "type": "period",
-      "base": "1970 年代"
+      "base": "战后时期"
     },
     {
-      "keep": "sun-yat-sen",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-001",
+      "keep": "kenji-ekuan",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol2-person-1354",
       "type": "person",
-      "base": "孙中山"
+      "base": "荣久庵宪司"
     },
     {
-      "keep": "cai-yuanpei",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-003",
+      "keep": "liang-sicheng",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-person-022",
       "type": "person",
-      "base": "蔡元培"
+      "base": "梁思成"
     },
     {
-      "keep": "zhang-guangyu",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-010",
+      "keep": "adolf-loos",
+      "drop": "aldolf-loos",
       "type": "person",
-      "base": "张光宇"
+      "base": "阿道夫·鲁斯"
     },
     {
-      "keep": "qian-juntao",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-011",
+      "keep": "auguste-rodin",
+      "drop": "rodin",
       "type": "person",
-      "base": "钱君匋"
+      "base": "罗丹"
     },
     {
-      "keep": "lu-xun",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-025",
+      "keep": "bergson",
+      "drop": "henri-bergson",
       "type": "person",
-      "base": "鲁迅"
+      "base": "柏格森"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-person-027",
-      "drop": "ch37-person-232",
+      "keep": "cezanne",
+      "drop": "paul-cezanne",
       "type": "person",
-      "base": "叶浅予"
+      "base": "塞尚"
     },
     {
-      "keep": "tao-yuanqing",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-029",
+      "keep": "frederick-winslow-taylor",
+      "drop": "taylor",
       "type": "person",
-      "base": "陶元庆"
+      "base": "泰勒"
     },
     {
-      "keep": "feng-zikai",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-030",
+      "keep": "heidegger",
+      "drop": "martin-heidegger-2",
       "type": "person",
-      "base": "丰子恺"
+      "base": "海德格尔"
     },
     {
-      "keep": "chiang-kai-shek",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-032",
+      "keep": "i-m-pei",
+      "drop": "ieoh-ming-pei",
       "type": "person",
-      "base": "蒋介石"
+      "base": "贝聿铭"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-person-354",
-      "drop": "ch15-person-053",
+      "keep": "mies-van-der-rohe",
+      "drop": "ludwig-mies-van-der-rohe",
       "type": "person",
-      "base": "康有为"
+      "base": "密斯·凡·德·罗"
     },
     {
-      "keep": "li-yanzu",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-person-550",
+      "keep": "mondrian",
+      "drop": "piet-mondrian",
       "type": "person",
-      "base": "李砚祖"
+      "base": "蒙德里安"
     },
     {
-      "keep": "meiji",
-      "drop": "ch15-person-033",
+      "keep": "vladimir-tatlin",
+      "drop": "tatlin",
       "type": "person",
-      "base": "明治天皇"
+      "base": "塔特林"
     },
     {
-      "keep": "zhou-muqiao",
-      "drop": "ch15-person-058",
-      "type": "person",
-      "base": "周慕桥"
-    },
-    {
-      "keep": "lucian-bernhard",
-      "drop": "ch19-person-035",
-      "type": "person",
-      "base": "卢西恩·伯恩哈德"
-    },
-    {
-      "keep": "ludwig-hohlwein",
-      "drop": "ch19-person-039",
-      "type": "person",
-      "base": "路德维希·霍尔维恩"
-    },
-    {
-      "keep": "isamu-kenmochi",
-      "drop": "ch36-person-017",
-      "type": "person",
-      "base": "剑持勇"
-    },
-    {
-      "keep": "jiro-kosugi",
-      "drop": "ch36-person-019",
-      "type": "person",
-      "base": "小杉二郎"
-    },
-    {
-      "keep": "tada-hokuu",
-      "drop": "ch36-person-072",
-      "type": "person",
-      "base": "多田北乌"
-    },
-    {
-      "keep": "yamana-ayao",
-      "drop": "ch36-person-080",
-      "type": "person",
-      "base": "山名文夫"
-    },
-    {
-      "keep": "kimura-ihee",
-      "drop": "ch36-person-104",
-      "type": "person",
-      "base": "木村伊兵卫"
-    },
-    {
-      "keep": "domon-ken",
-      "drop": "ch36-person-111",
-      "type": "person",
-      "base": "土门拳"
-    },
-    {
-      "keep": "wright-brothers",
-      "drop": "ch36-person-177",
-      "type": "person",
-      "base": "莱特兄弟"
-    },
-    {
-      "keep": "wright-brothers",
-      "drop": "person",
-      "type": "person",
-      "base": "莱特兄弟"
-    },
-    {
-      "keep": "francois-boucher",
-      "drop": "fran",
-      "type": "person",
-      "base": "弗朗索瓦·布歇"
-    },
-    {
-      "keep": "hermann-muthesius",
-      "drop": "h-muthesius",
-      "type": "person",
-      "base": "赫尔曼·穆特修斯"
-    },
-    {
-      "keep": "joseph-stalin",
-      "drop": "stalin",
-      "type": "person",
-      "base": "约瑟夫·斯大林"
-    },
-    {
-      "keep": "walter-gropius",
-      "drop": "ocr",
-      "type": "person",
-      "base": "沃尔特·格罗皮乌斯"
-    },
-    {
-      "keep": "wassily-kandinsky",
-      "drop": "vasilly-kandinsky",
-      "type": "person",
-      "base": "瓦西里·康定斯基"
-    },
-    {
-      "keep": "william-blake",
-      "drop": "william-black",
-      "type": "person",
-      "base": "威廉·布莱克"
-    },
-    {
-      "keep": "yanagi-soetsu",
-      "drop": "yanagi-s",
-      "type": "person",
-      "base": "柳宗悦"
-    },
-    {
-      "keep": "people-s-republic-of-china",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-polity-2053",
+      "keep": "third-reich",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-polity-2479",
       "type": "polity",
-      "base": "中华人民共和国"
+      "base": "第三帝国"
     },
     {
-      "keep": "people-s-republic-of-china",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-polity-121",
+      "keep": "federal-republic-of-germany",
+      "drop": "bundesrepublik",
       "type": "polity",
-      "base": "中华人民共和国"
+      "base": "德意志联邦共和国"
     },
     {
-      "keep": "ch37-polity-1089",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-polity-2263",
+      "keep": "prussia-2",
+      "drop": "ch11-polity-163",
       "type": "polity",
-      "base": "丹麦王国"
+      "base": "普鲁士"
     },
     {
-      "keep": "republic-of-china",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-polity-118",
+      "keep": "east-germany",
+      "drop": "german-democratic-republic",
       "type": "polity",
-      "base": "中华民国"
+      "base": "民主德国"
     },
     {
-      "keep": "republic-of-china",
-      "drop": "ch15-polity-361",
-      "type": "polity",
-      "base": "中华民国"
-    },
-    {
-      "keep": "soviet-union",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-polity-122",
-      "type": "polity",
-      "base": "苏联"
-    },
-    {
-      "keep": "soviet-union",
-      "drop": "ch25-polity-446",
-      "type": "polity",
-      "base": "苏联"
-    },
-    {
-      "keep": "soviet-union",
-      "drop": "ch28-polity-653",
-      "type": "polity",
-      "base": "苏联"
-    },
-    {
-      "keep": "soviet-union",
-      "drop": "ch36-polity-587",
-      "type": "polity",
-      "base": "苏联"
-    },
-    {
-      "keep": "soviet-union",
-      "drop": "ch37-polity-1079",
-      "type": "polity",
-      "base": "苏联"
-    },
-    {
-      "keep": "austria-hungary",
-      "drop": "ch11-polity-166",
-      "type": "polity",
-      "base": "奥匈帝国"
-    },
-    {
-      "keep": "austria-hungary",
-      "drop": "ch11-polity-192",
-      "type": "polity",
-      "base": "奥匈帝国"
-    },
-    {
-      "keep": "austria-hungary",
-      "drop": "ch12-polity-372",
-      "type": "polity",
-      "base": "奥匈帝国"
-    },
-    {
-      "keep": "austria-hungary",
-      "drop": "ch19-polity-196",
-      "type": "polity",
-      "base": "奥匈帝国"
-    },
-    {
-      "keep": "austria-hungary",
-      "drop": "ch25-polity-443",
-      "type": "polity",
-      "base": "奥匈帝国"
-    },
-    {
-      "keep": "british-india",
-      "drop": "ch16-polity-265",
-      "type": "polity",
-      "base": "英属印度"
-    },
-    {
-      "keep": "ch11-polity-189",
-      "drop": "ch11-polity-165",
-      "type": "polity",
-      "base": "奥地利帝国"
-    },
-    {
-      "keep": "ottoman-empire",
-      "drop": "ch11-polity-170",
-      "type": "polity",
-      "base": "奥斯曼帝国"
-    },
-    {
-      "keep": "ottoman-empire",
-      "drop": "ch15-polity-364",
-      "type": "polity",
-      "base": "奥斯曼帝国"
-    },
-    {
-      "keep": "ottoman-empire",
-      "drop": "ch19-polity-197",
-      "type": "polity",
-      "base": "奥斯曼帝国"
-    },
-    {
-      "keep": "ch11-polity-174",
-      "drop": "ch37-polity-1106",
-      "type": "polity",
-      "base": "类别"
-    },
-    {
-      "keep": "ch11-polity-178",
-      "drop": "ch37-polity-1111",
-      "type": "polity",
-      "base": "角色/阶层"
-    },
-    {
-      "keep": "ch11-polity-187",
-      "drop": "ch25-polity-444",
-      "type": "polity",
-      "base": "德意志帝国"
-    },
-    {
-      "keep": "ch11-polity-190",
-      "drop": "ch25-polity-437",
-      "type": "polity",
-      "base": "匈牙利王国"
-    },
-    {
-      "keep": "ch11-polity-199",
-      "drop": "ch14-polity-523",
-      "type": "polity",
-      "base": "水晶宫"
-    },
-    {
-      "keep": "ch12-polity-373",
-      "drop": "ch25-polity-445",
-      "type": "polity",
-      "base": "俄罗斯帝国"
-    },
-    {
-      "keep": "ch12-polity-376",
-      "drop": "ch16-polity-271",
-      "type": "polity",
-      "base": "荷属东印度"
-    },
-    {
-      "keep": "ch12-polity-376",
-      "drop": "ch16-polity-296",
-      "type": "polity",
-      "base": "荷属东印度"
-    },
-    {
-      "keep": "united-states-2",
-      "drop": "ch13-polity-514",
-      "type": "polity",
-      "base": "美国"
-    },
-    {
-      "keep": "united-states-2",
-      "drop": "ch19-polity-202",
-      "type": "polity",
-      "base": "美国"
-    },
-    {
-      "keep": "united-states-2",
-      "drop": "ch28-polity-662",
-      "type": "polity",
-      "base": "美国"
-    },
-    {
-      "keep": "united-states-2",
-      "drop": "ch29-polity-390",
-      "type": "polity",
-      "base": "美国"
-    },
-    {
-      "keep": "united-states-2",
-      "drop": "ch37-polity-1080",
-      "type": "polity",
-      "base": "美国"
-    },
-    {
-      "keep": "ch13-polity-515",
-      "drop": "ch13-polity-547",
-      "type": "polity",
-      "base": "震颤派"
-    },
-    {
-      "keep": "ch13-polity-526",
-      "drop": "ch14-polity-527",
-      "type": "polity",
-      "base": "工艺美术运动"
-    },
-    {
-      "keep": "ch13-polity-532",
-      "drop": "ch28-polity-675",
-      "type": "polity",
-      "base": "西尔斯"
-    },
-    {
-      "keep": "ch13-polity-537",
-      "drop": "ch28-polity-693",
-      "type": "polity",
-      "base": "高迪"
-    },
-    {
-      "keep": "ch13-polity-549",
-      "drop": "ch28-polity-684",
-      "type": "polity",
-      "base": "赖特"
-    },
-    {
-      "keep": "ch13-polity-565",
-      "drop": "ch28-polity-708",
-      "type": "polity",
-      "base": "道格拉斯"
-    },
-    {
-      "keep": "ch14-polity-476",
-      "drop": "ch14-polity-506",
-      "type": "polity",
-      "base": "新法兰西"
-    },
-    {
-      "keep": "ch14-polity-501",
-      "drop": "ch14-polity-478",
-      "type": "polity",
-      "base": "加拿大自治领"
-    },
-    {
-      "keep": "ch14-polity-501",
-      "drop": "ch14-polity-507",
-      "type": "polity",
-      "base": "加拿大自治领"
-    },
-    {
-      "keep": "ch14-polity-480",
-      "drop": "ch14-polity-508",
-      "type": "polity",
-      "base": "英联邦"
-    },
-    {
-      "keep": "ch14-polity-493",
-      "drop": "ch15-polity-374",
-      "type": "polity",
-      "base": "品牌"
-    },
-    {
-      "keep": "ch14-polity-493",
-      "drop": "ch36-polity-594",
-      "type": "polity",
-      "base": "品牌"
-    },
-    {
-      "keep": "ch14-polity-495",
-      "drop": "ch36-polity-598",
-      "type": "polity",
-      "base": "课程/学科"
-    },
-    {
-      "keep": "ch14-polity-528",
-      "drop": "ch16-polity-321",
-      "type": "polity",
-      "base": "新艺术运动"
-    },
-    {
-      "keep": "qing-empire",
-      "drop": "ch15-polity-360",
-      "type": "polity",
-      "base": "清帝国"
-    },
-    {
-      "keep": "qing-empire",
-      "drop": "ch15-polity-393",
-      "type": "polity",
-      "base": "清帝国"
-    },
-    {
-      "keep": "cuba",
-      "drop": "ch15-polity-384",
-      "type": "polity",
-      "base": "古巴"
-    },
-    {
-      "keep": "ch16-polity-292",
-      "drop": "ch16-polity-269",
-      "type": "polity",
-      "base": "南非联邦"
-    },
-    {
-      "keep": "ch16-polity-276",
-      "drop": "ch29-polity-400",
-      "type": "polity",
-      "base": "文明"
-    },
-    {
-      "keep": "ch16-polity-281",
-      "drop": "ch36-polity-593",
-      "type": "polity",
-      "base": "角色/职业"
-    },
-    {
-      "keep": "siam",
-      "drop": "ch16-polity-295",
-      "type": "polity",
-      "base": "暹罗"
-    },
-    {
-      "keep": "ch18-polity-233",
-      "drop": "ch28-polity-666",
-      "type": "polity",
-      "base": "装饰艺术"
-    },
-    {
-      "keep": "ch37-polity-1093",
-      "drop": "ch25-polity-440",
-      "type": "polity",
-      "base": "南斯拉夫王国"
-    },
-    {
-      "keep": "ch28-polity-658",
-      "drop": "ch28-polity-667",
-      "type": "polity",
-      "base": "新政"
-    },
-    {
-      "keep": "ch28-polity-678",
-      "drop": "ch28-polity-725",
-      "type": "polity",
-      "base": "贝尔·盖迪斯"
-    },
-    {
-      "keep": "empire-of-japan",
-      "drop": "ch36-polity-583",
-      "type": "polity",
-      "base": "日本帝国"
-    },
-    {
-      "keep": "nazi-regime",
-      "drop": "ch37-polity-1075",
-      "type": "polity",
-      "base": "纳粹德国"
-    },
-    {
-      "keep": "nazi-regime",
-      "drop": "nazi-germany",
-      "type": "polity",
-      "base": "纳粹德国"
-    },
-    {
-      "keep": "weimar-republic",
-      "drop": "ch37-polity-1076",
-      "type": "polity",
-      "base": "魏玛共和国"
-    },
-    {
-      "keep": "kingdom-of-netherlands",
-      "drop": "ch37-polity-1085",
-      "type": "polity",
-      "base": "荷兰王国"
-    },
-    {
-      "keep": "bookbinding",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-procedure-336",
+      "keep": "plastic-molding",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-procedure-1925",
       "type": "procedure",
-      "base": "书籍装帧"
+      "base": "塑料成型"
     },
     {
-      "keep": "bookbinding",
-      "drop": "ch12-procedure-316",
+      "keep": "design-method-2",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-procedure-1072",
       "type": "procedure",
-      "base": "书籍装帧"
+      "base": "设计方法"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-procedure-339",
-      "drop": "ch25-procedure-368",
+      "keep": "standardized-production",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-procedure-790",
       "type": "procedure",
-      "base": "木刻"
+      "base": "标准化生产"
     },
     {
-      "keep": "photography",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-procedure-492",
+      "keep": "standardization-2",
+      "drop": "ch37-procedure-964",
       "type": "procedure",
-      "base": "摄影"
+      "base": "标准化"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-procedure-497",
-      "drop": "ch11-procedure-050",
+      "keep": "handcraft",
+      "drop": "handcrafting",
       "type": "procedure",
-      "base": "石印"
+      "base": "手工制作"
     },
     {
-      "keep": "archer",
-      "drop": "system-design-method",
-      "type": "procedure",
-      "base": "系统设计方法"
-    },
-    {
-      "keep": "ch08-procedure-372",
-      "drop": "ch29-procedure-309",
-      "type": "procedure",
-      "base": "家具制造"
-    },
-    {
-      "keep": "ch08-procedure-376",
-      "drop": "ch14-procedure-406",
-      "type": "procedure",
-      "base": "铸字"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch08-procedure-382",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch13-procedure-463",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch14-procedure-403",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch29-procedure-300",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch33-procedure-106",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch36-procedure-507",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "lithography",
-      "drop": "ch37-procedure-949",
-      "type": "procedure",
-      "base": "平版印刷"
-    },
-    {
-      "keep": "ch08-procedure-383",
-      "drop": "ch11-procedure-051",
-      "type": "procedure",
-      "base": "石版套色印刷"
-    },
-    {
-      "keep": "ch08-procedure-389",
-      "drop": "ch15-procedure-290",
-      "type": "procedure",
-      "base": "铁路建设"
-    },
-    {
-      "keep": "ch08-procedure-390",
-      "drop": "ch11-procedure-067",
-      "type": "procedure",
-      "base": "造船"
-    },
-    {
-      "keep": "ch08-procedure-390",
-      "drop": "ch14-procedure-394",
-      "type": "procedure",
-      "base": "造船"
-    },
-    {
-      "keep": "ch08-procedure-390",
-      "drop": "ch15-procedure-278",
-      "type": "procedure",
-      "base": "造船"
-    },
-    {
-      "keep": "ch08-procedure-390",
-      "drop": "ch29-procedure-314",
-      "type": "procedure",
-      "base": "造船"
-    },
-    {
-      "keep": "ch08-procedure-390",
-      "drop": "ch36-procedure-513",
-      "type": "procedure",
-      "base": "造船"
-    },
-    {
-      "keep": "ch11-procedure-071",
-      "drop": "ch20-procedure-117",
-      "type": "procedure",
-      "base": "彩色平版印刷"
-    },
-    {
-      "keep": "ch11-procedure-074",
-      "drop": "ch12-procedure-313",
-      "type": "procedure",
-      "base": "刺绣"
-    },
-    {
-      "keep": "ch11-procedure-074",
-      "drop": "ch13-procedure-476",
-      "type": "procedure",
-      "base": "刺绣"
-    },
-    {
-      "keep": "ch11-procedure-074",
-      "drop": "ch16-procedure-217",
-      "type": "procedure",
-      "base": "刺绣"
-    },
-    {
-      "keep": "ch11-procedure-075",
-      "drop": "ch16-procedure-213",
-      "type": "procedure",
-      "base": "木雕"
-    },
-    {
-      "keep": "ch13-procedure-465",
-      "drop": "ch16-procedure-229",
-      "type": "procedure",
-      "base": "木版印刷"
-    },
-    {
-      "keep": "ch13-procedure-468",
-      "drop": "ch14-procedure-404",
-      "type": "procedure",
-      "base": "网版印刷"
-    },
-    {
-      "keep": "ch13-procedure-471",
-      "drop": "ch28-procedure-598",
-      "type": "procedure",
-      "base": "整行铸排"
-    },
-    {
-      "keep": "ch13-procedure-477",
-      "drop": "ch25-procedure-363",
-      "type": "procedure",
-      "base": "书籍装订"
-    },
-    {
-      "keep": "ch14-procedure-401",
-      "drop": "ch29-procedure-302",
-      "type": "procedure",
-      "base": "木刻版画"
-    },
-    {
-      "keep": "ch15-procedure-259",
-      "drop": "ch18-procedure-120",
-      "type": "procedure",
-      "base": "石版印刷"
-    },
-    {
-      "keep": "ch15-procedure-259",
-      "drop": "ch36-procedure-506",
-      "type": "procedure",
-      "base": "石版印刷"
-    },
-    {
-      "keep": "ch16-procedure-222",
-      "drop": "ch36-procedure-504",
-      "type": "procedure",
-      "base": "制陶"
-    },
-    {
-      "keep": "collage",
-      "drop": "ch18-procedure-122",
-      "type": "procedure",
-      "base": "拼贴"
-    },
-    {
-      "keep": "ch18-procedure-129",
-      "drop": "ch37-procedure-952",
-      "type": "procedure",
-      "base": "海报设计"
-    },
-    {
-      "keep": "ch19-procedure-164",
-      "drop": "ch36-procedure-516",
-      "type": "procedure",
-      "base": "飞机制造"
-    },
-    {
-      "keep": "ch19-procedure-174",
-      "drop": "ch37-procedure-967",
-      "type": "procedure",
-      "base": "宣传"
-    },
-    {
-      "keep": "ch25-procedure-361",
-      "drop": "ch28-procedure-601",
-      "type": "procedure",
-      "base": "广告摄影"
-    },
-    {
-      "keep": "ch25-procedure-366",
-      "drop": "ch29-procedure-307",
-      "type": "procedure",
-      "base": "照片蒙太奇"
-    },
-    {
-      "keep": "exhibition-design",
-      "drop": "ch25-procedure-370",
-      "type": "procedure",
-      "base": "展览设计"
-    },
-    {
-      "keep": "exhibition-design",
-      "drop": "ch28-procedure-604",
-      "type": "procedure",
-      "base": "展览设计"
-    },
-    {
-      "keep": "exhibition-design",
-      "drop": "ch37-procedure-953",
-      "type": "procedure",
-      "base": "展览设计"
-    },
-    {
-      "keep": "urban-planning",
-      "drop": "ch25-procedure-377",
-      "type": "procedure",
-      "base": "城市规划"
-    },
-    {
-      "keep": "wind-tunnel-test",
-      "drop": "ch28-procedure-584",
-      "type": "procedure",
-      "base": "风洞试验"
-    },
-    {
-      "keep": "letterpress-printing",
-      "drop": "ch28-procedure-597",
-      "type": "procedure",
-      "base": "凸版印刷"
-    },
-    {
-      "keep": "type-design",
-      "drop": "ch28-procedure-607",
-      "type": "procedure",
-      "base": "字体设计"
-    },
-    {
-      "keep": "screen-printing",
-      "drop": "ch29-procedure-301",
-      "type": "procedure",
-      "base": "丝网印刷"
-    },
-    {
-      "keep": "screen-printing",
-      "drop": "ch37-procedure-948",
-      "type": "procedure",
-      "base": "丝网印刷"
-    },
-    {
-      "keep": "intaglio-printing",
-      "drop": "ch29-procedure-304",
-      "type": "procedure",
-      "base": "凹版印刷"
-    },
-    {
-      "keep": "intaglio-printing",
-      "drop": "ch36-procedure-509",
-      "type": "procedure",
-      "base": "凹版印刷"
-    },
-    {
-      "keep": "ethnographic-techniques",
-      "drop": "ethnography",
-      "type": "procedure",
-      "base": "民族志方法"
-    },
-    {
-      "keep": "easter-journal",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-publication-137",
+      "keep": "ulm-2",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-publication-2530",
       "type": "publication",
-      "base": "《东方杂志》"
+      "base": "《乌尔姆》杂志"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-publication-146",
-      "drop": "ch15-publication-238",
+      "keep": "architecture-forum",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-publication-446",
       "type": "publication",
-      "base": "《申报》"
+      "base": "《建筑论坛》"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-publication-434",
-      "drop": "ch15-publication-240",
+      "keep": "technics-and-civilization",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-publication-593",
       "type": "publication",
-      "base": "《点石斋画报》"
+      "base": "《技术与文明》"
     },
     {
-      "keep": "new-youth",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-publication-453",
+      "keep": "reader-s-digest",
+      "drop": "ch29-publication-141",
       "type": "publication",
-      "base": "《新青年》"
+      "base": "《读者文摘》"
     },
     {
-      "keep": "work-of-art-in-the-age-of-mechanical-reproduction",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-publication-464",
+      "keep": "crime-and-punishment",
+      "drop": "ch37-publication-812",
       "type": "publication",
-      "base": "《机械复制时代的艺术作品》"
+      "base": "《罪与罚》"
     },
     {
-      "keep": "ch08-publication-253",
-      "drop": "ch13-publication-412",
+      "keep": "system-of-objects",
+      "drop": "le-systeme-des-objets",
       "type": "publication",
-      "base": "《四足动物通史》"
-    },
-    {
-      "keep": "studio",
-      "drop": "ch12-publication-238",
-      "type": "publication",
-      "base": "《工作室》"
-    },
-    {
-      "keep": "studio",
-      "drop": "ch14-publication-341",
-      "type": "publication",
-      "base": "《工作室》"
-    },
-    {
-      "keep": "ch12-publication-247",
-      "drop": "ch13-publication-406",
-      "type": "publication",
-      "base": "《德国艺术与装饰》"
-    },
-    {
-      "keep": "moderne-architektur",
-      "drop": "ch12-publication-249",
-      "type": "publication",
-      "base": "《现代建筑》"
-    },
-    {
-      "keep": "stones-of-venice",
-      "drop": "ch12-publication-253",
-      "type": "publication",
-      "base": "《威尼斯之石》"
-    },
-    {
-      "keep": "life",
-      "drop": "ch12-publication-256",
-      "type": "publication",
-      "base": "《生活》"
-    },
-    {
-      "keep": "life",
-      "drop": "ch28-publication-545",
-      "type": "publication",
-      "base": "《生活》"
-    },
-    {
-      "keep": "life",
-      "drop": "ch29-publication-136",
-      "type": "publication",
-      "base": "《生活》"
-    },
-    {
-      "keep": "life",
-      "drop": "ch37-publication-799",
-      "type": "publication",
-      "base": "《生活》"
-    },
-    {
-      "keep": "ch13-publication-417",
-      "drop": "ch28-publication-542",
-      "type": "publication",
-      "base": "《时尚芭莎》"
-    },
-    {
-      "keep": "ch13-publication-417",
-      "drop": "ch29-publication-134",
-      "type": "publication",
-      "base": "《时尚芭莎》"
-    },
-    {
-      "keep": "illustrated-london-news",
-      "drop": "ch13-publication-423",
-      "type": "publication",
-      "base": "《伦敦新闻画报》"
-    },
-    {
-      "keep": "illustrated-london-news",
-      "drop": "ch14-publication-331",
-      "type": "publication",
-      "base": "《伦敦新闻画报》"
-    },
-    {
-      "keep": "illustrated-london-news",
-      "drop": "ch15-publication-237",
-      "type": "publication",
-      "base": "《伦敦新闻画报》"
-    },
-    {
-      "keep": "illustrated-london-news",
-      "drop": "ch16-publication-195",
-      "type": "publication",
-      "base": "《伦敦新闻画报》"
-    },
-    {
-      "keep": "illustrated-london-news",
-      "drop": "ch29-publication-127",
-      "type": "publication",
-      "base": "《伦敦新闻画报》"
-    },
-    {
-      "keep": "ch15-publication-210",
-      "drop": "ch29-publication-151",
-      "type": "publication",
-      "base": "《现代评论》"
-    },
-    {
-      "keep": "ch15-publication-212",
-      "drop": "ch37-publication-791",
-      "type": "publication",
-      "base": "《图画周刊》"
-    },
-    {
-      "keep": "ch15-publication-229",
-      "drop": "ch28-publication-541",
-      "type": "publication",
-      "base": "《时尚》"
-    },
-    {
-      "keep": "ch15-publication-229",
-      "drop": "ch37-publication-781",
-      "type": "publication",
-      "base": "《时尚》"
-    },
-    {
-      "keep": "treaty-of-nanking",
-      "drop": "ch15-publication-250",
-      "type": "publication",
-      "base": "《南京条约》"
-    },
-    {
-      "keep": "ch15-publication-251",
-      "drop": "ch36-publication-493",
-      "type": "publication",
-      "base": "《马关条约》"
-    },
-    {
-      "keep": "ch16-publication-194",
-      "drop": "ch19-publication-118",
-      "type": "publication",
-      "base": "《伦敦时报》"
-    },
-    {
-      "keep": "l-esprit-nouveau",
-      "drop": "ch25-publication-199",
-      "type": "publication",
-      "base": "《新精神》"
-    },
-    {
-      "keep": "left-front-of-the-arts",
-      "drop": "ch25-publication-226",
-      "type": "publication",
-      "base": "《左翼艺术》"
-    },
-    {
-      "keep": "horizons",
-      "drop": "ch28-publication-525",
-      "type": "publication",
-      "base": "《地平线》"
-    },
-    {
-      "keep": "horizons",
-      "drop": "ch29-publication-180",
-      "type": "publication",
-      "base": "《地平线》"
-    },
-    {
-      "keep": "ch28-publication-544",
-      "drop": "ch37-publication-802",
-      "type": "publication",
-      "base": "《星期六晚邮报》"
-    },
-    {
-      "keep": "ch28-publication-546",
-      "drop": "ch37-publication-800",
-      "type": "publication",
-      "base": "《财富》"
-    },
-    {
-      "keep": "ch28-publication-549",
-      "drop": "ch29-publication-138",
-      "type": "publication",
-      "base": "《名利场》"
-    },
-    {
-      "keep": "das-plakat",
-      "drop": "ch29-publication-131",
-      "type": "publication",
-      "base": "《海报》"
-    },
-    {
-      "keep": "das-plakat",
-      "drop": "ch36-publication-443",
-      "type": "publication",
-      "base": "《海报》"
-    },
-    {
-      "keep": "new-yorker",
-      "drop": "ch29-publication-135",
-      "type": "publication",
-      "base": "《纽约客》"
-    },
-    {
-      "keep": "industrial-art-news",
-      "drop": "ch36-publication-434",
-      "type": "publication",
-      "base": "《工业艺术新闻》"
-    },
-    {
-      "keep": "ussr-in-construction",
-      "drop": "ch37-publication-775",
-      "type": "publication",
-      "base": "《建设中的苏联》"
-    },
-    {
-      "keep": "five-year-plan",
-      "drop": "ch37-publication-822",
-      "type": "publication",
-      "base": "五年计划"
-    },
-    {
-      "keep": "de-stijl-magazine",
-      "drop": "de-stijil",
-      "type": "publication",
-      "base": "《风格》"
-    },
-    {
-      "keep": "design-thinking-research-symposia",
-      "drop": "design-thinking-research-symposium",
-      "type": "series",
-      "base": "设计思维研究研讨会系列"
+      "base": "《物体系》"
     },
     {
       "keep": "milan-triennale",
-      "drop": "milan-triennales",
+      "drop": "triennale-di-milano",
       "type": "series",
       "base": "米兰三年展"
     },
     {
-      "keep": "qipao",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-189",
+      "keep": "method",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-term-1060",
       "type": "term",
-      "base": "旗袍"
+      "base": "方法"
     },
     {
-      "keep": "modern-design",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-197",
+      "keep": "2006-li-yanzu-foreign-design-classics-vol1-term-1214",
+      "drop": "ch11-term-004",
       "type": "term",
-      "base": "现代设计"
+      "base": "应用艺术"
     },
     {
-      "keep": "design-history",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-199",
+      "keep": "abstraction",
+      "drop": "2006-li-yanzu-foreign-design-classics-vol1-term-654",
       "type": "term",
-      "base": "设计史"
+      "base": "抽象"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-term-203",
-      "drop": "ch12-term-293",
+      "keep": "stylisme",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-term-180",
       "type": "term",
-      "base": "书籍装帧"
+      "base": "工艺美术"
     },
     {
-      "keep": "art-for-art-s-sake",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-320",
+      "keep": "applied-art",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-term-186",
       "type": "term",
-      "base": "为艺术而艺术"
+      "base": "实用美术"
     },
     {
-      "keep": "art-for-art-s-sake",
-      "drop": "ch12-term-274",
+      "keep": "functional-beauty",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-term-665",
       "type": "term",
-      "base": "为艺术而艺术"
+      "base": "功能美"
     },
     {
-      "keep": "nation-state",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-324",
+      "keep": "design-process-2",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-term-670",
       "type": "term",
-      "base": "民族国家"
+      "base": "设计程序"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-term-328",
-      "drop": "ch37-term-917",
+      "keep": "design-methods-2",
+      "drop": "2018-zhu-shuai-century-chinese-design-research-term-671",
       "type": "term",
-      "base": "漫画"
+      "base": "设计方法"
     },
     {
-      "keep": "2018-zhu-shuai-century-chinese-design-research-term-479",
-      "drop": "ch11-term-010",
+      "keep": "division-of-labour",
+      "drop": "ch08-term-278",
       "type": "term",
-      "base": "画报"
+      "base": "劳动分工"
     },
     {
-      "keep": "visual-culture-2",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-484",
+      "keep": "neo-positivism",
+      "drop": "ch25-term-292",
       "type": "term",
-      "base": "视觉文化"
+      "base": "新实证主义"
     },
     {
-      "keep": "pragmatism",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-488",
+      "keep": "concept-design",
+      "drop": "conceptual-design",
       "type": "term",
-      "base": "实用主义"
+      "base": "概念设计"
     },
     {
-      "keep": "technical-aesthetics",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-659",
+      "keep": "craft",
+      "drop": "handicraft",
       "type": "term",
-      "base": "技术美学"
+      "base": "手工艺"
     },
     {
       "keep": "ornament",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-667",
+      "drop": "decoration",
       "type": "term",
       "base": "装饰"
     },
     {
-      "keep": "design-thinking",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-669",
+      "keep": "design-ability",
+      "drop": "design-capability",
       "type": "term",
-      "base": "设计思维"
+      "base": "设计能力"
     },
     {
-      "keep": "design-thinking",
-      "drop": "ch37-term-843",
+      "keep": "hieroglyphs",
+      "drop": "pictograph",
       "type": "term",
-      "base": "设计思维"
+      "base": "象形文字"
     },
     {
-      "keep": "design-methodology",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-672",
+      "keep": "technical-functionalism",
+      "drop": "techno-functionalism",
       "type": "term",
-      "base": "设计方法论"
+      "base": "技术功能主义"
     },
     {
-      "keep": "visual-communication-design",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-676",
+      "keep": "theosophie",
+      "drop": "theosophist",
       "type": "term",
-      "base": "视觉传达设计"
+      "base": "通神学"
     },
     {
-      "keep": "fashion-design",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-678",
-      "type": "term",
-      "base": "服装设计"
-    },
-    {
-      "keep": "design-ethics",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-682",
-      "type": "term",
-      "base": "设计伦理"
-    },
-    {
-      "keep": "culture-of-design",
-      "drop": "2018-zhu-shuai-century-chinese-design-research-term-684",
-      "type": "term",
-      "base": "设计文化"
-    },
-    {
-      "keep": "culture-of-design",
-      "drop": "design-culture",
-      "type": "term",
-      "base": "设计文化"
-    },
-    {
-      "keep": "advertising",
-      "drop": "ch11-term-013",
-      "type": "term",
-      "base": "广告"
-    },
-    {
-      "keep": "art-director",
-      "drop": "ch29-term-289",
-      "type": "term",
-      "base": "艺术总监"
-    },
-    {
-      "keep": "biographies-of-things",
-      "drop": "biography-of-things",
-      "type": "term",
-      "base": "物的传记"
-    },
-    {
-      "keep": "canonisation",
-      "drop": "canonization",
-      "type": "term",
-      "base": "经典化"
-    },
-    {
-      "keep": "capitalism",
-      "drop": "ch08-term-285",
-      "type": "term",
-      "base": "资本主义"
-    },
-    {
-      "keep": "ch08-term-279",
-      "drop": "ch37-term-838",
-      "type": "term",
-      "base": "大规模生产"
-    },
-    {
-      "keep": "standardization",
-      "drop": "ch08-term-282",
-      "type": "term",
-      "base": "标准化"
-    },
-    {
-      "keep": "standardization",
-      "drop": "ch11-term-019",
-      "type": "term",
-      "base": "标准化"
-    },
-    {
-      "keep": "standardization",
-      "drop": "ch25-term-305",
-      "type": "term",
-      "base": "标准化"
-    },
-    {
-      "keep": "standardization",
-      "drop": "ch37-term-837",
-      "type": "term",
-      "base": "标准化"
-    },
-    {
-      "keep": "middle-class",
-      "drop": "ch08-term-288",
-      "type": "term",
-      "base": "中产阶级"
-    },
-    {
-      "keep": "ch08-term-289",
-      "drop": "ch11-term-039",
-      "type": "term",
-      "base": "专利"
-    },
-    {
-      "keep": "ch08-term-318",
-      "drop": "ch25-term-299",
-      "type": "term",
-      "base": "无衬线字体"
-    },
-    {
-      "keep": "ch08-term-339",
-      "drop": "ch29-term-280",
-      "type": "term",
-      "base": "收割机"
-    },
-    {
-      "keep": "ch08-term-342",
-      "drop": "ch37-term-874",
-      "type": "term",
-      "base": "步枪"
-    },
-    {
-      "keep": "ch08-term-351",
-      "drop": "ch12-term-300",
-      "type": "term",
-      "base": "建筑师"
-    },
-    {
-      "keep": "designer",
-      "drop": "ch08-term-353",
-      "type": "term",
-      "base": "设计师"
-    },
-    {
-      "keep": "designer",
-      "drop": "ch12-term-299",
-      "type": "term",
-      "base": "设计师"
-    },
-    {
-      "keep": "ukiyo-e",
-      "drop": "ch11-term-001",
-      "type": "term",
-      "base": "浮世绘"
-    },
-    {
-      "keep": "industrial-arts",
-      "drop": "ch11-term-006",
-      "type": "term",
-      "base": "工业艺术"
-    },
-    {
-      "keep": "ch11-term-008",
-      "drop": "ch12-term-280",
-      "type": "term",
-      "base": "民族风格"
-    },
-    {
-      "keep": "poster",
-      "drop": "ch11-term-011",
-      "type": "term",
-      "base": "海报"
-    },
-    {
-      "keep": "poster",
-      "drop": "ch12-term-291",
-      "type": "term",
-      "base": "海报"
-    },
-    {
-      "keep": "poster",
-      "drop": "ch19-term-152",
-      "type": "term",
-      "base": "海报"
-    },
-    {
-      "keep": "poster",
-      "drop": "ch29-term-241",
-      "type": "term",
-      "base": "海报"
-    },
-    {
-      "keep": "poster",
-      "drop": "ch37-term-913",
-      "type": "term",
-      "base": "海报"
-    },
-    {
-      "keep": "typography",
-      "drop": "ch11-term-014",
-      "type": "term",
-      "base": "字体排印"
-    },
-    {
-      "keep": "ch11-term-035",
-      "drop": "ch29-term-276",
-      "type": "term",
-      "base": "打字机"
-    },
-    {
-      "keep": "photography-2",
-      "drop": "ch11-term-037",
-      "type": "term",
-      "base": "摄影"
-    },
-    {
-      "keep": "ch11-term-040",
-      "drop": "ch25-term-316",
-      "type": "term",
-      "base": "百货商店"
-    },
-    {
-      "keep": "socialism",
-      "drop": "ch11-term-042",
-      "type": "term",
-      "base": "社会主义"
-    },
-    {
-      "keep": "socialism",
-      "drop": "ch20-term-081",
-      "type": "term",
-      "base": "社会主义"
-    },
-    {
-      "keep": "functionalism-2",
-      "drop": "ch12-term-273",
-      "type": "term",
-      "base": "功能主义"
-    },
-    {
-      "keep": "nationalism",
-      "drop": "ch12-term-281",
-      "type": "term",
-      "base": "民族主义"
-    },
-    {
-      "keep": "nationalism",
-      "drop": "ch19-term-156",
-      "type": "term",
-      "base": "民族主义"
-    },
-    {
-      "keep": "nationalism",
-      "drop": "ch25-term-286",
-      "type": "term",
-      "base": "民族主义"
-    },
-    {
-      "keep": "nationalism",
-      "drop": "ch29-term-228",
-      "type": "term",
-      "base": "民族主义"
-    },
-    {
-      "keep": "modernity",
-      "drop": "ch12-term-282",
-      "type": "term",
-      "base": "现代性"
-    },
-    {
-      "keep": "craftsman",
-      "drop": "ch12-term-301",
-      "type": "term",
-      "base": "工匠"
-    },
-    {
-      "keep": "ch19-term-125",
-      "drop": "ch37-term-832",
-      "type": "term",
-      "base": "宣传"
-    },
-    {
-      "keep": "ch19-term-127",
-      "drop": "ch37-term-876",
-      "type": "term",
-      "base": "机枪"
-    },
-    {
-      "keep": "ch19-term-128",
-      "drop": "ch37-term-868",
-      "type": "term",
-      "base": "坦克"
-    },
-    {
-      "keep": "ch19-term-129",
-      "drop": "ch37-term-897",
-      "type": "term",
-      "base": "潜艇"
-    },
-    {
-      "keep": "ch19-term-130",
-      "drop": "ch37-term-881",
-      "type": "term",
-      "base": "鱼雷"
-    },
-    {
-      "keep": "ch19-term-131",
-      "drop": "ch37-term-883",
-      "type": "term",
-      "base": "深水炸弹"
-    },
-    {
-      "keep": "ch19-term-132",
-      "drop": "ch37-term-882",
-      "type": "term",
-      "base": "地雷"
-    },
-    {
-      "keep": "ch19-term-135",
-      "drop": "ch37-term-884",
-      "type": "term",
-      "base": "高射炮"
-    },
-    {
-      "keep": "ch19-term-137",
-      "drop": "ch29-term-273",
-      "type": "term",
-      "base": "飞机"
-    },
-    {
-      "keep": "ch19-term-139",
-      "drop": "ch37-term-893",
-      "type": "term",
-      "base": "单翼机"
-    },
-    {
-      "keep": "ch19-term-145",
-      "drop": "ch37-term-903",
-      "type": "term",
-      "base": "铝合金"
-    },
-    {
-      "keep": "roman-alphabet",
-      "drop": "ch19-term-150",
-      "type": "term",
-      "base": "罗马字母"
-    },
-    {
-      "keep": "sachplakat",
-      "drop": "ch19-term-151",
-      "type": "term",
-      "base": "适当的海报派"
-    },
-    {
-      "keep": "ch19-term-154",
-      "drop": "ch37-term-922",
-      "type": "term",
-      "base": "山姆大叔"
-    },
-    {
-      "keep": "ch19-term-157",
-      "drop": "ch37-term-836",
-      "type": "term",
-      "base": "战争债券"
-    },
-    {
-      "keep": "ch20-term-066",
-      "drop": "ch25-term-285",
-      "type": "term",
-      "base": "先锋派"
-    },
-    {
-      "keep": "ch20-term-071",
-      "drop": "ch37-term-914",
-      "type": "term",
-      "base": "宣传海报"
-    },
-    {
-      "keep": "ch20-term-072",
-      "drop": "ch29-term-242",
-      "type": "term",
-      "base": "电影海报"
-    },
-    {
-      "keep": "communism",
-      "drop": "ch20-term-080",
-      "type": "term",
-      "base": "共产主义"
-    },
-    {
-      "keep": "ch20-term-084",
-      "drop": "ch29-term-239",
-      "type": "term",
-      "base": "国有化"
-    },
-    {
-      "keep": "new-economic-policy",
-      "drop": "ch20-term-085",
-      "type": "term",
-      "base": "新经济政策"
-    },
-    {
-      "keep": "war-communism-2",
-      "drop": "ch20-term-086",
-      "type": "term",
-      "base": "战时共产主义"
-    },
-    {
-      "keep": "industrial-design-2",
-      "drop": "ch20-term-095",
-      "type": "term",
-      "base": "工业设计"
-    },
-    {
-      "keep": "graphic-design-2",
-      "drop": "ch20-term-096",
-      "type": "term",
-      "base": "平面设计"
-    },
-    {
-      "keep": "stage-design-2",
-      "drop": "ch20-term-098",
-      "type": "term",
-      "base": "舞台设计"
-    },
-    {
-      "keep": "photomontage",
-      "drop": "ch20-term-103",
-      "type": "term",
-      "base": "蒙太奇"
-    },
-    {
-      "keep": "photomontage",
-      "drop": "montage",
-      "type": "term",
-      "base": "蒙太奇"
-    },
-    {
-      "keep": "ch20-term-112",
-      "drop": "ch29-term-267",
-      "type": "term",
-      "base": "拖拉机"
-    },
-    {
-      "keep": "mass-production",
-      "drop": "ch25-term-306",
-      "type": "term",
-      "base": "批量生产"
-    },
-    {
-      "keep": "tubular-steel-furniture",
-      "drop": "ch25-term-311",
-      "type": "term",
-      "base": "钢管家具"
-    },
-    {
-      "keep": "curtain-wall-2",
-      "drop": "ch25-term-315",
-      "type": "term",
-      "base": "玻璃幕墙"
-    },
-    {
-      "keep": "reinforced-concrete",
-      "drop": "ch25-term-321",
-      "type": "term",
-      "base": "钢筋混凝土"
-    },
-    {
-      "keep": "ch25-term-324",
-      "drop": "ch37-term-905",
-      "type": "term",
-      "base": "胶合板"
-    },
-    {
-      "keep": "ch25-term-344",
-      "drop": "ch29-term-290",
-      "type": "term",
-      "base": "平面设计师"
-    },
-    {
-      "keep": "industrial-designer",
-      "drop": "ch25-term-345",
-      "type": "term",
-      "base": "工业设计师"
-    },
-    {
-      "keep": "interior-design-2",
-      "drop": "ch29-term-232",
-      "type": "term",
-      "base": "室内设计"
-    },
-    {
-      "keep": "ch29-term-274",
-      "drop": "ch37-term-891",
-      "type": "term",
-      "base": "滑翔机"
-    },
-    {
-      "keep": "operations-research",
-      "drop": "ch37-term-840",
-      "type": "term",
-      "base": "运筹学"
-    },
-    {
-      "keep": "fascism",
-      "drop": "ch37-term-852",
-      "type": "term",
-      "base": "法西斯主义"
-    },
-    {
-      "keep": "plastics",
-      "drop": "ch37-term-908",
-      "type": "term",
-      "base": "塑料"
-    },
-    {
-      "keep": "decorative-arts",
-      "drop": "decorative-art",
-      "type": "term",
-      "base": "装饰艺术"
-    },
-    {
-      "keep": "design-epistemology",
-      "drop": "epistemology-of-design",
-      "type": "term",
-      "base": "设计认识论"
-    },
-    {
-      "keep": "globalization",
-      "drop": "globalisation",
-      "type": "term",
-      "base": "全球化"
-    },
-    {
-      "keep": "institution",
-      "drop": "ibm-2",
-      "type": "term",
-      "base": "institution"
-    },
-    {
-      "keep": "machine-aesthetics",
-      "drop": "machine-aesthetics-2",
-      "type": "term",
-      "base": "机器美学"
-    },
-    {
-      "keep": "eames-lounge-chair",
-      "drop": "2002-wang-shouzhi-history-of-modern-design-work-2070",
+      "keep": "sydney-opera-house",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-work-2063",
       "type": "work",
-      "base": "伊姆斯躺椅"
+      "base": "悉尼歌剧院"
     },
     {
-      "keep": "crystal-palace",
-      "drop": "ch08-work-243",
+      "keep": "world-trade-center",
+      "drop": "2002-wang-shouzhi-history-of-modern-design-work-2705",
       "type": "work",
-      "base": "水晶宫"
+      "base": "纽约世界贸易中心"
     },
     {
-      "keep": "paris-metro-entrances",
-      "drop": "ch12-work-140",
+      "keep": "behrens-electric-kettle",
+      "drop": "aeg-kettle",
       "type": "work",
-      "base": "巴黎地铁入口"
+      "base": "贝伦斯电水壶"
     },
     {
-      "keep": "new-york-crystal-palace",
-      "drop": "ch13-work-341",
+      "keep": "eiffel-tower",
+      "drop": "ch37-work-766",
       "type": "work",
-      "base": "纽约水晶宫"
+      "base": "埃菲尔铁塔"
     },
     {
-      "keep": "chrysler-building",
-      "drop": "ch28-work-483",
+      "keep": "ronchamp-chapel",
+      "drop": "notre-dame-du-haut",
       "type": "work",
-      "base": "克莱斯勒大厦"
+      "base": "朗香教堂"
     },
     {
-      "keep": "johnston-railway-type",
-      "drop": "johnston-railway-type-2",
+      "keep": "ronchamp-chapel",
+      "drop": "ronchamp-2",
       "type": "work",
-      "base": "铁路体"
+      "base": "朗香教堂"
+    },
+    {
+      "keep": "unite-d-habitation-2",
+      "drop": "unite-d-habitation",
+      "type": "work",
+      "base": "马赛公寓"
     }
   ]
 }

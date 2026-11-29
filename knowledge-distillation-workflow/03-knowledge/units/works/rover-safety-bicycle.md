@@ -36,7 +36,7 @@ relations:
   relation_type: created_by
   note: 由斯塔里设计
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 自行车革命是19世纪晚期英国批量制造消费品的代表
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
@@ -68,7 +68,7 @@ name_zh: “安全漫游者”自行车
 ## 相关知识元
 
 - [约翰·肯普·斯塔里（John Kemp Starley）](../persons/john-kemp-starley.md)（创作者：由斯塔里设计）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：自行车革命是19世纪晚期英国批量制造消费品的代表）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：自行车革命是19世纪晚期英国批量制造消费品的代表）
 
 ## 验证状态
 

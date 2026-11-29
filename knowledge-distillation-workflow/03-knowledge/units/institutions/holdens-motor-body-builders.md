@@ -36,7 +36,7 @@ relations:
   relation_type: located_at
   note: 在澳大利亚为多家汽车公司制造车身
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 率先以美国式流水线取代需娴熟技艺的车身制造
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
@@ -69,7 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [澳大利亚（Australia）](../places/australia.md)（位于：在澳大利亚为多家汽车公司制造车身）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：率先以美国式流水线取代需娴熟技艺的车身制造）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：率先以美国式流水线取代需娴熟技艺的车身制造）
 
 ## 验证状态
 

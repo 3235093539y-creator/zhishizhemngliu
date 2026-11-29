@@ -35,6 +35,10 @@ tags:
 - 第7章
 - 第10章
 - 第11章
+- 第59篇
+- 第60篇
+- 第77篇
+- 第17篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第17章。
   location: 第17章（分析文档 §15.1/§15.2；原文定位待补）
@@ -155,28 +159,65 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1822-1822）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1898-1898）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2911-2917）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2451-2455）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 17
+source_count: 21
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 5
 evidence_status: source_backed
+relations: []
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 标准化生产（2006-li-yanzu-foreign-design-classics-vol1-procedure-790）
+- 2006-li-yanzu-foreign-design-classics-vol1-procedure-790
 ---
 
 ## 描述
 
-标准化生产按边界例举的主类型判为 `procedure`（`production_system`）。
-判定依据：流程
-例举表归属：`procedure`（production_system）
+以标准形式批量制造
 
 ## 核心内容
 
 - **sub_type**: production_system
 - **chapter**: 第 17、21、4、11、23、24、27、37、31 章
 - **evidence**: 第 17、21、4、11、23、24、27、37、31 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: production_system
+- **chapter**: 第 17、21、4、11、23、24、27、37、31 章
+- **evidence**: 第 17、21、4、11、23、24、27、37、31 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: procedure
+- **报告判定**: procedure（production_system）
+- **章节**: 第17篇 工业美学及其在法国的影响
 
 ## 在层级体系中的位置
 
@@ -209,3 +250,4 @@ evidence_status: source_backed
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第31章。
 17. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+20. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

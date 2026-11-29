@@ -36,7 +36,7 @@ relations:
   relation_type: associated_person
   note: 出席开幕式并支持其办学方向
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 以力学与工业化课程回应国家工业化诉求
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -69,7 +69,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [埃莱夫塞里奥斯·韦尼泽洛斯（Eleuthérios Venizélos）](../persons/eleftherios-venizelos.md)（相关人物：出席开幕式并支持其办学方向）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：以力学与工业化课程回应国家工业化诉求）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以力学与工业化课程回应国家工业化诉求）
 
 ## 验证状态
 

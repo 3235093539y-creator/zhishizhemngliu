@@ -10,6 +10,7 @@ tags:
 - school
 - design_school
 - 第4章
+- 第86篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），主编序与作者序。
   location: 主编序与作者序（行 3-6）
@@ -39,14 +40,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 4062-4062）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -71,6 +79,8 @@ aliases:
 - 2002-wang-shouzhi-history-of-modern-design-institution-107
 - 中央工艺美术学院（2018-zhu-shuai-century-chinese-design-research-institution-066）
 - 2018-zhu-shuai-century-chinese-design-research-institution-066
+- 中央工艺美术学院（2006-li-yanzu-foreign-design-classics-vol2-institution-1437）
+- 2006-li-yanzu-foreign-design-classics-vol2-institution-1437
 ---
 
 ## 描述
@@ -96,6 +106,25 @@ aliases:
 - **类型**: institution
 - **报告判定**: institution（design_school）
 - **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **原文别名**: 原文未载英文
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **institution_type**: 高等院校
+- **location**: 北京（据序文语境推断）
+- **原文别名**: 原文未载英文
+- **报告判定**: institution（school）
+- **章节**: 第1章 现代设计和现代设计教育
+- **类型**: institution
+- **报告判定**: institution（design_school）
+- **章节**: 第1章 早期中国设计实践与设计学术史的滥觞
+- **原文别名**: 现清华大学美术学院
+- **章节**: 第86篇 21 世纪设计教育之展望
 
 ## 在层级体系中的位置
 

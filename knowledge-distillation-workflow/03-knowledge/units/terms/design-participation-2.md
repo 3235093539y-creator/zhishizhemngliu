@@ -16,13 +16,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: design participation
 name_zh: 设计参与
 translation_status: source_established
+disambiguation: 同名异指：设计参与：出版物 vs 概念；对应卡见 design-participation。
 ---
 
 ## 描述

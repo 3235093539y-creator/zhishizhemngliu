@@ -36,7 +36,7 @@ relations:
   relation_type: instantiates
   note: 陶瓷模块组合与团队组织是模块化生产的早期典型
   evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: instantiates
   note: 短期内大规模制造“军队”，管理技术近似工厂
   evidence: 来源：第5章 亚洲、非洲和美洲（2020-margolin-whd1-ch05-asia-africa-americas）
@@ -73,7 +73,7 @@ verification_level: L1
 ## 相关知识元
 
 - [模块化生产（Modular production）](../procedures/modular-production.md)（体现：陶瓷模块组合与团队组织是模块化生产的早期典型）
-- [批量生产（mass production）](../terms/mass-production.md)（体现：短期内大规模制造“军队”，管理技术近似工厂）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（体现：短期内大规模制造“军队”，管理技术近似工厂）
 - [中国（China）](../places/china.md)（位于：出土于西安秦始皇陵）
 
 ## 验证状态

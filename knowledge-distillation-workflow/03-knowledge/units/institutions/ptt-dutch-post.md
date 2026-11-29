@@ -36,7 +36,7 @@ relations:
   relation_type: associated_person
   note: 1931年起为其设计摄影邮票与《PTT之书》
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以海报、宣传册与邮票构成统一的国家形象
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -73,7 +73,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [皮特·兹瓦特（Piet Zwart）](../persons/piet-zwart.md)（相关人物：1931年起为其设计摄影邮票与《PTT之书》）
-- [海报（Poster）](../terms/poster.md)（体现：以海报、宣传册与邮票构成统一的国家形象）
+- [海报（Poster）](../genres/poster-2.md)（体现：以海报、宣传册与邮票构成统一的国家形象）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（相关作品：1930年代成为“新版面”设计师的主要公共客户）
 
 ## 验证状态

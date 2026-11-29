@@ -40,7 +40,7 @@ relations:
   relation_type: associated_person
   note: 皮克任海报小组委员会负责人，并带入地铁海报经验
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 以逾600幅海报构成帝国营销的主要媒介
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
@@ -75,7 +75,7 @@ verification_level: L1
 
 - [史蒂芬·塔伦茨（Stephen Tallents）](../persons/stephen-tallents.md)（相关人物：塔伦茨任局长，领导全部媒介活动）
 - [弗兰克·皮克（Frank Pick）](../persons/frank-pick.md)（相关人物：皮克任海报小组委员会负责人，并带入地铁海报经验）
-- [海报（Poster）](../terms/poster.md)（体现：以逾600幅海报构成帝国营销的主要媒介）
+- [海报（Poster）](../genres/poster-2.md)（体现：以逾600幅海报构成帝国营销的主要媒介）
 
 ## 验证状态
 

@@ -7,6 +7,8 @@ tags:
 - 第1章
 - institution
 - company
+- 第8章
+- 第10章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1044-1044）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 5720-5720）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 7239-7239）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +54,33 @@ name_original: Honda
 language_original: en
 name_zh: 本田汽车公司
 translation_status: source_established
+aliases:
+- 本田摩托车公司（Honda）
+- Honda
+- 本田公司（Honda）
 ---
 
 ## 描述
 
-日本汽车企业；大企业设计部门
+日本摩托车与汽车企业
 
 ## 核心内容
 
 - **原文别名**: Honda
 - **报告判定**: institution（company）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Honda
+- **报告判定**: institution（company）
+- **章节**: 第1章 现代设计和现代设计教育
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Honda
+- **报告判定**: institution（company）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Honda
+- **报告判定**: institution（company）
+- **章节**: 第1章 现代设计和现代设计教育
+- **章节**: 第8章 现代设计的职业化和制度化
+- **章节**: 第10章 世界现代设计（一）
 
 ## 在层级体系中的位置
 

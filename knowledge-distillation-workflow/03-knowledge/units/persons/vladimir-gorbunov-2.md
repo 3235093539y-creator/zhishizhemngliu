@@ -1,6 +1,6 @@
 ---
 title: 米哈伊尔·古德科夫（Vladimir Gorbunov）
-name_en: Vladimir Gorbunov
+name_en: Mikhail Gukov
 type: person
 sub_type: other
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

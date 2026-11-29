@@ -46,7 +46,7 @@ topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: term_anchor
 relations:
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: variant_of
   note: 日历海报这一海报类型变体
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
@@ -84,7 +84,7 @@ translation_status: original
 
 ## 相关知识元
 
-- [海报（Poster）](../terms/poster.md)（变体于：日历海报这一海报类型变体）
+- [海报（Poster）](../genres/poster-2.md)（变体于：日历海报这一海报类型变体）
 - [周慕桥（Zhou Muqiao）](../persons/zhou-muqiao.md)（推广者：周慕桥被视为第一位月份牌艺术家）
 - [上海（Shanghai）](../places/shanghai.md)（主办方：上海为月份牌广告业中心）
 

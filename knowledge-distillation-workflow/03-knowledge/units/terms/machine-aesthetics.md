@@ -9,6 +9,8 @@ tags:
 - 第2章
 - term
 - concept
+- 第48篇
+- 第69篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 7-8）
@@ -24,14 +26,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 924-932）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2349-2351）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: 2026-11-26
 review_due: '2027-11-10'
-version: 6
+version: 7
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -40,8 +56,10 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: term_anchor
+- topic: topics/industrial-production-and-craft.md
+  role: term_anchor
 relations:
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: overlaps_with
   note: 与批量生产效率改进相伴的英国产品美学
   evidence: 来源：导论（2020-margolin-whd2-introduction）
@@ -78,12 +96,11 @@ aliases:
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-under-political-economy.md（term_anchor）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [批量生产（mass production）](../terms/mass-production.md)（交叠于：与批量生产效率改进相伴的英国产品美学）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（交叠于：与批量生产效率改进相伴的英国产品美学）
 
 ## 验证状态
 
@@ -100,3 +117,4 @@ aliases:
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
+4. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

@@ -66,13 +66,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-26'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: 2026-11-26
 review_due: '2027-11-10'
-version: 9
+version: 10
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -90,7 +90,7 @@ relations:
   relation_type: associated_person
   note: 民主政权最大竞争对手，1933.1.30成为共和国首脑
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 包豪斯兴衰与共和国相始终（1919—1933），1933年8月被迫关闭
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -100,6 +100,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 魏玛共和国（ch37-polity-1076）
 - ch37-polity-1076
+disambiguation: 同名异指：本卡为 魏玛共和国（Weimar Republic）；同组另有 weimar-republic-2（魏玛共和国时期（Weimar Republic）），不是同一对象。
 ---
 
 ## 描述
@@ -132,7 +133,7 @@ aliases:
 
 - [第一次世界大战（First World War）](../events/world-war-i.md)（派生于：德国战败终结君主政权，社会民主党1918.11.9宣布共和）
 - [阿道夫·希特勒（Adolf Hitler）](../persons/adolf-hitler.md)（相关人物：民主政权最大竞争对手，1933.1.30成为共和国首脑）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：包豪斯兴衰与共和国相始终（1919—1933），1933年8月被迫关闭）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：包豪斯兴衰与共和国相始终（1919—1933），1933年8月被迫关闭）
 
 ## 验证状态
 

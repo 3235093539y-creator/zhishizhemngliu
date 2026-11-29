@@ -9,6 +9,7 @@ tags:
 - other
 - 第8章
 - style
+- 第34篇
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1585-1585）
@@ -24,14 +25,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md
     chapter_id: ch08-industrial-revolution
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 4032-4032）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -46,11 +54,13 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 浪漫主义（ch08-movement-467）
 - ch08-movement-467
+- 浪漫主义（Romanticism）
+- Romanticism
 ---
 
 ## 描述
 
-term 组表：时期/风格
+时代风格
 
 ## 核心内容
 
@@ -63,6 +73,18 @@ term 组表：时期/风格
 - **类型**: movement
 - **报告判定**: style
 - **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Romanticism
+- **报告判定**: movement（style）
+- **章节**: 第34篇 产品·形态·历史
 
 ## 在层级体系中的位置
 

@@ -7,9 +7,17 @@ tags:
 - 第9章
 - publication
 - monograph
+- 第1章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 6797-6797）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 685-685）
   evidence_ref:
     doc_id: 2002-wang-shouzhi-history-of-modern-design
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
@@ -19,10 +27,10 @@ created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -45,17 +53,25 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Taurus
 language_original: en
 name_zh: 《金牛——挽救了福特公司的汽车的开发制造》
+aliases:
+- 《金牛——挽救了福特公司的汽车》（Taurus）
+- Taurus
 ---
 
 ## 描述
 
-陶伯著，福特金牛个案研究
+艾里克·陶伯，1991
 
 ## 核心内容
 
 - **原文别名**: Taurus, The Making of the Car that Saved Ford，1991
 - **报告判定**: publication（monograph）
 - **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Taurus, The Making of the Car that Saved Ford，1991
+- **报告判定**: publication（monograph）
+- **章节**: 第9章 丰裕社会与国际主义风格
+- **原文别名**: Taurus: The Making of the Car that Saved Ford
+- **章节**: 第1章 现代设计和现代设计教育
 
 ## 在层级体系中的位置
 

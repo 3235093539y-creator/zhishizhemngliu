@@ -10,6 +10,8 @@ tags:
 - 设计美学（Aesthetics）
 - term
 - ideology
+- 第36篇
+- school_of_thought
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 111-111）
@@ -25,14 +27,21 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 4219-4219）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -44,17 +53,28 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
+term_original: feminism
+name_zh: 女性主义
+translation_status: source_established
+aliases:
+- feminism
 ---
 
 ## 描述
 
-学术与政治思潮
+分析与批判父权制的方法
 
 ## 核心内容
 
 - **原文别名**: feminist scholarship; feminist scholars
 - **报告判定**: movement（ideology，候选）
 - **来源**: 正文 L111
+- **原文别名**: feminist scholarship; feminist scholars
+- **报告判定**: movement（ideology，候选）
+- **来源**: 正文 L111
+- **原文别名**: feminism
+- **报告判定**: term（ideology）
+- **章节**: 第36篇 父权制的产物：一种关于妇女和设计的女性主义分析
 
 ## 在层级体系中的位置
 
@@ -79,3 +99,4 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 
 1. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 2. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+3. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。

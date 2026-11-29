@@ -7,6 +7,7 @@ tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - institution
 - association
+- 第81篇
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -16,14 +17,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3641-3641）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -39,17 +47,25 @@ name_original: Nihon Dezain Gakkai
 language_original: en
 name_zh: 日本设计学会
 translation_status: source_established
+aliases:
+- 日本设计学会（2006-li-yanzu-foreign-design-classics-vol2-institution-1334）
+- 2006-li-yanzu-foreign-design-classics-vol2-institution-1334
 ---
 
 ## 描述
 
-日本设计学术团体，1954 成立
+鲍威尔任职执委会
 
 ## 核心内容
 
 - **原文别名**: Nihon Dezain Gakkai；The Japan Society for the Science of Design
 - **报告判定**: institution（association）
 - **来源**: 正文 L107
+- **原文别名**: Nihon Dezain Gakkai；The Japan Society for the Science of Design
+- **报告判定**: institution（association）
+- **来源**: 正文 L107
+- **类型**: institution
+- **章节**: 第81篇 设计管理的发展框架
 
 ## 在层级体系中的位置
 

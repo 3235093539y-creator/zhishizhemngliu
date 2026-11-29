@@ -53,7 +53,7 @@ relations:
   relation_type: associated_person
   note: 科格为其设计两大餐具系列
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: associated_work
   note: 以低价量产餐具服务大众市场
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
@@ -84,7 +84,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [威廉·科格（Wilhelm Käge）](../persons/wilhelm-kage.md)（相关人物：科格为其设计两大餐具系列）
-- [批量生产（mass production）](../terms/mass-production.md)（相关作品：以低价量产餐具服务大众市场）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以低价量产餐具服务大众市场）
 
 ## 验证状态
 

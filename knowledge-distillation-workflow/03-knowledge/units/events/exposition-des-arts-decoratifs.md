@@ -7,6 +7,7 @@ tags:
 - 第4章
 - event
 - exhibition
+- 第5章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2602-2602）
@@ -22,14 +23,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3255-3255）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 3744-3744）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -41,17 +56,24 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+aliases:
+- 1925 年巴黎“装饰艺术”大展（Exposition des Arts Decoratifs）
+- Exposition des Arts Decoratifs
 ---
 
 ## 描述
 
-装饰艺术运动得名的大型展览
+装饰艺术运动得名展
 
 ## 核心内容
 
 - **原文别名**: Exposition des Arts Decoratifs
 - **报告判定**: event（exhibition）
 - **章节**: 第4章 “装饰艺术”运动
+- **原文别名**: Exposition des Arts Decoratifs
+- **报告判定**: event（exhibition）
+- **章节**: 第4章 “装饰艺术”运动
+- **章节**: 第5章 现代主义设计的萌起
 
 ## 在层级体系中的位置
 

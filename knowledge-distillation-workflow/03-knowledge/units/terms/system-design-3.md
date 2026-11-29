@@ -11,6 +11,7 @@ tags:
 - 第1章
 - procedure
 - design_method
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5714-5714）
@@ -40,7 +41,7 @@ consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -57,11 +58,12 @@ name_zh: 系统设计
 translation_status: source_established
 aliases:
 - system design
+- 系统设计方法（system design）
 ---
 
 ## 描述
 
-乌尔姆与布劳恩的设计方法
+乌尔姆发展出的方法体系
 
 ## 核心内容
 
@@ -73,6 +75,15 @@ aliases:
 - **章节**: 第8章 现代设计的职业化和制度化
 - **报告判定**: procedure（design_method）
 - **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: system design
+- **报告判定**: term（principle）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: system design
+- **报告判定**: term（principle）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: procedure（design_method）
+- **章节**: 第1章 现代设计和现代设计教育
+- **报告判定**: term（concept）
 
 ## 在层级体系中的位置
 

@@ -38,7 +38,7 @@ relations:
   relation_type: uses_procedure
   note: 以照片合成与喷枪制作政治海报
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/poster.md
+- target: genres/poster-2.md
   relation_type: instantiates
   note: 内战共和党宣传海报的主要作者之一
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -71,7 +71,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [蒙太奇（photomontage）](../terms/photomontage.md)（使用方法：以照片合成与喷枪制作政治海报）
-- [海报（Poster）](../terms/poster.md)（体现：内战共和党宣传海报的主要作者之一）
+- [海报（Poster）](../genres/poster-2.md)（体现：内战共和党宣传海报的主要作者之一）
 
 ## 验证状态
 

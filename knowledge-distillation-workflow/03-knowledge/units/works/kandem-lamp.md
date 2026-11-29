@@ -36,7 +36,7 @@ relations:
   relation_type: created_by
   note: 布兰德设计
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: institutions/bauhaus.md
+- target: movements/bauhaus-6.md
   relation_type: associated_institution
   note: 金属工作室产出并由厂商投产
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -68,7 +68,7 @@ name_zh: 康登床头灯
 ## 相关知识元
 
 - [玛瑞安·布兰德（Marianne Brandt）](../persons/marianne-brandt.md)（创作者：布兰德设计）
-- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：金属工作室产出并由厂商投产）
+- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：金属工作室产出并由厂商投产）
 
 ## 验证状态
 

@@ -76,7 +76,7 @@ relations:
   relation_type: associated_work
   note: 清代青花瓷广泛流行于欧洲
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
-- target: terms/mass-production.md
+- target: procedures/mass-production-2.md
   relation_type: uses_procedure
   note: 清代陶瓷工匠建成精细的生产流水线
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
@@ -148,7 +148,7 @@ disambiguation: 原文兼涉中华民国；本卡以清帝国为主，中华民�
 ## 相关知识元
 
 - [青花瓷（Blue-and-white porcelain）](../terms/blue-and-white-porcelain.md)（相关作品：清代青花瓷广泛流行于欧洲）
-- [批量生产（mass production）](../terms/mass-production.md)（使用方法：清代陶瓷工匠建成精细的生产流水线）
+- [批量生产（mass production）](../procedures/mass-production-2.md)（使用方法：清代陶瓷工匠建成精细的生产流水线）
 
 ## 验证状态
 

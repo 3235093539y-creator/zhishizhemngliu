@@ -14,6 +14,11 @@ tags:
 - 第10章
 - 第36章
 - era
+- 第67篇
+- 第68篇
+- 第29篇
+- 第46篇
+- 第59篇
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 217-217）
@@ -78,14 +83,49 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2241-2241）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2281-2281）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3614-3614）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 710-710）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1822-1822）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 14
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -100,11 +140,13 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 aliases:
 - 战后时期（ch36-period-649）
 - ch36-period-649
+- 战后时期（postwar）
+- postwar
 ---
 
 ## 描述
 
-term 组表：分期
+物资、政治、文化所剩无几
 
 ## 核心内容
 
@@ -117,6 +159,38 @@ term 组表：分期
 - **类型**: period
 - **报告判定**: era
 - **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: postwar
+- **章节**: 第67篇 从大众品位到大众风格（节选）
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **原文别名**: post-war
+- **报告判定**: period（postwar）
+- **来源**: 正文 L217
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: postwar
+- **章节**: 第67篇 从大众品位到大众风格（节选）
+- **章节**: 第29篇 包豪斯与乌尔姆
 
 ## 在层级体系中的位置
 

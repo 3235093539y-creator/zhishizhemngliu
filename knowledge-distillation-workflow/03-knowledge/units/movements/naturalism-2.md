@@ -2,13 +2,15 @@
 title: 自然主义（Naturalism）
 name_en: Naturalism
 type: movement
-sub_type: style
+sub_type: style+concept
 tags:
 - 第2章
 - movement
 - style
 - 第3章
 - 第4章
+- term
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1779-1779）
@@ -32,13 +34,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -50,17 +52,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: naturalism
+name_zh: 自然主义
+translation_status: source_established
+aliases:
+- 自然主义（naturalism）
+- naturalism
+disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-工艺美术运动装饰取向
+装饰与设计取向
 
 ## 核心内容
 
 - **原文别名**: Naturalism
 - **报告判定**: movement（style）
 - **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Naturalism
+- **报告判定**: movement（style）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: naturalism
+- **报告判定**: term（concept）
 
 ## 在层级体系中的位置
 

@@ -2,11 +2,13 @@
 title: 第一个五年计划时期（First Five-Year Plan）
 name_en: First Five-Year Plan
 type: period
-sub_type: era
+sub_type: era+concept
 tags:
 - 第5章
 - period
 - era
+- term
+- policy
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3746-3746）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +36,28 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: First Five-Year Plan
+name_zh: 第一个五年计划
+translation_status: source_established
+aliases:
+- 第一个五年计划（First Five-Year Plan）
+- First Five-Year Plan
+disambiguation: 保留主类 period；原 term 小类 concept 已并入本卡。
 ---
 
 ## 描述
 
-斯大林工业化阶段
+斯大林 1928—1932 年工业化计划
 
 ## 核心内容
 
 - **原文别名**: First Five-Year Plan, 1928—1932
 - **报告判定**: period（era）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: First Five-Year Plan, 1928—1932
+- **报告判定**: period（era）
+- **章节**: 第5章 现代主义设计的萌起
+- **报告判定**: term（policy）
 
 ## 在层级体系中的位置
 

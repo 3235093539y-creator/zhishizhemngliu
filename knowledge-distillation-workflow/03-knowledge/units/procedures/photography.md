@@ -18,7 +18,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: procedure
 hierarchy_scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 C.1（材料、工具与制作技术）为次要分析轴。
-sub_type: craft
+sub_type: craft+concept
 tags:
 - 待人工统一口径
 - 边界例举
@@ -30,6 +30,11 @@ tags:
 - 第6章
 - 第3章
 - photographic_technique
+- term
+- discipline
+- technology；意大利画报中异军突起
+- 第29篇
+- 第78篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -94,16 +99,37 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第11章 博览会时代：英国之外的欧洲（1830—1900）。
+  location: 第11章 博览会时代：英国之外的欧洲（1830—1900）（行 235-235）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch11-exhibition-era-europe
+    source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
+    chapter_id: ch11-exhibition-era-europe
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3700-3700）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3084-3094）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 12
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 9
 evidence_status: source_backed
-disambiguation: procedure / term
+disambiguation: 保留主类 procedure；原 term 小类 concept 已并入本卡。
 relations:
 - target: persons/e-mcknight-kauffer.md
   relation_type: procedure_used_by
@@ -121,11 +147,18 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 摄影（2018-zhu-shuai-century-chinese-design-research-procedure-492）
 - 2018-zhu-shuai-century-chinese-design-research-procedure-492
+- 摄影（ch11-term-037）
+- ch11-term-037
+- 摄影（photography）
+- photography
+term_original: photography
+name_zh: 摄影
+translation_status: source_established
 ---
 
 ## 描述
 
-拍摄行为
+生产/技术；technology；意大利画报中异军突起
 
 ## 核心内容
 
@@ -140,6 +173,24 @@ aliases:
 - **类型**: procedure
 - **报告判定**: procedure（photographic_technique）
 - **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **sub_type**: craft
+- **chapter**: 第 21、11 章
+- **evidence**: 第 21、11 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 21、11 章
+- **evidence**: 第 21、11 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **类型**: procedure
+- **报告判定**: procedure（photographic_technique）
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: photography
+- **报告判定**: term（discipline）
+- **原文别名**: photography
+- **报告判定**: term（discipline）
+- **原文别名**: 生产/技术
+- **报告判定**: technology；意大利画报中异军突起
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
 
 ## 在层级体系中的位置
 
@@ -169,3 +220,5 @@ aliases:
 3. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第23章 英国。
 5. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第24章 西欧与南欧。
 8. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+11. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+12. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。

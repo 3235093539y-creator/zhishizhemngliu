@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-29'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Nikke
 language_original: en
 name_zh: 冈山义八郎 日本毛织（Nikke）羊毛产品海报
+disambiguation: 同名异指：本卡为 冈山义八郎 日本毛织（Nikke）羊毛产品海报；同组另有 nikke（日本毛织股份有限公司（Nikke）），不是同一对象。
 ---
 
 ## 描述

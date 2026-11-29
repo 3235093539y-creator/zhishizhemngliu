@@ -7,6 +7,8 @@ tags:
 - 第8章
 - place
 - city
+- 第1章
+- 第11章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5574-5574）
@@ -22,14 +24,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 921-921）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
+- citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+  location: 王受之《世界现代设计史》（行 8401-8401）
+  evidence_ref:
+    doc_id: 2002-wang-shouzhi-history-of-modern-design
+    source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
+    chapter_id: 2002-wang-shouzhi-history-of-modern-design
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -44,17 +60,33 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Eindhoven
 name_zh: 恩多文市
 translation_status: source_established
+aliases:
+- 恩多文（Eindhoven）
+- Eindhoven
+- 埃因霍温（Eindhoven）
 ---
 
 ## 描述
 
-荷兰城市，飞利浦总部与设计中心
+荷兰城市；飞利浦公司所在地
 
 ## 核心内容
 
 - **原文别名**: Eindhoven
 - **报告判定**: place（city）
 - **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Eindhoven
+- **报告判定**: place（city）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: Eindhoven
+- **报告判定**: place（city）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Eindhoven
+- **报告判定**: place（city）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **章节**: 第1章 现代设计和现代设计教育
+- **章节**: 第11章 世界现代设计（二）
 
 ## 在层级体系中的位置
 
