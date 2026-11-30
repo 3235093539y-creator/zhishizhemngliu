@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T14:27:36",
+  "timestamp": "2026-11-30T15:18:43",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 12820,
+    "total_units": 12816,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,21 +30,21 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 12820,
-    "complete_assignments": 12820,
+    "total_units": 12816,
+    "complete_assignments": 12816,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "12820/12820",
-      "primary_dimension": "12820/12820",
-      "primary_theme": "12820/12820",
-      "topic_memberships": "12820/12820"
+      "primary_domain": "12816/12816",
+      "primary_dimension": "12816/12816",
+      "primary_theme": "12816/12816",
+      "topic_memberships": "12816/12816"
     }
   },
   "counts_by_type": {
     "persons": 3198,
     "institutions": 1726,
-    "places": 809,
-    "polities": 547,
+    "places": 806,
+    "polities": 546,
     "works": 1066,
     "publications": 1546,
     "terms": 1798,
@@ -256,10 +256,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-058.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-059.md",
         "field": "modern_name"
       },
@@ -416,10 +412,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
         "field": "modern_name"
       },
@@ -449,10 +441,6 @@
       },
       {
         "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
         "field": "modern_name"
       },
       {
@@ -3425,7 +3413,7 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 810
+    "warning_count": 807
   },
   "type_body_coverage": {
     "person": {
@@ -3451,31 +3439,31 @@
       }
     },
     "place": {
-      "total": 809,
+      "total": 806,
       "coverage": {
-        "modern_name": "7/809",
-        "historical_names": "0/809",
-        "coordinates": "0/809",
-        "spatial_scope": "7/809",
-        "administrative_context": "0/809",
-        "related_events": "0/809"
+        "modern_name": "7/806",
+        "historical_names": "0/806",
+        "coordinates": "0/806",
+        "spatial_scope": "7/806",
+        "administrative_context": "0/806",
+        "related_events": "0/806"
       }
     },
     "polity": {
-      "total": 547,
+      "total": 546,
       "coverage": {
-        "polity_type": "2/547",
-        "period_active": "2/547",
-        "capital": "1/547",
-        "territory": "1/547",
-        "government_form": "1/547",
-        "sovereignty": "0/547",
-        "ruling_house": "0/547",
-        "predecessor": "0/547",
-        "successor": "0/547",
-        "related_peoples": "0/547",
-        "related_places": "0/547",
-        "related_events": "0/547"
+        "polity_type": "2/546",
+        "period_active": "2/546",
+        "capital": "1/546",
+        "territory": "1/546",
+        "government_form": "1/546",
+        "sovereignty": "0/546",
+        "ruling_house": "0/546",
+        "predecessor": "0/546",
+        "successor": "0/546",
+        "related_peoples": "0/546",
+        "related_places": "0/546",
+        "related_events": "0/546"
       }
     },
     "work": {
@@ -4552,7 +4540,6 @@
       "places/2006-li-yanzu-foreign-design-classics-vol1-place-625.md"
     ],
     "2016-weng-zhuzhong-design-culture-place": [
-      "places/2016-weng-zhuzhong-design-culture-place-058.md",
       "places/2016-weng-zhuzhong-design-culture-place-059.md",
       "places/2016-weng-zhuzhong-design-culture-place-060.md",
       "places/2016-weng-zhuzhong-design-culture-place-061.md",
@@ -4596,7 +4583,6 @@
       "places/2018-zhu-shuai-century-chinese-design-research-place-612.md"
     ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-place": [
-      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
       "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
       "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-030.md",
       "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-031.md",
@@ -4607,7 +4593,6 @@
       "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md"
     ],
     "2021-zhang-jiwen-bauhaus-craft-taiwan-place": [
-      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
       "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-025.md",
       "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-026.md",
       "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-027.md",
@@ -8865,8 +8850,8 @@
   },
   "disambiguation": {
     "duplicate_basenames": 225,
-    "duplicates_with_disambiguation": 22,
-    "duplicates_without_disambiguation": 4749
+    "duplicates_with_disambiguation": 23,
+    "duplicates_without_disambiguation": 4745
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
@@ -8890,9 +8875,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 12819,
+    "sources_with_evidence_ref": 12815,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 12720,
+    "evidence_ref_resolvable": 12716,
     "evidence_ref_broken": 99
   },
   "claim_traceability": {
@@ -9416,17 +9401,8 @@
     ]
   },
   "rule_drift": {
-    "findings": 2,
-    "details": [
-      {
-        "issue": "script_not_in_settings",
-        "script": "05-scripts/collect_lcnaf_relations.py"
-      },
-      {
-        "issue": "script_not_in_settings",
-        "script": "05-scripts/collect_wikidata_relations.py"
-      }
-    ]
+    "findings": 0,
+    "details": []
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
@@ -9492,9 +9468,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 28929,
+    "relation_index_total": 28921,
     "explicit_relation_count": 2240,
-    "inferred_relation_count": 26689,
+    "inferred_relation_count": 26681,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -9553,22 +9529,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 12820,
+    "total_units": 12816,
     "source_count_distribution": {
-      "multi_source": 2627,
-      "single_source": 10192,
+      "multi_source": 2626,
+      "single_source": 10189,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 12814
+      "medium": 12810
     },
     "consensus_distribution": {
-      "tentative": 12820
+      "tentative": 12816
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 12707,
+      "source_backed": 12703,
       "unverified": 5
     },
     "isolated_units": {
@@ -9598,8 +9574,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 10192,
-      "tentative_units": 12820,
+      "single_source_units": 10189,
+      "tentative_units": 12816,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -9622,7 +9598,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 12820,
+    "total_files": 12816,
     "total_findings": 777
   }
 }

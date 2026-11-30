@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-30",
-  "total": 12820,
+  "total": 12816,
   "counts_by_type": {
     "carrier": 9,
     "device": 299,
@@ -11,8 +11,8 @@
     "movement": 289,
     "period": 232,
     "person": 3198,
-    "place": 809,
-    "polity": 547,
+    "place": 806,
+    "polity": 546,
     "procedure": 481,
     "publication": 1546,
     "series": 45,
@@ -39034,12 +39034,6 @@
       "title": "西之京（2006-li-yanzu-foreign-design-classics-vol1-place-625）"
     },
     {
-      "slug": "2016-weng-zhuzhong-design-culture-place-058",
-      "path": "units/places/2016-weng-zhuzhong-design-culture-place-058.md",
-      "type": "place",
-      "title": "台湾（2016-weng-zhuzhong-design-culture-place-058）"
-    },
-    {
       "slug": "2016-weng-zhuzhong-design-culture-place-059",
       "path": "units/places/2016-weng-zhuzhong-design-culture-place-059.md",
       "type": "place",
@@ -39274,12 +39268,6 @@
       "title": "欧美（2018-zhu-shuai-century-chinese-design-research-place-612）"
     },
     {
-      "slug": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-028",
-      "path": "units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
-      "type": "place",
-      "title": "台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-place-028）"
-    },
-    {
       "slug": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-029",
       "path": "units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
       "type": "place",
@@ -39326,12 +39314,6 @@
       "path": "units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md",
       "type": "place",
       "title": "大中华地区（2019-huang-jianping-bauhaus-visual-design-taiwan-place-037）"
-    },
-    {
-      "slug": "2021-zhang-jiwen-bauhaus-craft-taiwan-place-024",
-      "path": "units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
-      "type": "place",
-      "title": "台湾（2021-zhang-jiwen-bauhaus-craft-taiwan-place-024）"
     },
     {
       "slug": "2021-zhang-jiwen-bauhaus-craft-taiwan-place-025",
@@ -43856,12 +43838,6 @@
       "path": "units/polities/2018-zhu-shuai-century-chinese-design-research-polity-120.md",
       "type": "polity",
       "title": "国民政府（2018-zhu-shuai-century-chinese-design-research-polity-120）"
-    },
-    {
-      "slug": "2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038",
-      "path": "units/polities/2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038.md",
-      "type": "polity",
-      "title": "台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038）"
     },
     {
       "slug": "2021-zhang-jiwen-bauhaus-craft-taiwan-polity-032",

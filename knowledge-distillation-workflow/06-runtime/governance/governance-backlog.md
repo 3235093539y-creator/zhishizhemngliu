@@ -1,16 +1,14 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-30 14:27
+> Snapshot: 2026-11-30 15:18
 > Structural health: 93/130
-> Knowledge units: 12820
+> Knowledge units: 12816
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
 
-| ID | Issue | Scope | Status |
-|---|---|---|---|
-| P0-RULE-DRIFT | active rules differ from repository facts | 2 findings | open |
+No active items.
 
 ## System defects - P1
 
@@ -47,8 +45,8 @@
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 10192 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 12820 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 10189 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 12816 | research_debt |
 | RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)

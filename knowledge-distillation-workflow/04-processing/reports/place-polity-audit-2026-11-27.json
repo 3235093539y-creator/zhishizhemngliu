@@ -1,6 +1,6 @@
 {
   "summary": {
-    "已修正": 6
+    "已修正": 9
   },
   "groups": [
     {
@@ -13,18 +13,47 @@
           "title": "东德地区（East Germany region）",
           "en": "East Germany (region)",
           "dis": "同名异指：本卡为东德地理区域；政体见 east-germany-2。",
+          "sources": 2,
+          "relations": 0
+        }
+      ],
+      "polities": [
+        {
+          "slug": "gdr",
+          "type": "polity",
+          "title": "东德（GDR）",
+          "en": "GDR",
+          "dis": "",
+          "sources": 1,
+          "relations": 0
+        }
+      ],
+      "proper_place": true,
+      "proper_polity": true,
+      "region": true
+    },
+    {
+      "name": "乌干达",
+      "status": "已修正",
+      "places": [
+        {
+          "slug": "uganda",
+          "type": "place",
+          "title": "乌干达地区（Uganda region）",
+          "en": "Uganda (region)",
+          "dis": "同名异指：本卡为乌干达地理区域；政体见 uganda-2。",
           "sources": 1,
           "relations": 0
         }
       ],
       "polities": [
         {
-          "slug": "east-germany-2",
+          "slug": "uganda-2",
           "type": "polity",
-          "title": "东德（East Germany）",
-          "en": "East Germany",
+          "title": "乌干达（Uganda）",
+          "en": "Uganda",
           "dis": "",
-          "sources": 2,
+          "sources": 1,
           "relations": 0
         }
       ],
@@ -54,6 +83,93 @@
           "en": "Cuba",
           "dis": "",
           "sources": 2,
+          "relations": 0
+        }
+      ],
+      "proper_place": true,
+      "proper_polity": true,
+      "region": true
+    },
+    {
+      "name": "墨西哥",
+      "status": "已修正",
+      "places": [
+        {
+          "slug": "mexico",
+          "type": "place",
+          "title": "墨西哥地区（Mexico region）",
+          "en": "Mexico (region)",
+          "dis": "同名异指：本卡为墨西哥地理区域；政体见 mexico-2。",
+          "sources": 5,
+          "relations": 0
+        }
+      ],
+      "polities": [
+        {
+          "slug": "mexico-2",
+          "type": "polity",
+          "title": "墨西哥（Mexico）",
+          "en": "Mexico",
+          "dis": "",
+          "sources": 1,
+          "relations": 0
+        }
+      ],
+      "proper_place": true,
+      "proper_polity": true,
+      "region": true
+    },
+    {
+      "name": "意大利",
+      "status": "已修正",
+      "places": [
+        {
+          "slug": "italy",
+          "type": "place",
+          "title": "意大利地区（Italy region）",
+          "en": "Italy (region)",
+          "dis": "同名异指：本卡为意大利地理区域；政体见 italy-2。",
+          "sources": 43,
+          "relations": 0
+        }
+      ],
+      "polities": [
+        {
+          "slug": "italy-2",
+          "type": "polity",
+          "title": "意大利（Italy）",
+          "en": "Italy",
+          "dis": "",
+          "sources": 1,
+          "relations": 0
+        }
+      ],
+      "proper_place": true,
+      "proper_polity": true,
+      "region": true
+    },
+    {
+      "name": "普鲁士",
+      "status": "已修正",
+      "places": [
+        {
+          "slug": "prussia",
+          "type": "place",
+          "title": "普鲁士地区（Prussia region）",
+          "en": "Prussia (region)",
+          "dis": "同名异指：本卡为普鲁士地理区域；政体见 prussia-2。",
+          "sources": 1,
+          "relations": 0
+        }
+      ],
+      "polities": [
+        {
+          "slug": "prussia-2",
+          "type": "polity",
+          "title": "普鲁士（Prussia）",
+          "en": "Prussia",
+          "dis": "",
+          "sources": 3,
           "relations": 0
         }
       ],
@@ -95,12 +211,30 @@
       "status": "已修正",
       "places": [
         {
+          "slug": "1997-wang-hongxiang-rethinking-design-history-taiwan-place-101",
+          "type": "place",
+          "title": "美国（1997-wang-hongxiang-rethinking-design-history-taiwan-place-101）",
+          "en": "1997-wang-hongxiang-rethinking-design-history-taiwan-place-101",
+          "dis": "",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-034",
+          "type": "place",
+          "title": "美国（2019-huang-jianping-bauhaus-visual-design-taiwan-place-034）",
+          "en": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-034",
+          "dis": "",
+          "sources": 1,
+          "relations": 0
+        },
+        {
           "slug": "united-states",
           "type": "place",
           "title": "美国地区（United States region）",
           "en": "United States (region)",
           "dis": "同名异指：本卡为美国地理区域；政体见 united-states-2。",
-          "sources": 51,
+          "sources": 86,
           "relations": 2
         }
       ],
@@ -111,7 +245,7 @@
           "title": "美国（United States）",
           "en": "United States",
           "dis": "同名异指：本卡为美国政体；地理区域见 united-states。",
-          "sources": 6,
+          "sources": 7,
           "relations": 0
         }
       ],
@@ -129,7 +263,7 @@
           "title": "苏联地区（Soviet Union region）",
           "en": "Soviet Union (region)",
           "dis": "同名异指：本卡为苏联地理区域；政体见 soviet-union。",
-          "sources": 7,
+          "sources": 8,
           "relations": 0
         }
       ],
@@ -140,37 +274,8 @@
           "title": "苏联（Soviet Union）",
           "en": "Soviet Union",
           "dis": "",
-          "sources": 12,
+          "sources": 14,
           "relations": 2
-        }
-      ],
-      "proper_place": true,
-      "proper_polity": true,
-      "region": true
-    },
-    {
-      "name": "西德",
-      "status": "已修正",
-      "places": [
-        {
-          "slug": "west-germany-3",
-          "type": "place",
-          "title": "西德地区（West Germany region）",
-          "en": "West Germany (region)",
-          "dis": "同名异指：本卡为西德地理区域；政体见 west-germany-2。",
-          "sources": 1,
-          "relations": 0
-        }
-      ],
-      "polities": [
-        {
-          "slug": "west-germany-2",
-          "type": "polity",
-          "title": "西德（West Germany）",
-          "en": "West Germany",
-          "dis": "",
-          "sources": 2,
-          "relations": 0
         }
       ],
       "proper_place": true,

@@ -403,3 +403,11 @@
 - **验证**：关系一致 0；`pre_commit_check` 0。
 - **限制**：D10 人物多为台湾/中文语境，Wikidata 条目或目标 KU 映射不足；300 人批量因串行过慢中止。
 - **报告**：`04-processing/reports/authority-batch-01.md`。
+
+## v11.0 剩余重复清理第二轮（2026-11-30）
+
+- **台湾 place**：合并 3 张新书 place 卡到 `taiwan`。
+- **台湾 polity**：占位卡改为“日据台湾（Taiwan under Japanese rule）”，并合并到既有 `ch36-polity-605`。
+- **结果**：KU 12,820→12,816；`duplicate_titles` 0；同类型同名 0；place/polity 同名 10→9（全部已修正）；关系 28,929→28,921；孤立 0。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/remaining-duplicates-cleanup-2026-11-30.md`。

@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-30
-# total: 28929
-# sources: {'inferred_by_rule': 26689, 'explicit': 2240}
+# total: 28921
+# sources: {'inferred_by_rule': 26681, 'explicit': 2240}
 
 - source: persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-030.md
   source_type: person
@@ -126266,28 +126266,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: places/2016-weng-zhuzhong-design-culture-place-058.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/2016-weng-zhuzhong-design-culture-place-058.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: places/2016-weng-zhuzhong-design-culture-place-059.md
   source_type: place
   target: structure/themes/e1-design-under-political-economy.md
@@ -127177,28 +127155,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md
   source_type: place
   target: structure/themes/e1-design-under-political-economy.md
@@ -127365,28 +127321,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md
   source_type: place
   target: structure/topics/design-under-political-economy.md
   target_type: topic
@@ -145747,28 +145681,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: polities/2018-zhu-shuai-century-chinese-design-research-polity-120.md
-  source_type: polity
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038.md
-  source_type: polity
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038.md
   source_type: polity
   target: structure/topics/design-under-political-economy.md
   target_type: topic

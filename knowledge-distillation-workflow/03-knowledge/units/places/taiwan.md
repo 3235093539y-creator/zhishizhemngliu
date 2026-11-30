@@ -14,6 +14,8 @@ tags:
 - other
 - 第37章
 - 第83篇
+- 第6章
+- 第2章
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -114,14 +116,77 @@ sources:
     source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
     chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 80-80）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 137-137）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 27-270）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 19-19）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 21-21）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 23-23）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 45-45）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 63-63）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 121-121）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 14
+source_count: 23
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -143,11 +208,17 @@ aliases:
 - ch36-place-327
 - 台湾（ch37-place-654）
 - ch37-place-654
+- 台湾（2016-weng-zhuzhong-design-culture-place-058）
+- 2016-weng-zhuzhong-design-culture-place-058
+- 台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-place-028）
+- 2019-huang-jianping-bauhaus-visual-design-taiwan-place-028
+- 台湾（2021-zhang-jiwen-bauhaus-craft-taiwan-place-024）
+- 2021-zhang-jiwen-bauhaus-craft-taiwan-place-024
 ---
 
 ## 描述
 
-中国台湾、台湾；岛屿/殖民地
+地理区域；工艺产业与专案所在
 
 ## 核心内容
 
@@ -188,6 +259,278 @@ aliases:
 - **类型**: place
 - **章节**: 第36章 亚洲：日本（1900—1937）
 - **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: 台湾；国内
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: 台湾；国内
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
+- **章节**: 第1章 包豪斯視覺設計在台灣的延續和交融
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: 台湾；国内
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: Taiwan
+- **报告判定**: place（region）
+- **来源**: 正文 L107-L109
+- **原文别名**: 中国台湾
+- **章节**: 第3章 20 世纪前期中国摄影理论研究的时代风貌
+- **类型**: place
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: 台湾；国内
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
+- **章节**: 第1章 包豪斯視覺設計在台灣的延續和交融
+- **原文别名**: 台湾；臺灣
+- **报告判定**: place（region / country）
+- **章节**: 第2章 回首包豪斯教育理念，展望臺灣工藝發展
 
 ## 在层级体系中的位置
 

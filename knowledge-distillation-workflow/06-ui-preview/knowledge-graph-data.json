@@ -217095,39 +217095,6 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "places:2016-weng-zhuzhong-design-culture-place-058",
-      "title": "台湾（2016-weng-zhuzhong-design-culture-place-058）",
-      "name_en": "2016-weng-zhuzhong-design-culture-place-058",
-      "type": "place",
-      "type_zh": "地点",
-      "color": "#06B6D4",
-      "tags": [
-        "第6章",
-        "place",
-        "region"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "region",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "视觉文化学院建置所在地",
-      "path": "places/2016-weng-zhuzhong-design-culture-place-058.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "geographical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "geographical_context"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "places:2016-weng-zhuzhong-design-culture-place-059",
       "title": "台北（2016-weng-zhuzhong-design-culture-place-059）",
       "name_en": "2016-weng-zhuzhong-design-culture-place-059",
@@ -218429,39 +218396,6 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "places:2019-huang-jianping-bauhaus-visual-design-taiwan-place-028",
-      "title": "台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-place-028）",
-      "name_en": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-028",
-      "type": "place",
-      "type_zh": "地点",
-      "color": "#06B6D4",
-      "tags": [
-        "第1章",
-        "place",
-        "region"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "region",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "地理区域；华人文化语境中心，本研究发生地",
-      "path": "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "geographical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "geographical_context"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "places:2019-huang-jianping-bauhaus-visual-design-taiwan-place-029",
       "title": "德国（2019-huang-jianping-bauhaus-visual-design-taiwan-place-029）",
       "name_en": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-029",
@@ -218711,39 +218645,6 @@
       "evidence_status": "source_backed",
       "description": "文化地理区域；《工业设计》影响所及",
       "path": "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "geographical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "geographical_context"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "places:2021-zhang-jiwen-bauhaus-craft-taiwan-place-024",
-      "title": "台湾（2021-zhang-jiwen-bauhaus-craft-taiwan-place-024）",
-      "name_en": "2021-zhang-jiwen-bauhaus-craft-taiwan-place-024",
-      "type": "place",
-      "type_zh": "地点",
-      "color": "#06B6D4",
-      "tags": [
-        "第2章",
-        "place",
-        "region"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "region",
-      "source_count": "6",
-      "evidence_status": "source_backed",
-      "description": "地理区域；工艺产业与专案所在",
-      "path": "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "E",
@@ -241897,9 +241798,9 @@
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "region",
-      "source_count": "14",
+      "source_count": "23",
       "evidence_status": "source_backed",
-      "description": "中国台湾、台湾；岛屿/殖民地",
+      "description": "地理区域；工艺产业与专案所在",
       "path": "places/taiwan.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -244097,39 +243998,6 @@
       "evidence_status": "source_backed",
       "description": "1920—1940 年代执政政权；推动国货运动",
       "path": "polities/2018-zhu-shuai-century-chinese-design-research-polity-120.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "historical_context",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "polities:2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038",
-      "title": "台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038）",
-      "name_en": "2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038",
-      "type": "polity",
-      "type_zh": "政治实体",
-      "color": "#84CC16",
-      "tags": [
-        "第1章",
-        "polity",
-        "colonial_territory"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "colonial_territory",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "1895—1945 年日本统治下的台湾殖民地；仅作历史背景",
-      "path": "polities/2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "E",
@@ -257241,12 +257109,14 @@
       "tags": [
         "第36章",
         "polity",
-        "place + polity"
+        "place + polity",
+        "第1章",
+        "colonial_territory"
       ],
       "confidence": "medium",
       "consensus": "tentative",
       "sub_type": "place + polity",
-      "source_count": "1",
+      "source_count": "2",
       "evidence_status": "source_backed",
       "description": "岛/地区 → place；日据台湾 → polity（colonial_territory）；地理与殖民政权分离",
       "path": "polities/ch36-polity-605.md",
@@ -453547,15 +453417,15 @@
     ]
   },
   "stats": {
-    "total_nodes": 12820,
+    "total_nodes": 12816,
     "total_links": 2842,
-    "relation_index_total": 28929,
-    "skipped_non_unit_relations": 26087,
+    "relation_index_total": 28921,
+    "skipped_non_unit_relations": 26079,
     "by_type": {
       "person": 3198,
       "institution": 1726,
-      "place": 809,
-      "polity": 547,
+      "place": 806,
+      "polity": 546,
       "work": 1066,
       "publication": 1546,
       "term": 1798,
@@ -453571,10 +453441,10 @@
       "symbol": 45
     },
     "hierarchy": {
-      "domain_assigned": 12820,
-      "dimension_assigned": 12820,
-      "theme_assigned": 12820,
-      "topic_assigned": 12820
+      "domain_assigned": 12816,
+      "dimension_assigned": 12816,
+      "theme_assigned": 12816,
+      "topic_assigned": 12816
     },
     "structure_nodes": {
       "domains": 1,

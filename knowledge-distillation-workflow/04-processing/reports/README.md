@@ -58,5 +58,6 @@
 | `distill-batch-10.md` | 六篇台湾设计史文献蒸馏 | 1,525 候选，1,185 新建；KU 11642→12820 |
 | `relation-batch-08.md` | D10 新增 KU 关系 R8 | 59 候选、42 批准、84 边；孤立 0 |
 | `authority-batch-01.md` | Wikidata/LCNAF 关系补证 | Wikidata 3 条、LCNAF 0 条；关系 28926→28929 |
+| `remaining-duplicates-cleanup-2026-11-30.md` | 剩余重复清理（第二轮） | 台湾 place/polity 收尾；KU 12820→12816，重复 0 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

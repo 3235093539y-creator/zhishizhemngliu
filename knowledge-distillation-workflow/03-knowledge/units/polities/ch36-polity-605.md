@@ -7,6 +7,8 @@ tags:
 - 第36章
 - polity
 - place + polity
+- 第1章
+- colonial_territory
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
   location: 第36章 亚洲：日本（1900—1937）（行 396-396）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md
     chapter_id: ch36-asia-japan
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 68-256）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-27'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -36,6 +45,9 @@ hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不�
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 台湾（ch36-polity-605）
+- 台湾（2019-huang-jianping-bauhaus-visual-design-taiwan-polity-038）
+- Taiwan under Japanese rule
+disambiguation: 同名异指：本卡为 1895—1945 年日本统治下的台湾殖民地政体；地理区域见 taiwan。
 ---
 
 ## 描述
@@ -47,6 +59,12 @@ aliases:
 - **类型**: polity
 - **报告判定**: place + polity
 - **章节**: 第36章 亚洲：日本（1900—1937）
+- **类型**: polity
+- **报告判定**: place + polity
+- **章节**: 第36章 亚洲：日本（1900—1937）
+- **原文别名**: 原文“台湾作为曾经的日本殖民地”“日据时代的台湾”
+- **报告判定**: polity（colonial_territory）
+- **章节**: 第1章 包豪斯視覺設計在台灣的延續和交融
 
 ## 在层级体系中的位置
 
