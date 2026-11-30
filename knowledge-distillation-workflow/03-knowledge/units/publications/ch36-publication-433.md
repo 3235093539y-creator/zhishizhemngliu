@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../institutions/iari.md
+  relation_type: published_by
+  note: 《工业艺术指南》（ch36-publication-433） → 工业艺术研究所（IARI）
+  evidence: 工业艺术研究所 1932 年出版
+  evidence_ref: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: ch36-publication-433
@@ -61,6 +69,7 @@ name_zh: 《工业艺术指南》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [iari](../institutions/iari.md)（published_by：《工业艺术指南》（ch36-publication-433） → 工业艺术研究所（IARI））
 
 ## 验证状态
 

@@ -68,67 +68,6 @@
       ]
     },
     {
-      "name_en": "Anti Design",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "anti-design",
-          "path": "03-knowledge/units/movements/anti-design.md",
-          "type": "movement",
-          "title": "反设计（Anti Design）",
-          "en": "Anti Design",
-          "aliases": [
-            "反设计（anti-design）",
-            "anti-design"
-          ],
-          "sources": 3,
-          "relations": 0
-        },
-        {
-          "slug": "anti-design-2",
-          "path": "03-knowledge/units/terms/anti-design-2.md",
-          "type": "term",
-          "title": "反设计（anti-design）",
-          "en": "anti-design",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Archetypes",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "archetypes-2",
-          "path": "03-knowledge/units/movements/archetypes-2.md",
-          "type": "movement",
-          "title": "原型主义（Archetypes）",
-          "en": "Archetypes",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "archetypes",
-          "path": "03-knowledge/units/terms/archetypes.md",
-          "type": "term",
-          "title": "建筑风格（Archetypes）",
-          "en": "Archetypes",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Art",
       "types": [
         "institution",
@@ -229,38 +168,6 @@
           "type": "publication",
           "title": "《新艺术》（Art Nouveau）",
           "en": "Art Nouveau",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Arts and Crafts Movement",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "arts-and-crafts-movement",
-          "path": "03-knowledge/units/movements/arts-and-crafts-movement.md",
-          "type": "movement",
-          "title": "工艺美术运动（Arts and Crafts movement）",
-          "en": "Arts and Crafts Movement",
-          "aliases": [
-            "工艺美术运动（ch13-movement-583）",
-            "ch13-movement-583"
-          ],
-          "sources": 31,
-          "relations": 7
-        },
-        {
-          "slug": "arts-and-crafts-movement-2",
-          "path": "03-knowledge/units/terms/arts-and-crafts-movement-2.md",
-          "type": "term",
-          "title": "工艺美术运动（Arts and Crafts Movement）",
-          "en": "Arts and Crafts Movement",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -424,35 +331,6 @@
       ]
     },
     {
-      "name_en": "Audi A",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "audi-a",
-          "path": "03-knowledge/units/devices/audi-a.md",
-          "type": "device",
-          "title": "奥迪 A6 2.7T（Audi A）",
-          "en": "Audi A",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "audi-a-2",
-          "path": "03-knowledge/units/works/audi-a-2.md",
-          "type": "work",
-          "title": "奥迪 A6（Audi A）",
-          "en": "Audi A",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "automobile",
       "types": [
         "device",
@@ -565,35 +443,6 @@
           "aliases": [],
           "sources": 1,
           "relations": 1
-        }
-      ]
-    },
-    {
-      "name_en": "Baroque",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "baroque",
-          "path": "03-knowledge/units/movements/baroque.md",
-          "type": "movement",
-          "title": "巴罗克风格（Baroque）",
-          "en": "Baroque",
-          "aliases": [],
-          "sources": 5,
-          "relations": 0
-        },
-        {
-          "slug": "baroque-2",
-          "path": "03-knowledge/units/terms/baroque-2.md",
-          "type": "term",
-          "title": "巴洛克（Baroque）",
-          "en": "Baroque",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
         }
       ]
     },
@@ -814,38 +663,6 @@
       ]
     },
     {
-      "name_en": "computer-aided design",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "computer-aided-design-2",
-          "path": "03-knowledge/units/procedures/computer-aided-design-2.md",
-          "type": "procedure",
-          "title": "电脑辅助设计（computer-aided design）",
-          "en": "computer-aided design",
-          "aliases": [
-            "计算机辅助设计（computer aided design）",
-            "computer aided design"
-          ],
-          "sources": 9,
-          "relations": 0
-        },
-        {
-          "slug": "computer-aided-design",
-          "path": "03-knowledge/units/terms/computer-aided-design.md",
-          "type": "term",
-          "title": "CAD（computer-aided design）",
-          "en": "computer-aided design",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Condé Nast",
       "types": [
         "institution",
@@ -957,35 +774,6 @@
           "en": "consumption",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "craftsmanship",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "craftsmanship-2",
-          "path": "03-knowledge/units/procedures/craftsmanship-2.md",
-          "type": "procedure",
-          "title": "手工技艺（craftsmanship）",
-          "en": "craftsmanship",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "craftsmanship",
-          "path": "03-knowledge/units/terms/craftsmanship.md",
-          "type": "term",
-          "title": "工艺（craftsmanship）",
-          "en": "craftsmanship",
-          "aliases": [],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -1389,38 +1177,6 @@
       ]
     },
     {
-      "name_en": "design methodology",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "design-methodology-2",
-          "path": "03-knowledge/units/procedures/design-methodology-2.md",
-          "type": "procedure",
-          "title": "设计方法学（design methodology）",
-          "en": "design methodology",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "design-methodology",
-          "path": "03-knowledge/units/terms/design-methodology.md",
-          "type": "term",
-          "title": "设计方法论（design methodology）",
-          "en": "design methodology",
-          "aliases": [
-            "设计方法论（2018-zhu-shuai-century-chinese-design-research-term-672）",
-            "2018-zhu-shuai-century-chinese-design-research-term-672"
-          ],
-          "sources": 7,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Design Methods",
       "types": [
         "publication",
@@ -1488,38 +1244,6 @@
           "en": "design participation",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "design process",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "design-process",
-          "path": "03-knowledge/units/procedures/design-process.md",
-          "type": "procedure",
-          "title": "设计过程（design process）",
-          "en": "design process",
-          "aliases": [],
-          "sources": 6,
-          "relations": 0
-        },
-        {
-          "slug": "design-process-2",
-          "path": "03-knowledge/units/terms/design-process-2.md",
-          "type": "term",
-          "title": "设计程序（design process）",
-          "en": "design process",
-          "aliases": [
-            "设计程序（2018-zhu-shuai-century-chinese-design-research-term-670）",
-            "2018-zhu-shuai-century-chinese-design-research-term-670"
-          ],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -1636,35 +1360,6 @@
           "en": "Documenta",
           "aliases": [],
           "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Douglas DC-2",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "douglas-dc",
-          "path": "03-knowledge/units/devices/douglas-dc.md",
-          "type": "device",
-          "title": "DC-2（Douglas DC）",
-          "en": "Douglas DC-2",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "dc",
-          "path": "03-knowledge/units/works/dc.md",
-          "type": "work",
-          "title": "道格拉斯 DC-2",
-          "en": "Douglas DC-2",
-          "aliases": [],
-          "sources": 1,
           "relations": 0
         }
       ]
@@ -1818,35 +1513,6 @@
       ]
     },
     {
-      "name_en": "Ford Ka",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "ford-ka",
-          "path": "03-knowledge/units/devices/ford-ka.md",
-          "type": "device",
-          "title": "福特 Ka（Ford Ka）",
-          "en": "Ford Ka",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ford-ka-2",
-          "path": "03-knowledge/units/works/ford-ka-2.md",
-          "type": "work",
-          "title": "Ka 型车（Ford Ka）",
-          "en": "Ford Ka",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "FORM",
       "types": [
         "publication",
@@ -1937,43 +1603,6 @@
       ]
     },
     {
-      "name_en": "functionalism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "functionalism",
-          "path": "03-knowledge/units/movements/functionalism.md",
-          "type": "movement",
-          "title": "功能主义（functionalism）",
-          "en": "functionalism",
-          "aliases": [
-            "功能主义（ch25-movement-464）",
-            "ch25-movement-464",
-            "功能主义（ch12-term-273）",
-            "ch12-term-273",
-            "功能主义（Functionalism）",
-            "Functionalism",
-            "functionalism"
-          ],
-          "sources": 33,
-          "relations": 0
-        },
-        {
-          "slug": "functionalism-3",
-          "path": "03-knowledge/units/terms/functionalism-3.md",
-          "type": "term",
-          "title": "机能主义（functionalism）",
-          "en": "functionalism",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Gender",
       "types": [
         "publication",
@@ -2028,35 +1657,6 @@
           "aliases": [],
           "sources": 1,
           "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Gothic",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "gothic-2",
-          "path": "03-knowledge/units/movements/gothic-2.md",
-          "type": "movement",
-          "title": "哥特（Gothic）",
-          "en": "Gothic",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "gothic",
-          "path": "03-knowledge/units/terms/gothic.md",
-          "type": "term",
-          "title": "哥特式（Gothic）",
-          "en": "Gothic",
-          "aliases": [],
-          "sources": 2,
-          "relations": 1
         }
       ]
     },
@@ -2225,35 +1825,6 @@
       ]
     },
     {
-      "name_en": "IBM typewriter",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "ibm-typewriter",
-          "path": "03-knowledge/units/devices/ibm-typewriter.md",
-          "type": "device",
-          "title": "IBM 字球式电动打字机（IBM typewriter）",
-          "en": "IBM typewriter",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "ibm-typewriter-2",
-          "path": "03-knowledge/units/works/ibm-typewriter-2.md",
-          "type": "work",
-          "title": "IBM 打字机（IBM typewriter）",
-          "en": "IBM typewriter",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Icograda",
       "types": [
         "event",
@@ -2315,37 +1886,6 @@
       ]
     },
     {
-      "name_en": "Index",
-      "types": [
-        "genre",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "index-2",
-          "path": "03-knowledge/units/genres/index-2.md",
-          "type": "genre",
-          "title": "索引（Index）",
-          "en": "Index",
-          "aliases": [
-            "Index"
-          ],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "index",
-          "path": "03-knowledge/units/terms/index.md",
-          "type": "term",
-          "title": "指示符号（index）",
-          "en": "index",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Industrial Design",
       "types": [
         "publication",
@@ -2379,37 +1919,6 @@
       ]
     },
     {
-      "name_en": "industrial production",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "industrial-production",
-          "path": "03-knowledge/units/procedures/industrial-production.md",
-          "type": "procedure",
-          "title": "工业生产（industrial production）",
-          "en": "industrial production",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "industrial-production-3",
-          "path": "03-knowledge/units/terms/industrial-production-3.md",
-          "type": "term",
-          "title": "工业化生产（industrial production）",
-          "en": "industrial production",
-          "aliases": [
-            "industrial production"
-          ],
-          "sources": 3,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Intel micro-processor",
       "types": [
         "device",
@@ -2434,73 +1943,6 @@
           "en": "Intel micro-processor",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Interior design",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "interior-design",
-          "path": "03-knowledge/units/procedures/interior-design.md",
-          "type": "procedure",
-          "title": "室内设计（Interior design）",
-          "en": "Interior design",
-          "aliases": [
-            "室内设计（ch29-term-232）",
-            "ch29-term-232",
-            "室内设计（interior design）",
-            "interior design"
-          ],
-          "sources": 13,
-          "relations": 0
-        },
-        {
-          "slug": "interior-design-2",
-          "path": "03-knowledge/units/terms/interior-design-2.md",
-          "type": "term",
-          "title": "室内设计（interior design）",
-          "en": "interior design",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "International Style",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "international-style",
-          "path": "03-knowledge/units/movements/international-style.md",
-          "type": "movement",
-          "title": "国际风格（International Style）",
-          "en": "International Style",
-          "aliases": [],
-          "sources": 12,
-          "relations": 0
-        },
-        {
-          "slug": "international-style-2",
-          "path": "03-knowledge/units/terms/international-style-2.md",
-          "type": "term",
-          "title": "国际式（International Style）",
-          "en": "International Style",
-          "aliases": [
-            "国际式风格（International Style）",
-            "International Style",
-            "国际主义风格（International Style）"
-          ],
-          "sources": 5,
           "relations": 0
         }
       ]
@@ -2586,39 +2028,6 @@
           "type": "person",
           "title": "约翰·饭奇逊（John Hutchison）",
           "en": "John Hutchison",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Jugendstil",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "jugendstil",
-          "path": "03-knowledge/units/movements/jugendstil.md",
-          "type": "movement",
-          "title": "青年风格（Jugendstil）",
-          "en": "Jugendstil",
-          "aliases": [
-            "Jugendstil",
-            "青年风格（ch11-movement-251）",
-            "ch11-movement-251"
-          ],
-          "sources": 10,
-          "relations": 0
-        },
-        {
-          "slug": "jugendstil-2",
-          "path": "03-knowledge/units/terms/jugendstil-2.md",
-          "type": "term",
-          "title": "青春艺术风格（Jugendstil）",
-          "en": "Jugendstil",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -2933,125 +2342,6 @@
       ]
     },
     {
-      "name_en": "Macintosh",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "macintosh",
-          "path": "03-knowledge/units/devices/macintosh.md",
-          "type": "device",
-          "title": "苹果 Macintosh 电脑",
-          "en": "Macintosh",
-          "aliases": [
-            "苹果 Macintosh",
-            "Macintosh"
-          ],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "macintosh-2",
-          "path": "03-knowledge/units/works/macintosh-2.md",
-          "type": "work",
-          "title": "麦金塔电脑（Macintosh）",
-          "en": "Macintosh",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "marketing",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "marketing-2",
-          "path": "03-knowledge/units/procedures/marketing-2.md",
-          "type": "procedure",
-          "title": "营销（marketing）",
-          "en": "marketing",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "marketing",
-          "path": "03-knowledge/units/terms/marketing.md",
-          "type": "term",
-          "title": "市场营销（marketing）",
-          "en": "marketing",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Memphis",
-      "types": [
-        "institution",
-        "movement"
-      ],
-      "items": [
-        {
-          "slug": "memphis",
-          "path": "03-knowledge/units/institutions/memphis.md",
-          "type": "institution",
-          "title": "孟菲斯集团（Memphis）",
-          "en": "Memphis",
-          "aliases": [],
-          "sources": 8,
-          "relations": 0
-        },
-        {
-          "slug": "memphis-2",
-          "path": "03-knowledge/units/movements/memphis-2.md",
-          "type": "movement",
-          "title": "孟菲斯（Memphis）",
-          "en": "Memphis",
-          "aliases": [],
-          "sources": 4,
-          "relations": 1
-        }
-      ]
-    },
-    {
-      "name_en": "Metabolism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "metabolism-2",
-          "path": "03-knowledge/units/movements/metabolism-2.md",
-          "type": "movement",
-          "title": "新陈代谢运动（Metabolism）",
-          "en": "Metabolism",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "metabolism",
-          "path": "03-knowledge/units/terms/metabolism.md",
-          "type": "term",
-          "title": "新陈代谢（Metabolism）",
-          "en": "Metabolism",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "microprocessor",
       "types": [
         "device",
@@ -3076,44 +2366,6 @@
           "en": "micro-processor",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Minimalism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "minimalism",
-          "path": "03-knowledge/units/movements/minimalism.md",
-          "type": "movement",
-          "title": "减少主义（Minimalism）",
-          "en": "Minimalism",
-          "aliases": [
-            "Minimalism",
-            "减少风格（minimalism）",
-            "minimalism",
-            "减少主义（Reductionism）",
-            "Reductionism"
-          ],
-          "sources": 9,
-          "relations": 0
-        },
-        {
-          "slug": "minimalism-3",
-          "path": "03-knowledge/units/terms/minimalism-3.md",
-          "type": "term",
-          "title": "极少主义（Minimalism）",
-          "en": "Minimalism",
-          "aliases": [
-            "极简抽象主义（minimalism）",
-            "minimalism"
-          ],
-          "sources": 3,
           "relations": 0
         }
       ]
@@ -3148,38 +2400,6 @@
       ]
     },
     {
-      "name_en": "monograph",
-      "types": [
-        "genre",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "monograph",
-          "path": "03-knowledge/units/genres/monograph.md",
-          "type": "genre",
-          "title": "专著（monograph）",
-          "en": "monograph",
-          "aliases": [
-            "专著（2018-zhu-shuai-century-chinese-design-research-genre-525）",
-            "2018-zhu-shuai-century-chinese-design-research-genre-525"
-          ],
-          "sources": 13,
-          "relations": 0
-        },
-        {
-          "slug": "monograph-2",
-          "path": "03-knowledge/units/terms/monograph-2.md",
-          "type": "term",
-          "title": "专论（monograph）",
-          "en": "monograph",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "NDRC",
       "types": [
         "event",
@@ -3202,35 +2422,6 @@
           "type": "institution",
           "title": "国家发展改革委员会（NDRC）",
           "en": "NDRC",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "New Architecture",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "new-architecture",
-          "path": "03-knowledge/units/movements/new-architecture.md",
-          "type": "movement",
-          "title": "新建筑运动（New Architecture）",
-          "en": "New Architecture",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "new-architecture-2",
-          "path": "03-knowledge/units/terms/new-architecture-2.md",
-          "type": "term",
-          "title": "新建筑（new architecture）",
-          "en": "new architecture",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -3528,35 +2719,6 @@
       ]
     },
     {
-      "name_en": "optimization",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "optimization",
-          "path": "03-knowledge/units/procedures/optimization.md",
-          "type": "procedure",
-          "title": "最优化方法（optimization）",
-          "en": "optimization",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "optimization-2",
-          "path": "03-knowledge/units/terms/optimization-2.md",
-          "type": "term",
-          "title": "最优化（optimization）",
-          "en": "optimization",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "OSRD",
       "types": [
         "event",
@@ -3742,38 +2904,6 @@
       ]
     },
     {
-      "name_en": "Pop design",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "pop-design",
-          "path": "03-knowledge/units/movements/pop-design.md",
-          "type": "movement",
-          "title": "波普设计运动（Pop design）",
-          "en": "Pop design",
-          "aliases": [
-            "波普设计（Pop Design）",
-            "Pop Design"
-          ],
-          "sources": 3,
-          "relations": 0
-        },
-        {
-          "slug": "pop-design-2",
-          "path": "03-knowledge/units/terms/pop-design-2.md",
-          "type": "term",
-          "title": "波普设计（Pop design）",
-          "en": "Pop design",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Porsche",
       "types": [
         "device",
@@ -3798,35 +2928,6 @@
           "en": "Porsche",
           "aliases": [],
           "sources": 3,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Postmodern design",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "postmodern-design",
-          "path": "03-knowledge/units/movements/postmodern-design.md",
-          "type": "movement",
-          "title": "后现代设计（Postmodern design）",
-          "en": "Postmodern design",
-          "aliases": [],
-          "sources": 3,
-          "relations": 0
-        },
-        {
-          "slug": "postmodern-design-2",
-          "path": "03-knowledge/units/terms/postmodern-design-2.md",
-          "type": "term",
-          "title": "后现代设计（postmodern design）",
-          "en": "postmodern design",
-          "aliases": [],
-          "sources": 1,
           "relations": 0
         }
       ]
@@ -3926,97 +3027,6 @@
       ]
     },
     {
-      "name_en": "Qing dynasty",
-      "types": [
-        "period",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "qing-dynasty-2",
-          "path": "03-knowledge/units/periods/qing-dynasty-2.md",
-          "type": "period",
-          "title": "清代（Qing dynasty）",
-          "en": "Qing dynasty",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "qing-dynasty",
-          "path": "03-knowledge/units/terms/qing-dynasty.md",
-          "type": "term",
-          "title": "清王朝（Qing dynasty）",
-          "en": "Qing dynasty",
-          "aliases": [],
-          "sources": 3,
-          "relations": 1
-        }
-      ]
-    },
-    {
-      "name_en": "Rationalism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "rationalism-2",
-          "path": "03-knowledge/units/movements/rationalism-2.md",
-          "type": "movement",
-          "title": "理性主义（rationalism）",
-          "en": "Rationalism",
-          "aliases": [
-            "rationalism",
-            "理性主义（ch33-movement-160）",
-            "ch33-movement-160"
-          ],
-          "sources": 11,
-          "relations": 0
-        },
-        {
-          "slug": "rationalism",
-          "path": "03-knowledge/units/terms/rationalism.md",
-          "type": "term",
-          "title": "理性主义 / 实证主义（rationalism）",
-          "en": "rationalism",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "rationalization",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "rationalization-2",
-          "path": "03-knowledge/units/procedures/rationalization-2.md",
-          "type": "procedure",
-          "title": "理性化方法（rationalization）",
-          "en": "rationalization",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "rationalization",
-          "path": "03-knowledge/units/terms/rationalization.md",
-          "type": "term",
-          "title": "合理化（Rationalization）",
-          "en": "Rationalization",
-          "aliases": [],
-          "sources": 4,
-          "relations": 2
-        }
-      ]
-    },
-    {
       "name_en": "Renaissance",
       "types": [
         "movement",
@@ -4073,35 +3083,6 @@
           "en": "Retro",
           "aliases": [],
           "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Romanticism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "romanticism",
-          "path": "03-knowledge/units/movements/romanticism.md",
-          "type": "movement",
-          "title": "浪漫主义 / 理性主义（Romanticism）",
-          "en": "Romanticism",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "romanticism-2",
-          "path": "03-knowledge/units/terms/romanticism-2.md",
-          "type": "term",
-          "title": "浪漫主义（Romanticism）",
-          "en": "Romanticism",
-          "aliases": [],
-          "sources": 1,
           "relations": 0
         }
       ]
@@ -4223,64 +3204,6 @@
       ]
     },
     {
-      "name_en": "Scientific management",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "scientific-management",
-          "path": "03-knowledge/units/procedures/scientific-management.md",
-          "type": "procedure",
-          "title": "科学管理（Scientific management）",
-          "en": "Scientific management",
-          "aliases": [],
-          "sources": 4,
-          "relations": 2
-        },
-        {
-          "slug": "scientific-management-2",
-          "path": "03-knowledge/units/terms/scientific-management-2.md",
-          "type": "term",
-          "title": "科学管理（scientific management）",
-          "en": "scientific management",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Secession",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "secession-2",
-          "path": "03-knowledge/units/movements/secession-2.md",
-          "type": "movement",
-          "title": "脱离派（Secession）",
-          "en": "Secession",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "secession",
-          "path": "03-knowledge/units/terms/secession.md",
-          "type": "term",
-          "title": "分离派（Secession，运动/学派义）",
-          "en": "Secession",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Sevres",
       "types": [
         "institution",
@@ -4306,35 +3229,6 @@
           "type": "place",
           "title": "西维尔（Sevres）",
           "en": "Sevres",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "socio-design",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "socio-design-2",
-          "path": "03-knowledge/units/procedures/socio-design-2.md",
-          "type": "procedure",
-          "title": "社会设计（socio-design）",
-          "en": "socio-design",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "socio-design",
-          "path": "03-knowledge/units/terms/socio-design.md",
-          "type": "term",
-          "title": "社会设计（Socio-design）",
-          "en": "Socio-design",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -4369,79 +3263,6 @@
           "en": "SONY",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "standardization",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "standardization-2",
-          "path": "03-knowledge/units/procedures/standardization-2.md",
-          "type": "procedure",
-          "title": "标准化（standardization）",
-          "en": "standardization",
-          "aliases": [
-            "标准化（ch37-procedure-964）",
-            "ch37-procedure-964"
-          ],
-          "sources": 4,
-          "relations": 0
-        },
-        {
-          "slug": "standardization",
-          "path": "03-knowledge/units/terms/standardization.md",
-          "type": "term",
-          "title": "标准化（Standardization）",
-          "en": "Standardization",
-          "aliases": [
-            "标准化（ch08-term-282）",
-            "ch08-term-282",
-            "标准化（ch11-term-019）",
-            "ch11-term-019",
-            "标准化（ch25-term-305）",
-            "ch25-term-305",
-            "标准化（ch37-term-837）",
-            "ch37-term-837"
-          ],
-          "sources": 21,
-          "relations": 3
-        }
-      ]
-    },
-    {
-      "name_en": "Streamlining",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "streamlined-design",
-          "path": "03-knowledge/units/movements/streamlined-design.md",
-          "type": "movement",
-          "title": "流线型设计（streamlining）",
-          "en": "Streamlining",
-          "aliases": [
-            "流线型（streamlining）",
-            "streamlining"
-          ],
-          "sources": 16,
-          "relations": 9
-        },
-        {
-          "slug": "streamlining",
-          "path": "03-knowledge/units/terms/streamlining.md",
-          "type": "term",
-          "title": "流线形（streamlining）",
-          "en": "streamlining",
-          "aliases": [],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -4500,35 +3321,6 @@
           "en": "Studebaker",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "styling",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "styling-2",
-          "path": "03-knowledge/units/movements/styling-2.md",
-          "type": "movement",
-          "title": "式样主义（styling）",
-          "en": "styling",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "styling",
-          "path": "03-knowledge/units/terms/styling.md",
-          "type": "term",
-          "title": "造型设计（styling）",
-          "en": "styling",
-          "aliases": [],
-          "sources": 10,
           "relations": 0
         }
       ]
@@ -4623,42 +3415,6 @@
           "type": "polity",
           "title": "瑞士联邦（Switzerland）",
           "en": "Switzerland",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Symbolism",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "symbolism",
-          "path": "03-knowledge/units/movements/symbolism.md",
-          "type": "movement",
-          "title": "象征主义（Symbolism）",
-          "en": "Symbolism",
-          "aliases": [
-            "象征主义（ch12-movement-388）",
-            "ch12-movement-388",
-            "象征主义（ch15-movement-438）",
-            "ch15-movement-438",
-            "象征主义（ch25-movement-478）",
-            "ch25-movement-478"
-          ],
-          "sources": 4,
-          "relations": 0
-        },
-        {
-          "slug": "symbolism-2",
-          "path": "03-knowledge/units/terms/symbolism-2.md",
-          "type": "term",
-          "title": "象征主义（symbolism）",
-          "en": "symbolism",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -4830,37 +3586,6 @@
       ]
     },
     {
-      "name_en": "Trans High Tech",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "trans-high-tech-2",
-          "path": "03-knowledge/units/movements/trans-high-tech-2.md",
-          "type": "movement",
-          "title": "过渡高科技风格（Trans High Tech）",
-          "en": "Trans High Tech",
-          "aliases": [
-            "Trans High Tech"
-          ],
-          "sources": 3,
-          "relations": 0
-        },
-        {
-          "slug": "trans-high-tech",
-          "path": "03-knowledge/units/terms/trans-high-tech.md",
-          "type": "term",
-          "title": "准高技派（Trans-High-Tech）",
-          "en": "Trans-High-Tech",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Tupperware",
       "types": [
         "publication",
@@ -4885,67 +3610,6 @@
           "en": "Tupperware",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Turk",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "turk-2",
-          "path": "03-knowledge/units/devices/turk-2.md",
-          "type": "device",
-          "title": "自动下国际象棋的人（Turk）",
-          "en": "Turk",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "turk",
-          "path": "03-knowledge/units/works/turk.md",
-          "type": "work",
-          "title": "“自动下国际象棋的人”（Turk）",
-          "en": "Turk",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "typography",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "typography-2",
-          "path": "03-knowledge/units/procedures/typography-2.md",
-          "type": "procedure",
-          "title": "字型设计（typography）",
-          "en": "typography",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "typography",
-          "path": "03-knowledge/units/terms/typography.md",
-          "type": "term",
-          "title": "字体排印（typography）",
-          "en": "typography",
-          "aliases": [
-            "字体排印（ch11-term-014）",
-            "ch11-term-014"
-          ],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -5038,35 +3702,6 @@
             "英国（ch37-polity-1081）"
           ],
           "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Vaucanson's duck",
-      "types": [
-        "device",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "vaucanson-s-duck-2",
-          "path": "03-knowledge/units/devices/vaucanson-s-duck-2.md",
-          "type": "device",
-          "title": "沃康松的鸭子（Vaucanson's duck）",
-          "en": "Vaucanson's duck",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "vaucanson-s-duck",
-          "path": "03-knowledge/units/works/vaucanson-s-duck.md",
-          "type": "work",
-          "title": "沃康松的“鸭子”（Vaucanson's duck）",
-          "en": "Vaucanson's duck",
-          "aliases": [],
-          "sources": 1,
           "relations": 0
         }
       ]

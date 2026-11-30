@@ -32,7 +32,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
 relations:
-- target: ../movements/memphis-2.md
+- target: ../institutions/memphis.md
   relation_type: instantiates
   note: 卡尔顿书架（Carlton bookcase） → 孟菲斯（Memphis）
   evidence: '比如杰拉尔德·库别斯设计的桌子(Gerald Kuipers, Desiree Verstraete Lounge table, 1983)，结构基本上是“高科技”风格的，金属桌子框架，加上厚玻璃台面，非常严肃，但是在桌子台面以下则加了一块夹有瑕
@@ -72,7 +72,7 @@ name_zh: 卡尔顿书架
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
-- [memphis-2](../movements/memphis-2.md)（instantiates：卡尔顿书架（Carlton bookcase） → 孟菲斯（Memphis））
+- [memphis-2](../institutions/memphis.md)（instantiates：卡尔顿书架（Carlton bookcase） → 孟菲斯（Memphis））
 
 ## 验证状态
 

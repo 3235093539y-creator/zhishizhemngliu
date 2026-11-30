@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T23:57:58",
+  "timestamp": "2026-11-30T11:02:38",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 11686,
+    "total_units": 11642,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,14 +30,14 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 11686,
-    "complete_assignments": 11686,
+    "total_units": 11642,
+    "complete_assignments": 11642,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "11686/11686",
-      "primary_dimension": "11686/11686",
-      "primary_theme": "11686/11686",
-      "topic_memberships": "11686/11686"
+      "primary_domain": "11642/11642",
+      "primary_dimension": "11642/11642",
+      "primary_theme": "11642/11642",
+      "topic_memberships": "11642/11642"
     }
   },
   "counts_by_type": {
@@ -45,15 +45,15 @@
     "institutions": 1617,
     "places": 735,
     "polities": 535,
-    "works": 1017,
+    "works": 1010,
     "publications": 1424,
-    "terms": 1548,
+    "terms": 1512,
     "procedures": 392,
     "events": 540,
     "carriers": 5,
     "devices": 288,
     "periods": 180,
-    "movements": 254,
+    "movements": 253,
     "genres": 62,
     "symbols": 42,
     "series": 38,
@@ -3183,16 +3183,16 @@
       }
     },
     "work": {
-      "total": 1017,
+      "total": 1010,
       "coverage": {
-        "title_original": "0/1017",
-        "creator": "11/1017",
-        "year": "0/1017",
-        "medium": "0/1017",
-        "format": "0/1017",
-        "collection": "0/1017",
-        "image_assets": "0/1017",
-        "visual_features": "0/1017"
+        "title_original": "0/1010",
+        "creator": "11/1010",
+        "year": "0/1010",
+        "medium": "0/1010",
+        "format": "0/1010",
+        "collection": "0/1010",
+        "image_assets": "0/1010",
+        "visual_features": "0/1010"
       }
     },
     "publication": {
@@ -3210,15 +3210,15 @@
       }
     },
     "term": {
-      "total": 1548,
+      "total": 1512,
       "coverage": {
-        "term_original": "10/1548",
-        "name_zh": "10/1548",
-        "definition": "11/1548",
-        "scope_note": "1/1548",
-        "broader_terms": "0/1548",
-        "narrower_terms": "0/1548",
-        "related_terms": "2/1548"
+        "term_original": "9/1512",
+        "name_zh": "9/1512",
+        "definition": "10/1512",
+        "scope_note": "1/1512",
+        "broader_terms": "0/1512",
+        "narrower_terms": "0/1512",
+        "related_terms": "2/1512"
       }
     },
     "procedure": {
@@ -3276,13 +3276,13 @@
       }
     },
     "movement": {
-      "total": 254,
+      "total": 253,
       "coverage": {
-        "movement_type": "0/254",
-        "period_active": "0/254",
-        "key_persons": "0/254",
-        "key_works": "0/254",
-        "key_publications": "0/254"
+        "movement_type": "0/253",
+        "period_active": "0/253",
+        "key_persons": "0/253",
+        "key_works": "0/253",
+        "key_publications": "0/253"
       }
     },
     "genre": {
@@ -7996,10 +7996,10 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 11685,
+    "sources_with_evidence_ref": 11641,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 11584,
-    "evidence_ref_broken": 101
+    "evidence_ref_resolvable": 11542,
+    "evidence_ref_broken": 99
   },
   "claim_traceability": {
     "claim_registry_exists": true,
@@ -8012,8 +8012,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 2115,
-    "explicit_relations_with_evidence": 2115
+    "explicit_relations": 2153,
+    "explicit_relations_with_evidence": 2153
   },
   "source_hash": {
     "total_sources": 0,
@@ -8504,11 +8504,11 @@
       }
     },
     "works": {
-      "total": 1017,
+      "total": 1010,
       "coverage": {
-        "title_original": "1010/1017",
-        "language_original": "1010/1017",
-        "name_zh": "1010/1017"
+        "title_original": "1003/1010",
+        "language_original": "1003/1010",
+        "name_zh": "1003/1010"
       }
     },
     "publications": {
@@ -8520,20 +8520,20 @@
       }
     },
     "terms": {
-      "total": 1548,
+      "total": 1512,
       "coverage": {
-        "term_original": "1533/1548",
-        "language_original": "2/1548",
-        "name_zh": "1533/1548",
-        "translation_status": "1533/1548"
+        "term_original": "1498/1512",
+        "language_original": "2/1512",
+        "name_zh": "1498/1512",
+        "translation_status": "1498/1512"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 8576,
-    "indexed": 8576,
-    "declared_total": 8576,
+    "expected": 8533,
+    "indexed": 8533,
+    "declared_total": 8533,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -8541,9 +8541,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 21780,
-    "explicit_relation_count": 2115,
-    "inferred_relation_count": 19665,
+    "relation_index_total": 26462,
+    "explicit_relation_count": 2153,
+    "inferred_relation_count": 24309,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -8602,53 +8602,27 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 11686,
+    "total_units": 11642,
     "source_count_distribution": {
-      "multi_source": 2285,
-      "single_source": 9400,
+      "multi_source": 2287,
+      "single_source": 9354,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 11680
+      "medium": 11636
     },
     "consensus_distribution": {
-      "tentative": 11686
+      "tentative": 11642
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 11573,
+      "source_backed": 11529,
       "unverified": 5
     },
     "isolated_units": {
-      "count": 1989,
-      "sample": [
-        "persons/king-minos.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-184.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1872.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1874.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-1877.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2083.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2084.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2294.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2297.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2298.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2299.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2535.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
-        "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-084.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-085.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-087.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-088.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-089.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1054.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1055.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1056.md",
-        "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1057.md"
-      ]
+      "count": 0,
+      "sample": []
     },
     "candidate_debt": {
       "total": 0,
@@ -8673,8 +8647,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 9400,
-      "tentative_units": 11686,
+      "single_source_units": 9354,
+      "tentative_units": 11642,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -8687,9 +8661,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 593,
+    "title_format_issues": 591,
     "duplicate_titles": 0,
-    "cross_type_same_name": 166,
+    "cross_type_same_name": 124,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -8697,7 +8671,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 11686,
-    "total_findings": 759
+    "total_files": 11642,
+    "total_findings": 715
   }
 }

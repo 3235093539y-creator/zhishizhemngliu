@@ -2,7 +2,7 @@
 title: 巴罗克风格（Baroque）
 name_en: Baroque
 type: movement
-sub_type: style
+sub_type: style+term
 tags:
 - 第2章
 - movement
@@ -11,6 +11,7 @@ tags:
 - 第3篇
 - 第16篇
 - 第34篇
+- term
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1540-1540）
@@ -48,13 +49,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -66,18 +67,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 巴罗克风格（Baroque）；同组另有 baroque-2（巴洛克（Baroque）），不是同一对象。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: Baroque
+name_zh: 巴洛克
+translation_status: source_established
+aliases:
+- 巴洛克（Baroque）
+- Baroque
 ---
 
 ## 描述
 
-17—18 世纪风格
+时代风格标记
 
 ## 核心内容
 
 - **原文别名**: Baroque
 - **报告判定**: movement（style）
 - **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Baroque
+- **报告判定**: movement（style）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **报告判定**: term（style）
+- **章节**: 第34篇 产品·形态·历史
 
 ## 在层级体系中的位置
 

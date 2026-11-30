@@ -2,7 +2,7 @@
 title: 青年风格（Jugendstil）
 name_en: Jugendstil
 type: movement
-sub_type: design_movement
+sub_type: design_movement+term
 tags:
 - 第12章
 - movement
@@ -87,14 +87,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 4028-4028）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -113,12 +120,13 @@ aliases:
 - Jugendstil
 - 青年风格（ch11-movement-251）
 - ch11-movement-251
-disambiguation: 同名异指：本卡为 青年风格（Jugendstil）；同组另有 jugendstil-2（青春艺术风格（Jugendstil）），不是同一对象。
+- 青春艺术风格（Jugendstil）
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-term 组表：风格/运动
+1900 年前后的风格
 
 ## 核心内容
 
@@ -142,6 +150,27 @@ term 组表：风格/运动
 - **章节**: 第11章 世界现代设计（二）
 - **报告判定**: style
 - **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Jugendstil
+- **报告判定**: term（style）
+- **章节**: 第11章 世界现代设计（二）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Jugendstil
+- **报告判定**: term（style）
+- **章节**: 第11章 世界现代设计（二）
+- **报告判定**: style
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **章节**: 第34篇 产品·形态·历史
 
 ## 在层级体系中的位置
 

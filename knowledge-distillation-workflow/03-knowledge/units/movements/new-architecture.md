@@ -2,11 +2,14 @@
 title: 新建筑运动（New Architecture）
 name_en: New Architecture
 type: movement
-sub_type: design_movement
+sub_type: design_movement+term
 tags:
 - 第5章
 - movement
 - design_movement
+- 第48篇
+- term
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3110-3110）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 928-958）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +44,30 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 新建筑运动（New Architecture）；同组另有 new-architecture-2（新建筑（new architecture）），不是同一对象。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: new architecture
+name_zh: 新建筑
+translation_status: source_established
+aliases:
+- 新建筑（new architecture）
+- new architecture
 ---
 
 ## 描述
 
-20 世纪 20 年代欧洲建筑革新运动
+以新社会秩序、工业化与大众住宅为核心的建筑
 
 ## 核心内容
 
 - **原文别名**: New Architecture
 - **报告判定**: movement（design_movement）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: New Architecture
+- **报告判定**: movement（design_movement）
+- **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: new architecture
+- **报告判定**: term（concept）
+- **章节**: 第48篇 走向新建筑（节选）
 
 ## 在层级体系中的位置
 

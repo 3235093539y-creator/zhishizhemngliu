@@ -31,7 +31,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -45,6 +45,22 @@ relations:
   relation_type: contributor_to
   note: 中译本主编，撰主编序
   evidence: 来源：主编序与作者序（2020-margolin-whd1-frontmatter）
+- target: ../publications/2018-zhu-shuai-century-chinese-design-research-publication-638.md
+  relation_type: author_of
+  note: 反向：《装饰之道》（2018-zhu-shuai-century-chinese-design-research-publication-638） → 李砚祖（Li Yanzu）
+  evidence: 李砚祖著
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2018-zhu-shuai-century-chinese-design-research-publication-642.md
+  relation_type: author_of
+  note: 反向：《造物之美——产品设计的历史与美学》（2018-zhu-shuai-century-chinese-design-research-publication-642） → 李砚祖（Li Yanzu）
+  evidence: 李砚祖著
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: 李砚祖
 language_original: zh
@@ -81,6 +97,8 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（贡献者：中译本主编，撰主编序）
+- [2018-zhu-shuai-century-chinese-design-research-publication-638](../publications/2018-zhu-shuai-century-chinese-design-research-publication-638.md)（author_of：反向：《装饰之道》（2018-zhu-shuai-century-chinese-design-research-publication-638） → 李砚祖（Li Yanzu））
+- [2018-zhu-shuai-century-chinese-design-research-publication-642](../publications/2018-zhu-shuai-century-chinese-design-research-publication-642.md)（author_of：反向：《造物之美——产品设计的历史与美学》（2018-zhu-shuai-century-chinese-design-research-publication-642） → 李砚祖（Li Yanzu））
 
 ## 验证状态
 

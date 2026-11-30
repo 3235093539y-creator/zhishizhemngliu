@@ -36,7 +36,7 @@ relations:
   relation_type: associated_work
   note: 荷兰发明并支撑其海洋霸权
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
-- target: terms/standardization.md
+- target: procedures/standardization-2.md
   relation_type: uses_procedure
   note: 以标准件与高效组装方法建造
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
@@ -67,7 +67,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [荷兰（Netherlands）](../places/netherlands.md)（相关作品：荷兰发明并支撑其海洋霸权）
-- [标准化（Standardization）](../terms/standardization.md)（使用方法：以标准件与高效组装方法建造）
+- [标准化（Standardization）](../procedures/standardization-2.md)（使用方法：以标准件与高效组装方法建造）
 
 ## 验证状态
 

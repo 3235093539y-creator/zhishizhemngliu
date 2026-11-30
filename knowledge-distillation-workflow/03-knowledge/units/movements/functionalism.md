@@ -2,7 +2,7 @@
 title: 功能主义（functionalism）
 name_en: functionalism
 type: movement
-sub_type: style+concept
+sub_type: style+concept+term
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
@@ -40,6 +40,7 @@ tags:
 - 第69篇
 - 第70篇
 - 第73篇
+- 第30篇
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 63-63）
@@ -272,14 +273,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3824-3824）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 33
+source_count: 34
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -299,15 +307,16 @@ aliases:
 - 功能主义（Functionalism）
 - Functionalism
 - functionalism
+- 机能主义（functionalism）
 term_original: Functionalism
 name_zh: 功能主义
 translation_status: source_established
-disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-形式由功能决定的主张
+乌尔姆任务导向的美学
 
 ## 核心内容
 
@@ -365,6 +374,61 @@ disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡�
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
 - **报告判定**: term（concept）
 - **章节**: 第3篇 产品造型设计
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **报告判定**: term（concept）
+- **章节**: 第3篇 产品造型设计
+- **章节**: 第30篇 乌尔姆：传奇与留存的理念
 
 ## 在层级体系中的位置
 

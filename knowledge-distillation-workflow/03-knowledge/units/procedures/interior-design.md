@@ -18,7 +18,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
 hierarchy_scope_note: 主挂载 C.1（手工艺理想与工业生产）。 跨切面关系以 relations 为准。
-sub_type: craft+concept
+sub_type: craft+concept+term
 tags:
 - 待人工统一口径
 - 边界例举
@@ -39,6 +39,7 @@ tags:
 - 第7章
 - 第29章
 - interior design
+- 第82篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第22章。
   location: 第22章（分析文档 §15.1/§15.2；原文定位待补）
@@ -135,16 +136,23 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
     chapter_id: ch29-latin-america-cuba-mexico-brazil
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3739-3739）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 13
+source_count: 14
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 8
+version: 9
 evidence_status: source_backed
-disambiguation: 保留主类 procedure；原 term 小类 concept 已并入本卡。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
 relations: []
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: interior design
@@ -159,7 +167,7 @@ aliases:
 
 ## 描述
 
-概念；interior design
+以建筑技术创造空间艺术
 
 ## 核心内容
 
@@ -180,6 +188,25 @@ aliases:
 - **原文别名**: 概念
 - **报告判定**: interior design
 - **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: 概念
+- **报告判定**: interior design
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **报告判定**: term（profession）
+- **章节**: 第82篇 21 世纪的工业设计（荣久庵宪司）
 
 ## 在层级体系中的位置
 

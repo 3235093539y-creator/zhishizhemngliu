@@ -2,11 +2,13 @@
 title: 沃康松的鸭子（Vaucanson's duck）
 name_en: Vaucanson's duck
 type: device
-sub_type: machine
+sub_type: machine+work
 tags:
 - 第54篇
 - device
 - machine
+- work
+- model
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 1678-1678）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +36,28 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 沃康松的鸭子（Vaucanson's duck）；同组另有 vaucanson-s-duck（沃康松的“鸭子”（Vaucanson's duck）），不是同一对象。
+disambiguation: 保留主类 device；原 work 小类已并入本卡。
+title_original: Vaucanson's duck
+language_original: en
+name_zh: 沃康松的“鸭子”
+aliases:
+- 沃康松的“鸭子”（Vaucanson's duck）
+- Vaucanson's duck
 ---
 
 ## 描述
 
-自动机械装置
+18 世纪自动机械装置，奇迹作品的代表
 
 ## 核心内容
 
 - **原文别名**: Vaucanson's duck
 - **报告判定**: device（machine）
 - **章节**: 第54篇 永相矛盾的艺术与技术
+- **原文别名**: Vaucanson's duck
+- **报告判定**: device（machine）
+- **章节**: 第54篇 永相矛盾的艺术与技术
+- **报告判定**: work（model）
 
 ## 在层级体系中的位置
 

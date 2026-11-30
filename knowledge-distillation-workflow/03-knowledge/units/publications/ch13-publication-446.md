@@ -16,13 +16,13 @@ sources:
     chapter_id: ch13-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../institutions/stone.md
+  relation_type: published_by
+  note: 《小伙子》（ch13-publication-446） → 斯通和金博尔公司（Stone）
+  evidence: 斯通和金博尔公司也出版了颇为成功的90年代的“小杂志”（little magazine），名为《小伙子》（The Chap Book），介绍了当时美国和欧洲所有的文学和艺术运动。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L744-L748
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: ch13-publication-446
@@ -61,6 +69,7 @@ The Chap Book，斯通和金博尔
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [stone](../institutions/stone.md)（published_by：《小伙子》（ch13-publication-446） → 斯通和金博尔公司（Stone））
 
 ## 验证状态
 

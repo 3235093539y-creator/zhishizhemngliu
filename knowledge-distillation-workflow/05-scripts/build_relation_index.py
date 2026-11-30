@@ -246,6 +246,7 @@ for f, dname in iter_all_units():
     # ── Source 2: five-level hierarchy memberships ──
     allowed_hierarchy_roles = {
         "term_anchor", "representative_work", "key_person", "key_institution",
+        "key_publication", "key_work", "civilization_context",
         "geographical_context", "source_publication", "procedure", "evidence_event",
         "historical_context", "counterexample", "boundary_case", "supporting_source",
         "contested_claim",

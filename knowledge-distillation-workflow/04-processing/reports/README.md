@@ -51,5 +51,7 @@
 | `relation-batch-06.md` | D9 新增 KU 关系 R6 | 141 候选、102 批准、204 边；孤立 2084→1994 |
 | `relation-batch-07.md` | D9 来源段落补关系 R7 | 21 候选、3 批准、6 边；孤立 1994→1992 |
 | `remaining-duplicates-cleanup-2026-11-29.md` | 剩余重复清理 | 10 组合并、183 张补消歧；同类型同名组 0 |
+| `isolated-units-cleanup-2026-11-30.md` | 剩余孤立单元处理 | 层级角色漏配修复；孤立 1989→0 |
+| `fuzzy-boundary-cleanup-2026-11-30.md` | 模糊边界第二轮处理 | 44 组并入主类；跨类型 166→124，缺消歧 0 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

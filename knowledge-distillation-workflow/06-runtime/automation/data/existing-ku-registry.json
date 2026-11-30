@@ -16218,12 +16218,6 @@
   "name_en": "Medieval Revival"
  },
  {
-  "path": "movements/memphis-2.md",
-  "type": "movement",
-  "title": "孟菲斯（Memphis）",
-  "name_en": "Memphis"
- },
- {
   "path": "movements/metabolism-2.md",
   "type": "movement",
   "title": "新陈代谢运动（Metabolism）",
@@ -56202,12 +56196,6 @@
   "name_en": "anthroposophy"
  },
  {
-  "path": "terms/anti-design-2.md",
-  "type": "term",
-  "title": "反设计（anti-design）",
-  "name_en": "anti-design"
- },
- {
   "path": "terms/applied-art.md",
   "type": "term",
   "title": "实用美术（applied art）",
@@ -56230,12 +56218,6 @@
   "type": "term",
   "title": "原型空间（archetypal space）",
   "name_en": "archetypal space"
- },
- {
-  "path": "terms/archetypes.md",
-  "type": "term",
-  "title": "建筑风格（Archetypes）",
-  "name_en": "Archetypes"
  },
  {
   "path": "terms/architectonic-art.md",
@@ -56340,12 +56322,6 @@
   "name_en": "artistic abstraction"
  },
  {
-  "path": "terms/arts-and-crafts-movement-2.md",
-  "type": "term",
-  "title": "工艺美术运动（Arts and Crafts Movement）",
-  "name_en": "Arts and Crafts Movement"
- },
- {
   "path": "terms/atomic-energy.md",
   "type": "term",
   "title": "原子能（atomic energy）",
@@ -56410,12 +56386,6 @@
   "type": "term",
   "title": "电木（bakelite）",
   "name_en": "bakelite"
- },
- {
-  "path": "terms/baroque-2.md",
-  "type": "term",
-  "title": "巴洛克（Baroque）",
-  "name_en": "Baroque"
  },
  {
   "path": "terms/beauty.md",
@@ -59124,12 +59094,6 @@
   "name_en": "composition exercises"
  },
  {
-  "path": "terms/computer-aided-design.md",
-  "type": "term",
-  "title": "CAD（computer-aided design）",
-  "name_en": "computer-aided design"
- },
- {
   "path": "terms/concept-design.md",
   "type": "term",
   "title": "概念设计（concept design）",
@@ -59290,12 +59254,6 @@
   "type": "term",
   "title": "工匠（Craftsman）",
   "name_en": "Craftsman"
- },
- {
-  "path": "terms/craftsmanship.md",
-  "type": "term",
-  "title": "工艺（craftsmanship）",
-  "name_en": "craftsmanship"
  },
  {
   "path": "terms/creative-bridge.md",
@@ -59772,12 +59730,6 @@
   "name_en": "design management"
  },
  {
-  "path": "terms/design-methodology.md",
-  "type": "term",
-  "title": "设计方法论（design methodology）",
-  "name_en": "design methodology"
- },
- {
   "path": "terms/design-methods-2.md",
   "type": "term",
   "title": "设计方法（design methods）",
@@ -59806,12 +59758,6 @@
   "type": "term",
   "title": "设计政策（design policy）",
   "name_en": "design policy"
- },
- {
-  "path": "terms/design-process-2.md",
-  "type": "term",
-  "title": "设计程序（design process）",
-  "name_en": "design process"
  },
  {
   "path": "terms/design-research.md",
@@ -60408,12 +60354,6 @@
   "name_en": "functional beauty"
  },
  {
-  "path": "terms/functionalism-3.md",
-  "type": "term",
-  "title": "机能主义（functionalism）",
-  "name_en": "functionalism"
- },
- {
   "path": "terms/functionality.md",
   "type": "term",
   "title": "功能性 / 物质性（functionality）",
@@ -60550,12 +60490,6 @@
   "type": "term",
   "title": "良好品味（good taste）",
   "name_en": "good taste"
- },
- {
-  "path": "terms/gothic.md",
-  "type": "term",
-  "title": "哥特式（Gothic）",
-  "name_en": "Gothic"
  },
  {
   "path": "terms/grammar-of-ornament-principle.md",
@@ -60912,12 +60846,6 @@
   "name_en": "indeterminacy"
  },
  {
-  "path": "terms/index.md",
-  "type": "term",
-  "title": "指示符号（index）",
-  "name_en": "index"
- },
- {
   "path": "terms/industrial-aesthetics.md",
   "type": "term",
   "title": "工业美学（industrial aesthetics）",
@@ -60946,12 +60874,6 @@
   "type": "term",
   "title": "工业设计师（industrial designer）",
   "name_en": "industrial designer"
- },
- {
-  "path": "terms/industrial-production-3.md",
-  "type": "term",
-  "title": "工业化生产（industrial production）",
-  "name_en": "industrial production"
  },
  {
   "path": "terms/industrial-society.md",
@@ -61044,18 +60966,6 @@
   "name_en": "interdisciplinarity"
  },
  {
-  "path": "terms/interior-design-2.md",
-  "type": "term",
-  "title": "室内设计（interior design）",
-  "name_en": "interior design"
- },
- {
-  "path": "terms/international-style-2.md",
-  "type": "term",
-  "title": "国际式（International Style）",
-  "name_en": "International Style"
- },
- {
   "path": "terms/intrinsic-aims.md",
   "type": "term",
   "title": "内在价值 / 工具价值（intrinsic aims）",
@@ -61132,12 +61042,6 @@
   "type": "term",
   "title": "日本工业标准（JIS）",
   "name_en": "JIS"
- },
- {
-  "path": "terms/jugendstil-2.md",
-  "type": "term",
-  "title": "青春艺术风格（Jugendstil）",
-  "name_en": "Jugendstil"
  },
  {
   "path": "terms/junk-ship.md",
@@ -61422,12 +61326,6 @@
   "name_en": "marketing mix"
  },
  {
-  "path": "terms/marketing.md",
-  "type": "term",
-  "title": "市场营销（marketing）",
-  "name_en": "marketing"
- },
- {
   "path": "terms/maschinenmobel.md",
   "type": "term",
   "title": "机器家具（Maschinenmöbel）",
@@ -61572,12 +61470,6 @@
   "name_en": "meta-discourse"
  },
  {
-  "path": "terms/metabolism.md",
-  "type": "term",
-  "title": "新陈代谢（Metabolism）",
-  "name_en": "Metabolism"
- },
- {
   "path": "terms/metadesign.md",
   "type": "term",
   "title": "元设计（metadesign）",
@@ -61674,12 +61566,6 @@
   "name_en": "miniaturization"
  },
  {
-  "path": "terms/minimalism-3.md",
-  "type": "term",
-  "title": "极少主义（Minimalism）",
-  "name_en": "Minimalism"
- },
- {
   "path": "terms/mobile-povero.md",
   "type": "term",
   "title": "简单家具（mobile povero）",
@@ -61732,12 +61618,6 @@
   "type": "term",
   "title": "模量（modulus）",
   "name_en": "modulus"
- },
- {
-  "path": "terms/monograph-2.md",
-  "type": "term",
-  "title": "专论（monograph）",
-  "name_en": "monograph"
  },
  {
   "path": "terms/monotheism.md",
@@ -61882,12 +61762,6 @@
   "type": "term",
   "title": "中立形式（neutral form）",
   "name_en": "neutral form"
- },
- {
-  "path": "terms/new-architecture-2.md",
-  "type": "term",
-  "title": "新建筑（new architecture）",
-  "name_en": "new architecture"
  },
  {
   "path": "terms/new-craftsmanship.md",
@@ -62056,12 +61930,6 @@
   "type": "term",
   "title": "操作知识（operative knowledge）",
   "name_en": "operative knowledge"
- },
- {
-  "path": "terms/optimization-2.md",
-  "type": "term",
-  "title": "最优化（optimization）",
-  "name_en": "optimization"
  },
  {
   "path": "terms/oracle-bone-script.md",
@@ -62352,12 +62220,6 @@
   "name_en": "polyurethane foam"
  },
  {
-  "path": "terms/pop-design-2.md",
-  "type": "term",
-  "title": "波普设计（Pop design）",
-  "name_en": "Pop design"
- },
- {
   "path": "terms/pop.md",
   "type": "term",
   "title": "波普（Pop）",
@@ -62416,12 +62278,6 @@
   "type": "term",
   "title": "战后婴儿潮（post-war babyboom）",
   "name_en": "post-war babyboom"
- },
- {
-  "path": "terms/postmodern-design-2.md",
-  "type": "term",
-  "title": "后现代设计（postmodern design）",
-  "name_en": "postmodern design"
  },
  {
   "path": "terms/practical-reasoning.md",
@@ -62682,12 +62538,6 @@
   "name_en": "Pythagoreans"
  },
  {
-  "path": "terms/qing-dynasty.md",
-  "type": "term",
-  "title": "清王朝（Qing dynasty）",
-  "name_en": "Qing dynasty"
- },
- {
   "path": "terms/qipao.md",
   "type": "term",
   "title": "旗袍（Qipao）",
@@ -62742,22 +62592,10 @@
   "name_en": "rational rules"
  },
  {
-  "path": "terms/rationalism.md",
-  "type": "term",
-  "title": "理性主义 / 实证主义（rationalism）",
-  "name_en": "rationalism"
- },
- {
   "path": "terms/rationality.md",
   "type": "term",
   "title": "合理性（rationality）",
   "name_en": "rationality"
- },
- {
-  "path": "terms/rationalization.md",
-  "type": "term",
-  "title": "合理化（Rationalization）",
-  "name_en": "Rationalization"
  },
  {
   "path": "terms/readerly.md",
@@ -62904,12 +62742,6 @@
   "name_en": "Romance"
  },
  {
-  "path": "terms/romanticism-2.md",
-  "type": "term",
-  "title": "浪漫主义（Romanticism）",
-  "name_en": "Romanticism"
- },
- {
   "path": "terms/roof-garden.md",
   "type": "term",
   "title": "屋顶花园（roof garden）",
@@ -62970,22 +62802,10 @@
   "name_en": "scientific design"
  },
  {
-  "path": "terms/scientific-management-2.md",
-  "type": "term",
-  "title": "科学管理（scientific management）",
-  "name_en": "scientific management"
- },
- {
   "path": "terms/scientific-method.md",
   "type": "term",
   "title": "科学方法 / 设计方法（scientific method）",
   "name_en": "scientific method"
- },
- {
-  "path": "terms/secession.md",
-  "type": "term",
-  "title": "分离派（Secession，运动/学派义）",
-  "name_en": "Secession"
  },
  {
   "path": "terms/second-nature.md",
@@ -63174,12 +62994,6 @@
   "name_en": "Socialist Realism"
  },
  {
-  "path": "terms/socio-design.md",
-  "type": "term",
-  "title": "社会设计（Socio-design）",
-  "name_en": "Socio-design"
- },
- {
   "path": "terms/software-age.md",
   "type": "term",
   "title": "软件时代（software age）",
@@ -63234,12 +63048,6 @@
   "name_en": "standard"
  },
  {
-  "path": "terms/standardization.md",
-  "type": "term",
-  "title": "标准化（Standardization）",
-  "name_en": "Standardization"
- },
- {
   "path": "terms/starbursts.md",
   "type": "term",
   "title": "星星闪烁型（starbursts）",
@@ -63264,12 +63072,6 @@
   "name_en": "Stone Age"
  },
  {
-  "path": "terms/streamlining.md",
-  "type": "term",
-  "title": "流线形（streamlining）",
-  "name_en": "streamlining"
- },
- {
   "path": "terms/structure.md",
   "type": "term",
   "title": "结构（Structure）",
@@ -63286,12 +63088,6 @@
   "type": "term",
   "title": "少风格（Styleness）",
   "name_en": "Styleness"
- },
- {
-  "path": "terms/styling.md",
-  "type": "term",
-  "title": "造型设计（styling）",
-  "name_en": "styling"
  },
  {
   "path": "terms/stylisme.md",
@@ -63352,12 +63148,6 @@
   "type": "term",
   "title": "象征符号（symbol）",
   "name_en": "symbol"
- },
- {
-  "path": "terms/symbolism-2.md",
-  "type": "term",
-  "title": "象征主义（symbolism）",
-  "name_en": "symbolism"
  },
  {
   "path": "terms/symbols-of-power.md",
@@ -63630,12 +63420,6 @@
   "name_en": "Tradition"
  },
  {
-  "path": "terms/trans-high-tech.md",
-  "type": "term",
-  "title": "准高技派（Trans-High-Tech）",
-  "name_en": "Trans-High-Tech"
- },
- {
   "path": "terms/transferable-skills.md",
   "type": "term",
   "title": "可迁移技能（transferable skills）",
@@ -63688,12 +63472,6 @@
   "type": "term",
   "title": "两个文化（two cultures）",
   "name_en": "two cultures"
- },
- {
-  "path": "terms/typography.md",
-  "type": "term",
-  "title": "字体排印（typography）",
-  "name_en": "typography"
  },
  {
   "path": "terms/typological-approach.md",
@@ -65152,12 +64930,6 @@
   "type": "work",
   "title": "奥别蒂娱乐中心（Aubette）",
   "name_en": "Aubette"
- },
- {
-  "path": "works/audi-a-2.md",
-  "type": "work",
-  "title": "奥迪 A6（Audi A）",
-  "name_en": "Audi A"
  },
  {
   "path": "works/auriol.md",
@@ -67086,12 +66858,6 @@
   "name_en": "David"
  },
  {
-  "path": "works/dc.md",
-  "type": "work",
-  "title": "道格拉斯 DC-2",
-  "name_en": "Douglas DC-2"
- },
- {
   "path": "works/dekorative-schrift.md",
   "type": "work",
   "title": "艾克曼字体手册封面（Dekorative Schrift）",
@@ -67390,12 +67156,6 @@
   "type": "work",
   "title": "福特汽车（Ford car）",
   "name_en": "Ford car"
- },
- {
-  "path": "works/ford-ka-2.md",
-  "type": "work",
-  "title": "Ka 型车（Ford Ka）",
-  "name_en": "Ford Ka"
  },
  {
   "path": "works/ford-model-t.md",
@@ -67756,12 +67516,6 @@
   "type": "work",
   "title": "维特拉斯科（Hvitrask）住所与工作室",
   "name_en": "Hvitrask"
- },
- {
-  "path": "works/ibm-typewriter-2.md",
-  "type": "work",
-  "title": "IBM 打字机（IBM typewriter）",
-  "name_en": "IBM typewriter"
  },
  {
   "path": "works/ide.md",
@@ -68194,12 +67948,6 @@
   "type": "work",
   "title": "摩卡公馆（Mácha villa）",
   "name_en": "Mácha villa"
- },
- {
-  "path": "works/macintosh-2.md",
-  "type": "work",
-  "title": "麦金塔电脑（Macintosh）",
-  "name_en": "Macintosh"
  },
  {
   "path": "works/maiolica-house.md",
@@ -69714,12 +69462,6 @@
   "name_en": "tungsten-halogen lamp"
  },
  {
-  "path": "works/turk.md",
-  "type": "work",
-  "title": "“自动下国际象棋的人”（Turk）",
-  "name_en": "Turk"
- },
- {
   "path": "works/turun-sanomat-newspaper-building.md",
   "type": "work",
   "title": "图卢·萨诺玛特报社建筑（Turun Sanomat Newspaper Building）",
@@ -69856,12 +69598,6 @@
   "type": "work",
   "title": "瓦西里椅子（Vasily Chair）",
   "name_en": "Vasily Chair"
- },
- {
-  "path": "works/vaucanson-s-duck.md",
-  "type": "work",
-  "title": "沃康松的“鸭子”（Vaucanson's duck）",
-  "name_en": "Vaucanson's duck"
  },
  {
   "path": "works/venturi-house.md",

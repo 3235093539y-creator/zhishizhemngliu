@@ -2,11 +2,13 @@
 title: 社会设计（socio-design）
 name_en: socio-design
 type: procedure
-sub_type: design_method
+sub_type: design_method+term
 tags:
 - 第72篇
 - procedure
 - design_method
+- term
+- concept
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 2521-2523）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +36,29 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 社会设计（socio-design）；同组另有 socio-design（社会设计（Socio-design）），不是同一对象。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
+term_original: Socio-design
+name_zh: 社会设计
+translation_status: source_established
+aliases:
+- 社会设计（Socio-design）
+- Socio-design
 ---
 
 ## 描述
 
-以改变生活环境物质成分改变行为
+通过改变物质环境改变社会行为
 
 ## 核心内容
 
 - **原文别名**: socio-design
 - **报告判定**: procedure（design_method）
 - **章节**: 第72篇 没有粗俗，只有设计
+- **原文别名**: socio-design
+- **报告判定**: procedure（design_method）
+- **章节**: 第72篇 没有粗俗，只有设计
+- **原文别名**: Socio-design
+- **报告判定**: term（concept）
 
 ## 在层级体系中的位置
 

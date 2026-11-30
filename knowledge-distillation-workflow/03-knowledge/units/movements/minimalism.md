@@ -2,7 +2,7 @@
 title: 减少主义（Minimalism）
 name_en: Minimalism
 type: movement
-sub_type: style+concept
+sub_type: style+concept+term
 tags:
 - 第8章
 - movement
@@ -78,14 +78,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 3847-3889）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 304-304）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -106,12 +120,14 @@ aliases:
 - minimalism
 - 减少主义（Reductionism）
 - Reductionism
-disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
+- 极简抽象主义（minimalism）
+- 极少主义（Minimalism）
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-图示象征的修剪
+禅宗居室内部呈现的视觉特征
 
 ## 核心内容
 
@@ -153,6 +169,46 @@ disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡�
 - **章节**: 第11章 世界现代设计（二）
 - **原文别名**: Reductionism
 - **章节**: 第70篇 当代设计
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: 减少主义；minimalism
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: Minimalism
+- **报告判定**: movement（style）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **报告判定**: term（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: 减少主义；minimalism
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Reductionism
+- **章节**: 第70篇 当代设计
+- **原文别名**: minimalism
+- **章节**: 第40篇 简朴
 
 ## 在层级体系中的位置
 

@@ -2,7 +2,7 @@
 title: 国际风格（International Style）
 name_en: International Style
 type: movement
-sub_type: style
+sub_type: style+term
 tags:
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - movement
@@ -19,6 +19,7 @@ tags:
 - 第45篇
 - 第46篇
 - 第49篇
+- term
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -105,14 +106,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2943-2943）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 12
+source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 11
+version: 12
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -124,18 +132,40 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
-disambiguation: 同名异指：本卡为 国际风格（International Style）；同组另有 international-style-2（国际式（International Style）），不是同一对象。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: International Style
+name_zh: 国际式
+translation_status: source_established
+aliases:
+- 国际式风格（International Style）
+- International Style
+- 国际主义风格（International Style）
+- 国际式（International Style）
 ---
 
 ## 描述
 
-现代建筑/设计风格
+密斯通过设计实践推动的战后建筑风格
 
 ## 核心内容
 
 - **原文别名**: International Style
 - **报告判定**: movement（style）
 - **来源**: 正文 L169（Crowley 书名）
+- **原文别名**: International Style
+- **报告判定**: movement（style）
+- **来源**: 正文 L169（Crowley 书名）
+- **报告判定**: term（style）
+- **章节**: 第21篇 有机建筑语言（1953）
+- **报告判定**: term（style）
+- **章节**: 第21篇 有机建筑语言（1953）
+- **章节**: 第22篇 语义学：建筑艺术交流的模式
+- **报告判定**: term（style）
+- **章节**: 第21篇 有机建筑语言（1953）
+- **报告判定**: term（style）
+- **章节**: 第21篇 有机建筑语言（1953）
+- **章节**: 第22篇 语义学：建筑艺术交流的模式
+- **章节**: 第49篇 论建筑
 
 ## 在层级体系中的位置
 

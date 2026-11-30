@@ -2,13 +2,14 @@
 title: 索引（Index）
 name_en: Index
 type: genre
-sub_type: index
+sub_type: index+term
 tags:
 - 第4章
 - genre
 - index
 - term
 - concept
+- 第20篇
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 730-740）
@@ -17,14 +18,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 2855-2855）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,12 +49,14 @@ name_zh: 索引
 translation_status: source_established
 aliases:
 - Index
-disambiguation: 同名异指：本卡为 索引（Index）；同组另有 index（指示符号（index）），不是同一对象。
+- 指示符号（index）
+- index
+disambiguation: 保留主类 genre；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-学术专著必要组成部分
+以因果联系标识对象
 
 ## 核心内容
 
@@ -57,6 +67,15 @@ disambiguation: 同名异指：本卡为 索引（Index）；同组另有 index�
 - **报告判定**: genre（index）
 - **章节**: 第4章 1949 年后的中国设计研究的学术历程
 - **报告判定**: term（concept）
+- **原文别名**: Index；旧译“引得”
+- **报告判定**: genre（index）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **原文别名**: Index；旧译“引得”
+- **报告判定**: genre（index）
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
+- **报告判定**: term（concept）
+- **原文别名**: index
+- **章节**: 第20篇 设计的符号学方法
 
 ## 在层级体系中的位置
 

@@ -2,11 +2,13 @@
 title: 新陈代谢运动（Metabolism）
 name_en: Metabolism
 type: movement
-sub_type: design_movement
+sub_type: design_movement+term
 tags:
 - 第27篇
 - movement
 - design_movement
+- term
+- concept
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 3364-3382）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3364-3412）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +43,28 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 新陈代谢运动（Metabolism）；同组另有 metabolism（新陈代谢（Metabolism）），不是同一对象。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: Metabolism
+name_zh: 新陈代谢
+translation_status: source_established
+aliases:
+- 新陈代谢（Metabolism）
+- Metabolism
 ---
 
 ## 描述
 
-1960 年代日本建筑运动
+机器时代向生命时代转移的建筑思想
 
 ## 核心内容
 
 - **原文别名**: Metabolism
 - **报告判定**: movement（design_movement）
 - **章节**: 第27篇 从新陈代谢到共生
+- **原文别名**: Metabolism
+- **报告判定**: movement（design_movement）
+- **章节**: 第27篇 从新陈代谢到共生
+- **报告判定**: term（concept）
 
 ## 在层级体系中的位置
 

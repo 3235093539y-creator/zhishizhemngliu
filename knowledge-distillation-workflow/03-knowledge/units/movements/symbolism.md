@@ -2,7 +2,7 @@
 title: 象征主义（Symbolism）
 name_en: Symbolism
 type: movement
-sub_type: other
+sub_type: other+term
 tags:
 - 第3章
 - movement
@@ -12,6 +12,9 @@ tags:
 - 第15章
 - style
 - 第25章
+- 第67篇
+- term
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2552-2552）
@@ -41,14 +44,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2258-2269）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -67,12 +77,17 @@ aliases:
 - ch15-movement-438
 - 象征主义（ch25-movement-478）
 - ch25-movement-478
-disambiguation: 同名异指：本卡为 象征主义（Symbolism）；同组另有 symbolism-2（象征主义（symbolism）），不是同一对象。
+- 象征主义（symbolism）
+- symbolism
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: symbolism
+name_zh: 象征主义
+translation_status: source_established
 ---
 
 ## 描述
 
-term 组表：风格/运动
+产品象征内容
 
 ## 核心内容
 
@@ -117,6 +132,50 @@ term 组表：风格/运动
 - **报告判定**: style
 - **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **报告判定**: style
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: Symbolism
+- **报告判定**: movement（other）
+- **章节**: 第3章 “新艺术”运动
+- **类型**: movement
+- **报告判定**: design_movement
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **报告判定**: style
+- **章节**: 第15章 其他各个地区的初步工业化（1750—1900）
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: symbolism
+- **报告判定**: term（concept）
+- **章节**: 第67篇 从大众品位到大众风格（节选）
 
 ## 在层级体系中的位置
 

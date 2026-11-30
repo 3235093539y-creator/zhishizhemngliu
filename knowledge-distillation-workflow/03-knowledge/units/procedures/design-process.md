@@ -2,7 +2,7 @@
 title: 设计过程（design process）
 name_en: design process
 type: procedure
-sub_type: design_process
+sub_type: design_process+term
 tags:
 - 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）
 - procedure
@@ -10,6 +10,10 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - 第4篇
 - 第79篇
+- 第9篇
+- term
+- concept
+- 第4章
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 13-13）
@@ -53,14 +57,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1667-1681）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
+- citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+  location: 祝帅《中国设计研究百年》（行 704-704）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -72,18 +90,35 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
-disambiguation: 同名异指：本卡为 设计过程（design process）；同组另有 design-process-2（设计程序（design process）），不是同一对象。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
+term_original: design process
+name_zh: 设计程序
+translation_status: source_established
+aliases:
+- 设计程序（2018-zhu-shuai-century-chinese-design-research-term-670）
+- 2018-zhu-shuai-century-chinese-design-research-term-670
+- 设计程序（design process）
+- design process
 ---
 
 ## 描述
 
-设计活动的过程，本文多处讨论其科学化
+艺术设计过程研究对象
 
 ## 核心内容
 
 - **原文别名**: design process
 - **报告判定**: procedure（design_process）
 - **来源**: 正文 L13, L41, L49
+- **原文别名**: design process
+- **报告判定**: procedure（design_process）
+- **来源**: 正文 L13, L41, L49
+- **报告判定**: term（concept）
+- **章节**: 第9篇 设计是什么？
+- **报告判定**: term（concept）
+- **章节**: 第9篇 设计是什么？
+- **类型**: term
+- **章节**: 第4章 1949 年后的中国设计研究的学术历程
 
 ## 在层级体系中的位置
 

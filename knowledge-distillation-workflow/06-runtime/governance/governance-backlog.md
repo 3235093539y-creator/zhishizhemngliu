@@ -1,9 +1,9 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-29 23:57
+> Snapshot: 2026-11-30 11:02
 > Structural health: 93/130
-> Knowledge units: 11686
+> Knowledge units: 11642
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
@@ -26,39 +26,37 @@ No active items.
 | P1-TRANSLATION-PUBLICATIONS-TITLE_ORIGINAL | translation field coverage incomplete: publications.title_original | 4 missing | open |
 | P1-TRANSLATION-PUBLICATIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: publications.language_original | 4 missing | open |
 | P1-TRANSLATION-PUBLICATIONS-NAME_ZH | translation field coverage incomplete: publications.name_zh | 4 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 15 missing | open |
-| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 1546 missing | open |
-| P1-TRANSLATION-TERMS-NAME_ZH | translation field coverage incomplete: terms.name_zh | 15 missing | open |
-| P1-TRANSLATION-TERMS-TRANSLATION_STATUS | translation field coverage incomplete: terms.translation_status | 15 missing | open |
+| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 14 missing | open |
+| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 1510 missing | open |
+| P1-TRANSLATION-TERMS-NAME_ZH | translation field coverage incomplete: terms.name_zh | 14 missing | open |
+| P1-TRANSLATION-TERMS-TRANSLATION_STATUS | translation field coverage incomplete: terms.translation_status | 14 missing | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 6 findings | open |
-| P1-EVIDENCE-REF | evidence references are broken | 101 | open |
+| P1-EVIDENCE-REF | evidence references are broken | 99 | open |
 
 ## System defects - P2
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 593 findings | open |
-| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 166 findings | open |
+| P2-CONTENT-TITLE | title format issue | 591 findings | open |
+| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 124 findings | open |
 | P2-RUNTIME-EPHEMERAL | ephemeral runtime residue remains | 1 files | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 9400 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 11686 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 9354 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 11642 | research_debt |
 | RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
-| ID | Issue | Scope | Status |
-|---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 1989 | candidate_opportunity |
+No active items.
 
 ## Completed mechanical signals
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-11-29 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-11-29 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-11-29 | completed |
+| C-FM | required frontmatter coverage complete | 2026-11-30 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-11-30 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-11-30 | completed |

@@ -2,11 +2,13 @@
 title: DC-2（Douglas DC）
 name_en: Douglas DC-2
 type: device
-sub_type: aircraft
+sub_type: aircraft+work
 tags:
 - 第7章
 - device
 - aircraft
+- 第28章
+- work
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5297-5297）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第28章 美国（1917—1941）。
+  location: 第28章 美国（1917—1941）（行 582-582）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch28-america
+    source_file: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md
+    chapter_id: ch28-america
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +43,30 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 DC-2（Douglas DC）；同组另有 dc（道格拉斯 DC-2），不是同一对象。
+disambiguation: 保留主类 device；原 work 小类已并入本卡。
+title_original: DC
+language_original: en
+name_zh: 道格拉斯 DC-2
+aliases:
+- 道格拉斯 DC-2
+- Douglas DC-2
 ---
 
 ## 描述
 
-道格拉斯全金属客机
+1934 年交付 TWA
 
 ## 核心内容
 
 - **原文别名**: Douglas DC-2，1934
 - **报告判定**: device（aircraft）
 - **章节**: 第7章 工业设计的兴起
+- **原文别名**: Douglas DC-2，1934
+- **报告判定**: device（aircraft）
+- **章节**: 第7章 工业设计的兴起
+- **类型**: work
+- **报告判定**: aircraft
+- **章节**: 第28章 美国（1917—1941）
 
 ## 在层级体系中的位置
 

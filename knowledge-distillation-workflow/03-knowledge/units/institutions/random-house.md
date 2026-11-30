@@ -16,13 +16,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../publications/ch28-publication-570.md
+  relation_type: publisher_of
+  note: 反向：《老实人》（ch28-publication-570） → 兰登书屋（Random House）
+  evidence: 除了与诺普出版社合作，艾德勒也为兰登书屋出版社工作，在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L854-L858
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Random House
@@ -62,6 +70,7 @@ publisher；institution
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ch28-publication-570](../publications/ch28-publication-570.md)（publisher_of：反向：《老实人》（ch28-publication-570） → 兰登书屋（Random House））
 
 ## 验证状态
 

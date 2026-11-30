@@ -97,7 +97,7 @@ consensus: tentative
 source_count: 11
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -120,6 +120,14 @@ relations:
   note: 反向：《艺术的精神面》（2006-li-yanzu-foreign-design-classics-vol1-publication-1206） → 瓦西里·康定斯基（Wassily Kandinsky）
   evidence: 康定斯基理论著
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/concerning-the-spiritual-in-art.md
+  relation_type: author_of
+  note: 反向：《关于艺术的精神》（Concerning the Spiritual in Art） → 瓦西里·康定斯基（Wassily Kandinsky）
+  evidence: 康定斯基 1911 年艺术理论著
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -164,6 +172,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 
 - [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：魏玛/德绍时期教员）
 - [2006-li-yanzu-foreign-design-classics-vol1-publication-1206](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-1206.md)（author_of：反向：《艺术的精神面》（2006-li-yanzu-foreign-design-classics-vol1-publication-1206） → 瓦西里·康定斯基（Wassily Kandinsky））
+- [concerning-the-spiritual-in-art](../publications/concerning-the-spiritual-in-art.md)（author_of：反向：《关于艺术的精神》（Concerning the Spiritual in Art） → 瓦西里·康定斯基（Wassily Kandinsky））
 
 ## 验证状态
 

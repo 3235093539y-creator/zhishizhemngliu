@@ -25,13 +25,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -42,7 +42,15 @@ topic_memberships:
   role: key_person
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/ch13-publication-391.md
+  relation_type: author_of
+  note: 反向：《形式与功能》（ch13-publication-391） → 霍拉肖·格里诺（Horatio Greenough）
+  evidence: 格里诺著
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Horatio Greenough
@@ -72,6 +80,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ch13-publication-391](../publications/ch13-publication-391.md)（author_of：反向：《形式与功能》（ch13-publication-391） → 霍拉肖·格里诺（Horatio Greenough））
 
 ## 验证状态
 

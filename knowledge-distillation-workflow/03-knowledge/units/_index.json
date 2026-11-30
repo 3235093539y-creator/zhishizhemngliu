@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29",
-  "total": 11686,
+  "generated": "2026-11-30",
+  "total": 11642,
   "counts_by_type": {
     "carrier": 5,
     "device": 288,
@@ -8,7 +8,7 @@
     "genre": 62,
     "infrastructure": 39,
     "institution": 1617,
-    "movement": 254,
+    "movement": 253,
     "period": 180,
     "person": 2970,
     "place": 735,
@@ -17,8 +17,8 @@
     "publication": 1424,
     "series": 38,
     "symbol": 42,
-    "term": 1548,
-    "work": 1017
+    "term": 1512,
+    "work": 1010
   },
   "items": [
     {
@@ -16238,12 +16238,6 @@
       "path": "units/movements/medieval-revival.md",
       "type": "movement",
       "title": "中世纪风格复兴（Medieval Revival）"
-    },
-    {
-      "slug": "memphis-2",
-      "path": "units/movements/memphis-2.md",
-      "type": "movement",
-      "title": "孟菲斯（Memphis）"
     },
     {
       "slug": "metabolism-2",
@@ -56224,12 +56218,6 @@
       "title": "人本生教义（anthroposophy）"
     },
     {
-      "slug": "anti-design-2",
-      "path": "units/terms/anti-design-2.md",
-      "type": "term",
-      "title": "反设计（anti-design）"
-    },
-    {
       "slug": "applied-art",
       "path": "units/terms/applied-art.md",
       "type": "term",
@@ -56252,12 +56240,6 @@
       "path": "units/terms/archetypal-space.md",
       "type": "term",
       "title": "原型空间（archetypal space）"
-    },
-    {
-      "slug": "archetypes",
-      "path": "units/terms/archetypes.md",
-      "type": "term",
-      "title": "建筑风格（Archetypes）"
     },
     {
       "slug": "architectonic-art",
@@ -56362,12 +56344,6 @@
       "title": "艺术抽象（artistic abstraction）"
     },
     {
-      "slug": "arts-and-crafts-movement-2",
-      "path": "units/terms/arts-and-crafts-movement-2.md",
-      "type": "term",
-      "title": "工艺美术运动（Arts and Crafts Movement）"
-    },
-    {
       "slug": "atomic-energy",
       "path": "units/terms/atomic-energy.md",
       "type": "term",
@@ -56432,12 +56408,6 @@
       "path": "units/terms/bakelite.md",
       "type": "term",
       "title": "电木（bakelite）"
-    },
-    {
-      "slug": "baroque-2",
-      "path": "units/terms/baroque-2.md",
-      "type": "term",
-      "title": "巴洛克（Baroque）"
     },
     {
       "slug": "beauty",
@@ -59146,12 +59116,6 @@
       "title": "构成练习（composition exercises）"
     },
     {
-      "slug": "computer-aided-design",
-      "path": "units/terms/computer-aided-design.md",
-      "type": "term",
-      "title": "CAD（computer-aided design）"
-    },
-    {
       "slug": "concept-design",
       "path": "units/terms/concept-design.md",
       "type": "term",
@@ -59312,12 +59276,6 @@
       "path": "units/terms/craftsman.md",
       "type": "term",
       "title": "工匠（Craftsman）"
-    },
-    {
-      "slug": "craftsmanship",
-      "path": "units/terms/craftsmanship.md",
-      "type": "term",
-      "title": "工艺（craftsmanship）"
     },
     {
       "slug": "creative-bridge",
@@ -59794,12 +59752,6 @@
       "title": "设计管理（design management）"
     },
     {
-      "slug": "design-methodology",
-      "path": "units/terms/design-methodology.md",
-      "type": "term",
-      "title": "设计方法论（design methodology）"
-    },
-    {
       "slug": "design-methods-2",
       "path": "units/terms/design-methods-2.md",
       "type": "term",
@@ -59828,12 +59780,6 @@
       "path": "units/terms/design-policy.md",
       "type": "term",
       "title": "设计政策（design policy）"
-    },
-    {
-      "slug": "design-process-2",
-      "path": "units/terms/design-process-2.md",
-      "type": "term",
-      "title": "设计程序（design process）"
     },
     {
       "slug": "design-research",
@@ -60430,12 +60376,6 @@
       "title": "功能美（functional beauty）"
     },
     {
-      "slug": "functionalism-3",
-      "path": "units/terms/functionalism-3.md",
-      "type": "term",
-      "title": "机能主义（functionalism）"
-    },
-    {
       "slug": "functionality",
       "path": "units/terms/functionality.md",
       "type": "term",
@@ -60572,12 +60512,6 @@
       "path": "units/terms/good-taste.md",
       "type": "term",
       "title": "良好品味（good taste）"
-    },
-    {
-      "slug": "gothic",
-      "path": "units/terms/gothic.md",
-      "type": "term",
-      "title": "哥特式（Gothic）"
     },
     {
       "slug": "grammar-of-ornament-principle",
@@ -60934,12 +60868,6 @@
       "title": "不确定性（indeterminacy）"
     },
     {
-      "slug": "index",
-      "path": "units/terms/index.md",
-      "type": "term",
-      "title": "指示符号（index）"
-    },
-    {
       "slug": "industrial-aesthetics",
       "path": "units/terms/industrial-aesthetics.md",
       "type": "term",
@@ -60968,12 +60896,6 @@
       "path": "units/terms/industrial-designer.md",
       "type": "term",
       "title": "工业设计师（industrial designer）"
-    },
-    {
-      "slug": "industrial-production-3",
-      "path": "units/terms/industrial-production-3.md",
-      "type": "term",
-      "title": "工业化生产（industrial production）"
     },
     {
       "slug": "industrial-society",
@@ -61066,18 +60988,6 @@
       "title": "跨学科性（interdisciplinarity）"
     },
     {
-      "slug": "interior-design-2",
-      "path": "units/terms/interior-design-2.md",
-      "type": "term",
-      "title": "室内设计（interior design）"
-    },
-    {
-      "slug": "international-style-2",
-      "path": "units/terms/international-style-2.md",
-      "type": "term",
-      "title": "国际式（International Style）"
-    },
-    {
       "slug": "intrinsic-aims",
       "path": "units/terms/intrinsic-aims.md",
       "type": "term",
@@ -61154,12 +61064,6 @@
       "path": "units/terms/jis.md",
       "type": "term",
       "title": "日本工业标准（JIS）"
-    },
-    {
-      "slug": "jugendstil-2",
-      "path": "units/terms/jugendstil-2.md",
-      "type": "term",
-      "title": "青春艺术风格（Jugendstil）"
     },
     {
       "slug": "junk-ship",
@@ -61444,12 +61348,6 @@
       "title": "市场组合（marketing mix）"
     },
     {
-      "slug": "marketing",
-      "path": "units/terms/marketing.md",
-      "type": "term",
-      "title": "市场营销（marketing）"
-    },
-    {
       "slug": "maschinenmobel",
       "path": "units/terms/maschinenmobel.md",
       "type": "term",
@@ -61594,12 +61492,6 @@
       "title": "元话语（meta-discourse）"
     },
     {
-      "slug": "metabolism",
-      "path": "units/terms/metabolism.md",
-      "type": "term",
-      "title": "新陈代谢（Metabolism）"
-    },
-    {
       "slug": "metadesign",
       "path": "units/terms/metadesign.md",
       "type": "term",
@@ -61696,12 +61588,6 @@
       "title": "微型化（miniaturization）"
     },
     {
-      "slug": "minimalism-3",
-      "path": "units/terms/minimalism-3.md",
-      "type": "term",
-      "title": "极少主义（Minimalism）"
-    },
-    {
       "slug": "mobile-povero",
       "path": "units/terms/mobile-povero.md",
       "type": "term",
@@ -61754,12 +61640,6 @@
       "path": "units/terms/modulus.md",
       "type": "term",
       "title": "模量（modulus）"
-    },
-    {
-      "slug": "monograph-2",
-      "path": "units/terms/monograph-2.md",
-      "type": "term",
-      "title": "专论（monograph）"
     },
     {
       "slug": "monotheism",
@@ -61904,12 +61784,6 @@
       "path": "units/terms/neutral-form.md",
       "type": "term",
       "title": "中立形式（neutral form）"
-    },
-    {
-      "slug": "new-architecture-2",
-      "path": "units/terms/new-architecture-2.md",
-      "type": "term",
-      "title": "新建筑（new architecture）"
     },
     {
       "slug": "new-craftsmanship",
@@ -62078,12 +61952,6 @@
       "path": "units/terms/operative-knowledge.md",
       "type": "term",
       "title": "操作知识（operative knowledge）"
-    },
-    {
-      "slug": "optimization-2",
-      "path": "units/terms/optimization-2.md",
-      "type": "term",
-      "title": "最优化（optimization）"
     },
     {
       "slug": "oracle-bone-script",
@@ -62374,12 +62242,6 @@
       "title": "泡沫塑料（polyurethane foam）"
     },
     {
-      "slug": "pop-design-2",
-      "path": "units/terms/pop-design-2.md",
-      "type": "term",
-      "title": "波普设计（Pop design）"
-    },
-    {
       "slug": "pop",
       "path": "units/terms/pop.md",
       "type": "term",
@@ -62438,12 +62300,6 @@
       "path": "units/terms/post-war-babyboom.md",
       "type": "term",
       "title": "战后婴儿潮（post-war babyboom）"
-    },
-    {
-      "slug": "postmodern-design-2",
-      "path": "units/terms/postmodern-design-2.md",
-      "type": "term",
-      "title": "后现代设计（postmodern design）"
     },
     {
       "slug": "practical-reasoning",
@@ -62704,12 +62560,6 @@
       "title": "毕达哥拉斯学派（Pythagoreans）"
     },
     {
-      "slug": "qing-dynasty",
-      "path": "units/terms/qing-dynasty.md",
-      "type": "term",
-      "title": "清王朝（Qing dynasty）"
-    },
-    {
       "slug": "qipao",
       "path": "units/terms/qipao.md",
       "type": "term",
@@ -62764,22 +62614,10 @@
       "title": "理性法则（rational rules）"
     },
     {
-      "slug": "rationalism",
-      "path": "units/terms/rationalism.md",
-      "type": "term",
-      "title": "理性主义 / 实证主义（rationalism）"
-    },
-    {
       "slug": "rationality",
       "path": "units/terms/rationality.md",
       "type": "term",
       "title": "合理性（rationality）"
-    },
-    {
-      "slug": "rationalization",
-      "path": "units/terms/rationalization.md",
-      "type": "term",
-      "title": "合理化（Rationalization）"
     },
     {
       "slug": "readerly",
@@ -62926,12 +62764,6 @@
       "title": "浪漫（Romance）"
     },
     {
-      "slug": "romanticism-2",
-      "path": "units/terms/romanticism-2.md",
-      "type": "term",
-      "title": "浪漫主义（Romanticism）"
-    },
-    {
       "slug": "roof-garden",
       "path": "units/terms/roof-garden.md",
       "type": "term",
@@ -62992,22 +62824,10 @@
       "title": "科学的设计（scientific design）"
     },
     {
-      "slug": "scientific-management-2",
-      "path": "units/terms/scientific-management-2.md",
-      "type": "term",
-      "title": "科学管理（scientific management）"
-    },
-    {
       "slug": "scientific-method",
       "path": "units/terms/scientific-method.md",
       "type": "term",
       "title": "科学方法 / 设计方法（scientific method）"
-    },
-    {
-      "slug": "secession",
-      "path": "units/terms/secession.md",
-      "type": "term",
-      "title": "分离派（Secession，运动/学派义）"
     },
     {
       "slug": "second-nature",
@@ -63196,12 +63016,6 @@
       "title": "社会主义现实主义（Socialist Realism）"
     },
     {
-      "slug": "socio-design",
-      "path": "units/terms/socio-design.md",
-      "type": "term",
-      "title": "社会设计（Socio-design）"
-    },
-    {
       "slug": "software-age",
       "path": "units/terms/software-age.md",
       "type": "term",
@@ -63256,12 +63070,6 @@
       "title": "标准（standard）"
     },
     {
-      "slug": "standardization",
-      "path": "units/terms/standardization.md",
-      "type": "term",
-      "title": "标准化（Standardization）"
-    },
-    {
       "slug": "starbursts",
       "path": "units/terms/starbursts.md",
       "type": "term",
@@ -63286,12 +63094,6 @@
       "title": "石器时代（Stone Age）"
     },
     {
-      "slug": "streamlining",
-      "path": "units/terms/streamlining.md",
-      "type": "term",
-      "title": "流线形（streamlining）"
-    },
-    {
       "slug": "structure",
       "path": "units/terms/structure.md",
       "type": "term",
@@ -63308,12 +63110,6 @@
       "path": "units/terms/styleness.md",
       "type": "term",
       "title": "少风格（Styleness）"
-    },
-    {
-      "slug": "styling",
-      "path": "units/terms/styling.md",
-      "type": "term",
-      "title": "造型设计（styling）"
     },
     {
       "slug": "stylisme",
@@ -63374,12 +63170,6 @@
       "path": "units/terms/symbol.md",
       "type": "term",
       "title": "象征符号（symbol）"
-    },
-    {
-      "slug": "symbolism-2",
-      "path": "units/terms/symbolism-2.md",
-      "type": "term",
-      "title": "象征主义（symbolism）"
     },
     {
       "slug": "symbols-of-power",
@@ -63652,12 +63442,6 @@
       "title": "传统（Tradition）"
     },
     {
-      "slug": "trans-high-tech",
-      "path": "units/terms/trans-high-tech.md",
-      "type": "term",
-      "title": "准高技派（Trans-High-Tech）"
-    },
-    {
       "slug": "transferable-skills",
       "path": "units/terms/transferable-skills.md",
       "type": "term",
@@ -63710,12 +63494,6 @@
       "path": "units/terms/two-cultures.md",
       "type": "term",
       "title": "两个文化（two cultures）"
-    },
-    {
-      "slug": "typography",
-      "path": "units/terms/typography.md",
-      "type": "term",
-      "title": "字体排印（typography）"
     },
     {
       "slug": "typological-approach",
@@ -65174,12 +64952,6 @@
       "path": "units/works/aubette.md",
       "type": "work",
       "title": "奥别蒂娱乐中心（Aubette）"
-    },
-    {
-      "slug": "audi-a-2",
-      "path": "units/works/audi-a-2.md",
-      "type": "work",
-      "title": "奥迪 A6（Audi A）"
     },
     {
       "slug": "auriol",
@@ -67108,12 +66880,6 @@
       "title": "米开朗基罗《大卫》（David）"
     },
     {
-      "slug": "dc",
-      "path": "units/works/dc.md",
-      "type": "work",
-      "title": "道格拉斯 DC-2"
-    },
-    {
       "slug": "dekorative-schrift",
       "path": "units/works/dekorative-schrift.md",
       "type": "work",
@@ -67412,12 +67178,6 @@
       "path": "units/works/ford-car.md",
       "type": "work",
       "title": "福特汽车（Ford car）"
-    },
-    {
-      "slug": "ford-ka-2",
-      "path": "units/works/ford-ka-2.md",
-      "type": "work",
-      "title": "Ka 型车（Ford Ka）"
     },
     {
       "slug": "ford-model-t",
@@ -67778,12 +67538,6 @@
       "path": "units/works/hvitrask.md",
       "type": "work",
       "title": "维特拉斯科（Hvitrask）住所与工作室"
-    },
-    {
-      "slug": "ibm-typewriter-2",
-      "path": "units/works/ibm-typewriter-2.md",
-      "type": "work",
-      "title": "IBM 打字机（IBM typewriter）"
     },
     {
       "slug": "ide",
@@ -68216,12 +67970,6 @@
       "path": "units/works/macha-villa.md",
       "type": "work",
       "title": "摩卡公馆（Mácha villa）"
-    },
-    {
-      "slug": "macintosh-2",
-      "path": "units/works/macintosh-2.md",
-      "type": "work",
-      "title": "麦金塔电脑（Macintosh）"
     },
     {
       "slug": "maiolica-house",
@@ -69736,12 +69484,6 @@
       "title": "氦灯（tungsten-halogen lamp）"
     },
     {
-      "slug": "turk",
-      "path": "units/works/turk.md",
-      "type": "work",
-      "title": "“自动下国际象棋的人”（Turk）"
-    },
-    {
       "slug": "turun-sanomat-newspaper-building",
       "path": "units/works/turun-sanomat-newspaper-building.md",
       "type": "work",
@@ -69878,12 +69620,6 @@
       "path": "units/works/vasily-chair.md",
       "type": "work",
       "title": "瓦西里椅子（Vasily Chair）"
-    },
-    {
-      "slug": "vaucanson-s-duck",
-      "path": "units/works/vaucanson-s-duck.md",
-      "type": "work",
-      "title": "沃康松的“鸭子”（Vaucanson's duck）"
     },
     {
       "slug": "venturi-house",

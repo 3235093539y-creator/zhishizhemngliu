@@ -2,7 +2,7 @@
 title: 流线型设计（streamlining）
 name_en: Streamlining
 type: movement
-sub_type: style+concept
+sub_type: style+concept+term
 tags:
 - 美国
 - 工业设计
@@ -15,6 +15,7 @@ tags:
 - 第10章
 - term
 - 第10篇
+- 第43篇
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 17-18）
@@ -128,14 +129,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 568-570）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 16
+source_count: 17
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -191,7 +199,8 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 流线型（streamlining）
 - streamlining
-disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡。
+- 流线形（streamlining）
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
@@ -211,6 +220,18 @@ disambiguation: 保留主类 movement；原 term 小类 concept 已并入本卡�
 - **原文别名**: streamlining
 - **报告判定**: term（style）
 - **章节**: 第10章 世界现代设计（一）
+- **term_original**: streamlining / streamlined product language
+- **name_zh**: 流线型设计
+- **definition**: 以空气动力学意象营造乐观与消费欲望的产品语言
+- **context**: 1929年股市崩溃与大萧条后的美国
+- **term_original**: streamlining / streamlined product language
+- **name_zh**: 流线型设计
+- **definition**: 以空气动力学意象营造乐观与消费欲望的产品语言
+- **context**: 1929年股市崩溃与大萧条后的美国
+- **原文别名**: streamlining
+- **报告判定**: term（style）
+- **章节**: 第10章 世界现代设计（一）
+- **章节**: 第10篇 为设计定位
 
 ## 在层级体系中的位置
 

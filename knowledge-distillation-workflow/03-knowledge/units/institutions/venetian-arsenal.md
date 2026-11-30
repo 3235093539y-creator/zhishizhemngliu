@@ -36,7 +36,7 @@ relations:
   relation_type: predecessor_of
   note: 移动生产线早于亨利·福特数世纪
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
-- target: terms/standardization.md
+- target: procedures/standardization-2.md
   relation_type: uses_procedure
   note: 采用标准件制造与劳动分工
   evidence: 来源：第6章 欧洲文艺复兴与奥斯曼帝国（2020-margolin-whd1-ch06-renaissance-ottoman）
@@ -70,7 +70,7 @@ verification_level: L1
 ## 相关知识元
 
 - [批量生产（mass production）](../procedures/mass-production-2.md)（先于：移动生产线早于亨利·福特数世纪）
-- [标准化（Standardization）](../terms/standardization.md)（使用方法：采用标准件制造与劳动分工）
+- [标准化（Standardization）](../procedures/standardization-2.md)（使用方法：采用标准件制造与劳动分工）
 
 ## 验证状态
 

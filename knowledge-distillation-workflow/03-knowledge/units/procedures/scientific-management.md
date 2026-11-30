@@ -2,7 +2,7 @@
 title: 科学管理（Scientific management）
 name_en: Scientific management
 type: procedure
-sub_type: management_method
+sub_type: management_method+term
 tags:
 - 效率
 - 管理方法
@@ -11,6 +11,8 @@ tags:
 - procedure
 - management_method
 - 第14篇
+- term
+- technology
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 17-17）
@@ -41,13 +43,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -68,7 +70,14 @@ relations:
   note: 为批量生产与流水线提供管理基础
   evidence: 来源：第17章 欧美现代设计（2020-margolin-whd1-ch17-euro-american-modern）
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-disambiguation: 同名异指：本卡为 科学管理（Scientific management）；同组另有 scientific-management-2（科学管理（scientific management）），不是同一对象。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
+uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: scientific management
+name_zh: 科学管理
+translation_status: source_established
+aliases:
+- 科学管理（scientific management）
+- scientific management
 ---
 
 ## 描述
@@ -79,6 +88,11 @@ disambiguation: 同名异指：本卡为 科学管理（Scientific management）
 
 - **提出者**: 弗雷德里克·温斯洛·泰勒
 - **标志文本**: 《科学管理的原则》（1911）
+- **提出者**: 弗雷德里克·温斯洛·泰勒
+- **标志文本**: 《科学管理的原则》（1911）
+- **原文别名**: scientific management
+- **报告判定**: term（technology）
+- **章节**: 第14篇 办公自动化的社会设计
 
 ## 在层级体系中的位置
 

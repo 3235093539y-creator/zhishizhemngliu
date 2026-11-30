@@ -16,13 +16,13 @@ sources:
     chapter_id: ch12-art-nouveau
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
-relations: []
+relations:
+- target: ../places/brussels.md
+  relation_type: located_at
+  note: 斯托克雷特宫（ch12-work-180） → 布鲁塞尔（Brussels）
+  evidence: 无论如何，相对于斯托克雷特宫（Palais Stoclet），一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅，普科斯多夫疗养院只是一个序幕（图12.
+  evidence_ref: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md#L421-L425
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: ch12-work-180
@@ -61,6 +69,7 @@ name_zh: 斯托克雷特宫
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [brussels](../places/brussels.md)（located_at：斯托克雷特宫（ch12-work-180） → 布鲁塞尔（Brussels））
 
 ## 验证状态
 

@@ -1139,14 +1139,16 @@
       "tags": [
         "第1章",
         "device",
-        "vehicle"
+        "vehicle",
+        "第65篇",
+        "work"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "vehicle",
-      "source_count": "1",
+      "sub_type": "vehicle+work",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "1999 年",
+      "description": "梅斯负责设计的车型",
       "path": "devices/audi-a.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -5706,14 +5708,16 @@
       "tags": [
         "第7章",
         "device",
-        "aircraft"
+        "aircraft",
+        "第28章",
+        "work"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "aircraft",
-      "source_count": "1",
+      "sub_type": "aircraft+work",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "道格拉斯全金属客机",
+      "description": "1934 年交付 TWA",
       "path": "devices/douglas-dc.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -6102,14 +6106,16 @@
       "tags": [
         "第9章",
         "device",
-        "vehicle"
+        "vehicle",
+        "第65篇",
+        "work"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "vehicle",
-      "source_count": "1",
+      "sub_type": "vehicle+work",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "福特小型车",
+      "description": "福特展示设计精华的车型",
       "path": "devices/ford-ka.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -6532,14 +6538,16 @@
       "tags": [
         "第1章",
         "device",
-        "machine"
+        "machine",
+        "第38篇",
+        "work"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "machine",
-      "source_count": "1",
+      "sub_type": "machine+work",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "伊理奥特·诺依斯 1961 年设计",
+      "description": "被“优秀设计”原封推广的例子",
       "path": "devices/ibm-typewriter.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -7193,14 +7201,15 @@
         "第8章",
         "device",
         "machine",
-        "第9章"
+        "第9章",
+        "第4篇"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "machine",
-      "source_count": "2",
+      "sub_type": "machine+work",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "苹果个人电脑，视窗与鼠标",
+      "description": "苹果公司个人电脑的创造性解决方法",
       "path": "devices/macintosh.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -9107,14 +9116,16 @@
       "tags": [
         "第54篇",
         "device",
-        "machine"
+        "machine",
+        "work",
+        "model"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "machine",
+      "sub_type": "machine+work",
       "source_count": "1",
       "evidence_status": "source_backed",
-      "description": "自动机械装置",
+      "description": "自动机械装置；引发巨大困惑",
       "path": "devices/turk-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -9239,14 +9250,16 @@
       "tags": [
         "第54篇",
         "device",
-        "machine"
+        "machine",
+        "work",
+        "model"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "machine",
+      "sub_type": "machine+work",
       "source_count": "1",
       "evidence_status": "source_backed",
-      "description": "自动机械装置",
+      "description": "18 世纪自动机械装置，奇迹作品的代表",
       "path": "devices/vaucanson-s-duck-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -28943,10 +28956,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "index",
-      "source_count": "1",
+      "sub_type": "index+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "学术专著必要组成部分",
+      "description": "以因果联系标识对象",
       "path": "genres/index-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -29151,10 +29164,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "monograph",
+      "sub_type": "monograph+term",
       "source_count": "13",
       "evidence_status": "source_backed",
-      "description": "摄影理论著作体裁",
+      "description": "以单个设计师为中心的历史写作方法",
       "path": "genres/monograph.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -68137,10 +68150,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "collective",
-      "source_count": "8",
+      "sub_type": "collective+movement",
+      "source_count": "12",
       "evidence_status": "source_backed",
-      "description": "1981 年索扎斯创建的前卫设计集团",
+      "description": "1980 年代意大利激进设计集团与风格",
       "path": "institutions/memphis.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -85681,10 +85694,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement+concept",
-      "source_count": "3",
+      "sub_type": "design_movement+concept+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "意大利 1960 年代反国际主义的设计思潮",
+      "description": "以意大利为代表、突破功能主义束缚的设计潮流",
       "path": "movements/anti-design.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -85710,14 +85723,16 @@
       "tags": [
         "第70篇",
         "movement",
-        "style"
+        "style",
+        "第12章",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
+      "sub_type": "style+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "原型形式运动",
+      "description": "以建筑形式设计家具的后现代分支",
       "path": "movements/archetypes-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -85835,7 +85850,7 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
+      "sub_type": "design_movement+term",
       "source_count": "31",
       "evidence_status": "source_backed",
       "description": "威廉·莫里斯领导的抵制“廉价和肮脏”（cheap and nasty）商品的运动，欣赏中世纪视觉形式与社会形态；作为资本主义系统内的阻力生机勃勃，影响传播至许多国家。",
@@ -85995,10 +86010,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
+      "sub_type": "style+term",
       "source_count": "5",
       "evidence_status": "source_backed",
-      "description": "17—18 世纪风格",
+      "description": "时代风格标记",
       "path": "movements/baroque.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -89294,10 +89309,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style+concept",
-      "source_count": "33",
+      "sub_type": "style+concept+term",
+      "source_count": "34",
       "evidence_status": "source_backed",
-      "description": "形式由功能决定的主张",
+      "description": "乌尔姆任务导向的美学",
       "path": "movements/functionalism.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -89460,14 +89475,16 @@
       "tags": [
         "第22篇",
         "movement",
-        "style"
+        "style",
+        "哥特式",
+        "中世纪建筑"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
+      "sub_type": "style+term",
+      "source_count": "3",
       "evidence_status": "source_backed",
-      "description": "纳希乡村宅邸所用风格",
+      "description": "中世纪教堂建筑风格：高耸入云的尖塔、雕刻精美圣徒肖像的外墙及令人惊叹的内部空间，展现了真正的中世纪美学。教堂建筑黄金时代（'教堂的十字军东征'）最早始于12世纪、持续超过150年，建造了巴黎圣母院、沙特尔大教堂及鲁昂大教堂。大教堂建造为后世建筑师及设计师（普金、威廉·莫里斯、格罗皮乌斯）带来灵感；教堂建筑团队的管理技巧对未来大型项目设计团队的管理具有重要贡献。",
       "path": "movements/gothic-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -89635,10 +89652,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "12",
+      "sub_type": "style+term",
+      "source_count": "13",
       "evidence_status": "source_backed",
-      "description": "现代建筑/设计风格",
+      "description": "密斯通过设计实践推动的战后建筑风格",
       "path": "movements/international-style.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -89773,10 +89790,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "10",
+      "sub_type": "design_movement+term",
+      "source_count": "11",
       "evidence_status": "source_backed",
-      "description": "term 组表：风格/运动",
+      "description": "1900 年前后的风格",
       "path": "movements/jugendstil.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -90063,41 +90080,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "movements:memphis-2",
-      "title": "孟菲斯（Memphis）",
-      "name_en": "Memphis",
-      "type": "movement",
-      "type_zh": "movement",
-      "color": "#9CA3AF",
-      "tags": [
-        "第12章",
-        "movement",
-        "design_movement",
-        "第35篇",
-        "第63篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "4",
-      "evidence_status": "source_backed",
-      "description": "1980 年代意大利激进设计集团与风格",
-      "path": "movements/memphis-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "movements:metabolism-2",
       "title": "新陈代谢运动（Metabolism）",
       "name_en": "Metabolism",
@@ -90107,14 +90089,16 @@
       "tags": [
         "第27篇",
         "movement",
-        "design_movement"
+        "design_movement",
+        "term",
+        "concept"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "1",
+      "sub_type": "design_movement+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "1960 年代日本建筑运动",
+      "description": "机器时代向生命时代转移的建筑思想",
       "path": "movements/metabolism-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -90179,10 +90163,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style+concept",
-      "source_count": "9",
+      "sub_type": "style+concept+term",
+      "source_count": "11",
       "evidence_status": "source_backed",
-      "description": "图示象征的修剪",
+      "description": "禅宗居室内部呈现的视觉特征",
       "path": "movements/minimalism.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -91109,14 +91093,16 @@
       "tags": [
         "第5章",
         "movement",
-        "design_movement"
+        "design_movement",
+        "第48篇",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "1",
+      "sub_type": "design_movement+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "20 世纪 20 年代欧洲建筑革新运动",
+      "description": "以新社会秩序、工业化与大众住宅为核心的建筑",
       "path": "movements/new-architecture.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -91927,10 +91913,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "3",
+      "sub_type": "design_movement+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "1960 年代大众文化设计运动",
+      "description": "1960 年代英国波普产品设计",
       "path": "movements/pop-design.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -92030,10 +92016,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_movement",
+      "sub_type": "design_movement+term",
       "source_count": "3",
       "evidence_status": "source_backed",
-      "description": "引用包豪斯几何形的当代设计",
+      "description": "秩序与无序关系中的设计",
       "path": "movements/postmodern-design.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -92207,10 +92193,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "11",
+      "sub_type": "style+term",
+      "source_count": "13",
       "evidence_status": "source_backed",
-      "description": "term 组表：风格",
+      "description": "强调理性、系统性、逻辑性的思维模式",
       "path": "movements/rationalism-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -92472,14 +92458,16 @@
       "tags": [
         "第12篇",
         "movement",
-        "school_of_thought"
+        "school_of_thought",
+        "第34篇",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "school_of_thought",
-      "source_count": "1",
+      "sub_type": "school_of_thought+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "旧役重新开始",
+      "description": "与古典主义对举的时代风格",
       "path": "movements/romanticism.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -92707,14 +92695,16 @@
       "tags": [
         "第17篇",
         "movement",
-        "style"
+        "style",
+        "第12章",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
+      "sub_type": "style+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "奥地利新艺术支派",
+      "description": "运动/风格；design_movement",
       "path": "movements/secession-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -92912,8 +92902,8 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style+concept",
-      "source_count": "16",
+      "sub_type": "style+concept+term",
+      "source_count": "17",
       "evidence_status": "source_backed",
       "description": "1929年大萧条后美国工业设计师寻求的流线型产品语言形式：创造乐观主义氛围、鼓励大众更多消费，把美国大众从忧郁中带出来。",
       "path": "movements/streamlined-design.md",
@@ -93013,14 +93003,16 @@
       "tags": [
         "第38篇",
         "movement",
-        "style"
+        "style",
+        "设计美学（Aesthetics）",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
+      "sub_type": "style+term",
+      "source_count": "10",
       "evidence_status": "source_backed",
-      "description": "以时髦外观为导向的设计风气",
+      "description": "以形式掩盖功能的做法/概念",
       "path": "movements/styling-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -93188,10 +93180,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "other",
-      "source_count": "4",
+      "sub_type": "other+term",
+      "source_count": "5",
       "evidence_status": "source_backed",
-      "description": "term 组表：风格/运动",
+      "description": "产品象征内容",
       "path": "movements/symbolism.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -93223,10 +93215,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "3",
+      "sub_type": "style+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "对高科技风格进行戏谑、嘲弄的风格",
+      "description": "对高技派材料的考古式使用",
       "path": "movements/trans-high-tech-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -98563,14 +98555,16 @@
       "tags": [
         "第50篇",
         "period",
-        "dynasty_period"
+        "dynasty_period",
+        "civilization / culture /",
+        "边界例举"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "dynasty_period",
-      "source_count": "1",
+      "sub_type": "dynasty_period+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "中国古代建筑失于繁琐僵化的时期",
+      "description": "清王朝按边界例举的主类型判为 `term`（`dynasty`）。\n判定依据：朝代；清帝国才是 polity\n例举表归属：`term`（dynasty）",
       "path": "periods/qing-dynasty-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -249098,10 +249092,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method+concept",
-      "source_count": "9",
+      "sub_type": "design_method+concept+term",
+      "source_count": "10",
       "evidence_status": "source_backed",
-      "description": "技术/概念",
+      "description": "技术复杂度极高的新专业",
       "path": "procedures/computer-aided-design-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -249325,14 +249319,16 @@
       "tags": [
         "第57篇",
         "procedure",
-        "craft"
+        "craft",
+        "设计美学（Aesthetics）",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "craft",
-      "source_count": "1",
+      "sub_type": "craft+term",
+      "source_count": "3",
       "evidence_status": "source_backed",
-      "description": "直接诉诸材料、培养感知与创造力的制作方法",
+      "description": "手工艺概念",
       "path": "procedures/craftsmanship-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -249599,14 +249595,16 @@
       "tags": [
         "第32篇",
         "procedure",
-        "design_method"
+        "design_method",
+        "设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method",
-      "source_count": "1",
+      "sub_type": "design_method+term",
+      "source_count": "8",
       "evidence_status": "source_backed",
-      "description": "乌尔姆发展成形的新方法学",
+      "description": "与设计研究方法论相区分",
       "path": "procedures/design-methodology-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -249704,10 +249702,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_process",
-      "source_count": "6",
+      "sub_type": "design_process+term",
+      "source_count": "8",
       "evidence_status": "source_backed",
-      "description": "设计活动的过程，本文多处讨论其科学化",
+      "description": "艺术设计过程研究对象",
       "path": "procedures/design-process.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -250669,14 +250667,16 @@
       "tags": [
         "第57篇",
         "procedure",
-        "manufacturing"
+        "manufacturing",
+        "第66篇",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "manufacturing",
-      "source_count": "1",
+      "sub_type": "manufacturing+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "以机器与电子技术为基础的制造流程",
+      "description": "以工业化方式制造产品",
       "path": "procedures/industrial-production.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -250809,10 +250809,10 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "craft+concept",
-      "source_count": "13",
+      "sub_type": "craft+concept+term",
+      "source_count": "14",
       "evidence_status": "source_backed",
-      "description": "概念；interior design",
+      "description": "以建筑技术创造空间艺术",
       "path": "procedures/interior-design.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -251447,14 +251447,16 @@
       "tags": [
         "第80篇",
         "procedure",
-        "management_method"
+        "management_method",
+        "第1章",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "management_method",
-      "source_count": "1",
+      "sub_type": "management_method+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "使产品获得吸引力的技术",
+      "description": "设计约束因素",
       "path": "procedures/marketing-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -252145,14 +252147,16 @@
       "tags": [
         "第1篇",
         "procedure",
-        "design_method"
+        "design_method",
+        "第3篇",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method",
-      "source_count": "1",
+      "sub_type": "design_method+term",
+      "source_count": "2",
       "evidence_status": "source_backed",
-      "description": "在备择方案间求效用最大化",
+      "description": "消耗最小/效果最佳倾向",
       "path": "procedures/optimization.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -253055,14 +253059,16 @@
       "tags": [
         "第3篇",
         "procedure",
-        "design_method"
+        "design_method",
+        "泰勒制",
+        "效率"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method",
-      "source_count": "1",
+      "sub_type": "design_method+term",
+      "source_count": "4",
       "evidence_status": "source_backed",
-      "description": "以数量化基础推行合理化",
+      "description": "20年代德国大公司的主导逻辑：'所谓合理化方案就意味着效率和标准，它贯穿了从生产体系到物资调运以及市场营销的全过程'；管理者们并非如制造联盟那样关注产品形式，而是更关注如何全方位提高组织和生产效率；弗雷德里克·温斯洛·泰勒的科学生产观为其理论支撑（无论艺术委员会空想者、早期包豪斯还是标准化生产支持者都试图从中寻找理论支撑）；由德国标准委员会在全国推行，产出DIN标准与纸张标准尺寸。",
       "path": "procedures/rationalization-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -253160,7 +253166,7 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "management_method",
+      "sub_type": "management_method+term",
       "source_count": "4",
       "evidence_status": "source_backed",
       "description": "泰勒提出的管理方法：规范工人工作表现，把人力劳动集成到更大的生产系统；由中央计划部门规划并监督，用计时器分析任务、移除冗余动作、设定固定工时。其原则随后被吉尔布雷斯夫妇的动作研究、办公室与家务管理（斯科特、弗雷德里克）乃至零售业（桑德斯自助超市）扩展，深刻限制工人自主决策权。",
@@ -253261,14 +253267,16 @@
       "tags": [
         "第72篇",
         "procedure",
-        "design_method"
+        "design_method",
+        "term",
+        "concept"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method",
+      "sub_type": "design_method+term",
       "source_count": "1",
       "evidence_status": "source_backed",
-      "description": "以改变生活环境物质成分改变行为",
+      "description": "通过改变物质环境改变社会行为",
       "path": "procedures/socio-design-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -253333,16 +253341,18 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "production_system",
-      "source_count": "4",
+      "sub_type": "production_system+term",
+      "source_count": "23",
       "evidence_status": "source_backed",
-      "description": "term（principle）；“标准化生产”才是 procedure",
+      "description": "生产/技术；统一的生产标准、标准化",
       "path": "procedures/standardization-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
       "primary_theme": "C.1",
-      "secondary_themes": [],
+      "secondary_themes": [
+        "E.1"
+      ],
       "role_in_theme": "procedure",
       "topic_memberships": [
         {
@@ -253941,14 +253951,16 @@
       "tags": [
         "第29篇",
         "procedure",
-        "design_method"
+        "design_method",
+        "设计美学（Aesthetics）",
+        "term"
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "design_method",
-      "source_count": "1",
+      "sub_type": "design_method+term",
+      "source_count": "3",
       "evidence_status": "source_backed",
-      "description": "几何基本形用于字型的失败",
+      "description": "门类/概念；profession/concept",
       "path": "procedures/typography-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
@@ -312662,40 +312674,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:anti-design-2",
-      "title": "反设计（anti-design）",
-      "name_en": "anti-design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第63篇",
-        "term",
-        "concept",
-        "第68篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "以意大利为代表、突破功能主义束缚的设计潮流",
-      "path": "terms/anti-design-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:applied-art",
       "title": "实用美术（applied art）",
       "name_en": "applied art",
@@ -312814,40 +312792,6 @@
       "evidence_status": "source_backed",
       "description": "安滕忠雄追求的非抽象空间",
       "path": "terms/archetypal-space.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:archetypes",
-      "title": "建筑风格（Archetypes）",
-      "name_en": "Archetypes",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第12章",
-        "term",
-        "style",
-        "第70篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "以建筑形式设计家具的后现代分支",
-      "path": "terms/archetypes.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -313431,39 +313375,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:arts-and-crafts-movement-2",
-      "title": "工艺美术运动（Arts and Crafts Movement）",
-      "name_en": "Arts and Crafts Movement",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第55篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "莫里斯领导的英国设计运动",
-      "path": "terms/arts-and-crafts-movement-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:atomic-energy",
       "title": "原子能（atomic energy）",
       "name_en": "atomic energy",
@@ -313827,39 +313738,6 @@
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:baroque-2",
-      "title": "巴洛克（Baroque）",
-      "name_en": "Baroque",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第34篇",
-        "term",
-        "style"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "时代风格标记",
-      "path": "terms/baroque-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:beauty",
@@ -328818,39 +328696,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:computer-aided-design",
-      "title": "CAD（computer-aided design）",
-      "name_en": "computer-aided design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第4篇",
-        "term",
-        "technology"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "technology",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "技术复杂度极高的新专业",
-      "path": "terms/computer-aided-design.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:concept-design",
       "title": "概念设计（concept design）",
       "name_en": "concept design",
@@ -329772,44 +329617,6 @@
         }
       ],
       "hierarchy_scope_note": "主挂载 C.1（手工艺理想与工业生产）。 跨切面关系以 relations 为准。"
-    },
-    {
-      "id": "terms:craftsmanship",
-      "title": "工艺（craftsmanship）",
-      "name_en": "craftsmanship",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "设计美学（Aesthetics）",
-        "term",
-        "concept",
-        "第58篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "手工艺概念",
-      "path": "terms/craftsmanship.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:creative-bridge",
@@ -332487,45 +332294,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:design-methodology",
-      "title": "设计方法论（design methodology）",
-      "name_en": "design methodology",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）",
-        "term",
-        "concept",
-        "把设计发展为一门学科（Developing Design as a Discipline）",
-        "第4章"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "7",
-      "evidence_status": "source_backed",
-      "description": "与设计研究方法论相区分",
-      "path": "terms/design-methodology.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:design-methods-2",
       "title": "设计方法（design methods）",
       "name_en": "design methods",
@@ -332690,40 +332458,6 @@
         }
       ],
       "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:design-process-2",
-      "title": "设计程序（design process）",
-      "name_en": "design process",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第9篇",
-        "term",
-        "concept",
-        "第4章"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "艺术设计过程研究对象",
-      "path": "terms/design-process-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:design-research",
@@ -336055,39 +335789,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:functionalism-3",
-      "title": "机能主义（functionalism）",
-      "name_en": "functionalism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第30篇",
-        "term",
-        "principle"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "principle",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "乌尔姆任务导向的美学",
-      "path": "terms/functionalism-3.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:functionality",
       "title": "功能性 / 物质性（functionality）",
       "name_en": "functionality",
@@ -336848,41 +336549,6 @@
       "evidence_status": "source_backed",
       "description": "学究与设计师推行的标准",
       "path": "terms/good-taste.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:gothic",
-      "title": "哥特式（Gothic）",
-      "name_en": "Gothic",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "哥特式",
-        "中世纪建筑",
-        "大教堂",
-        "设计美学（Aesthetics）",
-        "movement"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "中世纪教堂建筑风格：高耸入云的尖塔、雕刻精美圣徒肖像的外墙及令人惊叹的内部空间，展现了真正的中世纪美学。教堂建筑黄金时代（'教堂的十字军东征'）最早始于12世纪、持续超过150年，建造了巴黎圣母院、沙特尔大教堂及鲁昂大教堂。大教堂建造为后世建筑师及设计师（普金、威廉·莫里斯、格罗皮乌斯）带来灵感；教堂建筑团队的管理技巧对未来大型项目设计团队的管理具有重要贡献。",
-      "path": "terms/gothic.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -338866,39 +338532,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:index",
-      "title": "指示符号（index）",
-      "name_en": "index",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第20篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "以因果联系标识对象",
-      "path": "terms/index.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:industrial-aesthetics",
       "title": "工业美学（industrial aesthetics）",
       "name_en": "industrial aesthetics",
@@ -339056,41 +338689,6 @@
       "evidence_status": "source_backed",
       "description": "角色；profession",
       "path": "terms/industrial-designer.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:industrial-production-3",
-      "title": "工业化生产（industrial production）",
-      "name_en": "industrial production",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第66篇",
-        "term",
-        "concept",
-        "第59篇",
-        "procedure"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "3",
-      "evidence_status": "source_backed",
-      "description": "以工业化方式制造产品",
-      "path": "terms/industrial-production-3.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -339621,74 +339219,6 @@
       "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:interior-design-2",
-      "title": "室内设计（interior design）",
-      "name_en": "interior design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第82篇",
-        "term",
-        "profession"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "profession",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "以建筑技术创造空间艺术",
-      "path": "terms/interior-design-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:international-style-2",
-      "title": "国际式（International Style）",
-      "name_en": "International Style",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第21篇",
-        "term",
-        "style",
-        "第45篇",
-        "第22篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "5",
-      "evidence_status": "source_backed",
-      "description": "密斯通过设计实践推动的战后建筑风格",
-      "path": "terms/international-style-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:intrinsic-aims",
       "title": "内在价值 / 工具价值（intrinsic aims）",
       "name_en": "intrinsic aims",
@@ -340119,39 +339649,6 @@
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:jugendstil-2",
-      "title": "青春艺术风格（Jugendstil）",
-      "name_en": "Jugendstil",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第34篇",
-        "term",
-        "style"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "1900 年前后的风格",
-      "path": "terms/jugendstil-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:junk-ship",
@@ -341718,39 +341215,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:marketing",
-      "title": "市场营销（marketing）",
-      "name_en": "marketing",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第1章",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "设计约束因素",
-      "path": "terms/marketing.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:maschinenmobel",
       "title": "机器家具（Maschinenmöbel）",
       "name_en": "Maschinenmöbel",
@@ -342559,39 +342023,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:metabolism",
-      "title": "新陈代谢（Metabolism）",
-      "name_en": "Metabolism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第27篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "机器时代向生命时代转移的建筑思想",
-      "path": "terms/metabolism.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:metadesign",
       "title": "元设计（metadesign）",
       "name_en": "metadesign",
@@ -343124,41 +342555,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:minimalism-3",
-      "title": "极少主义（Minimalism）",
-      "name_en": "Minimalism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第70篇",
-        "term",
-        "style",
-        "第84篇",
-        "第40篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "3",
-      "evidence_status": "source_backed",
-      "description": "禅宗居室内部呈现的视觉特征",
-      "path": "terms/minimalism-3.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:mobile-povero",
       "title": "简单家具（mobile povero）",
       "name_en": "mobile povero",
@@ -343445,39 +342841,6 @@
       "evidence_status": "source_backed",
       "description": "由建筑物细部采用的度量单位",
       "path": "terms/modulus.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:monograph-2",
-      "title": "专论（monograph）",
-      "name_en": "monograph",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第36篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "以单个设计师为中心的历史写作方法",
-      "path": "terms/monograph-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -344273,39 +343636,6 @@
       "evidence_status": "source_backed",
       "description": "无复杂性、无特殊性的形式",
       "path": "terms/neutral-form.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:new-architecture-2",
-      "title": "新建筑（new architecture）",
-      "name_en": "new architecture",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第48篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "以新社会秩序、工业化与大众住宅为核心的建筑",
-      "path": "terms/new-architecture-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -345243,39 +344573,6 @@
       "evidence_status": "source_backed",
       "description": "作业活动本身的知识",
       "path": "terms/operative-knowledge.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:optimization-2",
-      "title": "最优化（optimization）",
-      "name_en": "optimization",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第3篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "消耗最小/效果最佳倾向",
-      "path": "terms/optimization-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -346902,39 +346199,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:pop-design-2",
-      "title": "波普设计（Pop design）",
-      "name_en": "Pop design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第67篇",
-        "term",
-        "style"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "1960 年代英国波普产品设计",
-      "path": "terms/pop-design-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:pop",
       "title": "波普（Pop）",
       "name_en": "Pop",
@@ -347255,39 +346519,6 @@
       "evidence_status": "source_backed",
       "description": "战后人口大量增殖时期",
       "path": "terms/post-war-babyboom.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:postmodern-design-2",
-      "title": "后现代设计（postmodern design）",
-      "name_en": "postmodern design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第35篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "秩序与无序关系中的设计",
-      "path": "terms/postmodern-design-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -348742,43 +347973,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:qing-dynasty",
-      "title": "清王朝（Qing dynasty）",
-      "name_en": "Qing dynasty",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "civilization / culture /",
-        "边界例举",
-        "第35章"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "dynasty",
-      "source_count": "3",
-      "evidence_status": "source_backed",
-      "description": "清王朝按边界例举的主类型判为 `term`（`dynasty`）。\n判定依据：朝代；清帝国才是 polity\n例举表归属：`term`（dynasty）",
-      "path": "terms/qing-dynasty.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/empires-colonies-and-nation-states.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "historical_context"
-        }
-      ],
-      "hierarchy_scope_note": "主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。"
-    },
-    {
       "id": "terms:qipao",
       "title": "旗袍（Qipao）",
       "name_en": "Qipao",
@@ -349082,40 +348276,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:rationalism",
-      "title": "理性主义 / 实证主义（rationalism）",
-      "name_en": "rationalism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第10篇",
-        "term",
-        "concept",
-        "第60篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "强调理性、系统性、逻辑性的思维模式",
-      "path": "terms/rationalism.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:rationality",
       "title": "合理性（rationality）",
       "name_en": "rationality",
@@ -349147,45 +348307,6 @@
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:rationalization",
-      "title": "合理化（Rationalization）",
-      "name_en": "Rationalization",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "泰勒制",
-        "效率",
-        "标准化",
-        "第7章",
-        "term"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "4",
-      "evidence_status": "source_backed",
-      "description": "20年代德国大公司的主导逻辑：'所谓合理化方案就意味着效率和标准，它贯穿了从生产体系到物资调运以及市场营销的全过程'；管理者们并非如制造联盟那样关注产品形式，而是更关注如何全方位提高组织和生产效率；弗雷德里克·温斯洛·泰勒的科学生产观为其理论支撑（无论艺术委员会空想者、早期包豪斯还是标准化生产支持者都试图从中寻找理论支撑）；由德国标准委员会在全国推行，产出DIN标准与纸张标准尺寸。",
-      "path": "terms/rationalization.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "E",
-      "primary_theme": "E.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:readerly",
@@ -349997,39 +349118,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:romanticism-2",
-      "title": "浪漫主义（Romanticism）",
-      "name_en": "Romanticism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第34篇",
-        "term",
-        "style"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "与古典主义对举的时代风格",
-      "path": "terms/romanticism-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:roof-garden",
       "title": "屋顶花园（roof garden）",
       "name_en": "roof garden",
@@ -350373,39 +349461,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:scientific-management-2",
-      "title": "科学管理（scientific management）",
-      "name_en": "scientific management",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第14篇",
-        "term",
-        "technology"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "technology",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "合理化和标准化的管理技术",
-      "path": "terms/scientific-management-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:scientific-method",
       "title": "科学方法 / 设计方法（scientific method）",
       "name_en": "scientific method",
@@ -350443,39 +349498,6 @@
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:secession",
-      "title": "分离派（Secession，运动/学派义）",
-      "name_en": "Secession",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第12章",
-        "term",
-        "design_movement"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "design_movement",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "运动/风格；design_movement",
-      "path": "terms/secession.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:second-nature",
@@ -351505,39 +350527,6 @@
       "hierarchy_scope_note": "E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:socio-design",
-      "title": "社会设计（Socio-design）",
-      "name_en": "Socio-design",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第72篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "通过改变物质环境改变社会行为",
-      "path": "terms/socio-design.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:software-age",
       "title": "软件时代（software age）",
       "name_en": "software age",
@@ -351838,51 +350827,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:standardization",
-      "title": "标准化（Standardization）",
-      "name_en": "Standardization",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "term vs procedure",
-        "边界例举",
-        "第17章",
-        "第21章",
-        "第1章"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "principle",
-      "source_count": "21",
-      "evidence_status": "source_backed",
-      "description": "生产/技术；统一的生产标准、标准化",
-      "path": "terms/standardization.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [
-        "E.1"
-      ],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/production-organization-and-standardization.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/design-under-political-economy.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "主挂载 C.1（生产组织、标准化与工业化）。 E.1（经济体系与帝国框架中的设计）为次要分析轴。"
-    },
-    {
       "id": "terms:starbursts",
       "title": "星星闪烁型（starbursts）",
       "name_en": "starbursts",
@@ -352014,40 +350958,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:streamlining",
-      "title": "流线形（streamlining）",
-      "name_en": "streamlining",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第10篇",
-        "term",
-        "style",
-        "第43篇"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "空气动力学形态在造型中的运用",
-      "path": "terms/streamlining.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:structure",
       "title": "结构（Structure）",
       "name_en": "Structure",
@@ -352146,45 +351056,6 @@
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:styling",
-      "title": "造型设计（styling）",
-      "name_en": "styling",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "设计美学（Aesthetics）",
-        "term",
-        "concept",
-        "第1章",
-        "第7章"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "10",
-      "evidence_status": "source_backed",
-      "description": "以形式掩盖功能的做法/概念",
-      "path": "terms/styling.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "B",
-      "primary_theme": "B.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/design-definition-boundary.md",
-          "role": "term_anchor"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
       "id": "terms:stylisme",
@@ -352515,39 +351386,6 @@
       "evidence_status": "source_backed",
       "description": "以惯例标识对象",
       "path": "terms/symbol.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:symbolism-2",
-      "title": "象征主义（symbolism）",
-      "name_en": "symbolism",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第67篇",
-        "term",
-        "concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "concept",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "产品象征内容",
-      "path": "terms/symbolism-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -354059,39 +352897,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "terms:trans-high-tech",
-      "title": "准高技派（Trans-High-Tech）",
-      "name_en": "Trans-High-Tech",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "第70篇",
-        "term",
-        "style"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "style",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "对高技派材料的考古式使用",
-      "path": "terms/trans-high-tech.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "terms:transferable-skills",
       "title": "可迁移技能（transferable skills）",
       "name_en": "transferable skills",
@@ -354380,41 +353185,6 @@
       "evidence_status": "source_backed",
       "description": "科学文化与文学文化",
       "path": "terms/two-cultures.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "term_anchor",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "term_anchor"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "terms:typography",
-      "title": "字体排印（typography）",
-      "name_en": "typography",
-      "type": "term",
-      "type_zh": "术语",
-      "color": "#10B981",
-      "tags": [
-        "设计美学（Aesthetics）",
-        "term",
-        "technology",
-        "第11章",
-        "profession/concept"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "technology",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "门类/概念；profession/concept",
-      "path": "terms/typography.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -362453,39 +361223,6 @@
       "evidence_status": "source_backed",
       "description": "斯特拉斯堡娱乐中心",
       "path": "works/aubette.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "works:audi-a-2",
-      "title": "奥迪 A6（Audi A）",
-      "name_en": "Audi A",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第65篇",
-        "work",
-        "vehicle"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "vehicle",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "梅斯负责设计的车型",
-      "path": "works/audi-a-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -373147,39 +371884,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "works:dc",
-      "title": "道格拉斯 DC-2",
-      "name_en": "Douglas DC-2",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第28章",
-        "work",
-        "aircraft"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "aircraft",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "1934 年交付 TWA",
-      "path": "works/dc.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "works:dekorative-schrift",
       "title": "艾克曼字体手册封面（Dekorative Schrift）",
       "name_en": "Dekorative Schrift",
@@ -374826,39 +373530,6 @@
       "evidence_status": "source_backed",
       "description": "流线型形式应用于汽车表面的例子",
       "path": "works/ford-car.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "works:ford-ka-2",
-      "title": "Ka 型车（Ford Ka）",
-      "name_en": "Ford Ka",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第65篇",
-        "work",
-        "vehicle"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "vehicle",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "福特展示设计精华的车型",
-      "path": "works/ford-ka-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -376876,39 +375547,6 @@
       "evidence_status": "source_backed",
       "description": "斯堪的纳维亚节；格塞利乌斯、林格伦、沙里宁，1902，赫尔辛基城外",
       "path": "works/hvitrask.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "works:ibm-typewriter-2",
-      "title": "IBM 打字机（IBM typewriter）",
-      "name_en": "IBM typewriter",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第38篇",
-        "work",
-        "product"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "product",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "被“优秀设计”原封推广的例子",
-      "path": "works/ibm-typewriter-2.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -379303,45 +377941,6 @@
         {
           "topic": "topics/industrial-production-and-craft.md",
           "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "works:macintosh-2",
-      "title": "麦金塔电脑（Macintosh）",
-      "name_en": "Macintosh",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第4篇",
-        "work",
-        "product",
-        "第87篇",
-        "event"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "product",
-      "source_count": "2",
-      "evidence_status": "source_backed",
-      "description": "苹果公司个人电脑的创造性解决方法",
-      "path": "works/macintosh-2.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        },
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "evidence_event"
         }
       ],
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
@@ -387707,39 +386306,6 @@
       "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
     },
     {
-      "id": "works:turk",
-      "title": "“自动下国际象棋的人”（Turk）",
-      "name_en": "Turk",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第54篇",
-        "work",
-        "model"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "model",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "自动机械装置；引发巨大困惑",
-      "path": "works/turk.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
       "id": "works:turun-sanomat-newspaper-building",
       "title": "图卢·萨诺玛特报社建筑（Turun Sanomat Newspaper Building）",
       "name_en": "Turun Sanomat Newspaper Building",
@@ -388489,39 +387055,6 @@
       "evidence_status": "source_backed",
       "description": "世界第一张钢管椅",
       "path": "works/vasily-chair.md",
-      "primary_domain": "world-design-history",
-      "secondary_domains": [],
-      "primary_dimension": "C",
-      "primary_theme": "C.1",
-      "secondary_themes": [],
-      "role_in_theme": "key_work",
-      "topic_memberships": [
-        {
-          "topic": "topics/industrial-production-and-craft.md",
-          "role": "key_work"
-        }
-      ],
-      "hierarchy_scope_note": "C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。"
-    },
-    {
-      "id": "works:vaucanson-s-duck",
-      "title": "沃康松的“鸭子”（Vaucanson's duck）",
-      "name_en": "Vaucanson's duck",
-      "type": "work",
-      "type_zh": "作品",
-      "color": "#F59E0B",
-      "tags": [
-        "第54篇",
-        "work",
-        "model"
-      ],
-      "confidence": "medium",
-      "consensus": "tentative",
-      "sub_type": "model",
-      "source_count": "1",
-      "evidence_status": "source_backed",
-      "description": "18 世纪自动机械装置，奇迹作品的代表",
-      "path": "works/vaucanson-s-duck.md",
       "primary_domain": "world-design-history",
       "secondary_domains": [],
       "primary_dimension": "C",
@@ -391019,6 +389552,15 @@
       "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
     },
     {
+      "source": "persons:arne-jacobsen",
+      "target": "works:2002-wang-shouzhi-history-of-modern-design-work-1660",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
       "source": "persons:arthur-heygate-mackmurdo",
       "target": "institutions:century-guild",
       "relation_type": "creator_of",
@@ -391287,6 +389829,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:brooks-stevens",
+      "target": "works:ch28-work-518",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L1"
     },
     {
       "source": "persons:bruno-mathsson",
@@ -392369,6 +390920,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:ettore-sottsass",
+      "target": "works:valentine",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
       "source": "persons:eugen-weis",
       "target": "publications:steinmetzart-und-stainmetzgeist",
       "relation_type": "author_of",
@@ -393413,6 +391973,15 @@
       "evidence_ref": "02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1"
     },
     {
+      "source": "persons:horatio-greenough",
+      "target": "publications:ch13-publication-391",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L1"
+    },
+    {
       "source": "persons:i-m-pei",
       "target": "works:louvre-pyramid",
       "relation_type": "creator_of",
@@ -394358,6 +392927,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:kogure-joichi",
+      "target": "publications:ch36-publication-430",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
+    },
+    {
       "source": "persons:koloman-moser",
       "target": "works:sacred-spring-cover",
       "relation_type": "creator_of",
@@ -394637,6 +393215,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "persons:li-yanzu",
+      "target": "publications:2018-zhu-shuai-century-chinese-design-research-publication-638",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1"
+    },
+    {
+      "source": "persons:li-yanzu",
+      "target": "publications:2018-zhu-shuai-century-chinese-design-research-publication-642",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1"
+    },
+    {
       "source": "persons:li-yu",
       "target": "procedures:interior-design",
       "relation_type": "influenced",
@@ -394889,6 +393485,15 @@
       "evidence_ref": "02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1"
     },
     {
+      "source": "persons:maud-howe-elliott",
+      "target": "publications:ch13-publication-456",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L1"
+    },
+    {
       "source": "persons:max-bense",
       "target": "publications:2006-li-yanzu-foreign-design-classics-vol1-publication-886",
       "relation_type": "author_of",
@@ -395130,6 +393735,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:murota-kuraza",
+      "target": "publications:ch36-publication-447",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
     },
     {
       "source": "persons:mustafa-kemal-ataturk",
@@ -395494,6 +394108,15 @@
     {
       "source": "persons:peter-behrens",
       "target": "works:haus-behrens",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
+      "source": "persons:peter-behrens",
+      "target": "works:behrens-electric-kettle",
       "relation_type": "creator_of",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -396012,6 +394635,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "persons:roger-dean",
+      "target": "works:blow-up-chair",
+      "relation_type": "creator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
     },
     {
       "source": "persons:roland-barthes",
@@ -396732,6 +395364,15 @@
       "review_status": "evidence_backed_relation",
       "confidence": "high",
       "evidence_ref": "02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1"
+    },
+    {
+      "source": "persons:wassily-kandinsky",
+      "target": "publications:concerning-the-spiritual-in-art",
+      "relation_type": "author_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
     },
     {
       "source": "persons:wells-coates",
@@ -398084,6 +396725,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:iari",
+      "target": "publications:ch36-publication-433",
+      "relation_type": "publisher_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
+    },
+    {
       "source": "institutions:imperial-airways",
       "target": "persons:laszlo-moholy-nagy",
       "relation_type": "associated_person",
@@ -398363,6 +397013,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:memphis",
+      "target": "works:carlton-bookcase",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L9417-L9421"
+    },
+    {
       "source": "institutions:misr-bank",
       "target": "places:egypt",
       "relation_type": "located_at",
@@ -398597,6 +397256,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:random-house",
+      "target": "publications:ch28-publication-570",
+      "relation_type": "publisher_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L854-L858"
+    },
+    {
       "source": "institutions:salon-des-arts-menagers",
       "target": "institutions:deutscher-werkbund",
       "relation_type": "overlaps_with",
@@ -398667,6 +397335,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "institutions:shiseido",
+      "target": "publications:ch36-publication-450",
+      "relation_type": "publisher_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L284-L288"
     },
     {
       "source": "institutions:sivitanidios-school",
@@ -398784,6 +397461,15 @@
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
       "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
+      "source": "institutions:stone",
+      "target": "publications:ch13-publication-446",
+      "relation_type": "publisher_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L744-L748"
     },
     {
       "source": "institutions:sumerbank",
@@ -399003,7 +397689,7 @@
     },
     {
       "source": "institutions:venetian-arsenal",
-      "target": "terms:standardization",
+      "target": "procedures:standardization-2",
       "relation_type": "uses_procedure",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -399117,6 +397803,15 @@
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
       "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1873-L1877"
+    },
+    {
+      "source": "places:brussels",
+      "target": "works:ch12-work-180",
+      "relation_type": "location_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md#L421-L425"
     },
     {
       "source": "places:canada",
@@ -400128,7 +398823,7 @@
     },
     {
       "source": "polities:republic-of-china",
-      "target": "terms:qing-dynasty",
+      "target": "periods:qing-dynasty-2",
       "relation_type": "predecessor_of",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -400219,6 +398914,15 @@
     {
       "source": "works:2002-wang-shouzhi-history-of-modern-design-work-1659",
       "target": "persons:hansen",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
+      "source": "works:2002-wang-shouzhi-history-of-modern-design-work-1660",
+      "target": "persons:arne-jacobsen",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -400604,6 +399308,24 @@
       "evidence_ref": "02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1"
     },
     {
+      "source": "works:bbc-building",
+      "target": "movements:modernist-architecture-2",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L2998-L3002"
+    },
+    {
+      "source": "works:behrens-electric-kettle",
+      "target": "persons:peter-behrens",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
       "source": "works:bel-air",
       "target": "persons:peter-shire",
       "relation_type": "created_by",
@@ -400660,6 +399382,15 @@
     {
       "source": "works:bishop-s-palace-in-astorga",
       "target": "persons:antoni-gaudi",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
+      "source": "works:blow-up-chair",
+      "target": "persons:roger-dean",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -400776,7 +399507,7 @@
     },
     {
       "source": "works:carlton-bookcase",
-      "target": "movements:memphis-2",
+      "target": "institutions:memphis",
       "relation_type": "instantiates",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -400845,6 +399576,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "works:ch12-work-180",
+      "target": "places:brussels",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md#L421-L425"
+    },
+    {
+      "source": "works:ch28-work-518",
+      "target": "persons:brooks-stevens",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L1"
     },
     {
       "source": "works:charkha",
@@ -401592,6 +400341,15 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "works:morris-wallpaper",
+      "target": "movements:naturalism-2",
+      "relation_type": "instantiates",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1856-L1860"
     },
     {
       "source": "works:mp",
@@ -402370,6 +401128,15 @@
     {
       "source": "works:university-of-minnesota-art-museum",
       "target": "persons:frank-gehry",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
+    },
+    {
+      "source": "works:valentine",
+      "target": "persons:ettore-sottsass",
       "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -403304,6 +402071,24 @@
       "evidence_ref": "02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1"
     },
     {
+      "source": "publications:2018-zhu-shuai-century-chinese-design-research-publication-638",
+      "target": "persons:li-yanzu",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1"
+    },
+    {
+      "source": "publications:2018-zhu-shuai-century-chinese-design-research-publication-642",
+      "target": "persons:li-yanzu",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L1"
+    },
+    {
       "source": "publications:2018-zhu-shuai-century-chinese-design-research-publication-643",
       "target": "persons:2018-zhu-shuai-century-chinese-design-research-person-565",
       "relation_type": "authored_by",
@@ -403610,6 +402395,78 @@
       "evidence_ref": {}
     },
     {
+      "source": "publications:ch13-publication-391",
+      "target": "persons:horatio-greenough",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L1"
+    },
+    {
+      "source": "publications:ch13-publication-446",
+      "target": "institutions:stone",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L744-L748"
+    },
+    {
+      "source": "publications:ch13-publication-456",
+      "target": "persons:maud-howe-elliott",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L1"
+    },
+    {
+      "source": "publications:ch28-publication-570",
+      "target": "institutions:random-house",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L854-L858"
+    },
+    {
+      "source": "publications:ch36-publication-430",
+      "target": "persons:kogure-joichi",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
+    },
+    {
+      "source": "publications:ch36-publication-433",
+      "target": "institutions:iari",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
+    },
+    {
+      "source": "publications:ch36-publication-447",
+      "target": "persons:murota-kuraza",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L1"
+    },
+    {
+      "source": "publications:ch36-publication-450",
+      "target": "institutions:shiseido",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L284-L288"
+    },
+    {
       "source": "publications:civilization-and-capitalism",
       "target": "persons:fernand-braudel",
       "relation_type": "authored_by",
@@ -403626,6 +402483,15 @@
       "review_status": "evidence_backed_relation",
       "confidence": "high",
       "evidence_ref": "02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1"
+    },
+    {
+      "source": "publications:concerning-the-spiritual-in-art",
+      "target": "persons:wassily-kandinsky",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
     },
     {
       "source": "publications:consumer-culture-and-postmodernism",
@@ -405843,7 +404709,7 @@
     },
     {
       "source": "terms:fluyt",
-      "target": "terms:standardization",
+      "target": "procedures:standardization-2",
       "relation_type": "uses_procedure",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -405903,15 +404769,6 @@
       "review_status": "evidence_backed_relation",
       "confidence": "high",
       "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1"
-    },
-    {
-      "source": "terms:gothic",
-      "target": "movements:bauhaus-6",
-      "relation_type": "influenced",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
     },
     {
       "source": "terms:greek-alphabet",
@@ -406553,15 +405410,6 @@
       "evidence_ref": {}
     },
     {
-      "source": "terms:qing-dynasty",
-      "target": "polities:republic-of-china",
-      "relation_type": "successor_of",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
       "source": "terms:qipao",
       "target": "terms:yuefenpai",
       "relation_type": "associated_work",
@@ -406601,24 +405449,6 @@
       "source": "terms:raku-ware",
       "target": "places:japan",
       "relation_type": "located_at",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "terms:rationalization",
-      "target": "institutions:german-standards-committee",
-      "relation_type": "introduced_by",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "terms:rationalization",
-      "target": "procedures:mass-production-2",
-      "relation_type": "overlaps_with",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -406781,33 +405611,6 @@
       "source": "terms:socialist-realism",
       "target": "publications:ussr-in-construction",
       "relation_type": "associated_work",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "terms:standardization",
-      "target": "periods:industrial-revolution",
-      "relation_type": "predecessor_of",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "terms:standardization",
-      "target": "institutions:venetian-arsenal",
-      "relation_type": "procedure_used_by",
-      "relation_source": "explicit",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "terms:standardization",
-      "target": "procedures:mass-production-2",
-      "relation_type": "overlaps_with",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -407148,7 +405951,7 @@
     },
     {
       "source": "procedures:mass-production-2",
-      "target": "terms:standardization",
+      "target": "procedures:standardization-2",
       "relation_type": "overlaps_with",
       "relation_source": "explicit",
       "review_status": "auto_validated",
@@ -407381,6 +406184,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "procedures:rationalization-2",
+      "target": "institutions:german-standards-committee",
+      "relation_type": "introduced_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:rationalization-2",
+      "target": "procedures:mass-production-2",
+      "relation_type": "overlaps_with",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "procedures:scientific-management",
       "target": "persons:frederick-winslow-taylor",
       "relation_type": "introduced_by",
@@ -407393,6 +406214,33 @@
       "source": "procedures:scientific-management",
       "target": "procedures:mass-production-2",
       "relation_type": "procedure_used_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:standardization-2",
+      "target": "periods:industrial-revolution",
+      "relation_type": "predecessor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:standardization-2",
+      "target": "institutions:venetian-arsenal",
+      "relation_type": "procedure_used_by",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:standardization-2",
+      "target": "procedures:mass-production-2",
+      "relation_type": "overlaps_with",
       "relation_source": "explicit",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -408227,6 +407075,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "periods:qing-dynasty-2",
+      "target": "polities:republic-of-china",
+      "relation_type": "successor_of",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "movements:amsterdam-school-2",
       "target": "movements:de-stijl",
       "relation_type": "overlaps_with",
@@ -408623,6 +407480,15 @@
       "evidence_ref": {}
     },
     {
+      "source": "movements:gothic-2",
+      "target": "movements:bauhaus-6",
+      "relation_type": "influenced",
+      "relation_source": "explicit",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "movements:internationalism",
       "target": "works:braun-sk",
       "relation_type": "exemplified_by",
@@ -408630,15 +407496,6 @@
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
       "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L6208-L6212"
-    },
-    {
-      "source": "movements:memphis-2",
-      "target": "works:carlton-bookcase",
-      "relation_type": "exemplified_by",
-      "relation_source": "explicit",
-      "review_status": "evidence_backed_relation",
-      "confidence": "medium",
-      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L9417-L9421"
     },
     {
       "source": "movements:modernism",
@@ -408684,6 +407541,24 @@
       "review_status": "auto_validated",
       "confidence": "medium",
       "evidence_ref": {}
+    },
+    {
+      "source": "movements:modernist-architecture-2",
+      "target": "works:bbc-building",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L2998-L3002"
+    },
+    {
+      "source": "movements:naturalism-2",
+      "target": "works:morris-wallpaper",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1856-L1860"
     },
     {
       "source": "movements:neo-greek",
@@ -412988,7 +411863,7 @@
       "evidence_ref": {}
     },
     {
-      "source": "terms:standardization",
+      "source": "procedures:standardization-2",
       "target": "terms:fluyt",
       "relation_type": "procedure_used_by",
       "relation_source": "inferred_by_rule",
@@ -413027,15 +411902,6 @@
       "source": "procedures:mass-production-2",
       "target": "terms:german-modern-design",
       "relation_type": "overlaps_with",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "movements:bauhaus-6",
-      "target": "terms:gothic",
-      "relation_type": "influenced_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -413375,24 +412241,6 @@
       "evidence_ref": {}
     },
     {
-      "source": "institutions:german-standards-committee",
-      "target": "terms:rationalization",
-      "relation_type": "introducer_of",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "procedures:mass-production-2",
-      "target": "terms:rationalization",
-      "relation_type": "overlaps_with",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
       "source": "terms:greek-alphabet",
       "target": "terms:roman-alphabet",
       "relation_type": "source_of",
@@ -413459,15 +412307,6 @@
       "source": "procedures:bronze-piece-mold-casting",
       "target": "terms:shang-dynasty",
       "relation_type": "introduced_by",
-      "relation_source": "inferred_by_rule",
-      "review_status": "auto_validated",
-      "confidence": "medium",
-      "evidence_ref": {}
-    },
-    {
-      "source": "periods:industrial-revolution",
-      "target": "terms:standardization",
-      "relation_type": "successor_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -413789,6 +412628,24 @@
       "evidence_ref": {}
     },
     {
+      "source": "institutions:german-standards-committee",
+      "target": "procedures:rationalization-2",
+      "relation_type": "introducer_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "procedures:mass-production-2",
+      "target": "procedures:rationalization-2",
+      "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
       "source": "persons:frederick-winslow-taylor",
       "target": "procedures:scientific-management",
       "relation_type": "introducer_of",
@@ -413801,6 +412658,15 @@
       "source": "procedures:mass-production-2",
       "target": "procedures:scientific-management",
       "relation_type": "uses_procedure",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "periods:industrial-revolution",
+      "target": "procedures:standardization-2",
+      "relation_type": "successor_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -414278,6 +413144,15 @@
       "source": "terms:new-typography",
       "target": "movements:futurism-2",
       "relation_type": "overlaps_with",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {}
+    },
+    {
+      "source": "movements:bauhaus-6",
+      "target": "movements:gothic-2",
+      "relation_type": "influenced_by",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -414780,34 +413655,34 @@
     ]
   },
   "stats": {
-    "total_nodes": 11686,
-    "total_links": 2717,
-    "relation_index_total": 21780,
-    "skipped_non_unit_relations": 19063,
+    "total_nodes": 11642,
+    "total_links": 2755,
+    "relation_index_total": 26462,
+    "skipped_non_unit_relations": 23707,
     "by_type": {
       "person": 2970,
       "institution": 1617,
       "place": 735,
       "polity": 535,
-      "work": 1017,
+      "work": 1010,
       "publication": 1424,
-      "term": 1548,
+      "term": 1512,
       "procedure": 392,
       "event": 540,
       "carrier": 5,
       "device": 288,
       "genre": 62,
       "infrastructure": 39,
-      "movement": 254,
+      "movement": 253,
       "period": 180,
       "series": 38,
       "symbol": 42
     },
     "hierarchy": {
-      "domain_assigned": 11686,
-      "dimension_assigned": 11686,
-      "theme_assigned": 11686,
-      "topic_assigned": 11686
+      "domain_assigned": 11642,
+      "dimension_assigned": 11642,
+      "theme_assigned": 11642,
+      "topic_assigned": 11642
     },
     "structure_nodes": {
       "domains": 1,

@@ -2,11 +2,16 @@
 title: 工业生产（industrial production）
 name_en: industrial production
 type: procedure
-sub_type: manufacturing
+sub_type: manufacturing+term
 tags:
 - 第57篇
 - procedure
 - manufacturing
+- 第66篇
+- term
+- concept
+- 第59篇
+- 第61篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 1772-1780）
@@ -15,14 +20,35 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2158-2158）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1822-1822）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1958-1962）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +60,32 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 工业生产（industrial production）；同组另有 industrial-production-3（工业化生产（industrial production）），不是同一对象。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
+term_original: industrial production
+name_zh: 工业化生产
+translation_status: source_established
+aliases:
+- industrial production
+- 工业化生产（industrial production）
 ---
 
 ## 描述
 
-以机器与电子技术为基础的制造流程
+以工业化方式制造产品
 
 ## 核心内容
 
 - **原文别名**: industrial production
 - **报告判定**: procedure（manufacturing）
 - **章节**: 第57篇 为什么需要“新的手工技艺”
+- **原文别名**: industrial production
+- **报告判定**: procedure（manufacturing）
+- **章节**: 第57篇 为什么需要“新的手工技艺”
+- **报告判定**: term（concept）
+- **章节**: 第66篇 工业让设计接近现实——康斯坦丁·格尔齐茨采访记
+- **报告判定**: term（concept）
+- **章节**: 第66篇 工业让设计接近现实——康斯坦丁·格尔齐茨采访记
+- **章节**: 第59篇 民主、设计和责任
 
 ## 在层级体系中的位置
 

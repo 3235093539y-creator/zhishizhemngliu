@@ -2,7 +2,7 @@
 title: 过渡高科技风格（Trans High Tech）
 name_en: Trans High Tech
 type: movement
-sub_type: style
+sub_type: style+term
 tags:
 - 第12章
 - movement
@@ -31,14 +31,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2399-2405）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -55,12 +62,14 @@ name_zh: 过渡高科技风格
 translation_status: source_established
 aliases:
 - Trans High Tech
-disambiguation: 同名异指：本卡为 过渡高科技风格（Trans High Tech）；同组另有 trans-high-tech（准高技派（Trans-High-Tech）），不是同一对象。
+- 准高技派（Trans-High-Tech）
+- Trans-High-Tech
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-对高科技风格进行戏谑、嘲弄的风格
+对高技派材料的考古式使用
 
 ## 核心内容
 
@@ -72,6 +81,16 @@ disambiguation: 同名异指：本卡为 过渡高科技风格（Trans High Tech
 - **章节**: 第12章 现代主义之后的设计
 - **原文别名**: Trans High Tech；改良高科技
 - **报告判定**: term（style）
+- **原文别名**: Trans High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: Trans High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: Trans High Tech；改良高科技
+- **报告判定**: term（style）
+- **原文别名**: Trans-High-Tech
+- **章节**: 第70篇 当代设计
 
 ## 在层级体系中的位置
 

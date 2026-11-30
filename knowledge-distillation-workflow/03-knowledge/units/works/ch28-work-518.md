@@ -16,13 +16,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
-relations: []
+relations:
+- target: ../persons/brooks-stevens.md
+  relation_type: created_by
+  note: 汉密尔顿干衣机（ch28-work-518） → 布鲁克斯·史蒂文斯（Brooks Stevens）
+  evidence: 史蒂文斯设计
+  evidence_ref: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: ch28-work-518
@@ -61,6 +69,7 @@ name_zh: 汉密尔顿干衣机
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [brooks-stevens](../persons/brooks-stevens.md)（created_by：汉密尔顿干衣机（ch28-work-518） → 布鲁克斯·史蒂文斯（Brooks Stevens））
 
 ## 验证状态
 

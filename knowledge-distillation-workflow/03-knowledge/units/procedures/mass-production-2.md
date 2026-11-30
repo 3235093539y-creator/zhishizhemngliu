@@ -243,7 +243,7 @@ relations:
   relation_type: exemplified_by
   note: 一件瓷器多达70名工匠分工的流水线
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
-- target: terms/standardization.md
+- target: procedures/standardization-2.md
   relation_type: overlaps_with
   note: 模块化装饰母题的组合印制
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）

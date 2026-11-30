@@ -184,13 +184,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 23
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -246,6 +246,14 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../works/behrens-electric-kettle.md
+  relation_type: creator_of
+  note: 反向：贝伦斯电水壶（Behrens electric kettle） → 彼得·贝伦斯（Peter Behrens）
+  evidence: 贝伦斯为 AEG 设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Peter Behrens
 language_original: en
@@ -282,6 +290,7 @@ translation_status: source_established
 - [aeg-factory](../works/aeg-factory.md)（creator_of：反向：AEG 厂房（AEG factory） → 彼得·贝伦斯（Peter Behrens））
 - [fagus-factory](../works/fagus-factory.md)（creator_of：反向：法格斯鞋楦厂（Fagus Factory） → 彼得·贝伦斯（Peter Behrens））
 - [haus-behrens](../works/haus-behrens.md)（creator_of：反向：贝伦斯住宅（Haus Behrens） → 彼得·贝伦斯（Peter Behrens））
+- [behrens-electric-kettle](../works/behrens-electric-kettle.md)（creator_of：反向：贝伦斯电水壶（Behrens electric kettle） → 彼得·贝伦斯（Peter Behrens））
 
 ## 验证状态
 

@@ -352,3 +352,19 @@
 - **结果**：KU 11,696→11,686；关系 21,794→21,780；孤立 1,992→1,989。
 - **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/remaining-duplicates-cleanup-2026-11-29.md`。
+
+## v10.4 剩余孤立单元处理（2026-11-30）
+
+- **根因**：`build_relation_index.py` 的 `allowed_hierarchy_roles` 漏了 `key_publication`、`key_work`、`civilization_context`，导致 1,164 publication + 824 work 没有生成 `member_of`。
+- **修复**：补齐角色并重建索引；另从描述/来源复核 19 条语义边（38 条含 inverse）。
+- **结果**：孤立单元 1,989→**0**；relation-index 21,818→26,558；inferred 19,665→24,405；explicit 2,153 不变。
+- **验证**：孤立 0；关系一致 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/isolated-units-cleanup-2026-11-30.md`。
+
+## v10.5 模糊边界第二轮处理（2026-11-30）
+
+- **合并**：44 组同指概念并入主类（procedure/term 15、movement/term 20、device/work 7、period/term 1、genre/term 1、institution/movement 1）。
+- **字段**：`sub_type` 追加原小类，补 `disambiguation`；不同对象保留区分。
+- **结果**：KU 11,686→11,642；`cross_type_same_name` 166→124；缺消歧 0；关系 26,558→26,462；孤立 0。
+- **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/fuzzy-boundary-cleanup-2026-11-30.md`。

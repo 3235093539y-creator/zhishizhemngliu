@@ -71,7 +71,7 @@ review_due: '2027-11-11'
 version: 5
 evidence_status: source_backed
 relations:
-- target: terms/qing-dynasty.md
+- target: periods/qing-dynasty-2.md
   relation_type: predecessor_of
   note: 辛亥革命推翻清王朝后建立
   evidence: 来源：第35章 亚洲：中国和暹罗（2020-margolin-whd2-ch35-asia-china-siam）
@@ -124,7 +124,7 @@ aliases:
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
-- [清王朝（Qing dynasty）](../terms/qing-dynasty.md)（先于：辛亥革命推翻清王朝后建立）
+- [清王朝（Qing dynasty）](../periods/qing-dynasty-2.md)（先于：辛亥革命推翻清王朝后建立）
 - [孙中山（Sun Yat-sen）](../persons/sun-yat-sen.md)（统治者为：孙中山曾短暂担任临时大总统）
 
 ## 验证状态

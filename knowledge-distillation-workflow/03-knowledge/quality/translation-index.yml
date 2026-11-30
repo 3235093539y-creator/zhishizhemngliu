@@ -1,5 +1,5 @@
-generated: '2026-11-29'
-total: 8576
+generated: '2026-11-30'
+total: 8533
 index:
 - slug: persons/2002-wang-shouzhi-history-of-modern-design-person-1356
   type: persons
@@ -19297,12 +19297,6 @@ index:
   title: 人本生教义（anthroposophy）
   name_original: anthroposophy
   language_original: ''
-- slug: terms/anti-design-2
-  type: terms
-  name_en: anti-design
-  title: 反设计（anti-design）
-  name_original: anti-design
-  language_original: ''
 - slug: terms/applied-art
   type: terms
   name_en: applied art
@@ -19326,12 +19320,6 @@ index:
   name_en: archetypal space
   title: 原型空间（archetypal space）
   name_original: archetypal space
-  language_original: ''
-- slug: terms/archetypes
-  type: terms
-  name_en: Archetypes
-  title: 建筑风格（Archetypes）
-  name_original: Archetypes
   language_original: ''
 - slug: terms/architectonic-art
   type: terms
@@ -19435,12 +19423,6 @@ index:
   title: 艺术抽象（artistic abstraction）
   name_original: artistic abstraction
   language_original: ''
-- slug: terms/arts-and-crafts-movement-2
-  type: terms
-  name_en: Arts and Crafts Movement
-  title: 工艺美术运动（Arts and Crafts Movement）
-  name_original: Arts and Crafts Movement
-  language_original: ''
 - slug: terms/atomic-energy
   type: terms
   name_en: atomic energy
@@ -19506,12 +19488,6 @@ index:
   name_en: bakelite
   title: 电木（bakelite）
   name_original: bakelite
-  language_original: ''
-- slug: terms/baroque-2
-  type: terms
-  name_en: Baroque
-  title: 巴洛克（Baroque）
-  name_original: Baroque
   language_original: ''
 - slug: terms/beauty
   type: terms
@@ -22219,12 +22195,6 @@ index:
   title: 构成练习（composition exercises）
   name_original: composition exercises
   language_original: ''
-- slug: terms/computer-aided-design
-  type: terms
-  name_en: computer-aided design
-  title: CAD（computer-aided design）
-  name_original: computer-aided design
-  language_original: ''
 - slug: terms/concept-design
   type: terms
   name_en: concept design
@@ -22386,12 +22356,6 @@ index:
   name_en: Craftsman
   title: 工匠（Craftsman）
   name_original: ch12-term-301
-  language_original: ''
-- slug: terms/craftsmanship
-  type: terms
-  name_en: craftsmanship
-  title: 工艺（craftsmanship）
-  name_original: craftsmanship
   language_original: ''
 - slug: terms/creative-bridge
   type: terms
@@ -22867,12 +22831,6 @@ index:
   title: 设计管理（design management）
   name_original: design management
   language_original: ''
-- slug: terms/design-methodology
-  type: terms
-  name_en: design methodology
-  title: 设计方法论（design methodology）
-  name_original: design methodology
-  language_original: ''
 - slug: terms/design-methods-2
   type: terms
   name_en: design methods
@@ -22902,12 +22860,6 @@ index:
   name_en: design policy
   title: 设计政策（design policy）
   name_original: design policy
-  language_original: ''
-- slug: terms/design-process-2
-  type: terms
-  name_en: design process
-  title: 设计程序（design process）
-  name_original: design process
   language_original: ''
 - slug: terms/design-research
   type: terms
@@ -23503,12 +23455,6 @@ index:
   title: 功能美（functional beauty）
   name_original: functional beauty
   language_original: ''
-- slug: terms/functionalism-3
-  type: terms
-  name_en: functionalism
-  title: 机能主义（functionalism）
-  name_original: functionalism
-  language_original: ''
 - slug: terms/functionality
   type: terms
   name_en: functionality
@@ -23646,12 +23592,6 @@ index:
   name_en: good taste
   title: 良好品味（good taste）
   name_original: good taste
-  language_original: ''
-- slug: terms/gothic
-  type: terms
-  name_en: Gothic
-  title: 哥特式（Gothic）
-  name_original: Gothic
   language_original: ''
 - slug: terms/grammar-of-ornament-principle
   type: terms
@@ -24007,12 +23947,6 @@ index:
   title: 不确定性（indeterminacy）
   name_original: indeterminacy
   language_original: ''
-- slug: terms/index
-  type: terms
-  name_en: index
-  title: 指示符号（index）
-  name_original: index
-  language_original: ''
 - slug: terms/industrial-aesthetics
   type: terms
   name_en: industrial aesthetics
@@ -24042,12 +23976,6 @@ index:
   name_en: industrial designer
   title: 工业设计师（industrial designer）
   name_original: industrial designer
-  language_original: ''
-- slug: terms/industrial-production-3
-  type: terms
-  name_en: industrial production
-  title: 工业化生产（industrial production）
-  name_original: industrial production
   language_original: ''
 - slug: terms/industrial-society
   type: terms
@@ -24139,18 +24067,6 @@ index:
   title: 跨学科性（interdisciplinarity）
   name_original: interdisciplinarity
   language_original: ''
-- slug: terms/interior-design-2
-  type: terms
-  name_en: interior design
-  title: 室内设计（interior design）
-  name_original: interior design
-  language_original: ''
-- slug: terms/international-style-2
-  type: terms
-  name_en: International Style
-  title: 国际式（International Style）
-  name_original: International Style
-  language_original: ''
 - slug: terms/intrinsic-aims
   type: terms
   name_en: intrinsic aims
@@ -24228,12 +24144,6 @@ index:
   name_en: JIS
   title: 日本工业标准（JIS）
   name_original: JIS
-  language_original: ''
-- slug: terms/jugendstil-2
-  type: terms
-  name_en: Jugendstil
-  title: 青春艺术风格（Jugendstil）
-  name_original: Jugendstil
   language_original: ''
 - slug: terms/junk-ship
   type: terms
@@ -24517,12 +24427,6 @@ index:
   title: 市场组合（marketing mix）
   name_original: marketing mix
   language_original: ''
-- slug: terms/marketing
-  type: terms
-  name_en: marketing
-  title: 市场营销（marketing）
-  name_original: marketing
-  language_original: ''
 - slug: terms/maschinenmobel
   type: terms
   name_en: Maschinenmöbel
@@ -24667,12 +24571,6 @@ index:
   title: 元话语（meta-discourse）
   name_original: meta-discourse
   language_original: ''
-- slug: terms/metabolism
-  type: terms
-  name_en: Metabolism
-  title: 新陈代谢（Metabolism）
-  name_original: Metabolism
-  language_original: ''
 - slug: terms/metadesign
   type: terms
   name_en: metadesign
@@ -24769,12 +24667,6 @@ index:
   title: 微型化（miniaturization）
   name_original: miniaturization
   language_original: ''
-- slug: terms/minimalism-3
-  type: terms
-  name_en: Minimalism
-  title: 极少主义（Minimalism）
-  name_original: Minimalism
-  language_original: ''
 - slug: terms/mobile-povero
   type: terms
   name_en: mobile povero
@@ -24828,12 +24720,6 @@ index:
   name_en: modulus
   title: 模量（modulus）
   name_original: modulus
-  language_original: ''
-- slug: terms/monograph-2
-  type: terms
-  name_en: monograph
-  title: 专论（monograph）
-  name_original: monograph
   language_original: ''
 - slug: terms/monotheism
   type: terms
@@ -24978,12 +24864,6 @@ index:
   name_en: neutral form
   title: 中立形式（neutral form）
   name_original: neutral form
-  language_original: ''
-- slug: terms/new-architecture-2
-  type: terms
-  name_en: new architecture
-  title: 新建筑（new architecture）
-  name_original: new architecture
   language_original: ''
 - slug: terms/new-craftsmanship
   type: terms
@@ -25152,12 +25032,6 @@ index:
   name_en: operative knowledge
   title: 操作知识（operative knowledge）
   name_original: operative knowledge
-  language_original: ''
-- slug: terms/optimization-2
-  type: terms
-  name_en: optimization
-  title: 最优化（optimization）
-  name_original: optimization
   language_original: ''
 - slug: terms/oracle-bone-script
   type: terms
@@ -25447,12 +25321,6 @@ index:
   title: 泡沫塑料（polyurethane foam）
   name_original: polyurethane foam
   language_original: ''
-- slug: terms/pop-design-2
-  type: terms
-  name_en: Pop design
-  title: 波普设计（Pop design）
-  name_original: Pop design
-  language_original: ''
 - slug: terms/pop
   type: terms
   name_en: Pop
@@ -25512,12 +25380,6 @@ index:
   name_en: post-war babyboom
   title: 战后婴儿潮（post-war babyboom）
   name_original: post-war babyboom
-  language_original: ''
-- slug: terms/postmodern-design-2
-  type: terms
-  name_en: postmodern design
-  title: 后现代设计（postmodern design）
-  name_original: postmodern design
   language_original: ''
 - slug: terms/practical-reasoning
   type: terms
@@ -25777,12 +25639,6 @@ index:
   title: 毕达哥拉斯学派（Pythagoreans）
   name_original: Pythagoreans
   language_original: ''
-- slug: terms/qing-dynasty
-  type: terms
-  name_en: Qing dynasty
-  title: 清王朝（Qing dynasty）
-  name_original: ''
-  language_original: ''
 - slug: terms/qipao
   type: terms
   name_en: Qipao
@@ -25837,23 +25693,11 @@ index:
   title: 理性法则（rational rules）
   name_original: rational rules
   language_original: ''
-- slug: terms/rationalism
-  type: terms
-  name_en: rationalism
-  title: 理性主义 / 实证主义（rationalism）
-  name_original: rationalism
-  language_original: ''
 - slug: terms/rationality
   type: terms
   name_en: rationality
   title: 合理性（rationality）
   name_original: rationality
-  language_original: ''
-- slug: terms/rationalization
-  type: terms
-  name_en: Rationalization
-  title: 合理化（Rationalization）
-  name_original: Rationalization
   language_original: ''
 - slug: terms/readerly
   type: terms
@@ -25999,12 +25843,6 @@ index:
   title: 浪漫（Romance）
   name_original: Romance
   language_original: ''
-- slug: terms/romanticism-2
-  type: terms
-  name_en: Romanticism
-  title: 浪漫主义（Romanticism）
-  name_original: Romanticism
-  language_original: ''
 - slug: terms/roof-garden
   type: terms
   name_en: roof garden
@@ -26065,23 +25903,11 @@ index:
   title: 科学的设计（scientific design）
   name_original: scientific design
   language_original: ''
-- slug: terms/scientific-management-2
-  type: terms
-  name_en: scientific management
-  title: 科学管理（scientific management）
-  name_original: scientific management
-  language_original: ''
 - slug: terms/scientific-method
   type: terms
   name_en: scientific method
   title: 科学方法 / 设计方法（scientific method）
   name_original: scientific method
-  language_original: ''
-- slug: terms/secession
-  type: terms
-  name_en: Secession
-  title: 分离派（Secession，运动/学派义）
-  name_original: Secession，运动/学派义
   language_original: ''
 - slug: terms/second-nature
   type: terms
@@ -26269,12 +26095,6 @@ index:
   title: 社会主义现实主义（Socialist Realism）
   name_original: Socialist Realism
   language_original: ''
-- slug: terms/socio-design
-  type: terms
-  name_en: Socio-design
-  title: 社会设计（Socio-design）
-  name_original: Socio-design
-  language_original: ''
 - slug: terms/software-age
   type: terms
   name_en: software age
@@ -26329,12 +26149,6 @@ index:
   title: 标准（standard）
   name_original: standard
   language_original: ''
-- slug: terms/standardization
-  type: terms
-  name_en: Standardization
-  title: 标准化（Standardization）
-  name_original: ch08-term-282
-  language_original: ''
 - slug: terms/starbursts
   type: terms
   name_en: starbursts
@@ -26359,12 +26173,6 @@ index:
   title: 石器时代（Stone Age）
   name_original: Stone Age
   language_original: ''
-- slug: terms/streamlining
-  type: terms
-  name_en: streamlining
-  title: 流线形（streamlining）
-  name_original: streamlining
-  language_original: ''
 - slug: terms/structure
   type: terms
   name_en: Structure
@@ -26382,12 +26190,6 @@ index:
   name_en: Styleness
   title: 少风格（Styleness）
   name_original: Styleness
-  language_original: ''
-- slug: terms/styling
-  type: terms
-  name_en: styling
-  title: 造型设计（styling）
-  name_original: styling
   language_original: ''
 - slug: terms/stylisme
   type: terms
@@ -26448,12 +26250,6 @@ index:
   name_en: symbol
   title: 象征符号（symbol）
   name_original: symbol
-  language_original: ''
-- slug: terms/symbolism-2
-  type: terms
-  name_en: symbolism
-  title: 象征主义（symbolism）
-  name_original: symbolism
   language_original: ''
 - slug: terms/symbols-of-power
   type: terms
@@ -26725,12 +26521,6 @@ index:
   title: 传统（Tradition）
   name_original: Tradition
   language_original: ''
-- slug: terms/trans-high-tech
-  type: terms
-  name_en: Trans-High-Tech
-  title: 准高技派（Trans-High-Tech）
-  name_original: Trans-High-Tech
-  language_original: ''
 - slug: terms/transferable-skills
   type: terms
   name_en: transferable skills
@@ -26784,12 +26574,6 @@ index:
   name_en: two cultures
   title: 两个文化（two cultures）
   name_original: two cultures
-  language_original: ''
-- slug: terms/typography
-  type: terms
-  name_en: typography
-  title: 字体排印（typography）
-  name_original: typography
   language_original: ''
 - slug: terms/typological-approach
   type: terms
@@ -36793,12 +36577,6 @@ index:
   title: 奥别蒂娱乐中心（Aubette）
   name_original: Aubette
   language_original: en
-- slug: works/audi-a-2
-  type: works
-  name_en: Audi A
-  title: 奥迪 A6（Audi A）
-  name_original: Audi A
-  language_original: en
 - slug: works/auriol
   type: works
   name_en: Auriol
@@ -38725,12 +38503,6 @@ index:
   title: 米开朗基罗《大卫》（David）
   name_original: David
   language_original: en
-- slug: works/dc
-  type: works
-  name_en: '"Douglas DC-2"'
-  title: 道格拉斯 DC-2
-  name_original: DC
-  language_original: en
 - slug: works/dekorative-schrift
   type: works
   name_en: Dekorative Schrift
@@ -39030,12 +38802,6 @@ index:
   name_en: Ford car
   title: 福特汽车（Ford car）
   name_original: Ford car
-  language_original: en
-- slug: works/ford-ka-2
-  type: works
-  name_en: Ford Ka
-  title: Ka 型车（Ford Ka）
-  name_original: Ford Ka
   language_original: en
 - slug: works/ford-model-t
   type: works
@@ -39396,12 +39162,6 @@ index:
   name_en: Hvitrask
   title: 维特拉斯科（Hvitrask）住所与工作室
   name_original: Hvitrask
-  language_original: en
-- slug: works/ibm-typewriter-2
-  type: works
-  name_en: IBM typewriter
-  title: IBM 打字机（IBM typewriter）
-  name_original: IBM typewriter
   language_original: en
 - slug: works/ide
   type: works
@@ -39834,12 +39594,6 @@ index:
   name_en: Mácha villa
   title: 摩卡公馆（Mácha villa）
   name_original: Mácha villa
-  language_original: en
-- slug: works/macintosh-2
-  type: works
-  name_en: Macintosh
-  title: 麦金塔电脑（Macintosh）
-  name_original: Macintosh
   language_original: en
 - slug: works/maiolica-house
   type: works
@@ -41353,12 +41107,6 @@ index:
   title: 氦灯（tungsten-halogen lamp）
   name_original: tungsten-halogen lamp
   language_original: en
-- slug: works/turk
-  type: works
-  name_en: Turk
-  title: “自动下国际象棋的人”（Turk）
-  name_original: Turk
-  language_original: en
 - slug: works/turun-sanomat-newspaper-building
   type: works
   name_en: Turun Sanomat Newspaper Building
@@ -41496,12 +41244,6 @@ index:
   name_en: Vasily Chair
   title: 瓦西里椅子（Vasily Chair）
   name_original: Vasily Chair
-  language_original: en
-- slug: works/vaucanson-s-duck
-  type: works
-  name_en: Vaucanson's duck
-  title: 沃康松的“鸭子”（Vaucanson's duck）
-  name_original: Vaucanson's duck
   language_original: en
 - slug: works/venturi-house
   type: works
