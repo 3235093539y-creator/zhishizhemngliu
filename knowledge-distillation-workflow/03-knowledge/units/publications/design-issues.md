@@ -17,6 +17,7 @@ tags:
 - term
 - concept
 - 第35篇
+- 第6章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 33-33）
@@ -90,14 +91,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 54-54）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 156-156）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 10
+source_count: 12
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -159,3 +174,4 @@ name_zh: 《设计问题》
 8. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 9. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
 10. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+12. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

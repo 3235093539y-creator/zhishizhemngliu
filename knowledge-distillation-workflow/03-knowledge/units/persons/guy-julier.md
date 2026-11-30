@@ -12,6 +12,8 @@ tags:
 - scholar
 - 设计史：学科现状（Design History：The State of the Art）
 - theorist
+- 第6章
+- 学者／理论家
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），总论。
   location: 总论（行 67-67）
@@ -71,14 +73,63 @@ sources:
     source_file: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 17-17）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 68-68）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 76-76）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 84-84）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 109-109）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 125-125）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 146-146）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 15
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -96,6 +147,62 @@ relations:
   relation_type: author_of
   note: 观点来源著述
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../publications/culture-of-design-2.md
+  relation_type: author_of
+  note: 反向：《设计的文化》（culture of design） → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 设计文化专著
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/design-andcreativity.md
+  relation_type: author_of
+  note: '反向：《Design and Creativity: Policy, Management and Practice》（Design andCreativity） → 盖·尤利耶尔（Guy Julier）'
+  evidence: Julier 共同主编
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../terms/design-culture-turn.md
+  relation_type: introducer_of
+  note: 反向：设计文化的转向（design culture turn） → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 提出
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/encyclopedia-of.md
+  relation_type: author_of
+  note: 反向：《Encyclopedia of 20th Century Design and Designers》 → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 汇编
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/experimenta.md
+  relation_type: author_of
+  note: 反向：《Experimenta》 → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 任编
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/journal-of-visual-culture.md
+  relation_type: author_of
+  note: 反向：《Journal of Visual Culture》 → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 任编
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/new-spanish-design.md
+  relation_type: author_of
+  note: 反向：《New Spanish Design》 → 盖·尤利耶尔（Guy Julier）
+  evidence: Julier 专著
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Guy Julier
 language_original: en
@@ -124,6 +231,13 @@ translation_status: source_established
 ## 相关知识元
 
 - [《设计文化》（The Culture of Design）](../publications/the-culture-of-design.md)（作者：观点来源著述）
+- [culture-of-design-2](../publications/culture-of-design-2.md)（author_of：反向：《设计的文化》（culture of design） → 盖·尤利耶尔（Guy Julier））
+- [design-andcreativity](../publications/design-andcreativity.md)（author_of：反向：《Design and Creativity: Policy, Management and Practice》（Design andCreativity） → 盖·尤利耶尔（Guy Julier））
+- [design-culture-turn](../terms/design-culture-turn.md)（introducer_of：反向：设计文化的转向（design culture turn） → 盖·尤利耶尔（Guy Julier））
+- [encyclopedia-of](../publications/encyclopedia-of.md)（author_of：反向：《Encyclopedia of 20th Century Design and Designers》 → 盖·尤利耶尔（Guy Julier））
+- [experimenta](../publications/experimenta.md)（author_of：反向：《Experimenta》 → 盖·尤利耶尔（Guy Julier））
+- [journal-of-visual-culture](../publications/journal-of-visual-culture.md)（author_of：反向：《Journal of Visual Culture》 → 盖·尤利耶尔（Guy Julier））
+- [new-spanish-design](../publications/new-spanish-design.md)（author_of：反向：《New Spanish Design》 → 盖·尤利耶尔（Guy Julier））
 
 ## 验证状态
 
@@ -138,3 +252,4 @@ translation_status: source_established
 4. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 6. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 8. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
+15. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

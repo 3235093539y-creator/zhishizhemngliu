@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T11:02:38",
+  "timestamp": "2026-11-30T14:27:36",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 11642,
+    "total_units": 12820,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,34 +30,34 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 11642,
-    "complete_assignments": 11642,
+    "total_units": 12820,
+    "complete_assignments": 12820,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "11642/11642",
-      "primary_dimension": "11642/11642",
-      "primary_theme": "11642/11642",
-      "topic_memberships": "11642/11642"
+      "primary_domain": "12820/12820",
+      "primary_dimension": "12820/12820",
+      "primary_theme": "12820/12820",
+      "topic_memberships": "12820/12820"
     }
   },
   "counts_by_type": {
-    "persons": 2970,
-    "institutions": 1617,
-    "places": 735,
-    "polities": 535,
-    "works": 1010,
-    "publications": 1424,
-    "terms": 1512,
-    "procedures": 392,
-    "events": 540,
-    "carriers": 5,
-    "devices": 288,
-    "periods": 180,
-    "movements": 253,
-    "genres": 62,
-    "symbols": 42,
-    "series": 38,
-    "infrastructures": 39
+    "persons": 3198,
+    "institutions": 1726,
+    "places": 809,
+    "polities": 547,
+    "works": 1066,
+    "publications": 1546,
+    "terms": 1798,
+    "procedures": 481,
+    "events": 608,
+    "carriers": 9,
+    "devices": 299,
+    "periods": 232,
+    "movements": 289,
+    "genres": 80,
+    "symbols": 45,
+    "series": 45,
+    "infrastructures": 42
   },
   "required_field_missing": {
     "title": [],
@@ -180,7 +180,63 @@
     "source_count_mismatch": [],
     "unknown_fields": [
       {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-097.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-098.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-099.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-100.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-101.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-102.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-103.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-104.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-105.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-106.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-107.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-108.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/2002-wang-shouzhi-history-of-modern-design-place-638.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-feng-yonghua-design-style-factors-place-065.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2006-feng-yonghua-design-style-factors-place-068.md",
         "field": "modern_name"
       },
       {
@@ -197,6 +253,30 @@
       },
       {
         "file": "03-knowledge/units/places/2006-li-yanzu-foreign-design-classics-vol1-place-625.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-058.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-059.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-060.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-061.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-065.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2016-weng-zhuzhong-design-culture-place-066.md",
         "field": "modern_name"
       },
       {
@@ -336,7 +416,79 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-030.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-031.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-032.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-033.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-034.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-035.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-025.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-026.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-027.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-028.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-029.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-030.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-031.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/aachen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/aegina.md",
         "field": "modern_name"
       },
       {
@@ -345,6 +497,10 @@
       },
       {
         "file": "03-knowledge/units/places/albania.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/alexandra-palace.md",
         "field": "modern_name"
       },
       {
@@ -444,6 +600,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/belem.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/belgium.md",
         "field": "modern_name"
       },
@@ -457,6 +617,10 @@
       },
       {
         "file": "03-knowledge/units/places/bern.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bexhill-on-sea.md",
         "field": "modern_name"
       },
       {
@@ -493,6 +657,10 @@
       },
       {
         "file": "03-knowledge/units/places/brianza.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/brighton.md",
         "field": "modern_name"
       },
       {
@@ -2020,6 +2188,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/chang-an.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/charing-cross-station.md",
         "field": "modern_name"
       },
@@ -2125,6 +2297,10 @@
       },
       {
         "file": "03-knowledge/units/places/east-germany-3.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/east-midlands.md",
         "field": "modern_name"
       },
       {
@@ -2248,11 +2424,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/gujarat.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/hague.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/hamburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hampstead.md",
         "field": "modern_name"
       },
       {
@@ -2340,6 +2524,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/kachchh.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kaifeng.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/karelia.md",
         "field": "modern_name"
       },
@@ -2349,6 +2541,10 @@
       },
       {
         "file": "03-knowledge/units/places/kent.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kenya.md",
         "field": "modern_name"
       },
       {
@@ -2364,7 +2560,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/la-campana-altamira.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/la-chaux-de-fonds.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lahore.md",
         "field": "modern_name"
       },
       {
@@ -2388,7 +2592,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/leeds.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/leicester-square.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/leicester.md",
         "field": "modern_name"
       },
       {
@@ -2401,6 +2613,10 @@
       },
       {
         "file": "03-knowledge/units/places/liege.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lille.md",
         "field": "modern_name"
       },
       {
@@ -2417,6 +2633,10 @@
       },
       {
         "file": "03-knowledge/units/places/little-fenton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/liverpool.md",
         "field": "modern_name"
       },
       {
@@ -2441,6 +2661,10 @@
       },
       {
         "file": "03-knowledge/units/places/lyon.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/lyons.md",
         "field": "modern_name"
       },
       {
@@ -2532,6 +2756,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/monterrey.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/montreal.md",
         "field": "modern_name"
       },
@@ -2544,11 +2772,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/mumbai.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/munich.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/nagoya.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/nairobi.md",
         "field": "modern_name"
       },
       {
@@ -2577,6 +2813,10 @@
       },
       {
         "file": "03-knowledge/units/places/new-zealand.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/newcastle.md",
         "field": "modern_name"
       },
       {
@@ -2613,6 +2853,10 @@
       },
       {
         "file": "03-knowledge/units/places/northern-italy.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/nottingham.md",
         "field": "modern_name"
       },
       {
@@ -2744,6 +2988,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/reims.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/rennes.md",
         "field": "modern_name"
       },
@@ -2773,6 +3021,10 @@
       },
       {
         "file": "03-knowledge/units/places/rotterdam.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/rouen.md",
         "field": "modern_name"
       },
       {
@@ -2836,6 +3088,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/sheffield.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/shima.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/sicily.md",
         "field": "modern_name"
       },
@@ -2856,7 +3116,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/south-london.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/south-sea-islands.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/southern-europe.md",
         "field": "modern_name"
       },
       {
@@ -2936,6 +3204,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/tanzania.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/tarragona.md",
         "field": "modern_name"
       },
@@ -2944,7 +3216,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/thebes.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/thuringia.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/timor-leste.md",
         "field": "modern_name"
       },
       {
@@ -2973,6 +3253,10 @@
       },
       {
         "file": "03-knowledge/units/places/turkey.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/uganda.md",
         "field": "modern_name"
       },
       {
@@ -3028,11 +3312,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/wales.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/wall-street.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/walthamstow.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/walton-hall.md",
         "field": "modern_name"
       },
       {
@@ -3104,6 +3396,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/yucatan.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/yugoslavia.md",
         "field": "modern_name"
       },
@@ -3129,199 +3425,199 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 736
+    "warning_count": 810
   },
   "type_body_coverage": {
     "person": {
-      "total": 2970,
+      "total": 3198,
       "coverage": {
-        "birth_death": "1/2970",
-        "nationality": "1/2970",
-        "occupation": "36/2970",
-        "contribution_scope": "25/2970",
-        "representative_works": "4/2970",
-        "associated_institutions": "0/2970"
+        "birth_death": "1/3198",
+        "nationality": "1/3198",
+        "occupation": "36/3198",
+        "contribution_scope": "25/3198",
+        "representative_works": "4/3198",
+        "associated_institutions": "0/3198"
       }
     },
     "institution": {
-      "total": 1617,
+      "total": 1726,
       "coverage": {
-        "official_name": "0/1617",
-        "institution_type": "19/1617",
-        "location": "4/1617",
-        "active_period": "4/1617",
-        "parent_institution": "0/1617",
-        "collections": "1/1617"
+        "official_name": "0/1726",
+        "institution_type": "20/1726",
+        "location": "4/1726",
+        "active_period": "4/1726",
+        "parent_institution": "0/1726",
+        "collections": "1/1726"
       }
     },
     "place": {
-      "total": 735,
+      "total": 809,
       "coverage": {
-        "modern_name": "7/735",
-        "historical_names": "0/735",
-        "coordinates": "0/735",
-        "spatial_scope": "7/735",
-        "administrative_context": "0/735",
-        "related_events": "0/735"
+        "modern_name": "7/809",
+        "historical_names": "0/809",
+        "coordinates": "0/809",
+        "spatial_scope": "7/809",
+        "administrative_context": "0/809",
+        "related_events": "0/809"
       }
     },
     "polity": {
-      "total": 535,
+      "total": 547,
       "coverage": {
-        "polity_type": "2/535",
-        "period_active": "2/535",
-        "capital": "1/535",
-        "territory": "1/535",
-        "government_form": "1/535",
-        "sovereignty": "0/535",
-        "ruling_house": "0/535",
-        "predecessor": "0/535",
-        "successor": "0/535",
-        "related_peoples": "0/535",
-        "related_places": "0/535",
-        "related_events": "0/535"
+        "polity_type": "2/547",
+        "period_active": "2/547",
+        "capital": "1/547",
+        "territory": "1/547",
+        "government_form": "1/547",
+        "sovereignty": "0/547",
+        "ruling_house": "0/547",
+        "predecessor": "0/547",
+        "successor": "0/547",
+        "related_peoples": "0/547",
+        "related_places": "0/547",
+        "related_events": "0/547"
       }
     },
     "work": {
-      "total": 1010,
+      "total": 1066,
       "coverage": {
-        "title_original": "0/1010",
-        "creator": "11/1010",
-        "year": "0/1010",
-        "medium": "0/1010",
-        "format": "0/1010",
-        "collection": "0/1010",
-        "image_assets": "0/1010",
-        "visual_features": "0/1010"
+        "title_original": "0/1066",
+        "creator": "11/1066",
+        "year": "0/1066",
+        "medium": "0/1066",
+        "format": "0/1066",
+        "collection": "0/1066",
+        "image_assets": "0/1066",
+        "visual_features": "0/1066"
       }
     },
     "publication": {
-      "total": 1424,
+      "total": 1546,
       "coverage": {
-        "title_original": "1/1424",
-        "author": "25/1424",
-        "publication_year": "6/1424",
-        "publisher": "10/1424",
-        "doi": "0/1424",
-        "isbn": "0/1424",
-        "worldcat": "0/1424",
-        "archive_url": "0/1424",
-        "edition": "0/1424"
+        "title_original": "1/1546",
+        "author": "25/1546",
+        "publication_year": "6/1546",
+        "publisher": "10/1546",
+        "doi": "0/1546",
+        "isbn": "0/1546",
+        "worldcat": "0/1546",
+        "archive_url": "0/1546",
+        "edition": "0/1546"
       }
     },
     "term": {
-      "total": 1512,
+      "total": 1798,
       "coverage": {
-        "term_original": "9/1512",
-        "name_zh": "9/1512",
-        "definition": "10/1512",
-        "scope_note": "1/1512",
-        "broader_terms": "0/1512",
-        "narrower_terms": "0/1512",
-        "related_terms": "2/1512"
+        "term_original": "9/1798",
+        "name_zh": "9/1798",
+        "definition": "10/1798",
+        "scope_note": "1/1798",
+        "broader_terms": "0/1798",
+        "narrower_terms": "0/1798",
+        "related_terms": "2/1798"
       }
     },
     "procedure": {
-      "total": 392,
+      "total": 481,
       "coverage": {
-        "action_name": "0/392",
-        "steps": "0/392",
-        "inputs": "0/392",
-        "outputs": "0/392",
-        "constraints": "0/392",
-        "example_works": "0/392",
-        "historical_context": "0/392"
+        "action_name": "0/481",
+        "steps": "0/481",
+        "inputs": "0/481",
+        "outputs": "0/481",
+        "constraints": "0/481",
+        "example_works": "0/481",
+        "historical_context": "0/481"
       }
     },
     "event": {
-      "total": 540,
+      "total": 608,
       "coverage": {
-        "date": "15/540",
-        "location": "8/540",
-        "participants": "1/540",
-        "cause": "1/540",
-        "result": "11/540",
-        "associated_works": "0/540",
-        "source_basis": "0/540"
+        "date": "15/608",
+        "location": "8/608",
+        "participants": "1/608",
+        "cause": "1/608",
+        "result": "11/608",
+        "associated_works": "0/608",
+        "source_basis": "0/608"
       }
     },
     "carrier": {
-      "total": 5,
+      "total": 9,
       "coverage": {
-        "carrier_type": "0/5",
-        "material": "0/5",
-        "inscribed_text": "0/5",
-        "collection": "0/5",
-        "dimensions": "0/5"
+        "carrier_type": "0/9",
+        "material": "0/9",
+        "inscribed_text": "0/9",
+        "collection": "0/9",
+        "dimensions": "0/9"
       }
     },
     "device": {
-      "total": 288,
+      "total": 299,
       "coverage": {
-        "device_type": "0/288",
-        "inventor": "0/288",
-        "year": "0/288",
-        "power_source": "0/288",
-        "related_works": "0/288"
+        "device_type": "0/299",
+        "inventor": "0/299",
+        "year": "0/299",
+        "power_source": "0/299",
+        "related_works": "0/299"
       }
     },
     "period": {
-      "total": 180,
+      "total": 232,
       "coverage": {
-        "period_type": "0/180",
-        "start_year": "0/180",
-        "end_year": "0/180",
-        "region": "0/180",
-        "related_events": "0/180"
+        "period_type": "0/232",
+        "start_year": "0/232",
+        "end_year": "0/232",
+        "region": "0/232",
+        "related_events": "0/232"
       }
     },
     "movement": {
-      "total": 253,
+      "total": 289,
       "coverage": {
-        "movement_type": "0/253",
-        "period_active": "0/253",
-        "key_persons": "0/253",
-        "key_works": "0/253",
-        "key_publications": "0/253"
+        "movement_type": "0/289",
+        "period_active": "0/289",
+        "key_persons": "0/289",
+        "key_works": "0/289",
+        "key_publications": "0/289"
       }
     },
     "genre": {
-      "total": 62,
+      "total": 80,
       "coverage": {
-        "genre_type": "0/62",
-        "medium": "0/62",
-        "typical_length": "0/62",
-        "examples": "0/62"
+        "genre_type": "0/80",
+        "medium": "0/80",
+        "typical_length": "0/80",
+        "examples": "0/80"
       }
     },
     "symbol": {
-      "total": 42,
+      "total": 45,
       "coverage": {
-        "symbol_type": "1/42",
-        "creator": "1/42",
-        "year": "1/42",
-        "owner": "1/42",
-        "visual_features": "1/42"
+        "symbol_type": "1/45",
+        "creator": "1/45",
+        "year": "1/45",
+        "owner": "1/45",
+        "visual_features": "1/45"
       }
     },
     "series": {
-      "total": 38,
+      "total": 45,
       "coverage": {
-        "series_type": "0/38",
-        "start_year": "0/38",
-        "end_year": "0/38",
-        "organizer": "0/38",
-        "editions": "0/38"
+        "series_type": "0/45",
+        "start_year": "0/45",
+        "end_year": "0/45",
+        "organizer": "0/45",
+        "editions": "0/45"
       }
     },
     "infrastructure": {
-      "total": 39,
+      "total": 42,
       "coverage": {
-        "infrastructure_type": "0/39",
-        "route": "0/39",
-        "year": "0/39",
-        "operator": "0/39",
-        "related_places": "0/39"
+        "infrastructure_type": "0/42",
+        "route": "0/42",
+        "year": "0/42",
+        "operator": "0/42",
+        "related_places": "0/42"
       }
     }
   },
@@ -3345,6 +3641,41 @@
     }
   ],
   "duplicate_basenames": {
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-person": [
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-030.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-032.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-033.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-034.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-035.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-036.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-037.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-038.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-039.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-040.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-041.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-042.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-043.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-044.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-045.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-046.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-047.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-048.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-049.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-050.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-051.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-052.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-053.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-054.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-056.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-057.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-058.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-059.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-060.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-061.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-062.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-063.md",
+      "persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-064.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-person": [
       "persons/2002-wang-shouzhi-history-of-modern-design-person-1356.md",
       "persons/2002-wang-shouzhi-history-of-modern-design-person-1375.md",
@@ -3358,6 +3689,14 @@
       "persons/2002-wang-shouzhi-history-of-modern-design-person-2405.md",
       "persons/2002-wang-shouzhi-history-of-modern-design-person-319.md",
       "persons/2002-wang-shouzhi-history-of-modern-design-person-320.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-person": [
+      "persons/2006-feng-yonghua-design-style-factors-person-009.md",
+      "persons/2006-feng-yonghua-design-style-factors-person-014.md",
+      "persons/2006-feng-yonghua-design-style-factors-person-019.md",
+      "persons/2006-feng-yonghua-design-style-factors-person-030.md",
+      "persons/2006-feng-yonghua-design-style-factors-person-031.md",
+      "persons/2006-feng-yonghua-design-style-factors-person-036.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-person": [
       "persons/2006-li-yanzu-foreign-design-classics-vol1-person-1041.md",
@@ -3527,6 +3866,28 @@
       "persons/2018-zhu-shuai-century-chinese-design-research-person-575.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-576.md"
     ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-person": [
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-008.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-010.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-011.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-012.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-013.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-014.md",
+      "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-017.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-person": [
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-005.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-006.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-008.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-009.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-010.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-011.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-012.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-013.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-014.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-015.md",
+      "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-016.md"
+    ],
     "ch08-person": [
       "persons/ch08-person-067.md",
       "persons/ch08-person-068.md"
@@ -3624,6 +3985,34 @@
       "persons/ch37-person-348.md",
       "persons/ch37-person-350.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-institution": [
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-067.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-068.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-069.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-070.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-071.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-072.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-073.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-075.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-077.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-079.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-080.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-081.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-082.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-083.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-084.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-085.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-086.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-087.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-088.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-089.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-090.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-091.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-092.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-093.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-094.md",
+      "institutions/1997-wang-hongxiang-rethinking-design-history-taiwan-institution-095.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-institution": [
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-081.md",
       "institutions/2002-wang-shouzhi-history-of-modern-design-institution-108.md",
@@ -3690,6 +4079,15 @@
       "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-1438.md",
       "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-787.md",
       "institutions/2006-li-yanzu-foreign-design-classics-vol2-institution-885.md"
+    ],
+    "2016-weng-zhuzhong-design-culture-institution": [
+      "institutions/2016-weng-zhuzhong-design-culture-institution-049.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-050.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-051.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-052.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-053.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-054.md",
+      "institutions/2016-weng-zhuzhong-design-culture-institution-055.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-institution": [
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-060.md",
@@ -3777,6 +4175,18 @@
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-598.md",
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-601.md",
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-602.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-institution": [
+      "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-022.md",
+      "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-023.md",
+      "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-025.md",
+      "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-026.md",
+      "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-027.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-institution": [
+      "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-021.md",
+      "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-022.md",
+      "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-023.md"
     ],
     "ch08-institution": [
       "institutions/ch08-institution-109.md",
@@ -4117,11 +4527,37 @@
       "institutions/ch37-institution-603.md",
       "institutions/ch37-institution-606.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-place": [
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-097.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-098.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-099.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-100.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-101.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-102.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-103.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-104.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-105.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-106.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-107.md",
+      "places/1997-wang-hongxiang-rethinking-design-history-taiwan-place-108.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-place": [
+      "places/2006-feng-yonghua-design-style-factors-place-065.md",
+      "places/2006-feng-yonghua-design-style-factors-place-068.md"
+    ],
     "2006-li-yanzu-foreign-design-classics-vol1-place": [
       "places/2006-li-yanzu-foreign-design-classics-vol1-place-1199.md",
       "places/2006-li-yanzu-foreign-design-classics-vol1-place-1201.md",
       "places/2006-li-yanzu-foreign-design-classics-vol1-place-624.md",
       "places/2006-li-yanzu-foreign-design-classics-vol1-place-625.md"
+    ],
+    "2016-weng-zhuzhong-design-culture-place": [
+      "places/2016-weng-zhuzhong-design-culture-place-058.md",
+      "places/2016-weng-zhuzhong-design-culture-place-059.md",
+      "places/2016-weng-zhuzhong-design-culture-place-060.md",
+      "places/2016-weng-zhuzhong-design-culture-place-061.md",
+      "places/2016-weng-zhuzhong-design-culture-place-065.md",
+      "places/2016-weng-zhuzhong-design-culture-place-066.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-place": [
       "places/2018-zhu-shuai-century-chinese-design-research-place-097.md",
@@ -4158,6 +4594,27 @@
       "places/2018-zhu-shuai-century-chinese-design-research-place-610.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-611.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-612.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-place": [
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-028.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-030.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-031.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-032.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-033.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-034.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-035.md",
+      "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-037.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-place": [
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-024.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-025.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-026.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-027.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-028.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-029.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-030.md",
+      "places/2021-zhang-jiwen-bauhaus-craft-taiwan-place-031.md"
     ],
     "ch08-place": [
       "places/ch08-place-137.md",
@@ -4545,6 +5002,11 @@
       "places/ch37-place-672.md",
       "places/ch37-place-673.md",
       "places/ch37-place-674.md"
+    ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-polity": [
+      "polities/1997-wang-hongxiang-rethinking-design-history-taiwan-polity-109.md",
+      "polities/1997-wang-hongxiang-rethinking-design-history-taiwan-polity-110.md",
+      "polities/1997-wang-hongxiang-rethinking-design-history-taiwan-polity-111.md"
     ],
     "2002-wang-shouzhi-history-of-modern-design-polity": [
       "polities/2002-wang-shouzhi-history-of-modern-design-polity-2258.md",
@@ -5128,6 +5590,12 @@
       "works/2002-wang-shouzhi-history-of-modern-design-work-688.md",
       "works/2002-wang-shouzhi-history-of-modern-design-work-691.md"
     ],
+    "2006-feng-yonghua-design-style-factors-work": [
+      "works/2006-feng-yonghua-design-style-factors-work-076.md",
+      "works/2006-feng-yonghua-design-style-factors-work-078.md",
+      "works/2006-feng-yonghua-design-style-factors-work-079.md",
+      "works/2006-feng-yonghua-design-style-factors-work-080.md"
+    ],
     "2006-li-yanzu-foreign-design-classics-vol1-work": [
       "works/2006-li-yanzu-foreign-design-classics-vol1-work-077.md",
       "works/2006-li-yanzu-foreign-design-classics-vol1-work-079.md",
@@ -5232,6 +5700,13 @@
       "works/2018-zhu-shuai-century-chinese-design-research-work-294.md",
       "works/2018-zhu-shuai-century-chinese-design-research-work-429.md",
       "works/2018-zhu-shuai-century-chinese-design-research-work-430.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-work": [
+      "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-039.md",
+      "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-040.md",
+      "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-041.md",
+      "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-042.md",
+      "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-044.md"
     ],
     "ch08-work": [
       "works/ch08-work-202.md",
@@ -5452,6 +5927,37 @@
       "works/ch37-work-763.md",
       "works/ch37-work-767.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-publication": [
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-112.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-114.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-115.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-116.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-117.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-118.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-119.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-120.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-121.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-122.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-124.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-125.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-126.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-127.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-128.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-129.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-130.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-131.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-132.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-133.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-134.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-135.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-136.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-137.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-140.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-141.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-142.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-143.md",
+      "publications/1997-wang-hongxiang-rethinking-design-history-taiwan-publication-144.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-publication": [
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-1676.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-184.md",
@@ -5469,6 +5975,12 @@
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-2758.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-435.md",
       "publications/2002-wang-shouzhi-history-of-modern-design-publication-436.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-publication": [
+      "publications/2006-feng-yonghua-design-style-factors-publication-086.md",
+      "publications/2006-feng-yonghua-design-style-factors-publication-087.md",
+      "publications/2006-feng-yonghua-design-style-factors-publication-088.md",
+      "publications/2006-feng-yonghua-design-style-factors-publication-089.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-publication": [
       "publications/2006-li-yanzu-foreign-design-classics-vol1-publication-006.md",
@@ -5706,6 +6218,19 @@
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-653.md",
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-654.md",
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-655.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-publication": [
+      "publications/2019-huang-jianping-bauhaus-visual-design-taiwan-publication-045.md",
+      "publications/2019-huang-jianping-bauhaus-visual-design-taiwan-publication-046.md",
+      "publications/2019-huang-jianping-bauhaus-visual-design-taiwan-publication-047.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-publication": [
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-041.md",
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-042.md",
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-043.md",
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-044.md",
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-045.md",
+      "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-046.md"
     ],
     "ch08-publication": [
       "publications/ch08-publication-244.md",
@@ -6335,6 +6860,41 @@
       "publications/ch37-publication-824.md",
       "publications/ch37-publication-826.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-term": [
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-148.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-149.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-151.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-152.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-160.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-161.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-163.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-165.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-168.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-169.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-171.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-174.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-175.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-176.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-178.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-179.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-180.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-181.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-182.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-183.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-185.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-186.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-187.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-188.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-189.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-190.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-191.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-192.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-193.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-194.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-195.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-196.md",
+      "terms/1997-wang-hongxiang-rethinking-design-history-taiwan-term-197.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-term": [
       "terms/2002-wang-shouzhi-history-of-modern-design-term-1677.md",
       "terms/2002-wang-shouzhi-history-of-modern-design-term-1682.md",
@@ -6345,6 +6905,30 @@
       "terms/2002-wang-shouzhi-history-of-modern-design-term-2089.md",
       "terms/2002-wang-shouzhi-history-of-modern-design-term-2312.md",
       "terms/2002-wang-shouzhi-history-of-modern-design-term-2550.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-term": [
+      "terms/2006-feng-yonghua-design-style-factors-term-093.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-094.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-098.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-099.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-100.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-101.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-102.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-103.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-108.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-109.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-110.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-111.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-112.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-113.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-115.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-118.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-123.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-124.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-127.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-128.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-129.md",
+      "terms/2006-feng-yonghua-design-style-factors-term-133.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-term": [
       "terms/2006-li-yanzu-foreign-design-classics-vol1-term-099.md",
@@ -6479,6 +7063,10 @@
       "terms/2006-li-yanzu-foreign-design-classics-vol2-term-923.md",
       "terms/2006-li-yanzu-foreign-design-classics-vol2-term-979.md"
     ],
+    "2016-weng-zhuzhong-design-culture-term": [
+      "terms/2016-weng-zhuzhong-design-culture-term-107.md",
+      "terms/2016-weng-zhuzhong-design-culture-term-147.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-term": [
       "terms/2018-zhu-shuai-century-chinese-design-research-term-175.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-176.md",
@@ -6563,6 +7151,93 @@
       "terms/2018-zhu-shuai-century-chinese-design-research-term-687.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-688.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-689.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-term": [
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-057.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-058.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-059.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-060.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-062.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-064.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-066.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-067.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-068.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-069.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-070.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-071.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-072.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-073.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-074.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-075.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-077.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-078.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-079.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-080.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-081.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-082.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-083.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-084.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-085.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-086.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-087.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-089.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-090.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-091.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-092.md",
+      "terms/2019-huang-jianping-bauhaus-visual-design-taiwan-term-093.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-term": [
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-048.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-049.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-050.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-051.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-055.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-056.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-057.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-058.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-059.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-060.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-061.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-062.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-063.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-064.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-065.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-066.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-067.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-068.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-070.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-071.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-072.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-073.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-074.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-075.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-077.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-078.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-079.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-080.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-081.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-082.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-084.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-085.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-086.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-087.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-088.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-089.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-090.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-091.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-092.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-093.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-094.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-095.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-096.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-097.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-098.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-099.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-100.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-101.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-102.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-103.md",
+      "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-104.md"
     ],
     "ch08-term": [
       "terms/ch08-term-277.md",
@@ -6983,6 +7658,25 @@
       "terms/ch37-term-927.md",
       "terms/ch37-term-928.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-procedure": [
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-198.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-199.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-200.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-201.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-202.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-203.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-204.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-205.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-206.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-207.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-208.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-209.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-210.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-211.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-212.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-213.md",
+      "procedures/1997-wang-hongxiang-rethinking-design-history-taiwan-procedure-214.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-procedure": [
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1706.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-1918.md",
@@ -6998,6 +7692,12 @@
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2329.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2779.md",
       "procedures/2002-wang-shouzhi-history-of-modern-design-procedure-2780.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-procedure": [
+      "procedures/2006-feng-yonghua-design-style-factors-procedure-134.md",
+      "procedures/2006-feng-yonghua-design-style-factors-procedure-135.md",
+      "procedures/2006-feng-yonghua-design-style-factors-procedure-136.md",
+      "procedures/2006-feng-yonghua-design-style-factors-procedure-137.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-procedure": [
       "procedures/2006-li-yanzu-foreign-design-classics-vol1-procedure-101.md",
@@ -7070,6 +7770,49 @@
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-693.md",
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-694.md",
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-695.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-procedure": [
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-094.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-095.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-097.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-098.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-099.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-100.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-101.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-102.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-103.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-104.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-105.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-106.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-107.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-108.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-109.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-110.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-111.md",
+      "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-112.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-procedure": [
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-105.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-106.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-107.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-108.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-109.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-110.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-111.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-112.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-113.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-114.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-115.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-116.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-117.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-118.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-119.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-120.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-121.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-122.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-123.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-124.md",
+      "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-125.md"
     ],
     "ch08-procedure": [
       "procedures/ch08-procedure-365.md",
@@ -7218,6 +7961,18 @@
       "procedures/ch37-procedure-965.md",
       "procedures/ch37-procedure-966.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-event": [
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-215.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-216.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-217.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-218.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-219.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-220.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-222.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-223.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-224.md",
+      "events/1997-wang-hongxiang-rethinking-design-history-taiwan-event-225.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-event": [
       "events/2002-wang-shouzhi-history-of-modern-design-event-1715.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-1718.md",
@@ -7283,6 +8038,17 @@
       "events/2002-wang-shouzhi-history-of-modern-design-event-2787.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2788.md",
       "events/2002-wang-shouzhi-history-of-modern-design-event-2789.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-event": [
+      "events/2006-feng-yonghua-design-style-factors-event-141.md",
+      "events/2006-feng-yonghua-design-style-factors-event-142.md",
+      "events/2006-feng-yonghua-design-style-factors-event-143.md",
+      "events/2006-feng-yonghua-design-style-factors-event-144.md",
+      "events/2006-feng-yonghua-design-style-factors-event-145.md",
+      "events/2006-feng-yonghua-design-style-factors-event-146.md",
+      "events/2006-feng-yonghua-design-style-factors-event-147.md",
+      "events/2006-feng-yonghua-design-style-factors-event-148.md",
+      "events/2006-feng-yonghua-design-style-factors-event-149.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-event": [
       "events/2006-li-yanzu-foreign-design-classics-vol1-event-022.md",
@@ -7358,6 +8124,12 @@
       "events/2006-li-yanzu-foreign-design-classics-vol2-event-903.md",
       "events/2006-li-yanzu-foreign-design-classics-vol2-event-904.md"
     ],
+    "2016-weng-zhuzhong-design-culture-event": [
+      "events/2016-weng-zhuzhong-design-culture-event-154.md",
+      "events/2016-weng-zhuzhong-design-culture-event-155.md",
+      "events/2016-weng-zhuzhong-design-culture-event-156.md",
+      "events/2016-weng-zhuzhong-design-culture-event-157.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-event": [
       "events/2018-zhu-shuai-century-chinese-design-research-event-213.md",
       "events/2018-zhu-shuai-century-chinese-design-research-event-214.md",
@@ -7394,6 +8166,22 @@
       "events/2018-zhu-shuai-century-chinese-design-research-event-704.md",
       "events/2018-zhu-shuai-century-chinese-design-research-event-705.md",
       "events/2018-zhu-shuai-century-chinese-design-research-event-706.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-event": [
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-114.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-115.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-116.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-117.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-118.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-120.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-123.md",
+      "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-124.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-event": [
+      "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-126.md",
+      "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-127.md",
+      "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-128.md",
+      "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-129.md"
     ],
     "ch08-event": [
       "events/ch08-event-416.md",
@@ -7603,6 +8391,13 @@
       "devices/2018-zhu-shuai-century-chinese-design-research-device-506.md",
       "devices/2018-zhu-shuai-century-chinese-design-research-device-507.md"
     ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-device": [
+      "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-130.md",
+      "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-131.md",
+      "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-132.md",
+      "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-133.md",
+      "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-134.md"
+    ],
     "ch08-device": [
       "devices/ch08-device-435.md",
       "devices/ch08-device-437.md",
@@ -7712,6 +8507,20 @@
       "devices/ch37-device-1269.md",
       "devices/ch37-device-1287.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-period": [
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-226.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-227.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-228.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-229.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-230.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-231.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-232.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-233.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-234.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-235.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-236.md",
+      "periods/1997-wang-hongxiang-rethinking-design-history-taiwan-period-237.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-period": [
       "periods/2002-wang-shouzhi-history-of-modern-design-period-1750.md",
       "periods/2002-wang-shouzhi-history-of-modern-design-period-1751.md",
@@ -7734,6 +8543,12 @@
       "periods/2002-wang-shouzhi-history-of-modern-design-period-2585.md",
       "periods/2002-wang-shouzhi-history-of-modern-design-period-2586.md",
       "periods/2002-wang-shouzhi-history-of-modern-design-period-744.md"
+    ],
+    "2006-feng-yonghua-design-style-factors-period": [
+      "periods/2006-feng-yonghua-design-style-factors-period-150.md",
+      "periods/2006-feng-yonghua-design-style-factors-period-161.md",
+      "periods/2006-feng-yonghua-design-style-factors-period-162.md",
+      "periods/2006-feng-yonghua-design-style-factors-period-163.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-period": [
       "periods/2006-li-yanzu-foreign-design-classics-vol1-period-024.md",
@@ -7777,6 +8592,14 @@
       "periods/2006-li-yanzu-foreign-design-classics-vol2-period-769.md",
       "periods/2006-li-yanzu-foreign-design-classics-vol2-period-814.md"
     ],
+    "2016-weng-zhuzhong-design-culture-period": [
+      "periods/2016-weng-zhuzhong-design-culture-period-161.md",
+      "periods/2016-weng-zhuzhong-design-culture-period-162.md",
+      "periods/2016-weng-zhuzhong-design-culture-period-163.md",
+      "periods/2016-weng-zhuzhong-design-culture-period-164.md",
+      "periods/2016-weng-zhuzhong-design-culture-period-165.md",
+      "periods/2016-weng-zhuzhong-design-culture-period-166.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-period": [
       "periods/2018-zhu-shuai-century-chinese-design-research-period-230.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-231.md",
@@ -7798,6 +8621,34 @@
       "periods/2018-zhu-shuai-century-chinese-design-research-period-714.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-716.md"
     ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-period": [
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-125.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-126.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-127.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-128.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-129.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-130.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-131.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-132.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-133.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-134.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-135.md",
+      "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-136.md"
+    ],
+    "2020-dohmen-art-history-design-dialogue-period": [
+      "periods/2020-dohmen-art-history-design-dialogue-period-562.md",
+      "periods/2020-dohmen-art-history-design-dialogue-period-563.md",
+      "periods/2020-dohmen-art-history-design-dialogue-period-564.md",
+      "periods/2020-dohmen-art-history-design-dialogue-period-565.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-period": [
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-135.md",
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-136.md",
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-137.md",
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-138.md",
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-139.md",
+      "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-140.md"
+    ],
     "ch11-period": [
       "periods/ch11-period-245.md",
       "periods/ch11-period-246.md",
@@ -7812,6 +8663,10 @@
     "paper-period": [
       "periods/paper-period-078.md",
       "periods/paper-period-290.md"
+    ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-movement": [
+      "movements/1997-wang-hongxiang-rethinking-design-history-taiwan-movement-239.md",
+      "movements/1997-wang-hongxiang-rethinking-design-history-taiwan-movement-240.md"
     ],
     "2006-li-yanzu-foreign-design-classics-vol1-movement": [
       "movements/2006-li-yanzu-foreign-design-classics-vol1-movement-1073.md",
@@ -7833,6 +8688,24 @@
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-516.md",
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-519.md",
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-717.md"
+    ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-movement": [
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-137.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-138.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-139.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-140.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-144.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-145.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-146.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-148.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-149.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-150.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-151.md",
+      "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-152.md"
+    ],
+    "2021-zhang-jiwen-bauhaus-craft-taiwan-movement": [
+      "movements/2021-zhang-jiwen-bauhaus-craft-taiwan-movement-142.md",
+      "movements/2021-zhang-jiwen-bauhaus-craft-taiwan-movement-144.md"
     ],
     "ch08-movement": [
       "movements/ch08-movement-461.md",
@@ -7912,6 +8785,19 @@
       "movements/ch36-movement-664.md",
       "movements/ch36-movement-665.md"
     ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-genre": [
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-244.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-245.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-246.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-247.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-248.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-249.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-250.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-251.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-252.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-253.md",
+      "genres/1997-wang-hongxiang-rethinking-design-history-taiwan-genre-254.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-genre": [
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-241.md",
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-242.md",
@@ -7930,10 +8816,18 @@
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-720.md",
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-722.md"
     ],
+    "2019-huang-jianping-bauhaus-visual-design-taiwan-genre": [
+      "genres/2019-huang-jianping-bauhaus-visual-design-taiwan-genre-153.md",
+      "genres/2019-huang-jianping-bauhaus-visual-design-taiwan-genre-154.md"
+    ],
     "2002-wang-shouzhi-history-of-modern-design-symbol": [
       "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-1758.md",
       "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-2387.md",
       "symbols/2002-wang-shouzhi-history-of-modern-design-symbol-766.md"
+    ],
+    "1997-wang-hongxiang-rethinking-design-history-taiwan-series": [
+      "series/1997-wang-hongxiang-rethinking-design-history-taiwan-series-255.md",
+      "series/1997-wang-hongxiang-rethinking-design-history-taiwan-series-256.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-series": [
       "series/2018-zhu-shuai-century-chinese-design-research-series-245.md",
@@ -7970,13 +8864,13 @@
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 178,
+    "duplicate_basenames": 225,
     "duplicates_with_disambiguation": 22,
-    "duplicates_without_disambiguation": 4245
+    "duplicates_without_disambiguation": 4749
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 178,
+    "duplicate_basename_groups": 225,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -7996,9 +8890,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 11641,
+    "sources_with_evidence_ref": 12819,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 11542,
+    "evidence_ref_resolvable": 12720,
     "evidence_ref_broken": 99
   },
   "claim_traceability": {
@@ -8012,8 +8906,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 2153,
-    "explicit_relations_with_evidence": 2153
+    "explicit_relations": 2240,
+    "explicit_relations_with_evidence": 2240
   },
   "source_hash": {
     "total_sources": 0,
@@ -8036,7 +8930,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 51,
+    "total_chapters": 57,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -8046,7 +8940,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 51,
+    "total_chapters": 57,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -8055,11 +8949,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 51,
+    "total_packages": 57,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 51,
+    "accepted_with_findings": 57,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -8070,6 +8964,14 @@
         "source_version": "sha256:b127a06ea5be3f99033e4710f9b4b2644d885ddcc3e1185f6b781a802a1da404",
         "omission_count": 0,
         "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
+      },
+      {
+        "package": "04-processing/1997-wang-hongxiang-rethinking-design-history-taiwan",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:ac58b99fd3fd7d877b2f80f4a1b3b4a76da18790c1e115bd53ea985021bcdb99",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
       {
         "package": "04-processing/2001-cross-designerly-ways-of-knowing-discipline-science",
@@ -8084,6 +8986,14 @@
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:884f0e18a75f4d56a69085fd0991043d4e207e4060fbfd1cff1c0dd55a51aebb",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2006-feng-yonghua-design-style-factors",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:41fc136d3bbfaddfa7639118e79af5adb94af2bb2ea0385ac5be36f3ab0fef62",
         "omission_count": 0,
         "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
@@ -8144,6 +9054,14 @@
         "acceptance_boundary": "以八篇分类报告的正文表 + 原文行号自动生成候选，完成 role、字段、去重与覆盖校验后写回；参考文献作者/书目未建卡。"
       },
       {
+        "package": "04-processing/2016-weng-zhuzhong-design-culture",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:28a74cf94a1d322e49025cbb0b8650db358fe1a18db5ebad6184cf5b8a808dbd",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
         "package": "04-processing/2017-lees-maffei-design-history-at-40",
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
@@ -8156,6 +9074,22 @@
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:235b9d40d5ff7af060fe23616c7c9ca8cc85d62047dd28b0cc5f91bfe5483085",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2019-huang-jianping-bauhaus-visual-design-taiwan",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:b37ad87ddf8cfd1e27d75f1f4873357ec235446b3bbd07f5c4da9d44bd0cea72",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2020-dohmen-art-history-design-dialogue",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:bb43abc18d365a1413331118921b5149149539d9dca301d9a780f6a0b66d231d",
         "omission_count": 0,
         "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
@@ -8470,12 +9404,29 @@
         "source_version": "sha256:0135747e194cf6f3ddc7795366425193138586936e2f7cdbb8964ddaa5d2841c",
         "omission_count": 0,
         "acceptance_boundary": "Agent 对导论全文逐段复读；发现为'1929年希特勒与苏联签署和平协定'的纪年疑误与卷二出版铭缺失，均已记录，未构成知识遗漏。"
+      },
+      {
+        "package": "04-processing/2021-zhang-jiwen-bauhaus-craft-taiwan",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:6c372c53e69fe50282500d3341dc3865a773f8b25ccaff085c9ce5a550f99527",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       }
     ]
   },
   "rule_drift": {
-    "findings": 0,
-    "details": []
+    "findings": 2,
+    "details": [
+      {
+        "issue": "script_not_in_settings",
+        "script": "05-scripts/collect_lcnaf_relations.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "05-scripts/collect_wikidata_relations.py"
+      }
+    ]
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
@@ -8486,54 +9437,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 2970,
+      "total": 3198,
       "coverage": {
-        "name_original": "2970/2970",
-        "language_original": "2969/2970",
-        "name_zh": "2970/2970",
-        "translation_status": "2969/2970"
+        "name_original": "3198/3198",
+        "language_original": "3197/3198",
+        "name_zh": "3198/3198",
+        "translation_status": "3197/3198"
       }
     },
     "institutions": {
-      "total": 1617,
+      "total": 1726,
       "coverage": {
-        "name_original": "1608/1617",
-        "language_original": "1608/1617",
-        "name_zh": "1608/1617",
-        "translation_status": "1608/1617"
+        "name_original": "1717/1726",
+        "language_original": "1717/1726",
+        "name_zh": "1717/1726",
+        "translation_status": "1717/1726"
       }
     },
     "works": {
-      "total": 1010,
+      "total": 1066,
       "coverage": {
-        "title_original": "1003/1010",
-        "language_original": "1003/1010",
-        "name_zh": "1003/1010"
+        "title_original": "1059/1066",
+        "language_original": "1059/1066",
+        "name_zh": "1059/1066"
       }
     },
     "publications": {
-      "total": 1424,
+      "total": 1546,
       "coverage": {
-        "title_original": "1420/1424",
-        "language_original": "1420/1424",
-        "name_zh": "1420/1424"
+        "title_original": "1542/1546",
+        "language_original": "1542/1546",
+        "name_zh": "1542/1546"
       }
     },
     "terms": {
-      "total": 1512,
+      "total": 1798,
       "coverage": {
-        "term_original": "1498/1512",
-        "language_original": "2/1512",
-        "name_zh": "1498/1512",
-        "translation_status": "1498/1512"
+        "term_original": "1784/1798",
+        "language_original": "2/1798",
+        "name_zh": "1784/1798",
+        "translation_status": "1784/1798"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 8533,
-    "indexed": 8533,
-    "declared_total": 8533,
+    "expected": 9334,
+    "indexed": 9334,
+    "declared_total": 9334,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -8541,9 +9492,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 26462,
-    "explicit_relation_count": 2153,
-    "inferred_relation_count": 24309,
+    "relation_index_total": 28929,
+    "explicit_relation_count": 2240,
+    "inferred_relation_count": 26689,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -8602,22 +9553,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 11642,
+    "total_units": 12820,
     "source_count_distribution": {
-      "multi_source": 2287,
-      "single_source": 9354,
+      "multi_source": 2627,
+      "single_source": 10192,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 11636
+      "medium": 12814
     },
     "consensus_distribution": {
-      "tentative": 11642
+      "tentative": 12820
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 11529,
+      "source_backed": 12707,
       "unverified": 5
     },
     "isolated_units": {
@@ -8647,8 +9598,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 9354,
-      "tentative_units": 11642,
+      "single_source_units": 10192,
+      "tentative_units": 12820,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -8661,9 +9612,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 591,
+    "title_format_issues": 629,
     "duplicate_titles": 0,
-    "cross_type_same_name": 124,
+    "cross_type_same_name": 148,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -8671,7 +9622,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 11642,
-    "total_findings": 715
+    "total_files": 12820,
+    "total_findings": 777
   }
 }

@@ -18,6 +18,7 @@ tags:
 - 边界例举
 - 第21章
 - 第43篇
+- 第4章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 838-838）
@@ -124,14 +125,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 736-736）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 820-820）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 15
+source_count: 17
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -141,7 +156,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
 relations:
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: influenced
   note: 上台后迫害魏玛现代主义设计师，迫使其离境
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -212,3 +227,4 @@ republic / dictatorship；复用（glossary，第21、37章）；本章“德国
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 15. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+17. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

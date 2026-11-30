@@ -7,6 +7,8 @@ tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - person
 - other
+- 第6章
+- 学者／理论家
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 105-105）
@@ -15,14 +17,28 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 27-27）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 129-129）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -66,7 +82,6 @@ translation_status: source_established
 - role_in_theme: key_person
 - topic_memberships: topics/design-history-institutionalization.md（key_person）
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [subculture](../publications/subculture.md)（author_of：反向：《亚文化：风格的意义》（Subculture: the Meanings of Style） → 迪克·赫布迪奇（Dick Hebdige））
@@ -81,3 +96,4 @@ translation_status: source_established
 ## 参考文献
 
 1. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+3. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

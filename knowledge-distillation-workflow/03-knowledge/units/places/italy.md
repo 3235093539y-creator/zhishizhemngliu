@@ -1,6 +1,6 @@
 ---
-title: 意大利（Italy）
-name_en: Italy
+title: 意大利地区（Italy region）
+name_en: Italy (region)
 type: place
 sub_type: country
 tags:
@@ -42,6 +42,7 @@ tags:
 - 第80篇
 - 第84篇
 - 第87篇
+- 第6章
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 5-5）
@@ -311,14 +312,49 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 126-126）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 1959-1959）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 209-209）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 211-211）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 129-129）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-30'
 confidence: medium
 consensus: tentative
-source_count: 38
+source_count: 43
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 11
+version: 15
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -346,6 +382,8 @@ aliases:
 - ch25-place-058
 - 意大利（ch36-place-360）
 - ch36-place-360
+- 意大利（Italy）
+disambiguation: 同名异指：本卡为意大利地理区域；政体见 italy-2。
 ---
 
 ## 描述
@@ -668,3 +706,6 @@ aliases:
 12. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 24. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 38. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+40. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+42. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+43. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

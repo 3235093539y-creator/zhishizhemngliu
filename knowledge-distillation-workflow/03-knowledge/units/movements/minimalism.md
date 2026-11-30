@@ -14,6 +14,7 @@ tags:
 - 第40篇
 - 第70篇
 - 第84篇
+- 第5章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5752-5752）
@@ -92,14 +93,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 166-166）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 11
+source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -233,3 +241,4 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 8. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+12. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

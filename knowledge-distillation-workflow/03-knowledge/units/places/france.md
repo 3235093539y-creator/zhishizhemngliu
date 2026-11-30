@@ -393,14 +393,49 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 230-230）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 273-273）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 79-79）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 85-85）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 209-209）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 47
+source_count: 52
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 18
+version: 20
 evidence_status: source_backed
 relations: []
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
@@ -10708,3 +10743,5 @@ aliases:
 19. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 42. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 47. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+49. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+52. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

@@ -11,6 +11,7 @@ tags:
 - other
 - 第13章
 - 第16章
+- 第4章
 sources:
 - citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
   location: 把设计发展为一门学科（Developing Design as a Discipline）（行 19-19）
@@ -47,14 +48,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 464-464）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -128,7 +136,6 @@ aliases:
 - role_in_theme: geographical_context
 - topic_memberships: topics/design-under-political-economy.md（geographical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -143,3 +150,4 @@ aliases:
 ## 参考文献
 
 1. Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。
+6. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

@@ -41,6 +41,7 @@ tags:
 - 第33篇
 - 第76篇
 - concept
+- 第1章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第24章。
   location: 第24章（分析文档 §15.1/§15.2；原文定位待补）
@@ -168,14 +169,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 42-42）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 103-103）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 18
+source_count: 20
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 10
+version: 12
 evidence_status: source_backed
 relations:
 - target: movements/art-deco-3.md
@@ -194,7 +209,7 @@ relations:
   relation_type: associated_person
   note: 红蓝椅与施罗德住宅成为其空间原则的范例
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: influenced
   note: 其几何语言经新客观主义影响德国与荷兰功能主义
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -247,7 +262,7 @@ aliases:
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：勒·柯布西耶吸收其几何元素与轴测视图）
 - [《风格》（De Stijl magazine）](../publications/de-stijl-magazine.md)（相关作品：以同名期刊传播其理论与形式原则）
 - [格里特·里特维德（Gerrit Rietveld）](../persons/gerrit-rietveld.md)（相关人物：红蓝椅与施罗德住宅成为其空间原则的范例）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（影响：其几何语言经新客观主义影响德国与荷兰功能主义）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（影响：其几何语言经新客观主义影响德国与荷兰功能主义）
 
 ## 验证状态
 
@@ -265,3 +280,5 @@ aliases:
 11. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 16. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 17. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+19. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+20. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

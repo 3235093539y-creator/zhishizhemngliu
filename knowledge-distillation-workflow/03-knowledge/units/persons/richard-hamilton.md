@@ -8,6 +8,8 @@ tags:
 - person
 - artist
 - 第3章
+- 第6章
+- 艺术家
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 6175-6175）
@@ -30,14 +32,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 84-84）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -88,3 +97,4 @@ translation_status: source_established
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 3. 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
+4. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

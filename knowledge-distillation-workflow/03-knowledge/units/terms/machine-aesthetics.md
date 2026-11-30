@@ -11,6 +11,7 @@ tags:
 - concept
 - 第48篇
 - 第69篇
+- 第4章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论，导论。
   location: 导论（行 7-8）
@@ -40,14 +41,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 702-702）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 730-730）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 6
 last_verified: 2026-11-26
 review_due: '2027-11-10'
-version: 7
+version: 8
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -118,3 +133,4 @@ aliases:
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），导论。
 4. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+6. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

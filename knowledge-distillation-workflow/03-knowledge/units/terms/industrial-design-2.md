@@ -22,6 +22,9 @@ tags:
 - 第73篇
 - 第82篇
 - 第83篇
+- discipline
+- 第3章
+- 第4章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 523-523）
@@ -114,14 +117,63 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 68-245）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 17-17）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 83-83）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 87-87）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 147-147）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 230-230）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 793-793）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 13
+source_count: 20
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -193,3 +245,6 @@ disambiguation: 同名异指：工业设计：出版物 vs 概念；对应卡见
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 10. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 13. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+14. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+18. 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+20. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

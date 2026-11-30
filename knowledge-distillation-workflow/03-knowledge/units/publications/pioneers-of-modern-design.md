@@ -8,6 +8,7 @@ tags:
 - publication
 - monograph
 - 设计美学（Aesthetics）
+- 第5章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 47-47）
@@ -44,14 +45,21 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 25-25）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -109,3 +117,4 @@ name_zh: 《现代设计的先驱者》
 
 1. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 5. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+6. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

@@ -13,6 +13,8 @@ tags:
 - 第83篇
 - 第84篇
 - 第86篇
+- 第1章
+- 第4章
 sources:
 - citation: 'Nigel Cross, "Developing Design as a Discipline," Design Studies 31, no. 6 (2010): 607–624.，把设计发展为一门学科（Developing Design as a Discipline）。'
   location: 把设计发展为一门学科（Developing Design as a Discipline）（行 67-67）
@@ -103,14 +105,35 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 23-27）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 373-373）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 2319-2319）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 12
+source_count: 15
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -164,3 +187,5 @@ translation_status: source_established
 8. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 9. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 12. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+13. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+15. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

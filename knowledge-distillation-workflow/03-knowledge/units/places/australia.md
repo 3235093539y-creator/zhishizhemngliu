@@ -18,6 +18,7 @@ tags:
 - 第9章
 - 第14章
 - other
+- 第4章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
   location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 248-264）
@@ -105,14 +106,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 2579-2579）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 2611-2611）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 12
+source_count: 14
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 9
+version: 10
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -190,3 +205,4 @@ aliases:
 8. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 9. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
 11. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+14. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

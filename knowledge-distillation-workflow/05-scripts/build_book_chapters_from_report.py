@@ -126,6 +126,7 @@ def main() -> int:
     parser.add_argument("--citation", required=True)
     parser.add_argument("--title", required=True)
     parser.add_argument("--volume", default="")
+    parser.add_argument("--chapter", default="")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
 
@@ -133,6 +134,8 @@ def main() -> int:
     chapters = parse_report(args.report)
     if args.volume:
         chapters = [c for c in chapters if c.get("volume") == args.volume]
+    if args.chapter:
+        chapters = [c for c in chapters if str(c.get("number")) == str(args.chapter)]
     source_path = BASE / "02-sources" / args.doc_id / args.pkg_file
     source = source_path.read_text(encoding="utf-8-sig").splitlines()
     blocks = h.build_blocks(source)

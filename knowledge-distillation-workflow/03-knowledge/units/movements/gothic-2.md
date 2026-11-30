@@ -11,6 +11,7 @@ tags:
 - 中世纪建筑
 - 大教堂
 - 设计美学（Aesthetics）
+- 第5章
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 3024-3024）
@@ -33,14 +34,28 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 77-77）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 127-127）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -50,7 +65,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations:
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: influenced
   note: 哥特大教堂建造为普金、莫里斯、格罗皮乌斯等后世设计师带来灵感，格罗皮乌斯在包豪斯宣言中引教堂为匠人合作的典范
   evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
@@ -88,7 +103,6 @@ aliases:
 - role_in_theme: term_anchor
 - topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -103,3 +117,4 @@ aliases:
 ## 参考文献
 
 1. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+5. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

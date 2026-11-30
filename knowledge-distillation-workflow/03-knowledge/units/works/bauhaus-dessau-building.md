@@ -40,7 +40,7 @@ relations:
   relation_type: located_at
   note: 位于德绍
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 德绍时期校舍
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -74,7 +74,7 @@ name_zh: 德绍包豪斯校舍
 
 - [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（创作者：校舍设计者）
 - [德绍（Dessau）](../places/dessau.md)（位于：位于德绍）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：德绍时期校舍）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：德绍时期校舍）
 
 ## 验证状态
 

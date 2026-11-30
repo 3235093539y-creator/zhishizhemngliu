@@ -36,7 +36,7 @@ relations:
   relation_type: member_of
   note: 为1923年校展设计的示范住宅
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 包豪斯各工作室协作产物
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -68,7 +68,7 @@ name_zh: 霍恩街住宅
 ## 相关知识元
 
 - [包豪斯1923年展览（Bauhaus Exhibition 1923）](../events/bauhaus-1923-exhibition.md)（成员：为1923年校展设计的示范住宅）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：包豪斯各工作室协作产物）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：包豪斯各工作室协作产物）
 
 ## 验证状态
 

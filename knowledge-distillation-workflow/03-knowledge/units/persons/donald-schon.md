@@ -63,7 +63,7 @@ topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
-- target: ../terms/reflective-practice.md
+- target: ../procedures/reflective-practice-2.md
   relation_type: introducer_of
   note: 反向：反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön）
   evidence: Schön 提出
@@ -107,7 +107,7 @@ translation_status: source_established
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [reflective-practice](../terms/reflective-practice.md)（introducer_of：反向：反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön））
+- [reflective-practice](../procedures/reflective-practice-2.md)（introducer_of：反向：反思性实践（reflective practice） → 唐纳德·舍恩（Donald Schön））
 - [reflective-practitioner](../publications/reflective-practitioner.md)（author_of：反向：《The Reflective Practitioner》 → 唐纳德·舍恩（Donald Schön））
 
 ## 验证状态

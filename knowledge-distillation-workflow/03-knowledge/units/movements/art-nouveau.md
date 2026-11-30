@@ -25,6 +25,8 @@ tags:
 - 第17篇
 - 第33篇
 - 第55篇
+- 第1章
+- style
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，王树良统稿，李砚祖主编（南京：江苏凤凰美术出版社，2020），个人附记。
   location: 个人附记（行 69-69）
@@ -215,14 +217,49 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 42-42）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 271-271）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 602-602）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 85-85）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 131-131）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 27
+source_count: 32
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 15
+version: 18
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -412,3 +449,6 @@ disambiguation: 同名异指：本卡为 新艺术运动（Art Nouveau）；同�
 20. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 25. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 27. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+28. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+30. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+32. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

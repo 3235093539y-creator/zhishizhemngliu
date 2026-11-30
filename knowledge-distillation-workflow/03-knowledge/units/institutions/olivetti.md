@@ -104,7 +104,7 @@ relations:
   relation_type: associated_person
   note: 阿德里亚诺1929年起主导设计转型
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: influenced_by
   note: 吸纳包豪斯出身的沙文斯基设计海报与标志
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
@@ -144,7 +144,7 @@ aliases:
 
 - [卡米约·奥利维蒂（Camillo Olivetti）](../persons/camillo-olivetti.md)（相关人物：创始人）
 - [阿德里亚诺·奥利维蒂（Adriano Olivetti）](../persons/adriano-olivetti.md)（相关人物：阿德里亚诺1929年起主导设计转型）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（受影响于：吸纳包豪斯出身的沙文斯基设计海报与标志）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（受影响于：吸纳包豪斯出身的沙文斯基设计海报与标志）
 
 ## 验证状态
 

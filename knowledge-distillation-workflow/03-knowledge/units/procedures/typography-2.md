@@ -12,6 +12,8 @@ tags:
 - technology
 - 第11章
 - profession/concept
+- 第1章
+- graphic_technique
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 3698-3698）
@@ -34,14 +36,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch11-exhibition-era-europe/ch11-exhibition-era-europe.md
     chapter_id: ch11-exhibition-era-europe
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 46-46）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -94,7 +103,6 @@ aliases:
 - role_in_theme: procedure
 - topic_memberships: topics/industrial-production-and-craft.md（procedure）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -109,3 +117,4 @@ aliases:
 ## 参考文献
 
 1. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+4. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。

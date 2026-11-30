@@ -7,6 +7,7 @@ tags:
 - 设计史四十年导论（Introduction to Design History at 40）
 - institution
 - university
+- 第4章
 sources:
 - citation: 'Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。'
   location: 设计史四十年导论（Introduction to Design History at 40）（行 21-21）
@@ -15,14 +16,28 @@ sources:
     source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 1953-1953）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 2149-2149）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -30,6 +45,8 @@ primary_theme: C.1
 role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
+  role: key_institution
+- topic: topics/design-history-institutionalization.md
   role: key_institution
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -56,9 +73,8 @@ Ben Highmore 所属大学
 - primary_dimension: C
 - primary_theme: C.1
 - role_in_theme: key_institution
-- topic_memberships: topics/industrial-production-and-craft.md（key_institution）
+- topic_memberships: topics/industrial-production-and-craft.md（key_institution）；topics/design-history-institutionalization.md（key_institution）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -73,3 +89,4 @@ Ben Highmore 所属大学
 ## 参考文献
 
 1. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。
+3. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

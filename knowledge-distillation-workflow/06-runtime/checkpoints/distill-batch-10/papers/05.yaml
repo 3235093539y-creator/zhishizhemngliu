@@ -1,0 +1,6144 @@
+meta:
+  doc_id: 2006-feng-yonghua-design-style-factors
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 「設計風格」形成因素之研究
+  pkg_file: 2006-feng-yonghua-design-style-factors.md
+  file_prefix: book
+  citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。
+  acceptance_note: 由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 10
+  - '# 「设计风格」形成因素之研究'
+- - 20
+  - '## 摘要'
+- - 22
+  - '## 一、传统设计史学的迷障与转变'
+- - 28
+  - '## 1-1 传统设计风格史学的迷障'
+- - 34
+  - '## 1-2 传统设计风格史学的转向'
+- - 36
+  - '## 二、研究取径─以新角度探究设计风格的成因'
+- - 40
+  - '## 2-1 「跨学科」设计史学研究'
+- - 46
+  - '## 2-2 从「心理史学」与「心态史学」切入设计风格史'
+- - 50
+  - '## 三、研究方法'
+- - 52
+  - '## 3-1 方法论'
+- - 56
+  - '## (1) 从历史的探索出发'
+- - 62
+  - '## (2) 时代、思维与设计风格的对话'
+- - 70
+  - '## 3-2 研究方法'
+- - 72
+  - '## 四、 研究原则与过程'
+- - 80
+  - '## 4-1 艺术、设计、风格'
+- - 88
+  - '## 4-2 时代、民族、个人'
+- - 96
+  - '## 4-3 人、自然、社会'
+- - 100
+  - '## 五、五项设计风格形成理论'
+- - 112
+  - '## 5-1 「底层酝酿」说'
+- - 150
+  - '## 5-2 「设计周期」说'
+- - 152
+  - '## 5-3 「设计社会学」说'
+- - 156
+  - '## 5-3-1 「艺术社会学」的引用'
+- - 175
+  - '## 5-3-2 社会现象（含政治、经济问题）对设计风格的影响'
+- - null
+  - '## 5-3-3 「治、富则繁，乱、贫则简」？'
+semantic_units:
+- id: su-1
+  blocks:
+  - book-b01
+  - book-b02
+  summary: 自动压缩：# 「设计风格」形成因素之研究；## 摘要。# 「设计风格」形成因素之研究 冯永华<sup>\*</sup> 杨裕富<sup>\*\*</sup>
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - book-b03
+  - book-b04
+  summary: '自动压缩：## 一、传统设计史学的迷障与转变；## 1-1 传统设计风格史学的迷障。## 一、传统设计史学的迷障与转变 ## 1-1 传统设计风格史学的迷障'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - book-b05
+  - book-b06
+  summary: 自动压缩：## 1-2 传统设计风格史学的转向；## 二、研究取径─以新角度探究设计风格的成因。## 1-2 传统设计风格史学的转向 此一转向乃是从事件表象转向了内在环境，从叙事方式转向了分析方式，所以史学研究的重点从个人心理转移到了 会心理。此方向也对设计史学的研究起了震聋发聩的作用。史学家不再把人的心理看作解释人类行为的始终一贯的
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - book-b07
+  - book-b08
+  summary: 自动压缩：## 2-1 「跨学科」设计史学研究；## 2-2 从「心理史学」与「心态史学」切入设计风格史。## 2-1 「跨学科」设计史学研究 于跨学科研究，法国「年鉴学派」于1929 年也极力阐扬「必须打破学科之间的『隔墙』，从事跨学科的研究。」(注 4)在这方面，鲁滨逊早已大力倡 「跨学科」的研究，呼吁注重开拓人和历史文化现象的「心理研究」
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - book-b09
+  - book-b10
+  summary: 自动压缩：## 三、研究方法；## 3-1 方法论。## 三、研究方法 在研究方法上有两个层次，一是方法论（methodology）层次，一是研究法（research method）层次。研究的方法论涉及研究方法的基本假设、逻辑、及原则，目的在探讨研究活动的基本 征。至于研究法，所指的则是从
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - book-b11
+  - book-b12
+  summary: 自动压缩：## (1) 从历史的探索出发；## (2) 时代、思维与设计风格的对话。## (1) 从历史的探索出发 本研究认为，设计风格成因的研究若对历史认知阙如、历史叙述主体性阙如，则仍将是「解释权」的争逐而已，本研究即是对「历史解释」的一种参与方式。而「时空舞台」既是设计史的重要元素，所以本研究立基于史，去分析不同世代
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-7
+  blocks:
+  - book-b13
+  - book-b14
+  summary: 自动压缩：## 3-2 研究方法；## 四、 研究原则与过程。## 3-2 研究方法 (1)历史诠释法：针对风格形成背景、思潮及案例三者进行比对，并进行跨学科理论分析与历史诠释。
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-8
+  blocks:
+  - book-b15
+  - book-b16
+  summary: 自动压缩：## 4-1 艺术、设计、风格；## 4-2 时代、民族、个人。## 4-1 艺术、设计、风格 本研究在进行论述时，「艺术、设计、风格」将是不容清楚切割的整体概念，在理论辩证与示例时，艺 风格的 变亦将被 为重要的依据。日本学者佐口一朗在诠释艺 与设计相互间的 系 明确指出：「艺术影响设计，而设计是艺术
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-9
+  blocks:
+  - book-b17
+  - book-b18
+  summary: 自动压缩：## 4-3 人、自然、社会；## 五、五项设计风格形成理论。## 4-3 人、自然、社会 日本学者川添登在其所著《何谓设计》一书中，提出所谓「川添登计划」，以「人（<sup>Human</sup>）<sup>─</sup>自然（<sup>Nature</sup>）<sup>─</sup>社会（<su
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-10
+  blocks:
+  - book-b19
+  - book-b20
+  summary: 自动压缩：## 5-1 「底层酝酿」说；## 5-2 「设计周期」说。## 5-1 「底层酝酿」说 现阶段设计及艺术史在论述某设计派别或某艺术风格时，总是述说这些风格是由某一个人或是某个设计团体所创造出来。譬如，谈到「美术与工艺运动」归因于威廉．莫里斯个人的创始，及约翰．拉斯金的思想奠基；谈到荷兰的风格派（<
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-11
+  blocks:
+  - book-b21
+  - book-b22
+  summary: '自动压缩：## 5-3 「设计社会学」说；## 5-3-1 「艺术社会学」的引用。## 5-3 「设计社会学」说 ## 5-3-1 「艺术社会学」的引用'
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-12
+  blocks:
+  - book-b23
+  - book-b24
+  summary: 自动压缩：## 5-3-2 社会现象（含政治、经济问题）对设计风格的影响；## 5-3-3 「治、富则繁，乱、贫则简」？。## 5-3-2 社会现象（含政治、经济问题）对设计风格的影响 社会是设计的环境、背景和土壤，无论什么时代的设计都扎根于带有共同问题、共同样式倾向等的同一个社会之中。卢谢•史密斯（<sup>E.</sup> <sup>Lucie-Smith
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: victor-margolin
+  title: 馬格林（Victor Margolin）
+  en: Victor Margolin
+  sub: theorist
+  desc: 美國設計史家；〈設計史或設計研究：主體與方法〉作者（1992）
+  core:
+  - - 原文别名
+    - Victor Margolin
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: w-pevsner
+  title: 派文斯納（W. Pevsner）
+  en: W. Pevsner
+  sub: theorist
+  desc: 有「設計史之父」之稱；《現代設計先驅》作者
+  core:
+  - - 原文别名
+    - W. Pevsner／Nikolaus Pevsner
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: leopoldvon-ranke
+  title: 蘭克（Leopoldvon Ranke）
+  en: Leopoldvon Ranke
+  sub: theorist
+  desc: 德國史學大師；蘭克學派奠基者
+  core:
+  - - 原文别名
+    - Leopoldvon Ranke／Leopold von Ranke
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: freud
+  title: 佛洛伊德（Freud）
+  en: Freud
+  sub: theorist
+  desc: 精神分析創始者；以精神分析進行歷史研究
+  core:
+  - - 原文别名
+    - Freud／Sigmund Freud
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 27
+    - 27
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: james-h-robinson
+  title: 魯濱遜（James H. Robinson）
+  en: James H. Robinson
+  sub: theorist
+  desc: 美國史學家；呼籲跨學科「史學革命」
+  core:
+  - - 原文别名
+    - James H. Robinson
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 27
+    - 27
+  - - 31
+    - 31
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: martin-luther
+  title: 馬丁·路德（Martin Luther）
+  en: Martin Luther
+  sub: other
+  desc: 宗教革命發起者
+  core:
+  - - 原文别名
+    - Martin Luther
+  - - 报告判定
+    - person（other）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - other
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: fievel
+  title: 費弗爾（Fievel）
+  en: Fievel
+  sub: theorist
+  desc: 史學家；以集體心態解釋宗教革命
+  core:
+  - - 原文别名
+    - Fievel
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: marc-bloch
+  title: 布洛赫（Marc Bloch）
+  en: Marc Bloch
+  sub: theorist
+  desc: 法國史學家；年鑑學派；「總體史」名言
+  core:
+  - - 原文别名
+    - Marc Bloch
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 45
+    - 45
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-009
+  title: 佐口一朗（2006-feng-yonghua-design-style-factors-person-009）
+  en: 2006-feng-yonghua-design-style-factors-person-009
+  sub: theorist
+  desc: 日本學者；《設計概論》編著者
+  core:
+  - - 原文别名
+    - 佐口七朗
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 75
+    - 75
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: john-a-walker
+  title: 沃克強恩（John A. Walker）
+  en: John A. Walker
+  sub: theorist
+  desc: 《設計史》（The History of Design）作者
+  core:
+  - - 原文别名
+    - John A. Walker
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 75
+    - 75
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: w-morris
+  title: 威廉·莫里斯（W. Morris）
+  en: W. Morris
+  sub: designer
+  desc: 英國設計師；美術與工藝運動代表人物
+  core:
+  - - 原文别名
+    - W. Morris／William Morris
+  - - 报告判定
+    - person（designer）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - designer
+  src:
+  - - 77
+    - 77
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: heinrich-wolffin
+  title: 沃夫林（Heinrich Wölffin）
+  en: Heinrich Wölffin
+  sub: theorist
+  desc: 瑞士藝術史學家（1864—1945）；《Principles of Art History》作者
+  core:
+  - - 原文别名
+    - Heinrich Wölffin／H. Wolfflin
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 83
+    - 83
+  - - 178
+    - 178
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: l-a-richter
+  title: 李（L. A. Richter）
+  en: L. A. Richter
+  sub: artist
+  desc: 德國畫家；沃夫林舉以說明個人性情
+  core:
+  - - 原文别名
+    - L. A. Richter
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - artist
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-014
+  title: 川添登（2006-feng-yonghua-design-style-factors-person-014）
+  en: 2006-feng-yonghua-design-style-factors-person-014
+  sub: theorist
+  desc: 日本學者；《何謂設計》作者；提出「川添登計劃」
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 91
+    - 91
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: john-ruskin
+  title: 約翰·拉斯金（John Ruskin）
+  en: John Ruskin
+  sub: theorist
+  desc: 英國思想家；美術與工藝運動思想奠基者
+  core:
+  - - 原文别名
+    - John Ruskin
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 103
+    - 103
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: doesburg
+  title: 杜斯伯格（Doesburg）
+  en: Doesburg
+  sub: designer
+  desc: 風格派核心人物
+  core:
+  - - 原文别名
+    - Doesburg／Theo van Doesburg
+  - - 报告判定
+    - person（designer）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - designer
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: mondrian
+  title: 蒙得里安（Mondrian）
+  en: Mondrian
+  sub: artist
+  desc: 風格派核心人物
+  core:
+  - - 原文别名
+    - Mondrian／Piet Mondrian
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - artist
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: l-watson
+  title: 萊爾·華特遜（L. Watson）
+  en: L. Watson
+  sub: theorist
+  desc: 美國新生命科學研究先驅；提出「百猴現象」解釋
+  core:
+  - - 原文别名
+    - L. Watson
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-019
+  title: 船井信雄（2006-feng-yonghua-design-style-factors-person-019）
+  en: 2006-feng-yonghua-design-style-factors-person-019
+  sub: theorist
+  desc: 日本「經營指導之」；詮釋百猴現象
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: gustave-le-bon
+  title: 古斯塔夫·勒龐（Gustave Le Bon）
+  en: Gustave Le Bon
+  sub: theorist
+  desc: 法國社會心理學先驅；群體心理學說
+  core:
+  - - 原文别名
+    - Gustave Le Bon
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 111
+    - 111
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: otto-the-great
+  title: 奧圖大帝（Otto the Great）
+  en: Otto the Great
+  sub: politician
+  desc: 10 世紀君主；恢復古典形式（羅馬式風格）
+  core:
+  - - 原文别名
+    - Otto the Great
+  - - 报告判定
+    - person（politician）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - politician
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: napoleon
+  title: 拿破崙（Napoleon）
+  en: Napoleon
+  sub: politician
+  desc: 法國統治者；贊助新古典主義
+  core:
+  - - 原文别名
+    - Napoleon
+  - - 报告判定
+    - person（politician）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - politician
+  src:
+  - - 127
+    - 127
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: hegal
+  title: 黑格爾（Hegal）
+  en: Hegal
+  sub: theorist
+  desc: 德國哲學家（1770—1831）；「正反合」理論
+  core:
+  - - 原文别名
+    - Hegal／Hegel
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 129
+    - 129
+  - - 219
+    - 219
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: g-plekhanov
+  title: 普列漢諾夫（G. Plekhanov）
+  en: G. Plekhanov
+  sub: theorist
+  desc: 俄國美學家；藝術社會學論述
+  core:
+  - - 原文别名
+    - G. Plekhanov
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 155
+    - 155
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: karl-marx
+  title: 馬克思（Karl Marx）
+  en: Karl Marx
+  sub: theorist
+  desc: 提出下層結構決定上層結構
+  core:
+  - - 原文别名
+    - Karl Marx
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 103
+    - 103
+  - - 155
+    - 155
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: g-barraclough
+  title: 巴勒克拉夫（G. Barraclough）
+  en: G. Barraclough
+  sub: theorist
+  desc: 英國史學家；史學重點轉向社會心理
+  core:
+  - - 原文别名
+    - G. Barraclough
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 155
+    - 155
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: e-lucie-smith
+  title: 盧謝·史密斯（E. Lucie-Smith）
+  en: E. Lucie-Smith
+  sub: theorist
+  desc: 設計史學者；慨嘆設計與公眾生活密不可分
+  core:
+  - - 原文别名
+    - E. Lucie-Smith
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 159
+    - 159
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: c-k-simonton
+  title: 蒙頓（C. K. Simonton）
+  en: C. K. Simonton
+  sub: theorist
+  desc: 心理學者；「名人創造性與社會因素」研究
+  core:
+  - - 原文别名
+    - C. K. Simonton
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 159
+    - 159
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: lunebury
+  title: 洛溫伯格（Lünebury）
+  en: Lünebury
+  sub: theorist
+  desc: 心理學者；分析一戰德國兒童境遇
+  core:
+  - - 原文别名
+    - Lünebury
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-030
+  title: 張華（2006-feng-yonghua-design-style-factors-person-030）
+  en: 2006-feng-yonghua-design-style-factors-person-030
+  sub: official
+  desc: 三國魏人；「山崩鐘應」典故答問者
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - person（official）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - official
+  src:
+  - - 184
+    - 184
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-031
+  title: 紀思道（2006-feng-yonghua-design-style-factors-person-031）
+  en: 2006-feng-yonghua-design-style-factors-person-031
+  sub: other
+  desc: 〈紐約時報〉專欄作家；2005 年撰〈從開封到紐約〉
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - person（other）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - other
+  src:
+  - - 211
+    - 211
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: shakespeare
+  title: 莎士比亞（Shakespeare）
+  en: Shakespeare
+  sub: artist
+  desc: 英國劇作家；引其「角色上下台」語
+  core:
+  - - 原文别名
+    - Shakespeare
+  - - 报告判定
+    - person（artist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - artist
+  src:
+  - - 215
+    - 215
+  dim: D
+  theme: D.1
+  role: key_person
+  topics:
+  - - print-and-exhibition-culture
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: e-h-gombrich
+  title: 貢布里希（E. H. Gombrich）
+  en: E. H. Gombrich
+  sub: theorist
+  desc: 修正主義藝術史家；歸納「黑格爾體系」車輪圖式
+  core:
+  - - 原文别名
+    - E. H. Gombrich
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 219
+    - 219
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: irvin-panofsky
+  title: 潘諾夫斯基（Irvin Panofsky）
+  en: Irvin Panofsky
+  sub: theorist
+  desc: 美學家；論時代精神濃縮入作品
+  core:
+  - - 原文别名
+    - Irvin Panofsky／Erwin Panofsky
+  - - 报告判定
+    - person（theorist）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - theorist
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: corbusier
+  title: 柯比意（Corbusier）
+  en: Corbusier
+  sub: architect
+  desc: 現代建築運動四大旗手之一；主張關注普通住宅
+  core:
+  - - 原文别名
+    - Corbusier／Le Corbusier
+  - - 报告判定
+    - person（architect）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - architect
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2006-feng-yonghua-design-style-factors-person-036
+  title: 俾斯麥（2006-feng-yonghua-design-style-factors-person-036）
+  en: 2006-feng-yonghua-design-style-factors-person-036
+  sub: politician
+  desc: 普魯士首相；「鐵與血」政策
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - person（politician）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - politician
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: louis-xiv
+  title: 路易十四（Louis XIV）
+  en: Louis XIV
+  sub: politician
+  desc: 法國國王；路易十四王朝為當時歐洲強國
+  core:
+  - - 原文别名
+    - Louis XIV
+  - - 报告判定
+    - person（politician）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - person
+  - politician
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: bauhaus
+  title: 包豪斯（Bauhaus）
+  en: Bauhaus
+  sub: design_school
+  desc: 德國設計學校；文中作「包豪斯『學校』」
+  core:
+  - - 原文别名
+    - Bauhaus
+  - - 报告判定
+    - institution（design_school）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - institution
+  - design_school
+  src:
+  - - 103
+    - 103
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: nazi
+  title: 納粹黨（Nazi）
+  en: Nazi
+  sub: political_party
+  desc: 德國政黨；文中「納粹興起」「納粹崛起」「納粹尖兵」
+  core:
+  - - 原文别名
+    - 納粹／Nazi
+  - - 报告判定
+    - institution（political_party）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - institution
+  - political_party
+  src:
+  - - 166
+    - 166
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: unesco
+  title: 聯合國教科文組織（UNESCO）
+  en: UNESCO
+  sub: international_body
+  desc: 國際組織；呼籲保護文化多樣性
+  core:
+  - - 原文别名
+    - UNESCO
+  - - 报告判定
+    - institution（international_body）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - institution
+  - international_body
+  src:
+  - - 234
+    - 234
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: china
+  title: 中國（China）
+  en: China
+  sub: country
+  desc: 國家；唐、清等王朝與中國风尚來源地
+  core:
+  - - 原文别名
+    - China
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 93
+    - 93
+  - - 186
+    - 186
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: japan
+  title: 日本（Japan）
+  en: Japan
+  sub: country
+  desc: 國家；幸島、明治維新、日本风尚
+  core:
+  - - 原文别名
+    - Japan
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 107
+    - 107
+  - - 186
+    - 186
+  - - 197
+    - 197
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: korea
+  title: 朝鮮／韓國（Korea）
+  en: Korea
+  sub: country
+  desc: 國家；師法唐朝文化
+  core:
+  - - 原文别名
+    - Korea
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 186
+    - 186
+  - - 202
+    - 202
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: france
+  title: 法國（France）
+  en: France
+  sub: country
+  desc: 國家；新藝術、巴洛克、洛可可、路易十四
+  core:
+  - - 原文别名
+    - France
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 79
+    - 79
+  - - 85
+    - 85
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: germany
+  title: 德國（Germany）
+  en: Germany
+  sub: country
+  desc: 國家；沃夫林、包豪斯、一戰後心理
+  core:
+  - - 原文别名
+    - Germany
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 85
+    - 85
+  - - 178
+    - 178
+  - - 180
+    - 180
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: spain
+  title: 西班牙（Spain）
+  en: Spain
+  sub: country
+  desc: 國家；新藝術熱情風格、內戰
+  core:
+  - - 原文别名
+    - Spain
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 85
+    - 85
+  - - 166
+    - 166
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: scandinavia
+  title: 斯堪的那維亞（Scandinavia）
+  en: Scandinavia
+  sub: region
+  desc: 區域；新藝術人情味
+  core:
+  - - 原文别名
+    - Scandinavia
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 85
+    - 85
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: italy
+  title: 義大利（Italy）
+  en: Italy
+  sub: country
+  desc: 國家；文藝復興、佛羅倫斯
+  core:
+  - - 原文别名
+    - Italy
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 209
+    - 209
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: united-kingdom
+  title: 英國（Britain）
+  en: Britain
+  sub: country
+  desc: 國家；工業革命、維多利亞風格
+  core:
+  - - 原文别名
+    - Britain／England
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 197
+    - 197
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: united-states-3
+  title: 美國（United States）
+  en: United States
+  sub: country
+  desc: 國家；後現代設計、芝加哥
+  core:
+  - - 原文别名
+    - United States
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 166
+    - 166
+  - - 197
+    - 197
+  - - 232
+    - 232
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: russia-2
+  title: 俄羅斯（Russia）
+  en: Russia
+  sub: country
+  desc: 國家；歐洲中國风尚範圍
+  core:
+  - - 原文别名
+    - Russia
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 186
+    - 186
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: europe
+  title: 歐洲（Europe）
+  en: Europe
+  sub: region
+  desc: 大區域；中國风尚、西化
+  core:
+  - - 原文别名
+    - Europe
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 186
+    - 186
+  - - 197
+    - 197
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: asia
+  title: 亞洲（Asia）
+  en: Asia
+  sub: region
+  desc: 大區域；日本成為亞洲首強
+  core:
+  - - 原文别名
+    - Asia
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 197
+    - 197
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: greece
+  title: 希臘（Greece）
+  en: Greece
+  sub: country
+  desc: 國家／古文明地理；古典形式源頭
+  core:
+  - - 原文别名
+    - Greece
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 137
+    - 137
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: rome
+  title: 羅馬（Rome）
+  en: Rome
+  sub: city
+  desc: 城市；公元元年世界中心
+  core:
+  - - 原文别名
+    - Rome
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: egypt
+  title: 埃及（Egypt）
+  en: Egypt
+  sub: country
+  desc: 國家；公元 1500 年底比斯
+  core:
+  - - 原文别名
+    - Egypt
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: india
+  title: 印度（India）
+  en: India
+  sub: country
+  desc: 國家；製造業產量、印度風格
+  core:
+  - - 原文别名
+    - India
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - country
+  src:
+  - - 202
+    - 202
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: ch15-place-136
+  title: 波斯（Persia）
+  en: Persia
+  sub: region
+  desc: 區域／國家；波斯戰爭
+  core:
+  - - 原文别名
+    - Persia
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: chang-an
+  title: 長安（Chang'an）
+  en: Chang'an
+  sub: city
+  desc: 城市；公元 500 年中國世界中心
+  core:
+  - - 原文别名
+    - Chang'an
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: kaifeng
+  title: 開封（Kaifeng）
+  en: Kaifeng
+  sub: city
+  desc: 城市；公元 1000 年中國世界中心
+  core:
+  - - 原文别名
+    - Kaifeng
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: florence
+  title: 佛羅倫斯（Florence）
+  en: Florence
+  sub: city
+  desc: 城市；文藝復興中心
+  core:
+  - - 原文别名
+    - Florence
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: new-york
+  title: 紐約（New York）
+  en: New York
+  sub: city
+  desc: 城市；公元 2000 年世界中心
+  core:
+  - - 原文别名
+    - New York
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: thebes
+  title: 底比斯（Thebes）
+  en: Thebes
+  sub: city
+  desc: 城市；公元 1500 年埃及世界中心
+  core:
+  - - 原文别名
+    - Thebes
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 211
+    - 211
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: shima
+  title: 幸島（shima）
+  en: shima
+  sub: island
+  desc: 島嶼；百猴現象發生地
+  core:
+  - - 原文别名
+    - 幸岛／Kōshima
+  - - 报告判定
+    - place（island）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - island
+  src:
+  - - 107
+    - 107
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2006-feng-yonghua-design-style-factors-place-065
+  title: 宮崎縣串間市（2006-feng-yonghua-design-style-factors-place-065）
+  en: 2006-feng-yonghua-design-style-factors-place-065
+  sub: district
+  desc: 行政區；幸島所在
+  core:
+  - - 原文别名
+    - 日本宫崎县串间市
+  - - 报告判定
+    - place（district）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - district
+  src:
+  - - 107
+    - 107
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: beijing
+  title: 北京（Beijing）
+  en: Beijing
+  sub: city
+  desc: 城市；德勝門所在
+  core:
+  - - 原文别名
+    - Beijing
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 95
+    - 95
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: paris
+  title: 巴黎（Paris）
+  en: Paris
+  sub: city
+  desc: 城市；巴黎聖母院所在
+  core:
+  - - 原文别名
+    - Paris
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - city
+  src:
+  - - 230
+    - 230
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2006-feng-yonghua-design-style-factors-place-068
+  title: 蜀郡（2006-feng-yonghua-design-style-factors-place-068）
+  en: 2006-feng-yonghua-design-style-factors-place-068
+  sub: region
+  desc: 古代郡地；銅山崩出處
+  core:
+  - - 原文别名
+    - 蜀郡
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 184
+    - 184
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: northern-europe
+  title: 北歐（Northern Europe）
+  en: Northern Europe
+  sub: region
+  desc: 區域；屋頂角度較南歐傾斜
+  core:
+  - - 原文别名
+    - Northern Europe
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 93
+    - 93
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: southern-europe
+  title: 南歐（Southern Europe）
+  en: Southern Europe
+  sub: region
+  desc: 區域；與北歐對比
+  core:
+  - - 原文别名
+    - Southern Europe
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 93
+    - 93
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: west-3
+  title: 西方（West）
+  en: West
+  sub: region
+  desc: 文化地理泛稱；全球西化、西方世界
+  core:
+  - - 原文别名
+    - the West
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - place
+  - region
+  src:
+  - - 197
+    - 197
+  - - 202
+    - 202
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: polity
+  slug: roman-empire
+  title: 羅馬帝國（Roman Empire）
+  en: Roman Empire
+  sub: empire
+  desc: 橫跨歐非亞三洲的大帝國
+  core:
+  - - 原文别名
+    - Roman Empire
+  - - 报告判定
+    - polity（empire）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - polity
+  - empire
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: polity
+  slug: ch11-polity-187
+  title: 德意志帝國（German Empire）
+  en: German Empire
+  sub: empire
+  desc: 俾斯麥締造的軍國主義帝國
+  core:
+  - - 原文别名
+    - German Empire
+  - - 报告判定
+    - polity（empire）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - polity
+  - empire
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: polity
+  slug: prussia-2
+  title: 普魯士（Prussia）
+  en: Prussia
+  sub: kingdom
+  desc: 德意志帝國前身王國
+  core:
+  - - 原文别名
+    - Prussia
+  - - 报告判定
+    - polity（kingdom）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - polity
+  - kingdom
+  src:
+  - - 209
+    - 209
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: polity
+  slug: soviet-union
+  title: 蘇聯（Soviet Union）
+  en: Soviet Union
+  sub: federation
+  desc: 1990 年代解體的政權
+  core:
+  - - 原文别名
+    - Soviet Union
+  - - 报告判定
+    - polity（federation）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - polity
+  - federation
+  src:
+  - - 166
+    - 166
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: 2006-feng-yonghua-design-style-factors-work-076
+  title: 英國國會大廈（2006-feng-yonghua-design-style-factors-work-076）
+  en: 2006-feng-yonghua-design-style-factors-work-076
+  sub: architecture
+  desc: 哥德風格建築；浪漫主義時代對中世紀嚮往之例
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - work（architecture）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - architecture
+  src:
+  - - 77
+    - 77
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: notre-dame-de-paris
+  title: 巴黎聖母院（Notre-Dame de Paris）
+  en: Notre-Dame de Paris
+  sub: architecture
+  desc: 哥德式教堂；「石頭」積澱法蘭西時代精神
+  core:
+  - - 原文别名
+    - Notre-Dame de Paris
+  - - 报告判定
+    - work（architecture）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - architecture
+  src:
+  - - 230
+    - 230
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: 2006-feng-yonghua-design-style-factors-work-078
+  title: 北京德勝門（2006-feng-yonghua-design-style-factors-work-078）
+  en: 2006-feng-yonghua-design-style-factors-work-078
+  sub: architecture
+  desc: 明、清兩代北京的「凱旋門」
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - work（architecture）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - architecture
+  src:
+  - - 95
+    - 95
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: 2006-feng-yonghua-design-style-factors-work-079
+  title: 圖 1 中國新石器陶瓶具象魚形圖樣（2006-feng-yonghua-design-style-factors-work-079）
+  en: 2006-feng-yonghua-design-style-factors-work-079
+  sub: image
+  desc: 新石器陶瓶上的具象魚形紋樣
+  core:
+  - - 原文别名
+    - 图1中国新石器陶瓶具象鱼形
+  - - 报告判定
+    - work（image）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - image
+  src:
+  - - 115
+    - 118
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: 2006-feng-yonghua-design-style-factors-work-080
+  title: 圖 2 抽象魚形圖樣（2006-feng-yonghua-design-style-factors-work-080）
+  en: 2006-feng-yonghua-design-style-factors-work-080
+  sub: image
+  desc: 由具象魚形轉化而來的抽象紋樣
+  core:
+  - - 原文别名
+    - 图2（原文未另立標題）
+  - - 报告判定
+    - work（image）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - image
+  src:
+  - - 115
+    - 122
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: gombrich-2
+  title: 圖 9 貢布里希「黑格爾體系」車輪圖式（Gombrich）
+  en: Gombrich
+  sub: image
+  desc: 歸納黑格爾體系之圖式
+  core:
+  - - 原文别名
+    - Gombrich 車輪圖式
+  - - 报告判定
+    - work（image）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - work
+  - image
+  src:
+  - - 219
+    - 226
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: pioneers-of-modern-design
+  title: 《現代設計先驅：從威廉．摩理斯到華德．葛羅庇斯》（Pioneers of Modern Design）
+  en: Pioneers of Modern Design
+  sub: monograph
+  desc: 派文斯納成名作（1949）；高舉現代主義
+  core:
+  - - 原文别名
+    - 'Pioneers of Modern Design: From William Morris to Walter Gropius'
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - monograph
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-history-or-design-studies
+  title: 〈設計史或設計研究：主體與方法〉（Design history or design studies）
+  en: Design history or design studies
+  sub: article
+  desc: 馬格林 1992 年論文
+  core:
+  - - 原文别名
+    - 'Design history or design studies: subject matter and method'
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - article
+  src:
+  - - 25
+    - 25
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: history-of-design-2
+  title: 《設計史》（History of Design）
+  en: History of Design
+  sub: monograph
+  desc: 沃克強恩著作
+  core:
+  - - 原文别名
+    - The History of Design／Thehistory of design
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - monograph
+  src:
+  - - 75
+    - 75
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: principles-of-art-history
+  title: 《Principles of Art History》
+  en: Principles of Art History
+  sub: monograph
+  desc: 沃夫林著作；提出時代、民族、個人三因素
+  core:
+  - - 原文别名
+    - 藝術史的原則
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - monograph
+  src:
+  - - 83
+    - 83
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: 2006-feng-yonghua-design-style-factors-publication-086
+  title: 《何謂設計》（2006-feng-yonghua-design-style-factors-publication-086）
+  en: 2006-feng-yonghua-design-style-factors-publication-086
+  sub: monograph
+  desc: 川添登著作；提出「川添登計劃」
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - monograph
+  src:
+  - - 91
+    - 91
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: 2006-feng-yonghua-design-style-factors-publication-087
+  title: 《政治經濟學批判》（2006-feng-yonghua-design-style-factors-publication-087）
+  en: 2006-feng-yonghua-design-style-factors-publication-087
+  sub: monograph
+  desc: 馬克思著作；論政經基礎對藝術的制約
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - monograph
+  src:
+  - - 155
+    - 155
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: 2006-feng-yonghua-design-style-factors-publication-088
+  title: 《紐約時報》（2006-feng-yonghua-design-style-factors-publication-088）
+  en: 2006-feng-yonghua-design-style-factors-publication-088
+  sub: newspaper
+  desc: 報紙；2005 年刊紀思道評論
+  core:
+  - - 原文别名
+    - 纽约时报
+  - - 报告判定
+    - publication（newspaper）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - newspaper
+  src:
+  - - 211
+    - 211
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: 2006-feng-yonghua-design-style-factors-publication-089
+  title: 〈從開封到紐約─輝煌如過眼煙雲〉（2006-feng-yonghua-design-style-factors-publication-089）
+  en: 2006-feng-yonghua-design-style-factors-publication-089
+  sub: article
+  desc: 紀思道 2005 年評論文章
+  core:
+  - - 原文别名
+    - 原文未載英文
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - publication
+  - article
+  src:
+  - - 211
+    - 211
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-style
+  title: 設計風格（design style）
+  en: design style
+  sub: concept
+  desc: 全文核心對象；風格的形成因素
+  core:
+  - - 原文别名
+    - design style
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 13
+    - 17
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-history
+  title: 設計史學（design history）
+  en: design history
+  sub: concept
+  desc: 設計史的學科論述
+  core:
+  - - 原文别名
+    - design history
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 25
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: subject-matter
+  title: 設計主體（subject matter）
+  en: subject matter
+  sub: concept
+  desc: 設計史研究對象；不斷流動
+  core:
+  - - 原文别名
+    - subject matter
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-093
+  title: 設計總體史（2006-feng-yonghua-design-style-factors-term-093）
+  en: 2006-feng-yonghua-design-style-factors-term-093
+  sub: concept
+  desc: 年鑑學派式總體史在設計史的應用
+  core:
+  - - 原文别名
+    - 設計总体史
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 45
+    - 45
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-094
+  title: 設計假說（2006-feng-yonghua-design-style-factors-term-094）
+  en: 2006-feng-yonghua-design-style-factors-term-094
+  sub: concept
+  desc: 本文提出的假說式研究命題
+  core:
+  - - 原文别名
+    - 设计假说
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 19
+    - 19
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: psychohistory
+  title: 心理史學（psychohistory）
+  en: psychohistory
+  sub: concept
+  desc: 借心理學、人類學、社會學研究歷史
+  core:
+  - - 原文别名
+    - psychohistory
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 43
+    - 43
+  - - 240
+    - 240
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: history-of-mentalities
+  title: 心態史學（history of mentalities）
+  en: history of mentalities
+  sub: concept
+  desc: 研究群體共有觀念與意識
+  core:
+  - - 原文别名
+    - history of mentalities
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 45
+    - 45
+  - - 240
+    - 240
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: trans-disciplinary-study
+  title: 跨學科研究（Trans disciplinary Study）
+  en: Trans disciplinary Study
+  sub: concept
+  desc: 打破學科隔牆的研究取徑
+  core:
+  - - 原文别名
+    - Trans disciplinary Study
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 39
+    - 39
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-098
+  title: 下層結構／上層結構（2006-feng-yonghua-design-style-factors-term-098）
+  en: 2006-feng-yonghua-design-style-factors-term-098
+  sub: concept
+  desc: 馬克思式社會結構概念
+  core:
+  - - 原文别名
+    - 下层结构／上层结构
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 103
+    - 103
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-099
+  title: 群體心理（2006-feng-yonghua-design-style-factors-term-099）
+  en: 2006-feng-yonghua-design-style-factors-term-099
+  sub: concept
+  desc: 群體共有、相互傳染的心理狀態
+  core:
+  - - 原文别名
+    - 群体心理
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  - - 109
+    - 111
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-100
+  title: 社會心理（2006-feng-yonghua-design-style-factors-term-100）
+  en: 2006-feng-yonghua-design-style-factors-term-100
+  sub: concept
+  desc: 連接社會經濟與設計的中介環節
+  core:
+  - - 原文别名
+    - 社会心理
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  - - 155
+    - 155
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-101
+  title: 集體心態（2006-feng-yonghua-design-style-factors-term-101）
+  en: 2006-feng-yonghua-design-style-factors-term-101
+  sub: concept
+  desc: 費弗爾解釋宗教革命的角度
+  core:
+  - - 原文别名
+    - 集体心态
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-102
+  title: 集體潛意識（2006-feng-yonghua-design-style-factors-term-102）
+  en: 2006-feng-yonghua-design-style-factors-term-102
+  sub: concept
+  desc: 民族設計為集體潛意識結晶
+  core:
+  - - 原文别名
+    - 集体潜意识
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-103
+  title: 民族氣質（2006-feng-yonghua-design-style-factors-term-103）
+  en: 2006-feng-yonghua-design-style-factors-term-103
+  sub: concept
+  desc: 沃夫林風格三因素之一
+  core:
+  - - 原文别名
+    - 民族气质／民族性格
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 83
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: zeitgeist
+  title: 時代精神（Zeitgeist）
+  en: Zeitgeist
+  sub: concept
+  desc: 時代普遍心胸；設計風格的先在因素
+  core:
+  - - 原文别名
+    - Zeitgeist／spirit of times
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 17
+    - 17
+  - - 215
+    - 219
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-cycle
+  title: 設計周期（design cycle）
+  en: design cycle
+  sub: concept
+  desc: 風格「各領風騷五百年」的循環
+  core:
+  - - 原文别名
+    - design cycle
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 127
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-sociology
+  title: 設計社會學（design sociology）
+  en: design sociology
+  sub: concept
+  desc: 社會政經透過社會心理影響設計
+  core:
+  - - 原文别名
+    - design sociology
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 151
+    - 159
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: sociology-of-art
+  title: 藝術社會學（sociology of art）
+  en: sociology of art
+  sub: concept
+  desc: 普列漢諾夫藝術與社會關係論
+  core:
+  - - 原文别名
+    - sociology of art
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 153
+    - 155
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-108
+  title: 底層醞釀說（2006-feng-yonghua-design-style-factors-term-108）
+  en: 2006-feng-yonghua-design-style-factors-term-108
+  sub: concept
+  desc: 本文五項假說之一；群體心理臨界後擴散
+  core:
+  - - 原文别名
+    - 底层酝酿说
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 101
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-109
+  title: 設計周期說（2006-feng-yonghua-design-style-factors-term-109）
+  en: 2006-feng-yonghua-design-style-factors-term-109
+  sub: concept
+  desc: 本文五項假說之二
+  core:
+  - - 原文别名
+    - 设计周期说
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 113
+    - 113
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-110
+  title: 設計社會學說（2006-feng-yonghua-design-style-factors-term-110）
+  en: 2006-feng-yonghua-design-style-factors-term-110
+  sub: concept
+  desc: 本文五項假說之三
+  core:
+  - - 原文别名
+    - 设计社会学说
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 151
+    - 151
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-11
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-111
+  title: 山崩鐘應說（2006-feng-yonghua-design-style-factors-term-111）
+  en: 2006-feng-yonghua-design-style-factors-term-111
+  sub: concept
+  desc: 本文五項假說之四；強權文化向外傳播
+  core:
+  - - 原文别名
+    - 山崩钟应说／政經強權論
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 182
+    - 184
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-112
+  title: 時代精神說（2006-feng-yonghua-design-style-factors-term-112）
+  en: 2006-feng-yonghua-design-style-factors-term-112
+  sub: concept
+  desc: 本文五項假說之五
+  core:
+  - - 原文别名
+    - 时代精神说
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 213
+    - 215
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-113
+  title: 薛爾德雷克現象／百猴現象（2006-feng-yonghua-design-style-factors-term-113）
+  en: 2006-feng-yonghua-design-style-factors-term-113
+  sub: concept
+  desc: 群體行為越過臨界點後遠距同步
+  core:
+  - - 原文别名
+    - 薛尔德雷克现象／百猴现象
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: butterfly-effect
+  title: 蝴蝶效應（Butterfly Effect）
+  en: Butterfly Effect
+  sub: concept
+  desc: 初始微小變化帶動系統巨大連鎖反應
+  core:
+  - - 原文别名
+    - Butterfly Effect
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-115
+  title: 中心及邊緣理論（2006-feng-yonghua-design-style-factors-term-115）
+  en: 2006-feng-yonghua-design-style-factors-term-115
+  sub: concept
+  desc: 文化動態分中心／邊緣，力學消長
+  core:
+  - - 原文别名
+    - 中心及边缘理论
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 145
+    - 145
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: thesis-antithesis-synthesis
+  title: 正反合（thesis-antithesis-synthesis）
+  en: thesis-antithesis-synthesis
+  sub: concept
+  desc: 黑格爾歷史螺旋推進公式
+  core:
+  - - 原文别名
+    - thesis-antithesis-synthesis
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: dualism
+  title: 二元論（dualism）
+  en: dualism
+  sub: concept
+  desc: 繁—簡、陰—陽等對立循環
+  core:
+  - - 原文别名
+    - dualism
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-118
+  title: 週期循環（2006-feng-yonghua-design-style-factors-term-118）
+  en: 2006-feng-yonghua-design-style-factors-term-118
+  sub: concept
+  desc: 風格品味呈周期性回返
+  core:
+  - - 原文别名
+    - 周期循环
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: applied-arts
+  title: 應用藝術（Applied Arts）
+  en: Applied Arts
+  sub: concept
+  desc: 17 世紀起類同於設計的詞彙
+  core:
+  - - 原文别名
+    - Applied Arts
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: style
+  title: 風格（Style）
+  en: Style
+  sub: concept
+  desc: 16 世紀後逐漸形成的藝術樣式概念
+  core:
+  - - 原文别名
+    - Style／Stilus
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 79
+    - 79
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: chinoiserie
+  title: 中國風尚（Chinoiserie）
+  en: Chinoiserie
+  sub: concept
+  desc: 18 世紀歐洲對中國事物的崇尚
+  core:
+  - - 原文别名
+    - Chinoiserie（原文未載）
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 186
+    - 186
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: japonisme
+  title: 日本風尚（Japonisme）
+  en: Japonisme
+  sub: concept
+  desc: 19 世紀末歐洲日本藝術浪潮
+  core:
+  - - 原文别名
+    - Japonisme（原文未載）
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 197
+    - 197
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-123
+  title: 全球西化（2006-feng-yonghua-design-style-factors-term-123）
+  en: 2006-feng-yonghua-design-style-factors-term-123
+  sub: concept
+  desc: 20 世紀全球文化一面倒向西方
+  core:
+  - - 原文别名
+    - 全球西化
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 197
+    - 197
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-124
+  title: 浮世繪（2006-feng-yonghua-design-style-factors-term-124）
+  en: 2006-feng-yonghua-design-style-factors-term-124
+  sub: concept
+  desc: 日本江戶版畫類型；風靡歐洲
+  core:
+  - - 原文别名
+    - 浮世绘
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 197
+    - 197
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: triumphal-arch
+  title: 凱旋門（triumphal arch）
+  en: triumphal arch
+  sub: concept
+  desc: 國家權貴表徵政治信仰的建築類型
+  core:
+  - - 原文别名
+    - triumphal arch
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 95
+    - 95
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: skyscraper
+  title: 摩天大樓（skyscraper）
+  en: skyscraper
+  sub: concept
+  desc: 鋼鐵結構高層建築類型
+  core:
+  - - 原文别名
+    - skyscraper
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-127
+  title: 陶瓶（2006-feng-yonghua-design-style-factors-term-127）
+  en: 2006-feng-yonghua-design-style-factors-term-127
+  sub: vessel_type
+  desc: 新石器時期陶器類型
+  core:
+  - - 原文别名
+    - 陶瓶
+  - - 报告判定
+    - term（vessel_type）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - vessel_type
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-128
+  title: 魚形圖樣（2006-feng-yonghua-design-style-factors-term-128）
+  en: 2006-feng-yonghua-design-style-factors-term-128
+  sub: concept
+  desc: 陶瓶上的魚形裝飾母題
+  core:
+  - - 原文别名
+    - 鱼形图样
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-129
+  title: 區域性設計風格（2006-feng-yonghua-design-style-factors-term-129）
+  en: 2006-feng-yonghua-design-style-factors-term-129
+  sub: concept
+  desc: 由民族氣質、自然條件決定的地方風格
+  core:
+  - - 原文别名
+    - 区域性设计风格
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - concept
+  src:
+  - - 99
+    - 99
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: tang-dynasty-2
+  title: 唐朝（Tang dynasty）
+  en: Tang dynasty
+  sub: dynasty
+  desc: 7—10 世紀中國王朝；文化設計成為日、韓師法對象
+  core:
+  - - 原文别名
+    - Tang dynasty
+  - - 报告判定
+    - term（dynasty）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - dynasty
+  src:
+  - - 186
+    - 186
+  - - 202
+    - 202
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: ming-dynasty
+  title: 明朝（Ming dynasty）
+  en: Ming dynasty
+  sub: dynasty
+  desc: 與清朝并稱；北京德勝門所屬時代
+  core:
+  - - 原文别名
+    - Ming dynasty
+  - - 报告判定
+    - term（dynasty）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - dynasty
+  src:
+  - - 95
+    - 95
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: qing-dynasty
+  title: 清朝（Qing dynasty）
+  en: Qing dynasty
+  sub: dynasty
+  desc: 清初康、雍、乾盛世；中國风尚時期
+  core:
+  - - 原文别名
+    - Qing dynasty
+  - - 报告判定
+    - term（dynasty）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - dynasty
+  src:
+  - - 95
+    - 95
+  - - 186
+    - 186
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-9
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2006-feng-yonghua-design-style-factors-term-133
+  title: 三國魏（2006-feng-yonghua-design-style-factors-term-133）
+  en: 2006-feng-yonghua-design-style-factors-term-133
+  sub: dynasty
+  desc: 山崩鐘應典故所屬王朝
+  core:
+  - - 原文别名
+    - 三国魏
+  - - 报告判定
+    - term（dynasty）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - term
+  - dynasty
+  src:
+  - - 184
+    - 184
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: 2006-feng-yonghua-design-style-factors-procedure-134
+  title: 歷史詮釋法（2006-feng-yonghua-design-style-factors-procedure-134）
+  en: 2006-feng-yonghua-design-style-factors-procedure-134
+  sub: research_method
+  desc: 比對風格背景、思潮與案例，作跨學科詮釋
+  core:
+  - - 原文别名
+    - 历史诠释法
+  - - 报告判定
+    - procedure（research_method）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - procedure
+  - research_method
+  src:
+  - - 65
+    - 65
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: 2006-feng-yonghua-design-style-factors-procedure-135
+  title: 內容分析法／比較研究法（2006-feng-yonghua-design-style-factors-procedure-135）
+  en: 2006-feng-yonghua-design-style-factors-procedure-135
+  sub: research_method
+  desc: 以作品本身判定價值，比較研究
+  core:
+  - - 原文别名
+    - 内容分析法／比较研究法
+  - - 报告判定
+    - procedure（research_method）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - procedure
+  - research_method
+  src:
+  - - 67
+    - 67
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: 2006-feng-yonghua-design-style-factors-procedure-136
+  title: 年代編列法／風格編列法（2006-feng-yonghua-design-style-factors-procedure-136）
+  en: 2006-feng-yonghua-design-style-factors-procedure-136
+  sub: research_method
+  desc: 以歷時性心態縱向理解風格
+  core:
+  - - 原文别名
+    - 年代编列法／风格编列法
+  - - 报告判定
+    - procedure（research_method）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - procedure
+  - research_method
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: 2006-feng-yonghua-design-style-factors-procedure-137
+  title: 綜合比對法（2006-feng-yonghua-design-style-factors-procedure-137）
+  en: 2006-feng-yonghua-design-style-factors-procedure-137
+  sub: research_method
+  desc: 綜合比對社會、政治等設計現象
+  core:
+  - - 原文别名
+    - 综合比对法
+  - - 报告判定
+    - procedure（research_method）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - procedure
+  - research_method
+  src:
+  - - 69
+    - 69
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-7
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: psychoanalysis
+  title: 精神分析（psychoanalysis）
+  en: psychoanalysis
+  sub: analysis_method
+  desc: 佛洛伊德用以進行歷史研究的方法
+  core:
+  - - 原文别名
+    - psychoanalysis
+  - - 报告判定
+    - procedure（analysis_method）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - procedure
+  - analysis_method
+  src:
+  - - 27
+    - 27
+  - - 43
+    - 43
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: wwi
+  title: 第一次世界大戰（WWI）
+  en: WWI
+  sub: war
+  desc: 1914—1918；現代主義設計狂飆期背景
+  core:
+  - - 原文别名
+    - 第一次世界人战／WWI
+  - - 报告判定
+    - event（war）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - war
+  src:
+  - - 166
+    - 166
+  - - 168
+    - 168
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: world-war-ii
+  title: 第二次世界大戰（WWII）
+  en: WWII
+  sub: war
+  desc: 1939—1945；戰後抽象主義延續背景
+  core:
+  - - 原文别名
+    - 二次世界人战／WWII
+  - - 报告判定
+    - event（war）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - war
+  src:
+  - - 166
+    - 166
+  - - 168
+    - 168
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-141
+  title: 西班牙內戰（2006-feng-yonghua-design-style-factors-event-141）
+  en: 2006-feng-yonghua-design-style-factors-event-141
+  sub: war
+  desc: 1930 年代西班牙戰爭
+  core:
+  - - 原文别名
+    - 西班牙内战
+  - - 报告判定
+    - event（war）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - war
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-142
+  title: 中國內戰（2006-feng-yonghua-design-style-factors-event-142）
+  en: 2006-feng-yonghua-design-style-factors-event-142
+  sub: war
+  desc: 1940 年代中國內部戰爭
+  core:
+  - - 原文别名
+    - 中国内战
+  - - 报告判定
+    - event（war）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - war
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-143
+  title: 明治維新（2006-feng-yonghua-design-style-factors-event-143）
+  en: 2006-feng-yonghua-design-style-factors-event-143
+  sub: campaign
+  desc: 日本成為亞洲首強的轉折
+  core:
+  - - 原文别名
+    - 明治维新
+  - - 报告判定
+    - event（campaign）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - campaign
+  src:
+  - - 197
+    - 197
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-144
+  title: 馬丁·路德宗教革命（2006-feng-yonghua-design-style-factors-event-144）
+  en: 2006-feng-yonghua-design-style-factors-event-144
+  sub: revolution
+  desc: 16 世紀宗教改革；費弗爾以集體心態重釋
+  core:
+  - - 原文别名
+    - 宗教革命
+  - - 报告判定
+    - event（revolution）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - revolution
+  src:
+  - - 31
+    - 31
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-145
+  title: 1871 年芝加哥大火（2006-feng-yonghua-design-style-factors-event-145）
+  en: 2006-feng-yonghua-design-style-factors-event-145
+  sub: crisis
+  desc: 木構建築焚毀，促成鋼鐵摩天大樓
+  core:
+  - - 原文别名
+    - 1871年美国芝加哥一场大火
+  - - 报告判定
+    - event（crisis）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - crisis
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-146
+  title: 1929 年股市崩盤／經濟恐慌（2006-feng-yonghua-design-style-factors-event-146）
+  en: 2006-feng-yonghua-design-style-factors-event-146
+  sub: crisis
+  desc: 表 1 所載全球經濟恐慌
+  core:
+  - - 原文别名
+    - 股市崩盘／经济恐慌
+  - - 报告判定
+    - event（crisis）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - crisis
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-147
+  title: 蘇聯解體（2006-feng-yonghua-design-style-factors-event-147）
+  en: 2006-feng-yonghua-design-style-factors-event-147
+  sub: dissolution
+  desc: 1990 年代政權解體
+  core:
+  - - 原文别名
+    - 苏联解体
+  - - 报告判定
+    - event（dissolution）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - dissolution
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-148
+  title: 德國統一（2006-feng-yonghua-design-style-factors-event-148）
+  en: 2006-feng-yonghua-design-style-factors-event-148
+  sub: founding／other
+  desc: 1990 年代兩德統一
+  core:
+  - - 原文别名
+    - 德国统一
+  - - 报告判定
+    - event（founding／other）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - founding／other
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2006-feng-yonghua-design-style-factors-event-149
+  title: 波斯戰爭（2006-feng-yonghua-design-style-factors-event-149）
+  en: 2006-feng-yonghua-design-style-factors-event-149
+  sub: war
+  desc: 希臘古典風格成熟前的戰爭
+  core:
+  - - 原文别名
+    - 波斯战争
+  - - 报告判定
+    - event（war）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - event
+  - war
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2006-feng-yonghua-design-style-factors-period-150
+  title: 新石器時期（2006-feng-yonghua-design-style-factors-period-150）
+  en: 2006-feng-yonghua-design-style-factors-period-150
+  sub: era
+  desc: 中國新石器陶瓶魚形紋樣時代
+  core:
+  - - 原文别名
+    - 新石器时期
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 115
+    - 115
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: middle-ages
+  title: 中世紀（Middle Ages）
+  en: Middle Ages
+  sub: era
+  desc: 哥德風格與陽柔設計期
+  core:
+  - - 原文别名
+    - Middle Ages
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 77
+    - 77
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: renaissance
+  title: 文藝復興（Renaissance）
+  en: Renaissance
+  sub: era
+  desc: 15 世紀古典形式復興；風格周期節點
+  core:
+  - - 原文别名
+    - Renaissance
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 79
+    - 79
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: industrial-revolution
+  title: 工業革命（Industrial Revolution）
+  en: Industrial Revolution
+  sub: era
+  desc: 鋼鐵時代、芝加哥學派興起的時代背景
+  core:
+  - - 原文别名
+    - Industrial Revolution
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 209
+    - 209
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 10 世紀（th century）
+  en: th century
+  sub: era
+  desc: 奧圖大帝恢復古典形式
+  core:
+  - - 原文别名
+    - 10th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 16 世紀（th century）
+  en: th century
+  sub: era
+  desc: 風格概念逐漸為人認知
+  core:
+  - - 原文别名
+    - 16th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 17 世紀（th century）
+  en: th century
+  sub: era
+  desc: 「應用藝術」詞彙出現
+  core:
+  - - 原文别名
+    - 17th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 18 世紀（th century）
+  en: th century
+  sub: era
+  desc: 風格概念定義成形；中國风尚
+  core:
+  - - 原文别名
+    - 18th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 79
+    - 79
+  - - 186
+    - 186
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 19 世紀（th century）
+  en: th century
+  sub: era
+  desc: 風格概念成為藝術史中心概念
+  core:
+  - - 原文别名
+    - 19th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 27
+    - 27
+  - - 77
+    - 77
+  - - 79
+    - 79
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 20 世紀（th century）
+  en: th century
+  sub: era
+  desc: 現代主義、後現代設計的主要世紀
+  core:
+  - - 原文别名
+    - 20th century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 39
+    - 39
+  - - 161
+    - 161
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: st-century
+  title: 21 世紀初（st century）
+  en: st century
+  sub: era
+  desc: 本文預測新風格出現的時期
+  core:
+  - - 原文别名
+    - 21st century
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 17
+    - 17
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2006-feng-yonghua-design-style-factors-period-161
+  title: 1920、30 年代（2006-feng-yonghua-design-style-factors-period-161）
+  en: 2006-feng-yonghua-design-style-factors-period-161
+  sub: era
+  desc: 裝飾藝術在美、法興起
+  core:
+  - - 原文别名
+    - 1920s–1930s
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2006-feng-yonghua-design-style-factors-period-162
+  title: 1945～52 年（2006-feng-yonghua-design-style-factors-period-162）
+  en: 2006-feng-yonghua-design-style-factors-period-162
+  sub: era
+  desc: 戰後抽象與具象藝術對壘
+  core:
+  - - 原文别名
+    - 1945–1952
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2006-feng-yonghua-design-style-factors-period-163
+  title: 1990 年代（2006-feng-yonghua-design-style-factors-period-163）
+  en: 2006-feng-yonghua-design-style-factors-period-163
+  sub: era
+  desc: 蘇聯解體、德國統一、解構主義建築
+  core:
+  - - 原文别名
+    - 1990s
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - period
+  - era
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: modernism
+  title: 現代主義（Modernism）
+  en: Modernism
+  sub: design_movement
+  desc: 20 世紀主導設計運動；派文斯納理想
+  core:
+  - - 原文别名
+    - Modernism
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - design_movement
+  src:
+  - - 25
+    - 25
+  - - 103
+    - 103
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: postmodernism
+  title: 後現代主義／後現代風格（Postmodernism）
+  en: Postmodernism
+  sub: design_movement
+  desc: 對現代主義的反動；拼貼、挪用
+  core:
+  - - 原文别名
+    - Postmodernism
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - design_movement
+  src:
+  - - 17
+    - 17
+  - - 105
+    - 105
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: international-style
+  title: 國際風格（International Style）
+  en: International Style
+  sub: style
+  desc: 現代主義最壯闊的風格形式
+  core:
+  - - 原文别名
+    - International Style
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 105
+    - 105
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: arts-and-crafts
+  title: 美術與工藝運動（Arts and Crafts）
+  en: Arts and Crafts
+  sub: design_movement
+  desc: 莫里斯、拉斯金帶動的裝飾風格運動
+  core:
+  - - 原文别名
+    - 美术与工艺运动／Arts and Crafts
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - design_movement
+  src:
+  - - 103
+    - 103
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: art-nouveau
+  title: 新藝術（Art Nouveau）
+  en: Art Nouveau
+  sub: design_movement
+  desc: 19 世紀末國際風格運動
+  core:
+  - - 原文别名
+    - Art Nouveau
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - design_movement
+  src:
+  - - 85
+    - 85
+  - - 131
+    - 131
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: art-deco-3
+  title: 裝飾藝術（Art Deco）
+  en: Art Deco
+  sub: style
+  desc: 1920、30 年代繁複裝飾風格
+  core:
+  - - 原文别名
+    - Art Deco
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 131
+    - 131
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: de-stijl
+  title: 風格派（De Stijl）
+  en: De Stijl
+  sub: design_movement
+  desc: 荷蘭現代主義運動
+  core:
+  - - 原文别名
+    - De Stijl
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - design_movement
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: neoclassicism
+  title: 新古典主義（Neoclassicism）
+  en: Neoclassicism
+  sub: style
+  desc: 拿破崙贊助下的古典復興
+  core:
+  - - 原文别名
+    - Neoclassicism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 127
+    - 127
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: classical-style
+  title: 古典風格（classical style）
+  en: classical style
+  sub: style
+  desc: 希臘、羅馬古典形式；周期性回返
+  core:
+  - - 原文别名
+    - 希臘、羅馬風格／classical style
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 127
+    - 127
+  - - 137
+    - 137
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: romanesque
+  title: 羅馬式風格（Romanesque）
+  en: Romanesque
+  sub: style
+  desc: 10 世紀奧圖大帝恢復的古典形式
+  core:
+  - - 原文别名
+    - Romanesque
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: renaissance-style
+  title: 文藝復興風格（Renaissance style）
+  en: Renaissance style
+  sub: style
+  desc: 1495—1525 年義大利文藝復興風格
+  core:
+  - - 原文别名
+    - Renaissance style
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: victorian-style
+  title: 維多利亞風格（Victorian style）
+  en: Victorian style
+  sub: style
+  desc: 1820—1901 年英國主導風格
+  core:
+  - - 原文别名
+    - Victorian style
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 209
+    - 209
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: baroque
+  title: 巴洛克（Baroque）
+  en: Baroque
+  sub: style
+  desc: 17 世紀全面性風格
+  core:
+  - - 原文别名
+    - Baroque
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 77
+    - 77
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: rococo
+  title: 洛可可（Rococo）
+  en: Rococo
+  sub: style
+  desc: 18 世紀裝飾風格
+  core:
+  - - 原文别名
+    - Rococo
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: gothic-2
+  title: 哥德風格（Gothic）
+  en: Gothic
+  sub: style
+  desc: 中世紀建築與書刊設計風格
+  core:
+  - - 原文别名
+    - Gothic
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 77
+    - 77
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: mannerism
+  title: 矯飾主義（Mannerism）
+  en: Mannerism
+  sub: style
+  desc: 文藝復興之後的矯揉風格
+  core:
+  - - 原文别名
+    - Mannerism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 127
+    - 127
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: romantic-movement
+  title: 浪漫主義（Romanticism）
+  en: Romanticism
+  sub: style
+  desc: 19 世紀對中世紀的嚮往
+  core:
+  - - 原文别名
+    - Romanticism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 77
+    - 77
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: cubism
+  title: 立體主義（Cubism）
+  en: Cubism
+  sub: avant_garde
+  desc: 20 世紀初藝術運動；影響現代設計
+  core:
+  - - 原文别名
+    - Cubism
+  - - 报告判定
+    - movement（avant_garde）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - avant_garde
+  src:
+  - - 75
+    - 75
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: pop-art
+  title: 普普藝術（Pop Art）
+  en: Pop Art
+  sub: avant_garde
+  desc: 影響後現代設計的藝術運動
+  core:
+  - - 原文别名
+    - Pop Art
+  - - 报告判定
+    - movement（avant_garde）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - avant_garde
+  src:
+  - - 75
+    - 75
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: futurism-2
+  title: 未來主義（Futurism）
+  en: Futurism
+  sub: avant_garde
+  desc: 20 世紀初先鋒運動
+  core:
+  - - 原文别名
+    - Futurism
+  - - 报告判定
+    - movement（avant_garde）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - avant_garde
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: fauvism
+  title: 野獸派（Fauvism）
+  en: Fauvism
+  sub: avant_garde
+  desc: 20 世紀初藝術流派
+  core:
+  - - 原文别名
+    - Fauvism
+  - - 报告判定
+    - movement（avant_garde）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - avant_garde
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: dadaism
+  title: 達達主義（Dadaism）
+  en: Dadaism
+  sub: avant_garde
+  desc: 20 世紀初反藝術運動
+  core:
+  - - 原文别名
+    - Dadaism／原文「逢逢主义」
+  - - 报告判定
+    - movement（avant_garde）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - avant_garde
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: abstractionism
+  title: 抽象主義（Abstractionism）
+  en: Abstractionism
+  sub: style
+  desc: 戰後抽象藝術設計潮流
+  core:
+  - - 原文别名
+    - Abstractionism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 131
+    - 131
+  - - 137
+    - 137
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: minimalism
+  title: 極簡主義（Minimalism）
+  en: Minimalism
+  sub: style
+  desc: 1960 年代簡約風格
+  core:
+  - - 原文别名
+    - Minimalism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: deconstructivism
+  title: 解構主義（Deconstructivism）
+  en: Deconstructivism
+  sub: style
+  desc: 1990 年代建築風格
+  core:
+  - - 原文别名
+    - Deconstructivism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 166
+    - 166
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: impressionism
+  title: 印象主義（Impressionism）
+  en: Impressionism
+  sub: style
+  desc: 受日本风尚影響的藝術流派
+  core:
+  - - 原文别名
+    - Impressionism
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 202
+    - 202
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: chicago-school
+  title: 芝加哥學派（Chicago School）
+  en: Chicago School
+  sub: school_of_thought
+  desc: 鋼鐵時代摩天大樓建築學派
+  core:
+  - - 原文别名
+    - Chicago School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - school_of_thought
+  src:
+  - - 232
+    - 232
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-12
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: annales-school
+  title: 年鑑學派（Annales School）
+  en: Annales School
+  sub: school_of_thought
+  desc: 法國史學派；提倡總體史、心態史
+  core:
+  - - 原文别名
+    - Annales School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - school_of_thought
+  src:
+  - - 39
+    - 39
+  - - 45
+    - 45
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: ranke-school
+  title: 蘭克學派（Ranke School）
+  en: Ranke School
+  sub: school_of_thought
+  desc: 以科學性奠定西方史學典範
+  core:
+  - - 原文别名
+    - Ranke School
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - school_of_thought
+  src:
+  - - 27
+    - 27
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: new-historicism
+  title: 新歷史主義（New Historicism）
+  en: New Historicism
+  sub: school_of_thought
+  desc: 質疑設計史客觀性的理論思潮
+  core:
+  - - 原文别名
+    - New Historicism
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - school_of_thought
+  src:
+  - - 59
+    - 59
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-6
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: national-style
+  title: 民族風格（national style）
+  en: national style
+  sub: style
+  desc: 民族氣質與精神的表現
+  core:
+  - - 原文别名
+    - national style
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 85
+    - 85
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-8
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: machine-aesthetics-2
+  title: 現代主義機械美學（machine aesthetics）
+  en: machine aesthetics
+  sub: style
+  desc: 一戰後德國現代主義的造形取向
+  core:
+  - - 原文别名
+    - machine aesthetics
+  - - 报告判定
+    - movement（style）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - movement
+  - style
+  src:
+  - - 127
+    - 127
+  - - 180
+    - 180
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: genre
+  slug: manifesto
+  title: 宣言（manifesto）
+  en: manifesto
+  sub: manifesto
+  desc: 促成現代主義設計風格的文本體裁
+  core:
+  - - 原文别名
+    - manifesto
+  - - 报告判定
+    - genre（manifesto）
+  - - 章节
+    - 第5章 「設計風格」形成因素之研究
+  tags:
+  - 第5章
+  - genre
+  - manifesto
+  src:
+  - - 103
+    - 103
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-10
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文

@@ -9,6 +9,7 @@ tags:
 - 第6章
 - publication
 - manifesto
+- 第2章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 111-113）
@@ -45,14 +46,49 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 27-27）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 33-33）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 37-37）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 47-47）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 57-57）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -68,7 +104,7 @@ relations:
   relation_type: created_by
   note: 宣言作者
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 包豪斯建校宣言
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -99,7 +135,7 @@ name_zh: 包豪斯宣言
 ## 相关知识元
 
 - [沃尔特·格罗皮乌斯（Walter Gropius）](../persons/walter-gropius.md)（创作者：宣言作者）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：包豪斯建校宣言）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：包豪斯建校宣言）
 
 ## 验证状态
 
@@ -113,3 +149,4 @@ name_zh: 包豪斯宣言
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
 5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+10. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。

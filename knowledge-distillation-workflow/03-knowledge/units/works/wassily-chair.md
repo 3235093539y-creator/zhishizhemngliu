@@ -2,10 +2,13 @@
 title: 瓦西里椅（Wassily Chair）
 name_en: Wassily Chair
 type: work
-sub_type: "furniture"
+sub_type: furniture
 tags:
 - 钢管家具
 - 包豪斯
+- 第4章
+- work
+- furniture
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 239-241）
@@ -21,14 +24,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md
     chapter_id: ch21-weimar
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 730-730）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 739-739）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -36,6 +53,8 @@ primary_theme: E.1
 role_in_theme: key_work
 topic_memberships:
 - topic: topics/design-under-political-economy.md
+  role: key_work
+- topic: topics/industrial-production-and-craft.md
   role: key_work
 relations:
 - target: persons/marcel-breuer.md
@@ -72,9 +91,8 @@ name_zh: 瓦西里椅
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_work
-- topic_memberships: topics/design-under-political-economy.md（key_work）
-- scope_note: 详见 frontmatter hierarchy_scope_note
-
+- topic_memberships: topics/design-under-political-economy.md（key_work）；topics/industrial-production-and-craft.md（key_work）
+- scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
 - [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（创作者：1925年设计）
@@ -92,3 +110,4 @@ name_zh: 瓦西里椅
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
+4. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

@@ -16,13 +16,13 @@ sources:
     chapter_id: ch13-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-30'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: Durand
 language_original: en
 name_zh: 杜兰德公司
 translation_status: source_established
+disambiguation: 同名异指：本卡为 杜兰德公司（Durand）；同组另有 durand-2（杜杭（Durand）），不是同一对象。
 ---
 
 ## 描述

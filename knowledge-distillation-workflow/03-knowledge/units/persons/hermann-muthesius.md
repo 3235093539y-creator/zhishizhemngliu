@@ -18,6 +18,7 @@ tags:
 - official
 - 第33篇
 - 第46篇
+- 第2章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 127-141）
@@ -96,14 +97,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 35-35）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 173-173）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 11
+source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -175,3 +190,4 @@ aliases:
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
 8. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 11. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+13. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。

@@ -30,6 +30,10 @@ tags:
 - 第28篇
 - 第46篇
 - 第49篇
+- architect/educator
+- 第2章
+- 第3章
+- 第4章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第21章 魏玛德国。
   location: 第21章 魏玛德国（行 23-23）
@@ -269,14 +273,84 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+  location: 包豪斯視覺設計在台灣的延續和交融（行 23-60）
+  evidence_ref:
+    doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    source_file: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+    chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 23-39）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 45-47）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 89-91）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 104-104）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+  location: 回首包豪斯教育理念，展望臺灣工藝發展（行 137-137）
+  evidence_ref:
+    doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+    chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 27-27）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 91-91）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 734-734）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 743-743）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 34
+source_count: 44
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 12
+version: 16
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -288,7 +362,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 首任校长（1919—1928）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -369,7 +443,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：首任校长（1919—1928））
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：首任校长（1919—1928））
 - [德意志制造联盟（Deutscher Werkbund）](../institutions/deutscher-werkbund.md)（成员：制造联盟成员，与陶特同为激进派）
 - [Isokon 有限责任公司（Isokon Ltd.）](../institutions/isokon.md)（相关机构：迁英后成为 Isokon 设计方向的实际控制者）
 - [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（相关人物：推荐布鲁尔出任 Isokon 首席设计师）
@@ -394,3 +468,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 20. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 29. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 33. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+35. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
+40. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+42. 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+44. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

@@ -2,7 +2,7 @@
 title: 女性主义（feminism）
 name_en: feminism
 type: movement
-sub_type: ideology，候选
+sub_type: ideology，候选+term
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
@@ -12,6 +12,7 @@ tags:
 - ideology
 - 第36篇
 - school_of_thought
+- 第3章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 111-111）
@@ -34,14 +35,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 53-53）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
+- citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+  location: 設計史的再思考（行 121-121）
+  evidence_ref:
+    doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+    chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -58,11 +73,12 @@ name_zh: 女性主义
 translation_status: source_established
 aliases:
 - feminism
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-分析与批判父权制的方法
+80 年代思潮与设计史研究取向
 
 ## 核心内容
 
@@ -75,6 +91,18 @@ aliases:
 - **原文别名**: feminism
 - **报告判定**: term（ideology）
 - **章节**: 第36篇 父权制的产物：一种关于妇女和设计的女性主义分析
+- **原文别名**: feminist scholarship; feminist scholars
+- **报告判定**: movement（ideology，候选）
+- **来源**: 正文 L111
+- **原文别名**: feminist scholarship; feminist scholars
+- **报告判定**: movement（ideology，候选）
+- **来源**: 正文 L111
+- **原文别名**: feminism
+- **报告判定**: term（ideology）
+- **章节**: 第36篇 父权制的产物：一种关于妇女和设计的女性主义分析
+- **原文别名**: 女性主义；feminism；女性主义取向
+- **报告判定**: term（ideology / approach）
+- **章节**: 第3章 設計史的再思考
 
 ## 在层级体系中的位置
 

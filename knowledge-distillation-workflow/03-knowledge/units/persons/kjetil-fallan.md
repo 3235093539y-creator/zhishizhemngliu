@@ -11,6 +11,8 @@ tags:
 - 设计美学（Aesthetics）
 - 设计史四十年导论（Introduction to Design History at 40）
 - 学者
+- 第6章
+- 设计史家
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -137,14 +139,21 @@ sources:
     source_file: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 56-56）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 17
+source_count: 18
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -169,6 +178,14 @@ relations:
   note: '反向：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan）'
   evidence: Fallan 编
   evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/design-history-2.md
+  relation_type: author_of
+  note: 反向：《Design History—Understanding Theory and Method》 → 谢蒂尔·法伦（Kjetil Fallan）
+  evidence: Fallan 2010 设计史方法论专著
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -202,6 +219,7 @@ translation_status: source_established
 
 - [designing-worlds](../publications/designing-worlds.md)（author_of：反向：《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan））
 - [scandinavian-design](../publications/scandinavian-design.md)（author_of：反向：《Scandinavian Design: Alternative Histories》 → 谢蒂尔·法伦（Kjetil Fallan））
+- [design-history-2](../publications/design-history-2.md)（author_of：反向：《Design History—Understanding Theory and Method》 → 谢蒂尔·法伦（Kjetil Fallan））
 
 ## 验证状态
 
@@ -216,3 +234,4 @@ translation_status: source_established
 11. Grace Lees-Maffei, "Design History: The State of the Art," caa.reviews, November 16, 2016.，设计史：学科现状（Design History：The State of the Art）。
 14. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
 17. Grace Lees-Maffei, "Introduction: Design History at 40," Writing Visual Culture 8 (2017).，设计史四十年导论（Introduction to Design History at 40）。
+18. 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。

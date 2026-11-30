@@ -10,6 +10,8 @@ tags:
 - 第14章
 - place
 - other
+- 第4章
+- country
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
   location: 第31章 英联邦国家：加拿大、澳大利亚和新西兰（行 7-19）
@@ -25,14 +27,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 1928-1928）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -85,7 +94,6 @@ aliases:
 - role_in_theme: geographical_context
 - topic_memberships: topics/design-under-political-economy.md（geographical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [加拿大太平洋铁路公司（Canadian Pacific Railway）](../institutions/canadian-pacific-railway.md)（包含：横贯东西的私人铁路干线，塑造了全国运输与宣传体系）
@@ -106,3 +114,4 @@ aliases:
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第31章 英联邦国家：加拿大、澳大利亚和新西兰。
+3. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。

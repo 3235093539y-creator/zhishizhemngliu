@@ -368,3 +368,38 @@
 - **结果**：KU 11,686→11,642；`cross_type_same_name` 166→124；缺消歧 0；关系 26,558→26,462；孤立 0。
 - **验证**：`duplicate_titles` 0；字段/层级/关系审计 0；`pre_commit_check` 0。
 - **报告**：`04-processing/reports/fuzzy-boundary-cleanup-2026-11-30.md`。
+
+## v10.6 新增六篇设计史文献分类（2026-11-30）
+
+- **来源**：6 篇台湾设计史/设计研究文献（2019 包豪斯视觉、2021 包豪斯工艺、1997 设计史再思考、2020 Open Arts Journal Issue 9、2006 设计风格成因、2016 设计文化）；registry 累计 53 条。
+- **分类**：6 篇并行分类，每篇 17 类；合计 **1,526 条候选**。
+- **工具**：`05-scripts/merge_new_papers_classification.py`。
+- **验证**：6/6 section 6 列、来源 `正文 Lx-Ly` 且落在源文件行内；同篇零重复；未写 KU。
+- **报告**：`04-processing/reports/10-六篇设计史文献-十七类知识元分类.md`、`11-六篇设计史文献-跨篇索引.md`。
+
+## v10.7 知识蒸馏 Batch D10：六篇台湾设计史文献（2026-11-30）
+
+- **来源**：6 篇台湾设计史/设计研究文献；分类 1,526 条候选。
+- **写回**：1,185 新建、339 合并；KU 11,642→12,820。
+- **清理**：写回后合并 7 组、补 6 个 name_en、补 51 张 disambiguation；`duplicate_titles` 0。
+- **关系**：relation-index 26,462→28,842（主要为新增卡 member_of）；孤立 0。
+- **验证**：6/6 处理包 valid；字段/层级/关系审计 0；`pre_commit_check` 0。
+- **报告**：`04-processing/reports/distill-batch-10.md`。
+
+## v10.8 关系 Batch R8：D10 新增 KU（2026-11-30）
+
+- **候选**：描述 47 + 来源段落 12 = 59。
+- **复核**：42 通过、17 拒绝；写回 84 条边（42 对 + inverse）。
+- **类型**：authored_by 26、created_by 9、introduced_by 5、published_by 2。
+- **库状态**：relation-index 28,842→28,926；explicit 2,153→2,237；孤立 0。
+- **验证**：关系一致 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/relation-batch-08.md`。
+
+## v10.9 外部权威关系补证 A1（2026-11-30）
+
+- **Wikidata**：API 恢复；扫描 D10 100 个 person/institution/publication/work，P108/P69/P50/P170/P276/P361/P155/P156 → 3 条 `associated_institution`。
+- **LCNAF**：suggest2/MADS 可用；扫描 30 个机构，`associatedLocale`/`hasEarlierEstablishedForm` 可用关系 0 条。
+- **库状态**：relation-index 28,926→28,929；explicit 2,237→2,240；孤立 0。
+- **验证**：关系一致 0；`pre_commit_check` 0。
+- **限制**：D10 人物多为台湾/中文语境，Wikidata 条目或目标 KU 映射不足；300 人批量因串行过慢中止。
+- **报告**：`04-processing/reports/authority-batch-01.md`。

@@ -48,13 +48,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-30'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -69,6 +69,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: architecture
 name_zh: 建筑学
 translation_status: source_established
+disambiguation: 同名异指：本卡为 建筑学（architecture）；同组另有 architecture-2（《建筑：19 与 20 世纪》（Architecture）），不是同一对象。
 ---
 
 ## 描述

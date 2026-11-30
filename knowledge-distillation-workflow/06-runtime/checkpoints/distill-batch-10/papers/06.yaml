@@ -1,0 +1,5410 @@
+meta:
+  doc_id: 2016-weng-zhuzhong-design-culture
+  volume: 1
+  chapter_no: 0
+  chapter_zh: 從設計史跨界書寫探究設計文化研究
+  pkg_file: 2016-weng-zhuzhong-design-culture.md
+  file_prefix: book
+  citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。
+  acceptance_note: 由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - 6
+  - '# 从设计史跨界书写探究设计文化研究'
+- - 14
+  - '## 摘 要'
+- - 20
+  - '## 一、前言'
+- - 35
+  - '## 二、与文化研究进行视域融合'
+- - 51
+  - '## 三、转变中的人类学研究，与设计史产生交集'
+- - 65
+  - '## 四、有系统的引进「科技与社会研究」'
+- - 81
+  - '## 五、超越视觉文化'
+- - 130
+  - '## 六、设计文化研究的浮显'
+- - 147
+  - '## 七、设计文化研究的现实意识'
+- - 161
+  - '## 注释'
+- - 251
+  - '## 参考文献'
+- - null
+  - '## Abstract'
+semantic_units:
+- id: su-1
+  blocks:
+  - book-b01
+  - book-b02
+  summary: 自动压缩：# 从设计史跨界书写探究设计文化研究；## 摘 要。# 从设计史跨界书写探究设计文化研究 翁注重
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-2
+  blocks:
+  - book-b03
+  - book-b04
+  summary: 自动压缩：## 一、前言；## 二、与文化研究进行视域融合。## 一、前言 由英国 Brighton 大学首席研究员（principal research fellow）Guy Julier 教授撰写的 The culture of design（中译《设计的文化》）在 年发行初版后， 年旋即印行第
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-3
+  blocks:
+  - book-b05
+  - book-b06
+  summary: 自动压缩：## 三、转变中的人类学研究，与设计史产生交集；## 四、有系统的引进「科技与社会研究」。## 三、转变中的人类学研究，与设计史产生交集 人类学以原初社会作为研究线索，建立我们溯源人类社会的参考。相较于此，设计史主要关注当代社会—至少是工业革命后，有关物质造创的知识活动。虽然人类学和设计史的旨趣，可以在人工造物（artifici
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-4
+  blocks:
+  - book-b07
+  - book-b08
+  summary: 自动压缩：## 五、超越视觉文化；## 六、设计文化研究的浮显。## 五、超越视觉文化 原先「设计文化」只是出现于不同语境，偶被提及、定义不清的名词。但如果要作为一学术范畴特定、议题明确的研究领域，显然问题重重。对此，Julier的参考对象除了「物质文化」外，便是在学术领域已经卓然有成的「视觉文化」（v
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-5
+  blocks:
+  - book-b09
+  - book-b10
+  summary: 自动压缩：## 七、设计文化研究的现实意识；## 注释。## 七、设计文化研究的现实意识 现实上，随著制造业的消失及政府财务危机，文化越来越成为都市中的一项产业；文化消费与文化工业成了城市「象征性经济」（symbolic economy）的来源，生产各式各样的象征及空间（Zukin, 1995）
+  uncertainty: 自动生成，未经逐段语义复读
+- id: su-6
+  blocks:
+  - book-b11
+  - book-b12
+  summary: '自动压缩：## 参考文献；## Abstract。## 参考文献 1. Attfield, J. (2000). Wild things: The material culture of everyday life. Oxford, England: Berg.'
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: ju-joan-wong
+  title: 翁注重（Ju-Joan Wong）
+  en: Ju-Joan Wong
+  sub: 作者／学者
+  desc: 本篇作者，国立云林科技大学工业设计系；文中自述其设计史研究脉络
+  core:
+  - - 原文别名
+    - Ju-Joan Wong；Wong, J. J.；wongjj@yuntech.edu.tw
+  - - 报告判定
+    - person（作者／学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 作者／学者
+  src:
+  - - 3
+    - 3
+  - - 5
+    - 5
+  - - 13
+    - 13
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: guy-julier
+  title: 盖伊·朱利尔（Guy Julier）
+  en: Guy Julier
+  sub: 学者／理论家
+  desc: 英国布莱顿大学首席研究员、设计史学者；《设计的文化》作者，设计文化研究倡议者
+  core:
+  - - 原文别名
+    - Guy Julier；Julie（原文误写）
+  - - 报告判定
+    - person（学者／理论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者／理论家
+  src:
+  - - 17
+    - 17
+  - - 68
+    - 68
+  - - 76
+    - 76
+  - - 84
+    - 84
+  - - 109
+    - 109
+  - - 125
+    - 125
+  - - 146
+    - 146
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: richard-johnson
+  title: 理查德·约翰逊（Richard Johnson）
+  en: Richard Johnson
+  sub: 学者／理论家
+  desc: 伯明罕当代文化研究中心第三任主任，文化研究学者
+  core:
+  - - 原文别名
+    - Richard Johnson
+  - - 报告判定
+    - person（学者／理论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者／理论家
+  src:
+  - - 23
+    - 23
+  - - 32
+    - 32
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: raymond-loewy
+  title: 雷蒙德·罗维（Raymond Loewy）
+  en: Raymond Loewy
+  sub: 设计师
+  desc: 美国第一代工业设计师
+  core:
+  - - 原文别名
+    - Raymond Loewy
+  - - 报告判定
+    - person（设计师）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计师
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: adrian-forty
+  title: 阿德里安·福蒂（Adrian Forty）
+  en: Adrian Forty
+  sub: 设计史家
+  desc: 设计史家，主张设计史与社会史结合
+  core:
+  - - 原文别名
+    - Adrian Forty；Andrian Forty；安得列‧霍梯
+  - - 报告判定
+    - person（设计史家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计史家
+  src:
+  - - 25
+    - 25
+  - - 48
+    - 48
+  - - 50
+    - 50
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: dick-hebdige
+  title: 迪克·赫布迪奇（Dick Hebdige）
+  en: Dick Hebdige
+  sub: 学者／理论家
+  desc: 文化研究学者，以速克达分析物件意义
+  core:
+  - - 原文别名
+    - Dick Hebdige；Hebdige
+  - - 报告判定
+    - person（学者／理论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者／理论家
+  src:
+  - - 27
+    - 27
+  - - 129
+    - 129
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: paul-du-gay
+  title: 保罗·杜盖（Paul du Gay）
+  en: Paul du Gay
+  sub: 学者／理论家
+  desc: 文化研究学者，文化回路发展者
+  core:
+  - - 原文别名
+    - Paul du Gay；du Gay
+  - - 报告判定
+    - person（学者／理论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者／理论家
+  src:
+  - - 27
+    - 27
+  - - 30
+    - 30
+  - - 32
+    - 32
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: john-walker
+  title: 约翰·沃克（John Walker）
+  en: John Walker
+  sub: 设计史家
+  desc: 设计史家、设计史学史学者
+  core:
+  - - 原文别名
+    - John Walker；约翰‧沃克
+  - - 报告判定
+    - person（设计史家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计史家
+  src:
+  - - 34
+    - 34
+  - - 40
+    - 40
+  - - 127
+    - 127
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: daniel-miller
+  title: 丹尼尔·米勒（Daniel Miller）
+  en: Daniel Miller
+  sub: 人类学家
+  desc: 文化人类学家，物质文化研究
+  core:
+  - - 原文别名
+    - Daniel Miller；DanieMiller（原文连写）
+  - - 报告判定
+    - person（人类学家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 人类学家
+  src:
+  - - 40
+    - 40
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: judy-attfield
+  title: 朱迪·阿特菲尔德（Judy Attfield）
+  en: Judy Attfield
+  sub: 设计史家
+  desc: 设计史家，物质文化研究
+  core:
+  - - 原文别名
+    - Judy Attfield；Attfield
+  - - 报告判定
+    - person（设计史家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计史家
+  src:
+  - - 40
+    - 40
+  - - 88
+    - 88
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: klaus-krippendorff
+  title: 克劳斯·克里彭多夫（Klaus Krippendorff）
+  en: Klaus Krippendorff
+  sub: 学者
+  desc: 产品语意学倡导者
+  core:
+  - - 原文别名
+    - Klaus Krippendorff；克勞思‧克瑞平朵夫
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 42
+    - 42
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: langdon-winner
+  title: 兰登·温纳（Langdon Winner）
+  en: Langdon Winner
+  sub: 学者
+  desc: STS 学者，提出政治人因
+  core:
+  - - 原文别名
+    - Langdon Winner；Winner
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 54
+    - 54
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: ruth-schwartz-cowan
+  title: 露丝·施瓦茨·考恩（Ruth Schwartz Cowan）
+  en: Ruth Schwartz Cowan
+  sub: 历史学家
+  desc: 科技史家，家用科技研究
+  core:
+  - - 原文别名
+    - Ruth Schwartz Cowan；Cowan
+  - - 报告判定
+    - person（历史学家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 历史学家
+  src:
+  - - 54
+    - 54
+  - - 58
+    - 58
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: cynthia-cockburn
+  title: 辛西娅·科伯恩（Cynthia Cockburn）
+  en: Cynthia Cockburn
+  sub: 学者
+  desc: 科技与性别研究学者
+  core:
+  - - 原文别名
+    - Cynthia Cockburn；Cockburn
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 54
+    - 54
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: susan-ormrod
+  title: 苏珊·奥姆罗德（Susan Ormrod）
+  en: Susan Ormrod
+  sub: 学者
+  desc: 科技与性别研究学者
+  core:
+  - - 原文别名
+    - Susan Ormrod；Ormrod
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 54
+    - 54
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: n-whiteley
+  title: 奈杰尔·怀特利（N. Whiteley）
+  en: N. Whiteley
+  sub: 评论家
+  desc: 设计评论家，《Design for Society》作者
+  core:
+  - - 原文别名
+    - N. Whiteley；Nigel Whiteley
+  - - 报告判定
+    - person（评论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 评论家
+  src:
+  - - 54
+    - 54
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: kjetil-fallan
+  title: 谢蒂尔·法伦（Kjetil Fallan）
+  en: Kjetil Fallan
+  sub: 设计史家
+  desc: 设计史家，引介 STS 方法论
+  core:
+  - - 原文别名
+    - Kjetil Fallan；Fallan
+  - - 报告判定
+    - person（设计史家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计史家
+  src:
+  - - 56
+    - 56
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: bess-williamson
+  title: 贝丝·威廉姆森（Bess Williamson）
+  en: Bess Williamson
+  sub: 学者
+  desc: 设计史学者，援引 SCOT
+  core:
+  - - 原文别名
+    - Bess Williamson；Williamson
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 56
+    - 56
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: trevor-pinch
+  title: 特雷弗·平奇（Trevor Pinch）
+  en: Trevor Pinch
+  sub: 学者
+  desc: STS 学者，SCOT 提出者之一
+  core:
+  - - 原文别名
+    - Trevor Pinch；Pinch
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 56
+    - 56
+  - - 58
+    - 58
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: wiebe-bijker
+  title: 维贝·比克（Wiebe Bijker）
+  en: Wiebe Bijker
+  sub: 学者
+  desc: STS 学者，SCOT 提出者之一
+  core:
+  - - 原文别名
+    - Wiebe Bijker；Bijker
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 56
+    - 56
+  - - 58
+    - 58
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: prasad-boradkar
+  title: 普拉萨德·博拉德卡（Prasad Boradkar）
+  en: Prasad Boradkar
+  sub: 学者
+  desc: 亚利桑那大学工业设计系教授，“设计东西”提出者
+  core:
+  - - 原文别名
+    - Prasad Boradkar；Boradkar
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 58
+    - 58
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: victor-margolin
+  title: 维克多·马戈林（Victor Margolin）
+  en: Victor Margolin
+  sub: 学者
+  desc: 美国设计学家，提出产品氛围与社会行动
+  core:
+  - - 原文别名
+    - Victor Margolin；Margolin；Victory Margolin（原文误写）
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 64
+    - 64
+  - - 144
+    - 144
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: scott-lash
+  title: 斯科特·拉什（Scott Lash）
+  en: Scott Lash
+  sub: 学者
+  desc: 文化理论家
+  core:
+  - - 原文别名
+    - Scott Lash；Lash
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 72
+    - 72
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: frank-o-gehry
+  title: 弗兰克·盖里（Frank O. Gehry）
+  en: Frank O. Gehry
+  sub: 建筑师
+  desc: 建筑师，古根汉博物馆设计者
+  core:
+  - - 原文别名
+    - Frank O. Gehry；Gehry
+  - - 报告判定
+    - person（建筑师）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 建筑师
+  src:
+  - - 72
+    - 72
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: camiel-van-winkel
+  title: 卡米尔·范温克尔（Camiel Van Winkel）
+  en: Camiel Van Winkel
+  sub: 学者
+  desc: 视觉文化学者
+  core:
+  - - 原文别名
+    - Camiel Van Winkel
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 72
+    - 72
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: hal-foster
+  title: 哈尔·福斯特（Hal Foster）
+  en: Hal Foster
+  sub: 学者
+  desc: 视觉文化学者
+  core:
+  - - 原文别名
+    - Hal Foster
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 72
+    - 72
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: norman-bryson
+  title: 诺曼·布赖森（Norman Bryson）
+  en: Norman Bryson
+  sub: 学者
+  desc: 视觉文化学者
+  core:
+  - - 原文别名
+    - Norman Bryson
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 72
+    - 72
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: john-urry
+  title: 约翰·厄里（John Urry）
+  en: John Urry
+  sub: 学者
+  desc: 社会学家，提出观光客的凝视
+  core:
+  - - 原文别名
+    - John Urry；Urry
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 74
+    - 74
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: 2016-weng-zhuzhong-design-culture-person-029
+  title: 吴方正（2016-weng-zhuzhong-design-culture-person-029）
+  en: 2016-weng-zhuzhong-design-culture-person-029
+  sub: 学者
+  desc: 中央大学艺术学研究所教授，视觉文化研究中心筹备人员
+  core:
+  - - 原文别名
+    - 吴方正
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 78
+    - 78
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: richard-hamilton
+  title: 理查德·汉密尔顿（Richard Hamilton）
+  en: Richard Hamilton
+  sub: 艺术家
+  desc: 普普艺术家
+  core:
+  - - 原文别名
+    - Richard Hamilton
+  - - 报告判定
+    - person（艺术家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 艺术家
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: penny-sparke
+  title: 佩妮·斯帕克（Penny Sparke）
+  en: Penny Sparke
+  sub: 设计史家
+  desc: 设计史家，《An Introduction to Design and Culture》作者
+  core:
+  - - 原文别名
+    - Penny Sparke；Sparke
+  - - 报告判定
+    - person（设计史家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 设计史家
+  src:
+  - - 84
+    - 84
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: felice-hodges
+  title: 费利丝·霍奇斯（Felice Hodges）
+  en: Felice Hodges
+  sub: 编者
+  desc: 设计图集《新设计史》合编者
+  core:
+  - - 原文别名
+    - Felice Hodges
+  - - 报告判定
+    - person（编者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 编者
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: emma-dent-coad
+  title: 埃玛·登特·科德（Emma Dent Coad）
+  en: Emma Dent Coad
+  sub: 编者
+  desc: 设计图集《新设计史》合编者
+  core:
+  - - 原文别名
+    - Emma Dent Coad
+  - - 报告判定
+    - person（编者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 编者
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: anne-stone
+  title: 安妮·斯通（Anne Stone）
+  en: Anne Stone
+  sub: 编者
+  desc: 设计图集《新设计史》合编者
+  core:
+  - - 原文别名
+    - Anne Stone
+  - - 报告判定
+    - person（编者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 编者
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: hugh-aldersey-williams
+  title: 休·奥尔德西-威廉姆斯（Hugh Aldersey-Williams）
+  en: Hugh Aldersey-Williams
+  sub: 编者
+  desc: 设计图集《新设计史》合编者
+  core:
+  - - 原文别名
+    - Hugh Aldersey-Williams
+  - - 报告判定
+    - person（编者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 编者
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: w-f-haug
+  title: 沃尔夫冈·豪格（W. F. Haug）
+  en: W. F. Haug
+  sub: 评论家
+  desc: 德国设计评论家，《商品美学批判》作者
+  core:
+  - - 原文别名
+    - W. F. Haug；Haug；郝格
+  - - 报告判定
+    - person（评论家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 评论家
+  src:
+  - - 125
+    - 125
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: joseph-schumpeter
+  title: 约瑟夫·熊彼特（Joseph Schumpeter）
+  en: Joseph Schumpeter
+  sub: 经济学家
+  desc: 经济学家，提出创造性破坏
+  core:
+  - - 原文别名
+    - Joseph Schumpeter；Schumpeter
+  - - 报告判定
+    - person（经济学家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 经济学家
+  src:
+  - - 142
+    - 142
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: david-harvey
+  title: 大卫·哈维（David Harvey）
+  en: David Harvey
+  sub: 地理学家
+  desc: 马克思主义地理学家
+  core:
+  - - 原文别名
+    - David Harvey
+  - - 报告判定
+    - person（地理学家）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 地理学家
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: manuel-castells
+  title: 曼努埃尔·卡斯特尔斯（Manuel Castells）
+  en: Manuel Castells
+  sub: 学者
+  desc: 马克思主义地理学家/社会学家
+  core:
+  - - 原文别名
+    - Manuel Castells
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 144
+    - 144
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: sharon-zukin
+  title: 莎伦·祖金（Sharon Zukin）
+  en: Sharon Zukin
+  sub: 学者
+  desc: 城市社会学家，提出象征性经济
+  core:
+  - - 原文别名
+    - Sharon Zukin；Zukin
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 133
+    - 133
+  - - 144
+    - 144
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: person
+  slug: goggin
+  title: 杰拉德·戈金（Goggin）
+  en: Goggin
+  sub: 学者
+  desc: 媒介研究学者，以文化回路分析行动电话
+  core:
+  - - 原文别名
+    - Goggin, G.；Gerard Goggin
+  - - 报告判定
+    - person（学者）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - person
+  - 学者
+  src:
+  - - 32
+    - 32
+  dim: A
+  theme: A.1
+  role: key_person
+  topics:
+  - - design-history-institutionalization
+    - key_person
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: university-of-brighton
+  title: 布莱顿大学（University of Brighton）
+  en: University of Brighton
+  sub: university
+  desc: 英国大学，Julier 任首席研究员
+  core:
+  - - 原文别名
+    - University of Brighton；英国 Brighton 大学
+  - - 报告判定
+    - institution（university）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - university
+  src:
+  - - 17
+    - 17
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: royal-college-of-art
+  title: 皇家艺术学院（Royal College of Art）
+  en: Royal College of Art
+  sub: art_school
+  desc: 英国艺术设计学院，Julier 接受设计史训练
+  core:
+  - - 原文别名
+    - Royal College of Art；RCA
+  - - 报告判定
+    - institution（art_school）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - art_school
+  src:
+  - - 17
+    - 17
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: victoria
+  title: 维多利亚与艾尔伯特博物馆（Victoria）
+  en: Victoria
+  sub: museum
+  desc: 英国博物馆，Julier 任职
+  core:
+  - - 原文别名
+    - Victoria & Albert Museum；V&A
+  - - 报告判定
+    - institution（museum）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - museum
+  src:
+  - - 17
+    - 17
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: design-museum
+  title: 伦敦设计博物馆（Design Museum）
+  en: Design Museum
+  sub: museum
+  desc: 英国设计博物馆，Julier 曾任顾问
+  core:
+  - - 原文别名
+    - Design Museum；伦敦设计博物馆
+  - - 报告判定
+    - institution（museum）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - museum
+  src:
+  - - 17
+    - 17
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: centre-for-contemporary-cultural-studies
+  title: 伯明罕当代文化研究中心（Centre for Contemporary Cultural Studies）
+  en: Centre for Contemporary Cultural Studies
+  sub: research_body
+  desc: 英国文化研究机构，Johnson 任第三任主任
+  core:
+  - - 原文别名
+    - Centre for Contemporary Cultural Studies；CCCS；伯明罕当代文化研究中心
+  - - 报告判定
+    - institution（research_body）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - research_body
+  src:
+  - - 23
+    - 23
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: ideo
+  title: IDEO
+  en: IDEO
+  sub: design_firm
+  desc: 国际设计公司，推广设计思维与设计图卡
+  core:
+  - - 原文别名
+    - IDEO
+  - - 报告判定
+    - institution（design_firm）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - design_firm
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: university-of-arizona
+  title: 亚利桑那大学（University of Arizona）
+  en: University of Arizona
+  sub: university
+  desc: 美国大学，Boradkar 所属工业设计系
+  core:
+  - - 原文别名
+    - University of Arizona；美国 Arizona大学
+  - - 报告判定
+    - institution（university）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - university
+  src:
+  - - 58
+    - 58
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-049
+  title: 阳明大学视觉文化研究所（2016-weng-zhuzhong-design-culture-institution-049）
+  en: 2016-weng-zhuzhong-design-culture-institution-049
+  sub: research_center／graduate_institute
+  desc: 台湾最早成立的视觉文化学院系所（2009）
+  core:
+  - - 原文别名
+    - 阳明大学视觉文化研究所
+  - - 报告判定
+    - institution（research_center／graduate_institute）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - research_center／graduate_institute
+  src:
+  - - 78
+    - 78
+  dim: A
+  theme: A.1
+  role: key_institution
+  topics:
+  - - design-history-institutionalization
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-050
+  title: 中央大学视觉文化研究中心（2016-weng-zhuzhong-design-culture-institution-050）
+  en: 2016-weng-zhuzhong-design-culture-institution-050
+  sub: research_center
+  desc: 2008 年创建，与艺术史渊源较深
+  core:
+  - - 原文别名
+    - 中央大学视觉文化研究中心
+  - - 报告判定
+    - institution（research_center）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - research_center
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-051
+  title: 交通大学文化研究国际中心（2016-weng-zhuzhong-design-culture-institution-051）
+  en: 2016-weng-zhuzhong-design-culture-institution-051
+  sub: research_center
+  desc: 下设“视觉文化”研究学群
+  core:
+  - - 原文别名
+    - 交通大学文化研究国际中心
+  - - 报告判定
+    - institution（research_center）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - research_center
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-052
+  title: 交通大学电影研究中心（2016-weng-zhuzhong-design-culture-institution-052）
+  en: 2016-weng-zhuzhong-design-culture-institution-052
+  sub: research_center
+  desc: 与上述单位共同推动视觉文化教学研究
+  core:
+  - - 原文别名
+    - 交通大学电影研究中心
+  - - 报告判定
+    - institution（research_center）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - research_center
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-053
+  title: 台北艺术大学艺术跨域研究所（2016-weng-zhuzhong-design-culture-institution-053）
+  en: 2016-weng-zhuzhong-design-culture-institution-053
+  sub: graduate_institute
+  desc: 台湾艺术跨域研究机构
+  core:
+  - - 原文别名
+    - 台北艺术大学艺术跨域研究所
+  - - 报告判定
+    - institution（graduate_institute）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - graduate_institute
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-054
+  title: 高雄师范大学跨领域艺术研究所（2016-weng-zhuzhong-design-culture-institution-054）
+  en: 2016-weng-zhuzhong-design-culture-institution-054
+  sub: graduate_institute
+  desc: 台湾跨领域艺术研究机构
+  core:
+  - - 原文别名
+    - 高雄师范大学跨领域艺术研究所
+  - - 报告判定
+    - institution（graduate_institute）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - graduate_institute
+  src:
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: key_institution
+  topics:
+  - - industrial-production-and-craft
+    - key_institution
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: institution
+  slug: 2016-weng-zhuzhong-design-culture-institution-055
+  title: 法务部（2016-weng-zhuzhong-design-culture-institution-055）
+  en: 2016-weng-zhuzhong-design-culture-institution-055
+  sub: government_body
+  desc: 华光社区土地所有权人，政府部门
+  core:
+  - - 原文别名
+    - 法务部（台湾）
+  - - 报告判定
+    - institution（government_body）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - institution
+  - government_body
+  src:
+  - - 135
+    - 135
+  dim: E
+  theme: E.1
+  role: key_institution
+  topics:
+  - - design-under-political-economy
+    - key_institution
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: united-kingdom
+  title: 英国（Britain）
+  en: Britain
+  sub: country
+  desc: 设计史与文化研究学术重镇；Julier 所在国
+  core:
+  - - 原文别名
+    - Britain；UK；英国
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - country
+  src:
+  - - 17
+    - 17
+  - - 23
+    - 23
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: united-states-3
+  title: 美国（United States）
+  en: United States
+  sub: country
+  desc: Loewy、Cowan、Boradkar 等所属国
+  core:
+  - - 原文别名
+    - United States；America；美国
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - country
+  src:
+  - - 25
+    - 25
+  - - 58
+    - 58
+  - - 64
+    - 64
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-058
+  title: 台湾（2016-weng-zhuzhong-design-culture-place-058）
+  en: 2016-weng-zhuzhong-design-culture-place-058
+  sub: region
+  desc: 视觉文化学院建置所在地
+  core:
+  - - 原文别名
+    - 台湾；国内
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - region
+  src:
+  - - 80
+    - 80
+  - - 137
+    - 137
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-059
+  title: 台北（2016-weng-zhuzhong-design-culture-place-059）
+  en: 2016-weng-zhuzhong-design-culture-place-059
+  sub: city
+  desc: 华光社区所在城市
+  core:
+  - - 原文别名
+    - 台北市；台北
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - city
+  src:
+  - - 135
+    - 135
+  - - 137
+    - 137
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-060
+  title: 东京（2016-weng-zhuzhong-design-culture-place-060）
+  en: 2016-weng-zhuzhong-design-culture-place-060
+  sub: city
+  desc: 六本木都市更新案例所在城市
+  core:
+  - - 原文别名
+    - 东京
+  - - 报告判定
+    - place（city）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - city
+  src:
+  - - 135
+    - 135
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-061
+  title: 六本木（2016-weng-zhuzhong-design-culture-place-061）
+  en: 2016-weng-zhuzhong-design-culture-place-061
+  sub: district
+  desc: 东京都更新地区，被引为文化园区范例
+  core:
+  - - 原文别名
+    - 六本木
+  - - 报告判定
+    - place（district）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - district
+  src:
+  - - 135
+    - 135
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: scandinavia
+  title: 斯堪的纳维亚半岛（Scandinavia）
+  en: Scandinavia
+  sub: region
+  desc: 1970 年代参与式设计出现地
+  core:
+  - - 原文别名
+    - 堪地那维亚半岛；Scandinavia
+  - - 报告判定
+    - place（region）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - region
+  src:
+  - - 62
+    - 62
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: germany
+  title: 德国（Germany）
+  en: Germany
+  sub: country
+  desc: 郝格所属国
+  core:
+  - - 原文别名
+    - Germany
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - country
+  src:
+  - - 125
+    - 125
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: italy
+  title: 义大利（Italy）
+  en: Italy
+  sub: country
+  desc: 速克达产地语境
+  core:
+  - - 原文别名
+    - Italy
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - country
+  src:
+  - - 129
+    - 129
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-065
+  title: 中国（2016-weng-zhuzhong-design-culture-place-065）
+  en: 2016-weng-zhuzhong-design-culture-place-065
+  sub: country
+  desc: 近代政治动荡语境
+  core:
+  - - 原文别名
+    - 中国
+  - - 报告判定
+    - place（country）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - country
+  src:
+  - - 137
+    - 137
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: place
+  slug: 2016-weng-zhuzhong-design-culture-place-066
+  title: 华光社区（2016-weng-zhuzhong-design-culture-place-066）
+  en: 2016-weng-zhuzhong-design-culture-place-066
+  sub: settlement
+  desc: 台北市都市边缘聚落/违章建筑社区，2013 年遭拆除
+  core:
+  - - 原文别名
+    - 台北市华光社区；华光社区
+  - - 报告判定
+    - place（settlement）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - place
+  - settlement
+  src:
+  - - 135
+    - 135
+  - - 137
+    - 137
+  dim: E
+  theme: E.1
+  role: geographical_context
+  topics:
+  - - design-under-political-economy
+    - geographical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: polity
+  slug: 2016-weng-zhuzhong-design-culture-polity-067
+  title: 国民政府（2016-weng-zhuzhong-design-culture-polity-067）
+  en: 2016-weng-zhuzhong-design-culture-polity-067
+  sub: regime
+  desc: 1949 年迁台的政权整体
+  core:
+  - - 原文别名
+    - 国民政府
+  - - 报告判定
+    - polity（regime）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - polity
+  - regime
+  src:
+  - - 135
+    - 135
+  dim: E
+  theme: E.1
+  role: historical_context
+  topics:
+  - - design-under-political-economy
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: sony-walkman
+  title: 新力牌随身听（Sony Walkman）
+  en: Sony Walkman
+  sub: product
+  desc: 文化回路分析的具体产品
+  core:
+  - - 原文别名
+    - Sony Walkman；新力牌随身听
+  - - 报告判定
+    - work（product）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - work
+  - product
+  src:
+  - - 27
+    - 27
+  - - 30
+    - 30
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: lucky-strike
+  title: Lucky Strike 香烟盒包装（lucky strike）
+  en: lucky strike
+  sub: packaging
+  desc: Loewy 设计的具体包装
+  core:
+  - - 原文别名
+    - lucky strike 香烟盒包装；Lucky Strike
+  - - 报告判定
+    - work（packaging）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - work
+  - packaging
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: guggenheim-museum
+  title: 古根汉博物馆（Guggenheim Museum）
+  en: Guggenheim Museum
+  sub: architecture
+  desc: Gehry 设计的博物馆建筑，被论为影像资本奇景
+  core:
+  - - 原文别名
+    - Guggenheim Museum；GuggenheimMuseum
+  - - 报告判定
+    - work（architecture）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - work
+  - architecture
+  src:
+  - - 72
+    - 72
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: method-cards
+  title: IDEO 设计图卡（method cards）
+  en: method cards
+  sub: product／graphic
+  desc: IDEO 开发的设计研究方法卡片
+  core:
+  - - 原文别名
+    - method cards；设计图卡
+  - - 报告判定
+    - work（product／graphic）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - work
+  - product／graphic
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: work
+  slug: pokemon-go
+  title: Pokémon GO
+  en: Pokémon GO
+  sub: product／software
+  desc: 结合 AR 与 GPS 的手机游戏
+  core:
+  - - 原文别名
+    - Pokémon GO；精灵宝可梦 GO
+  - - 报告判定
+    - work（product／software）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - work
+  - product／software
+  src:
+  - - 74
+    - 74
+  dim: C
+  theme: C.1
+  role: key_work
+  topics:
+  - - industrial-production-and-craft
+    - key_work
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: culture-of-design-2
+  title: 《设计的文化》（culture of design）
+  en: culture of design
+  sub: monograph
+  desc: Julier 设计文化专著，初版后多次改版，2013 年第三版
+  core:
+  - - 原文别名
+    - The culture of design；The Culture of Design；《设计的文化》
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 17
+    - 17
+  - - 68
+    - 68
+  - - 133
+    - 133
+  - - 156
+    - 156
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: new-spanish-design
+  title: 《New Spanish Design》
+  en: New Spanish Design
+  sub: monograph
+  desc: Julier 专著
+  core:
+  - - 原文别名
+    - New Spanish Design（1991）
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: dictionary-of-design-since
+  title: 《The Dictionary of Design Since 1900》
+  en: Dictionary of Design Since
+  sub: reference_work
+  desc: Julier 参考书
+  core:
+  - - 原文别名
+    - The Dictionary of Design Since 1900（1993）
+  - - 报告判定
+    - publication（reference_work）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - reference_work
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-andcreativity
+  title: '《Design and Creativity: Policy, Management and Practice》'
+  en: Design andCreativity
+  sub: monograph／edited_volume
+  desc: Julier 共同主编
+  core:
+  - - 原文别名
+    - 'Design andCreativity: Policy, Management and Practice（2009）'
+  - - 报告判定
+    - publication（monograph／edited_volume）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph／edited_volume
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: what-is-culturastudies-anyway
+  title: 《What is Cultural Studies Anyway?》
+  en: What is CulturaStudies Anyway
+  sub: article
+  desc: Johnson 界定文化研究对象的论文
+  core:
+  - - 原文别名
+    - “What is CulturaStudies Anyway?”（原文 OCR）
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - article
+  src:
+  - - 23
+    - 23
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-issues
+  title: 《Design Issues》
+  en: Design Issues
+  sub: journal
+  desc: 设计研究领域重要期刊
+  core:
+  - - 原文别名
+    - Design Issues
+  - - 报告判定
+    - publication（journal）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - journal
+  src:
+  - - 54
+    - 54
+  - - 156
+    - 156
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: discovering-design
+  title: 《Discovering Design》
+  en: Discovering Design
+  sub: monograph／edited_volume
+  desc: 设计研究文集，含 Winner、Margolin 文
+  core:
+  - - 原文别名
+    - Discovering Design
+  - - 报告判定
+    - publication（monograph／edited_volume）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph／edited_volume
+  src:
+  - - 54
+    - 54
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: do-artifacts-have-politics
+  title: 《Do artifacts have politics?》
+  en: Do artifacts have politics
+  sub: article
+  desc: Winner 经典论文
+  core:
+  - - 原文别名
+    - “Do artifacts have politics?”
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - article
+  src:
+  - - 54
+    - 54
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: more-work-for-mother
+  title: 《More Work for Mother》
+  en: More Work for Mother
+  sub: monograph
+  desc: Cowan 家用科技史专著
+  core:
+  - - 原文别名
+    - More Work for Mother— The Ironies of HouseholdTechnology from the Open Hearth to the Microwave
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 54
+    - 54
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-for-society
+  title: 《Design for Society》
+  en: Design for Society
+  sub: monograph
+  desc: Whiteley 专著，含女性主义设计史一章
+  core:
+  - - 原文别名
+    - Design for Society
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 54
+    - 54
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-history-2
+  title: 《Design History—Understanding Theory and Method》
+  en: Design History
+  sub: monograph
+  desc: Fallan 2010 设计史方法论专著
+  core:
+  - - 原文别名
+    - Design History—Understanding Theory and Method
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 56
+    - 56
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-history-3
+  title: 《Design History — A Student's Handbook》
+  en: Design History
+  sub: reference_work
+  desc: Conway 编设计史手册
+  core:
+  - - 原文别名
+    - Design History — A Student's Handbook；Conway（1987）
+  - - 报告判定
+    - publication（reference_work）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - reference_work
+  src:
+  - - 56
+    - 56
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-history-and-history-of-design
+  title: 《Design History and History of Design》
+  en: Design History and History of Design
+  sub: monograph
+  desc: Walker 设计史方法论专著
+  core:
+  - - 原文别名
+    - Design History and History of Design；Walker（1989）
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 56
+    - 56
+  - - 127
+    - 127
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: bicycle
+  title: '《The Bicycle: Considering Design in Use》'
+  en: Bicycle
+  sub: article
+  desc: Williamson 论文/篇章
+  core:
+  - - 原文别名
+    - 'The Bicycle: Considering Design in Use'
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - article
+  src:
+  - - 56
+    - 56
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: from-visual-culture-to-design-culture
+  title: 《From Visual Culture to Design Culture》
+  en: From Visual Culture to Design Culture
+  sub: article
+  desc: Julier 2006 论文
+  core:
+  - - 原文别名
+    - From Visual Culture to Design Culture
+  - - 报告判定
+    - publication（article）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - article
+  src:
+  - - 68
+    - 68
+  - - 156
+    - 156
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: introduction-to-design-and-culture-2
+  title: '《An Introduction to Design and Culture: 1900 to the Present》'
+  en: Introduction to Design andCulture
+  sub: monograph
+  desc: Sparke 1986 专著
+  core:
+  - - 原文别名
+    - 'An Introduction to Design andCulture: 1900 to the Present'
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 86
+    - 86
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: new-design-source-book
+  title: 《新设计史》（New Design Source Book）
+  en: New Design Source Book
+  sub: reference_work／catalogue
+  desc: Sparke 等编设计图集，1995 年中译本
+  core:
+  - - 原文别名
+    - The New Design Source Book；The new design source book；《新设计史》
+  - - 报告判定
+    - publication（reference_work／catalogue）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - reference_work／catalogue
+  src:
+  - - 84
+    - 84
+  - - 158
+    - 158
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: critique-of-commodity-aesthetics
+  title: 《商品美学批判》（Critique of Commodity Aesthetics）
+  en: Critique of Commodity Aesthetics
+  sub: monograph
+  desc: Haug 专著
+  core:
+  - - 原文别名
+    - 'Critique of Commodity Aesthetics: Appearance, sexuality and advertising in capitalist society；《商品美学批判：资本主义社会中的表象、情欲及广告》'
+  - - 报告判定
+    - publication（monograph）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - monograph
+  src:
+  - - 125
+    - 125
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: encyclopedia-of
+  title: 《Encyclopedia of 20th Century Design and Designers》
+  en: Encyclopedia of
+  sub: reference_work
+  desc: Julier 汇编的设计师百科
+  core:
+  - - 原文别名
+    - Encyclopedia of 20th CenturyDesign and Designers
+  - - 报告判定
+    - publication（reference_work）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - reference_work
+  src:
+  - - 146
+    - 146
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: journal-of-visual-culture
+  title: 《Journal of Visual Culture》
+  en: Journal of Visual Culture
+  sub: journal
+  desc: Julier 任编辑的期刊
+  core:
+  - - 原文别名
+    - Journal of Visual Culture
+  - - 报告判定
+    - publication（journal）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - journal
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: experimenta
+  title: 《Experimenta》
+  en: Experimenta
+  sub: journal
+  desc: Julier 任编辑的期刊
+  core:
+  - - 原文别名
+    - Experimenta
+  - - 报告判定
+    - publication（journal）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - journal
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: publication
+  slug: design-and-culture
+  title: 《Design and Culture》
+  en: Design and Culture
+  sub: journal
+  desc: Julier 任编辑的期刊
+  core:
+  - - 原文别名
+    - Design and Culture
+  - - 报告判定
+    - publication（journal）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - publication
+  - journal
+  src:
+  - - 17
+    - 17
+  dim: D
+  theme: D.1
+  role: key_publication
+  topics:
+  - - print-and-exhibition-culture
+    - key_publication
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: culture-of-design
+  title: 设计文化（design culture）
+  en: design culture
+  sub: discipline／concept
+  desc: 新兴研究领域/概念，Julier 倡导；本文核心
+  core:
+  - - 原文别名
+    - design culture；设计文化研究
+  - - 报告判定
+    - term（discipline／concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline／concept
+  src:
+  - - 7
+    - 7
+  - - 19
+    - 19
+  - - 76
+    - 76
+  - - 84
+    - 84
+  - - 102
+    - 102
+  - - 109
+    - 109
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-history
+  title: 设计史（design history）
+  en: design history
+  sub: discipline
+  desc: 学科/研究领域
+  core:
+  - - 原文别名
+    - design history
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 17
+    - 17
+  - - 21
+    - 21
+  - - 86
+    - 86
+  - - 107
+    - 107
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: cultural-studies-2
+  title: 文化研究（cultural studies）
+  en: cultural studies
+  sub: discipline
+  desc: 相邻学科
+  core:
+  - - 原文别名
+    - cultural studies；culturalstudies（原文连写）
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 17
+    - 17
+  - - 23
+    - 23
+  - - 107
+    - 107
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: anthropology
+  title: 人类学（anthropology）
+  en: anthropology
+  sub: discipline
+  desc: 相邻学科
+  core:
+  - - 原文别名
+    - anthropology
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 17
+    - 17
+  - - 38
+    - 38
+  - - 40
+    - 40
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: sts
+  title: 科技与社会研究（STS）
+  en: STS
+  sub: discipline
+  desc: 相邻学科
+  core:
+  - - 原文别名
+    - STS；science, technology and society；science and technology studies
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 17
+    - 17
+  - - 50
+    - 50
+  - - 54
+    - 54
+  - - 60
+    - 60
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-studies-3
+  title: 设计研究（design studies）
+  en: design studies
+  sub: discipline
+  desc: 设计学术社群/领域
+  core:
+  - - 原文别名
+    - design studies；设计研究
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 54
+    - 54
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-management
+  title: 设计管理（design management）
+  en: design management
+  sub: discipline
+  desc: 与设计研究并提的领域
+  core:
+  - - 原文别名
+    - design management
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: visual-culture-2
+  title: 视觉文化（visual culture）
+  en: visual culture
+  sub: discipline
+  desc: 学科/研究领域
+  core:
+  - - 原文别名
+    - visual culture；visual culture studies；视觉文化研究
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 68
+    - 68
+  - - 70
+    - 70
+  - - 78
+    - 78
+  - - 80
+    - 80
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: material-culture-studies
+  title: 物质文化研究（material culture studies）
+  en: material culture studies
+  sub: discipline
+  desc: 人类学分支/方法领域
+  core:
+  - - 原文别名
+    - material culture studies
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 34
+    - 34
+  - - 40
+    - 40
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: consumption-studies
+  title: 消费研究（consumption studies）
+  en: consumption studies
+  sub: discipline
+  desc: 人类学取径
+  core:
+  - - 原文别名
+    - consumption studies
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 40
+    - 40
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-anthropology-2
+  title: 设计人类学（design anthropology）
+  en: design anthropology
+  sub: discipline
+  desc: 新兴学门
+  core:
+  - - 原文别名
+    - design anthropology
+  - - 报告判定
+    - term（discipline）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: historiography
+  title: 设计史学（historiography）
+  en: historiography
+  sub: discipline／method
+  desc: 设计史书写/研究方法
+  core:
+  - - 原文别名
+    - historiography；设计史学史
+  - - 报告判定
+    - term（discipline／method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - discipline／method
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2016-weng-zhuzhong-design-culture-term-107
+  title: 生活型态研究（2016-weng-zhuzhong-design-culture-term-107）
+  en: 2016-weng-zhuzhong-design-culture-term-107
+  sub: concept／method
+  desc: 使用者研究方法/概念
+  core:
+  - - 原文别名
+    - 生活型态研究
+  - - 报告判定
+    - term（concept／method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept／method
+  src:
+  - - 84
+    - 84
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: user-research
+  title: 使用者研究（user research）
+  en: user research
+  sub: concept／method
+  desc: 调查研究类型
+  core:
+  - - 原文别名
+    - user research
+  - - 报告判定
+    - term（concept／method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept／method
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: circuit-of-culture
+  title: 文化回路（circuit of culture）
+  en: circuit of culture
+  sub: concept／framework
+  desc: 再现—认同—生产—消费—常规化五阶段分析架构
+  core:
+  - - 原文别名
+    - the circuit of culture；文化回路
+  - - 报告判定
+    - term（concept／framework）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept／framework
+  src:
+  - - 27
+    - 27
+  - - 30
+    - 30
+  - - 32
+    - 32
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: product-semantics
+  title: 产品语意学（product semantics）
+  en: product semantics
+  sub: concept
+  desc: 设计理论
+  core:
+  - - 原文别名
+    - product semantics
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 42
+    - 42
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: product-milieu
+  title: 产品氛围（product milieu）
+  en: product milieu
+  sub: concept
+  desc: Margolin 概念
+  core:
+  - - 原文别名
+    - product milieu
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 64
+    - 64
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: ocularcentricism
+  title: 视觉中心主义（ocularcentricism）
+  en: ocularcentricism
+  sub: concept
+  desc: 视觉文化研究的局限
+  core:
+  - - 原文别名
+    - ocularcentricism；视觉中心主义
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 70
+    - 70
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: tourist-gaze
+  title: 观光客的凝视（tourist gaze）
+  en: tourist gaze
+  sub: concept
+  desc: Urry 概念
+  core:
+  - - 原文别名
+    - the tourist gaze
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 74
+    - 74
+  - - 142
+    - 142
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: actor-network-theory
+  title: 行动者网络理论（Actor-Network Theory）
+  en: Actor-Network Theory
+  sub: theory
+  desc: STS 理论
+  core:
+  - - 原文别名
+    - Actor-Network Theory；ANT
+  - - 报告判定
+    - term（theory）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - theory
+  src:
+  - - 84
+    - 84
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: material-culture
+  title: 物质文化（material culture）
+  en: material culture
+  sub: concept
+  desc: 核心概念
+  core:
+  - - 原文别名
+    - material culture
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 48
+    - 48
+  - - 84
+    - 84
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: ethnography
+  title: 民族志（ethnography）
+  en: ethnography
+  sub: method
+  desc: 研究方法/知识体系
+  core:
+  - - 原文别名
+    - ethnography
+  - - 报告判定
+    - term（method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - method
+  src:
+  - - 42
+    - 42
+  - - 46
+    - 46
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: symbolic-economy
+  title: 象征性经济（symbolic economy）
+  en: symbolic economy
+  sub: concept
+  desc: Zukin 概念
+  core:
+  - - 原文别名
+    - symbolic economy
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 133
+    - 133
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: aestheticization-of-everyday-life
+  title: 日常生活美学化（aestheticization of everyday life）
+  en: aestheticization of everyday life
+  sub: concept
+  desc: Featherstone 概念
+  core:
+  - - 原文别名
+    - aestheticization of everyday life；aestheticizationof everyday life
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 133
+    - 133
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: neoliberalism
+  title: 新自由主义（neoliberalism）
+  en: neoliberalism
+  sub: ideology
+  desc: 意识形态/政策范式
+  core:
+  - - 原文别名
+    - neoliberalism
+  - - 报告判定
+    - term（ideology）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - ideology
+  src:
+  - - 7
+    - 7
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: disorganized-capitalism
+  title: 解组的资本主义（disorganized capitalism）
+  en: disorganized capitalism
+  sub: concept
+  desc: 生产体制概念
+  core:
+  - - 原文别名
+    - disorganized capitalism
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 109
+    - 109
+  - - 125
+    - 125
+  - - 127
+    - 127
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: neo-fordism
+  title: 新福特主义（neo-fordism）
+  en: neo-fordism
+  sub: concept
+  desc: 生产体制
+  core:
+  - - 原文别名
+    - neo-fordism；neo-fordism design
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: post-fordism-2
+  title: 后福特主义（post-fordism）
+  en: post-fordism
+  sub: concept
+  desc: 生产体制
+  core:
+  - - 原文别名
+    - post-fordism；post-fordism design
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 127
+    - 127
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: creative-deconstruction
+  title: 创造性破坏（creative deconstruction）
+  en: creative deconstruction
+  sub: concept
+  desc: Schumpeter 概念
+  core:
+  - - 原文别名
+    - creative deconstruction（原文）；creative destruction
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 142
+    - 142
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: culture-industry
+  title: 文化工业（culture industry）
+  en: culture industry
+  sub: concept
+  desc: 法兰克福学派概念
+  core:
+  - - 原文别名
+    - the culture industry
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 125
+    - 125
+  - - 133
+    - 133
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: commodity-aesthetics
+  title: 商品美学（commodity aesthetics）
+  en: commodity aesthetics
+  sub: concept
+  desc: Haug 概念
+  core:
+  - - 原文别名
+    - commodity aesthetics
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 125
+    - 125
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: base
+  title: 下层结构／上层结构（base）
+  en: base
+  sub: concept
+  desc: 马克思主义分析模式
+  core:
+  - - 原文别名
+    - base／superstructure
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 127
+    - 127
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: gentrification
+  title: 缙绅化（gentrification）
+  en: gentrification
+  sub: concept
+  desc: 都市更新概念
+  core:
+  - - 原文别名
+    - gentrification
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 129
+    - 129
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: branded-places
+  title: 品牌化地方（branded places）
+  en: branded places
+  sub: concept
+  desc: Julier 章节概念
+  core:
+  - - 原文别名
+    - branded places；品牌化地方
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 129
+    - 129
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-culture-turn
+  title: 设计文化的转向（design culture turn）
+  en: design culture turn
+  sub: concept
+  desc: Julier 提出的转向
+  core:
+  - - 原文别名
+    - design culture turn
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: visual-turn
+  title: 视觉转向（visual turn）
+  en: visual turn
+  sub: concept
+  desc: 文化史分期概念
+  core:
+  - - 原文别名
+    - visual turn
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 109
+    - 109
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: things-with-attitude
+  title: things with attitude
+  en: things with attitude
+  sub: concept
+  desc: Attfield 概念
+  core:
+  - - 原文别名
+    - things with attitude
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 88
+    - 88
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: product-nodes
+  title: 产品节点（product nodes）
+  en: product nodes
+  sub: concept
+  desc: Julier 概念
+  core:
+  - - 原文别名
+    - product nodes
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 102
+    - 102
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: designing-things
+  title: 设计东西（designing things）
+  en: designing things
+  sub: concept
+  desc: Boradkar 概念
+  core:
+  - - 原文别名
+    - designing things
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 58
+    - 58
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: political-ergonomics
+  title: 政治人因（political ergonomics）
+  en: political ergonomics
+  sub: concept
+  desc: Winner 概念
+  core:
+  - - 原文别名
+    - political ergonomics
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 54
+    - 54
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: social-construction-of-technology
+  title: 科技的社会建构（Social Construction of Technology）
+  en: Social Construction of Technology
+  sub: theory
+  desc: STS 理论
+  core:
+  - - 原文别名
+    - Social Construction of Technology；SCOT
+  - - 报告判定
+    - term（theory）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - theory
+  src:
+  - - 56
+    - 56
+  - - 58
+    - 58
+  dim: B
+  theme: B.1
+  role: term_anchor
+  topics:
+  - - design-definition-boundary
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: technological-determinism
+  title: 技术决定论（technological determinism）
+  en: technological determinism
+  sub: concept
+  desc: 批判对象
+  core:
+  - - 原文别名
+    - technological determinism
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 58
+    - 58
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-in-use
+  title: 使用中的设计（design in use）
+  en: design in use
+  sub: concept
+  desc: 设计史研究取向
+  core:
+  - - 原文别名
+    - design in use；designin use
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 56
+    - 56
+  - - 58
+    - 58
+  - - 142
+    - 142
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: popular-design-history
+  title: 流行设计史（popular design history）
+  en: popular design history
+  sub: concept
+  desc: 设计史书写类型
+  core:
+  - - 原文别名
+    - popular design history
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 86
+    - 86
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: digital-exclusion
+  title: 数位排除（digital exclusion）
+  en: digital exclusion
+  sub: concept
+  desc: 科技适应不良后果
+  core:
+  - - 原文别名
+    - digital exclusion
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: self-empowerment
+  title: 自我授权（self-empowerment）
+  en: self-empowerment
+  sub: concept
+  desc: 参与式设计目标
+  core:
+  - - 原文别名
+    - self-empowerment
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: paradigm-shift
+  title: 范型转移（paradigm shift）
+  en: paradigm shift
+  sub: concept
+  desc: 设计实务转向
+  core:
+  - - 原文别名
+    - paradigm shift
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: service-design
+  title: 服务设计（service design）
+  en: service design
+  sub: profession／concept
+  desc: 设计新领域
+  core:
+  - - 原文别名
+    - service design
+  - - 报告判定
+    - term（profession／concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - profession／concept
+  src:
+  - - 146
+    - 146
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: social-innovation
+  title: 社会创新（social innovation）
+  en: social innovation
+  sub: concept
+  desc: 设计新领域
+  core:
+  - - 原文别名
+    - social innovation
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 146
+    - 146
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-artefacts
+  title: 设计物／人造物（design artefacts）
+  en: design artefacts
+  sub: concept
+  desc: 设计研究对象总称
+  core:
+  - - 原文别名
+    - design artefacts；artificial objects；artefact；objects
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - concept
+  src:
+  - - 38
+    - 38
+  - - 88
+    - 88
+  - - 102
+    - 102
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: scooter
+  title: 速克达（scooter）
+  en: scooter
+  sub: vehicle_type
+  desc: 车辆类型名
+  core:
+  - - 原文别名
+    - 速克达；义大利速克达；scooter
+  - - 报告判定
+    - term（vehicle_type）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - vehicle_type
+  src:
+  - - 27
+    - 27
+  - - 129
+    - 129
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: mobile-phone
+  title: 行动电话／智慧型手机（mobile phone）
+  en: mobile phone
+  sub: product_type
+  desc: 产品类型名
+  core:
+  - - 原文别名
+    - 行动电话；智慧型手机；mobile phone；smartphone
+  - - 报告判定
+    - term（product_type）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - product_type
+  src:
+  - - 32
+    - 32
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: 2016-weng-zhuzhong-design-culture-term-147
+  title: 微波炉（2016-weng-zhuzhong-design-culture-term-147）
+  en: 2016-weng-zhuzhong-design-culture-term-147
+  sub: product_type
+  desc: 家电类型名
+  core:
+  - - 原文别名
+    - 微波炉
+  - - 报告判定
+    - term（product_type）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - product_type
+  src:
+  - - 54
+    - 54
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: marxism
+  title: 马克思主义（Marxism）
+  en: Marxism
+  sub: ideology
+  desc: 意识形态/分析传统
+  core:
+  - - 原文别名
+    - Marxism；马克思主义
+  - - 报告判定
+    - term（ideology）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - ideology
+  src:
+  - - 125
+    - 125
+  - - 127
+    - 127
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: design-criticism
+  title: 设计评论（design criticism）
+  en: design criticism
+  sub: profession／concept
+  desc: 设计书写/专业活动
+  core:
+  - - 原文别名
+    - design criticism；设计评论
+  - - 报告判定
+    - term（profession／concept）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - term
+  - profession／concept
+  src:
+  - - 90
+    - 90
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: ethnographic-techniques
+  title: 民族志田野调查（ethnography）
+  en: ethnography
+  sub: fieldwork／research_method
+  desc: 人类学田野调查方法，设计研究借用
+  core:
+  - - 原文别名
+    - 民族志；ethnography；田野调查
+  - - 报告判定
+    - procedure（fieldwork／research_method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - procedure
+  - fieldwork／research_method
+  src:
+  - - 42
+    - 42
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: participatory-design
+  title: 参与式设计（participatory design）
+  en: participatory design
+  sub: design_method
+  desc: 设计师与使用者共同设计的操作方法
+  core:
+  - - 原文别名
+    - participatory design；参与式设计
+  - - 报告判定
+    - procedure（design_method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - procedure
+  - design_method
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: design-thinking-2
+  title: 设计思维（design thinking）
+  en: design thinking
+  sub: design_method
+  desc: IDEO 推广的设计方法
+  core:
+  - - 原文别名
+    - design thinking
+  - - 报告判定
+    - procedure（design_method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - procedure
+  - design_method
+  src:
+  - - 46
+    - 46
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: mood-board
+  title: 影像拼贴（mood board）
+  en: mood board
+  sub: design_method
+  desc: 设计师界定消费象征意义的手法
+  core:
+  - - 原文别名
+    - 影像拼贴；mood board
+  - - 报告判定
+    - procedure（design_method）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - procedure
+  - design_method
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2016-weng-zhuzhong-design-culture-event-154
+  title: 国民政府迁台（2016-weng-zhuzhong-design-culture-event-154）
+  en: 2016-weng-zhuzhong-design-culture-event-154
+  sub: migration／relocation
+  desc: 政权迁台的单次历史发生项
+  core:
+  - - 原文别名
+    - 国民政府 1949 年迁台
+  - - 报告判定
+    - event（migration／relocation）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - event
+  - migration／relocation
+  src:
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2016-weng-zhuzhong-design-culture-event-155
+  title: 华光社区强制拆除（2016-weng-zhuzhong-design-culture-event-155）
+  en: 2016-weng-zhuzhong-design-culture-event-155
+  sub: demolition／eviction
+  desc: 台北华光社区两户遭强制拆除
+  core:
+  - - 原文别名
+    - 2013 年 3 月 27 日……林、杨两户仍然遭到强制拆毁
+  - - 报告判定
+    - event（demolition／eviction）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - event
+  - demolition／eviction
+  src:
+  - - 137
+    - 137
+  - - 140
+    - 140
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2016-weng-zhuzhong-design-culture-event-156
+  title: 阳明大学视觉文化研究所成立（2016-weng-zhuzhong-design-culture-event-156）
+  en: 2016-weng-zhuzhong-design-culture-event-156
+  sub: founding
+  desc: 台湾最早视觉文化学院系所设立
+  core:
+  - - 原文别名
+    - 2009年成立的学院系所
+  - - 报告判定
+    - event（founding）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - event
+  - founding
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: event
+  slug: 2016-weng-zhuzhong-design-culture-event-157
+  title: 中央大学视觉文化研究中心成立（2016-weng-zhuzhong-design-culture-event-157）
+  en: 2016-weng-zhuzhong-design-culture-event-157
+  sub: founding
+  desc: 视觉文化研究中心设立
+  core:
+  - - 原文别名
+    - 2008年创建
+  - - 报告判定
+    - event（founding）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - event
+  - founding
+  src:
+  - - 78
+    - 78
+  dim: C
+  theme: C.1
+  role: evidence_event
+  topics:
+  - - industrial-production-and-craft
+    - evidence_event
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: industrial-revolution
+  title: 工业革命（Industrial Revolution）
+  en: Industrial Revolution
+  sub: era
+  desc: 设计史关注起点、现代设计产生背景
+  core:
+  - - 原文别名
+    - Industrial Revolution；工业革命
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - era
+  src:
+  - - 38
+    - 38
+  - - 44
+    - 44
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: renaissance
+  title: 文艺复兴（Renaissance）
+  en: Renaissance
+  sub: era
+  desc: 用于追溯设计转变的西方历史分期
+  core:
+  - - 原文别名
+    - Renaissance；文艺复兴
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - era
+  src:
+  - - 144
+    - 144
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: th-century
+  title: 19 世纪（th century）
+  en: th century
+  sub: century
+  desc: 视觉转向、设计论述发端期
+  core:
+  - - 原文别名
+    - 十九世纪；19th century
+  - - 报告判定
+    - period（century）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - century
+  src:
+  - - 25
+    - 25
+  - - 109
+    - 109
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-161
+  title: 20 世纪初（2016-weng-zhuzhong-design-culture-period-161）
+  en: 2016-weng-zhuzhong-design-culture-period-161
+  sub: era
+  desc: 移民潮与设计象征形成期
+  core:
+  - - 原文别名
+    - 二十世纪初
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - era
+  src:
+  - - 25
+    - 25
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-162
+  title: 1990 年代（2016-weng-zhuzhong-design-culture-period-162）
+  en: 2016-weng-zhuzhong-design-culture-period-162
+  sub: decade
+  desc: 设计史受挑战、视觉文化崛起期
+  core:
+  - - 原文别名
+    - 1990年代；1990 年代
+  - - 报告判定
+    - period（decade）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - decade
+  src:
+  - - 17
+    - 17
+  - - 68
+    - 68
+  - - 74
+    - 74
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-163
+  title: 1980 年代（2016-weng-zhuzhong-design-culture-period-163）
+  en: 2016-weng-zhuzhong-design-culture-period-163
+  sub: decade
+  desc: 民族志引入、新自由主义崛起期
+  core:
+  - - 原文别名
+    - 1980年代；1980 年代
+  - - 报告判定
+    - period（decade）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - decade
+  src:
+  - - 17
+    - 17
+  - - 46
+    - 46
+  - - 133
+    - 133
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-2
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-164
+  title: 1970 年代（2016-weng-zhuzhong-design-culture-period-164）
+  en: 2016-weng-zhuzhong-design-culture-period-164
+  sub: decade
+  desc: 参与式设计出现期
+  core:
+  - - 原文别名
+    - 1970年代
+  - - 报告判定
+    - period（decade）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - decade
+  src:
+  - - 62
+    - 62
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-165
+  title: 1950 年代（2016-weng-zhuzhong-design-culture-period-165）
+  en: 2016-weng-zhuzhong-design-culture-period-165
+  sub: decade
+  desc: 城乡移民涌入台北期
+  core:
+  - - 原文别名
+    - 1950年代
+  - - 报告判定
+    - period（decade）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - decade
+  src:
+  - - 135
+    - 135
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: period
+  slug: 2016-weng-zhuzhong-design-culture-period-166
+  title: 资讯革命（2016-weng-zhuzhong-design-culture-period-166）
+  en: 2016-weng-zhuzhong-design-culture-period-166
+  sub: era
+  desc: 当代技术分期
+  core:
+  - - 原文别名
+    - 资讯革命
+  - - 报告判定
+    - period（era）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - period
+  - era
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: historical_context
+  topics:
+  - - industrial-production-and-craft
+    - historical_context
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: modernism
+  title: 现代主义（modernism）
+  en: modernism
+  sub: design_movement
+  desc: 设计思潮/风格
+  core:
+  - - 原文别名
+    - modernism；现代主义
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - design_movement
+  src:
+  - - 86
+    - 86
+  - - 146
+    - 146
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: postmodernism
+  title: 后现代主义（postmodernism）
+  en: postmodernism
+  sub: style／school_of_thought
+  desc: 设计/文化思潮
+  core:
+  - - 原文别名
+    - postmodernism；后现代主义
+  - - 报告判定
+    - movement（style／school_of_thought）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - style／school_of_thought
+  src:
+  - - 146
+    - 146
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-5
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: 2016-weng-zhuzhong-design-culture-movement-169
+  title: 现代设计运动（2016-weng-zhuzhong-design-culture-movement-169）
+  en: 2016-weng-zhuzhong-design-culture-movement-169
+  sub: design_movement
+  desc: 工业革命后回应机械化的设计运动
+  core:
+  - - 原文别名
+    - 现代设计运动
+  - - 报告判定
+    - movement（design_movement）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - design_movement
+  src:
+  - - 44
+    - 44
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-3
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: frankfurt-school
+  title: 法兰克福学派（Frankfurt school）
+  en: Frankfurt school
+  sub: school_of_thought
+  desc: 马克思主义取向的学派
+  core:
+  - - 原文别名
+    - Frankfurt school；法兰克福学派
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - school_of_thought
+  src:
+  - - 125
+    - 125
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: pop-art
+  title: 普普艺术（Pop art）
+  en: Pop art
+  sub: art_movement
+  desc: 艺术运动
+  core:
+  - - 原文别名
+    - Pop art；普普艺术
+  - - 报告判定
+    - movement（art_movement）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - art_movement
+  src:
+  - - 84
+    - 84
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: movement
+  slug: new-art-history
+  title: 新艺术史（new art history）
+  en: new art history
+  sub: school_of_thought
+  desc: 艺术史书写取向/学派
+  core:
+  - - 原文别名
+    - new art history；新艺术史
+  - - 报告判定
+    - movement（school_of_thought）
+  - - 章节
+    - 第6章 從設計史跨界書寫探究設計文化研究
+  tags:
+  - 第6章
+  - movement
+  - school_of_thought
+  src:
+  - - 68
+    - 68
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-4
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文

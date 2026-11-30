@@ -93,7 +93,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 1927—1928年在包豪斯学习
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -141,7 +141,7 @@ verification_level: L1
 - scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：1927—1928年在包豪斯学习）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：1927—1928年在包豪斯学习）
 - [米兰三年展（Milan Triennale）](../series/milan-triennale.md)（相关作品：1936年为瑞士馆设计并获金奖）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（相关作品：以几何形式与版面秩序推进新版面在瑞士的成熟）
 - [2002-wang-shouzhi-history-of-modern-design-work-2493](../works/2002-wang-shouzhi-history-of-modern-design-work-2493.md)（creator_of：反向：乌尔姆设计学院校舍（2002-wang-shouzhi-history-of-modern-design-work-2493） → 马克斯·比尔（Max Bill））

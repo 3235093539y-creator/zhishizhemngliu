@@ -7,6 +7,9 @@ tags:
 - 罗马
 - 帝国
 - 古代工程
+- 第5章
+- polity
+- empire
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第3章 古典时期和早期拜占庭。
   location: 第3章 古典时期和早期拜占庭（行 14-20）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch03-classical-byzantium/ch03-classical-byzantium.md
     chapter_id: ch03-classical-byzantium
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 209-209）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -62,7 +72,6 @@ verification_level: L1
 - role_in_theme: historical_context
 - topic_memberships: topics/design-under-political-economy.md（historical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - [拜占庭帝国（Byzantine Empire）](../polities/byzantine-empire.md)（先于：拜占庭作为罗马帝国的延伸）
@@ -83,3 +92,4 @@ verification_level: L1
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第3章 古典时期和早期拜占庭。
+2. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。

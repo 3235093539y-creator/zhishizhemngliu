@@ -2,12 +2,13 @@
 title: 文化研究（cultural studies）
 name_en: cultural studies
 type: movement
-sub_type: discipline
+sub_type: discipline+term
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
 - discipline
 - term
+- 第6章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 77-77）
@@ -23,14 +24,35 @@ sources:
     source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 17-17）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 23-23）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 107-107）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -47,12 +69,12 @@ name_zh: 文化研究
 translation_status: source_established
 aliases:
 - cultural studies
-disambiguation: 同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-学术领域
+相邻学科
 
 ## 核心内容
 
@@ -63,6 +85,15 @@ disambiguation: 同名异指：文化研究：运动 vs 出版物；对应卡见
 - **报告判定**: term（discipline）
 - **来源**: 正文 L77、L105
 - **原文别名**: British cultural studies
+- **原文别名**: cultural studies
+- **报告判定**: term（discipline）
+- **来源**: 正文 L77、L105
+- **原文别名**: cultural studies
+- **报告判定**: term（discipline）
+- **来源**: 正文 L77、L105
+- **原文别名**: British cultural studies
+- **原文别名**: cultural studies；culturalstudies（原文连写）
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
 
 ## 在层级体系中的位置
 

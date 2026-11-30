@@ -2,7 +2,7 @@
 title: 马克思主义（Marxism）
 name_en: Marxism
 type: movement
-sub_type: ideology，候选
+sub_type: ideology，候选+term
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - movement
@@ -10,6 +10,7 @@ tags:
 - term
 - 设计美学（Aesthetics）
 - ideology
+- 第6章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 15-15）
@@ -32,14 +33,35 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 125-125）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 127-127）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 144-144）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -56,11 +78,12 @@ name_zh: 马克思主义
 translation_status: source_established
 aliases:
 - Marxism
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-思想体系
+意识形态/分析传统
 
 ## 核心内容
 
@@ -72,6 +95,17 @@ aliases:
 - **来源**: 正文 L15、L105
 - **原文别名**: Marx; Marxian
 - **报告判定**: term（ideology，候选）
+- **原文别名**: Marxian; Marx
+- **报告判定**: movement（ideology，候选）
+- **来源**: 正文 L15、L105
+- **原文别名**: Marxian; Marx
+- **报告判定**: movement（ideology，候选）
+- **来源**: 正文 L15、L105
+- **原文别名**: Marx; Marxian
+- **报告判定**: term（ideology，候选）
+- **原文别名**: Marxism；马克思主义
+- **报告判定**: term（ideology）
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
 
 ## 在层级体系中的位置
 

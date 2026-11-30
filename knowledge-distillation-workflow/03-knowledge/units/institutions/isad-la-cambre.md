@@ -43,7 +43,7 @@ relations:
   relation_type: associated_person
   note: 创办人兼院长
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: overlaps_with
   note: 以魏玛工艺美术学校与包豪斯为办学先例
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -80,7 +80,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [亨利·凡·德·维尔德（Henry van de Velde）](../persons/henry-van-de-velde.md)（相关人物：创办人兼院长）
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（交叠于：以魏玛工艺美术学校与包豪斯为办学先例）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（交叠于：以魏玛工艺美术学校与包豪斯为办学先例）
 - [未来体（Futura）](../works/futura-typeface.md)（相关作品：校内印刷厂以未来体排印文本）
 
 ## 验证状态

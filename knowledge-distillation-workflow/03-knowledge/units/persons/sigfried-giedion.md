@@ -44,7 +44,7 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
 relations:
-- target: movements/bauhaus-6.md
+- target: institutions/bauhaus.md
   relation_type: associated_institution
   note: 与施密特等在瑞士推广包豪斯与构成主义
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -75,7 +75,7 @@ translation_status: source_established
 - scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 ## 相关知识元
 
-- [包豪斯（Bauhaus）](../movements/bauhaus-6.md)（相关机构：与施密特等在瑞士推广包豪斯与构成主义）
+- [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：与施密特等在瑞士推广包豪斯与构成主义）
 
 ## 验证状态
 

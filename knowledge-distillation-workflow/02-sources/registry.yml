@@ -376,3 +376,51 @@ sources:
   independence_group: book_2006-li-yanzu-foreign-design-classics-vol2
   status: ingested
   added_date: '2026-11-29'
+- path: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md
+  doc_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
+  citation: 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。
+  sha256: 621459b84f8b1a92bc59af3919d3b6a82bdbefa22024b9ee167d47d265a335e2
+  language: zh
+  independence_group: paper_2019-huang-jianping-bauhaus-visual-design-taiwan
+  status: ingested
+  added_date: '2026-11-30'
+- path: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
+  doc_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
+  citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。
+  sha256: fc036d34380f4e16649871848c3e14d9492120388b066a51f89269a3b40f97cb
+  language: zh
+  independence_group: paper_2021-zhang-jiwen-bauhaus-craft-taiwan
+  status: ingested
+  added_date: '2026-11-30'
+- path: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
+  doc_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
+  citation: 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。
+  sha256: 7e9cc4a1a42e48753c6128e5a1881fcf080646a7c64aaec66c4de57d62897c68
+  language: zh
+  independence_group: paper_1997-wang-hongxiang-rethinking-design-history-taiwan
+  status: ingested
+  added_date: '2026-11-30'
+- path: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+  doc_id: 2020-dohmen-art-history-design-dialogue
+  citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).'
+  sha256: 53aeb9c1532e3a0c3940b2c0afdb3f9a9f24a2d2042d2709a0d7143f18cca2c4
+  language: zh
+  independence_group: paper_2020-dohmen-art-history-design-dialogue
+  status: ingested
+  added_date: '2026-11-30'
+- path: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+  doc_id: 2006-feng-yonghua-design-style-factors
+  citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。
+  sha256: da18a6be26bb99099270e7d5b52262d1154d4df275f9fa1e21f975483c316f7c
+  language: zh
+  independence_group: paper_2006-feng-yonghua-design-style-factors
+  status: ingested
+  added_date: '2026-11-30'
+- path: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+  doc_id: 2016-weng-zhuzhong-design-culture
+  citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。
+  sha256: e28c512e26a8ae96324bed5e0817d143d2a7cbe8a35607121f0cd342ccf33355
+  language: zh
+  independence_group: paper_2016-weng-zhuzhong-design-culture
+  status: ingested
+  added_date: '2026-11-30'

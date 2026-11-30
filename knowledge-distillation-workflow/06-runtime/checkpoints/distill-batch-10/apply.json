@@ -1,0 +1,47 @@
+{
+  "status": "applied",
+  "chapters": [
+    {
+      "doc_id": "2019-huang-jianping-bauhaus-visual-design-taiwan",
+      "records": 155,
+      "new": 140,
+      "merged": 15,
+      "dangling": []
+    },
+    {
+      "doc_id": "2021-zhang-jiwen-bauhaus-craft-taiwan",
+      "records": 145,
+      "new": 136,
+      "merged": 9,
+      "dangling": []
+    },
+    {
+      "doc_id": "1997-wang-hongxiang-rethinking-design-history-taiwan",
+      "records": 256,
+      "new": 230,
+      "merged": 26,
+      "dangling": []
+    },
+    {
+      "doc_id": "2020-dohmen-art-history-design-dialogue",
+      "records": 601,
+      "new": 441,
+      "merged": 160,
+      "dangling": []
+    },
+    {
+      "doc_id": "2006-feng-yonghua-design-style-factors",
+      "records": 196,
+      "new": 117,
+      "merged": 78,
+      "dangling": []
+    },
+    {
+      "doc_id": "2016-weng-zhuzhong-design-culture",
+      "records": 172,
+      "new": 121,
+      "merged": 51,
+      "dangling": []
+    }
+  ]
+}
