@@ -33,6 +33,7 @@ tags:
 - 第48篇
 - 第69篇
 - 第77篇
+- 第1章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第17章 欧美现代设计。
   location: 第17章 欧美现代设计（行 291-315）
@@ -237,14 +238,21 @@ sources:
     source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 90-90）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 29
+source_count: 30
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 17
+version: 18
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -397,3 +405,4 @@ verification_level: L1
 15. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 26. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
 29. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+30. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

@@ -326,14 +326,28 @@ sources:
     source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
     chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 43-43）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 399-399）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 42
+source_count: 44
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 21
+version: 23
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -494,3 +508,5 @@ translation_status: source_established
 32. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 41. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
 42. 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+43. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+44. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

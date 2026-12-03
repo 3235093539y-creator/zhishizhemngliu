@@ -343,14 +343,49 @@ sources:
     source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
+- citation: Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。
+  location: Bauhaus Manifesto (1919)（行 9-9）
+  evidence_ref:
+    doc_id: 1919-gropius-bauhaus-manifesto-en
+    source_file: 02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md
+    chapter_id: 1919-gropius-bauhaus-manifesto-en
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 40-40）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 462-511）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 1300-1300）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 3527-3527）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-10'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 44
+source_count: 49
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 16
+version: 18
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -472,3 +507,5 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 40. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
 42. 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
 44. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+45. Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。
+49. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

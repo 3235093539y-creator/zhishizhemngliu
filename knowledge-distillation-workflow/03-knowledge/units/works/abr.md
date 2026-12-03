@@ -1,5 +1,5 @@
 ---
-title: 布劳恩 ABR314 收音机
+title: 布劳恩收音机（ABR314）
 name_en: ABR
 type: work
 sub_type: product
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

@@ -48,14 +48,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 104-104）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -107,7 +114,6 @@ aliases:
 - role_in_theme: historical_context
 - topic_memberships: topics/design-under-political-economy.md（historical_context）
 - scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -122,3 +128,4 @@ aliases:
 ## 参考文献
 
 1. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+6. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

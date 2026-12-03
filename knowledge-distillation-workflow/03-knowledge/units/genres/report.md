@@ -8,6 +8,7 @@ tags:
 - genre
 - report
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
+- 第3章
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。'
   location: 设计师式的认知方式（Designerly Ways of Knowing）（行 13-13）
@@ -46,14 +47,21 @@ sources:
     source_file: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 1422-1422）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -100,3 +108,4 @@ RCA 报告体裁
 
 1. Nigel Cross, "Designerly Ways of Knowing," Design Studies 3, no. 4 (1982): 221–227.，设计师式的认知方式（Designerly Ways of Knowing）。
 5. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
+6. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

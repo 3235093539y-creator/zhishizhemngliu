@@ -16,13 +16,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,6 +38,7 @@ name_original: School of Design
 language_original: en
 name_zh: 芝加哥设计学校
 translation_status: source_established
+disambiguation: 同名异指：本卡为 芝加哥设计学校（School of Design）；同组另有 school-of-design-2（设计学校（school of design）），不是同一对象。
 ---
 
 ## 描述

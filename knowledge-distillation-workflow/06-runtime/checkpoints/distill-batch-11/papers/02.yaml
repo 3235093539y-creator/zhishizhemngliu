@@ -1,0 +1,949 @@
+meta:
+  doc_id: 1919-gropius-bauhaus-manifesto-en
+  volume: 1
+  chapter_no: 0
+  chapter_zh: Bauhaus Manifesto (1919)
+  pkg_file: 1919-gropius-bauhaus-manifesto-en.md
+  file_prefix: book
+  citation: Walter Gropius, "Bauhaus Manifesto" (1919), English translation.
+  acceptance_note: 由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。
+blocks:
+- - null
+  - The complete building is the final aim o
+semantic_units:
+- id: su-1
+  blocks:
+  - book-b01
+  summary: 自动压缩：The complete building is the final aim o。The complete building is the final aim of the visual ar ts. Their noblest function was once the decoration of buildings.
+  uncertainty: 自动生成，未经逐段语义复读
+kus:
+- t: person
+  slug: walter-gropius
+  title: 沃尔特·格罗皮乌斯（WALTER GROPIUS）
+  en: WALTER GROPIUS
+  sub: architect
+  desc: 包豪斯创办人、建筑师；本篇宣言署名作者
+  core:
+  - - 原文别名
+    - WALTER GROPIUS；Walter Gropius
+  - - 报告判定
+    - person（architect / educator）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - person
+  - architect
+  src:
+  - - 9
+    - 9
+  dim: C
+  theme: C.1
+  role: key_person
+  topics:
+  - - industrial-production-and-craft
+    - key_person
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: visual-ar-ts
+  title: 视觉艺术（visual ar ts）
+  en: visual ar ts
+  sub: concept
+  desc: 曾附属于建筑、后陷入孤立状态的诸视觉艺术
+  core:
+  - - 原文别名
+    - the visual ar ts（OCR 分词）；the visual arts
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: complete-building
+  title: 建筑（complete building）
+  en: complete building
+  sub: concept
+  desc: 作为总体艺术作品的建筑实体；未来应重新统合诸艺术的建筑
+  core:
+  - - 原文别名
+    - the complete building；a buiding（OCR）；buildings；a building world；the new building of the future
+  - - 报告判定
+    - term（concept / building_type）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: decoration-of-buildings
+  title: 建筑装饰（decoration of buildings）
+  en: decoration of buildings
+  sub: concept
+  desc: 视觉艺术曾承担的建筑装饰职能
+  core:
+  - - 原文别名
+    - the decoration of buildings
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: great-art-of-building
+  title: 建筑艺术（great art of building）
+  en: great art of building
+  sub: concept
+  desc: 视觉艺术曾不可分割地从属的建筑艺术整体
+  core:
+  - - 原文别名
+    - the great art of building
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: architectonic-spirit
+  title: 建筑精神（architectonic spirit）
+  en: architectonic spirit
+  sub: concept
+  desc: 建筑性的、统合各门艺术的精神原则
+  core:
+  - - 原文别名
+    - the architectonic spirit
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: salon-art
+  title: 沙龙艺术（salon art）
+  en: salon art
+  sub: concept
+  desc: 与建筑整体脱节、被贬抑的艺术形态
+  core:
+  - - 原文别名
+    - „salon art“
+  - - 报告判定
+    - term（concept / style）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: craftsmen
+  title: 工匠（craftsmen）
+  en: craftsmen
+  sub: role
+  desc: 手工艺劳动者；宣言呼吁联合的创作主体
+  core:
+  - - 原文别名
+    - craftsmen；the craftsman；a million workers
+  - - 报告判定
+    - term（role）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 1
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: ch08-term-351
+  title: 建筑师（architects）
+  en: architects
+  sub: role
+  desc: 应重新转向手工艺的建筑从业者
+  core:
+  - - 原文别名
+    - architects；A rc h i t e c t s（OCR 字间空格）
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 1
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: painters
+  title: 画家（painters）
+  en: painters
+  sub: role
+  desc: 应重新转向手工艺的绘画从业者
+  core:
+  - - 原文别名
+    - painters；p a i n t e r s（OCR 字间空格）
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 1
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: sculptors
+  title: 雕塑家（sculptors）
+  en: sculptors
+  sub: role
+  desc: 应重新转向手工艺的雕塑从业者
+  core:
+  - - 原文别名
+    - sculptors；s c u l p t o r s（OCR 字间空格）
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 1
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: art-schools
+  title: 艺术学校（art schools）
+  en: art schools
+  sub: institution_type
+  desc: 旧式、无法创造艺术统一的教育机构类型
+  core:
+  - - 原文别名
+    - art schools；the old art schools
+  - - 报告判定
+    - term（institution_type）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - institution_type
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: art-3
+  title: 艺术（art）
+  en: art
+  sub: concept
+  desc: 不可教授、与手工艺无本质区别的范畴
+  core:
+  - - 原文别名
+    - art；Art
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 3
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: workshop
+  title: 工坊（workshop）
+  en: workshop
+  sub: institution_type
+  desc: 艺术学校应重新成为的工艺实践单位类型
+  core:
+  - - 原文别名
+    - workshop
+  - - 报告判定
+    - term（institution_type）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - institution_type
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: drawing
+  title: 绘画（drawing）
+  en: drawing
+  sub: art_category
+  desc: 与设计、手工艺并列的造形活动
+  core:
+  - - 原文别名
+    - drawing；paintng（OCR）；painting
+  - - 报告判定
+    - term（art_category）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - art_category
+  src:
+  - - 3
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: designers
+  title: 设计师（designers）
+  en: designers
+  sub: role
+  desc: 造形/设计从业者角色
+  core:
+  - - 原文别名
+    - designers
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: handicraft-artists
+  title: 手工艺艺术家（handicraft-artists）
+  en: handicraft-artists
+  sub: role
+  desc: 介于手工艺与艺术之间的从业者
+  core:
+  - - 原文别名
+    - handicraft-artists
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: trade
+  title: 手艺（trade）
+  en: trade
+  sub: concept
+  desc: 可学习、可精通的工艺行业
+  core:
+  - - 原文别名
+    - a trade；the trade；craft；c r a ft（OCR 字间空格）
+  - - 报告判定
+    - term（concept / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 3
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: profession
+  title: 职业（profession）
+  en: profession
+  sub: concept
+  desc: 被宣言否认的艺术职业标签
+  core:
+  - - 原文别名
+    - „profession“
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: artist
+  title: 艺术家（artist）
+  en: artist
+  sub: role
+  desc: 被界定为「高尚工匠」的角色
+  core:
+  - - 原文别名
+    - artist；the ar tist（OCR）
+  - - 报告判定
+    - term（role / profession）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - role
+  src:
+  - - 3
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: moments-of-inspiration
+  title: 灵感（moments of inspiration）
+  en: moments of inspiration
+  sub: concept
+  desc: 艺术生成中非意志所能控制的灵感/恩典
+  core:
+  - - 原文别名
+    - moments of inspiration；the grace of heaven
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: proficiency-in-his-craft
+  title: 工艺精通（proficiency in his craft）
+  en: proficiency in his craft
+  sub: concept
+  desc: 每位艺术家必备的工艺熟练度
+  core:
+  - - 原文别名
+    - proficiency in his craft；p ro fi c i e n c y … c r a ft（OCR 字间空格）
+  - - 报告判定
+    - term（concept / principle）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: creative-imagination
+  title: 创造性想象力（creative imagination）
+  en: creative imagination
+  sub: concept
+  desc: 工艺精通所生的创造源泉
+  core:
+  - - 原文别名
+    - creative imagination
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 5
+    - 5
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: new-guild-of-craftsmen
+  title: 工匠行会（new guild of craftsmen）
+  en: new guild of craftsmen
+  sub: guild_type
+  desc: 拟议中的、无阶级差别的工匠联合体类型
+  core:
+  - - 原文别名
+    - a new guild of craftsmen
+  - - 报告判定
+    - term（guild_type）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - guild_type
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: class-distinctions
+  title: 阶级差别（class distinctions）
+  en: class distinctions
+  sub: concept
+  desc: 工匠与艺术家之间的等级区隔
+  core:
+  - - 原文别名
+    - the class distinctions
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: this-unity
+  title: 统一（this unity）
+  en: this unity
+  sub: concept
+  desc: 建筑、雕塑、绘画合一的总体性
+  core:
+  - - 原文别名
+    - this unity；in one unity
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 3
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: new-faith
+  title: 新信仰（new faith）
+  en: new faith
+  sub: concept
+  desc: 新建筑所象征的信仰
+  core:
+  - - 原文别名
+    - a new faith
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: crystal-symbol
+  title: 水晶象征（crystal symbol）
+  en: crystal symbol
+  sub: concept
+  desc: 新信仰的水晶般象征（明喻）
+  core:
+  - - 原文别名
+    - the crystal symbol
+  - - 报告判定
+    - term（concept / symbol_type）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 7
+    - 7
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: creative-activity
+  title: 创造性活动（creative activity）
+  en: creative activity
+  sub: concept
+  desc: 年轻人投身创作的方向
+  core:
+  - - 原文别名
+    - creative activity
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: term
+  slug: conscious-co-operative-effort
+  title: 协作（conscious co-operative effort）
+  en: conscious co-operative effort
+  sub: concept
+  desc: 全体工匠有意识的合作
+  core:
+  - - 原文别名
+    - the conscious co-operative effort
+  - - 报告判定
+    - term（concept）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - term
+  - concept
+  src:
+  - - 1
+    - 1
+  dim: C
+  theme: C.1
+  role: term_anchor
+  topics:
+  - - industrial-production-and-craft
+    - term_anchor
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文
+- t: procedure
+  slug: learning-a-trade
+  title: 学手艺（learning a trade）
+  en: learning a trade
+  sub: craft
+  desc: 年轻人以学习一门手艺开始职业生涯的养成过程
+  core:
+  - - 原文别名
+    - learning a trade；begins his career by learning a trade
+  - - 报告判定
+    - procedure（craft / apprenticeship）
+  - - 章节
+    - 第2章 Bauhaus Manifesto (1919)
+  tags:
+  - 第2章
+  - procedure
+  - craft
+  src:
+  - - 3
+    - 3
+  dim: C
+  theme: C.1
+  role: procedure
+  topics:
+  - - industrial-production-and-craft
+    - procedure
+  rel: []
+  su:
+  - su-1
+  uncertainty: 候选来自分类报告，desc 未逐条回核原文

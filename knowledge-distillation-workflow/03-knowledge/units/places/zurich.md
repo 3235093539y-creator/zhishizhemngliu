@@ -12,6 +12,7 @@ tags:
 - other
 - 第25章
 - 第44篇
+- 第3章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 4444-4444）
@@ -48,14 +49,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 1687-1687）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 3707-3707）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -124,3 +139,4 @@ aliases:
 
 1. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 5. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+7. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

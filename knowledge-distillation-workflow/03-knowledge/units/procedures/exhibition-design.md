@@ -33,6 +33,7 @@ tags:
 - 第7章
 - term
 - profession
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第21章。
   location: 第21章（分析文档 §15.1/§15.2；原文定位待补）
@@ -153,14 +154,28 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 1273-1273）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 2887-2887）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-26'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 17
+source_count: 19
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 7
+version: 8
 evidence_status: source_backed
 disambiguation: 保留主类 procedure；原 term 小类 concept 已并入本卡。
 relations: []
@@ -314,3 +329,4 @@ translation_status: source_established
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第37章。
 1. 维克多·马格林：《世界设计史》第2卷，中译本，第20章。
 13. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
+19. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

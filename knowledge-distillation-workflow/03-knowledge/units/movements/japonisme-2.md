@@ -2,7 +2,7 @@
 title: 日本主义（Japonisme）
 name_en: Japonisme
 type: movement
-sub_type: style
+sub_type: style+term
 tags:
 - 第3章
 - movement
@@ -10,6 +10,7 @@ tags:
 - 第12章
 - term
 - concept
+- 第5章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 2127-2127）
@@ -25,14 +26,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 197-197）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -49,12 +57,13 @@ name_zh: 日本主义
 translation_status: source_established
 aliases:
 - Japonisme
-disambiguation: 同名异指：本卡为 日本主义（Japonisme）；同组另有 japonisme（日本風尚（Japonisme）），不是同一对象。
+- 日本風尚（Japonisme）
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-运动/风格；concept
+19 世紀末歐洲日本藝術浪潮
 
 ## 核心内容
 
@@ -67,6 +76,18 @@ disambiguation: 同名异指：本卡为 日本主义（Japonisme）；同组另
 - **原文别名**: 运动/风格
 - **报告判定**: concept
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Japonisme
+- **报告判定**: movement（style）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: Japonisme
+- **报告判定**: movement（style）
+- **章节**: 第3章 “新艺术”运动
+- **原文别名**: 运动/风格
+- **报告判定**: concept
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: Japonisme（原文未載）
+- **报告判定**: term（concept）
+- **章节**: 第5章 「設計風格」形成因素之研究
 
 ## 在层级体系中的位置
 

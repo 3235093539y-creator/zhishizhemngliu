@@ -1,6 +1,6 @@
 ---
-title: SCR-300 手提无线电话机
-name_en: "SCR-300"
+title: 手提无线电话机（SCR-300）
+name_en: SCR-300
 type: device
 sub_type: machine
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,7 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
-disambiguation: "同名缩写/字段相近：本卡为 SCR-300 手提无线电话机；与同组 scr-3（SCR-536 报话机）；scr-5（SCR-625 地雷探测器）；scr-2（SCR-584 雷达）；scr（SCR-720 机载雷达） 不是同一对象。"
+disambiguation: 同名缩写/字段相近：本卡为 SCR-300 手提无线电话机；与同组 scr-3（SCR-536 报话机）；scr-5（SCR-625 地雷探测器）；scr-2（SCR-584 雷达）；scr（SCR-720 机载雷达） 不是同一对象。
 ---
 
 ## 描述

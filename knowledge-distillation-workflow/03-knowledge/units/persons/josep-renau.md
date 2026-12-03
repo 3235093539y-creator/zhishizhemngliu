@@ -34,7 +34,7 @@ topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: key_person
 relations:
-- target: terms/photomontage.md
+- target: procedures/photomontage-2.md
   relation_type: uses_procedure
   note: 以照片合成与喷枪制作政治海报
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -70,7 +70,7 @@ translation_status: source_established
 
 ## 相关知识元
 
-- [蒙太奇（photomontage）](../terms/photomontage.md)（使用方法：以照片合成与喷枪制作政治海报）
+- [蒙太奇（photomontage）](../procedures/photomontage-2.md)（使用方法：以照片合成与喷枪制作政治海报）
 - [海报（Poster）](../genres/poster-2.md)（体现：内战共和党宣传海报的主要作者之一）
 
 ## 验证状态

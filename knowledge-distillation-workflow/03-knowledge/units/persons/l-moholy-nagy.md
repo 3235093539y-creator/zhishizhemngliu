@@ -29,7 +29,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -44,6 +44,14 @@ relations:
   note: 反向：《新视觉》（Moholy-Nagy） → 摩赫里·纳吉（L. Moholy Nagy）
   evidence: 纳吉著
   evidence_ref: 02-sources/2019-huang-jianping-bauhaus-visual-design-taiwan/2019-huang-jianping-bauhaus-visual-design-taiwan.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/page-layout.md
+  relation_type: creator_of
+  note: 反向：版面设计（Page layout） → 摩赫里·纳吉（L. Moholy Nagy）
+  evidence: 莫霍利-纳吉《国家包豪斯》版面设计
+  evidence_ref: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -78,6 +86,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [moholy-nagy-4](../publications/moholy-nagy-4.md)（author_of：反向：《新视觉》（Moholy-Nagy） → 摩赫里·纳吉（L. Moholy Nagy））
+- [page-layout](../works/page-layout.md)（creator_of：反向：版面设计（Page layout） → 摩赫里·纳吉（L. Moholy Nagy））
 
 ## 验证状态
 

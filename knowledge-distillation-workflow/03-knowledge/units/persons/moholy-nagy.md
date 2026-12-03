@@ -12,6 +12,7 @@ tags:
 - 第1章
 - designer
 - 第3章
+- 第4章
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第36章 亚洲：日本（1900—1937）。
   location: 第36章 亚洲：日本（1900—1937）（行 354-354）
@@ -41,14 +42,21 @@ sources:
     source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
     chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》出版社试读（含第五章），北京：清华大学出版社，2018。，中国设计研究百年·第五章。
+  location: 中国设计研究百年·第五章（行 828-828）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -104,3 +112,4 @@ disambiguation: 同名异指：本卡为 莫霍利-纳吉（Moholy-Nagy）；同
 2. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 3. 黄剑平、林伯贤、林荣泰（2019）。〈包豪斯视觉设计在台湾的延续和交融—以1967-1970年间《工业设计》杂志封面设计为例〉。《设计学报》24(4)，65–88。，包豪斯視覺設計在台灣的延續和交融。
 4. 王鸿祥（1997）。〈设计史的再思考－一个台湾设计史论述的假说〉。，設計史的再思考。
+5. 祝帅：《中国设计研究百年》出版社试读（含第五章），北京：清华大学出版社，2018。，中国设计研究百年·第五章。

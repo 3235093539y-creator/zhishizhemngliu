@@ -1,14 +1,14 @@
 # 语义重复审计
 
 > 日期：2026-11-29
-> 范围：12816 个 KU；同类型同 `name_en` 组 0；跨类型同名组 151。
+> 范围：13830 个 KU；同类型同 `name_en` 组 0；跨类型同名组 166。
 > 只读审计；`true_duplicate` 建议合并，`false_duplicate` 补 `name_en`，跨类型默认不合并。
 
 ## 摘要
 
 - 真重复候选：**0** 组
 - 假重复（name_en 截断/不同型号年份）：**0** 组
-- 跨类型同名：**151** 组
+- 跨类型同名：**166** 组
 
 ## A. 真重复候选
 
@@ -24,6 +24,7 @@
 
 | name_en | 类型 | slugs |
 |---|---|---|
+| abstraction | term/work | abstraction / abstraction-2 |
 | Accademia del Disegno | event/institution | accademia-del-disegno-2 / accademia-del-disegno |
 | AIS | event/institution | ais-2 / ais |
 | Alfa Romeo | device/institution | alfa-romeo-4 / alfa-romeo |
@@ -31,6 +32,7 @@
 | Art | institution/publication/term | art / art-2 / art-3 |
 | Art Center College of Design | institution/work | art-center-college-of-design / art-center-college-of-design-3 |
 | Art Nouveau | movement/publication | art-nouveau / art-nouveau-2 |
+| Arts Club of Chicago | event/institution | arts-club-of-chicago-2 / arts-club-of-chicago |
 | Arusu | institution/work | arusu / arusu-2 |
 | ASME | event/institution | asme-2 / asme |
 | Aspen Design Conference | event/series | aspen-design-conference / aspen-design-conference-2 |
@@ -40,17 +42,23 @@
 | Ballets Russes | event/institution | ballets-russes-2 / ballets-russes |
 | Baltars | event/work | baltars-2 / baltars |
 | Bank of England | institution/work | bank-of-england / bank-of-england-2 |
+| Baroque | movement/period | baroque / baroque-2 |
 | Bauhaus | institution/publication | bauhaus / bauhaus-2 |
+| Bauhausbücher | publication/series | bauhausbucher / bauhausbucher-2 |
+| Bauhaus dances | series/term | bauhaus-dances-2 / bauhaus-dances |
+| Bauhaus exhibition | event/work | bauhaus-exhibition / bauhaus-exhibition-2 |
 | Bauhaus-Light | publication/work | bauhaus-light-2 / bauhaus-light |
 | Bell Telephone | institution/work | bell-telephone / bell-telephone-2 |
+| BK | event/work | bk-2 / bk |
 | Braun | institution/symbol | braun / braun-2 |
-| CAD | procedure/term | cad-2 / cad |
 | CETRA | event/institution/publication | cetra-3 / cetra / cetra-2 |
 | Chrysler | institution/work | chrysler / chrysler-2 |
 | Coca-Cola | institution/symbol | coca-cola / coca-cola-2 |
+| composition | term/work | composition-2 / composition |
 | computer | device/publication | computer-2 / computer |
 | Condé Nast | institution/person | conde-nast-2 / conde-nast |
 | Conference on Design Methods | event/publication | conference-on-design-methods-2 / conference-on-design-methods |
+| construction | procedure/work | construction / construction-2 |
 | Consumer Society | publication/term | consumer-society / consumer-society-2 |
 | Consumption | publication/term | consumption / consumption-2 |
 | Cult Object | publication/term | cult-object-2 / cult-object |
@@ -71,6 +79,7 @@
 | Design Participation | event/publication/term | design-participation-3 / design-participation / design-participation-2 |
 | Design Science | publication/term | design-science / design-science-2 |
 | Design Studies | publication/series/term | design-studies / design-studies-2 / design-studies-3 |
+| Dessau-Törten | place/work | dessau-torten / dessau-torten-2 |
 | DMWD | event/institution | dmwd-2 / dmwd |
 | documenta | event/series | documenta-2 / documenta |
 | Duralex | institution/work | duralex / duralex-2 |
@@ -83,7 +92,6 @@
 | Forbidden City | place/work | forbidden-city / forbidden-city-2 |
 | FORM | publication/term | form / form-2 |
 | Formes Utiles | event/institution | formes-utiles-2 / formes-utiles |
-| Frankfurt School | institution/movement | frankfurt-school-2 / frankfurt-school |
 | Frank Sander | event/person | frank-sander-2 / frank-sander |
 | Franz Schneider | institution/person | franz-schneider-2 / franz-schneider |
 | Gender | publication/term | gender / gender-2 |
@@ -95,17 +103,18 @@
 | Henry Kaiser | institution/person | henry-kaiser-2 / henry-kaiser |
 | High Tech | movement/publication/term | high-tech-3 / high-tech / high-tech-2 |
 | History of Design | publication/term | history-of-design-2 / history-of-design |
+| house | event/work | house-2 / house |
 | house style manual | genre/publication | house-style-manual-2 / house-style-manual |
 | Icograda | event/institution | icograda-2 / icograda |
 | ICSID | event/institution | icsid-2 / icsid |
 | Industrial Design | publication/term | industrial-design / industrial-design-2 |
 | Intel micro-processor | device/event | intel-micro-processor-2 / intel-micro-processor |
 | International Style | movement/publication | international-style / international-style-2 |
-| Japonisme | movement/term | japonisme-2 / japonisme |
 | Jean Dupas | person/work | jean-dupas / jean-dupas-2 |
 | JIDA | event/institution | jida / jida-2 |
 | John Hutchison | institution/person | john-hutchison-2 / john-hutchison |
 | Karakuri | device/term | karakuri-2 / karakuri |
+| kite-festival | series/term | kite-festival-2 / kite-festival |
 | La Pavoni | institution/work | la-pavoni / la-pavoni-2 |
 | Larousse | institution/publication | larousse / larousse-2 |
 | lecture | genre/procedure | lecture-2 / lecture |
@@ -118,6 +127,7 @@
 | microprocessor | device/term | microprocessor / micro-processor |
 | MIT | event/place | mit-2 / mit |
 | Moholy-Nagy | person/publication | moholy-nagy / moholy-nagy-4 |
+| monument | term/work | monument / monument-2 |
 | NDRC | event/institution | ndrc-2 / ndrc |
 | new cultural history | movement/publication | new-cultural-history-2 / new-cultural-history |
 | New Deal | event/term | new-deal-2 / new-deal |
@@ -134,16 +144,6 @@
 | past | period/publication | past-2 / past |
 | Pfaff | device/institution | pfaff-2 / pfaff |
 | P H | person/work | p-h / ph |
-| Philips | institution/publication/symbol | philips / philips-2 / philips-3 |
-| Pininfarina | institution/person | pininfarina-2 / pininfarina |
-| Porsche | device/institution | porsche-2 / porsche |
-| post-Fordism | period/term | post-fordism / post-fordism-2 |
-| postmodernism | movement/publication/term | postmodernism / post-modernism / postmodernism-2 |
-| Product Design | publication/term | product-design / product-design-2 |
-| Public Sphere | publication/term | public-sphere / public-sphere-2 |
-| Qing dynasty | period/term | qing-dynasty-2 / qing-dynasty |
-| radio | device/term | radio-2 / radio |
-| Renaissance | movement/period | renaissance-2 / renaissance |
 
 ## 说明
 

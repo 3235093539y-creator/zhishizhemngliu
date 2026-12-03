@@ -1,5 +1,5 @@
 ---
-title: 苹果 Macintosh 电脑
+title: 苹果电脑（Macintosh）
 name_en: Macintosh
 type: device
 sub_type: machine+work
@@ -44,13 +44,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

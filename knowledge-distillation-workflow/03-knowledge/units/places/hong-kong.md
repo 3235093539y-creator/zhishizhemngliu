@@ -67,14 +67,42 @@ sources:
     source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 62-62）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 66-66）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 88-88）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 90-90）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -149,3 +177,4 @@ aliases:
 3. Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）。
 5. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 7. Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。
+11. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

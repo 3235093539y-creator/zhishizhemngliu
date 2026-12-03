@@ -4,9 +4,9 @@
 
 | 指标 | 当前值 | 说明 |
 |---|---|---|
-| 知识元总数 | **12816**（以 `current-health.json` 当前快照为准） | 世界设计史试点蒸馏 |
+| 知识元总数 | **13830**（以 `current-health.json` 当前快照为准） | 世界设计史试点蒸馏 |
 | claim 数 | **0** | 断言层待建（研究债务） |
-| relation 数 | **28921** | relation-index.yml 权威口径 |
+| relation 数 | **31004** | relation-index.yml 权威口径 |
 | structural_health | **93/130** | 结构门禁健康 |
 | traceability | **9/15** | 可追溯性（claim 层空缺所致） |
 

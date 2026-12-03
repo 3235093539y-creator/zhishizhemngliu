@@ -1,5 +1,5 @@
 ---
-title: 大智浩邀 Eva Plau 在日开办“色彩感觉”研究讲习会
+title: 大智浩邀在日开办色彩感觉研究讲习会（Eva Plau）
 name_en: Eva Plau
 type: event
 sub_type: conference/workshop
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2019-huang-jianping-bauhaus-visual-design-taiwan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

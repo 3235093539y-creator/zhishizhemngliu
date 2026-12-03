@@ -1,6 +1,6 @@
 ---
-title: 比尔 REA 农村电气化招贴
-name_en: "Beall REA rural electrification poster"
+title: 比尔农村电气化招贴（REA）
+name_en: Beall REA rural electrification poster
 type: work
 sub_type: poster
 tags:
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,7 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: REA
 language_original: en
 name_zh: 比尔 REA 农村电气化招贴
-disambiguation: "同名缩写/字段相近：本卡为 比尔 REA 农村电气化招贴；与同组 rea（农村电气化管理局（REA）） 不是同一对象。"
+disambiguation: 同名缩写/字段相近：本卡为 比尔 REA 农村电气化招贴；与同组 rea（农村电气化管理局（REA）） 不是同一对象。
 ---
 
 ## 描述

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T15:18:43",
+  "timestamp": "2026-12-03T19:08:04",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 12816,
+    "total_units": 13830,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,33 +30,33 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 12816,
-    "complete_assignments": 12816,
+    "total_units": 13830,
+    "complete_assignments": 13830,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "12816/12816",
-      "primary_dimension": "12816/12816",
-      "primary_theme": "12816/12816",
-      "topic_memberships": "12816/12816"
+      "primary_domain": "13830/13830",
+      "primary_dimension": "13830/13830",
+      "primary_theme": "13830/13830",
+      "topic_memberships": "13830/13830"
     }
   },
   "counts_by_type": {
-    "persons": 3198,
-    "institutions": 1726,
-    "places": 806,
-    "polities": 546,
-    "works": 1066,
-    "publications": 1546,
-    "terms": 1798,
-    "procedures": 481,
-    "events": 608,
+    "persons": 3393,
+    "institutions": 1814,
+    "places": 866,
+    "polities": 553,
+    "works": 1314,
+    "publications": 1636,
+    "terms": 1928,
+    "procedures": 530,
+    "events": 682,
     "carriers": 9,
-    "devices": 299,
-    "periods": 232,
-    "movements": 289,
-    "genres": 80,
-    "symbols": 45,
-    "series": 45,
+    "devices": 303,
+    "periods": 253,
+    "movements": 299,
+    "genres": 104,
+    "symbols": 47,
+    "series": 57,
     "infrastructures": 42
   },
   "required_field_missing": {
@@ -412,6 +412,70 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-069.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-070.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-071.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-072.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-073.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-074.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-075.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-076.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-077.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-078.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-079.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-080.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-081.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-082.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-083.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/2018-zhu-shuai-century-chinese-design-research-sample-place-084.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
         "field": "modern_name"
       },
@@ -472,6 +536,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/2025-li-jie-zheng-ke-bauhaus-china-place-042.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/aachen.md",
         "field": "modern_name"
       },
@@ -484,6 +552,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/agnetendorf.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/albania.md",
         "field": "modern_name"
       },
@@ -493,6 +565,10 @@
       },
       {
         "file": "03-knowledge/units/places/alexandria.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/alfeld-on-the-leine.md",
         "field": "modern_name"
       },
       {
@@ -516,7 +592,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/amt-thun.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/angola.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/anhalt.md",
         "field": "modern_name"
       },
       {
@@ -572,6 +656,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/balkans.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/baltimore.md",
         "field": "modern_name"
       },
@@ -600,11 +688,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/berchtesgaden.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/berlin.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/bern.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/bernau.md",
         "field": "modern_name"
       },
       {
@@ -620,11 +716,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/black-mountain.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/bologna.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/bordeaux.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/borsod.md",
         "field": "modern_name"
       },
       {
@@ -673,6 +777,10 @@
       },
       {
         "file": "03-knowledge/units/places/brussels.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/budapest.md",
         "field": "modern_name"
       },
       {
@@ -2220,6 +2328,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/continent.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/continental-europe.md",
         "field": "modern_name"
       },
@@ -2264,11 +2376,23 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/dessau-torten.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/dessau.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/detroit.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/dornburg.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/dusseldorf-2.md",
         "field": "modern_name"
       },
       {
@@ -2309,6 +2433,14 @@
       },
       {
         "file": "03-knowledge/units/places/england.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/essen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/esthonia.md",
         "field": "modern_name"
       },
       {
@@ -2408,6 +2540,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/guangzhou.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/guben.md",
         "field": "modern_name"
       },
@@ -2416,7 +2552,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/haag.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hagen.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/hague.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/halle.md",
         "field": "modern_name"
       },
       {
@@ -2429,6 +2577,10 @@
       },
       {
         "file": "03-knowledge/units/places/hannover.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/hanover.md",
         "field": "modern_name"
       },
       {
@@ -2445,6 +2597,10 @@
       },
       {
         "file": "03-knowledge/units/places/hertfordshire.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/holland.md",
         "field": "modern_name"
       },
       {
@@ -2469,6 +2625,10 @@
       },
       {
         "file": "03-knowledge/units/places/illinois.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/ilm.md",
         "field": "modern_name"
       },
       {
@@ -2508,6 +2668,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/jena.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/jingdezhen.md",
         "field": "modern_name"
       },
@@ -2517,6 +2681,10 @@
       },
       {
         "file": "03-knowledge/units/places/kaifeng.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kaiserswerth.md",
         "field": "modern_name"
       },
       {
@@ -2541,6 +2709,14 @@
       },
       {
         "file": "03-knowledge/units/places/koritschen.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/kowloon-tong.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/krefeld.md",
         "field": "modern_name"
       },
       {
@@ -2616,11 +2792,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/linz.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/lisbon.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/little-fenton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/liuzhou.md",
         "field": "modern_name"
       },
       {
@@ -2677,6 +2861,10 @@
       },
       {
         "file": "03-knowledge/units/places/manhattan.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/mannheim.md",
         "field": "modern_name"
       },
       {
@@ -2812,7 +3000,15 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/north-africa.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/north-america.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/north-carolina.md",
         "field": "modern_name"
       },
       {
@@ -2849,6 +3045,10 @@
       },
       {
         "file": "03-knowledge/units/places/oak-park.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/oberweimar.md",
         "field": "modern_name"
       },
       {
@@ -2897,6 +3097,10 @@
       },
       {
         "file": "03-knowledge/units/places/pasadena.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/pecs.md",
         "field": "modern_name"
       },
       {
@@ -3020,6 +3224,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/saale.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/saaremaa.md",
         "field": "modern_name"
       },
@@ -3041,6 +3249,10 @@
       },
       {
         "file": "03-knowledge/units/places/sapporo-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/saxe-weimar.md",
         "field": "modern_name"
       },
       {
@@ -3140,6 +3352,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/stettin.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/stockholm.md",
         "field": "modern_name"
       },
@@ -3216,6 +3432,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/tokio.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/tokyo.md",
         "field": "modern_name"
       },
@@ -3276,6 +3496,10 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/velten.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/venezuela.md",
         "field": "modern_name"
       },
@@ -3324,11 +3548,19 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/places/wellesley.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/places/west-3.md",
         "field": "modern_name"
       },
       {
         "file": "03-knowledge/units/places/west-berlin.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/west-coast.md",
         "field": "modern_name"
       },
       {
@@ -3345,6 +3577,10 @@
       },
       {
         "file": "03-knowledge/units/places/western-society.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/westphalia.md",
         "field": "modern_name"
       },
       {
@@ -3365,6 +3601,10 @@
       },
       {
         "file": "03-knowledge/units/places/wolverhampton.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/places/worlitz.md",
         "field": "modern_name"
       },
       {
@@ -3413,120 +3653,120 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 807
+    "warning_count": 867
   },
   "type_body_coverage": {
     "person": {
-      "total": 3198,
+      "total": 3393,
       "coverage": {
-        "birth_death": "1/3198",
-        "nationality": "1/3198",
-        "occupation": "36/3198",
-        "contribution_scope": "25/3198",
-        "representative_works": "4/3198",
-        "associated_institutions": "0/3198"
+        "birth_death": "1/3393",
+        "nationality": "1/3393",
+        "occupation": "36/3393",
+        "contribution_scope": "25/3393",
+        "representative_works": "4/3393",
+        "associated_institutions": "0/3393"
       }
     },
     "institution": {
-      "total": 1726,
+      "total": 1814,
       "coverage": {
-        "official_name": "0/1726",
-        "institution_type": "20/1726",
-        "location": "4/1726",
-        "active_period": "4/1726",
-        "parent_institution": "0/1726",
-        "collections": "1/1726"
+        "official_name": "0/1814",
+        "institution_type": "20/1814",
+        "location": "4/1814",
+        "active_period": "4/1814",
+        "parent_institution": "0/1814",
+        "collections": "1/1814"
       }
     },
     "place": {
-      "total": 806,
+      "total": 866,
       "coverage": {
-        "modern_name": "7/806",
-        "historical_names": "0/806",
-        "coordinates": "0/806",
-        "spatial_scope": "7/806",
-        "administrative_context": "0/806",
-        "related_events": "0/806"
+        "modern_name": "7/866",
+        "historical_names": "0/866",
+        "coordinates": "0/866",
+        "spatial_scope": "7/866",
+        "administrative_context": "0/866",
+        "related_events": "0/866"
       }
     },
     "polity": {
-      "total": 546,
+      "total": 553,
       "coverage": {
-        "polity_type": "2/546",
-        "period_active": "2/546",
-        "capital": "1/546",
-        "territory": "1/546",
-        "government_form": "1/546",
-        "sovereignty": "0/546",
-        "ruling_house": "0/546",
-        "predecessor": "0/546",
-        "successor": "0/546",
-        "related_peoples": "0/546",
-        "related_places": "0/546",
-        "related_events": "0/546"
+        "polity_type": "2/553",
+        "period_active": "2/553",
+        "capital": "1/553",
+        "territory": "1/553",
+        "government_form": "1/553",
+        "sovereignty": "0/553",
+        "ruling_house": "0/553",
+        "predecessor": "0/553",
+        "successor": "0/553",
+        "related_peoples": "0/553",
+        "related_places": "0/553",
+        "related_events": "0/553"
       }
     },
     "work": {
-      "total": 1066,
+      "total": 1314,
       "coverage": {
-        "title_original": "0/1066",
-        "creator": "11/1066",
-        "year": "0/1066",
-        "medium": "0/1066",
-        "format": "0/1066",
-        "collection": "0/1066",
-        "image_assets": "0/1066",
-        "visual_features": "0/1066"
+        "title_original": "0/1314",
+        "creator": "11/1314",
+        "year": "0/1314",
+        "medium": "0/1314",
+        "format": "0/1314",
+        "collection": "0/1314",
+        "image_assets": "0/1314",
+        "visual_features": "0/1314"
       }
     },
     "publication": {
-      "total": 1546,
+      "total": 1636,
       "coverage": {
-        "title_original": "1/1546",
-        "author": "25/1546",
-        "publication_year": "6/1546",
-        "publisher": "10/1546",
-        "doi": "0/1546",
-        "isbn": "0/1546",
-        "worldcat": "0/1546",
-        "archive_url": "0/1546",
-        "edition": "0/1546"
+        "title_original": "1/1636",
+        "author": "25/1636",
+        "publication_year": "6/1636",
+        "publisher": "10/1636",
+        "doi": "0/1636",
+        "isbn": "0/1636",
+        "worldcat": "0/1636",
+        "archive_url": "0/1636",
+        "edition": "0/1636"
       }
     },
     "term": {
-      "total": 1798,
+      "total": 1928,
       "coverage": {
-        "term_original": "9/1798",
-        "name_zh": "9/1798",
-        "definition": "10/1798",
-        "scope_note": "1/1798",
-        "broader_terms": "0/1798",
-        "narrower_terms": "0/1798",
-        "related_terms": "2/1798"
+        "term_original": "8/1928",
+        "name_zh": "8/1928",
+        "definition": "9/1928",
+        "scope_note": "1/1928",
+        "broader_terms": "0/1928",
+        "narrower_terms": "0/1928",
+        "related_terms": "2/1928"
       }
     },
     "procedure": {
-      "total": 481,
+      "total": 530,
       "coverage": {
-        "action_name": "0/481",
-        "steps": "0/481",
-        "inputs": "0/481",
-        "outputs": "0/481",
-        "constraints": "0/481",
-        "example_works": "0/481",
-        "historical_context": "0/481"
+        "action_name": "0/530",
+        "steps": "0/530",
+        "inputs": "0/530",
+        "outputs": "0/530",
+        "constraints": "0/530",
+        "example_works": "0/530",
+        "historical_context": "0/530"
       }
     },
     "event": {
-      "total": 608,
+      "total": 682,
       "coverage": {
-        "date": "15/608",
-        "location": "8/608",
-        "participants": "1/608",
-        "cause": "1/608",
-        "result": "11/608",
-        "associated_works": "0/608",
-        "source_basis": "0/608"
+        "date": "15/682",
+        "location": "8/682",
+        "participants": "1/682",
+        "cause": "1/682",
+        "result": "11/682",
+        "associated_works": "0/682",
+        "source_basis": "0/682"
       }
     },
     "carrier": {
@@ -3540,62 +3780,62 @@
       }
     },
     "device": {
-      "total": 299,
+      "total": 303,
       "coverage": {
-        "device_type": "0/299",
-        "inventor": "0/299",
-        "year": "0/299",
-        "power_source": "0/299",
-        "related_works": "0/299"
+        "device_type": "0/303",
+        "inventor": "0/303",
+        "year": "0/303",
+        "power_source": "0/303",
+        "related_works": "0/303"
       }
     },
     "period": {
-      "total": 232,
+      "total": 253,
       "coverage": {
-        "period_type": "0/232",
-        "start_year": "0/232",
-        "end_year": "0/232",
-        "region": "0/232",
-        "related_events": "0/232"
+        "period_type": "0/253",
+        "start_year": "0/253",
+        "end_year": "0/253",
+        "region": "0/253",
+        "related_events": "0/253"
       }
     },
     "movement": {
-      "total": 289,
+      "total": 299,
       "coverage": {
-        "movement_type": "0/289",
-        "period_active": "0/289",
-        "key_persons": "0/289",
-        "key_works": "0/289",
-        "key_publications": "0/289"
+        "movement_type": "0/299",
+        "period_active": "0/299",
+        "key_persons": "0/299",
+        "key_works": "0/299",
+        "key_publications": "0/299"
       }
     },
     "genre": {
-      "total": 80,
+      "total": 104,
       "coverage": {
-        "genre_type": "0/80",
-        "medium": "0/80",
-        "typical_length": "0/80",
-        "examples": "0/80"
+        "genre_type": "0/104",
+        "medium": "0/104",
+        "typical_length": "0/104",
+        "examples": "0/104"
       }
     },
     "symbol": {
-      "total": 45,
+      "total": 47,
       "coverage": {
-        "symbol_type": "1/45",
-        "creator": "1/45",
-        "year": "1/45",
-        "owner": "1/45",
-        "visual_features": "1/45"
+        "symbol_type": "1/47",
+        "creator": "1/47",
+        "year": "1/47",
+        "owner": "1/47",
+        "visual_features": "1/47"
       }
     },
     "series": {
-      "total": 45,
+      "total": 57,
       "coverage": {
-        "series_type": "0/45",
-        "start_year": "0/45",
-        "end_year": "0/45",
-        "organizer": "0/45",
-        "editions": "0/45"
+        "series_type": "0/57",
+        "start_year": "0/57",
+        "end_year": "0/57",
+        "organizer": "0/57",
+        "editions": "0/57"
       }
     },
     "infrastructure": {
@@ -3854,6 +4094,46 @@
       "persons/2018-zhu-shuai-century-chinese-design-research-person-575.md",
       "persons/2018-zhu-shuai-century-chinese-design-research-person-576.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-person": [
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-002.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-003.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-004.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-005.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-006.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-007.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-008.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-010.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-011.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-012.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-013.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-014.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-015.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-016.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-018.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-020.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-021.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-022.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-023.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-024.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-025.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-026.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-027.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-028.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-029.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-030.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-031.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-034.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-038.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-039.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-040.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-041.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-043.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-044.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-047.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-048.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-049.md",
+      "persons/2018-zhu-shuai-century-chinese-design-research-sample-person-050.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-person": [
       "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-008.md",
       "persons/2019-huang-jianping-bauhaus-visual-design-taiwan-person-010.md",
@@ -3875,6 +4155,21 @@
       "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-014.md",
       "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-015.md",
       "persons/2021-zhang-jiwen-bauhaus-craft-taiwan-person-016.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-person": [
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-002.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-004.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-006.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-007.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-008.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-010.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-011.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-012.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-013.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-014.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-015.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-016.md",
+      "persons/2025-li-jie-zheng-ke-bauhaus-china-person-017.md"
     ],
     "ch08-person": [
       "persons/ch08-person-067.md",
@@ -4164,6 +4459,25 @@
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-601.md",
       "institutions/2018-zhu-shuai-century-chinese-design-research-institution-602.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-institution": [
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-052.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-053.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-054.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-055.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-056.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-057.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-058.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-059.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-060.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-061.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-062.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-063.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-064.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-065.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-066.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-067.md",
+      "institutions/2018-zhu-shuai-century-chinese-design-research-sample-institution-068.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-institution": [
       "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-022.md",
       "institutions/2019-huang-jianping-bauhaus-visual-design-taiwan-institution-023.md",
@@ -4175,6 +4489,28 @@
       "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-021.md",
       "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-022.md",
       "institutions/2021-zhang-jiwen-bauhaus-craft-taiwan-institution-023.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-institution": [
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-018.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-019.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-021.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-022.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-023.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-024.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-025.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-026.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-027.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-028.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-029.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-030.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-032.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-033.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-034.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-035.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-036.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-037.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-039.md",
+      "institutions/2025-li-jie-zheng-ke-bauhaus-china-institution-040.md"
     ],
     "ch08-institution": [
       "institutions/ch08-institution-109.md",
@@ -4581,6 +4917,24 @@
       "places/2018-zhu-shuai-century-chinese-design-research-place-610.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-611.md",
       "places/2018-zhu-shuai-century-chinese-design-research-place-612.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-place": [
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-069.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-070.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-071.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-072.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-073.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-074.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-075.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-076.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-077.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-078.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-079.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-080.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-081.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-082.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-083.md",
+      "places/2018-zhu-shuai-century-chinese-design-research-sample-place-084.md"
     ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-place": [
       "places/2019-huang-jianping-bauhaus-visual-design-taiwan-place-029.md",
@@ -5673,6 +6027,10 @@
       "works/2006-li-yanzu-foreign-design-classics-vol2-work-845.md",
       "works/2006-li-yanzu-foreign-design-classics-vol2-work-968.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-work": [
+      "works/2018-zhu-shuai-century-chinese-design-research-sample-work-086.md",
+      "works/2018-zhu-shuai-century-chinese-design-research-sample-work-087.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-work": [
       "works/2018-zhu-shuai-century-chinese-design-research-work-123.md",
       "works/2018-zhu-shuai-century-chinese-design-research-work-124.md",
@@ -5692,6 +6050,18 @@
       "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-041.md",
       "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-042.md",
       "works/2019-huang-jianping-bauhaus-visual-design-taiwan-work-044.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-work": [
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-055.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-056.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-057.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-058.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-059.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-060.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-061.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-063.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-064.md",
+      "works/2025-li-jie-zheng-ke-bauhaus-china-work-065.md"
     ],
     "ch08-work": [
       "works/ch08-work-202.md",
@@ -6204,6 +6574,54 @@
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-654.md",
       "publications/2018-zhu-shuai-century-chinese-design-research-publication-655.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-publication": [
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-088.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-089.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-090.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-091.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-092.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-093.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-094.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-095.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-096.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-097.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-098.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-099.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-100.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-101.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-102.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-103.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-104.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-105.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-106.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-107.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-108.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-109.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-110.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-111.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-112.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-113.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-114.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-115.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-116.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-118.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-119.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-120.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-121.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-122.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-123.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-124.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-125.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-126.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-127.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-128.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-129.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-130.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-131.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-132.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-133.md",
+      "publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-134.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-publication": [
       "publications/2019-huang-jianping-bauhaus-visual-design-taiwan-publication-045.md",
       "publications/2019-huang-jianping-bauhaus-visual-design-taiwan-publication-046.md",
@@ -6216,6 +6634,20 @@
       "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-044.md",
       "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-045.md",
       "publications/2021-zhang-jiwen-bauhaus-craft-taiwan-publication-046.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-publication": [
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-066.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-067.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-068.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-069.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-070.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-071.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-072.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-073.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-074.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-075.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-076.md",
+      "publications/2025-li-jie-zheng-ke-bauhaus-china-publication-077.md"
     ],
     "ch08-publication": [
       "publications/ch08-publication-244.md",
@@ -7052,6 +7484,33 @@
       "terms/2016-weng-zhuzhong-design-culture-term-107.md",
       "terms/2016-weng-zhuzhong-design-culture-term-147.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-term": [
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-135.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-136.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-137.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-138.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-139.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-140.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-141.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-142.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-143.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-144.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-145.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-146.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-147.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-148.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-149.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-150.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-151.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-152.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-153.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-154.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-155.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-156.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-157.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-158.md",
+      "terms/2018-zhu-shuai-century-chinese-design-research-sample-term-159.md"
+    ],
     "2018-zhu-shuai-century-chinese-design-research-term": [
       "terms/2018-zhu-shuai-century-chinese-design-research-term-175.md",
       "terms/2018-zhu-shuai-century-chinese-design-research-term-176.md",
@@ -7223,6 +7682,28 @@
       "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-102.md",
       "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-103.md",
       "terms/2021-zhang-jiwen-bauhaus-craft-taiwan-term-104.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-term": [
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-078.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-079.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-080.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-081.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-082.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-083.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-084.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-085.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-086.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-087.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-088.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-089.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-090.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-091.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-092.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-093.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-094.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-095.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-096.md",
+      "terms/2025-li-jie-zheng-ke-bauhaus-china-term-097.md"
     ],
     "ch08-term": [
       "terms/ch08-term-277.md",
@@ -7756,6 +8237,10 @@
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-694.md",
       "procedures/2018-zhu-shuai-century-chinese-design-research-procedure-695.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-procedure": [
+      "procedures/2018-zhu-shuai-century-chinese-design-research-sample-procedure-160.md",
+      "procedures/2018-zhu-shuai-century-chinese-design-research-sample-procedure-161.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-procedure": [
       "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-094.md",
       "procedures/2019-huang-jianping-bauhaus-visual-design-taiwan-procedure-095.md",
@@ -7798,6 +8283,20 @@
       "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-123.md",
       "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-124.md",
       "procedures/2021-zhang-jiwen-bauhaus-craft-taiwan-procedure-125.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-procedure": [
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-098.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-099.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-100.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-101.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-102.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-103.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-104.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-105.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-106.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-107.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-108.md",
+      "procedures/2025-li-jie-zheng-ke-bauhaus-china-procedure-109.md"
     ],
     "ch08-procedure": [
       "procedures/ch08-procedure-365.md",
@@ -8152,6 +8651,21 @@
       "events/2018-zhu-shuai-century-chinese-design-research-event-705.md",
       "events/2018-zhu-shuai-century-chinese-design-research-event-706.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-event": [
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-162.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-163.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-164.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-165.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-166.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-167.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-168.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-169.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-170.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-171.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-172.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-173.md",
+      "events/2018-zhu-shuai-century-chinese-design-research-sample-event-174.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-event": [
       "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-114.md",
       "events/2019-huang-jianping-bauhaus-visual-design-taiwan-event-115.md",
@@ -8167,6 +8681,22 @@
       "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-127.md",
       "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-128.md",
       "events/2021-zhang-jiwen-bauhaus-craft-taiwan-event-129.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-event": [
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-110.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-111.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-112.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-113.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-114.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-115.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-116.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-117.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-118.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-119.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-120.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-121.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-122.md",
+      "events/2025-li-jie-zheng-ke-bauhaus-china-event-123.md"
     ],
     "ch08-event": [
       "events/ch08-event-416.md",
@@ -8382,6 +8912,10 @@
       "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-132.md",
       "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-133.md",
       "devices/2021-zhang-jiwen-bauhaus-craft-taiwan-device-134.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-device": [
+      "devices/2025-li-jie-zheng-ke-bauhaus-china-device-125.md",
+      "devices/2025-li-jie-zheng-ke-bauhaus-china-device-126.md"
     ],
     "ch08-device": [
       "devices/ch08-device-435.md",
@@ -8606,6 +9140,16 @@
       "periods/2018-zhu-shuai-century-chinese-design-research-period-714.md",
       "periods/2018-zhu-shuai-century-chinese-design-research-period-716.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-period": [
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-175.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-176.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-177.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-178.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-179.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-180.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-181.md",
+      "periods/2018-zhu-shuai-century-chinese-design-research-sample-period-182.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-period": [
       "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-125.md",
       "periods/2019-huang-jianping-bauhaus-visual-design-taiwan-period-126.md",
@@ -8633,6 +9177,13 @@
       "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-138.md",
       "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-139.md",
       "periods/2021-zhang-jiwen-bauhaus-craft-taiwan-period-140.md"
+    ],
+    "2025-li-jie-zheng-ke-bauhaus-china-period": [
+      "periods/2025-li-jie-zheng-ke-bauhaus-china-period-127.md",
+      "periods/2025-li-jie-zheng-ke-bauhaus-china-period-128.md",
+      "periods/2025-li-jie-zheng-ke-bauhaus-china-period-129.md",
+      "periods/2025-li-jie-zheng-ke-bauhaus-china-period-130.md",
+      "periods/2025-li-jie-zheng-ke-bauhaus-china-period-131.md"
     ],
     "ch11-period": [
       "periods/ch11-period-245.md",
@@ -8673,6 +9224,13 @@
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-516.md",
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-519.md",
       "movements/2018-zhu-shuai-century-chinese-design-research-movement-717.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-movement": [
+      "movements/2018-zhu-shuai-century-chinese-design-research-sample-movement-184.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-sample-movement-185.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-sample-movement-186.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-sample-movement-187.md",
+      "movements/2018-zhu-shuai-century-chinese-design-research-sample-movement-188.md"
     ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-movement": [
       "movements/2019-huang-jianping-bauhaus-visual-design-taiwan-movement-137.md",
@@ -8801,6 +9359,18 @@
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-720.md",
       "genres/2018-zhu-shuai-century-chinese-design-research-genre-722.md"
     ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-genre": [
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-189.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-190.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-191.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-192.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-193.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-194.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-195.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-196.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-197.md",
+      "genres/2018-zhu-shuai-century-chinese-design-research-sample-genre-198.md"
+    ],
     "2019-huang-jianping-bauhaus-visual-design-taiwan-genre": [
       "genres/2019-huang-jianping-bauhaus-visual-design-taiwan-genre-153.md",
       "genres/2019-huang-jianping-bauhaus-visual-design-taiwan-genre-154.md"
@@ -8813,6 +9383,10 @@
     "1997-wang-hongxiang-rethinking-design-history-taiwan-series": [
       "series/1997-wang-hongxiang-rethinking-design-history-taiwan-series-255.md",
       "series/1997-wang-hongxiang-rethinking-design-history-taiwan-series-256.md"
+    ],
+    "2018-zhu-shuai-century-chinese-design-research-sample-series": [
+      "series/2018-zhu-shuai-century-chinese-design-research-sample-series-199.md",
+      "series/2018-zhu-shuai-century-chinese-design-research-sample-series-200.md"
     ],
     "2018-zhu-shuai-century-chinese-design-research-series": [
       "series/2018-zhu-shuai-century-chinese-design-research-series-245.md",
@@ -8849,13 +9423,13 @@
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 225,
+    "duplicate_basenames": 246,
     "duplicates_with_disambiguation": 23,
-    "duplicates_without_disambiguation": 4745
+    "duplicates_without_disambiguation": 5037
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 225,
+    "duplicate_basename_groups": 246,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -8875,9 +9449,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 12815,
+    "sources_with_evidence_ref": 13829,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 12716,
+    "evidence_ref_resolvable": 13730,
     "evidence_ref_broken": 99
   },
   "claim_traceability": {
@@ -8891,8 +9465,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 2240,
-    "explicit_relations_with_evidence": 2240
+    "explicit_relations": 2291,
+    "explicit_relations_with_evidence": 2291
   },
   "source_hash": {
     "total_sources": 0,
@@ -8915,7 +9489,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 57,
+    "total_chapters": 61,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -8925,7 +9499,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 57,
+    "total_chapters": 61,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -8934,14 +9508,30 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 57,
+    "total_packages": 61,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 57,
+    "accepted_with_findings": 61,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "04-processing/1919-gropius-bauhaus-manifesto-en",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:238c4bce85b8b59c7faf0ba0d6170ad5a909da72cb83f60c7a0f48be32610115",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/1938-bayer-gropius-bauhaus-moma",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:e537dd1ceec8a572b2676fff6232b063f45192e271335b247dab0a12104da63a",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
       {
         "package": "04-processing/1982-cross-designerly-ways-of-knowing",
         "reread_status": "accepted_with_findings",
@@ -9059,6 +9649,14 @@
         "reread_status": "accepted_with_findings",
         "effective_status": "accepted_with_findings",
         "source_version": "sha256:235b9d40d5ff7af060fe23616c7c9ca8cc85d62047dd28b0cc5f91bfe5483085",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2018-zhu-shuai-century-chinese-design-research-sample",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:bfdeff342c5b7562aaf2a0cf150a4127c020e9974478c2ce77db9a333fb36742",
         "omission_count": 0,
         "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       },
@@ -9397,6 +9995,14 @@
         "source_version": "sha256:6c372c53e69fe50282500d3341dc3865a773f8b25ccaff085c9ce5a550f99527",
         "omission_count": 0,
         "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+      },
+      {
+        "package": "04-processing/2025-li-jie-zheng-ke-bauhaus-china",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:180a029cb0e2abfc22f39ee5427aa85bc7bd0078c8046b15e098bd9f40a4a877",
+        "omission_count": 0,
+        "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
       }
     ]
   },
@@ -9413,54 +10019,54 @@
   },
   "translation_health": {
     "persons": {
-      "total": 3198,
+      "total": 3393,
       "coverage": {
-        "name_original": "3198/3198",
-        "language_original": "3197/3198",
-        "name_zh": "3198/3198",
-        "translation_status": "3197/3198"
+        "name_original": "3393/3393",
+        "language_original": "3392/3393",
+        "name_zh": "3393/3393",
+        "translation_status": "3392/3393"
       }
     },
     "institutions": {
-      "total": 1726,
+      "total": 1814,
       "coverage": {
-        "name_original": "1717/1726",
-        "language_original": "1717/1726",
-        "name_zh": "1717/1726",
-        "translation_status": "1717/1726"
+        "name_original": "1805/1814",
+        "language_original": "1805/1814",
+        "name_zh": "1805/1814",
+        "translation_status": "1805/1814"
       }
     },
     "works": {
-      "total": 1066,
+      "total": 1314,
       "coverage": {
-        "title_original": "1059/1066",
-        "language_original": "1059/1066",
-        "name_zh": "1059/1066"
+        "title_original": "1307/1314",
+        "language_original": "1307/1314",
+        "name_zh": "1307/1314"
       }
     },
     "publications": {
-      "total": 1546,
+      "total": 1636,
       "coverage": {
-        "title_original": "1542/1546",
-        "language_original": "1542/1546",
-        "name_zh": "1542/1546"
+        "title_original": "1632/1636",
+        "language_original": "1632/1636",
+        "name_zh": "1632/1636"
       }
     },
     "terms": {
-      "total": 1798,
+      "total": 1928,
       "coverage": {
-        "term_original": "1784/1798",
-        "language_original": "2/1798",
-        "name_zh": "1784/1798",
-        "translation_status": "1784/1798"
+        "term_original": "1914/1928",
+        "language_original": "2/1928",
+        "name_zh": "1914/1928",
+        "translation_status": "1914/1928"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 9334,
-    "indexed": 9334,
-    "declared_total": 9334,
+    "expected": 10085,
+    "indexed": 10085,
+    "declared_total": 10085,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -9468,9 +10074,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 28921,
-    "explicit_relation_count": 2240,
-    "inferred_relation_count": 26681,
+    "relation_index_total": 31004,
+    "explicit_relation_count": 2291,
+    "inferred_relation_count": 28713,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -9529,22 +10135,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 12816,
+    "total_units": 13830,
     "source_count_distribution": {
-      "multi_source": 2626,
-      "single_source": 10189,
+      "multi_source": 2831,
+      "single_source": 10998,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 12810
+      "medium": 13824
     },
     "consensus_distribution": {
-      "tentative": 12816
+      "tentative": 13830
     },
     "evidence_status_distribution": {
       "partially_verified": 108,
-      "source_backed": 12703,
+      "source_backed": 13717,
       "unverified": 5
     },
     "isolated_units": {
@@ -9574,8 +10180,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 10189,
-      "tentative_units": 12816,
+      "single_source_units": 10998,
+      "tentative_units": 13830,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -9588,9 +10194,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 629,
+    "title_format_issues": 550,
     "duplicate_titles": 0,
-    "cross_type_same_name": 148,
+    "cross_type_same_name": 162,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -9598,7 +10204,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 12816,
-    "total_findings": 777
+    "total_files": 13830,
+    "total_findings": 712
   }
 }

@@ -2,11 +2,14 @@
 title: 后福特时代（post-Fordism）
 name_en: post-Fordism
 type: period
-sub_type: era
+sub_type: era+term
 tags:
 - 第8章
 - period
 - era
+- 第6章
+- term
+- concept
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 5896-5896）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 127-127）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,18 +44,30 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
-disambiguation: 同名异指：本卡为 后福特时代（post-Fordism）；同组另有 post-fordism-2（后福特主义（post-fordism）），不是同一对象。
+disambiguation: 保留主类 period；原 term 小类已并入本卡。
+term_original: post-fordism
+name_zh: 后福特主义
+translation_status: source_established
+aliases:
+- 后福特主义（post-fordism）
+- post-fordism
 ---
 
 ## 描述
 
-战后生产组织方式的分期称谓
+生产体制
 
 ## 核心内容
 
 - **原文别名**: post-Fordism
 - **报告判定**: period（era）
 - **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: post-Fordism
+- **报告判定**: period（era）
+- **章节**: 第8章 现代设计的职业化和制度化
+- **原文别名**: post-fordism；post-fordism design
+- **报告判定**: term（concept）
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
 
 ## 在层级体系中的位置
 

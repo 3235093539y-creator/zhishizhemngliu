@@ -7,6 +7,9 @@ tags:
 - 第5章
 - procedure
 - design_method
+- 第3章
+- term
+- discipline
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 3231-3231）
@@ -15,14 +18,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 2352-2352）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,17 +44,27 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+term_original: furniture design
+name_zh: 家具设计
+translation_status: source_established
+aliases:
+- furniture design
 ---
 
 ## 描述
 
-家具与室内配套设计
+家具作为环境组成部分的设计
 
 ## 核心内容
 
 - **原文别名**: furniture design
 - **报告判定**: procedure（design_method）
 - **章节**: 第5章 现代主义设计的萌起
+- **原文别名**: furniture design
+- **报告判定**: procedure（design_method）
+- **章节**: 第5章 现代主义设计的萌起
+- **报告判定**: term（discipline）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 

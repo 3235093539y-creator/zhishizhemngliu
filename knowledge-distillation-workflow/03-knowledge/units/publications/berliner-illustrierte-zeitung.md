@@ -39,7 +39,7 @@ topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
 relations:
-- target: terms/photomontage.md
+- target: procedures/photomontage-2.md
   relation_type: has_subject
   note: 柏林达达蒙太奇的原始图像通常取自《柏林画报》等主流周刊
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -71,7 +71,7 @@ name_zh: 《柏林画报》
 
 ## 相关知识元
 
-- [蒙太奇（photomontage）](../terms/photomontage.md)（论及：柏林达达蒙太奇的原始图像通常取自《柏林画报》等主流周刊）
+- [蒙太奇（photomontage）](../procedures/photomontage-2.md)（论及：柏林达达蒙太奇的原始图像通常取自《柏林画报》等主流周刊）
 
 ## 验证状态
 

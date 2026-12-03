@@ -1,5 +1,5 @@
 ---
-title: CETRA 出版《中华民国工业设计》
+title: 出版中华民国工业设计（CETRA）
 name_en: CETRA
 type: event
 sub_type: publication_event
@@ -16,13 +16,13 @@ sources:
     chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

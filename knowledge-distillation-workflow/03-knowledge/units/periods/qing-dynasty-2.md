@@ -10,6 +10,9 @@ tags:
 - civilization / culture /
 - 边界例举
 - 第35章
+- 第5章
+- term
+- dynasty
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 1184-1184）
@@ -39,14 +42,28 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 95-95）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
+- citation: 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+  location: 「設計風格」形成因素之研究（行 186-186）
+  evidence_ref:
+    doc_id: 2006-feng-yonghua-design-style-factors
+    source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
+    chapter_id: 2006-feng-yonghua-design-style-factors
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -69,13 +86,15 @@ secondary_themes: []
 aliases:
 - 清王朝（Qing dynasty）
 - Qing dynasty
+- 清朝（Qing dynasty）
+term_original: Qing dynasty
+name_zh: 清朝
+translation_status: source_established
 ---
 
 ## 描述
 
-清王朝按边界例举的主类型判为 `term`（`dynasty`）。
-判定依据：朝代；清帝国才是 polity
-例举表归属：`term`（dynasty）
+清初康、雍、乾盛世；中國风尚時期
 
 ## 核心内容
 
@@ -88,6 +107,17 @@ aliases:
 - **sub_type**: dynasty
 - **chapter**: 第 35 章
 - **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: Qing dynasty
+- **报告判定**: period（dynasty_period）
+- **章节**: 第50篇 关于北京城市规划和中国建筑民族化问题
+- **原文别名**: Qing dynasty
+- **报告判定**: period（dynasty_period）
+- **章节**: 第50篇 关于北京城市规划和中国建筑民族化问题
+- **sub_type**: dynasty
+- **chapter**: 第 35 章
+- **evidence**: 第 35 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **报告判定**: term（dynasty）
+- **章节**: 第5章 「設計風格」形成因素之研究
 
 ## 在层级体系中的位置
 

@@ -1,5 +1,5 @@
 ---
-title: 布劳恩 Aromaster 咖啡壶
+title: 布劳恩咖啡壶（Aromaster）
 name_en: Aromaster
 type: work
 sub_type: appliance
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

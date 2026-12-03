@@ -6,6 +6,38 @@
   "groups": [],
   "cross_type": [
     {
+      "name_en": "abstraction",
+      "types": [
+        "term",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "abstraction",
+          "path": "03-knowledge/units/terms/abstraction.md",
+          "type": "term",
+          "title": "抽象（abstraction）",
+          "en": "abstraction",
+          "aliases": [
+            "抽象（2006-li-yanzu-foreign-design-classics-vol1-term-654）",
+            "2006-li-yanzu-foreign-design-classics-vol1-term-654"
+          ],
+          "sources": 2,
+          "relations": 1
+        },
+        {
+          "slug": "abstraction-2",
+          "path": "03-knowledge/units/works/abstraction-2.md",
+          "type": "work",
+          "title": "《抽象》（Abstraction）",
+          "en": "Abstraction",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "Accademia del Disegno",
       "types": [
         "event",
@@ -120,7 +152,7 @@
           "title": "建筑学（architecture）",
           "en": "architecture",
           "aliases": [],
-          "sources": 5,
+          "sources": 6,
           "relations": 0
         }
       ]
@@ -160,7 +192,7 @@
           "title": "艺术（art）",
           "en": "art",
           "aliases": [],
-          "sources": 1,
+          "sources": 2,
           "relations": 0
         }
       ]
@@ -217,7 +249,7 @@
             "新艺术运动（ch29-movement-477）",
             "ch29-movement-477"
           ],
-          "sources": 32,
+          "sources": 34,
           "relations": 8
         },
         {
@@ -226,6 +258,35 @@
           "type": "publication",
           "title": "《新艺术》（Art Nouveau）",
           "en": "Art Nouveau",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Arts Club of Chicago",
+      "types": [
+        "event",
+        "institution"
+      ],
+      "items": [
+        {
+          "slug": "arts-club-of-chicago-2",
+          "path": "03-knowledge/units/events/arts-club-of-chicago-2.md",
+          "type": "event",
+          "title": "芝加哥艺术俱乐部包豪斯展（Arts Club of Chicago）",
+          "en": "Arts Club of Chicago",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "arts-club-of-chicago",
+          "path": "03-knowledge/units/institutions/arts-club-of-chicago.md",
+          "type": "institution",
+          "title": "芝加哥艺术俱乐部（Arts Club of Chicago）",
+          "en": "Arts Club of Chicago",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -505,6 +566,38 @@
       ]
     },
     {
+      "name_en": "Baroque",
+      "types": [
+        "movement",
+        "period"
+      ],
+      "items": [
+        {
+          "slug": "baroque",
+          "path": "03-knowledge/units/movements/baroque.md",
+          "type": "movement",
+          "title": "巴罗克风格（Baroque）",
+          "en": "Baroque",
+          "aliases": [
+            "巴洛克（Baroque）",
+            "Baroque"
+          ],
+          "sources": 7,
+          "relations": 0
+        },
+        {
+          "slug": "baroque-2",
+          "path": "03-knowledge/units/periods/baroque-2.md",
+          "type": "period",
+          "title": "巴洛克（Baroque）",
+          "en": "Baroque",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "Bauhaus",
       "types": [
         "institution",
@@ -525,7 +618,7 @@
             "Bauhaus movement",
             "包豪斯运动（Bauhaus）"
           ],
-          "sources": 64,
+          "sources": 71,
           "relations": 11
         },
         {
@@ -535,8 +628,95 @@
           "title": "《包豪斯》（Bauhaus）",
           "en": "Bauhaus",
           "aliases": [],
-          "sources": 1,
+          "sources": 2,
           "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "Bauhausbücher",
+      "types": [
+        "publication",
+        "series"
+      ],
+      "items": [
+        {
+          "slug": "bauhausbucher",
+          "path": "03-knowledge/units/publications/bauhausbucher.md",
+          "type": "publication",
+          "title": "《包豪斯丛书》单卷（Bauhausbücher）",
+          "en": "Bauhausbücher",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bauhausbucher-2",
+          "path": "03-knowledge/units/series/bauhausbucher-2.md",
+          "type": "series",
+          "title": "包豪斯丛书（Bauhausbücher）",
+          "en": "Bauhausbücher",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Bauhaus dances",
+      "types": [
+        "series",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "bauhaus-dances-2",
+          "path": "03-knowledge/units/series/bauhaus-dances-2.md",
+          "type": "series",
+          "title": "包豪斯舞会/舞蹈（Bauhaus dances）",
+          "en": "Bauhaus dances",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bauhaus-dances",
+          "path": "03-knowledge/units/terms/bauhaus-dances.md",
+          "type": "term",
+          "title": "包豪斯舞蹈（Bauhaus dances）",
+          "en": "Bauhaus dances",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Bauhaus exhibition",
+      "types": [
+        "event",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "bauhaus-exhibition",
+          "path": "03-knowledge/units/events/bauhaus-exhibition.md",
+          "type": "event",
+          "title": "1923 年包豪斯展览（Bauhaus exhibition）",
+          "en": "Bauhaus exhibition",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bauhaus-exhibition-2",
+          "path": "03-knowledge/units/works/bauhaus-exhibition-2.md",
+          "type": "work",
+          "title": "1923 年包豪斯展览总体设计（Bauhaus Exhibition）",
+          "en": "Bauhaus Exhibition",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
         }
       ]
     },
@@ -602,6 +782,35 @@
       ]
     },
     {
+      "name_en": "BK",
+      "types": [
+        "event",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "bk-2",
+          "path": "03-knowledge/units/events/bk-2.md",
+          "type": "event",
+          "title": "BK-651 型公交车设计",
+          "en": "BK",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "bk",
+          "path": "03-knowledge/units/works/bk.md",
+          "type": "work",
+          "title": "BK-651 型公共交通汽车",
+          "en": "BK",
+          "aliases": [],
+          "sources": 2,
+          "relations": 1
+        }
+      ]
+    },
+    {
       "name_en": "Braun",
       "types": [
         "institution",
@@ -626,38 +835,6 @@
           "en": "Braun",
           "aliases": [],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "CAD",
-      "types": [
-        "procedure",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "cad-2",
-          "path": "03-knowledge/units/procedures/cad-2.md",
-          "type": "procedure",
-          "title": "人扮计算机的 CAD 模拟法",
-          "en": "CAD",
-          "aliases": [
-            "参数化 CAD 建模（parametric CAD modelling）",
-            "CAD"
-          ],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "cad",
-          "path": "03-knowledge/units/terms/cad.md",
-          "type": "term",
-          "title": "电脑辅助设计/CAD/CAM",
-          "en": "CAD",
-          "aliases": [],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -761,6 +938,35 @@
       ]
     },
     {
+      "name_en": "composition",
+      "types": [
+        "term",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "composition-2",
+          "path": "03-knowledge/units/terms/composition-2.md",
+          "type": "term",
+          "title": "构成（composition）",
+          "en": "composition",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "composition",
+          "path": "03-knowledge/units/works/composition.md",
+          "type": "work",
+          "title": "《构成 307 修改版》（Composition）",
+          "en": "Composition",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "computer",
       "types": [
         "device",
@@ -846,6 +1052,35 @@
           "en": "Conference on Design Methods",
           "aliases": [],
           "sources": 5,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "construction",
+      "types": [
+        "procedure",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "construction",
+          "path": "03-knowledge/units/procedures/construction.md",
+          "type": "procedure",
+          "title": "构筑 / 塑造（construction）",
+          "en": "construction",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "construction-2",
+          "path": "03-knowledge/units/works/construction-2.md",
+          "type": "work",
+          "title": "《构成》（Construction）",
+          "en": "Construction",
+          "aliases": [],
+          "sources": 4,
           "relations": 0
         }
       ]
@@ -1482,6 +1717,35 @@
       ]
     },
     {
+      "name_en": "Dessau-Törten",
+      "types": [
+        "place",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "dessau-torten",
+          "path": "03-knowledge/units/places/dessau-torten.md",
+          "type": "place",
+          "title": "德绍-特尔滕（Dessau-Törten）",
+          "en": "Dessau-Törten",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "dessau-torten-2",
+          "path": "03-knowledge/units/works/dessau-torten-2.md",
+          "type": "work",
+          "title": "德绍-特尔滕工人住宅区（Dessau-Törten）",
+          "en": "Dessau-Törten",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "DMWD",
       "types": [
         "event",
@@ -1836,37 +2100,6 @@
       ]
     },
     {
-      "name_en": "Frankfurt School",
-      "types": [
-        "institution",
-        "movement"
-      ],
-      "items": [
-        {
-          "slug": "frankfurt-school-2",
-          "path": "03-knowledge/units/institutions/frankfurt-school-2.md",
-          "type": "institution",
-          "title": "法兰克福学派（Frankfurt School）",
-          "en": "Frankfurt School",
-          "aliases": [
-            "Frankfurt School"
-          ],
-          "sources": 4,
-          "relations": 0
-        },
-        {
-          "slug": "frankfurt-school",
-          "path": "03-knowledge/units/movements/frankfurt-school.md",
-          "type": "movement",
-          "title": "法兰克福学派（Frankfurt school）",
-          "en": "Frankfurt school",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Frank Sander",
       "types": [
         "event",
@@ -2205,6 +2438,35 @@
       ]
     },
     {
+      "name_en": "house",
+      "types": [
+        "event",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "house-2",
+          "path": "03-knowledge/units/events/house-2.md",
+          "type": "event",
+          "title": "“阿姆霍恩”住宅建成（house）",
+          "en": "house",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "house",
+          "path": "03-knowledge/units/works/house.md",
+          "type": "work",
+          "title": "“阿姆霍恩”住宅（House）",
+          "en": "House",
+          "aliases": [],
+          "sources": 3,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "house style manual",
       "types": [
         "genre",
@@ -2391,37 +2653,6 @@
       ]
     },
     {
-      "name_en": "Japonisme",
-      "types": [
-        "movement",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "japonisme-2",
-          "path": "03-knowledge/units/movements/japonisme-2.md",
-          "type": "movement",
-          "title": "日本主义（Japonisme）",
-          "en": "Japonisme",
-          "aliases": [
-            "Japonisme"
-          ],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "japonisme",
-          "path": "03-knowledge/units/terms/japonisme.md",
-          "type": "term",
-          "title": "日本風尚（Japonisme）",
-          "en": "Japonisme",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "Jean Dupas",
       "types": [
         "person",
@@ -2538,6 +2769,35 @@
       ]
     },
     {
+      "name_en": "kite-festival",
+      "types": [
+        "series",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "kite-festival-2",
+          "path": "03-knowledge/units/series/kite-festival-2.md",
+          "type": "series",
+          "title": "包豪斯风筝节（kite-festival）",
+          "en": "kite-festival",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "kite-festival",
+          "path": "03-knowledge/units/terms/kite-festival.md",
+          "type": "term",
+          "title": "风筝节（kite-festival）",
+          "en": "kite-festival",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "La Pavoni",
       "types": [
         "institution",
@@ -2609,7 +2869,7 @@
           "title": "演讲（lecture）",
           "en": "lecture",
           "aliases": [],
-          "sources": 1,
+          "sources": 3,
           "relations": 0
         },
         {
@@ -2771,7 +3031,7 @@
           "title": "里昂·费宁格（Lyonel Feininger）",
           "en": "Lyonel Feininger",
           "aliases": [],
-          "sources": 3,
+          "sources": 6,
           "relations": 0
         },
         {
@@ -2887,7 +3147,7 @@
           "title": "莫霍利-纳吉（Moholy-Nagy）",
           "en": "Moholy-Nagy",
           "aliases": [],
-          "sources": 4,
+          "sources": 5,
           "relations": 0
         },
         {
@@ -2899,6 +3159,35 @@
           "aliases": [],
           "sources": 1,
           "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "monument",
+      "types": [
+        "term",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "monument",
+          "path": "03-knowledge/units/terms/monument.md",
+          "type": "term",
+          "title": "纪念碑（monument）",
+          "en": "monument",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "monument-2",
+          "path": "03-knowledge/units/works/monument-2.md",
+          "type": "work",
+          "title": "《纪念碑》（Monument）",
+          "en": "Monument",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
         }
       ]
     },
@@ -3177,7 +3466,7 @@
           "title": "国立台湾工艺研究发展中心（OCR）",
           "en": "OCR",
           "aliases": [],
-          "sources": 5,
+          "sources": 7,
           "relations": 0
         },
         {
@@ -3407,6 +3696,46 @@
       ]
     },
     {
+      "name_en": "photogram",
+      "types": [
+        "procedure",
+        "term",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "photogram-2",
+          "path": "03-knowledge/units/procedures/photogram-2.md",
+          "type": "procedure",
+          "title": "物影照片制作（photogram）",
+          "en": "photogram",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "photogram",
+          "path": "03-knowledge/units/terms/photogram.md",
+          "type": "term",
+          "title": "物影照片（photogram）",
+          "en": "photogram",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "photo-gram",
+          "path": "03-knowledge/units/works/photo-gram.md",
+          "type": "work",
+          "title": "物影照片（Photo-gram）",
+          "en": "Photo-gram",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "Pininfarina",
       "types": [
         "institution",
@@ -3465,28 +3794,41 @@
       ]
     },
     {
-      "name_en": "post-Fordism",
+      "name_en": "poster",
       "types": [
-        "period",
-        "term"
+        "genre",
+        "work"
       ],
       "items": [
         {
-          "slug": "post-fordism",
-          "path": "03-knowledge/units/periods/post-fordism.md",
-          "type": "period",
-          "title": "后福特时代（post-Fordism）",
-          "en": "post-Fordism",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
+          "slug": "poster-2",
+          "path": "03-knowledge/units/genres/poster-2.md",
+          "type": "genre",
+          "title": "海报（poster）",
+          "en": "poster",
+          "aliases": [
+            "海报（ch11-term-011）",
+            "ch11-term-011",
+            "海报（ch12-term-291）",
+            "ch12-term-291",
+            "海报（ch19-term-152）",
+            "ch19-term-152",
+            "海报（ch29-term-241）",
+            "ch29-term-241",
+            "海报（ch37-term-913）",
+            "ch37-term-913",
+            "海报（Poster）",
+            "Poster"
+          ],
+          "sources": 18,
+          "relations": 4
         },
         {
-          "slug": "post-fordism-2",
-          "path": "03-knowledge/units/terms/post-fordism-2.md",
-          "type": "term",
-          "title": "后福特主义（post-fordism）",
-          "en": "post-fordism",
+          "slug": "poster",
+          "path": "03-knowledge/units/works/poster.md",
+          "type": "work",
+          "title": "摄影蒙太奇海报（Poster）",
+          "en": "Poster",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -3599,38 +3941,6 @@
       ]
     },
     {
-      "name_en": "Qing dynasty",
-      "types": [
-        "period",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "qing-dynasty-2",
-          "path": "03-knowledge/units/periods/qing-dynasty-2.md",
-          "type": "period",
-          "title": "清代（Qing dynasty）",
-          "en": "Qing dynasty",
-          "aliases": [
-            "清王朝（Qing dynasty）",
-            "Qing dynasty"
-          ],
-          "sources": 4,
-          "relations": 1
-        },
-        {
-          "slug": "qing-dynasty",
-          "path": "03-knowledge/units/terms/qing-dynasty.md",
-          "type": "term",
-          "title": "清朝（Qing dynasty）",
-          "en": "Qing dynasty",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "radio",
       "types": [
         "device",
@@ -3686,7 +3996,7 @@
           "title": "文艺复兴时期（Renaissance）",
           "en": "Renaissance",
           "aliases": [],
-          "sources": 12,
+          "sources": 13,
           "relations": 0
         }
       ]
@@ -3866,6 +4176,35 @@
       ]
     },
     {
+      "name_en": "School of Design",
+      "types": [
+        "institution",
+        "term"
+      ],
+      "items": [
+        {
+          "slug": "school-of-design",
+          "path": "03-knowledge/units/institutions/school-of-design.md",
+          "type": "institution",
+          "title": "芝加哥设计学校（School of Design）",
+          "en": "School of Design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "school-of-design-2",
+          "path": "03-knowledge/units/terms/school-of-design-2.md",
+          "type": "term",
+          "title": "设计学校（school of design）",
+          "en": "school of design",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "Sciences of the Artificial",
       "types": [
         "publication",
@@ -3952,6 +4291,35 @@
           "type": "symbol",
           "title": "索尼品牌标志（SONY）",
           "en": "SONY",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "Special Bauhaus number of Junge Menschen",
+      "types": [
+        "publication",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "special-bauhaus-number-of-junge-menschen-2",
+          "path": "03-knowledge/units/publications/special-bauhaus-number-of-junge-menschen-2.md",
+          "type": "publication",
+          "title": "《青年人类》包豪斯特刊（Special Bauhaus number of Junge Menschen）",
+          "en": "Special Bauhaus number of Junge Menschen",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "special-bauhaus-number-of-junge-menschen",
+          "path": "03-knowledge/units/works/special-bauhaus-number-of-junge-menschen.md",
+          "type": "work",
+          "title": "《Junge Menschen》特刊标题页（Special Bauhaus number of Junge Menschen）",
+          "en": "Special Bauhaus number of Junge Menschen",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -4097,7 +4465,7 @@
             "瑞士（ch36-place-363）",
             "ch36-place-363"
           ],
-          "sources": 17,
+          "sources": 19,
           "relations": 0
         },
         {
@@ -4139,35 +4507,6 @@
             "Taliesin"
           ],
           "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Tang dynasty",
-      "types": [
-        "period",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "tang-dynasty",
-          "path": "03-knowledge/units/periods/tang-dynasty.md",
-          "type": "period",
-          "title": "唐代（Tang dynasty）",
-          "en": "Tang dynasty",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "tang-dynasty-2",
-          "path": "03-knowledge/units/terms/tang-dynasty-2.md",
-          "type": "term",
-          "title": "唐朝（Tang dynasty）",
-          "en": "Tang dynasty",
-          "aliases": [],
-          "sources": 2,
           "relations": 0
         }
       ]
@@ -4227,6 +4566,35 @@
           "type": "institution",
           "title": "小组 10（Team）",
           "en": "Team",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "tempera",
+      "types": [
+        "procedure",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "tempera-2",
+          "path": "03-knowledge/units/procedures/tempera-2.md",
+          "type": "procedure",
+          "title": "蛋彩/酪素/矿物颜料（tempera）",
+          "en": "tempera",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "tempera",
+          "path": "03-knowledge/units/works/tempera.md",
+          "type": "work",
+          "title": "《蛋彩》（Tempera）",
+          "en": "Tempera",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -4427,6 +4795,64 @@
       ]
     },
     {
+      "name_en": "universal type",
+      "types": [
+        "term",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "universal-type-2",
+          "path": "03-knowledge/units/terms/universal-type-2.md",
+          "type": "term",
+          "title": "通用字体（universal type）",
+          "en": "universal type",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "universal-type",
+          "path": "03-knowledge/units/works/universal-type.md",
+          "type": "work",
+          "title": "通用字体（Universal type）",
+          "en": "Universal type",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "name_en": "U.S.S.R",
+      "types": [
+        "polity",
+        "publication"
+      ],
+      "items": [
+        {
+          "slug": "u-s-s-r",
+          "path": "03-knowledge/units/polities/u-s-s-r.md",
+          "type": "polity",
+          "title": "苏联（U.S.S.R）",
+          "en": "U.S.S.R",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "ussr",
+          "path": "03-knowledge/units/publications/ussr.md",
+          "type": "publication",
+          "title": "《USSR》／《建设中的苏联》",
+          "en": "USSR",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
       "name_en": "Visual Culture",
       "types": [
         "publication",
@@ -4513,6 +4939,35 @@
           "aliases": [],
           "sources": 1,
           "relations": 1
+        }
+      ]
+    },
+    {
+      "name_en": "WEIMAR BAUHAUS",
+      "types": [
+        "period",
+        "work"
+      ],
+      "items": [
+        {
+          "slug": "weimar-bauhaus-2",
+          "path": "03-knowledge/units/periods/weimar-bauhaus-2.md",
+          "type": "period",
+          "title": "魏玛包豪斯时期（WEIMAR BAUHAUS）",
+          "en": "WEIMAR BAUHAUS",
+          "aliases": [],
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "weimar-bauhaus",
+          "path": "03-knowledge/units/works/weimar-bauhaus.md",
+          "type": "work",
+          "title": "魏玛包豪斯校长室（Weimar Bauhaus）",
+          "en": "Weimar Bauhaus",
+          "aliases": [],
+          "sources": 1,
+          "relations": 0
         }
       ]
     },

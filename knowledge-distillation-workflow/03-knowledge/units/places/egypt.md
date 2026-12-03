@@ -36,6 +36,7 @@ tags:
 - 第75篇
 - 第78篇
 - 第5章
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第1卷，中译本，第2章。
   location: 第2章（分析文档 §15.1/§15.2；原文定位待补）
@@ -142,14 +143,21 @@ sources:
     source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
     chapter_id: 2006-feng-yonghua-design-style-factors
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 2831-2831）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 15
+source_count: 16
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 11
+version: 12
 evidence_status: source_backed
 relations:
 - target: terms/hieroglyphs.md
@@ -264,3 +272,4 @@ aliases:
 12. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 14. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
 15. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+16. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

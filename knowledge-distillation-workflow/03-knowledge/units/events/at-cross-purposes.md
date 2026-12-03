@@ -1,5 +1,5 @@
 ---
-title: 2011 年考陶尔德"At Cross Purposes?"会议
+title: 年考陶尔德会议（At Cross Purposes）
 name_en: At Cross Purposes
 type: event
 sub_type: conference
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

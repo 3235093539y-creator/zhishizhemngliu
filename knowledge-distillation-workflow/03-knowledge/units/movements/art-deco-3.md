@@ -27,6 +27,7 @@ tags:
 - 第43篇
 - design_movement
 - 第55篇
+- 第1章
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 8619-8619）
@@ -175,14 +176,28 @@ sources:
     source_file: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md
     chapter_id: 2006-feng-yonghua-design-style-factors
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 43-43）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 52-52）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 21
+source_count: 23
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 10
+version: 11
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -574,3 +589,4 @@ aliases:
 17. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 19. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
 21. 冯永华、杨裕富（2006）。〈「设计风格」形成因素之研究〉。，「設計風格」形成因素之研究。
+23. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

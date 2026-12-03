@@ -1,0 +1,82 @@
+{
+  "doc_id": "1919-gropius-bauhaus-manifesto-en",
+  "processing_profile": "compact-v4",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "created_at": "2026-11-17",
+  "source_assets": [
+    {
+      "path": "02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md",
+      "sha256": "sha256:8d06bb23ea5315e686551b352187023a710362efa18be6749362cadbf1c1e946"
+    }
+  ],
+  "input_fingerprint": "sha256:238c4bce85b8b59c7faf0ba0d6170ad5a909da72cb83f60c7a0f48be32610115",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 1,
+    "source_blocks_reviewed": 1,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 9,
+    "scope_lines_reviewed": 9
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "workbuddy-agent",
+    "reviewed_at": "2026-11-17",
+    "source_version": "sha256:238c4bce85b8b59c7faf0ba0d6170ad5a909da72cb83f60c7a0f48be32610115",
+    "omission_count": 0,
+    "acceptance_boundary": "由新书 17 类分类报告 + 原文行号自动生成；desc 取报告身份/判定，未逐条复读原文。"
+  },
+  "outputs": {
+    "units_written": [
+      "terms/visual-ar-ts.md",
+      "terms/complete-building.md",
+      "terms/decoration-of-buildings.md",
+      "terms/great-art-of-building.md",
+      "terms/architectonic-spirit.md",
+      "terms/salon-art.md",
+      "terms/craftsmen.md",
+      "terms/painters.md",
+      "terms/sculptors.md",
+      "terms/art-schools.md",
+      "terms/drawing.md",
+      "terms/designers.md",
+      "terms/handicraft-artists.md",
+      "terms/trade.md",
+      "terms/profession.md",
+      "terms/artist.md",
+      "terms/moments-of-inspiration.md",
+      "terms/proficiency-in-his-craft.md",
+      "terms/creative-imagination.md",
+      "terms/new-guild-of-craftsmen.md",
+      "terms/class-distinctions.md",
+      "terms/this-unity.md",
+      "terms/new-faith.md",
+      "terms/crystal-symbol.md",
+      "terms/creative-activity.md",
+      "terms/conscious-co-operative-effort.md",
+      "procedures/learning-a-trade.md"
+    ],
+    "enriched_units": [
+      "walter-gropius",
+      "ch08-term-351",
+      "art-3",
+      "workshop"
+    ]
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b7b7778911d41ac0dc410f583268503d3c46be81986d71d7fbc79423a18a9014",
+    "semantic-units.jsonl": "sha256:a544bc2b4e13bdf3f4d89bcb52f1c223ecaf0d6992169f3ecf09618b61195040",
+    "candidate-ledger.jsonl": "sha256:5667d338ebcd13e686758879bb19ca41e53e36fc5e1864983239ccd4661901fa",
+    "summary.md": "sha256:147fd83eedfb889a1ee0fb58cd4021b7a58bbe2ea7051d9fe13a9093f4236988"
+  }
+}

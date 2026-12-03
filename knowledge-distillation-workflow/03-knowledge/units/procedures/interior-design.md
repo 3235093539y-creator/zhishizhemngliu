@@ -40,6 +40,7 @@ tags:
 - 第29章
 - interior design
 - 第82篇
+- 第3章
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第22章。
   location: 第22章（分析文档 §15.1/§15.2；原文定位待补）
@@ -143,14 +144,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 1920-1920）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 14
+source_count: 15
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 9
+version: 10
 evidence_status: source_backed
 disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
 relations: []
@@ -167,7 +175,7 @@ aliases:
 
 ## 描述
 
-以建筑技术创造空间艺术
+室内与陈设设计
 
 ## 核心内容
 
@@ -207,6 +215,45 @@ aliases:
 - **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 - **报告判定**: term（profession）
 - **章节**: 第82篇 21 世纪的工业设计（荣久庵宪司）
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: 概念
+- **报告判定**: interior design
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **sub_type**: craft
+- **chapter**: 第 22、23、29 章
+- **evidence**: 第 22、23、29 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **disambiguation**: procedure / term
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: interior design
+- **报告判定**: term（concept）
+- **章节**: 第1章 现代设计和现代设计教育
+- **原文别名**: 概念
+- **报告判定**: interior design
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
+- **报告判定**: term（profession）
+- **章节**: 第82篇 21 世纪的工业设计（荣久庵宪司）
+- **原文别名**: interior design、interior decoration
+- **报告判定**: term（discipline）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 

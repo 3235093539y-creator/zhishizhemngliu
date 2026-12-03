@@ -1,5 +1,5 @@
 ---
-title: Baltars 现代陶瓷茶具与盘子
+title: 现代陶瓷茶具与盘子（Baltars）
 name_en: Baltars
 type: work
 sub_type: ceramic
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch25-central-eastern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

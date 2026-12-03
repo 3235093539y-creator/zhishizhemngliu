@@ -15,6 +15,8 @@ topic_memberships:
   primary: true
 - topic: topics/design-under-political-economy.md
   role: key_institution
+- topic: topics/industrial-production-and-craft.md
+  role: key_institution
 hierarchy_scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。
 sub_type: party
 tags:
@@ -22,6 +24,9 @@ tags:
 - 边界例举
 - 第35章
 - 外部补足
+- 第1章
+- institution
+- political_party
 sources:
 - citation: 维克多·马格林：《世界设计史》第2卷，中译本，第35章。
   location: 第35章（分析文档 §15.1/§15.2；原文定位待补）
@@ -51,14 +56,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd2-ch35-asia-china-siam/ch35-asia-china-siam.md
     chapter_id: ch35-asia-china-siam
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 62-62）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-11'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: persons/sun-yat-sen.md
@@ -88,7 +100,7 @@ relations:
 - primary_dimension: E
 - primary_theme: E.1
 - role_in_theme: key_institution
-- topic_memberships: topics/war-revolution-and-political-symbols.md（key_institution）；topics/design-under-political-economy.md（key_institution）
+- topic_memberships: topics/war-revolution-and-political-symbols.md（key_institution）；topics/design-under-political-economy.md（key_institution）；topics/industrial-production-and-craft.md（key_institution）
 - scope_note: 主挂载 E.1（战争、革命与政治符号）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
@@ -114,3 +126,4 @@ relations:
 2. Wikipedia contributors. "Kuomintang." *Wikipedia*, accessed 2026-11-11. https://en.wikipedia.org/wiki/Kuomintang.
 3. Fenby, Jonathan. *Chiang Kai-shek: China's Generalissimo and the Nation He Lost*. 2005.
 4. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第35章 亚洲：中国和暹罗。
+5. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

@@ -1,5 +1,5 @@
 ---
-title: ICDHS 第八届圣保罗会议
+title: 第八届圣保罗会议（ICDHS）
 name_en: ICDHS 8th Conference (Sao Paulo)
 type: event
 sub_type: conference
@@ -17,13 +17,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

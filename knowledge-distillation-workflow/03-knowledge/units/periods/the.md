@@ -18,6 +18,7 @@ tags:
 - 第6章
 - 第7章
 - 第2章
+- 第3章
 sources:
 - citation: 'Nigel Cross, "Designerly Ways of Knowing: Design Discipline versus Design Science," Design Issues 17, no. 3 (2001).，设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）。'
   location: 设计师式的认知：设计学科与设计科学（Designerly Ways of Knowing：Design Discipline versus Design Science）（行 9-9）
@@ -119,14 +120,28 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 314-314）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 3558-3558）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 14
+source_count: 16
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -146,11 +161,12 @@ aliases:
 - 2018-zhu-shuai-century-chinese-design-research-period-347
 - 20 世纪 20 年代（the）
 - 1920s
+- 1920 年代（the）
 ---
 
 ## 描述
 
-“美育救国”传播期
+包豪斯活跃与影响扩散的十年
 
 ## 核心内容
 
@@ -166,6 +182,20 @@ aliases:
 - **章节**: 第5章 现代主义设计的萌起
 - **类型**: period
 - **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: the 1920s；early 1920s
+- **报告判定**: period（decade）
+- **来源**: 正文 L9, L11
+- **原文别名**: the 1920s；early 1920s
+- **报告判定**: period（decade）
+- **来源**: 正文 L9, L11
+- **报告判定**: period（era）
+- **章节**: 第5章 现代主义设计的萌起
+- **报告判定**: period（era）
+- **章节**: 第5章 现代主义设计的萌起
+- **类型**: period
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **原文别名**: the 1920's、the 1920s
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 

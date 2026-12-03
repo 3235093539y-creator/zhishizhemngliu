@@ -33,6 +33,7 @@ tags:
 - concept
 - 第60篇
 - 第77篇
+- 第3章
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 590-590）
@@ -195,14 +196,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 728-732）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 23
+source_count: 24
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -239,6 +247,7 @@ aliases:
 - ch37-term-837
 - 标准化（Standardization）
 - Standardization
+- standardization
 disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
 secondary_domains: []
 secondary_dimensions:
@@ -252,7 +261,7 @@ translation_status: source_established
 
 ## 描述
 
-生产/技术；统一的生产标准、标准化
+以标准单元实现批量生产与形式统一
 
 ## 核心内容
 
@@ -361,6 +370,113 @@ translation_status: source_established
 - **原文别名**: 生产/管理
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
 - **报告判定**: 统一的生产标准、标准化
+- **原文别名**: standardization
+- **报告判定**: procedure（production_system）
+- **章节**: 第43篇 传统理性的让位
+- **原文别名**: standardization
+- **报告判定**: procedure（production_system）
+- **章节**: 第43篇 传统理性的让位
+- **类型**: procedure
+- **章节**: 第37章 二战时期（1939—1945）
+- **原文别名**: standardization
+- **报告判定**: procedure（production_system）
+- **章节**: 第43篇 传统理性的让位
+- **原文别名**: standardization
+- **报告判定**: procedure（production_system）
+- **章节**: 第43篇 传统理性的让位
+- **类型**: procedure
+- **章节**: 第37章 二战时期（1939—1945）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 生产/管理
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: principle
+- **chapter**: 第 17、21 章
+- **evidence**: 第 17、21 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **原文别名**: 生产/经济
+- **报告判定**: principle（跨章复用）
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: 生产/技术
+- **报告判定**: principle；跨章复用（第 17、21 章）
+- **章节**: 第11章 博览会时代：英国之外的欧洲（1830—1900）
+- **原文别名**: 生产/管理
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **报告判定**: 统一的生产标准、标准化
+- **报告判定**: term（principle）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 

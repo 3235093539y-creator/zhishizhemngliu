@@ -150,13 +150,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 19
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -181,6 +181,22 @@ relations:
   note: 反向：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
   evidence: 佩夫斯纳名著
   evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-115.md
+  relation_type: author_of
+  note: 反向：《现代建筑的先驱者——从威廉·莫里斯到格罗皮乌斯》（2018-zhu-shuai-century-chinese-design-research-sample-publication-115） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  evidence: 佩夫斯纳著
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-126.md
+  relation_type: author_of
+  note: 反向：《现代建筑与设计的源泉》（2018-zhu-shuai-century-chinese-design-research-sample-publication-126） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner）
+  evidence: 佩夫斯纳著
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -214,6 +230,8 @@ translation_status: source_established
 - [《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》](../publications/pioneers-of-the-modern-movement.md)（作者：作者）
 - [《优秀设计与日常用品的生产与展览》（戈雷尔报告）](../publications/gorell-report.md)（相关作品：其1937年英国工业艺术调查与政府设计政策互为语境）
 - [pioneers-of-modern-design](../publications/pioneers-of-modern-design.md)（author_of：反向：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner））
+- [2018-zhu-shuai-century-chinese-design-research-sample-publication-115](../publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-115.md)（author_of：反向：《现代建筑的先驱者——从威廉·莫里斯到格罗皮乌斯》（2018-zhu-shuai-century-chinese-design-research-sample-publication-115） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner））
+- [2018-zhu-shuai-century-chinese-design-research-sample-publication-126](../publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-126.md)（author_of：反向：《现代建筑与设计的源泉》（2018-zhu-shuai-century-chinese-design-research-sample-publication-126） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner））
 
 ## 验证状态
 

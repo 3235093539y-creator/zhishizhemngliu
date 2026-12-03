@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -56,6 +56,7 @@ translation_status: source_established
 aliases:
 - 抽象（2006-li-yanzu-foreign-design-classics-vol1-term-654）
 - 2006-li-yanzu-foreign-design-classics-vol1-term-654
+disambiguation: 同名异指：本卡为 抽象（abstraction）；同组另有 abstraction-2（《抽象》（Abstraction）），不是同一对象。
 ---
 
 ## 描述

@@ -7,6 +7,8 @@ tags:
 - 第2章
 - institution
 - government_body
+- 第1章
+- association
 sources:
 - citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
   location: 回首包豪斯教育理念，展望臺灣工藝發展（行 23-23）
@@ -43,14 +45,28 @@ sources:
     source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
     chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
     chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 98-98）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
+- citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
+  location: 郑可与包豪斯艺术在中国早期的传播（行 100-100）
+  evidence_ref:
+    doc_id: 2025-li-jie-zheng-ke-bauhaus-china
+    source_file: 02-sources/2025-li-jie-zheng-ke-bauhaus-china/2025-li-jie-zheng-ke-bauhaus-china.md
+    chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -87,7 +103,6 @@ disambiguation: 同名异指：本卡为 国立台湾工艺研究发展中心（
 - role_in_theme: key_institution
 - topic_memberships: topics/industrial-production-and-craft.md（key_institution）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -102,3 +117,4 @@ disambiguation: 同名异指：本卡为 国立台湾工艺研究发展中心（
 ## 参考文献
 
 1. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+7. 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。

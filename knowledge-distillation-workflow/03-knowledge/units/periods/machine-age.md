@@ -2,7 +2,7 @@
 title: 机器时代（Machine Age）
 name_en: Machine Age
 type: period
-sub_type: era，候选
+sub_type: era，候选+term
 tags:
 - 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
 - period
@@ -12,6 +12,9 @@ tags:
 - 第2篇
 - 第27篇
 - 第49篇
+- 第3章
+- term
+- period_concept
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 63-63）
@@ -48,14 +51,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 40-40）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 5
+source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -70,11 +80,17 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 aliases:
 - 机器时代（ch28-period-749）
 - ch28-period-749
+- 机器时代（machine age）
+- machine age
+term_original: machine age
+name_zh: 机器时代
+translation_status: source_established
+disambiguation: 保留主类 period；原 term 小类已并入本卡。
 ---
 
 ## 描述
 
-term 组表：社会/文化
+以机器生产为标志的时代
 
 ## 核心内容
 
@@ -87,6 +103,18 @@ term 组表：社会/文化
 - **类型**: period
 - **报告判定**: era
 - **章节**: 第28章 美国（1917—1941）
+- **原文别名**: First Machine Age
+- **报告判定**: period（era，候选）
+- **来源**: 正文 L63
+- **原文别名**: First Machine Age
+- **报告判定**: period（era，候选）
+- **来源**: 正文 L63
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第28章 美国（1917—1941）
+- **原文别名**: machine age
+- **报告判定**: term（period_concept）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 
@@ -112,3 +140,4 @@ term 组表：社会/文化
 1. Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
 4. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 5. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+6. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

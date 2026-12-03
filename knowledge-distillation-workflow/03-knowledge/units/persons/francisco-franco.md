@@ -57,7 +57,7 @@ relations:
   relation_type: has_subject
   note: 成为内战共和党宣传海报的主要敌对形象
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
-- target: terms/photomontage.md
+- target: procedures/photomontage-2.md
   relation_type: has_subject
   note: 雷诺等以照片合成将其军队与盟国作为攻击对象
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
@@ -89,7 +89,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [海报（Poster）](../genres/poster-2.md)（论及：成为内战共和党宣传海报的主要敌对形象）
-- [蒙太奇（photomontage）](../terms/photomontage.md)（论及：雷诺等以照片合成将其军队与盟国作为攻击对象）
+- [蒙太奇（photomontage）](../procedures/photomontage-2.md)（论及：雷诺等以照片合成将其军队与盟国作为攻击对象）
 
 ## 验证状态
 

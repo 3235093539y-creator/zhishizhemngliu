@@ -1,5 +1,5 @@
 ---
-title: 恩地孝四郎 Arusu 版欧洲文学译本装帧
+title: 恩地孝四郎版欧洲文学译本装帧（Arusu）
 name_en: Arusu
 type: work
 sub_type: book_cover
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

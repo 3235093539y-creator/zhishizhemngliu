@@ -129,7 +129,7 @@
           "title": "意大利地区（Italy region）",
           "en": "Italy (region)",
           "dis": "同名异指：本卡为意大利地理区域；政体见 italy-2。",
-          "sources": 43,
+          "sources": 46,
           "relations": 0
         }
       ],
@@ -220,6 +220,15 @@
           "relations": 0
         },
         {
+          "slug": "2018-zhu-shuai-century-chinese-design-research-sample-place-073",
+          "type": "place",
+          "title": "美国（2018-zhu-shuai-century-chinese-design-research-sample-place-073）",
+          "en": "2018-zhu-shuai-century-chinese-design-research-sample-place-073",
+          "dis": "",
+          "sources": 1,
+          "relations": 0
+        },
+        {
           "slug": "2019-huang-jianping-bauhaus-visual-design-taiwan-place-034",
           "type": "place",
           "title": "美国（2019-huang-jianping-bauhaus-visual-design-taiwan-place-034）",
@@ -234,7 +243,7 @@
           "title": "美国地区（United States region）",
           "en": "United States (region)",
           "dis": "同名异指：本卡为美国地理区域；政体见 united-states-2。",
-          "sources": 86,
+          "sources": 90,
           "relations": 2
         }
       ],
@@ -276,6 +285,15 @@
           "dis": "",
           "sources": 14,
           "relations": 2
+        },
+        {
+          "slug": "u-s-s-r",
+          "type": "polity",
+          "title": "苏联（U.S.S.R）",
+          "en": "U.S.S.R",
+          "dis": "同名异指：本卡为 苏联（U.S.S.R）；同组另有 ussr（《USSR》／《建设中的苏联》），不是同一对象。",
+          "sources": 1,
+          "relations": 0
         }
       ],
       "proper_place": true,

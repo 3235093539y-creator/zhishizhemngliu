@@ -1,0 +1,33 @@
+{
+  "status": "checked",
+  "chapters": [
+    {
+      "doc_id": "2025-li-jie-zheng-ke-bauhaus-china",
+      "records": 136,
+      "new": 121,
+      "merged": 15,
+      "dangling": []
+    },
+    {
+      "doc_id": "1919-gropius-bauhaus-manifesto-en",
+      "records": 31,
+      "new": 27,
+      "merged": 4,
+      "dangling": []
+    },
+    {
+      "doc_id": "1938-bayer-gropius-bauhaus-moma",
+      "records": 852,
+      "new": 714,
+      "merged": 138,
+      "dangling": []
+    },
+    {
+      "doc_id": "2018-zhu-shuai-century-chinese-design-research-sample",
+      "records": 200,
+      "new": 190,
+      "merged": 10,
+      "dangling": []
+    }
+  ]
+}

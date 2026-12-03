@@ -8,6 +8,7 @@ tags:
 - term
 - role
 - 第12章
+- 第2章
 sources:
 - citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
   location: 第8章 欧洲与美国的工业革命（行 21-21）
@@ -23,14 +24,21 @@ sources:
     source_file: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md
     chapter_id: ch12-art-nouveau
     chunk_id: null
+- citation: Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。
+  location: Bauhaus Manifesto (1919)（行 1-5）
+  evidence_ref:
+    doc_id: 1919-gropius-bauhaus-manifesto-en
+    source_file: 02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md
+    chapter_id: 1919-gropius-bauhaus-manifesto-en
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-28'
+updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -73,7 +81,6 @@ aliases:
 - role_in_theme: term_anchor
 - topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -88,3 +95,4 @@ aliases:
 ## 参考文献
 
 1. 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第8章 欧洲与美国的工业革命。
+3. Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。

@@ -7,6 +7,7 @@ tags:
 - 第2章
 - term
 - concept
+- institution_type
 sources:
 - citation: 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
   location: 回首包豪斯教育理念，展望臺灣工藝發展（行 27-27）
@@ -57,14 +58,21 @@ sources:
     source_file: 02-sources/2021-zhang-jiwen-bauhaus-craft-taiwan/2021-zhang-jiwen-bauhaus-craft-taiwan.md
     chapter_id: 2021-zhang-jiwen-bauhaus-craft-taiwan
     chunk_id: null
+- citation: Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。
+  location: Bauhaus Manifesto (1919)（行 3-3）
+  evidence_ref:
+    doc_id: 1919-gropius-bauhaus-manifesto-en
+    source_file: 02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md
+    chapter_id: 1919-gropius-bauhaus-manifesto-en
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -99,7 +107,6 @@ translation_status: source_established
 - role_in_theme: term_anchor
 - topic_memberships: topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -114,3 +121,4 @@ translation_status: source_established
 ## 参考文献
 
 1. 张继文、叶俊麟（2021）。〈回首包豪斯教育理念，展望台湾工艺发展－以国立台湾工艺研究发展中心「工艺新趣」专案为例〉。《设计学报》26(1)，21–37。，回首包豪斯教育理念，展望臺灣工藝發展。
+8. Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。

@@ -7,6 +7,7 @@ tags:
 - 设计美学（Aesthetics）
 - term
 - concept
+- 第3章
 sources:
 - citation: 'Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。'
   location: 设计美学（Aesthetics）（行 170-170）
@@ -22,14 +23,21 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 3295-3295）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -37,6 +45,8 @@ primary_theme: B.1
 role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/design-definition-boundary.md
+  role: term_anchor
+- topic: topics/industrial-production-and-craft.md
   role: term_anchor
 relations: []
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
@@ -62,9 +72,8 @@ translation_status: source_established
 - primary_dimension: B
 - primary_theme: B.1
 - role_in_theme: term_anchor
-- topic_memberships: topics/design-definition-boundary.md（term_anchor）
+- topic_memberships: topics/design-definition-boundary.md（term_anchor）；topics/industrial-production-and-craft.md（term_anchor）
 - scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
-
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
@@ -79,3 +88,4 @@ translation_status: source_established
 ## 参考文献
 
 1. Jerry Palmer and Mo Dodson, "Aesthetics," in The Bloomsbury Encyclopedia of Design, ed. Clive Edwards (London: Bloomsbury, 2016).，设计美学（Aesthetics）。
+3. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

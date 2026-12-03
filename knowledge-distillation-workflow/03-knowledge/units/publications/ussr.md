@@ -1,5 +1,5 @@
 ---
-title: 《USSR》／《建设中的苏联》
+title: 建设中的苏联（USSR）
 name_en: USSR
 type: publication
 sub_type: USSR、USSR in Construction
@@ -16,13 +16,13 @@ sources:
     chapter_id: ch29-latin-america-cuba-mexico-brazil
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: USSR
 language_original: en
 name_zh: 《USSR》／《建设中的苏联》
+disambiguation: 同名异指：本卡为 《USSR》／《建设中的苏联》；同组另有 u-s-s-r（苏联（U.S.S.R）），不是同一对象。
 ---
 
 ## 描述

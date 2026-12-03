@@ -36,7 +36,7 @@ relations:
   relation_type: associated_person
   note: 1930年起创作蒙太奇图配文
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: terms/photomontage.md
+- target: procedures/photomontage-2.md
   relation_type: has_subject
   note: 蒙太奇为其核心视觉手段
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -73,7 +73,7 @@ name_zh: 《工人画报》
 ## 相关知识元
 
 - [约翰·哈特菲尔德（John Heartfield）](../persons/john-heartfield.md)（相关人物：1930年起创作蒙太奇图配文）
-- [蒙太奇（photomontage）](../terms/photomontage.md)（论及：蒙太奇为其核心视觉手段）
+- [蒙太奇（photomontage）](../procedures/photomontage-2.md)（论及：蒙太奇为其核心视觉手段）
 - [《柏林画报》（Berliner Illustrirte Zeitung）](../publications/berliner-illustrierte-zeitung.md)（派生于：明岑贝格复制了资产阶级画报周刊（以《柏林画报》为代表）的格式，但充满批判性文章）
 
 ## 验证状态

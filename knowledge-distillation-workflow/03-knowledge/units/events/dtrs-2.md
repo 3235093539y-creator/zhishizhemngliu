@@ -1,5 +1,5 @@
 ---
-title: 2016 年丹麦第 11 届 DTRS
+title: 年丹麦第届（DTRS）
 name_en: DTRS 2016 (Denmark, 11th)
 type: event
 sub_type: conference
@@ -16,13 +16,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C

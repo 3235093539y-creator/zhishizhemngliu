@@ -1,5 +1,5 @@
 ---
-title: 《Design Studies》“设计作为学科”系列论文
+title: 设计作为学科系列论文（Design Studies）
 name_en: Design Studies
 type: series
 sub_type: publication_series
@@ -114,13 +114,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -134,7 +134,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
-disambiguation: "同名异指：本卡为 《Design Studies》“设计作为学科”系列论文；同组另有 design-studies（《Design Studies》），不是同一对象。"
+disambiguation: 同名异指：本卡为 《Design Studies》“设计作为学科”系列论文；同组另有 design-studies（《Design Studies》），不是同一对象。
 ---
 
 ## 描述

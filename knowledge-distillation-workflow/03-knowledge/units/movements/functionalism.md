@@ -280,14 +280,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
+- citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
+  location: Bauhaus 1919–1928 (MoMA, 1938)（行 450-450）
+  evidence_ref:
+    doc_id: 1938-bayer-gropius-bauhaus-moma
+    source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
+    chapter_id: 1938-bayer-gropius-bauhaus-moma
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 34
+source_count: 35
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 8
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -316,7 +323,7 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 
 ## 描述
 
-乌尔姆任务导向的美学
+以功能为形式核心的现代主义倾向
 
 ## 核心内容
 
@@ -429,6 +436,116 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 - **报告判定**: term（concept）
 - **章节**: 第3篇 产品造型设计
 - **章节**: 第30篇 乌尔姆：传奇与留存的理念
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **报告判定**: term（concept）
+- **章节**: 第3篇 产品造型设计
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **原文别名**: functionalism
+- **报告判定**: movement（style）
+- **来源**: 正文 L63
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Functionalism
+- **报告判定**: term（principle）
+- **章节**: 第11章 世界现代设计（二）
+- **原文别名**: 运动/风格
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **报告判定**: term（concept）
+- **章节**: 第3篇 产品造型设计
+- **章节**: 第30篇 乌尔姆：传奇与留存的理念
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
 
 ## 在层级体系中的位置
 
@@ -455,3 +572,4 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 9. 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
 15. 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
 21. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+35. Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。

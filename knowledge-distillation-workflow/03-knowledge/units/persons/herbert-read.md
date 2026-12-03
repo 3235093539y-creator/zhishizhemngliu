@@ -8,6 +8,8 @@ tags:
 - person
 - other
 - 第51篇
+- 第4章
+- theorist
 sources:
 - citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
   location: 第37章 二战时期（1939—1945）（行 667-667）
@@ -23,14 +25,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》出版社试读（含第五章），北京：清华大学出版社，2018。，中国设计研究百年·第五章。
+  location: 中国设计研究百年·第五章（行 804-804）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-17'
 confidence: medium
 consensus: tentative
-source_count: 2
+source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -83,3 +92,4 @@ translation_status: source_established
 
 1. 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第37章 二战时期（1939—1945）。
 2. 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+3. 祝帅：《中国设计研究百年》出版社试读（含第五章），北京：清华大学出版社，2018。，中国设计研究百年·第五章。
