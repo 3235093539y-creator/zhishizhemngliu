@@ -112,13 +112,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -138,7 +138,7 @@ aliases:
 - 理性主义（ch33-movement-160）
 - ch33-movement-160
 - 理性主义 / 实证主义（rationalism）
-disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。 A=泛指理性主义思潮/风格，B=意大利理性主义（七人小组推动的现代主义路线），非同一对象。A 现有 disambiguation 仅说明 term 小类并入，未区分 B；B 无消歧，需补。（配对：rationalism-2 / rationalism-3）
 ---
 
 ## 描述

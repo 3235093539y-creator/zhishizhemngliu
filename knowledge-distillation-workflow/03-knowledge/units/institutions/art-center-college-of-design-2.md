@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,6 +38,7 @@ name_original: Art Center College of Design
 language_original: en
 name_zh: 艺术中心设计学院欧洲分院
 translation_status: source_established
+disambiguation: A=艺术中心设计学院（美国主校），B=艺术中心设计学院欧洲分院（1986 年成立的瑞士分部），是两个机构，不合并。A 现有 disambiguation 只指向 -3，未区分 -2；B 无消歧，需补双向 disambiguation。（配对：art-center-college-of-design / art-center-college-of-design-2）
 ---
 
 ## 描述

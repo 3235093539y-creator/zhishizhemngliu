@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T19:08:04",
+  "timestamp": "2026-12-03T20:48:02",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 13830,
+    "total_units": 13797,
     "type_coverage": "17/17",
     "base_type_coverage": "17/17",
     "structure_node_coverage": "4/6",
@@ -30,34 +30,34 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 13830,
-    "complete_assignments": 13830,
+    "total_units": 13797,
+    "complete_assignments": 13797,
     "units_missing_any_assignment": 0,
     "field_coverage": {
-      "primary_domain": "13830/13830",
-      "primary_dimension": "13830/13830",
-      "primary_theme": "13830/13830",
-      "topic_memberships": "13830/13830"
+      "primary_domain": "13797/13797",
+      "primary_dimension": "13797/13797",
+      "primary_theme": "13797/13797",
+      "topic_memberships": "13797/13797"
     }
   },
   "counts_by_type": {
-    "persons": 3393,
-    "institutions": 1814,
-    "places": 866,
-    "polities": 553,
+    "persons": 3392,
+    "institutions": 1812,
+    "places": 862,
+    "polities": 552,
     "works": 1314,
-    "publications": 1636,
-    "terms": 1928,
-    "procedures": 530,
-    "events": 682,
+    "publications": 1632,
+    "terms": 1918,
+    "procedures": 528,
+    "events": 679,
     "carriers": 9,
-    "devices": 303,
-    "periods": 253,
-    "movements": 299,
+    "devices": 302,
+    "periods": 251,
+    "movements": 297,
     "genres": 104,
     "symbols": 47,
     "series": 57,
-    "infrastructures": 42
+    "infrastructures": 41
   },
   "required_field_missing": {
     "title": [],
@@ -2376,10 +2376,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/dessau-torten.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/dessau.md",
         "field": "modern_name"
       },
@@ -2477,10 +2473,6 @@
       },
       {
         "file": "03-knowledge/units/places/florida.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/forbidden-city.md",
         "field": "modern_name"
       },
       {
@@ -2829,10 +2821,6 @@
       },
       {
         "file": "03-knowledge/units/places/luxor.md",
-        "field": "modern_name"
-      },
-      {
-        "file": "03-knowledge/units/places/lyon.md",
         "field": "modern_name"
       },
       {
@@ -3568,10 +3556,6 @@
         "field": "modern_name"
       },
       {
-        "file": "03-knowledge/units/places/west-germany-3.md",
-        "field": "modern_name"
-      },
-      {
         "file": "03-knowledge/units/places/western-europe.md",
         "field": "modern_name"
       },
@@ -3636,6 +3620,14 @@
         "field": "modern_name"
       },
       {
+        "file": "03-knowledge/units/works/dessau-torten-2.md",
+        "field": "modern_name"
+      },
+      {
+        "file": "03-knowledge/units/works/forbidden-city-2.md",
+        "field": "modern_name"
+      },
+      {
         "file": "03-knowledge/units/works/taliesin-3.md",
         "field": "modern_name"
       },
@@ -3653,57 +3645,57 @@
     "duplicate_keys": [],
     "yaml_errors": [],
     "error_count": 0,
-    "warning_count": 867
+    "warning_count": 865
   },
   "type_body_coverage": {
     "person": {
-      "total": 3393,
+      "total": 3392,
       "coverage": {
-        "birth_death": "1/3393",
-        "nationality": "1/3393",
-        "occupation": "36/3393",
-        "contribution_scope": "25/3393",
-        "representative_works": "4/3393",
-        "associated_institutions": "0/3393"
+        "birth_death": "1/3392",
+        "nationality": "1/3392",
+        "occupation": "36/3392",
+        "contribution_scope": "25/3392",
+        "representative_works": "4/3392",
+        "associated_institutions": "0/3392"
       }
     },
     "institution": {
-      "total": 1814,
+      "total": 1812,
       "coverage": {
-        "official_name": "0/1814",
-        "institution_type": "20/1814",
-        "location": "4/1814",
-        "active_period": "4/1814",
-        "parent_institution": "0/1814",
-        "collections": "1/1814"
+        "official_name": "0/1812",
+        "institution_type": "20/1812",
+        "location": "4/1812",
+        "active_period": "4/1812",
+        "parent_institution": "0/1812",
+        "collections": "1/1812"
       }
     },
     "place": {
-      "total": 866,
+      "total": 862,
       "coverage": {
-        "modern_name": "7/866",
-        "historical_names": "0/866",
-        "coordinates": "0/866",
-        "spatial_scope": "7/866",
-        "administrative_context": "0/866",
-        "related_events": "0/866"
+        "modern_name": "7/862",
+        "historical_names": "0/862",
+        "coordinates": "0/862",
+        "spatial_scope": "7/862",
+        "administrative_context": "0/862",
+        "related_events": "0/862"
       }
     },
     "polity": {
-      "total": 553,
+      "total": 552,
       "coverage": {
-        "polity_type": "2/553",
-        "period_active": "2/553",
-        "capital": "1/553",
-        "territory": "1/553",
-        "government_form": "1/553",
-        "sovereignty": "0/553",
-        "ruling_house": "0/553",
-        "predecessor": "0/553",
-        "successor": "0/553",
-        "related_peoples": "0/553",
-        "related_places": "0/553",
-        "related_events": "0/553"
+        "polity_type": "2/552",
+        "period_active": "2/552",
+        "capital": "1/552",
+        "territory": "1/552",
+        "government_form": "1/552",
+        "sovereignty": "0/552",
+        "ruling_house": "0/552",
+        "predecessor": "0/552",
+        "successor": "0/552",
+        "related_peoples": "0/552",
+        "related_places": "0/552",
+        "related_events": "0/552"
       }
     },
     "work": {
@@ -3720,53 +3712,53 @@
       }
     },
     "publication": {
-      "total": 1636,
+      "total": 1632,
       "coverage": {
-        "title_original": "1/1636",
-        "author": "25/1636",
-        "publication_year": "6/1636",
-        "publisher": "10/1636",
-        "doi": "0/1636",
-        "isbn": "0/1636",
-        "worldcat": "0/1636",
-        "archive_url": "0/1636",
-        "edition": "0/1636"
+        "title_original": "1/1632",
+        "author": "25/1632",
+        "publication_year": "6/1632",
+        "publisher": "10/1632",
+        "doi": "0/1632",
+        "isbn": "0/1632",
+        "worldcat": "0/1632",
+        "archive_url": "0/1632",
+        "edition": "0/1632"
       }
     },
     "term": {
-      "total": 1928,
+      "total": 1918,
       "coverage": {
-        "term_original": "8/1928",
-        "name_zh": "8/1928",
-        "definition": "9/1928",
-        "scope_note": "1/1928",
-        "broader_terms": "0/1928",
-        "narrower_terms": "0/1928",
-        "related_terms": "2/1928"
+        "term_original": "7/1918",
+        "name_zh": "7/1918",
+        "definition": "8/1918",
+        "scope_note": "1/1918",
+        "broader_terms": "0/1918",
+        "narrower_terms": "0/1918",
+        "related_terms": "2/1918"
       }
     },
     "procedure": {
-      "total": 530,
+      "total": 528,
       "coverage": {
-        "action_name": "0/530",
-        "steps": "0/530",
-        "inputs": "0/530",
-        "outputs": "0/530",
-        "constraints": "0/530",
-        "example_works": "0/530",
-        "historical_context": "0/530"
+        "action_name": "0/528",
+        "steps": "0/528",
+        "inputs": "0/528",
+        "outputs": "0/528",
+        "constraints": "0/528",
+        "example_works": "0/528",
+        "historical_context": "0/528"
       }
     },
     "event": {
-      "total": 682,
+      "total": 679,
       "coverage": {
-        "date": "15/682",
-        "location": "8/682",
-        "participants": "1/682",
-        "cause": "1/682",
-        "result": "11/682",
-        "associated_works": "0/682",
-        "source_basis": "0/682"
+        "date": "15/679",
+        "location": "8/679",
+        "participants": "1/679",
+        "cause": "1/679",
+        "result": "11/679",
+        "associated_works": "0/679",
+        "source_basis": "0/679"
       }
     },
     "carrier": {
@@ -3780,33 +3772,33 @@
       }
     },
     "device": {
-      "total": 303,
+      "total": 302,
       "coverage": {
-        "device_type": "0/303",
-        "inventor": "0/303",
-        "year": "0/303",
-        "power_source": "0/303",
-        "related_works": "0/303"
+        "device_type": "0/302",
+        "inventor": "0/302",
+        "year": "0/302",
+        "power_source": "0/302",
+        "related_works": "0/302"
       }
     },
     "period": {
-      "total": 253,
+      "total": 251,
       "coverage": {
-        "period_type": "0/253",
-        "start_year": "0/253",
-        "end_year": "0/253",
-        "region": "0/253",
-        "related_events": "0/253"
+        "period_type": "0/251",
+        "start_year": "0/251",
+        "end_year": "0/251",
+        "region": "0/251",
+        "related_events": "0/251"
       }
     },
     "movement": {
-      "total": 299,
+      "total": 297,
       "coverage": {
-        "movement_type": "0/299",
-        "period_active": "0/299",
-        "key_persons": "0/299",
-        "key_works": "0/299",
-        "key_publications": "0/299"
+        "movement_type": "0/297",
+        "period_active": "0/297",
+        "key_persons": "0/297",
+        "key_works": "0/297",
+        "key_publications": "0/297"
       }
     },
     "genre": {
@@ -3839,13 +3831,13 @@
       }
     },
     "infrastructure": {
-      "total": 42,
+      "total": 41,
       "coverage": {
-        "infrastructure_type": "0/42",
-        "route": "0/42",
-        "year": "0/42",
-        "operator": "0/42",
-        "related_places": "0/42"
+        "infrastructure_type": "0/41",
+        "route": "0/41",
+        "year": "0/41",
+        "operator": "0/41",
+        "related_places": "0/41"
       }
     }
   },
@@ -8349,7 +8341,6 @@
     ],
     "ch14-procedure": [
       "procedures/ch14-procedure-395.md",
-      "procedures/ch14-procedure-401.md",
       "procedures/ch14-procedure-402.md",
       "procedures/ch14-procedure-408.md",
       "procedures/ch14-procedure-412.md",
@@ -9196,10 +9187,6 @@
       "periods/ch15-period-429.md",
       "periods/ch15-period-430.md"
     ],
-    "paper-period": [
-      "periods/paper-period-078.md",
-      "periods/paper-period-290.md"
-    ],
     "1997-wang-hongxiang-rethinking-design-history-taiwan-movement": [
       "movements/1997-wang-hongxiang-rethinking-design-history-taiwan-movement-239.md",
       "movements/1997-wang-hongxiang-rethinking-design-history-taiwan-movement-240.md"
@@ -9423,13 +9410,13 @@
     ]
   },
   "disambiguation": {
-    "duplicate_basenames": 246,
-    "duplicates_with_disambiguation": 23,
-    "duplicates_without_disambiguation": 5037
+    "duplicate_basenames": 245,
+    "duplicates_with_disambiguation": 26,
+    "duplicates_without_disambiguation": 5031
   },
   "growth_candidate_signals": {
     "unknown_type_dirs": [],
-    "duplicate_basename_groups": 246,
+    "duplicate_basename_groups": 245,
     "type_candidate_rows": 3,
     "dimension_candidate_rows": 1
   },
@@ -9449,9 +9436,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 13829,
+    "sources_with_evidence_ref": 13796,
     "sources_without_evidence_ref": 1,
-    "evidence_ref_resolvable": 13730,
+    "evidence_ref_resolvable": 13697,
     "evidence_ref_broken": 99
   },
   "claim_traceability": {
@@ -10007,8 +9994,13 @@
     ]
   },
   "rule_drift": {
-    "findings": 0,
-    "details": []
+    "findings": 1,
+    "details": [
+      {
+        "issue": "script_not_in_settings",
+        "script": "05-scripts/audit_near_duplicates.py"
+      }
+    ]
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
@@ -10019,21 +10011,21 @@
   },
   "translation_health": {
     "persons": {
-      "total": 3393,
+      "total": 3392,
       "coverage": {
-        "name_original": "3393/3393",
-        "language_original": "3392/3393",
-        "name_zh": "3393/3393",
-        "translation_status": "3392/3393"
+        "name_original": "3392/3392",
+        "language_original": "3391/3392",
+        "name_zh": "3392/3392",
+        "translation_status": "3391/3392"
       }
     },
     "institutions": {
-      "total": 1814,
+      "total": 1812,
       "coverage": {
-        "name_original": "1805/1814",
-        "language_original": "1805/1814",
-        "name_zh": "1805/1814",
-        "translation_status": "1805/1814"
+        "name_original": "1803/1812",
+        "language_original": "1803/1812",
+        "name_zh": "1803/1812",
+        "translation_status": "1803/1812"
       }
     },
     "works": {
@@ -10045,28 +10037,28 @@
       }
     },
     "publications": {
-      "total": 1636,
+      "total": 1632,
       "coverage": {
-        "title_original": "1632/1636",
-        "language_original": "1632/1636",
-        "name_zh": "1632/1636"
+        "title_original": "1628/1632",
+        "language_original": "1628/1632",
+        "name_zh": "1628/1632"
       }
     },
     "terms": {
-      "total": 1928,
+      "total": 1918,
       "coverage": {
-        "term_original": "1914/1928",
-        "language_original": "2/1928",
-        "name_zh": "1914/1928",
-        "translation_status": "1914/1928"
+        "term_original": "1904/1918",
+        "language_original": "2/1918",
+        "name_zh": "1904/1918",
+        "translation_status": "1904/1918"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 10085,
-    "indexed": 10085,
-    "declared_total": 10085,
+    "expected": 10068,
+    "indexed": 10068,
+    "declared_total": 10068,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -10074,9 +10066,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 31004,
+    "relation_index_total": 30937,
     "explicit_relation_count": 2291,
-    "inferred_relation_count": 28713,
+    "inferred_relation_count": 28646,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -10135,22 +10127,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 13830,
+    "total_units": 13797,
     "source_count_distribution": {
-      "multi_source": 2831,
-      "single_source": 10998,
+      "multi_source": 2827,
+      "single_source": 10969,
       "zero": 1
     },
     "confidence_distribution": {
       "low": 6,
-      "medium": 13824
+      "medium": 13791
     },
     "consensus_distribution": {
-      "tentative": 13830
+      "tentative": 13797
     },
     "evidence_status_distribution": {
-      "partially_verified": 108,
-      "source_backed": 13717,
+      "partially_verified": 107,
+      "source_backed": 13685,
       "unverified": 5
     },
     "isolated_units": {
@@ -10180,8 +10172,8 @@
       }
     },
     "research_debt": {
-      "single_source_units": 10998,
-      "tentative_units": 13830,
+      "single_source_units": 10969,
+      "tentative_units": 13797,
       "low_confidence_units": 6,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 0
@@ -10194,9 +10186,9 @@
     "empty_frontmatter_values": 0,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 550,
+    "title_format_issues": 546,
     "duplicate_titles": 0,
-    "cross_type_same_name": 162,
+    "cross_type_same_name": 152,
     "body_verify_vs_fm": 0,
     "local_file_broken": 0,
     "body_type_residue": 0,
@@ -10204,7 +10196,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 13830,
-    "total_findings": 712
+    "total_files": 13797,
+    "total_findings": 698
   }
 }

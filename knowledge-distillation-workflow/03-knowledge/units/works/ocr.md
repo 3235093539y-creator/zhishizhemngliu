@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,7 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: OCR
 language_original: en
 name_zh: 巴特衣神庙
-disambiguation: 同名异指：本卡为 巴特衣神庙（OCR）；同组另有 ocr-2（国立台湾工艺研究发展中心（OCR）），不是同一对象。
+disambiguation: 同名异指：本卡为 巴特衣神庙（OCR）；同组另有 ocr-2（国立台湾工艺研究发展中心（OCR）），不是同一对象。 A=巴特衣神庙（work，OCR 为原文缩写/OCR 噪声），B=沃尔特·格罗皮乌斯（person）。B 的 alias“OCR”来自“沃尔特·格罗（OCR 截断）”，与神庙无关，不是同一对象。B 无 disambiguation，需补注并清理 alias。（配对：ocr / walter-gropius）
 ---
 
 ## 描述

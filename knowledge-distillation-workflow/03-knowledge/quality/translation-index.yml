@@ -1,5 +1,5 @@
 generated: '2026-12-03'
-total: 10085
+total: 10068
 index:
 - slug: persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-030
   type: persons
@@ -14017,12 +14017,6 @@ index:
   title: 马丁·道顿（Martin Daunton）
   name_original: Martin Daunton
   language_original: en
-- slug: persons/martin-heidegger
-  type: persons
-  name_en: Martin Heidegger
-  title: 马丁·海德格尔（Martin Heidegger）
-  name_original: Martin Heidegger
-  language_original: en
 - slug: persons/martin-luther
   type: persons
   name_en: Martin Luther
@@ -23191,12 +23185,6 @@ index:
   title: 自主设计（autonomous design）
   name_original: autonomous design
   language_original: ''
-- slug: terms/avant-garde-2
-  type: terms
-  name_en: avant-garde
-  title: 前卫（avant-garde）
-  name_original: avant-garde
-  language_original: ''
 - slug: terms/avant-garde-design
   type: terms
   name_en: avant-garde design
@@ -23250,12 +23238,6 @@ index:
   name_en: Bauhaus community
   title: 包豪斯社群（Bauhaus community）
   name_original: Bauhaus community
-  language_original: ''
-- slug: terms/bauhaus-dances
-  type: terms
-  name_en: Bauhaus dances
-  title: 包豪斯舞蹈（Bauhaus dances）
-  name_original: Bauhaus dances
   language_original: ''
 - slug: terms/bauhaus-settlement
   type: terms
@@ -26971,12 +26953,6 @@ index:
   title: 设计师式的认知方式（designerly ways of knowing）
   name_original: designerly ways of knowing
   language_original: ''
-- slug: terms/designers
-  type: terms
-  name_en: designers
-  title: 设计师（designers）
-  name_original: designers
-  language_original: ''
 - slug: terms/designing-process
   type: terms
   name_en: designing process
@@ -27336,12 +27312,6 @@ index:
   name_en: ergonomics
   title: 人体工程学（ergonomics）
   name_original: ergonomics
-  language_original: ''
-- slug: terms/ethnography
-  type: terms
-  name_en: ethnography
-  title: 民族志（ethnography）
-  name_original: ethnography
   language_original: ''
 - slug: terms/etruscans
   type: terms
@@ -28027,18 +27997,6 @@ index:
   title: 高标准设计（high-standard design）
   name_original: high-standard design
   language_original: ''
-- slug: terms/high-tech-2
-  type: terms
-  name_en: High-Tech
-  title: 高技派（High-Tech）
-  name_original: High-Tech
-  language_original: ''
-- slug: terms/high-tech-style
-  type: terms
-  name_en: high-tech style
-  title: 高科技风格（high-tech style）
-  name_original: high-tech style
-  language_original: ''
 - slug: terms/historical-architecture
   type: terms
   name_en: historical architecture
@@ -28543,12 +28501,6 @@ index:
   title: 印度土布（Khadi）
   name_original: Khadi
   language_original: ''
-- slug: terms/kite-festival
-  type: terms
-  name_en: kite-festival
-  title: 风筝节（kite-festival）
-  name_original: kite-festival
-  language_original: ''
 - slug: terms/kitsch
   type: terms
   name_en: Kitsch
@@ -28584,12 +28536,6 @@ index:
   name_en: Kufic
   title: 库法体（Kufic）
   name_original: Kufic
-  language_original: ''
-- slug: terms/l-esprit-nouveau-2
-  type: terms
-  name_en: L'Esprit Nouveau
-  title: 新精神（L'Esprit Nouveau）
-  name_original: L'Esprit Nouveau
   language_original: ''
 - slug: terms/la-beaute-utile
   type: terms
@@ -28746,12 +28692,6 @@ index:
   name_en: Lusterware
   title: 光瓷（Lusterware）
   name_original: Lusterware
-  language_original: ''
-- slug: terms/machine-aesthetics
-  type: terms
-  name_en: Machine Aesthetic
-  title: 机器美学（machine aesthetic）
-  name_original: machine aesthetic
   language_original: ''
 - slug: terms/machine-art-2
   type: terms
@@ -31561,12 +31501,6 @@ index:
   title: 独特性（uniqueness）
   name_original: uniqueness
   language_original: ''
-- slug: terms/universal-type-2
-  type: terms
-  name_en: universal type
-  title: 通用字体（universal type）
-  name_original: universal type
-  language_original: ''
 - slug: terms/universal-unity
   type: terms
   name_en: universal unity
@@ -34356,12 +34290,6 @@ index:
   name_en: Bauhaus Reassessed
   title: 《包豪斯再评估：来源与设计理论》（The Bauhaus Reassessed）
   name_original: The Bauhaus Reassessed
-  language_original: en
-- slug: publications/bauhausbucher
-  type: publications
-  name_en: Bauhausbücher
-  title: 《包豪斯丛书》单卷（Bauhausbücher）
-  name_original: Bauhausbücher
   language_original: en
 - slug: publications/bay-psalm-book
   type: publications
@@ -38737,12 +38665,6 @@ index:
   title: 《Design History — A Student's Handbook》
   name_original: Design History
   language_original: en
-- slug: publications/design-history-and-history-of-design
-  type: publications
-  name_en: Design History and History of Design
-  title: 《Design History and History of Design》
-  name_original: Design History and History of Design
-  language_original: en
 - slug: publications/design-history-and-study-in-east-asia
   type: publications
   name_en: Design History and Study in East Asia
@@ -39529,12 +39451,6 @@ index:
   title: '''〈A History of Design Research at the Periphery: The Turkish Case〉'''
   name_original: History of Design Research at the Periphery
   language_original: en
-- slug: publications/history-of-graphic-design
-  type: publications
-  name_en: History of Graphic Design
-  title: 《A History of Graphic Design》
-  name_original: History of Graphic Design
-  language_original: en
 - slug: publications/history-of-modern-architecture
   type: publications
   name_en: History of Modern Architecture
@@ -39660,12 +39576,6 @@ index:
   name_en: Idee und Aufbau des Staatlichen Bauhauses Weimar
   title: 《国家包豪斯理念与结构》（Idee und Aufbau des Staatlichen Bauhauses Weimar）
   name_original: Idee und Aufbau des Staatlichen Bauhauses Weimar
-  language_original: en
-- slug: publications/idee-und-aufbau-des-staatlichen-bauhauses
-  type: publications
-  name_en: Idee und Aufbau des Staatlichen Bauhauses
-  title: 《包豪斯的设想与组织》（Idee und Aufbau des Staatlichen Bauhauses）
-  name_original: Idee und Aufbau des Staatlichen Bauhauses
   language_original: en
 - slug: publications/identity-change
   type: publications
@@ -55285,12 +55195,6 @@ index:
   title: 弗洛斯（Flos）
   name_original: Flos
   language_original: en
-- slug: institutions/fomento-de-las-artes
-  type: institutions
-  name_en: Fomento de las Artes
-  title: 西班牙装饰艺术协会（Fomento de las Artes）
-  name_original: Fomento de las Artes
-  language_original: en
 - slug: institutions/ford-foundation
   type: institutions
   name_en: Ford Foundation
@@ -59712,12 +59616,6 @@ index:
   name_en: Ulm Institute of Design
   title: 乌尔姆设计学院（Ulm Institute of Design）
   name_original: Ulm Institute of Design
-  language_original: en
-- slug: institutions/ulm-school-of-design
-  type: institutions
-  name_en: Ulm School of Design
-  title: 乌尔姆艺术造型大学（Ulm School of Design）
-  name_original: Ulm School of Design
   language_original: en
 - slug: institutions/ulm-school
   type: institutions

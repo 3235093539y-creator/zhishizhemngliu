@@ -9,6 +9,7 @@ tags:
 - nation_state
 - 第71篇
 - 第11章
+- 第31篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 1731-1817）
@@ -31,14 +32,21 @@ sources:
     source_file: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 3862-3862）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -53,11 +61,13 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 德意志联邦共和国（Bundesrepublik）
 - Bundesrepublik
+- 联邦共和国（Federal Republic）
+- Federal Republic
 ---
 
 ## 描述
 
-战后西部德国国家
+乌尔姆反对的法定的新西德
 
 ## 核心内容
 
@@ -69,6 +79,15 @@ aliases:
 - **章节**: 第10篇 为设计定位
 - **原文别名**: 西德；Bundesrepublik
 - **章节**: 第11章 世界现代设计（二）
+- **原文别名**: Federal Republic of Germany
+- **报告判定**: polity（nation_state）
+- **章节**: 第10篇 为设计定位
+- **原文别名**: Federal Republic of Germany
+- **报告判定**: polity（nation_state）
+- **章节**: 第10篇 为设计定位
+- **原文别名**: 西德；Bundesrepublik
+- **章节**: 第11章 世界现代设计（二）
+- **章节**: 第31篇 中流独行（乌尔姆造型艺术学院与五六十年代的文化）
 
 ## 在层级体系中的位置
 

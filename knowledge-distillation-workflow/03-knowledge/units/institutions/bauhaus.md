@@ -546,14 +546,21 @@ sources:
     source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md
     chapter_id: 2018-zhu-shuai-century-chinese-design-research-sample
     chunk_id: null
+- citation: 祝帅：《中国设计研究百年》出版社试读（含第五章），北京：清华大学出版社，2018。，中国设计研究百年·第五章。
+  location: 中国设计研究百年·第五章（行 780-780）
+  evidence_ref:
+    doc_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    source_file: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md
+    chapter_id: 2018-zhu-shuai-century-chinese-design-research-sample
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 71
+source_count: 72
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -622,6 +629,7 @@ aliases:
 - 包豪斯运动（Bauhaus movement）
 - Bauhaus movement
 - 包豪斯运动（Bauhaus）
+- 包豪斯（Bauhaus movement）
 disambiguation: 保留主类 institution；原 movement 小类已并入本卡。
 term_original: Bauhaus
 ---
@@ -708,6 +716,83 @@ term_original: Bauhaus
 - **章节**: 第16篇 论技术美
 - **原文别名**: Bauhaus movement
 - **章节**: 第43篇 传统理性的让位
+- **原文别名**: Bauhaus；原文又作“包豪斯学院”“包豪斯学校”“第一所设计学校包豪斯”
+- **报告判定**: institution（design_school）
+- **章节**: 第1章 包豪斯視覺設計在台灣的延續和交融
+- **原文别名**: Bauhaus；原文又作“包豪斯学院”“包豪斯学校”“第一所设计学校包豪斯”
+- **报告判定**: institution（design_school）
+- **章节**: 第1章 包豪斯視覺設計在台灣的延續和交融
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **原文别名**: 本章仅作为迈耶、佩里安的履历背景提及，不重复建
+- **章节**: 第37章 二战时期（1939—1945）
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **原文别名**: 本章仅作为迈耶、佩里安的履历背景提及，不重复建
+- **章节**: 第37章 二战时期（1939—1945）
+- **报告判定**: term（concept）
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **原文别名**: 本章仅作为迈耶、佩里安的履历背景提及，不重复建
+- **章节**: 第37章 二战时期（1939—1945）
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **报告判定**: movement（design_movement）
+- **章节**: 第28篇 1919 年国立魏玛包豪斯纲领
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **institution_type**: 设计学校
+- **date_founded**: 1919（魏玛）
+- **phases**: 魏玛1919—1925；德绍1925—1932；柏林1932—1933.8
+- **closure**: 1932年末德绍议会关闭；1933年8月柏林终校
+- **note**: '包豪斯旅'1930年随迈耶赴苏联参加第一个五年计划
+- **原文别名**: 本章仅作为迈耶、佩里安的履历背景提及，不重复建
+- **章节**: 第37章 二战时期（1939—1945）
+- **报告判定**: term（concept）
+- **章节**: 第16篇 论技术美
+- **章节**: 第16篇 论技术美
+- **原文别名**: Bauhaus movement
+- **章节**: 第43篇 传统理性的让位
+- **章节**: 第4章 中国设计研究百年·第五章 “包豪斯”在中国的研究与接受
 
 ## 在层级体系中的位置
 

@@ -47,7 +47,7 @@ relations:
   relation_type: exemplified_by
   note: 1924年'无装饰的形式'展为其宣言式展示
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
-- target: terms/machine-aesthetics.md
+- target: movements/machine-aesthetics-2.md
   relation_type: overlaps_with
   note: 与机器美学同属20年代理性审美阵营
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
@@ -79,7 +79,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [「无装饰的形式」展（Form ohne Ornament 1924）](../events/form-ohne-ornament-exhibition-1924.md)（例证：1924年'无装饰的形式'展为其宣言式展示）
-- [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（交叠于：与机器美学同属20年代理性审美阵营）
+- [机器美学（machine aesthetic）](../movements/machine-aesthetics-2.md)（交叠于：与机器美学同属20年代理性审美阵营）
 
 ## 验证状态
 

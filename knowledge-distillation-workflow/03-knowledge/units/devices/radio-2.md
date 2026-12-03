@@ -7,6 +7,8 @@ tags:
 - 第4章
 - device
 - appliance
+- 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）
+- other，候选
 sources:
 - citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
   location: Art History and Design in Dialogue（行 84-84）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
+- citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
+  location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 203-203）
+  evidence_ref:
+    doc_id: 2009-lees-maffei-production-consumption-mediation
+    source_file: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md
+    chapter_id: 2009-lees-maffei-production-consumption-mediation
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-30'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -35,17 +44,25 @@ relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 disambiguation: 同名异指：本卡为 收音机（radio）；同组另有 radio（广播（radio）），不是同一对象。
+aliases:
+- 收音机（radio set）
+- radio set
 ---
 
 ## 描述
 
-OU 课程接收终端
+广播接收器物
 
 ## 核心内容
 
 - **原文别名**: radio
 - **报告判定**: device（appliance）
 - **章节**: 第4章 Art History and Design in Dialogue
+- **原文别名**: radio
+- **报告判定**: device（appliance）
+- **章节**: 第4章 Art History and Design in Dialogue
+- **报告判定**: device（other，候选）
+- **来源**: 正文 L203
 
 ## 在层级体系中的位置
 

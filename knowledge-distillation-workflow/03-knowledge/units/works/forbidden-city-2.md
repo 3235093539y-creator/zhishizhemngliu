@@ -7,6 +7,8 @@ tags:
 - 第50篇
 - work
 - building_complex
+- place
+- site
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 1136-1140）
@@ -15,14 +17,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1140-1174）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 1
+source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +47,26 @@ title_original: Forbidden City
 language_original: en
 name_zh: 紫禁城
 disambiguation: 同名异指：本卡为 紫禁城（Forbidden City）；同组另有 forbidden-city（故宫（Forbidden City）），不是同一对象。
+modern_name: Forbidden City
+translation_status: source_established
+aliases:
+- 故宫（Forbidden City）
+- Forbidden City
 ---
 
 ## 描述
 
-北京城中央的宫殿建筑群
+中国宫殿建筑代表
 
 ## 核心内容
 
 - **原文别名**: Forbidden City
 - **报告判定**: work（building_complex）
 - **章节**: 第50篇 关于北京城市规划和中国建筑民族化问题
+- **原文别名**: Forbidden City
+- **报告判定**: work（building_complex）
+- **章节**: 第50篇 关于北京城市规划和中国建筑民族化问题
+- **报告判定**: place（site）
 
 ## 在层级体系中的位置
 

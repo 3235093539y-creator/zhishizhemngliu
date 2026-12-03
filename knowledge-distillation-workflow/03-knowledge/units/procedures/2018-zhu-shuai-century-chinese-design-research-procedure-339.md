@@ -11,6 +11,8 @@ tags:
 - other
 - 第78篇
 - printing
+- 第14章
+- 第29章
 sources:
 - citation: 祝帅：《中国设计研究百年》，北京：清华大学出版社，2018。，祝帅《中国设计研究百年》。
   location: 祝帅《中国设计研究百年》（行 470-470）
@@ -33,14 +35,28 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第一卷，中译本，江苏凤凰美术出版社，第14章 加拿大、澳大利亚和新西兰（1300—1900）。
+  location: 第14章 加拿大、澳大利亚和新西兰（1300—1900）（行 253-253）
+  evidence_ref:
+    doc_id: 2020-margolin-whd1-ch14-canada-australia-nz
+    source_file: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md
+    chapter_id: ch14-canada-australia-nz
+    chunk_id: null
+- citation: 维克多·马格林：《世界设计史》第二卷，中译本（出版铭待核；与第一卷同套，江苏凤凰美术出版社），第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）。
+  location: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）（行 318-318）
+  evidence_ref:
+    doc_id: 2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil
+    source_file: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md
+    chapter_id: ch29-latin-america-cuba-mexico-brazil
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 3
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -56,11 +72,16 @@ aliases:
 - 木刻（ch25-procedure-368）
 - ch25-procedure-368
 - 木刻（2018-zhu-shuai-century-chinese-design-research-procedure-339）
+- 木刻版画（ch29-procedure-302）
+- ch29-procedure-302
+- 木刻版画（ch14-procedure-401）
+- 木刻版画
+- ch14-procedure-401
 ---
 
 ## 描述
 
-卡内尔与克兹玛的装饰木刻首字母与插图
+木刻、木刻版画
 
 ## 核心内容
 
@@ -71,6 +92,16 @@ aliases:
 - **报告判定**: procedure（graphic_technique）
 - **章节**: 第2章 民国设计研究视野中的“美育救国”
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **类型**: procedure
+- **报告判定**: procedure（graphic_technique）
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **类型**: procedure
+- **报告判定**: procedure（graphic_technique）
+- **章节**: 第2章 民国设计研究视野中的“美育救国”
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第14章 加拿大、澳大利亚和新西兰（1300—1900）
+- **章节**: 第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）
 
 ## 在层级体系中的位置
 

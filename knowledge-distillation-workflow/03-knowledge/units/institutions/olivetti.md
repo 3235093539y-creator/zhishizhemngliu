@@ -80,13 +80,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 9
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -116,6 +116,7 @@ translation_status: source_established
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - Olivetti
+disambiguation: A=奥利维蒂公司（institution），B=《奥里维蒂》专著（publication）。公司与其研究专著不同对象；A 无 disambiguation，B 的消歧只指向打字机 olivetti-2，未指向公司。需补双向消歧。（配对：olivetti / olivetti-3）
 ---
 
 ## 描述

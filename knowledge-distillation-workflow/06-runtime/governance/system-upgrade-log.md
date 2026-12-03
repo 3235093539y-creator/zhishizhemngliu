@@ -455,3 +455,14 @@
 - **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
 - **剩余**：550 条纯英文/型号/泛称标题，需人工译名。
 - **报告**：`04-processing/reports/remaining-debts-2026-12-03.md`。
+
+## v11.6 全库边界模糊/含义重复复审（2026-12-03）
+
+- **新增审计**：`05-scripts/audit_near_duplicates.py`，比较 title/name_en/aliases、中文包含与英文近似。
+- **候选**：243 对；同类型 27、跨类型 216；fuzzy 17 组并入。
+- **判定**：32 合并、26 组消歧、185 保留；追加合并 1 组西德 place。
+- **结果**：KU 13,830→13,797；`duplicate_titles` 0；同类型同名 0；缺消歧 0。
+- **修正**：5 张卡错误消歧指向（harvard、west/east germany）。
+- **关系**：31,004→30,937；孤立 0。
+- **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/full-duplicate-review-2026-12-03.md`。

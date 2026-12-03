@@ -111,13 +111,13 @@ sources:
     chapter_id: introduction
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -148,6 +148,7 @@ aliases:
 - ch36-event-526
 - 第一次世界大战（First World War）
 - First World War
+disambiguation: A=event 第一次世界大战（1914—1918 战争事件），B=period 第一次世界大战时期（历史分期）。period 卡已注明“事件见 world-war-i”，event 卡无消歧；需补 event 侧消歧，明确事件/时期两义。（配对：world-war-i / world-war-i-2）
 ---
 
 ## 描述

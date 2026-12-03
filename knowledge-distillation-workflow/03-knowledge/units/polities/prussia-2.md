@@ -32,13 +32,13 @@ sources:
     chapter_id: 2006-feng-yonghua-design-style-factors
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -53,6 +53,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 普鲁士（ch11-polity-163）
 - ch11-polity-163
+disambiguation: A=普鲁士地区（place），B=普鲁士王国（polity）。区域与政体不同层级，保留双卡；B 无 disambiguation，需补双向消歧。（配对：prussia / prussia-2）
 ---
 
 ## 描述

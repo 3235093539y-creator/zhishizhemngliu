@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: Central Committee of the Russian Communist Party
 language_original: en
 name_zh: 俄国共产党中央委员会
 translation_status: source_established
+disambiguation: A=共产党中央委员会（苏联语境，第20章），B=俄国共产党中央委员会（王受之第5章），按判定边界为不同政党机构，不合并。两卡均无 disambiguation，需补“共产党中央委员会 / 俄国共产党中央委员会”的相互区分。（配对：central-committee-of-the-communist-party / central-committee-of-the-russian-communist-party）
 ---
 
 ## 描述

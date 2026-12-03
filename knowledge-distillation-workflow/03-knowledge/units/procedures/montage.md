@@ -16,13 +16,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+disambiguation: A=电影/图像剪辑意义上的蒙太奇（通过剪辑模拟运动），B=柏林达达的照相蒙太奇（photomontage），技术不同。B 的 name_zh 与 aliases 含“蒙太奇”，易混，需补消歧。（配对：montage / photomontage-2）
 ---
 
 ## 描述

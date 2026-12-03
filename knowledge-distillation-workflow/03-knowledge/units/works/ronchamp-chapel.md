@@ -48,13 +48,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -74,6 +74,7 @@ aliases:
 - Notre-Dame du Haut
 - 朗香教堂（Ronchamp）
 - Ronchamp
+disambiguation: A=朗香（place，教堂所在地），B=朗香教堂（work）。地点与建筑作品不同对象；两卡均无 disambiguation，需补双向消歧。（配对：ronchamp / ronchamp-chapel）
 ---
 
 ## 描述

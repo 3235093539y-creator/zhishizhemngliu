@@ -10,6 +10,7 @@ tags:
 - 第12篇
 - 第54篇
 - 第64篇
+- 第51篇
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 779-779）
@@ -39,14 +40,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 1354-1354）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -65,11 +73,12 @@ translation_status: source_established
 aliases:
 - 海德格尔（Martin Heidegger）
 - Martin Heidegger
+- 马丁·海德格尔（Martin Heidegger）
 ---
 
 ## 描述
 
-德国哲学家；认为艺术与技术都是“解蔽”
+德国哲学家；论手与思考
 
 ## 核心内容
 
@@ -81,6 +90,15 @@ aliases:
 - **章节**: 第3篇 产品造型设计
 - **原文别名**: Martin Heidegger
 - **章节**: 第54篇 永相矛盾的艺术与技术
+- **原文别名**: Heidegger
+- **报告判定**: person
+- **章节**: 第3篇 产品造型设计
+- **原文别名**: Heidegger
+- **报告判定**: person
+- **章节**: 第3篇 产品造型设计
+- **原文别名**: Martin Heidegger
+- **章节**: 第54篇 永相矛盾的艺术与技术
+- **章节**: 第51篇 富有活力的空间：具体化的体验与感官思想
 
 ## 在层级体系中的位置
 

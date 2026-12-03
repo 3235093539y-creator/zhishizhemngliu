@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,6 +38,7 @@ name_original: National Gallery
 language_original: en
 name_zh: 国家美术馆
 translation_status: source_established
+disambiguation: A=伦敦国家美术馆（1832 年提议建造），B=墨尔本维多利亚国家美术馆（NGV，1896 年设实用艺术学校），是不同博物馆。B 原文又简称“国家美术馆”，两卡均无 disambiguation，需补双向区分。（配对：national-gallery / national-gallery-of-victoria）
 ---
 
 ## 描述

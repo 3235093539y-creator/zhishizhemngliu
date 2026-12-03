@@ -71,7 +71,7 @@ relations:
   relation_type: associated_person
   note: 创办人之一
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/machine-aesthetics.md
+- target: movements/machine-aesthetics-2.md
   relation_type: has_subject
   note: 宣扬机器美学与纯粹形式
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -112,7 +112,7 @@ disambiguation: 同名异指：本卡为 《新精神》（L'Esprit Nouveau）�
 ## 相关知识元
 
 - [勒·柯布西耶（Le Corbusier）](../persons/le-corbusier.md)（相关人物：创办人之一）
-- [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（论及：宣扬机器美学与纯粹形式）
+- [机器美学（machine aesthetic）](../movements/machine-aesthetics-2.md)（论及：宣扬机器美学与纯粹形式）
 
 ## 验证状态
 

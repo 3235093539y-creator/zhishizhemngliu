@@ -11,6 +11,7 @@ tags:
 - 第12章
 - 第37篇
 - 第3章
+- 第2章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 1-1）
@@ -54,14 +55,21 @@ sources:
     source_file: 02-sources/1997-wang-hongxiang-rethinking-design-history-taiwan/1997-wang-hongxiang-rethinking-design-history-taiwan.md
     chapter_id: 1997-wang-hongxiang-rethinking-design-history-taiwan
     chunk_id: null
+- citation: Walter Gropius, "Bauhaus Manifesto" (1919), English translation.，Bauhaus Manifesto (1919)。
+  location: Bauhaus Manifesto (1919)（行 3-3）
+  evidence_ref:
+    doc_id: 1919-gropius-bauhaus-manifesto-en
+    source_file: 02-sources/1919-gropius-bauhaus-manifesto-en/1919-gropius-bauhaus-manifesto-en.md
+    chapter_id: 1919-gropius-bauhaus-manifesto-en
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -81,11 +89,13 @@ aliases:
 - ch08-term-353
 - 设计师（ch12-term-299）
 - ch12-term-299
+- 设计师（designers）
+- designers
 ---
 
 ## 描述
 
-角色；role
+造形/设计从业者角色
 
 ## 核心内容
 
@@ -108,6 +118,28 @@ aliases:
 - **报告判定**: role
 - **章节**: 第8章 欧洲与美国的工业革命
 - **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: designer
+- **报告判定**: term（role）
+- **来源**: 正文 全文
+- **原文别名**: designer
+- **报告判定**: term（role）
+- **来源**: 正文 全文
+- **原文别名**: 角色
+- **报告判定**: role
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: designer
+- **报告判定**: term（role）
+- **来源**: 正文 全文
+- **原文别名**: designer
+- **报告判定**: term（role）
+- **来源**: 正文 全文
+- **原文别名**: 角色
+- **报告判定**: role
+- **章节**: 第8章 欧洲与美国的工业革命
+- **章节**: 第12章 新艺术和装饰的冲动（1890—1914）
+- **原文别名**: designers
+- **报告判定**: term（role / profession）
+- **章节**: 第2章 Bauhaus Manifesto (1919)
 
 ## 在层级体系中的位置
 

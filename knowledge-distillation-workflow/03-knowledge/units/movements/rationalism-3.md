@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -34,6 +34,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+disambiguation: A=泛指理性主义思潮/风格，B=意大利理性主义（七人小组推动的现代主义路线），非同一对象。A 现有 disambiguation 仅说明 term 小类并入，未区分 B；B 无消歧，需补。（配对：rationalism-2 / rationalism-3）
 ---
 
 ## 描述

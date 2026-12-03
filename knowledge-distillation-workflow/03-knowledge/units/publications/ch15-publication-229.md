@@ -33,13 +33,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-28'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -61,6 +61,7 @@ aliases:
 - ch37-publication-781
 - 《时尚》（ch15-publication-229）
 - 《时尚》
+disambiguation: A=《时尚芭莎》（Harper's Bazaar），B=《时尚》（Vogue），是两种不同期刊；中文名存在包含关系但非同一出版物。两卡均无 disambiguation，需补。（配对：ch13-publication-417 / ch15-publication-229）
 ---
 
 ## 描述

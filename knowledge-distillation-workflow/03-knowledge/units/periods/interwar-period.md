@@ -79,25 +79,34 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 'Renate Dohmen with Rachael Luck (eds.), Art History and Design in Dialogue: Abutments and Confluences, Open Arts Journal 9 (2020).，Art History and Design in Dialogue。'
+  location: Art History and Design in Dialogue（行 2060-2060）
+  evidence_ref:
+    doc_id: 2020-dohmen-art-history-design-dialogue
+    source_file: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md
+    chapter_id: 2020-dohmen-art-history-design-dialogue
+    chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 7
+source_count: 8
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 6
+version: 7
 evidence_status: source_backed
 relations: []
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
 - 两次世界大战间期（ch25-period-461）
 - ch25-period-461
+- 战间期（interwar）
+- interwar
 ---
 
 ## 描述
 
-term 组表：时期
+A305 课程核心时段 1890-1939 的一部分
 
 ## 核心内容
 
@@ -110,6 +119,18 @@ term 组表：时期
 - **类型**: period
 - **报告判定**: era
 - **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **sub_type**: period
+- **chapter**: 第 25 章
+- **evidence**: 第 25 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **sub_type**: period
+- **chapter**: 第 25 章
+- **evidence**: 第 25 章（分析文档 §15.1/§15.2；原文图号/节待补）
+- **类型**: period
+- **报告判定**: era
+- **章节**: 第25章 中欧和东欧 十七类知识元细分
+- **原文别名**: interwar；1920s and '30s
+- **报告判定**: period（interwar）
+- **章节**: 第4章 Art History and Design in Dialogue
 
 ## 在层级体系中的位置
 

@@ -40,14 +40,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 2399-2405）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -66,12 +73,14 @@ aliases:
 - High Tech
 - 高科技风格（high-tech style）
 - high-tech style
+- 高技派（High-Tech）
+- High-Tech
 disambiguation: 同名异指：本卡为 高科技风格（High Tech）；同组另有 high-tech（《高科技》（High Tech）），不是同一对象。
 ---
 
 ## 描述
 
-以裸露技术特征为标志的设计风格
+材料利用与视觉形象
 
 ## 核心内容
 
@@ -91,6 +100,24 @@ disambiguation: 同名异指：本卡为 高科技风格（High Tech）；同组
 - **报告判定**: term（style）
 - **原文别名**: high-tech style
 - **章节**: 第39篇 设计和谐
+- **原文别名**: High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **报告判定**: term（style）
+- **原文别名**: High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **原文别名**: High Tech
+- **报告判定**: movement（style）
+- **章节**: 第12章 现代主义之后的设计
+- **报告判定**: term（style）
+- **原文别名**: high-tech style
+- **章节**: 第39篇 设计和谐
+- **原文别名**: High-Tech
+- **章节**: 第70篇 当代设计
 
 ## 在层级体系中的位置
 

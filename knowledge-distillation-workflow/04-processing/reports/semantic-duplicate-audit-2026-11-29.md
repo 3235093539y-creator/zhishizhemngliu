@@ -1,14 +1,14 @@
 # 语义重复审计
 
 > 日期：2026-11-29
-> 范围：13830 个 KU；同类型同 `name_en` 组 0；跨类型同名组 166。
+> 范围：13797 个 KU；同类型同 `name_en` 组 0；跨类型同名组 157。
 > 只读审计；`true_duplicate` 建议合并，`false_duplicate` 补 `name_en`，跨类型默认不合并。
 
 ## 摘要
 
 - 真重复候选：**0** 组
 - 假重复（name_en 截断/不同型号年份）：**0** 组
-- 跨类型同名：**166** 组
+- 跨类型同名：**157** 组
 
 ## A. 真重复候选
 
@@ -44,12 +44,9 @@
 | Bank of England | institution/work | bank-of-england / bank-of-england-2 |
 | Baroque | movement/period | baroque / baroque-2 |
 | Bauhaus | institution/publication | bauhaus / bauhaus-2 |
-| Bauhausbücher | publication/series | bauhausbucher / bauhausbucher-2 |
-| Bauhaus dances | series/term | bauhaus-dances-2 / bauhaus-dances |
 | Bauhaus exhibition | event/work | bauhaus-exhibition / bauhaus-exhibition-2 |
 | Bauhaus-Light | publication/work | bauhaus-light-2 / bauhaus-light |
 | Bell Telephone | institution/work | bell-telephone / bell-telephone-2 |
-| BK | event/work | bk-2 / bk |
 | Braun | institution/symbol | braun / braun-2 |
 | CETRA | event/institution/publication | cetra-3 / cetra / cetra-2 |
 | Chrysler | institution/work | chrysler / chrysler-2 |
@@ -79,7 +76,6 @@
 | Design Participation | event/publication/term | design-participation-3 / design-participation / design-participation-2 |
 | Design Science | publication/term | design-science / design-science-2 |
 | Design Studies | publication/series/term | design-studies / design-studies-2 / design-studies-3 |
-| Dessau-Törten | place/work | dessau-torten / dessau-torten-2 |
 | DMWD | event/institution | dmwd-2 / dmwd |
 | documenta | event/series | documenta-2 / documenta |
 | Duralex | institution/work | duralex / duralex-2 |
@@ -89,7 +85,6 @@
 | Engineering Design | publication/term | engineering-design / engineering-design-2 |
 | Epistemologies of the South | publication/term | epistemologies-of-the-south / epistemologies-of-the-south-2 |
 | Eva Plau | event/person | eva-plau-2 / eva-plau |
-| Forbidden City | place/work | forbidden-city / forbidden-city-2 |
 | FORM | publication/term | form / form-2 |
 | Formes Utiles | event/institution | formes-utiles-2 / formes-utiles |
 | Frank Sander | event/person | frank-sander-2 / frank-sander |
@@ -101,9 +96,8 @@
 | Graphic Design | publication/term | graphic-design / graphic-design-2 |
 | Helvetica | symbol/work | helvetica-2 / helvetica |
 | Henry Kaiser | institution/person | henry-kaiser-2 / henry-kaiser |
-| High Tech | movement/publication/term | high-tech-3 / high-tech / high-tech-2 |
+| High Tech | movement/publication | high-tech-3 / high-tech |
 | History of Design | publication/term | history-of-design-2 / history-of-design |
-| house | event/work | house-2 / house |
 | house style manual | genre/publication | house-style-manual-2 / house-style-manual |
 | Icograda | event/institution | icograda-2 / icograda |
 | ICSID | event/institution | icsid-2 / icsid |
@@ -114,11 +108,10 @@
 | JIDA | event/institution | jida / jida-2 |
 | John Hutchison | institution/person | john-hutchison-2 / john-hutchison |
 | Karakuri | device/term | karakuri-2 / karakuri |
-| kite-festival | series/term | kite-festival-2 / kite-festival |
 | La Pavoni | institution/work | la-pavoni / la-pavoni-2 |
 | Larousse | institution/publication | larousse / larousse-2 |
 | lecture | genre/procedure | lecture-2 / lecture |
-| L'Esprit Nouveau | movement/publication/term | l-esprit-nouveau-3 / l-esprit-nouveau / l-esprit-nouveau-2 |
+| L'Esprit Nouveau | movement/publication | l-esprit-nouveau-3 / l-esprit-nouveau |
 | Limoges | institution/place | limoges / limoges-2 |
 | Lord | institution/work | lord / lord-2 |
 | Lucky Strike | person/work | lucky-strike-2 / lucky-strike |
@@ -144,6 +137,13 @@
 | past | period/publication | past-2 / past |
 | Pfaff | device/institution | pfaff-2 / pfaff |
 | P H | person/work | p-h / ph |
+| Philips | institution/publication/symbol | philips / philips-2 / philips-3 |
+| photogram | term/work | photogram / photo-gram |
+| Pininfarina | institution/person | pininfarina-2 / pininfarina |
+| Porsche | device/institution | porsche-2 / porsche |
+| poster | genre/work | poster-2 / poster |
+| postmodernism | movement/publication/term | postmodernism / post-modernism / postmodernism-2 |
+| Product Design | publication/term | product-design / product-design-2 |
 
 ## 说明
 

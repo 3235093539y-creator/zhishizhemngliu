@@ -14,6 +14,8 @@ tags:
 - 第5章
 - 第3章
 - school_of_thought
+- 第12篇
+- term
 sources:
 - citation: 王受之：《世界现代设计史》，北京：中国青年出版社，2002。，王受之《世界现代设计史》。
   location: 王受之《世界现代设计史》（行 1585-1585）
@@ -57,14 +59,21 @@ sources:
     source_file: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
+  location: 李砚祖《外国设计艺术经典论著选读》上册（行 1929-1929）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol1
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 6
+source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -81,11 +90,16 @@ aliases:
 - ch08-movement-467
 - 浪漫主义（Romanticism）
 - Romanticism
+- 浪漫主义 / 理性主义（Romanticism）
+disambiguation: 保留主类 movement；原 term 小类已并入本卡。
+term_original: Romanticism
+name_zh: 浪漫主义
+translation_status: source_established
 ---
 
 ## 描述
 
-时代风格
+与古典主义对举的时代风格
 
 ## 核心内容
 
@@ -110,6 +124,34 @@ aliases:
 - **原文别名**: Romanticism
 - **报告判定**: movement（style）
 - **章节**: 第34篇 产品·形态·历史
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **原文别名**: Romantic Movement
+- **报告判定**: movement（other）
+- **章节**: 第2章 现代设计的萌芽与“工艺美术”运动
+- **类型**: movement
+- **报告判定**: style
+- **章节**: 第8章 欧洲与美国的工业革命
+- **原文别名**: Romanticism
+- **报告判定**: movement（style）
+- **章节**: 第34篇 产品·形态·历史
+- **原文别名**: Romanticism / Rationalism
+- **报告判定**: movement（school_of_thought）
+- **章节**: 第12篇 非物质性主导
+- **原文别名**: Romanticism / Rationalism
+- **报告判定**: movement（school_of_thought）
+- **章节**: 第12篇 非物质性主导
+- **报告判定**: term（style）
 
 ## 在层级体系中的位置
 

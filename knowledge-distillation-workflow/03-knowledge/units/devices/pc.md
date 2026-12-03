@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,6 +45,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 个人电脑（personal computer）
 - personal computer
+disambiguation: A=device 个人电脑（索尼 PP 中心软件工程中的具体机器），B=term 个人电脑（设计工具类型/技术）。二者为具体器物与类型概念，不合并；两卡均无 disambiguation，需补双向消歧（设备 vs 技术类型）。（配对：pc / personal-computer）
 ---
 
 ## 描述

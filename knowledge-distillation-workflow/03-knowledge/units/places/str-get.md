@@ -7,6 +7,8 @@ tags:
 - 第53篇
 - place
 - street
+- infrastructure
+- urban
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
   location: 李砚祖《外国设计艺术经典论著选读》下册（行 1642-1642）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -38,17 +40,24 @@ modern_name: Strøget
 name_zh: 斯特鲁根
 translation_status: source_established
 disambiguation: 同名异指：本卡为 斯特鲁根（Strøget）；同组另有 str-get-2（斯特鲁根步行街（Strøget）），不是同一对象。
+aliases:
+- 斯特鲁根步行街（Strøget）
+- Strøget
 ---
 
 ## 描述
 
-哥本哈根主要步行街
+哥本哈根主要步行街，公共生活研究案例
 
 ## 核心内容
 
 - **原文别名**: Strøget
 - **报告判定**: place（street）
 - **章节**: 第53篇 交往与空间
+- **原文别名**: Strøget
+- **报告判定**: place（street）
+- **章节**: 第53篇 交往与空间
+- **报告判定**: infrastructure（urban）
 
 ## 在层级体系中的位置
 

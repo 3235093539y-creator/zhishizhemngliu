@@ -45,13 +45,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -66,6 +66,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 term_original: anthropology
 name_zh: 人类学
 translation_status: source_established
+disambiguation: A=人类学（一般学科），B=消费人类学（道格拉斯与伊舍伍德的研究路径），是分支/子领域而非同一概念。两卡均无 disambiguation，需补。（配对：anthropology / anthropology-of-consumption）
 ---
 
 ## 描述

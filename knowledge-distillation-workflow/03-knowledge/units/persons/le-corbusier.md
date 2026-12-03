@@ -282,7 +282,7 @@ relations:
   relation_type: influenced
   note: 其机器美学论战成为现代主义建筑的核心表述
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: terms/machine-aesthetics.md
+- target: movements/machine-aesthetics-2.md
   relation_type: instantiates
   note: 《走向新建筑》把机器确立为设计模板
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
@@ -373,7 +373,7 @@ verification_level: L1
 - [《新精神》（L'Esprit Nouveau）](../publications/l-esprit-nouveau.md)（所创作：与奥泽方、德尔梅共同创办《新精神》杂志）
 - [新精神馆（Pavillon de l'Esprit Nouveau）](../works/pavillon-de-lesprit-nouveau.md)（所创作：设计1925年博览会“新精神馆”）
 - [现代主义（Modernism）](../movements/modernism.md)（影响：其机器美学论战成为现代主义建筑的核心表述）
-- [机器美学（machine aesthetic）](../terms/machine-aesthetics.md)（体现：《走向新建筑》把机器确立为设计模板）
+- [机器美学（machine aesthetic）](../movements/machine-aesthetics-2.md)（体现：《走向新建筑》把机器确立为设计模板）
 - [pavillon-de-lesprit-nouveau](../works/pavillon-de-lesprit-nouveau.md)（creator_of：反向：新精神馆（Pavillon de l'Esprit Nouveau） → 托玛索·布西（Tomasso Bussi））
 - [vers-une-architecture](../publications/vers-une-architecture.md)（author_of：反向：《走向新建筑》（Vers une Architecture） → 勒·柯布西耶（Le Corbusier））
 - [2006-li-yanzu-foreign-design-classics-vol1-publication-768](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-768.md)（author_of：反向：《罗马的教训》（2006-li-yanzu-foreign-design-classics-vol1-publication-768） → 勒·柯布西耶（Le Corbusier））

@@ -1,17 +1,48 @@
 {
   "summary": {
-    "groups": 8,
+    "groups": 15,
     "pair_counts": {
+      "device/term": 1,
       "institution/publication": 2,
-      "movement/publication": 2,
-      "publication/term": 4
+      "movement/publication": 3,
+      "publication/term": 6,
+      "term/work": 3
     },
     "recommendations": {
-      "disambiguate": 8
+      "review": 4,
+      "disambiguate": 11
     },
     "missing_disambiguation": 0
   },
   "groups": [
+    {
+      "key": "汽车automobile",
+      "types": [
+        "device",
+        "term"
+      ],
+      "recommendation": "review",
+      "items": [
+        {
+          "slug": "automobile-2",
+          "type": "device",
+          "title": "汽车（automobile）",
+          "en": "automobile",
+          "disambiguation": "同名异指：本卡为 汽车（automobile）；同组另有 automobile（汽车（Automobile）），不是同一对象。",
+          "sources": 3,
+          "relations": 0
+        },
+        {
+          "slug": "automobile",
+          "type": "term",
+          "title": "汽车（Automobile）",
+          "en": "Automobile",
+          "disambiguation": "同名异指：本卡为 汽车（Automobile）；同组另有 automobile-2（汽车（automobile）），不是同一对象。",
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
     {
       "key": "包豪斯bauhaus",
       "types": [
@@ -25,8 +56,8 @@
           "type": "institution",
           "title": "包豪斯（Bauhaus）",
           "en": "Bauhaus",
-          "disambiguation": "同名异指：包豪斯：学校/机构 vs 出版物；对应卡见 bauhaus-2。",
-          "sources": 31,
+          "disambiguation": "保留主类 institution；原 movement 小类已并入本卡。",
+          "sources": 72,
           "relations": 11
         },
         {
@@ -35,7 +66,7 @@
           "title": "《包豪斯》（Bauhaus）",
           "en": "Bauhaus",
           "disambiguation": "同名异指：包豪斯：学校/机构 vs 出版物；对应卡见 bauhaus。",
-          "sources": 1,
+          "sources": 2,
           "relations": 1
         }
       ]
@@ -81,8 +112,8 @@
           "type": "movement",
           "title": "文化研究（cultural studies）",
           "en": "cultural studies",
-          "disambiguation": "同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies。",
-          "sources": 2,
+          "disambiguation": "保留主类 movement；原 term 小类已并入本卡。",
+          "sources": 5,
           "relations": 0
         },
         {
@@ -92,6 +123,34 @@
           "en": "Cultural Studies",
           "disambiguation": "同名异指：文化研究：运动 vs 出版物；对应卡见 cultural-studies-3。",
           "sources": 8,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "国际风格internationalstyle",
+      "types": [
+        "movement",
+        "publication"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "international-style",
+          "type": "movement",
+          "title": "国际风格（International Style）",
+          "en": "International Style",
+          "disambiguation": "保留主类 movement；原 term 小类已并入本卡。",
+          "sources": 16,
+          "relations": 0
+        },
+        {
+          "slug": "international-style-2",
+          "type": "publication",
+          "title": "《国际风格》（International Style）",
+          "en": "International Style",
+          "disambiguation": "同名异指：本卡为 《国际风格》（International Style）；同组另有 international-style（国际风格（International Style）），不是同一对象。",
+          "sources": 1,
           "relations": 0
         }
       ]
@@ -110,7 +169,7 @@
           "title": "后现代主义（postmodernism）",
           "en": "postmodernism",
           "disambiguation": "同名异指：后现代主义：运动/概念 vs 出版物；对应卡见 post-modernism。",
-          "sources": 15,
+          "sources": 35,
           "relations": 0
         },
         {
@@ -121,6 +180,34 @@
           "disambiguation": "同名异指：后现代主义：运动/概念 vs 出版物；对应卡见 postmodernism。",
           "sources": 1,
           "relations": 1
+        }
+      ]
+    },
+    {
+      "key": "艺术art",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "art-2",
+          "type": "publication",
+          "title": "《艺术》（Art）",
+          "en": "Art",
+          "disambiguation": "同名异指：本卡为 《艺术》（Art）；同组另有 art（艺术合作社（Art）），不是同一对象。",
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "art-3",
+          "type": "term",
+          "title": "艺术（art）",
+          "en": "art",
+          "disambiguation": "同名异指：本卡为 艺术（art）；同组另有 art-2（《艺术》（Art）），不是同一对象。",
+          "sources": 2,
+          "relations": 0
         }
       ]
     },
@@ -209,6 +296,34 @@
       ]
     },
     {
+      "key": "南方认识论epistemologiesofthesouth",
+      "types": [
+        "publication",
+        "term"
+      ],
+      "recommendation": "disambiguate",
+      "items": [
+        {
+          "slug": "epistemologies-of-the-south",
+          "type": "publication",
+          "title": "《南方认识论》（Epistemologies of the South）",
+          "en": "Epistemologies of the South",
+          "disambiguation": "同名异指：本卡为 《南方认识论》（Epistemologies of the South）；同组另有 epistemologies-of-the-south-2（南方认识论（epistemologies of the South）），不是同一对象。",
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "epistemologies-of-the-south-2",
+          "type": "term",
+          "title": "南方认识论（epistemologies of the South）",
+          "en": "epistemologies of the South",
+          "disambiguation": "同名异指：本卡为 南方认识论（epistemologies of the South）；同组另有 epistemologies-of-the-south（《南方认识论》（Epistemologies of the South）），不是同一对象。",
+          "sources": 1,
+          "relations": 1
+        }
+      ]
+    },
+    {
       "key": "工业设计industrialdesign",
       "types": [
         "publication",
@@ -222,7 +337,7 @@
           "title": "《工业设计》（Industrial Design）",
           "en": "Industrial Design",
           "disambiguation": "同名异指：工业设计：出版物 vs 概念；对应卡见 industrial-design-2。",
-          "sources": 11,
+          "sources": 12,
           "relations": 2
         },
         {
@@ -231,7 +346,91 @@
           "title": "工业设计（industrial design）",
           "en": "industrial design",
           "disambiguation": "同名异指：工业设计：出版物 vs 概念；对应卡见 industrial-design。",
-          "sources": 5,
+          "sources": 20,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "抽象abstraction",
+      "types": [
+        "term",
+        "work"
+      ],
+      "recommendation": "review",
+      "items": [
+        {
+          "slug": "abstraction",
+          "type": "term",
+          "title": "抽象（abstraction）",
+          "en": "abstraction",
+          "disambiguation": "同名异指：本卡为 抽象（abstraction）；同组另有 abstraction-2（《抽象》（Abstraction）），不是同一对象。",
+          "sources": 2,
+          "relations": 1
+        },
+        {
+          "slug": "abstraction-2",
+          "type": "work",
+          "title": "《抽象》（Abstraction）",
+          "en": "Abstraction",
+          "disambiguation": "同名异指：本卡为 《抽象》（Abstraction）；同组另有 abstraction（抽象（abstraction）），不是同一对象。",
+          "sources": 2,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "纪念碑monument",
+      "types": [
+        "term",
+        "work"
+      ],
+      "recommendation": "review",
+      "items": [
+        {
+          "slug": "monument",
+          "type": "term",
+          "title": "纪念碑（monument）",
+          "en": "monument",
+          "disambiguation": "同名异指：本卡为 纪念碑（monument）；同组另有 monument-2（《纪念碑》（Monument）），不是同一对象。",
+          "sources": 2,
+          "relations": 0
+        },
+        {
+          "slug": "monument-2",
+          "type": "work",
+          "title": "《纪念碑》（Monument）",
+          "en": "Monument",
+          "disambiguation": "同名异指：本卡为 《纪念碑》（Monument）；同组另有 monument（纪念碑（monument）），不是同一对象。",
+          "sources": 1,
+          "relations": 0
+        }
+      ]
+    },
+    {
+      "key": "物影照片photogram",
+      "types": [
+        "term",
+        "work"
+      ],
+      "recommendation": "review",
+      "items": [
+        {
+          "slug": "photogram",
+          "type": "term",
+          "title": "物影照片（photogram）",
+          "en": "photogram",
+          "disambiguation": "同名异指：本卡为 物影照片（photogram）；同组另有 photo-gram（物影照片（Photo-gram）），不是同一对象。",
+          "sources": 1,
+          "relations": 0
+        },
+        {
+          "slug": "photo-gram",
+          "type": "work",
+          "title": "物影照片（Photo-gram）",
+          "en": "Photo-gram",
+          "disambiguation": "同名异指：本卡为 物影照片（Photo-gram）；同组另有 photogram（物影照片（photogram）），不是同一对象。",
+          "sources": 2,
           "relations": 0
         }
       ]

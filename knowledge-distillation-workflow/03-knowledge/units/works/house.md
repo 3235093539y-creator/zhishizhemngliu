@@ -7,6 +7,8 @@ tags:
 - 第3章
 - work
 - architecture
+- event
+- construction
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 1227-1227）
@@ -30,13 +32,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -52,17 +54,25 @@ title_original: House
 language_original: en
 name_zh: “阿姆霍恩”住宅
 disambiguation: 同名异指：本卡为 “阿姆霍恩”住宅（House）；同组另有 house-2（“阿姆霍恩”住宅建成（house）），不是同一对象。
+aliases:
+- “阿姆霍恩”住宅建成（house）
+- house
 ---
 
 ## 描述
 
-1923 年魏玛展览实验住宅；包豪斯车间建造与陈设
+1923 年实验住宅建成
 
 ## 核心内容
 
 - **原文别名**: House “Am Horn”、Haus am Horn、Experimental building
 - **报告判定**: work（architecture）
 - **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: House “Am Horn”、Haus am Horn、Experimental building
+- **报告判定**: work（architecture）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: house “Am Horn,” 1923
+- **报告判定**: event（construction）
 
 ## 在层级体系中的位置
 

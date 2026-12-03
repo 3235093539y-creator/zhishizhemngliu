@@ -7,6 +7,8 @@ tags:
 - 第3章
 - work
 - building_complex
+- place
+- district
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 2072-2076）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +40,26 @@ title_original: Dessau-Törten
 language_original: en
 name_zh: 德绍-特尔滕工人住宅区
 disambiguation: 同名异指：本卡为 德绍-特尔滕工人住宅区（Dessau-Törten）；同组另有 dessau-torten（德绍-特尔滕（Dessau-Törten）），不是同一对象。
+modern_name: Dessau-Törten
+translation_status: source_established
+aliases:
+- 德绍-特尔滕（Dessau-Törten）
+- Dessau-Törten
 ---
 
 ## 描述
 
-格罗皮乌斯 1926-28 年标准化工人住宅区；完成 316 户
+德绍工人住宅区；1926 年起标准化住宅建设
 
 ## 核心内容
 
 - **原文别名**: Dessau-Törten、Törten housing
 - **报告判定**: work（building_complex）
 - **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: Dessau-Törten、Törten housing
+- **报告判定**: work（building_complex）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **报告判定**: place（district）
 
 ## 在层级体系中的位置
 

@@ -119,13 +119,13 @@ sources:
     chapter_id: 2006-feng-yonghua-design-style-factors
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 12
+version: 13
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -157,6 +157,7 @@ aliases:
 - ch36-polity-587
 - 苏联（ch37-polity-1079）
 - ch37-polity-1079
+disambiguation: A=苏联（polity），B=苏联地区（place）。政体与地理区域不同层级，保留双卡；A 无 disambiguation，B 已指向 soviet-union，需补政体侧消歧。（配对：soviet-union / soviet-union-2）
 ---
 
 ## 描述

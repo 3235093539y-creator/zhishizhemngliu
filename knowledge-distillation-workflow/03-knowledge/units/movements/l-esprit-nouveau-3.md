@@ -7,6 +7,8 @@ tags:
 - 第19篇
 - movement
 - design_movement
+- term
+- concept
 sources:
 - citation: 李砚祖编著：《外国设计艺术经典论著选读》上册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》上册。
   location: 李砚祖《外国设计艺术经典论著选读》上册（行 2755-2755）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -35,17 +37,27 @@ relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 disambiguation: 同名异指：本卡为 新精神运动（L'Esprit Nouveau）；同组另有 l-esprit-nouveau-2（新精神（L'Esprit Nouveau））；l-esprit-nouveau（《新精神》（L'Esprit Nouveau）），不是同一对象。
+term_original: L'Esprit Nouveau
+name_zh: 新精神
+translation_status: source_established
+aliases:
+- 新精神（L'Esprit Nouveau）
+- L'Esprit Nouveau
 ---
 
 ## 描述
 
-柯布西耶与奥泽方发起
+继承立体派、推崇机械产品形式的运动
 
 ## 核心内容
 
 - **原文别名**: L'Esprit Nouveau
 - **报告判定**: movement（design_movement）
 - **章节**: 第19篇 勒·柯布西耶与纯粹美学
+- **原文别名**: L'Esprit Nouveau
+- **报告判定**: movement（design_movement）
+- **章节**: 第19篇 勒·柯布西耶与纯粹美学
+- **报告判定**: term（movement）
 
 ## 在层级体系中的位置
 

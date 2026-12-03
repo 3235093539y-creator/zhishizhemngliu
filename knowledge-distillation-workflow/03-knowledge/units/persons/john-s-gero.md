@@ -46,7 +46,7 @@ topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
 relations:
-- target: ../publications/idee-und-aufbau-des-staatlichen-bauhauses.md
+- target: ../publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
   relation_type: author_of
   note: 反向：《包豪斯的设想与组织》（Idee und Aufbau des Staatlichen Bauhauses） → 约翰·格罗（John S. Gero）
   evidence: 格罗佩斯 1923 年著
@@ -84,7 +84,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
-- [idee-und-aufbau-des-staatlichen-bauhauses](../publications/idee-und-aufbau-des-staatlichen-bauhauses.md)（author_of：反向：《包豪斯的设想与组织》（Idee und Aufbau des Staatlichen Bauhauses） → 约翰·格罗（John S. Gero））
+- [idee-und-aufbau-des-staatlichen-bauhauses](../publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md)（author_of：反向：《包豪斯的设想与组织》（Idee und Aufbau des Staatlichen Bauhauses） → 约翰·格罗（John S. Gero））
 
 ## 验证状态
 

@@ -27,13 +27,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -56,6 +56,7 @@ aliases:
 - ch37-procedure-967
 - 宣传（ch19-procedure-174）
 - ch19-procedure-174
+disambiguation: A=“宣传”（propaganda/公共信息传播，概念与活动），B=“宣传海报”（图像—印刷类型），非同一对象。两卡均无 disambiguation，需补。（配对：ch19-term-125 / ch20-term-071）
 ---
 
 ## 描述

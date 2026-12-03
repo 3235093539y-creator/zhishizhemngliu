@@ -60,13 +60,13 @@ sources:
     chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -82,7 +82,8 @@ name_original: OCR
 language_original: en
 name_zh: 国立台湾工艺研究发展中心
 translation_status: source_established
-disambiguation: 同名异指：本卡为 国立台湾工艺研究发展中心（OCR）；同组另有 ocr（巴特衣神庙（OCR）），不是同一对象。
+disambiguation: 同名异指：本卡为 国立台湾工艺研究发展中心（OCR）；同组另有 ocr（巴特衣神庙（OCR）），不是同一对象。 A=国立台湾工艺研究发展中心（institution），B=沃尔特·格罗皮乌斯（person）。B 的 aliases 含“沃尔特·格罗皮乌斯（OCR）”系原文“沃尔特·格罗（OCR 截断）”噪声，与 A 的 OCR 缩写无关，不是同一对象。B 无 disambiguation，需补注 OCR 为 OCR 截断噪声并清理 alias。（配对：ocr-2
+  / walter-gropius）
 ---
 
 ## 描述

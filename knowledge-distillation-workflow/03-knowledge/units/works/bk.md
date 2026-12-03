@@ -7,6 +7,8 @@ tags:
 - 第1章
 - work
 - vehicle
+- event
+- design
 sources:
 - citation: 李捷：〈郑可与包豪斯艺术在中国早期的传播〉，中国工艺美术学会，2025-02-10。，郑可与包豪斯艺术在中国早期的传播。
   location: 郑可与包豪斯艺术在中国早期的传播（行 114-114）
@@ -23,13 +25,13 @@ sources:
     chapter_id: 2025-li-jie-zheng-ke-bauhaus-china
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -53,17 +55,25 @@ title_original: BK
 language_original: en
 name_zh: BK-651 型公共交通汽车
 disambiguation: 同名异指：本卡为 BK-651 型公共交通汽车；同组另有 bk-2（BK-651 型公交车设计），不是同一对象。
+aliases:
+- BK-651 型公交车设计
+- BK
 ---
 
 ## 描述
 
-1963 年贾延良设计、郑可指导
+1963 年贾延良在郑可指导下设计
 
 ## 核心内容
 
 - **原文别名**: 北京第一台 BK-651 型公交车；图9
 - **报告判定**: work（vehicle）
 - **章节**: 第1章 郑可与包豪斯艺术在中国早期的传播
+- **原文别名**: 北京第一台 BK-651 型公交车；图9
+- **报告判定**: work（vehicle）
+- **章节**: 第1章 郑可与包豪斯艺术在中国早期的传播
+- **类型**: event
+- **报告判定**: event（design）
 
 ## 在层级体系中的位置
 

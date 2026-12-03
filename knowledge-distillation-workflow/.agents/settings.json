@@ -17,6 +17,7 @@
       "Bash(python 05-scripts/audit_semantic_duplicates.py *)",
       "Bash(python 05-scripts/audit_fuzzy_boundaries.py *)",
       "Bash(python 05-scripts/audit_four_paper_duplicates.py *)",
+      "Bash(python 05-scripts/audit_near_duplicates.py *)",
       "Bash(python 05-scripts/collect_lcnaf_relations.py *)",
       "Bash(python 05-scripts/collect_wikidata_relations.py *)",
       "Bash(python 05-scripts/plan_new_unit_relations.py *)",

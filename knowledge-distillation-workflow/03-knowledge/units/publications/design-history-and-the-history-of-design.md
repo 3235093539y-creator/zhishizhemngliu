@@ -9,6 +9,7 @@ tags:
 - monograph
 - 设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National Perspective）
 - 设计美学（Aesthetics）
+- 第6章
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 15-15）
@@ -69,14 +70,28 @@ sources:
     source_file: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 56-56）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 127-127）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 8
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -91,17 +106,25 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 title_original: Design History and the History of Design
 language_original: en
 name_zh: 《设计史与设计史书写》
+aliases:
+- 《Design History and History of Design》
+- Design History and History of Design
 ---
 
 ## 描述
 
-沃克设计史方法论专著
+Walker 设计史方法论专著
 
 ## 核心内容
 
 - **原文别名**: Walker 1989
 - **报告判定**: publication（monograph）
 - **来源**: 正文 L15；参考文献 L263
+- **原文别名**: Walker 1989
+- **报告判定**: publication（monograph）
+- **来源**: 正文 L15；参考文献 L263
+- **原文别名**: Design History and History of Design；Walker（1989）
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
 
 ## 在层级体系中的位置
 

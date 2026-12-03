@@ -314,7 +314,7 @@
           "slug": "arusu-2",
           "path": "03-knowledge/units/works/arusu-2.md",
           "type": "work",
-          "title": "恩地孝四郎 Arusu 版欧洲文学译本装帧",
+          "title": "恩地孝四郎版欧洲文学译本装帧（Arusu）",
           "en": "Arusu",
           "aliases": [],
           "sources": 1,
@@ -333,7 +333,7 @@
           "slug": "asme-2",
           "path": "03-knowledge/units/events/asme-2.md",
           "type": "event",
-          "title": "1992 年 ASME 设计方法论会议",
+          "title": "年设计方法论会议（ASME）",
           "en": "ASME",
           "aliases": [],
           "sources": 1,
@@ -431,7 +431,7 @@
           "slug": "audac-2",
           "path": "03-knowledge/units/events/audac-2.md",
           "type": "event",
-          "title": "AUDAC 第一次展览",
+          "title": "第一次展览（AUDAC）",
           "en": "AUDAC",
           "aliases": [],
           "sources": 1,
@@ -518,7 +518,7 @@
           "slug": "baltars-2",
           "path": "03-knowledge/units/events/baltars-2.md",
           "type": "event",
-          "title": "Baltars 瓷器车间创建",
+          "title": "瓷器车间创建（Baltars）",
           "en": "Baltars",
           "aliases": [],
           "sources": 1,
@@ -528,7 +528,7 @@
           "slug": "baltars",
           "path": "03-knowledge/units/works/baltars.md",
           "type": "work",
-          "title": "Baltars 现代陶瓷茶具与盘子",
+          "title": "现代陶瓷茶具与盘子（Baltars）",
           "en": "Baltars",
           "aliases": [],
           "sources": 1,
@@ -616,9 +616,10 @@
             "Bauhaus",
             "包豪斯运动（Bauhaus movement）",
             "Bauhaus movement",
-            "包豪斯运动（Bauhaus）"
+            "包豪斯运动（Bauhaus）",
+            "包豪斯（Bauhaus movement）"
           ],
-          "sources": 71,
+          "sources": 72,
           "relations": 11
         },
         {
@@ -630,64 +631,6 @@
           "aliases": [],
           "sources": 2,
           "relations": 1
-        }
-      ]
-    },
-    {
-      "name_en": "Bauhausbücher",
-      "types": [
-        "publication",
-        "series"
-      ],
-      "items": [
-        {
-          "slug": "bauhausbucher",
-          "path": "03-knowledge/units/publications/bauhausbucher.md",
-          "type": "publication",
-          "title": "《包豪斯丛书》单卷（Bauhausbücher）",
-          "en": "Bauhausbücher",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "bauhausbucher-2",
-          "path": "03-knowledge/units/series/bauhausbucher-2.md",
-          "type": "series",
-          "title": "包豪斯丛书（Bauhausbücher）",
-          "en": "Bauhausbücher",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Bauhaus dances",
-      "types": [
-        "series",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "bauhaus-dances-2",
-          "path": "03-knowledge/units/series/bauhaus-dances-2.md",
-          "type": "series",
-          "title": "包豪斯舞会/舞蹈（Bauhaus dances）",
-          "en": "Bauhaus dances",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "bauhaus-dances",
-          "path": "03-knowledge/units/terms/bauhaus-dances.md",
-          "type": "term",
-          "title": "包豪斯舞蹈（Bauhaus dances）",
-          "en": "Bauhaus dances",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
         }
       ]
     },
@@ -704,8 +647,11 @@
           "type": "event",
           "title": "1923 年包豪斯展览（Bauhaus exhibition）",
           "en": "Bauhaus exhibition",
-          "aliases": [],
-          "sources": 2,
+          "aliases": [
+            "1923 年包豪斯展览（Bauhaus Exhibition of）",
+            "Bauhaus Exhibition of"
+          ],
+          "sources": 3,
           "relations": 0
         },
         {
@@ -782,35 +728,6 @@
       ]
     },
     {
-      "name_en": "BK",
-      "types": [
-        "event",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "bk-2",
-          "path": "03-knowledge/units/events/bk-2.md",
-          "type": "event",
-          "title": "BK-651 型公交车设计",
-          "en": "BK",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        },
-        {
-          "slug": "bk",
-          "path": "03-knowledge/units/works/bk.md",
-          "type": "work",
-          "title": "BK-651 型公共交通汽车",
-          "en": "BK",
-          "aliases": [],
-          "sources": 2,
-          "relations": 1
-        }
-      ]
-    },
-    {
       "name_en": "Braun",
       "types": [
         "institution",
@@ -851,7 +768,7 @@
           "slug": "cetra-3",
           "path": "03-knowledge/units/events/cetra-3.md",
           "type": "event",
-          "title": "CETRA 出版《中华民国工业设计》",
+          "title": "出版中华民国工业设计（CETRA）",
           "en": "CETRA",
           "aliases": [],
           "sources": 1,
@@ -1698,7 +1615,7 @@
           "slug": "design-studies-2",
           "path": "03-knowledge/units/series/design-studies-2.md",
           "type": "series",
-          "title": "《Design Studies》“设计作为学科”系列论文",
+          "title": "设计作为学科系列论文（Design Studies）",
           "en": "Design Studies",
           "aliases": [],
           "sources": 13,
@@ -1712,35 +1629,6 @@
           "en": "design studies",
           "aliases": [],
           "sources": 3,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Dessau-Törten",
-      "types": [
-        "place",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "dessau-torten",
-          "path": "03-knowledge/units/places/dessau-torten.md",
-          "type": "place",
-          "title": "德绍-特尔滕（Dessau-Törten）",
-          "en": "Dessau-Törten",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "dessau-torten-2",
-          "path": "03-knowledge/units/works/dessau-torten-2.md",
-          "type": "work",
-          "title": "德绍-特尔滕工人住宅区（Dessau-Törten）",
-          "en": "Dessau-Törten",
-          "aliases": [],
-          "sources": 1,
           "relations": 0
         }
       ]
@@ -1991,7 +1879,7 @@
           "slug": "eva-plau-2",
           "path": "03-knowledge/units/events/eva-plau-2.md",
           "type": "event",
-          "title": "大智浩邀 Eva Plau 在日开办“色彩感觉”研究讲习会",
+          "title": "大智浩邀在日开办色彩感觉研究讲习会（Eva Plau）",
           "en": "Eva Plau",
           "aliases": [],
           "sources": 1,
@@ -2003,35 +1891,6 @@
           "type": "person",
           "title": "艾蒙娅·布罗（Eva Plau）",
           "en": "Eva Plau",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Forbidden City",
-      "types": [
-        "place",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "forbidden-city",
-          "path": "03-knowledge/units/places/forbidden-city.md",
-          "type": "place",
-          "title": "故宫（Forbidden City）",
-          "en": "Forbidden City",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "forbidden-city-2",
-          "path": "03-knowledge/units/works/forbidden-city-2.md",
-          "type": "work",
-          "title": "紫禁城（Forbidden City）",
-          "en": "Forbidden City",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -2110,7 +1969,7 @@
           "slug": "frank-sander-2",
           "path": "03-knowledge/units/events/frank-sander-2.md",
           "type": "event",
-          "title": "Frank Sander 明志工专演讲",
+          "title": "明志工专演讲（Frank Sander）",
           "en": "Frank Sander",
           "aliases": [],
           "sources": 1,
@@ -2368,8 +2227,7 @@
       "name_en": "High Tech",
       "types": [
         "movement",
-        "publication",
-        "term"
+        "publication"
       ],
       "items": [
         {
@@ -2381,9 +2239,11 @@
           "aliases": [
             "High Tech",
             "高科技风格（high-tech style）",
-            "high-tech style"
+            "high-tech style",
+            "高技派（High-Tech）",
+            "High-Tech"
           ],
-          "sources": 4,
+          "sources": 5,
           "relations": 0
         },
         {
@@ -2395,16 +2255,6 @@
           "aliases": [],
           "sources": 2,
           "relations": 1
-        },
-        {
-          "slug": "high-tech-2",
-          "path": "03-knowledge/units/terms/high-tech-2.md",
-          "type": "term",
-          "title": "高技派（High-Tech）",
-          "en": "High-Tech",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
         }
       ]
     },
@@ -2438,35 +2288,6 @@
       ]
     },
     {
-      "name_en": "house",
-      "types": [
-        "event",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "house-2",
-          "path": "03-knowledge/units/events/house-2.md",
-          "type": "event",
-          "title": "“阿姆霍恩”住宅建成（house）",
-          "en": "house",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "house",
-          "path": "03-knowledge/units/works/house.md",
-          "type": "work",
-          "title": "“阿姆霍恩”住宅（House）",
-          "en": "House",
-          "aliases": [],
-          "sources": 3,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "house style manual",
       "types": [
         "genre",
@@ -2487,7 +2308,7 @@
           "slug": "house-style-manual",
           "path": "03-knowledge/units/publications/house-style-manual.md",
           "type": "publication",
-          "title": "飞利浦 House Style Manual",
+          "title": "飞利浦（House Style Manual）",
           "en": "House Style Manual",
           "aliases": [],
           "sources": 1,
@@ -2769,35 +2590,6 @@
       ]
     },
     {
-      "name_en": "kite-festival",
-      "types": [
-        "series",
-        "term"
-      ],
-      "items": [
-        {
-          "slug": "kite-festival-2",
-          "path": "03-knowledge/units/series/kite-festival-2.md",
-          "type": "series",
-          "title": "包豪斯风筝节（kite-festival）",
-          "en": "kite-festival",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "kite-festival",
-          "path": "03-knowledge/units/terms/kite-festival.md",
-          "type": "term",
-          "title": "风筝节（kite-festival）",
-          "en": "kite-festival",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "La Pavoni",
       "types": [
         "institution",
@@ -2888,8 +2680,7 @@
       "name_en": "L'Esprit Nouveau",
       "types": [
         "movement",
-        "publication",
-        "term"
+        "publication"
       ],
       "items": [
         {
@@ -2898,7 +2689,10 @@
           "type": "movement",
           "title": "新精神运动（L'Esprit Nouveau）",
           "en": "L'Esprit Nouveau",
-          "aliases": [],
+          "aliases": [
+            "新精神（L'Esprit Nouveau）",
+            "L'Esprit Nouveau"
+          ],
           "sources": 1,
           "relations": 0
         },
@@ -2914,16 +2708,6 @@
           ],
           "sources": 5,
           "relations": 2
-        },
-        {
-          "slug": "l-esprit-nouveau-2",
-          "path": "03-knowledge/units/terms/l-esprit-nouveau-2.md",
-          "type": "term",
-          "title": "新精神（L'Esprit Nouveau）",
-          "en": "L'Esprit Nouveau",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
         }
       ]
     },
@@ -3115,7 +2899,7 @@
           "slug": "mit-2",
           "path": "03-knowledge/units/events/mit-2.md",
           "type": "event",
-          "title": "1999 年 MIT 设计思维研究会议",
+          "title": "年设计思维研究会议（MIT）",
           "en": "MIT",
           "aliases": [],
           "sources": 1,
@@ -3434,7 +3218,7 @@
           "slug": "nsu",
           "path": "03-knowledge/units/institutions/nsu.md",
           "type": "institution",
-          "title": "NSU 联合公司",
+          "title": "联合公司（NSU）",
           "en": "NSU",
           "aliases": [],
           "sources": 1,
@@ -3444,7 +3228,7 @@
           "slug": "nsu-2",
           "path": "03-knowledge/units/works/nsu-2.md",
           "type": "work",
-          "title": "NSU 楔形汽车",
+          "title": "楔形汽车（NSU）",
           "en": "NSU",
           "aliases": [],
           "sources": 1,
@@ -3698,28 +3482,20 @@
     {
       "name_en": "photogram",
       "types": [
-        "procedure",
         "term",
         "work"
       ],
       "items": [
-        {
-          "slug": "photogram-2",
-          "path": "03-knowledge/units/procedures/photogram-2.md",
-          "type": "procedure",
-          "title": "物影照片制作（photogram）",
-          "en": "photogram",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
         {
           "slug": "photogram",
           "path": "03-knowledge/units/terms/photogram.md",
           "type": "term",
           "title": "物影照片（photogram）",
           "en": "photogram",
-          "aliases": [],
+          "aliases": [
+            "物影照片制作（photogram）",
+            "photogram"
+          ],
           "sources": 1,
           "relations": 0
         },
@@ -3953,8 +3729,11 @@
           "type": "device",
           "title": "收音机（radio）",
           "en": "radio",
-          "aliases": [],
-          "sources": 1,
+          "aliases": [
+            "收音机（radio set）",
+            "radio set"
+          ],
+          "sources": 2,
           "relations": 0
         },
         {
@@ -4320,35 +4099,6 @@
           "type": "work",
           "title": "《Junge Menschen》特刊标题页（Special Bauhaus number of Junge Menschen）",
           "en": "Special Bauhaus number of Junge Menschen",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        }
-      ]
-    },
-    {
-      "name_en": "Strøget",
-      "types": [
-        "infrastructure",
-        "place"
-      ],
-      "items": [
-        {
-          "slug": "str-get-2",
-          "path": "03-knowledge/units/infrastructures/str-get-2.md",
-          "type": "infrastructure",
-          "title": "斯特鲁根步行街（Strøget）",
-          "en": "Strøget",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "str-get",
-          "path": "03-knowledge/units/places/str-get.md",
-          "type": "place",
-          "title": "斯特鲁根（Strøget）",
-          "en": "Strøget",
           "aliases": [],
           "sources": 1,
           "relations": 0
@@ -4795,35 +4545,6 @@
       ]
     },
     {
-      "name_en": "universal type",
-      "types": [
-        "term",
-        "work"
-      ],
-      "items": [
-        {
-          "slug": "universal-type-2",
-          "path": "03-knowledge/units/terms/universal-type-2.md",
-          "type": "term",
-          "title": "通用字体（universal type）",
-          "en": "universal type",
-          "aliases": [],
-          "sources": 1,
-          "relations": 0
-        },
-        {
-          "slug": "universal-type",
-          "path": "03-knowledge/units/works/universal-type.md",
-          "type": "work",
-          "title": "通用字体（Universal type）",
-          "en": "Universal type",
-          "aliases": [],
-          "sources": 2,
-          "relations": 0
-        }
-      ]
-    },
-    {
       "name_en": "U.S.S.R",
       "types": [
         "polity",
@@ -4844,7 +4565,7 @@
           "slug": "ussr",
           "path": "03-knowledge/units/publications/ussr.md",
           "type": "publication",
-          "title": "《USSR》／《建设中的苏联》",
+          "title": "建设中的苏联（USSR）",
           "en": "USSR",
           "aliases": [],
           "sources": 1,
@@ -4924,7 +4645,7 @@
           "slug": "walsh-st-house-2",
           "path": "03-knowledge/units/events/walsh-st-house-2.md",
           "type": "event",
-          "title": "墨尔本 Walsh St House 研讨会",
+          "title": "墨尔本研讨会（Walsh St House）",
           "en": "Walsh St House",
           "aliases": [],
           "sources": 1,
@@ -5015,7 +4736,7 @@
           "slug": "west-2",
           "path": "03-knowledge/units/events/west-2.md",
           "type": "event",
-          "title": "《West 86th St》创刊/改版",
+          "title": "创刊改版（West 86th St）",
           "en": "West",
           "aliases": [],
           "sources": 1,
@@ -5056,8 +4777,12 @@
           "type": "place",
           "title": "西德（West Germany）",
           "en": "West Germany",
-          "aliases": [],
-          "sources": 3,
+          "aliases": [
+            "西德（West Germany）",
+            "西德地区（West Germany region）",
+            "West Germany (region)"
+          ],
+          "sources": 4,
           "relations": 0
         },
         {
@@ -5115,7 +4840,7 @@
           "slug": "wpa-2",
           "path": "03-knowledge/units/events/wpa-2.md",
           "type": "event",
-          "title": "设计实验室失去 WPA 支持",
+          "title": "设计实验室失去支持（WPA）",
           "en": "WPA",
           "aliases": [],
           "sources": 1,

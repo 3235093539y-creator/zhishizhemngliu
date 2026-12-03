@@ -47,13 +47,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -70,6 +70,7 @@ aliases:
 - East Germany
 - 民主德国（German Democratic Republic）
 - German Democratic Republic
+disambiguation: 本卡为民主德国（政体）；东德地理区域见 east-germany-3，二者不是同一对象。
 ---
 
 ## 描述

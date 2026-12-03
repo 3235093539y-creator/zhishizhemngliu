@@ -96,13 +96,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -144,7 +144,7 @@ aliases:
 - 蒙太奇（montage）
 - 蒙太奇（photomontage）
 - Photomontage
-disambiguation: 保留主类 procedure；原 term 小类已并入本卡。
+disambiguation: 保留主类 procedure；原 term 小类已并入本卡。 A=电影/图像剪辑意义上的蒙太奇（通过剪辑模拟运动），B=柏林达达的照相蒙太奇（photomontage），技术不同。B 的 name_zh 与 aliases 含“蒙太奇”，易混，需补消歧。（配对：montage / photomontage-2）
 ---
 
 ## 描述

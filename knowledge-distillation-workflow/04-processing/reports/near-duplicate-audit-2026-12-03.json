@@ -1,0 +1,3104 @@
+{
+  "summary": {
+    "units": 13797,
+    "candidate_pairs": 206,
+    "same_type_pairs": 11,
+    "cross_type_pairs": 195,
+    "without_disambiguation": 0
+  },
+  "pairs": [
+    {
+      "a": "art-center-college-of-design",
+      "b": "art-center-college-of-design-2",
+      "type_a": "institution",
+      "type_b": "institution",
+      "title_a": "艺术中心设计学院（Art Center College of Design）",
+      "title_b": "艺术中心设计学院欧洲分院（Art Center College of Design）",
+      "en_a": "Art Center College of Design",
+      "en_b": "Art Center College of Design (Europe)",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型英文近似:0.83"
+      ]
+    },
+    {
+      "a": "central-committee-of-the-communist-party",
+      "b": "central-committee-of-the-russian-communist-party",
+      "type_a": "institution",
+      "type_b": "institution",
+      "title_a": "共产党中央委员会（Central Committee of the Communist Party）",
+      "title_b": "俄国共产党中央委员会（Central Committee of the Russian Communist Party）",
+      "en_a": "Central Committee of the Communist Party",
+      "en_b": "Central Committee of the Russian Communist Party",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型英文近似:0.86"
+      ]
+    },
+    {
+      "a": "national-gallery",
+      "b": "national-gallery-of-victoria",
+      "type_a": "institution",
+      "type_b": "institution",
+      "title_a": "国家美术馆（National Gallery）",
+      "title_b": "维多利亚国家美术馆（National Gallery of Victoria）",
+      "en_a": "National Gallery",
+      "en_b": "National Gallery of Victoria",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:国家美术馆nationalgallery⊂维多利亚国家美术馆nationalgalleryofvictoria"
+      ]
+    },
+    {
+      "a": "rationalism-2",
+      "b": "rationalism-3",
+      "type_a": "movement",
+      "type_b": "movement",
+      "title_a": "理性主义（rationalism）",
+      "title_b": "意大利理性主义（Rationalism）",
+      "en_a": "Rationalism",
+      "en_b": "Italian Rationalism",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:理性主义rationalism⊂意大利理性主义rationalism"
+      ]
+    },
+    {
+      "a": "late",
+      "b": "late-3",
+      "type_a": "period",
+      "type_b": "period",
+      "title_a": "19 世纪末（late 19th century）",
+      "title_b": "20 世纪末（late）",
+      "en_a": "late 19th century",
+      "en_b": "late 20th century",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:late",
+        "同类型同键:late"
+      ]
+    },
+    {
+      "a": "collage",
+      "b": "collage-2",
+      "type_a": "procedure",
+      "type_b": "procedure",
+      "title_a": "拼贴（collage）",
+      "title_b": "历史动机拼贴（collage）",
+      "en_a": "Collage",
+      "en_b": "History Motif Collage",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:拼贴collage⊂历史动机拼贴collage"
+      ]
+    },
+    {
+      "a": "montage",
+      "b": "photomontage-2",
+      "type_a": "procedure",
+      "type_b": "procedure",
+      "title_a": "蒙太奇（montage）",
+      "title_b": "照相蒙太奇（photomontage）",
+      "en_a": "montage",
+      "en_b": "photomontage",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:montage",
+        "同类型同键:montage",
+        "同类型同键:蒙太奇montage"
+      ]
+    },
+    {
+      "a": "ch13-publication-417",
+      "b": "ch15-publication-229",
+      "type_a": "publication",
+      "type_b": "publication",
+      "title_a": "《时尚芭莎》",
+      "title_b": "《时尚》",
+      "en_a": "ch13-publication-417",
+      "en_b": "ch15-publication-229",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:时尚⊂时尚芭莎"
+      ]
+    },
+    {
+      "a": "anthropology",
+      "b": "anthropology-of-consumption",
+      "type_a": "term",
+      "type_b": "term",
+      "title_a": "人类学（anthropology）",
+      "title_b": "消费人类学（anthropology of consumption）",
+      "en_a": "anthropology",
+      "en_b": "anthropology of consumption",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:人类学anthropology⊂消费人类学anthropologyofconsumption"
+      ]
+    },
+    {
+      "a": "ch19-term-125",
+      "b": "ch20-term-071",
+      "type_a": "term",
+      "type_b": "term",
+      "title_a": "宣传",
+      "title_b": "宣传海报",
+      "en_a": "ch19-term-125",
+      "en_b": "ch20-term-071",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:宣传⊂宣传海报"
+      ]
+    },
+    {
+      "a": "industrialization",
+      "b": "industrialization-of-building",
+      "type_a": "term",
+      "type_b": "term",
+      "title_a": "工业化（industrialization）",
+      "title_b": "建造方法的工业化（industrialization of building）",
+      "en_a": "industrialization",
+      "en_b": "industrialization of building",
+      "same_type": true,
+      "has_dis": true,
+      "reasons": [
+        "同类型中文包含:工业化industrialization⊂建造方法的工业化industrializationofbuilding"
+      ]
+    },
+    {
+      "a": "at",
+      "b": "at-2",
+      "type_a": "device",
+      "type_b": "institution",
+      "title_a": "AT-2（DC2）客机",
+      "title_b": "美国电报电话公司（AT）",
+      "en_a": "AT",
+      "en_b": "AT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:at"
+      ]
+    },
+    {
+      "a": "at",
+      "b": "at-3",
+      "type_a": "device",
+      "type_b": "work",
+      "title_a": "AT-2（DC2）客机",
+      "title_b": "美国电报电话公司大厦（AT）",
+      "en_a": "AT",
+      "en_b": "AT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:at"
+      ]
+    },
+    {
+      "a": "pc",
+      "b": "personal-computer",
+      "type_a": "device",
+      "type_b": "term",
+      "title_a": "个人电脑（PC）",
+      "title_b": "个人电脑（personal computer）",
+      "en_a": "PC",
+      "en_b": "personal computer",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:personalcomputer"
+      ]
+    },
+    {
+      "a": "aspen-design-conference",
+      "b": "aspen-design-conference-2",
+      "type_a": "event",
+      "type_b": "series",
+      "title_a": "1961 年亚斯本设计研讨会（Aspen Design Conference）",
+      "title_b": "亚斯本设计研讨会（Aspen Design Conference）",
+      "en_a": "Aspen Design Conference",
+      "en_b": "Aspen Design Conference",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:aspendesignconference"
+      ]
+    },
+    {
+      "a": "bauhaus-exhibition",
+      "b": "bauhaus-exhibition-2",
+      "type_a": "event",
+      "type_b": "work",
+      "title_a": "1923 年包豪斯展览（Bauhaus exhibition）",
+      "title_b": "1923 年包豪斯展览总体设计（Bauhaus Exhibition）",
+      "en_a": "Bauhaus exhibition",
+      "en_b": "Bauhaus Exhibition",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:bauhausexhibition"
+      ]
+    },
+    {
+      "a": "intel-micro-processor",
+      "b": "intel-micro-processor-2",
+      "type_a": "event",
+      "type_b": "device",
+      "title_a": "1971 年第一部微型处理机（Intel micro-processor）",
+      "title_b": "因特尔首部微型处理机（Intel micro-processor）",
+      "en_a": "Intel micro-processor",
+      "en_b": "Intel micro-processor",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:intelmicroprocessor"
+      ]
+    },
+    {
+      "a": "jida",
+      "b": "jida-2",
+      "type_a": "event",
+      "type_b": "institution",
+      "title_a": "日本工业设计协会成立（JIDA）",
+      "title_b": "日本工业设计师协会（JIDA）",
+      "en_a": "JIDA",
+      "en_b": "JIDA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:jida"
+      ]
+    },
+    {
+      "a": "west-2",
+      "b": "west-3",
+      "type_a": "event",
+      "type_b": "place",
+      "title_a": "创刊改版（West 86th St）",
+      "title_b": "西方（West）",
+      "en_a": "West",
+      "en_b": "West",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:west"
+      ]
+    },
+    {
+      "a": "world-war-i",
+      "b": "world-war-i-2",
+      "type_a": "event",
+      "type_b": "period",
+      "title_a": "第一次世界大战（World War I）",
+      "title_b": "第一次世界大战时期（World War I period）",
+      "en_a": "World War I",
+      "en_b": "World War I period",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:第一次世界大战worldwari"
+      ]
+    },
+    {
+      "a": "accademia-del-disegno",
+      "b": "accademia-del-disegno-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "迪塞尼奥学院（Accademia del Disegno）",
+      "title_b": "迪塞尼奥学院创立（Accademia del Disegno）",
+      "en_a": "Accademia del Disegno",
+      "en_b": "Accademia del Disegno",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:accademiadeldisegno"
+      ]
+    },
+    {
+      "a": "ais",
+      "b": "ais-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "AIS/Design",
+      "title_b": "AIS/Design 成立",
+      "en_a": "AIS",
+      "en_b": "AIS",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ais"
+      ]
+    },
+    {
+      "a": "alfa-romeo",
+      "b": "alfa-romeo-4",
+      "type_a": "institution",
+      "type_b": "device",
+      "title_a": "阿尔发·罗密欧公司（Alfa Romeo）",
+      "title_b": "阿尔法·罗密欧 55 型（Alfa Romeo）",
+      "en_a": "Alfa Romeo",
+      "en_b": "Alfa Romeo",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:alfaromeo"
+      ]
+    },
+    {
+      "a": "art",
+      "b": "art-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "艺术合作社（Art）",
+      "title_b": "《艺术》（Art）",
+      "en_a": "Art",
+      "en_b": "Art",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:art"
+      ]
+    },
+    {
+      "a": "art",
+      "b": "art-3",
+      "type_a": "institution",
+      "type_b": "term",
+      "title_a": "艺术合作社（Art）",
+      "title_b": "艺术（art）",
+      "en_a": "Art",
+      "en_b": "art",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:art"
+      ]
+    },
+    {
+      "a": "art-center-college-of-design",
+      "b": "art-center-college-of-design-3",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "艺术中心设计学院（Art Center College of Design）",
+      "title_b": "洛杉矶艺术中心设计学院大楼（Art Center College of Design）",
+      "en_a": "Art Center College of Design",
+      "en_b": "Art Center College of Design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:artcentercollegeofdesign"
+      ]
+    },
+    {
+      "a": "arts-club-of-chicago",
+      "b": "arts-club-of-chicago-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "芝加哥艺术俱乐部（Arts Club of Chicago）",
+      "title_b": "芝加哥艺术俱乐部包豪斯展（Arts Club of Chicago）",
+      "en_a": "Arts Club of Chicago",
+      "en_b": "Arts Club of Chicago",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:artsclubofchicago"
+      ]
+    },
+    {
+      "a": "arusu",
+      "b": "arusu-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "Arusu",
+      "title_b": "恩地孝四郎版欧洲文学译本装帧（Arusu）",
+      "en_a": "Arusu",
+      "en_b": "Arusu",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:arusu"
+      ]
+    },
+    {
+      "a": "asme",
+      "b": "asme-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "美国机械工程师学会（ASME）",
+      "title_b": "年设计方法论会议（ASME）",
+      "en_a": "ASME",
+      "en_b": "ASME",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:asme"
+      ]
+    },
+    {
+      "a": "at-2",
+      "b": "at-3",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "美国电报电话公司（AT）",
+      "title_b": "美国电报电话公司大厦（AT）",
+      "en_a": "AT",
+      "en_b": "AT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:at"
+      ]
+    },
+    {
+      "a": "audac",
+      "b": "audac-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "美国装饰艺术和手工艺联合会（AUDAC）",
+      "title_b": "第一次展览（AUDAC）",
+      "en_a": "AUDAC",
+      "en_b": "AUDAC",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:audac"
+      ]
+    },
+    {
+      "a": "ballets-russes",
+      "b": "ballets-russes-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "俄罗斯芭蕾舞团（Ballets Russes）",
+      "title_b": "1909 年俄国芭蕾舞团演出季（Ballets Russes）",
+      "en_a": "Ballets Russes",
+      "en_b": "Ballets Russes",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:balletsrusses"
+      ]
+    },
+    {
+      "a": "bank-of-england",
+      "b": "bank-of-england-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "英国银行（Bank of England）",
+      "title_b": "英国银行本部（Bank of England）",
+      "en_a": "Bank of England",
+      "en_b": "Bank of England",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:bankofengland"
+      ]
+    },
+    {
+      "a": "bauhaus",
+      "b": "bauhaus-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "包豪斯（Bauhaus）",
+      "title_b": "《包豪斯》（Bauhaus）",
+      "en_a": "Bauhaus",
+      "en_b": "Bauhaus",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:bauhaus"
+      ]
+    },
+    {
+      "a": "bell-telephone",
+      "b": "bell-telephone-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "贝尔电话公司（Bell Telephone）",
+      "title_b": "贝尔电话机（Bell telephone）",
+      "en_a": "Bell Telephone",
+      "en_b": "Bell telephone",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:belltelephone"
+      ]
+    },
+    {
+      "a": "braun",
+      "b": "braun-2",
+      "type_a": "institution",
+      "type_b": "symbol",
+      "title_a": "布劳恩公司（Braun）",
+      "title_b": "布劳恩品牌（Braun）",
+      "en_a": "Braun",
+      "en_b": "Braun",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:braun"
+      ]
+    },
+    {
+      "a": "cetra",
+      "b": "cetra-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "中华民国对外贸易发展协会（CETRA）",
+      "title_b": "《设计》杂志（CETRA）",
+      "en_a": "CETRA",
+      "en_b": "CETRA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cetra"
+      ]
+    },
+    {
+      "a": "cetra",
+      "b": "cetra-3",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "中华民国对外贸易发展协会（CETRA）",
+      "title_b": "出版中华民国工业设计（CETRA）",
+      "en_a": "CETRA",
+      "en_b": "CETRA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cetra"
+      ]
+    },
+    {
+      "a": "chrysler",
+      "b": "chrysler-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "克莱斯勒汽车公司（Chrysler）",
+      "title_b": "克莱斯勒汽车（Chrysler）",
+      "en_a": "Chrysler",
+      "en_b": "Chrysler",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:chrysler"
+      ]
+    },
+    {
+      "a": "coca-cola",
+      "b": "coca-cola-2",
+      "type_a": "institution",
+      "type_b": "symbol",
+      "title_a": "可口可乐公司（Coca-Cola）",
+      "title_b": "可口可乐品牌（Coca-Cola）",
+      "en_a": "Coca-Cola",
+      "en_b": "Coca-Cola",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cocacola"
+      ]
+    },
+    {
+      "a": "design-history-workshop-japan",
+      "b": "design-history-workshop-japan-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "日本设计史研究会（Design History Workshop Japan）",
+      "title_b": "日本设计史研究会成立（Design History Workshop Japan）",
+      "en_a": "Design History Workshop Japan",
+      "en_b": "Design History Workshop Japan",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designhistoryworkshopjapan"
+      ]
+    },
+    {
+      "a": "dmwd",
+      "b": "dmwd-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "海军部杂项武器发展董事局（DMWD）",
+      "title_b": "DMWD 成立",
+      "en_a": "DMWD",
+      "en_b": "DMWD",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:dmwd"
+      ]
+    },
+    {
+      "a": "duralex",
+      "b": "duralex-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "杜拉莱克斯（Duralex）",
+      "title_b": "杜拉莱克斯杯（Duralex）",
+      "en_a": "Duralex",
+      "en_b": "Duralex",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:duralex"
+      ]
+    },
+    {
+      "a": "durand",
+      "b": "durand-2",
+      "type_a": "institution",
+      "type_b": "person",
+      "title_a": "杜兰德公司（Durand）",
+      "title_b": "杜杭（Durand）",
+      "en_a": "Durand",
+      "en_b": "Durand",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:durand"
+      ]
+    },
+    {
+      "a": "formes-utiles",
+      "b": "formes-utiles-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "实用形式组（Formes Utiles）",
+      "title_b": "1949 年实用形式组成立（Formes Utiles）",
+      "en_a": "Formes Utiles",
+      "en_b": "Formes Utiles",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:formesutiles"
+      ]
+    },
+    {
+      "a": "ibm",
+      "b": "institution",
+      "type_a": "institution",
+      "type_b": "term",
+      "title_a": "IBM",
+      "title_b": "institution",
+      "en_a": "IBM",
+      "en_b": "institution",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ibm"
+      ]
+    },
+    {
+      "a": "icograda",
+      "b": "icograda-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "国际平面设计社团联合会（Icograda）",
+      "title_b": "Icograda 年会",
+      "en_a": "Icograda",
+      "en_b": "Icograda",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:icograda"
+      ]
+    },
+    {
+      "a": "icsid",
+      "b": "icsid-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "世界工业设计学会联合会（ICSID）",
+      "title_b": "世界设计协会联合会成立（ICSID）",
+      "en_a": "ICSID",
+      "en_b": "ICSID",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:icsid"
+      ]
+    },
+    {
+      "a": "la-pavoni",
+      "b": "la-pavoni-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "拉帕沃尼公司（La Pavoni）",
+      "title_b": "帕沃尼咖啡机（La Pavoni）",
+      "en_a": "La Pavoni",
+      "en_b": "La Pavoni",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:lapavoni"
+      ]
+    },
+    {
+      "a": "larousse",
+      "b": "larousse-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "拉鲁斯出版社（Larousse）",
+      "title_b": "《拉罗斯百科全书》（Larousse）",
+      "en_a": "Larousse",
+      "en_b": "Larousse",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:larousse"
+      ]
+    },
+    {
+      "a": "limoges",
+      "b": "limoges-2",
+      "type_a": "institution",
+      "type_b": "place",
+      "title_a": "李蒙日官窑（Limoges）",
+      "title_b": "李蒙日（Limoges）",
+      "en_a": "Limoges",
+      "en_b": "Limoges",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:limoges"
+      ]
+    },
+    {
+      "a": "lord",
+      "b": "lord-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "洛德与泰勒时装公司（Lord）",
+      "title_b": "洛德与泰勒时装店（Lord）",
+      "en_a": "Lord",
+      "en_b": "Lord",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:lord"
+      ]
+    },
+    {
+      "a": "massachusetts-institute-of-technology",
+      "b": "mit",
+      "type_a": "institution",
+      "type_b": "place",
+      "title_a": "麻省理工学院（Massachusetts Institute of Technology）",
+      "title_b": "麻省理工学院（MIT）",
+      "en_a": "Massachusetts Institute of Technology",
+      "en_b": "MIT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:mit"
+      ]
+    },
+    {
+      "a": "massachusetts-institute-of-technology",
+      "b": "mit-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "麻省理工学院（Massachusetts Institute of Technology）",
+      "title_b": "年设计思维研究会议（MIT）",
+      "en_a": "Massachusetts Institute of Technology",
+      "en_b": "MIT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:mit"
+      ]
+    },
+    {
+      "a": "ndrc",
+      "b": "ndrc-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "国家发展改革委员会（NDRC）",
+      "title_b": "NDRC 成立",
+      "en_a": "NDRC",
+      "en_b": "NDRC",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ndrc"
+      ]
+    },
+    {
+      "a": "new-york-times",
+      "b": "new-york-times-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "纽约时报（New York Times）",
+      "title_b": "《纽约时报》（New York Times）",
+      "en_a": "New York Times",
+      "en_b": "New York Times",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:newyorktimes"
+      ]
+    },
+    {
+      "a": "nikke",
+      "b": "nikke-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "日本毛织股份有限公司（Nikke）",
+      "title_b": "冈山义八郎 日本毛织（Nikke）羊毛产品海报",
+      "en_a": "Nikke",
+      "en_b": "Nikke",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:nikke"
+      ]
+    },
+    {
+      "a": "ns",
+      "b": "ns-2",
+      "type_a": "institution",
+      "type_b": "infrastructure",
+      "title_a": "荷兰国家铁路公司（NS）",
+      "title_b": "荷兰国家铁路系统（NS）",
+      "en_a": "NS",
+      "en_b": "NS",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ns"
+      ]
+    },
+    {
+      "a": "nsu",
+      "b": "nsu-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "联合公司（NSU）",
+      "title_b": "楔形汽车（NSU）",
+      "en_a": "NSU",
+      "en_b": "NSU",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:nsu"
+      ]
+    },
+    {
+      "a": "ocr-2",
+      "b": "walter-gropius",
+      "type_a": "institution",
+      "type_b": "person",
+      "title_a": "国立台湾工艺研究发展中心（OCR）",
+      "title_b": "沃尔特·格罗皮乌斯（Walter Gropius）",
+      "en_a": "OCR",
+      "en_b": "Walter Gropius",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ocr"
+      ]
+    },
+    {
+      "a": "offenbach",
+      "b": "offenbach-2",
+      "type_a": "institution",
+      "type_b": "place",
+      "title_a": "奥芬巴赫造型艺术学院（Offenbach）",
+      "title_b": "奥芬巴赫（Offenbach）",
+      "en_a": "Offenbach",
+      "en_b": "Offenbach",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:offenbach"
+      ]
+    },
+    {
+      "a": "olivetti",
+      "b": "olivetti-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "奥利维蒂公司（Olivetti）",
+      "title_b": "奥利弗蒂打字机（Olivetti）",
+      "en_a": "Olivetti & Company",
+      "en_b": "Olivetti",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:olivetti"
+      ]
+    },
+    {
+      "a": "olivetti",
+      "b": "olivetti-3",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "奥利维蒂公司（Olivetti）",
+      "title_b": "《奥里维蒂》（Olivetti）",
+      "en_a": "Olivetti & Company",
+      "en_b": "Olivetti",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:olivetti"
+      ]
+    },
+    {
+      "a": "osrd",
+      "b": "osrd-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "科学研究与发展局（OSRD）",
+      "title_b": "OSRD 成立",
+      "en_a": "OSRD",
+      "en_b": "OSRD",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:osrd"
+      ]
+    },
+    {
+      "a": "pfaff",
+      "b": "pfaff-2",
+      "type_a": "institution",
+      "type_b": "device",
+      "title_a": "法夫公司（Pfaff）",
+      "title_b": "法夫缝纫机（Pfaff）",
+      "en_a": "Pfaff",
+      "en_b": "Pfaff",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:pfaff"
+      ]
+    },
+    {
+      "a": "philips",
+      "b": "philips-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "飞利浦公司（Philips）",
+      "title_b": "《飞利浦公司：设计的企业管理研究》（Philips）",
+      "en_a": "Philips",
+      "en_b": "Philips",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:philips"
+      ]
+    },
+    {
+      "a": "philips",
+      "b": "philips-3",
+      "type_a": "institution",
+      "type_b": "symbol",
+      "title_a": "飞利浦公司（Philips）",
+      "title_b": "飞利浦品牌（Philips）",
+      "en_a": "Philips",
+      "en_b": "Philips",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:philips"
+      ]
+    },
+    {
+      "a": "porsche",
+      "b": "porsche-2",
+      "type_a": "institution",
+      "type_b": "device",
+      "title_a": "保时捷公司（Porsche）",
+      "title_b": "保时捷赛车（Porsche）",
+      "en_a": "Porsche",
+      "en_b": "Porsche",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:porsche"
+      ]
+    },
+    {
+      "a": "royal-academy",
+      "b": "royal-academy-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "皇家艺术学院（Royal Academy）",
+      "title_b": "皇家艺术学院创立（Royal Academy）",
+      "en_a": "Royal Academy",
+      "en_b": "Royal Academy",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:royalacademy"
+      ]
+    },
+    {
+      "a": "sapporo",
+      "b": "sapporo-2",
+      "type_a": "institution",
+      "type_b": "place",
+      "title_a": "三宝乐啤酒（Sapporo）",
+      "title_b": "札幌（Sapporo）",
+      "en_a": "Sapporo",
+      "en_b": "Sapporo",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:sapporo"
+      ]
+    },
+    {
+      "a": "school-of-design",
+      "b": "school-of-design-2",
+      "type_a": "institution",
+      "type_b": "term",
+      "title_a": "芝加哥设计学校（School of Design）",
+      "title_b": "设计学校（school of design）",
+      "en_a": "School of Design",
+      "en_b": "school of design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:schoolofdesign"
+      ]
+    },
+    {
+      "a": "sevres",
+      "b": "sevres-2",
+      "type_a": "institution",
+      "type_b": "place",
+      "title_a": "西维尔官窑（Sevres）",
+      "title_b": "西维尔（Sevres）",
+      "en_a": "Sevres",
+      "en_b": "Sevres",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:sevres"
+      ]
+    },
+    {
+      "a": "sony-2",
+      "b": "sony-3",
+      "type_a": "institution",
+      "type_b": "symbol",
+      "title_a": "索尼公司（SONY）",
+      "title_b": "索尼品牌标志（SONY）",
+      "en_a": "SONY",
+      "en_b": "SONY",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:sony"
+      ]
+    },
+    {
+      "a": "studebaker",
+      "b": "studebaker-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "斯蒂庞克公司（Studebaker）",
+      "title_b": "斯蒂庞克汽车（Studebaker）",
+      "en_a": "Studebaker",
+      "en_b": "Studebaker",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:studebaker"
+      ]
+    },
+    {
+      "a": "sueet-mare",
+      "b": "sueet-mare-2",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "苏与玛尔公司（Sueet Mare）",
+      "title_b": "1925 年餐厅家具（Sueet Mare）",
+      "en_a": "Sueet Mare",
+      "en_b": "Sueet Mare",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:sueetmare"
+      ]
+    },
+    {
+      "a": "svomas",
+      "b": "svomas-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "第一和第二自由艺术工作室（SVOMAS）",
+      "title_b": "SVOMAS 成立",
+      "en_a": "SVOMAS",
+      "en_b": "SVOMAS",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:svomas"
+      ]
+    },
+    {
+      "a": "taliesin",
+      "b": "taliesin-3",
+      "type_a": "institution",
+      "type_b": "work",
+      "title_a": "塔利埃森（Taliesin）",
+      "title_b": "塔里埃森（Taliesin）",
+      "en_a": "Taliesin",
+      "en_b": "Taliesin",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:taliesin"
+      ]
+    },
+    {
+      "a": "team",
+      "b": "team-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "小组 10（Team）",
+      "title_b": "1962 年小组 10 会议（Team）",
+      "en_a": "Team",
+      "en_b": "Team",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:team"
+      ]
+    },
+    {
+      "a": "time",
+      "b": "time-2",
+      "type_a": "institution",
+      "type_b": "publication",
+      "title_a": "时代杂志（Time）",
+      "title_b": "《时代》周刊（Time）",
+      "en_a": "Time",
+      "en_b": "Time",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:time"
+      ]
+    },
+    {
+      "a": "total-design-2",
+      "b": "total-design-3",
+      "type_a": "institution",
+      "type_b": "term",
+      "title_a": "“全部”设计事务所（Total Design）",
+      "title_b": "全方位设计（total design）",
+      "en_a": "Total Design",
+      "en_b": "total design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:totaldesign"
+      ]
+    },
+    {
+      "a": "wpa",
+      "b": "wpa-2",
+      "type_a": "institution",
+      "type_b": "event",
+      "title_a": "公共事业振兴署（WPA）",
+      "title_b": "设计实验室失去支持（WPA）",
+      "en_a": "WPA",
+      "en_b": "WPA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:wpa"
+      ]
+    },
+    {
+      "a": "art-nouveau",
+      "b": "art-nouveau-2",
+      "type_a": "movement",
+      "type_b": "publication",
+      "title_a": "新艺术运动（Art Nouveau）",
+      "title_b": "《新艺术》（Art Nouveau）",
+      "en_a": "Art Nouveau",
+      "en_b": "Art Nouveau",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:artnouveau"
+      ]
+    },
+    {
+      "a": "baroque",
+      "b": "baroque-2",
+      "type_a": "movement",
+      "type_b": "period",
+      "title_a": "巴罗克风格（Baroque）",
+      "title_b": "巴洛克（Baroque）",
+      "en_a": "Baroque",
+      "en_b": "Baroque",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:baroque"
+      ]
+    },
+    {
+      "a": "international-style",
+      "b": "international-style-2",
+      "type_a": "movement",
+      "type_b": "publication",
+      "title_a": "国际风格（International Style）",
+      "title_b": "《国际风格》（International Style）",
+      "en_a": "International Style",
+      "en_b": "International Style",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:internationalstyle"
+      ]
+    },
+    {
+      "a": "postmodernism",
+      "b": "postmodernism-2",
+      "type_a": "movement",
+      "type_b": "term",
+      "title_a": "后现代主义（postmodernism）",
+      "title_b": "后现代主义/解构主义（postmodernism）",
+      "en_a": "postmodernism",
+      "en_b": "postmodernism",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:postmodernism"
+      ]
+    },
+    {
+      "a": "renaissance",
+      "b": "renaissance-2",
+      "type_a": "period",
+      "type_b": "movement",
+      "title_a": "文艺复兴时期（Renaissance）",
+      "title_b": "文艺复兴式（Renaissance）",
+      "en_a": "Renaissance",
+      "en_b": "Renaissance",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:renaissance"
+      ]
+    },
+    {
+      "a": "conde-nast",
+      "b": "conde-nast-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "康泰·纳仕（Condé Nast）",
+      "title_b": "康泰纳仕出版集团（Condé Nast）",
+      "en_a": "Condé Nast",
+      "en_b": "Condé Nast",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:condénast"
+      ]
+    },
+    {
+      "a": "eva-plau",
+      "b": "eva-plau-2",
+      "type_a": "person",
+      "type_b": "event",
+      "title_a": "艾蒙娅·布罗（Eva Plau）",
+      "title_b": "大智浩邀在日开办色彩感觉研究讲习会（Eva Plau）",
+      "en_a": "Eva Plau",
+      "en_b": "Eva Plau",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:evaplau"
+      ]
+    },
+    {
+      "a": "frank-sander",
+      "b": "frank-sander-2",
+      "type_a": "person",
+      "type_b": "event",
+      "title_a": "弗兰克·桑德（Frank Sander）",
+      "title_b": "明志工专演讲（Frank Sander）",
+      "en_a": "Frank Sander",
+      "en_b": "Frank Sander",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:franksander"
+      ]
+    },
+    {
+      "a": "franz-schneider",
+      "b": "franz-schneider-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "弗朗茨·施耐德（Franz Schneider）",
+      "title_b": "弗兰茨·施奈德公司（Franz Schneider）",
+      "en_a": "Franz Schneider",
+      "en_b": "Franz Schneider",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:franzschneider"
+      ]
+    },
+    {
+      "a": "george-edmund-street",
+      "b": "george-edmund-street-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "乔治·斯特里特（George Edmund Street）",
+      "title_b": "乔治·斯特里特设计事务所（George Edmund Street）",
+      "en_a": "George Edmund Street",
+      "en_b": "George Edmund Street",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:georgeedmundstreet"
+      ]
+    },
+    {
+      "a": "gombrich",
+      "b": "gombrich-2",
+      "type_a": "person",
+      "type_b": "work",
+      "title_a": "E.H.贡布里希（Gombrich）",
+      "title_b": "圖 9 貢布里希「黑格爾體系」車輪圖式（Gombrich）",
+      "en_a": "Gombrich",
+      "en_b": "Gombrich",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:gombrich"
+      ]
+    },
+    {
+      "a": "henry-kaiser",
+      "b": "henry-kaiser-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "亨利·凯泽（Henry Kaiser）",
+      "title_b": "亨利·凯泽工程公司（Henry Kaiser）",
+      "en_a": "Henry Kaiser",
+      "en_b": "Henry Kaiser",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:henrykaiser"
+      ]
+    },
+    {
+      "a": "jean-dupas",
+      "b": "jean-dupas-2",
+      "type_a": "person",
+      "type_b": "work",
+      "title_a": "让·杜巴斯（Jean Dupas）",
+      "title_b": "1928 年两张法国海报（Jean Dupas）",
+      "en_a": "Jean Dupas",
+      "en_b": "Jean Dupas",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:jeandupas"
+      ]
+    },
+    {
+      "a": "john-hutchison",
+      "b": "john-hutchison-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "约翰·饭奇逊（John Hutchison）",
+      "title_b": "约翰·饭奇逊建筑事务所（John Hutchison）",
+      "en_a": "John Hutchison",
+      "en_b": "John Hutchison",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:johnhutchison"
+      ]
+    },
+    {
+      "a": "lyonel-feininger",
+      "b": "lyonel-feininger-2",
+      "type_a": "person",
+      "type_b": "publication",
+      "title_a": "里昂·费宁格（Lyonel Feininger）",
+      "title_b": "《费宁格》（Lyonel Feininger）",
+      "en_a": "Lyonel Feininger",
+      "en_b": "Lyonel Feininger",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:lyonelfeininger"
+      ]
+    },
+    {
+      "a": "moholy-nagy",
+      "b": "moholy-nagy-4",
+      "type_a": "person",
+      "type_b": "publication",
+      "title_a": "莫霍利-纳吉（Moholy-Nagy）",
+      "title_b": "《新视觉》（Moholy-Nagy）",
+      "en_a": "Moholy-Nagy",
+      "en_b": "Moholy-Nagy",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:moholynagy"
+      ]
+    },
+    {
+      "a": "p-h",
+      "b": "ph",
+      "type_a": "person",
+      "type_b": "work",
+      "title_a": "P H 莱文",
+      "title_b": "PH4-3 台灯",
+      "en_a": "P H",
+      "en_b": "PH",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ph"
+      ]
+    },
+    {
+      "a": "pininfarina",
+      "b": "pininfarina-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "平尼法利纳（Pininfarina）",
+      "title_b": "皮尼尼法里纳（Pininfarina）",
+      "en_a": "Pininfarina",
+      "en_b": "Pininfarina",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:pininfarina"
+      ]
+    },
+    {
+      "a": "walls",
+      "b": "walls-2",
+      "type_a": "person",
+      "type_b": "institution",
+      "title_a": "华尔·吉培尔（Walls）",
+      "title_b": "华尔·吉培尔建筑事务所（Walls）",
+      "en_a": "Walls",
+      "en_b": "Walls",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:walls"
+      ]
+    },
+    {
+      "a": "harvard-2",
+      "b": "harvard-university",
+      "type_a": "place",
+      "type_b": "institution",
+      "title_a": "哈佛（Harvard）",
+      "title_b": "哈佛大学（Harvard University）",
+      "en_a": "Harvard",
+      "en_b": "Harvard University",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:harvard"
+      ]
+    },
+    {
+      "a": "italy",
+      "b": "italy-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "意大利地区（Italy region）",
+      "title_b": "意大利（Italy）",
+      "en_a": "Italy (region)",
+      "en_b": "Italy",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:italy"
+      ]
+    },
+    {
+      "a": "mexico",
+      "b": "mexico-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "墨西哥地区（Mexico region）",
+      "title_b": "墨西哥（Mexico）",
+      "en_a": "Mexico (region)",
+      "en_b": "Mexico",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:墨西哥mexico"
+      ]
+    },
+    {
+      "a": "mit",
+      "b": "mit-2",
+      "type_a": "place",
+      "type_b": "event",
+      "title_a": "麻省理工学院（MIT）",
+      "title_b": "年设计思维研究会议（MIT）",
+      "en_a": "MIT",
+      "en_b": "MIT",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:mit"
+      ]
+    },
+    {
+      "a": "prussia",
+      "b": "prussia-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "普鲁士地区（Prussia region）",
+      "title_b": "普鲁士（Prussia）",
+      "en_a": "Prussia (region)",
+      "en_b": "Prussia",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:普鲁士prussia"
+      ]
+    },
+    {
+      "a": "ronchamp",
+      "b": "ronchamp-chapel",
+      "type_a": "place",
+      "type_b": "work",
+      "title_a": "朗香（Ronchamp）",
+      "title_b": "朗香教堂（Ronchamp Chapel）",
+      "en_a": "Ronchamp",
+      "en_b": "Ronchamp Chapel",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ronchamp"
+      ]
+    },
+    {
+      "a": "switzerland",
+      "b": "switzerland-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "瑞士（Switzerland）",
+      "title_b": "瑞士联邦（Switzerland）",
+      "en_a": "Switzerland",
+      "en_b": "Switzerland",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:switzerland"
+      ]
+    },
+    {
+      "a": "uganda",
+      "b": "uganda-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "乌干达地区（Uganda region）",
+      "title_b": "乌干达（Uganda）",
+      "en_a": "Uganda (region)",
+      "en_b": "Uganda",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:乌干达uganda"
+      ]
+    },
+    {
+      "a": "ulm",
+      "b": "ulm-2",
+      "type_a": "place",
+      "type_b": "publication",
+      "title_a": "乌尔姆（Ulm）",
+      "title_b": "《乌尔姆》杂志（ulm）",
+      "en_a": "Ulm",
+      "en_b": "ulm",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ulm"
+      ]
+    },
+    {
+      "a": "united-states",
+      "b": "united-states-2",
+      "type_a": "place",
+      "type_b": "polity",
+      "title_a": "美国地区（United States region）",
+      "title_b": "美国（United States）",
+      "en_a": "United States (region)",
+      "en_b": "United States",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:unitedstates"
+      ]
+    },
+    {
+      "a": "ch37-polity-1081",
+      "b": "united-kingdom",
+      "type_a": "polity",
+      "type_b": "place",
+      "title_a": "联合王国（United Kingdom）",
+      "title_b": "英国（United Kingdom）",
+      "en_a": "United Kingdom",
+      "en_b": "United Kingdom",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:unitedkingdom"
+      ]
+    },
+    {
+      "a": "east-germany",
+      "b": "east-germany-3",
+      "type_a": "polity",
+      "type_b": "place",
+      "title_a": "民主德国（East Germany）",
+      "title_b": "东德地区（East Germany region）",
+      "en_a": "East Germany",
+      "en_b": "East Germany (region)",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:东德eastgermany"
+      ]
+    },
+    {
+      "a": "soviet-union",
+      "b": "soviet-union-2",
+      "type_a": "polity",
+      "type_b": "place",
+      "title_a": "苏联（Soviet Union）",
+      "title_b": "苏联地区（Soviet Union region）",
+      "en_a": "Soviet Union",
+      "en_b": "Soviet Union (region)",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:苏联sovietunion"
+      ]
+    },
+    {
+      "a": "u-s-s-r",
+      "b": "ussr",
+      "type_a": "polity",
+      "type_b": "publication",
+      "title_a": "苏联（U.S.S.R）",
+      "title_b": "建设中的苏联（USSR）",
+      "en_a": "U.S.S.R",
+      "en_b": "USSR",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ussr"
+      ]
+    },
+    {
+      "a": "weimar-republic",
+      "b": "weimar-republic-2",
+      "type_a": "polity",
+      "type_b": "period",
+      "title_a": "魏玛共和国（Weimar Republic）",
+      "title_b": "魏玛共和国时期（Weimar Republic）",
+      "en_a": "Weimar Republic",
+      "en_b": "Weimar Republic",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:weimarrepublic"
+      ]
+    },
+    {
+      "a": "west-germany",
+      "b": "west-germany-2",
+      "type_a": "polity",
+      "type_b": "place",
+      "title_a": "联邦德国（West Germany）",
+      "title_b": "西德（West Germany）",
+      "en_a": "West Germany",
+      "en_b": "West Germany",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:westgermany"
+      ]
+    },
+    {
+      "a": "construction",
+      "b": "construction-2",
+      "type_a": "procedure",
+      "type_b": "work",
+      "title_a": "构筑 / 塑造（construction）",
+      "title_b": "《构成》（Construction）",
+      "en_a": "construction",
+      "en_b": "Construction",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:construction"
+      ]
+    },
+    {
+      "a": "design-method-2",
+      "b": "design-method-3",
+      "type_a": "procedure",
+      "type_b": "event",
+      "title_a": "设计方法（design method）",
+      "title_b": "“The Design Method”会议",
+      "en_a": "design method",
+      "en_b": "Design Method",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designmethod"
+      ]
+    },
+    {
+      "a": "lecture",
+      "b": "lecture-2",
+      "type_a": "procedure",
+      "type_b": "genre",
+      "title_a": "讲座—研讨—辅导制（lecture, seminar and tutorial）",
+      "title_b": "演讲（lecture）",
+      "en_a": "lecture",
+      "en_b": "lecture",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:lecture"
+      ]
+    },
+    {
+      "a": "art-2",
+      "b": "art-3",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《艺术》（Art）",
+      "title_b": "艺术（art）",
+      "en_a": "Art",
+      "en_b": "art",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:art"
+      ]
+    },
+    {
+      "a": "cetra-2",
+      "b": "cetra-3",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《设计》杂志（CETRA）",
+      "title_b": "出版中华民国工业设计（CETRA）",
+      "en_a": "CETRA",
+      "en_b": "CETRA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cetra"
+      ]
+    },
+    {
+      "a": "computer",
+      "b": "computer-2",
+      "type_a": "publication",
+      "type_b": "device",
+      "title_a": "《Computer》",
+      "title_b": "计算机（computer）",
+      "en_a": "Computer",
+      "en_b": "computer",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:computer"
+      ]
+    },
+    {
+      "a": "conference-on-design-methods",
+      "b": "conference-on-design-methods-2",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《Conference on Design Methods》",
+      "title_b": "设计方法会议（Conference on Design Methods）",
+      "en_a": "Conference on Design Methods",
+      "en_b": "Conference on Design Methods",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:conferenceondesignmethods"
+      ]
+    },
+    {
+      "a": "consumer-society",
+      "b": "consumer-society-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《消费社会》（The Consumer Society: Myths and Structures）",
+      "title_b": "消费社会（consumer society）",
+      "en_a": "Consumer Society",
+      "en_b": "consumer society",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:consumersociety"
+      ]
+    },
+    {
+      "a": "consumption",
+      "b": "consumption-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《消费、接受、趣味》（“Consumption, Reception, Taste”）",
+      "title_b": "消费（consumption）",
+      "en_a": "Consumption",
+      "en_b": "consumption",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:consumption"
+      ]
+    },
+    {
+      "a": "cultural-biography-of-things",
+      "b": "cultural-biography-of-things-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《物的文化传记》（“The Cultural Biography of Things”）",
+      "title_b": "物的文化传记（cultural biography of things）",
+      "en_a": "Cultural Biography of Things",
+      "en_b": "cultural biography of things",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:culturalbiographyofthings"
+      ]
+    },
+    {
+      "a": "cultural-studies",
+      "b": "cultural-studies-3",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《文化研究》（Cultural Studies）",
+      "title_b": "文化研究（cultural studies）",
+      "en_a": "Cultural Studies",
+      "en_b": "cultural studies",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:culturalstudies"
+      ]
+    },
+    {
+      "a": "design",
+      "b": "design-4",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Design:Science:Method》",
+      "title_b": "设计（design）",
+      "en_a": "Design",
+      "en_b": "design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:design"
+      ]
+    },
+    {
+      "a": "design-and-culture",
+      "b": "design-and-culture-2",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《Design and Culture》",
+      "title_b": "《Design and Culture》创刊",
+      "en_a": "Design and Culture",
+      "en_b": "Design and Culture",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designandculture"
+      ]
+    },
+    {
+      "a": "design-anthropology",
+      "b": "design-anthropology-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Design Anthropology: Object Culture in the 21st Century》",
+      "title_b": "设计人类学（design anthropology）",
+      "en_a": "Design Anthropology",
+      "en_b": "design anthropology",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designanthropology"
+      ]
+    },
+    {
+      "a": "design-cognition",
+      "b": "design-cognition-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "克罗斯 2001b 章节（Design Cognition）",
+      "title_b": "设计认知（design cognition）",
+      "en_a": "Design Cognition",
+      "en_b": "design cognition",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designcognition"
+      ]
+    },
+    {
+      "a": "design-expertise",
+      "b": "design-expertise-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《设计专长》（Design Expertise）",
+      "title_b": "设计专长（design expertise）",
+      "en_a": "Design Expertise",
+      "en_b": "design expertise",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designexpertise"
+      ]
+    },
+    {
+      "a": "design-method",
+      "b": "design-method-2",
+      "type_a": "publication",
+      "type_b": "procedure",
+      "title_a": "《The Design Method》",
+      "title_b": "设计方法（design method）",
+      "en_a": "Design Method",
+      "en_b": "design method",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designmethod"
+      ]
+    },
+    {
+      "a": "design-method",
+      "b": "design-method-3",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《The Design Method》",
+      "title_b": "“The Design Method”会议",
+      "en_a": "Design Method",
+      "en_b": "Design Method",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designmethod"
+      ]
+    },
+    {
+      "a": "design-methods",
+      "b": "design-methods-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《设计方法：人类未来的种子》（Design Methods: Seeds of Human Futures）",
+      "title_b": "设计方法（design methods）",
+      "en_a": "Design Methods",
+      "en_b": "design methods",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designmethods"
+      ]
+    },
+    {
+      "a": "design-participation",
+      "b": "design-participation-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《设计参与》（Design Participation）",
+      "title_b": "设计参与（design participation）",
+      "en_a": "Design Participation",
+      "en_b": "design participation",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designparticipation"
+      ]
+    },
+    {
+      "a": "design-participation",
+      "b": "design-participation-3",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《设计参与》（Design Participation）",
+      "title_b": "1971 年\"设计参与\"国际会议（Design Participation）",
+      "en_a": "Design Participation",
+      "en_b": "Design Participation",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designparticipation"
+      ]
+    },
+    {
+      "a": "design-science",
+      "b": "design-science-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Design Science》",
+      "title_b": "设计科学（design science）",
+      "en_a": "Design Science",
+      "en_b": "design science",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designscience"
+      ]
+    },
+    {
+      "a": "design-studies",
+      "b": "design-studies-2",
+      "type_a": "publication",
+      "type_b": "series",
+      "title_a": "《Design Studies》",
+      "title_b": "设计作为学科系列论文（Design Studies）",
+      "en_a": "Design Studies",
+      "en_b": "Design Studies",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designstudies"
+      ]
+    },
+    {
+      "a": "design-studies",
+      "b": "design-studies-3",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Design Studies》",
+      "title_b": "设计学（design studies）",
+      "en_a": "Design Studies",
+      "en_b": "design studies",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designstudies"
+      ]
+    },
+    {
+      "a": "encoding",
+      "b": "encoding-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《编码，解码》（“Encoding, Decoding”）",
+      "title_b": "编码/解码（encoding/decoding）",
+      "en_a": "Encoding",
+      "en_b": "encoding",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:encoding"
+      ]
+    },
+    {
+      "a": "engineering-design",
+      "b": "engineering-design-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Engineering Design》",
+      "title_b": "工程设计（engineering design）",
+      "en_a": "Engineering Design",
+      "en_b": "engineering design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:engineeringdesign"
+      ]
+    },
+    {
+      "a": "epistemologies-of-the-south",
+      "b": "epistemologies-of-the-south-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《南方认识论》（Epistemologies of the South）",
+      "title_b": "南方认识论（epistemologies of the South）",
+      "en_a": "Epistemologies of the South",
+      "en_b": "epistemologies of the South",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:epistemologiesofthesouth"
+      ]
+    },
+    {
+      "a": "form",
+      "b": "form-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "〈FORM/female FOLLOWS FUNCTION/male: Feminist Critiques of Design〉",
+      "title_b": "形式（Form）",
+      "en_a": "FORM",
+      "en_b": "Form",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:form"
+      ]
+    },
+    {
+      "a": "gender",
+      "b": "gender-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Gender, Taste and Material Culture in Britain and North America, 1700-1830》",
+      "title_b": "社会性别（gender）",
+      "en_a": "Gender",
+      "en_b": "gender",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:gender"
+      ]
+    },
+    {
+      "a": "grammar-of-ornament-2",
+      "b": "grammar-of-ornament-principle",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《装饰法则》（Grammar of Ornament）",
+      "title_b": "装饰规则（Grammar of ornament）",
+      "en_a": "Grammar of Ornament",
+      "en_b": "Grammar of ornament",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:grammarofornament"
+      ]
+    },
+    {
+      "a": "graphic-design",
+      "b": "graphic-design-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Graphic Design: A New History》",
+      "title_b": "平面设计（graphic design）",
+      "en_a": "Graphic Design",
+      "en_b": "graphic design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:graphicdesign"
+      ]
+    },
+    {
+      "a": "high-tech",
+      "b": "high-tech-3",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《高科技》（High Tech）",
+      "title_b": "高科技风格（High Tech）",
+      "en_a": "High Tech",
+      "en_b": "High Tech",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:hightech"
+      ]
+    },
+    {
+      "a": "house-style-manual",
+      "b": "house-style-manual-2",
+      "type_a": "publication",
+      "type_b": "genre",
+      "title_a": "飞利浦（House Style Manual）",
+      "title_b": "设计手册（house style manual）",
+      "en_a": "House Style Manual",
+      "en_b": "house style manual",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:housestylemanual"
+      ]
+    },
+    {
+      "a": "industrial-design",
+      "b": "industrial-design-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《工业设计》（Industrial Design）",
+      "title_b": "工业设计（industrial design）",
+      "en_a": "Industrial Design",
+      "en_b": "industrial design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:industrialdesign"
+      ]
+    },
+    {
+      "a": "l-esprit-nouveau",
+      "b": "l-esprit-nouveau-3",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《新精神》（L'Esprit Nouveau）",
+      "title_b": "新精神运动（L'Esprit Nouveau）",
+      "en_a": "L'Esprit Nouveau",
+      "en_b": "L'Esprit Nouveau",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:lespritnouveau"
+      ]
+    },
+    {
+      "a": "machine-art",
+      "b": "machine-art-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《机械艺术》（Machine Art）",
+      "title_b": "机器艺术（machine art）",
+      "en_a": "Machine Art",
+      "en_b": "machine art",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:machineart"
+      ]
+    },
+    {
+      "a": "new-cultural-history",
+      "b": "new-cultural-history-2",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《新文化史》（The New Cultural History）",
+      "title_b": "新文化史（new cultural history）",
+      "en_a": "New Cultural History",
+      "en_b": "new cultural history",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:newculturalhistory"
+      ]
+    },
+    {
+      "a": "non-material-society",
+      "b": "non-material-society-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《非物质社会——后工业世界的设计、文化与技术》（Non-Material Society）",
+      "title_b": "非物质社会 / 非物质性（non-material society）",
+      "en_a": "Non-Material Society",
+      "en_b": "non-material society",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:nonmaterialsociety"
+      ]
+    },
+    {
+      "a": "past",
+      "b": "past-2",
+      "type_a": "publication",
+      "type_b": "period",
+      "title_a": "《Past, Present and Future: The Public Value of the Social Sciences and Humanities》",
+      "title_b": "过去 15 年（past）",
+      "en_a": "Past",
+      "en_b": "past",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:past"
+      ]
+    },
+    {
+      "a": "philips-2",
+      "b": "philips-3",
+      "type_a": "publication",
+      "type_b": "symbol",
+      "title_a": "《飞利浦公司：设计的企业管理研究》（Philips）",
+      "title_b": "飞利浦品牌（Philips）",
+      "en_a": "Philips",
+      "en_b": "Philips",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:philips"
+      ]
+    },
+    {
+      "a": "post-modernism",
+      "b": "postmodernism",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《后现代主义》（Post Modernism）",
+      "title_b": "后现代主义（postmodernism）",
+      "en_a": "Post Modernism",
+      "en_b": "postmodernism",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:postmodernism"
+      ]
+    },
+    {
+      "a": "post-modernism",
+      "b": "postmodernism-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《后现代主义》（Post Modernism）",
+      "title_b": "后现代主义/解构主义（postmodernism）",
+      "en_a": "Post Modernism",
+      "en_b": "postmodernism",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:postmodernism"
+      ]
+    },
+    {
+      "a": "product-design",
+      "b": "product-design-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《产品设计：基础与方法》（Product Design: Fundamentals and Methods）",
+      "title_b": "产品造型（product design）",
+      "en_a": "Product Design",
+      "en_b": "product design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:productdesign"
+      ]
+    },
+    {
+      "a": "public-sphere",
+      "b": "public-sphere-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《公共领域》（“The Public Sphere”）",
+      "title_b": "公共领域（public sphere）",
+      "en_a": "Public Sphere",
+      "en_b": "public sphere",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:publicsphere"
+      ]
+    },
+    {
+      "a": "retro",
+      "b": "retro-2",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《复古：复兴的文化》（Retro: The Culture of Revival）",
+      "title_b": "复古风格（retro）",
+      "en_a": "Retro",
+      "en_b": "retro",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:retro"
+      ]
+    },
+    {
+      "a": "riba",
+      "b": "riba-2",
+      "type_a": "publication",
+      "type_b": "institution",
+      "title_a": "《RIBA 杂志》（RIBA Journal）",
+      "title_b": "英国皇家建筑师学会（RIBA）",
+      "en_a": "RIBA",
+      "en_b": "RIBA",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:riba"
+      ]
+    },
+    {
+      "a": "scandinavian-design",
+      "b": "scandinavian-design-2",
+      "type_a": "publication",
+      "type_b": "movement",
+      "title_a": "《Scandinavian Design: Alternative Histories》",
+      "title_b": "斯堪的纳维亚设计（Scandinavian design）",
+      "en_a": "Scandinavian Design",
+      "en_b": "Scandinavian design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:scandinaviandesign"
+      ]
+    },
+    {
+      "a": "sciences-of-the-artificial",
+      "b": "sciences-of-the-artificial-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《The Sciences of the Artificial》",
+      "title_b": "人工科学（sciences of the artificial）",
+      "en_a": "Sciences of the Artificial",
+      "en_b": "sciences of the artificial",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:sciencesoftheartificial"
+      ]
+    },
+    {
+      "a": "total-design",
+      "b": "total-design-2",
+      "type_a": "publication",
+      "type_b": "institution",
+      "title_a": "《Total Design: Integrated Methods for Successful Product Engineering》",
+      "title_b": "“全部”设计事务所（Total Design）",
+      "en_a": "Total Design",
+      "en_b": "Total Design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:totaldesign"
+      ]
+    },
+    {
+      "a": "total-design",
+      "b": "total-design-3",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "《Total Design: Integrated Methods for Successful Product Engineering》",
+      "title_b": "全方位设计（total design）",
+      "en_a": "Total Design",
+      "en_b": "total design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:totaldesign"
+      ]
+    },
+    {
+      "a": "tupperware",
+      "b": "tupperware-2",
+      "type_a": "publication",
+      "type_b": "symbol",
+      "title_a": "《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America）",
+      "title_b": "特百惠（Tupperware）",
+      "en_a": "Tupperware",
+      "en_b": "Tupperware",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:tupperware"
+      ]
+    },
+    {
+      "a": "visual-culture",
+      "b": "visual-culture-2",
+      "type_a": "publication",
+      "type_b": "term",
+      "title_a": "〈Visual Culture, Art History and the Humanities〉",
+      "title_b": "视觉文化（visual culture）",
+      "en_a": "Visual Culture",
+      "en_b": "visual culture",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:visualculture"
+      ]
+    },
+    {
+      "a": "west",
+      "b": "west-2",
+      "type_a": "publication",
+      "type_b": "event",
+      "title_a": "《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》",
+      "title_b": "创刊改版（West 86th St）",
+      "en_a": "West",
+      "en_b": "West",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:west"
+      ]
+    },
+    {
+      "a": "west",
+      "b": "west-3",
+      "type_a": "publication",
+      "type_b": "place",
+      "title_a": "《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》",
+      "title_b": "西方（West）",
+      "en_a": "West",
+      "en_b": "West",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:west"
+      ]
+    },
+    {
+      "a": "design-studies-2",
+      "b": "design-studies-3",
+      "type_a": "series",
+      "type_b": "term",
+      "title_a": "设计作为学科系列论文（Design Studies）",
+      "title_b": "设计学（design studies）",
+      "en_a": "Design Studies",
+      "en_b": "design studies",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designstudies"
+      ]
+    },
+    {
+      "a": "documenta",
+      "b": "documenta-2",
+      "type_a": "series",
+      "type_b": "event",
+      "title_a": "文件大展（Documenta）",
+      "title_b": "1955 年首届文件展（documenta）",
+      "en_a": "Documenta",
+      "en_b": "documenta",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:documenta"
+      ]
+    },
+    {
+      "a": "abstraction",
+      "b": "abstraction-2",
+      "type_a": "term",
+      "type_b": "work",
+      "title_a": "抽象（abstraction）",
+      "title_b": "《抽象》（Abstraction）",
+      "en_a": "abstraction",
+      "en_b": "Abstraction",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:abstraction"
+      ]
+    },
+    {
+      "a": "architecture",
+      "b": "architecture-2",
+      "type_a": "term",
+      "type_b": "publication",
+      "title_a": "建筑学（architecture）",
+      "title_b": "《建筑：19 与 20 世纪》（Architecture）",
+      "en_a": "architecture",
+      "en_b": "Architecture",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:architecture"
+      ]
+    },
+    {
+      "a": "automobile",
+      "b": "automobile-2",
+      "type_a": "term",
+      "type_b": "device",
+      "title_a": "汽车（Automobile）",
+      "title_b": "汽车（automobile）",
+      "en_a": "Automobile",
+      "en_b": "automobile",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:automobile"
+      ]
+    },
+    {
+      "a": "cult-object",
+      "b": "cult-object-2",
+      "type_a": "term",
+      "type_b": "publication",
+      "title_a": "邪典物（cult object）",
+      "title_b": "《热门主题》（Cult Object）",
+      "en_a": "cult object",
+      "en_b": "Cult Object",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cultobject"
+      ]
+    },
+    {
+      "a": "culture-of-design",
+      "b": "culture-of-design-2",
+      "type_a": "term",
+      "type_b": "publication",
+      "title_a": "设计文化（culture of design）",
+      "title_b": "《设计的文化》（culture of design）",
+      "en_a": "Culture of Design",
+      "en_b": "culture of design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:cultureofdesign"
+      ]
+    },
+    {
+      "a": "degenerate-art",
+      "b": "degenerate-art-2",
+      "type_a": "term",
+      "type_b": "event",
+      "title_a": "堕落艺术（degenerate art）",
+      "title_b": "黑画展（degenerate art）",
+      "en_a": "degenerate art",
+      "en_b": "degenerate art",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:degenerateart"
+      ]
+    },
+    {
+      "a": "design-management",
+      "b": "design-management-3",
+      "type_a": "term",
+      "type_b": "publication",
+      "title_a": "设计管理（design management）",
+      "title_b": "《设计管理》杂志（Design Management）",
+      "en_a": "design management",
+      "en_b": "Design Management",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designmanagement"
+      ]
+    },
+    {
+      "a": "design-participation-2",
+      "b": "design-participation-3",
+      "type_a": "term",
+      "type_b": "event",
+      "title_a": "设计参与（design participation）",
+      "title_b": "1971 年\"设计参与\"国际会议（Design Participation）",
+      "en_a": "design participation",
+      "en_b": "Design Participation",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:designparticipation"
+      ]
+    },
+    {
+      "a": "history-of-design",
+      "b": "history-of-design-2",
+      "type_a": "term",
+      "type_b": "publication",
+      "title_a": "设计的历史（history of design）",
+      "title_b": "《設計史》（History of Design）",
+      "en_a": "history of design",
+      "en_b": "History of Design",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:historyofdesign"
+      ]
+    },
+    {
+      "a": "karakuri",
+      "b": "karakuri-2",
+      "type_a": "term",
+      "type_b": "device",
+      "title_a": "自动装置（Karakuri）",
+      "title_b": "司茶木偶（Karakuri）",
+      "en_a": "Karakuri",
+      "en_b": "Karakuri",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:karakuri"
+      ]
+    },
+    {
+      "a": "micro-processor",
+      "b": "microprocessor",
+      "type_a": "term",
+      "type_b": "device",
+      "title_a": "微型处理机（micro-processor）",
+      "title_b": "微处理器（microprocessor）",
+      "en_a": "micro-processor",
+      "en_b": "microprocessor",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:microprocessor"
+      ]
+    },
+    {
+      "a": "monument",
+      "b": "monument-2",
+      "type_a": "term",
+      "type_b": "work",
+      "title_a": "纪念碑（monument）",
+      "title_b": "《纪念碑》（Monument）",
+      "en_a": "monument",
+      "en_b": "Monument",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:monument"
+      ]
+    },
+    {
+      "a": "new-deal",
+      "b": "new-deal-2",
+      "type_a": "term",
+      "type_b": "event",
+      "title_a": "新政（New Deal）",
+      "title_b": "1933 年罗斯福新政启动（New Deal）",
+      "en_a": "New Deal",
+      "en_b": "New Deal",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:newdeal"
+      ]
+    },
+    {
+      "a": "noten",
+      "b": "noten-2",
+      "type_a": "term",
+      "type_b": "event",
+      "title_a": "帝国博览会、诺滕（Noten）年度展览",
+      "title_b": "诺滕（Noten）年度展览创办",
+      "en_a": "Noten",
+      "en_b": "Noten",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:noten"
+      ]
+    },
+    {
+      "a": "radio",
+      "b": "radio-2",
+      "type_a": "term",
+      "type_b": "device",
+      "title_a": "广播（radio）",
+      "title_b": "收音机（radio）",
+      "en_a": "radio",
+      "en_b": "radio",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:radio"
+      ]
+    },
+    {
+      "a": "baltars",
+      "b": "baltars-2",
+      "type_a": "work",
+      "type_b": "event",
+      "title_a": "现代陶瓷茶具与盘子（Baltars）",
+      "title_b": "瓷器车间创建（Baltars）",
+      "en_a": "Baltars",
+      "en_b": "Baltars",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:baltars"
+      ]
+    },
+    {
+      "a": "bauhaus-light",
+      "b": "bauhaus-light-2",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "包豪斯灯（Bauhaus-Light）",
+      "title_b": "《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…）",
+      "en_a": "Bauhaus-Light",
+      "en_b": "Bauhaus-Light",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:bauhauslight"
+      ]
+    },
+    {
+      "a": "composition",
+      "b": "composition-2",
+      "type_a": "work",
+      "type_b": "term",
+      "title_a": "《构成 307 修改版》（Composition）",
+      "title_b": "构成（composition）",
+      "en_a": "Composition",
+      "en_b": "composition",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:composition"
+      ]
+    },
+    {
+      "a": "dekorative-schrift",
+      "b": "dekorative-schrift-2",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "艾克曼字体手册封面（Dekorative Schrift）",
+      "title_b": "艾克曼字体手册（Dekorative Schrift）",
+      "en_a": "Dekorative Schrift",
+      "en_b": "Dekorative Schrift",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:dekorativeschrift"
+      ]
+    },
+    {
+      "a": "eames-lounge-chair",
+      "b": "eames-lounge-chair-2",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "伊姆斯躺椅（Eames Lounge Chair）",
+      "title_b": "《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair）",
+      "en_a": "Eames Lounge Chair",
+      "en_b": "Eames Lounge Chair",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:eamesloungechair"
+      ]
+    },
+    {
+      "a": "helvetica",
+      "b": "helvetica-2",
+      "type_a": "work",
+      "type_b": "symbol",
+      "title_a": "赫维提卡体（Helvetica）",
+      "title_b": "赫维提卡体标志性字体形象（Helvetica）",
+      "en_a": "Helvetica",
+      "en_b": "Helvetica",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:helvetica"
+      ]
+    },
+    {
+      "a": "lucky-strike",
+      "b": "lucky-strike-2",
+      "type_a": "work",
+      "type_b": "person",
+      "title_a": "幸运香烟包装（Lucky Strike）",
+      "title_b": "鲁基·斯特里克（Lucky Strike）",
+      "en_a": "Lucky Strike",
+      "en_b": "Lucky Strike",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:luckystrike"
+      ]
+    },
+    {
+      "a": "ocr",
+      "b": "ocr-2",
+      "type_a": "work",
+      "type_b": "institution",
+      "title_a": "巴特衣神庙（OCR）",
+      "title_b": "国立台湾工艺研究发展中心（OCR）",
+      "en_a": "OCR",
+      "en_b": "OCR",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ocr"
+      ]
+    },
+    {
+      "a": "ocr",
+      "b": "walter-gropius",
+      "type_a": "work",
+      "type_b": "person",
+      "title_a": "巴特衣神庙（OCR）",
+      "title_b": "沃尔特·格罗皮乌斯（Walter Gropius）",
+      "en_a": "OCR",
+      "en_b": "Walter Gropius",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:ocr"
+      ]
+    },
+    {
+      "a": "olivetti-2",
+      "b": "olivetti-3",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "奥利弗蒂打字机（Olivetti）",
+      "title_b": "《奥里维蒂》（Olivetti）",
+      "en_a": "Olivetti",
+      "en_b": "Olivetti",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:olivetti"
+      ]
+    },
+    {
+      "a": "photo-gram",
+      "b": "photogram",
+      "type_a": "work",
+      "type_b": "term",
+      "title_a": "物影照片（Photo-gram）",
+      "title_b": "物影照片（photogram）",
+      "en_a": "Photo-gram",
+      "en_b": "photogram",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:photogram"
+      ]
+    },
+    {
+      "a": "poster",
+      "b": "poster-2",
+      "type_a": "work",
+      "type_b": "genre",
+      "title_a": "摄影蒙太奇海报（Poster）",
+      "title_b": "海报（poster）",
+      "en_a": "Poster",
+      "en_b": "poster",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:poster"
+      ]
+    },
+    {
+      "a": "rosenthal",
+      "b": "rosenthal-2",
+      "type_a": "work",
+      "type_b": "institution",
+      "title_a": "罗维 2000 系列餐具（Rosenthal）",
+      "title_b": "罗森塔尔（Rosenthal）",
+      "en_a": "Rosenthal",
+      "en_b": "Rosenthal",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:rosenthal"
+      ]
+    },
+    {
+      "a": "special-bauhaus-number-of-junge-menschen",
+      "b": "special-bauhaus-number-of-junge-menschen-2",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "《Junge Menschen》特刊标题页（Special Bauhaus number of Junge Menschen）",
+      "title_b": "《青年人类》包豪斯特刊（Special Bauhaus number of Junge Menschen）",
+      "en_a": "Special Bauhaus number of Junge Menschen",
+      "en_b": "Special Bauhaus number of Junge Menschen",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:specialbauhausnumberofjungemenschen"
+      ]
+    },
+    {
+      "a": "taurus",
+      "b": "taurus-2",
+      "type_a": "work",
+      "type_b": "publication",
+      "title_a": "陶纳斯（Taurus）",
+      "title_b": "《金牛——挽救了福特公司的汽车的开发制造》（Taurus）",
+      "en_a": "Taurus",
+      "en_b": "Taurus",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:taurus"
+      ]
+    },
+    {
+      "a": "tempera",
+      "b": "tempera-2",
+      "type_a": "work",
+      "type_b": "procedure",
+      "title_a": "《蛋彩》（Tempera）",
+      "title_b": "蛋彩/酪素/矿物颜料（tempera）",
+      "en_a": "Tempera",
+      "en_b": "tempera",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:tempera"
+      ]
+    },
+    {
+      "a": "walsh-st-house",
+      "b": "walsh-st-house-2",
+      "type_a": "work",
+      "type_b": "event",
+      "title_a": "沃尔什街住宅（Walsh St House）",
+      "title_b": "墨尔本研讨会（Walsh St House）",
+      "en_a": "Walsh St House",
+      "en_b": "Walsh St House",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:walshsthouse"
+      ]
+    },
+    {
+      "a": "weimar-bauhaus",
+      "b": "weimar-bauhaus-2",
+      "type_a": "work",
+      "type_b": "period",
+      "title_a": "魏玛包豪斯校长室（Weimar Bauhaus）",
+      "title_b": "魏玛包豪斯时期（WEIMAR BAUHAUS）",
+      "en_a": "Weimar Bauhaus",
+      "en_b": "WEIMAR BAUHAUS",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:weimarbauhaus"
+      ]
+    },
+    {
+      "a": "white-house",
+      "b": "whitehouse",
+      "type_a": "work",
+      "type_b": "person",
+      "title_a": "白宫（White House）",
+      "title_b": "D. 怀特豪斯（D. Whitehouse）",
+      "en_a": "White House",
+      "en_b": "Whitehouse",
+      "same_type": false,
+      "has_dis": true,
+      "reasons": [
+        "别名重叠:whitehouse"
+      ]
+    }
+  ]
+}

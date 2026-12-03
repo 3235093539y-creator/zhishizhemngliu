@@ -1566,12 +1566,6 @@
   "name_en": "radio"
  },
  {
-  "path": "devices/radio-set.md",
-  "type": "device",
-  "title": "收音机（radio set）",
-  "name_en": "radio set"
- },
- {
   "path": "devices/rocketport.md",
   "type": "device",
   "title": "洛克波特机车（Rocketport）",
@@ -3414,12 +3408,6 @@
   "name_en": "Bauhaus Corporation was established"
  },
  {
-  "path": "events/bauhaus-exhibition-of.md",
-  "type": "event",
-  "title": "1923 年包豪斯展览（Bauhaus Exhibition of）",
-  "name_en": "Bauhaus Exhibition of"
- },
- {
   "path": "events/bauhaus-exhibition.md",
   "type": "event",
   "title": "1923 年包豪斯展览（Bauhaus exhibition）",
@@ -3436,12 +3424,6 @@
   "type": "event",
   "title": "德绍包豪斯校舍动工（begun by the city of Dessau in the autumn of）",
   "name_en": "begun by the city of Dessau in the autumn of"
- },
- {
-  "path": "events/bk-2.md",
-  "type": "event",
-  "title": "BK-651 型公交车设计",
-  "name_en": "BK"
  },
  {
   "path": "events/bologna-reform-of.md",
@@ -5050,12 +5032,6 @@
   "type": "event",
   "title": "皇家艺术学院—V&A 设计史项目启动（History of Design programme ... launched in）",
   "name_en": "History of Design programme ... launched in"
- },
- {
-  "path": "events/house-2.md",
-  "type": "event",
-  "title": "“阿姆霍恩”住宅建成（house）",
-  "name_en": "house"
  },
  {
   "path": "events/icdhs-2.md",
@@ -6802,12 +6778,6 @@
   "type": "infrastructure",
   "title": "荷兰国营铁路、地铁、电讯、邮政、航空系统（state infrastructure systems）",
   "name_en": "state infrastructure systems"
- },
- {
-  "path": "infrastructures/str-get-2.md",
-  "type": "infrastructure",
-  "title": "斯特鲁根步行街（Strøget）",
-  "name_en": "Strøget"
  },
  {
   "path": "infrastructures/superhighway.md",
@@ -12498,12 +12468,6 @@
   "name_en": "Flos"
  },
  {
-  "path": "institutions/fomento-de-las-artes.md",
-  "type": "institution",
-  "title": "西班牙装饰艺术协会（Fomento de las Artes）",
-  "name_en": "Fomento de las Artes"
- },
- {
   "path": "institutions/ford-foundation.md",
   "type": "institution",
   "title": "福特基金会（Ford Foundation）",
@@ -16926,12 +16890,6 @@
   "name_en": "Ulm Institute of Design"
  },
  {
-  "path": "institutions/ulm-school-of-design.md",
-  "type": "institution",
-  "title": "乌尔姆艺术造型大学（Ulm School of Design）",
-  "name_en": "Ulm School of Design"
- },
- {
   "path": "institutions/ulm-school.md",
   "type": "institution",
   "title": "乌尔姆学派（Ulm School）",
@@ -18076,12 +18034,6 @@
   "type": "movement",
   "title": "包豪斯理念/包豪斯风格（Bauhaus idea）",
   "name_en": "Bauhaus idea"
- },
- {
-  "path": "movements/bauhaus-movement.md",
-  "type": "movement",
-  "title": "包豪斯（Bauhaus movement）",
-  "name_en": "Bauhaus movement"
  },
  {
   "path": "movements/bauhaus-style.md",
@@ -19306,12 +19258,6 @@
   "type": "movement",
   "title": "浪漫主义（Romantic Movement）",
   "name_en": "Romantic Movement"
- },
- {
-  "path": "movements/romanticism.md",
-  "type": "movement",
-  "title": "浪漫主义 / 理性主义（Romanticism）",
-  "name_en": "Romanticism"
  },
  {
   "path": "movements/rotterdam-school.md",
@@ -20616,12 +20562,6 @@
   "name_en": "Interwar period"
  },
  {
-  "path": "periods/interwar.md",
-  "type": "period",
-  "title": "战间期（interwar）",
-  "name_en": "interwar"
- },
- {
   "path": "periods/last-five-years-of-the-bauhaus.md",
   "type": "period",
   "title": "包豪斯最后五年（last five years of the Bauhaus）",
@@ -20722,12 +20662,6 @@
   "type": "period",
   "title": "1970–2012（paper-period-078）",
   "name_en": "paper-period-078"
- },
- {
-  "path": "periods/paper-period-290.md",
-  "type": "period",
-  "title": "1980 年代（1980s）（paper-period-290）",
-  "name_en": "paper-period-290"
  },
  {
   "path": "periods/past-2.md",
@@ -35052,12 +34986,6 @@
   "name_en": "Martin Daunton"
  },
  {
-  "path": "persons/martin-heidegger.md",
-  "type": "person",
-  "title": "马丁·海德格尔（Martin Heidegger）",
-  "name_en": "Martin Heidegger"
- },
- {
   "path": "persons/martin-luther.md",
   "type": "person",
   "title": "馬丁·路德（Martin Luther）",
@@ -44688,12 +44616,6 @@
   "name_en": "Denmark"
  },
  {
-  "path": "places/dessau-torten.md",
-  "type": "place",
-  "title": "德绍-特尔滕（Dessau-Törten）",
-  "name_en": "Dessau-Törten"
- },
- {
   "path": "places/dessau.md",
   "type": "place",
   "title": "德绍（Dessau）",
@@ -44842,12 +44764,6 @@
   "type": "place",
   "title": "佛罗里达（Florida）",
   "name_en": "Florida"
- },
- {
-  "path": "places/forbidden-city.md",
-  "type": "place",
-  "title": "故宫（Forbidden City）",
-  "name_en": "Forbidden City"
  },
  {
   "path": "places/fragrant-hills.md",
@@ -45370,12 +45286,6 @@
   "type": "place",
   "title": "卢索宫（Luxor）",
   "name_en": "Luxor"
- },
- {
-  "path": "places/lyon.md",
-  "type": "place",
-  "title": "里昂（Lyon）",
-  "name_en": "Lyon"
  },
  {
   "path": "places/lyons.md",
@@ -46486,12 +46396,6 @@
   "type": "place",
   "title": "西德（West Germany）",
   "name_en": "West Germany"
- },
- {
-  "path": "places/west-germany-3.md",
-  "type": "place",
-  "title": "西德地区（West Germany region）",
-  "name_en": "West Germany (region)"
  },
  {
   "path": "places/western-europe.md",
@@ -49680,12 +49584,6 @@
   "name_en": "Federal Republic of Germany"
  },
  {
-  "path": "polities/federal-republic.md",
-  "type": "polity",
-  "title": "联邦共和国（Federal Republic）",
-  "name_en": "Federal Republic"
- },
- {
   "path": "polities/first-french-empire.md",
   "type": "polity",
   "title": "法兰西第一帝国（First French Empire）",
@@ -51282,12 +51180,6 @@
   "name_en": "ch14-procedure-395"
  },
  {
-  "path": "procedures/ch14-procedure-401.md",
-  "type": "procedure",
-  "title": "木刻版画",
-  "name_en": "ch14-procedure-401"
- },
- {
   "path": "procedures/ch14-procedure-402.md",
   "type": "procedure",
   "title": "线雕/白线雕（ch14-procedure-402）",
@@ -52600,12 +52492,6 @@
   "type": "procedure",
   "title": "匿名审稿（peer review）",
   "name_en": "peer review"
- },
- {
-  "path": "procedures/photogram-2.md",
-  "type": "procedure",
-  "title": "物影照片制作（photogram）",
-  "name_en": "photogram"
  },
  {
   "path": "procedures/photographic-techniques.md",
@@ -55516,12 +55402,6 @@
   "type": "publication",
   "title": "《包豪斯再评估：来源与设计理论》（The Bauhaus Reassessed）",
   "name_en": "Bauhaus Reassessed"
- },
- {
-  "path": "publications/bauhausbucher.md",
-  "type": "publication",
-  "title": "《包豪斯丛书》单卷（Bauhausbücher）",
-  "name_en": "Bauhausbücher"
  },
  {
   "path": "publications/bay-psalm-book.md",
@@ -59898,12 +59778,6 @@
   "name_en": "Design History: A Student's Handbook"
  },
  {
-  "path": "publications/design-history-and-history-of-design.md",
-  "type": "publication",
-  "title": "《Design History and History of Design》",
-  "name_en": "Design History and History of Design"
- },
- {
   "path": "publications/design-history-and-study-in-east-asia.md",
   "type": "publication",
   "title": "〈Design History and Study in East Asia: Part 2 Greater China: People's Republic of China/Hong Kong/Taiwan〉",
@@ -60690,12 +60564,6 @@
   "name_en": "History of Design Research at the Periphery"
  },
  {
-  "path": "publications/history-of-graphic-design.md",
-  "type": "publication",
-  "title": "《A History of Graphic Design》",
-  "name_en": "History of Graphic Design"
- },
- {
   "path": "publications/history-of-modern-architecture.md",
   "type": "publication",
   "title": "《现代建筑史》（History of Modern Architecture）",
@@ -60820,12 +60688,6 @@
   "type": "publication",
   "title": "《国家包豪斯理念与结构》（Idee und Aufbau des Staatlichen Bauhauses Weimar）",
   "name_en": "Idee und Aufbau des Staatlichen Bauhauses Weimar"
- },
- {
-  "path": "publications/idee-und-aufbau-des-staatlichen-bauhauses.md",
-  "type": "publication",
-  "title": "《包豪斯的设想与组织》（Idee und Aufbau des Staatlichen Bauhauses）",
-  "name_en": "Idee und Aufbau des Staatlichen Bauhauses"
  },
  {
   "path": "publications/identity-change.md",
@@ -66360,12 +66222,6 @@
   "name_en": "autonomous design"
  },
  {
-  "path": "terms/avant-garde-2.md",
-  "type": "term",
-  "title": "前卫（avant-garde）",
-  "name_en": "avant-garde"
- },
- {
   "path": "terms/avant-garde-design.md",
   "type": "term",
   "title": "前卫设计（avant-garde design）",
@@ -66418,12 +66274,6 @@
   "type": "term",
   "title": "包豪斯社群（Bauhaus community）",
   "name_en": "Bauhaus community"
- },
- {
-  "path": "terms/bauhaus-dances.md",
-  "type": "term",
-  "title": "包豪斯舞蹈（Bauhaus dances）",
-  "name_en": "Bauhaus dances"
  },
  {
   "path": "terms/bauhaus-settlement.md",
@@ -70140,12 +69990,6 @@
   "name_en": "designerly ways of knowing"
  },
  {
-  "path": "terms/designers.md",
-  "type": "term",
-  "title": "设计师（designers）",
-  "name_en": "designers"
- },
- {
   "path": "terms/designing-process.md",
   "type": "term",
   "title": "设计过程（designing process）",
@@ -70504,12 +70348,6 @@
   "type": "term",
   "title": "人体工程学（ergonomics）",
   "name_en": "ergonomics"
- },
- {
-  "path": "terms/ethnography.md",
-  "type": "term",
-  "title": "民族志（ethnography）",
-  "name_en": "ethnography"
  },
  {
   "path": "terms/etruscans.md",
@@ -71196,18 +71034,6 @@
   "name_en": "high-standard design"
  },
  {
-  "path": "terms/high-tech-2.md",
-  "type": "term",
-  "title": "高技派（High-Tech）",
-  "name_en": "High-Tech"
- },
- {
-  "path": "terms/high-tech-style.md",
-  "type": "term",
-  "title": "高科技风格（high-tech style）",
-  "name_en": "high-tech style"
- },
- {
   "path": "terms/historical-architecture.md",
   "type": "term",
   "title": "历史建筑（historical architecture）",
@@ -71712,12 +71538,6 @@
   "name_en": "Khadi"
  },
  {
-  "path": "terms/kite-festival.md",
-  "type": "term",
-  "title": "风筝节（kite-festival）",
-  "name_en": "kite-festival"
- },
- {
   "path": "terms/kitsch.md",
   "type": "term",
   "title": "媚俗（Kitsch）",
@@ -71752,12 +71572,6 @@
   "type": "term",
   "title": "库法体（Kufic）",
   "name_en": "Kufic"
- },
- {
-  "path": "terms/l-esprit-nouveau-2.md",
-  "type": "term",
-  "title": "新精神（L'Esprit Nouveau）",
-  "name_en": "L'Esprit Nouveau"
  },
  {
   "path": "terms/la-beaute-utile.md",
@@ -71914,12 +71728,6 @@
   "type": "term",
   "title": "光瓷（Lusterware）",
   "name_en": "Lusterware"
- },
- {
-  "path": "terms/machine-aesthetics.md",
-  "type": "term",
-  "title": "机器美学（machine aesthetic）",
-  "name_en": "Machine Aesthetic"
  },
  {
   "path": "terms/machine-art-2.md",
@@ -74728,12 +74536,6 @@
   "type": "term",
   "title": "独特性（uniqueness）",
   "name_en": "uniqueness"
- },
- {
-  "path": "terms/universal-type-2.md",
-  "type": "term",
-  "title": "通用字体（universal type）",
-  "name_en": "universal type"
  },
  {
   "path": "terms/universal-unity.md",

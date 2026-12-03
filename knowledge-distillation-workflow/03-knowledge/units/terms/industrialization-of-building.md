@@ -18,13 +18,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,6 +41,7 @@ name_zh: 建造方法的工业化
 translation_status: source_established
 aliases:
 - industrialization of building
+disambiguation: A=工业化（一般长期过程），B=建造方法的工业化（建筑生产中以工业材料与装配取代手工的特定概念/流程），非同一对象。两卡均无 disambiguation，需补。（配对：industrialization / industrialization-of-building）
 ---
 
 ## 描述

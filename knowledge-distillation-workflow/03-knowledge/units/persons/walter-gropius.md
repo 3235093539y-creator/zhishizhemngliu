@@ -379,13 +379,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 49
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 18
+version: 19
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -447,6 +447,7 @@ aliases:
 - OCR
 translation_status: source_established
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
+disambiguation: A=国立台湾工艺研究发展中心（institution），B=沃尔特·格罗皮乌斯（person）。B 的 aliases 含“沃尔特·格罗皮乌斯（OCR）”系原文“沃尔特·格罗（OCR 截断）”噪声，与 A 的 OCR 缩写无关，不是同一对象。B 无 disambiguation，需补注 OCR 为 OCR 截断噪声并清理 alias。（配对：ocr-2 / walter-gropius）
 ---
 ## 描述
 

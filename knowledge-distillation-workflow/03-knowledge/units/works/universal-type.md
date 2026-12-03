@@ -7,6 +7,8 @@ tags:
 - 第3章
 - work
 - typeface
+- term
+- typeface_concept
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 2767-2767）
@@ -23,13 +25,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,17 +47,27 @@ title_original: Universal type
 language_original: en
 name_zh: 通用字体
 disambiguation: 同名异指：本卡为 通用字体（Universal type）；同组另有 universal-type-2（通用字体（universal type）），不是同一对象。
+term_original: universal type
+translation_status: source_established
+aliases:
+- 通用字体（universal type）
+- universal type
 ---
 
 ## 描述
 
-拜耳 1925/1928 年通用字体
+由少量弧线、角度、直线构成的字体体系
 
 ## 核心内容
 
 - **原文别名**: Universal type
 - **报告判定**: work（typeface）
 - **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: Universal type
+- **报告判定**: work（typeface）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: universal type
+- **报告判定**: term（typeface_concept）
 
 ## 在层级体系中的位置
 

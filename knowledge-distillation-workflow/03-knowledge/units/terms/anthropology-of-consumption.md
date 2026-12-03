@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 term_original: anthropology of consumption
 name_zh: 消费人类学
 translation_status: source_established
+disambiguation: A=人类学（一般学科），B=消费人类学（道格拉斯与伊舍伍德的研究路径），是分支/子领域而非同一概念。两卡均无 disambiguation，需补。（配对：anthropology / anthropology-of-consumption）
 ---
 
 ## 描述

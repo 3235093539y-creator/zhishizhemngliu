@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-03
-# total: 31004
-# sources: {'inferred_by_rule': 28713, 'explicit': 2291}
+# total: 30937
+# sources: {'inferred_by_rule': 28646, 'explicit': 2291}
 
 - source: persons/1997-wang-hongxiang-rethinking-design-history-taiwan-person-030.md
   source_type: person
@@ -50522,7 +50522,7 @@
   review_status: auto_validated
 - source: persons/john-s-gero.md
   source_type: person
-  target: publications/idee-und-aufbau-des-staatlichen-bauhauses.md
+  target: publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
   target_type: publication
   relation_type: author_of
   inverse_relation_type: null
@@ -56336,8 +56336,8 @@
   review_status: auto_validated
 - source: persons/le-corbusier.md
   source_type: person
-  target: terms/machine-aesthetics.md
-  target_type: term
+  target: movements/machine-aesthetics-2.md
+  target_type: movement
   relation_type: instantiates
   inverse_relation_type: null
   note: 《走向新建筑》把机器确立为设计模板
@@ -61059,28 +61059,6 @@
 - source: persons/martin-daunton.md
   source_type: person
   target: structure/topics/design-history-institutionalization.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_person'
-  evidence: 'hierarchy.topic_memberships.role: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/martin-heidegger.md
-  source_type: person
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: persons/martin-heidegger.md
-  source_type: person
-  target: structure/topics/industrial-production-and-craft.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_person'
@@ -111190,28 +111168,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: institutions/fomento-de-las-artes.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/fomento-de-las-artes.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: institutions/ford-foundation.md
   source_type: institution
   target: publications/2006-li-yanzu-foreign-design-classics-vol1-publication-773.md
@@ -129289,28 +129245,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: institutions/ulm-school-of-design.md
-  source_type: institution
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: institutions/ulm-school-of-design.md
-  source_type: institution
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_institution'
-  evidence: 'hierarchy.topic_memberships.role: key_institution'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: institutions/ulm-school.md
   source_type: institution
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -145004,28 +144938,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: places/dessau-torten.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/dessau-torten.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: places/dessau.md
   source_type: place
   target: structure/themes/e1-design-under-political-economy.md
@@ -145700,28 +145612,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: places/florida.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/forbidden-city.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/forbidden-city.md
   source_type: place
   target: structure/topics/design-under-political-economy.md
   target_type: topic
@@ -148063,28 +147953,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: places/luxor.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/lyon.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/lyon.md
   source_type: place
   target: structure/topics/design-under-political-economy.md
   target_type: topic
@@ -152956,28 +152824,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: places/west-germany-2.md
-  source_type: place
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: geographical_context'
-  evidence: 'hierarchy.topic_memberships.role: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/west-germany-3.md
-  source_type: place
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: places/west-germany-3.md
   source_type: place
   target: structure/topics/design-under-political-economy.md
   target_type: topic
@@ -164797,28 +164643,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: polities/federal-republic-of-germany.md
-  source_type: polity
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/federal-republic.md
-  source_type: polity
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: polities/federal-republic.md
   source_type: polity
   target: structure/topics/design-under-political-economy.md
   target_type: topic
@@ -209980,28 +209804,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: publications/bauhausbucher.md
-  source_type: publication
-  target: structure/themes/d1-print-exhibition-and-design-culture.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_publication'
-  evidence: 'hierarchy.role_in_theme: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: publications/bauhausbucher.md
-  source_type: publication
-  target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_publication'
-  evidence: 'hierarchy.topic_memberships.role: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: publications/bay-psalm-book.md
   source_type: publication
   target: places/united-states.md
@@ -226890,28 +226692,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: publications/design-history-and-history-of-design.md
-  source_type: publication
-  target: structure/themes/d1-print-exhibition-and-design-culture.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_publication'
-  evidence: 'hierarchy.role_in_theme: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: publications/design-history-and-history-of-design.md
-  source_type: publication
-  target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_publication'
-  evidence: 'hierarchy.topic_memberships.role: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: publications/design-history-and-study-in-east-asia.md
   source_type: publication
   target: structure/themes/d1-print-exhibition-and-design-culture.md
@@ -230461,28 +230241,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: publications/history-of-graphic-design.md
-  source_type: publication
-  target: structure/themes/d1-print-exhibition-and-design-culture.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_publication'
-  evidence: 'hierarchy.role_in_theme: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: publications/history-of-graphic-design.md
-  source_type: publication
-  target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_publication'
-  evidence: 'hierarchy.topic_memberships.role: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: publications/history-of-modern-architecture.md
   source_type: publication
   target: persons/leonardo-benevolo.md
@@ -231076,28 +230834,6 @@
   review_status: auto_validated
 - source: publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
   source_type: publication
-  target: structure/themes/d1-print-exhibition-and-design-culture.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: key_publication'
-  evidence: 'hierarchy.role_in_theme: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
-  source_type: publication
-  target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: key_publication'
-  evidence: 'hierarchy.topic_memberships.role: key_publication'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: publications/idee-und-aufbau-des-staatlichen-bauhauses.md
-  source_type: publication
   target: persons/john-s-gero.md
   target_type: person
   relation_type: authored_by
@@ -231110,7 +230846,7 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
-- source: publications/idee-und-aufbau-des-staatlichen-bauhauses.md
+- source: publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
   source_type: publication
   target: structure/themes/d1-print-exhibition-and-design-culture.md
   target_type: theme
@@ -231121,7 +230857,7 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: publications/idee-und-aufbau-des-staatlichen-bauhauses.md
+- source: publications/idee-und-aufbau-des-staatlichen-bauhauses-weimar.md
   source_type: publication
   target: structure/topics/print-and-exhibition-culture.md
   target_type: topic
@@ -232676,8 +232412,8 @@
   review_status: auto_validated
 - source: publications/l-esprit-nouveau.md
   source_type: publication
-  target: terms/machine-aesthetics.md
-  target_type: term
+  target: movements/machine-aesthetics-2.md
+  target_type: movement
   relation_type: has_subject
   inverse_relation_type: null
   note: 宣扬机器美学与纯粹形式
@@ -251367,28 +251103,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/avant-garde-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/avant-garde-2.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/avant-garde-design.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -251577,28 +251291,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/bauhaus-community.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/bauhaus-dances.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/bauhaus-dances.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -265872,28 +265564,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/designers.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/designers.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/designing-process.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -267282,28 +266952,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/ergonomics.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/ethnography.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/ethnography.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -270185,50 +269833,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/high-tech-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/high-tech-2.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/high-tech-style.md
-  source_type: term
-  target: structure/themes/b1-design-boundary-and-ontology.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/high-tech-style.md
-  source_type: term
-  target: structure/topics/design-definition-boundary.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/historical-architecture.md
   source_type: term
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -272300,28 +271904,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/kite-festival.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/kite-festival.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/kitsch.md
   source_type: term
   target: structure/themes/b1-design-boundary-and-ontology.md
@@ -272485,28 +272067,6 @@
 - source: terms/kufic.md
   source_type: term
   target: structure/topics/print-and-exhibition-culture.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/l-esprit-nouveau-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/l-esprit-nouveau-2.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -273133,53 +272693,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/lusterware.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
-  target: procedures/mass-production-2.md
-  target_type: procedure
-  relation_type: overlaps_with
-  inverse_relation_type: null
-  note: 与批量生产效率改进相伴的英国产品美学
-  evidence: 来源：导论（2020-margolin-whd2-introduction）
-  evidence_ref: null
-  claim_id: null
-  confidence: medium
-  relation_source: explicit
-  bidirectional_required: true
-  review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
-  target: structure/themes/e1-design-under-political-economy.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
-  target: structure/topics/design-under-political-economy.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/machine-aesthetics.md
   source_type: term
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -284764,28 +284277,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: terms/universal-type-2.md
-  source_type: term
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: terms/universal-type-2.md
-  source_type: term
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: terms/universal-unity.md
   source_type: term
   target: structure/themes/b1-design-boundary-and-ontology.md
@@ -291345,28 +290836,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: procedures/ch14-procedure-401.md
-  source_type: procedure
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: procedures/ch14-procedure-401.md
-  source_type: procedure
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: procedure'
-  evidence: 'hierarchy.topic_memberships.role: procedure'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: procedures/ch14-procedure-402.md
   source_type: procedure
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -296633,28 +296102,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: procedures/peer-review.md
-  source_type: procedure
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: procedure'
-  evidence: 'hierarchy.topic_memberships.role: procedure'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: procedures/photogram-2.md
-  source_type: procedure
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: procedures/photogram-2.md
   source_type: procedure
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -304928,28 +304375,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: events/bauhaus-exhibition-of.md
-  source_type: event
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/bauhaus-exhibition-of.md
-  source_type: event
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: evidence_event'
-  evidence: 'hierarchy.topic_memberships.role: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: events/bauhaus-exhibition.md
   source_type: event
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -305006,28 +304431,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: events/begun-by-the-city-of-dessau-in-the-autumn-of.md
-  source_type: event
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: evidence_event'
-  evidence: 'hierarchy.topic_memberships.role: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/bk-2.md
-  source_type: event
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/bk-2.md
   source_type: event
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -311173,28 +310576,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: events/history-of-design-programme-launched-in.md
-  source_type: event
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: evidence_event'
-  evidence: 'hierarchy.topic_memberships.role: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/house-2.md
-  source_type: event
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: events/house-2.md
   source_type: event
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -320953,28 +320334,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: devices/radio-set.md
-  source_type: device
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: devices/radio-set.md
-  source_type: device
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: representative_work'
-  evidence: 'hierarchy.topic_memberships.role: representative_work'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: devices/rocketport.md
   source_type: device
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -326251,28 +325610,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: periods/interwar.md
-  source_type: period
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/interwar.md
-  source_type: period
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: periods/last-five-years-of-the-bauhaus.md
   source_type: period
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -326637,28 +325974,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: periods/paper-period-078.md
-  source_type: period
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: historical_context'
-  evidence: 'hierarchy.topic_memberships.role: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/paper-period-290.md
-  source_type: period
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: historical_context'
-  evidence: 'hierarchy.role_in_theme: historical_context'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: periods/paper-period-290.md
   source_type: period
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -329519,28 +328834,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: movements/bauhaus-idea-2.md
-  source_type: movement
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: movements/bauhaus-movement.md
-  source_type: movement
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: movements/bauhaus-movement.md
   source_type: movement
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -332499,6 +331792,20 @@
   review_status: auto_validated
 - source: movements/machine-aesthetics-2.md
   source_type: movement
+  target: procedures/mass-production-2.md
+  target_type: procedure
+  relation_type: overlaps_with
+  inverse_relation_type: null
+  note: 与批量生产效率改进相伴的英国产品美学
+  evidence: 来源：导论（2020-margolin-whd2-introduction）
+  evidence_ref: null
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: auto_validated
+- source: movements/machine-aesthetics-2.md
+  source_type: movement
   target: structure/themes/c1-industrial-production-and-design-practice.md
   target_type: theme
   relation_type: member_of
@@ -333439,8 +332746,8 @@
   review_status: auto_validated
 - source: movements/neue-sachlichkeit.md
   source_type: movement
-  target: terms/machine-aesthetics.md
-  target_type: term
+  target: movements/machine-aesthetics-2.md
+  target_type: movement
   relation_type: overlaps_with
   inverse_relation_type: null
   note: 与机器美学同属20年代理性审美阵营
@@ -334481,28 +333788,6 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: movements/romantic-movement.md
-  source_type: movement
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: movements/romanticism.md
-  source_type: movement
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: movements/romanticism.md
   source_type: movement
   target: structure/topics/industrial-production-and-craft.md
   target_type: topic
@@ -341202,28 +340487,6 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
-- source: infrastructures/str-get-2.md
-  source_type: infrastructure
-  target: structure/themes/c1-industrial-production-and-design-practice.md
-  target_type: theme
-  relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
-- source: infrastructures/str-get-2.md
-  source_type: infrastructure
-  target: structure/topics/industrial-production-and-craft.md
-  target_type: topic
-  relation_type: member_of
-  note: 'hierarchy Topic role: term_anchor'
-  evidence: 'hierarchy.topic_memberships.role: term_anchor'
-  confidence: high
-  relation_source: inferred_by_rule
-  bidirectional_required: false
-  review_status: auto_validated
 - source: infrastructures/superhighway.md
   source_type: infrastructure
   target: structure/themes/c1-industrial-production-and-design-practice.md
@@ -342804,8 +342067,8 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
+- source: movements/machine-aesthetics-2.md
+  source_type: movement
   target: persons/le-corbusier.md
   target_type: person
   relation_type: exemplified_by
@@ -347074,8 +346337,8 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
+- source: movements/machine-aesthetics-2.md
+  source_type: movement
   target: publications/l-esprit-nouveau.md
   target_type: publication
   relation_type: subject_of
@@ -347908,20 +347171,6 @@
   inverse_relation_type: influenced_by
   note: auto-inverse of influenced_by
   evidence: 来源：第4章 中世纪欧洲和伊斯兰世界（2020-margolin-whd1-ch04-medieval-europe-islam）
-  evidence_ref: null
-  claim_id: null
-  confidence: medium
-  relation_source: inferred_by_rule
-  bidirectional_required: true
-  review_status: auto_validated
-- source: procedures/mass-production-2.md
-  source_type: procedure
-  target: terms/machine-aesthetics.md
-  target_type: term
-  relation_type: overlaps_with
-  inverse_relation_type: overlaps_with
-  note: auto-inverse of overlaps_with
-  evidence: 来源：导论（2020-margolin-whd2-introduction）
   evidence_ref: null
   claim_id: null
   confidence: medium
@@ -349608,6 +348857,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: procedures/mass-production-2.md
+  source_type: procedure
+  target: movements/machine-aesthetics-2.md
+  target_type: movement
+  relation_type: overlaps_with
+  inverse_relation_type: overlaps_with
+  note: auto-inverse of overlaps_with
+  evidence: 来源：导论（2020-margolin-whd2-introduction）
+  evidence_ref: null
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: events/form-ohne-ornament-exhibition-1924.md
   source_type: event
   target: movements/neue-sachlichkeit.md
@@ -349622,8 +348885,8 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
-- source: terms/machine-aesthetics.md
-  source_type: term
+- source: movements/machine-aesthetics-2.md
+  source_type: movement
   target: movements/neue-sachlichkeit.md
   target_type: movement
   relation_type: overlaps_with

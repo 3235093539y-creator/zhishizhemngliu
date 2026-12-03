@@ -7,6 +7,8 @@ tags:
 - 第3章
 - series
 - event_series
+- term
+- event_type
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 1514-1514）
@@ -16,13 +18,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -35,17 +37,27 @@ relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 disambiguation: 同名异指：本卡为 包豪斯风筝节（kite-festival）；同组另有 kite-festival（风筝节（kite-festival）），不是同一对象。
+term_original: kite-festival
+name_zh: 风筝节
+translation_status: source_established
+aliases:
+- 风筝节（kite-festival）
+- kite-festival
 ---
 
 ## 描述
 
-包豪斯年度风筝节系列
+包豪斯年度风筝活动
 
 ## 核心内容
 
 - **原文别名**: kite-festival、Drachenfest
 - **报告判定**: series（event_series）
 - **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: kite-festival、Drachenfest
+- **报告判定**: series（event_series）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **报告判定**: term（event_type）
 
 ## 在层级体系中的位置
 

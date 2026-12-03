@@ -7,6 +7,7 @@ tags:
 - 第3章
 - series
 - publication_series
+- publication
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 1401-1401）
@@ -23,13 +24,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -42,11 +43,17 @@ relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 disambiguation: 同名异指：本卡为 包豪斯丛书（Bauhausbücher）；同组另有 bauhausbucher（《包豪斯丛书》单卷（Bauhausbücher）），不是同一对象。
+title_original: Bauhausbücher
+language_original: en
+name_zh: 《包豪斯丛书》单卷
+aliases:
+- 《包豪斯丛书》单卷（Bauhausbücher）
+- Bauhausbücher
 ---
 
 ## 描述
 
-包豪斯出版社 14 卷丛书系列
+包豪斯出版社丛书；正文只列总目
 
 ## 核心内容
 

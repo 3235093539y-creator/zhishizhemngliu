@@ -1,0 +1,216 @@
+{"action": "keep", "keep_slug": "at", "drop_slug": "", "reason": "A=AT-2（DC2）客机（device），B=美国电报电话公司（AT，institution）。二者仅缩写同形，飞机并非该公司产品，不是同一对象；已有消歧，保留。（配对：at / at-2）"}
+{"action": "disambiguate", "keep_slug": "pc", "drop_slug": "", "reason": "A=device 个人电脑（索尼 PP 中心软件工程中的具体机器），B=term 个人电脑（设计工具类型/技术）。二者为具体器物与类型概念，不合并；两卡均无 disambiguation，需补双向消歧（设备 vs 技术类型）。（配对：pc / personal-computer）"}
+{"action": "keep", "keep_slug": "at", "drop_slug": "", "reason": "A=AT-2（DC2）客机（device），B=美国电报电话公司大厦（work）。飞机与同名建筑不同对象；已有消歧，保留。（配对：at / at-3）"}
+{"action": "keep", "keep_slug": "intel-micro-processor", "drop_slug": "", "reason": "A=1971 年第一部微型处理机（event，发明事件），B=因特尔首部微型处理机（device）。发明事件与器物不同对象；已有消歧，保留。（配对：intel-micro-processor / intel-micro-processor-2）"}
+{"action": "keep", "keep_slug": "jida", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（日本工业设计协会成立（JIDA） / 日本工业设计师协会（JIDA））；已有消歧，保留。（配对：jida / jida-2）"}
+{"action": "disambiguate", "keep_slug": "world-war-i", "drop_slug": "", "reason": "A=event 第一次世界大战（1914—1918 战争事件），B=period 第一次世界大战时期（历史分期）。period 卡已注明“事件见 world-war-i”，event 卡无消歧；需补 event 侧消歧，明确事件/时期两义。（配对：world-war-i / world-war-i-2）"}
+{"action": "keep", "keep_slug": "west-2", "drop_slug": "", "reason": "地点与事件为不同对象（创刊改版（West 86th St） / 西方（West））；已有消歧，保留。（配对：west-2 / west-3）"}
+{"action": "keep", "keep_slug": "aspen-design-conference", "drop_slug": "", "reason": "展览/活动系列与单届事件为不同对象（1961 年亚斯本设计研讨会（Aspen Design Conference） / 亚斯本设计研讨会（Aspen Design Conference））；已有消歧，保留。（配对：aspen-design-conference / aspen-design-conference-2）"}
+{"action": "keep", "keep_slug": "bauhaus-exhibition", "drop_slug": "", "reason": "A=1923 年包豪斯展览（event），B=该展览总体设计（work）。展览事件与拜耳组织布置的设计作品分属不同对象，来源也不同（王受之 vs MoMA 1938）；已有消歧，保留。（配对：bauhaus-exhibition / bauhaus-exhibition-2）"}
+{"action": "keep", "keep_slug": "alfa-romeo", "drop_slug": "", "reason": "公司与其产品为不同对象（阿尔发·罗密欧公司（Alfa Romeo） / 阿尔法·罗密欧 55 型（Alfa Romeo））；已有消歧，保留。（配对：alfa-romeo / alfa-romeo-4）"}
+{"action": "keep", "keep_slug": "pfaff", "drop_slug": "", "reason": "公司与其产品为不同对象（法夫公司（Pfaff） / 法夫缝纫机（Pfaff））；已有消歧，保留。（配对：pfaff / pfaff-2）"}
+{"action": "keep", "keep_slug": "porsche", "drop_slug": "", "reason": "公司与其产品为不同对象（保时捷公司（Porsche） / 保时捷赛车（Porsche））；已有消歧，保留。（配对：porsche / porsche-2）"}
+{"action": "keep", "keep_slug": "accademia-del-disegno", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（迪塞尼奥学院（Accademia del Disegno） / 迪塞尼奥学院创立（Accademia del Disegno））；已有消歧，保留。（配对：accademia-del-disegno / accademia-del-disegno-2）"}
+{"action": "keep", "keep_slug": "ais", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（AIS/Design / AIS/Design 成立）；已有消歧，保留。（配对：ais / ais-2）"}
+{"action": "keep", "keep_slug": "arts-club-of-chicago", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（芝加哥艺术俱乐部（Arts Club of Chicago） / 芝加哥艺术俱乐部包豪斯展（Arts Club of Chicago））；已有消歧，保留。（配对：arts-club-of-chicago / arts-club-of-chicago-2）"}
+{"action": "keep", "keep_slug": "asme", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（美国机械工程师学会（ASME） / 年设计方法论会议（ASME））；已有消歧，保留。（配对：asme / asme-2）"}
+{"action": "keep", "keep_slug": "audac", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（美国装饰艺术和手工艺联合会（AUDAC） / 第一次展览（AUDAC））；已有消歧，保留。（配对：audac / audac-2）"}
+{"action": "keep", "keep_slug": "ballets-russes", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（俄罗斯芭蕾舞团（Ballets Russes） / 1909 年俄国芭蕾舞团演出季（Ballets Russes））；已有消歧，保留。（配对：ballets-russes / ballets-russes-2）"}
+{"action": "keep", "keep_slug": "cetra", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（中华民国对外贸易发展协会（CETRA） / 出版中华民国工业设计（CETRA））；已有消歧，保留。（配对：cetra / cetra-3）"}
+{"action": "keep", "keep_slug": "design-history-workshop-japan", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（日本设计史研究会（Design History Workshop Japan） / 日本设计史研究会成立（Design History Workshop Japan））；已有消歧，保留。（配对：design-history-workshop-japan / design-history-workshop-japan-2）"}
+{"action": "keep", "keep_slug": "dmwd", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（海军部杂项武器发展董事局（DMWD） / DMWD 成立）；已有消歧，保留。（配对：dmwd / dmwd-2）"}
+{"action": "keep", "keep_slug": "formes-utiles", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（实用形式组（Formes Utiles） / 1949 年实用形式组成立（Formes Utiles））；已有消歧，保留。（配对：formes-utiles / formes-utiles-2）"}
+{"action": "keep", "keep_slug": "icograda", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（国际平面设计社团联合会（Icograda） / Icograda 年会）；已有消歧，保留。（配对：icograda / icograda-2）"}
+{"action": "keep", "keep_slug": "icsid", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（世界工业设计学会联合会（ICSID） / 世界设计协会联合会成立（ICSID））；已有消歧，保留。（配对：icsid / icsid-2）"}
+{"action": "keep", "keep_slug": "massachusetts-institute-of-technology", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（麻省理工学院（Massachusetts Institute of Technology） / 年设计思维研究会议（MIT））；已有消歧，保留。（配对：massachusetts-institute-of-technology / mit-2）"}
+{"action": "keep", "keep_slug": "ndrc", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（国家发展改革委员会（NDRC） / NDRC 成立）；已有消歧，保留。（配对：ndrc / ndrc-2）"}
+{"action": "keep", "keep_slug": "osrd", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（科学研究与发展局（OSRD） / OSRD 成立）；已有消歧，保留。（配对：osrd / osrd-2）"}
+{"action": "keep", "keep_slug": "royal-academy", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（皇家艺术学院（Royal Academy） / 皇家艺术学院创立（Royal Academy））；已有消歧，保留。（配对：royal-academy / royal-academy-2）"}
+{"action": "keep", "keep_slug": "svomas", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（第一和第二自由艺术工作室（SVOMAS） / SVOMAS 成立）；已有消歧，保留。（配对：svomas / svomas-2）"}
+{"action": "keep", "keep_slug": "team", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（小组 10（Team） / 1962 年小组 10 会议（Team））；已有消歧，保留。（配对：team / team-2）"}
+{"action": "keep", "keep_slug": "wpa", "drop_slug": "", "reason": "机构与其成立/会议/展览事件为不同对象（公共事业振兴署（WPA） / 设计实验室失去支持（WPA））；已有消歧，保留。（配对：wpa / wpa-2）"}
+{"action": "keep", "keep_slug": "ns", "drop_slug": "", "reason": "运营公司与基础设施系统为不同对象（荷兰国家铁路公司（NS） / 荷兰国家铁路系统（NS））；已有消歧，保留。（配对：ns / ns-2）"}
+{"action": "merge", "keep_slug": "bauhaus", "drop_slug": "bauhaus-movement", "reason": "同一对象：包豪斯作为学校/机构与设计运动。institution 卡 sub_type 已为 design_school+movement、71 来源，并注明原 movement 小类已并入；movement 卡仅 1 来源、仅引利特尔“称为一场运动”。保留 institution 主卡，删除冗余 movement 卡。"}
+{"action": "keep", "keep_slug": "durand", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（杜兰德公司（Durand） / 杜杭（Durand））；已有消歧，保留。（配对：durand / durand-2）"}
+{"action": "disambiguate", "keep_slug": "ocr-2", "drop_slug": "", "reason": "A=国立台湾工艺研究发展中心（institution），B=沃尔特·格罗皮乌斯（person）。B 的 aliases 含“沃尔特·格罗皮乌斯（OCR）”系原文“沃尔特·格罗（OCR 截断）”噪声，与 A 的 OCR 缩写无关，不是同一对象。B 无 disambiguation，需补注 OCR 为 OCR 截断噪声并清理 alias。（配对：ocr-2 / walter-gropius）"}
+{"action": "keep", "keep_slug": "limoges", "drop_slug": "", "reason": "机构与其所在城市/地点为不同对象（李蒙日官窑（Limoges） / 李蒙日（Limoges））；已有消歧，保留。（配对：limoges / limoges-2）"}
+{"action": "keep", "keep_slug": "massachusetts-institute-of-technology", "drop_slug": "", "reason": "A=麻省理工学院（institution），B=麻省理工学院（place，site，实验室所在地剑桥）。机构与校区地点不同对象；已有消歧，保留。（配对：massachusetts-institute-of-technology / mit）"}
+{"action": "keep", "keep_slug": "offenbach", "drop_slug": "", "reason": "机构与其所在城市/地点为不同对象（奥芬巴赫造型艺术学院（Offenbach） / 奥芬巴赫（Offenbach））；已有消歧，保留。（配对：offenbach / offenbach-2）"}
+{"action": "keep", "keep_slug": "sapporo", "drop_slug": "", "reason": "机构与其所在城市/地点为不同对象（三宝乐啤酒（Sapporo） / 札幌（Sapporo））；已有消歧，保留。（配对：sapporo / sapporo-2）"}
+{"action": "keep", "keep_slug": "sevres", "drop_slug": "", "reason": "机构与其所在城市/地点为不同对象（西维尔官窑（Sevres） / 西维尔（Sevres））；已有消歧，保留。（配对：sevres / sevres-2）"}
+{"action": "keep", "keep_slug": "art", "drop_slug": "", "reason": "出版物与机构为不同对象（艺术合作社（Art） / 《艺术》（Art））；已有消歧，保留。（配对：art / art-2）"}
+{"action": "keep", "keep_slug": "bauhaus", "drop_slug": "", "reason": "出版物与机构为不同对象（包豪斯（Bauhaus） / 《包豪斯》（Bauhaus））；已有消歧，保留。（配对：bauhaus / bauhaus-2）"}
+{"action": "keep", "keep_slug": "cetra", "drop_slug": "", "reason": "出版物与机构为不同对象（中华民国对外贸易发展协会（CETRA） / 《设计》杂志（CETRA））；已有消歧，保留。（配对：cetra / cetra-2）"}
+{"action": "keep", "keep_slug": "larousse", "drop_slug": "", "reason": "出版物与机构为不同对象（拉鲁斯出版社（Larousse） / 《拉罗斯百科全书》（Larousse））；已有消歧，保留。（配对：larousse / larousse-2）"}
+{"action": "keep", "keep_slug": "new-york-times", "drop_slug": "", "reason": "A=纽约时报（institution，media_outlet），B=《纽约时报》（publication，newspaper）。按既有机构/出版物分卡口径保留双卡；已有双向消歧。（配对：new-york-times / new-york-times-2）"}
+{"action": "disambiguate", "keep_slug": "olivetti", "drop_slug": "", "reason": "A=奥利维蒂公司（institution），B=《奥里维蒂》专著（publication）。公司与其研究专著不同对象；A 无 disambiguation，B 的消歧只指向打字机 olivetti-2，未指向公司。需补双向消歧。（配对：olivetti / olivetti-3）"}
+{"action": "keep", "keep_slug": "philips", "drop_slug": "", "reason": "出版物与机构为不同对象（飞利浦公司（Philips） / 《飞利浦公司：设计的企业管理研究》（Philips））；已有消歧，保留。（配对：philips / philips-2）"}
+{"action": "keep", "keep_slug": "time", "drop_slug": "", "reason": "A=时代杂志（institution，media_outlet），B=《时代》周刊（publication，periodical）。同名刊物的机构卡与出版物卡按既有口径保留；已有双向消歧。（配对：time / time-2）"}
+{"action": "keep", "keep_slug": "braun", "drop_slug": "", "reason": "公司与其品牌形象/标志为不同对象（布劳恩公司（Braun） / 布劳恩品牌（Braun））；已有消歧，保留。（配对：braun / braun-2）"}
+{"action": "keep", "keep_slug": "coca-cola", "drop_slug": "", "reason": "公司与其品牌形象/标志为不同对象（可口可乐公司（Coca-Cola） / 可口可乐品牌（Coca-Cola））；已有消歧，保留。（配对：coca-cola / coca-cola-2）"}
+{"action": "keep", "keep_slug": "philips", "drop_slug": "", "reason": "公司与其品牌形象/标志为不同对象（飞利浦公司（Philips） / 飞利浦品牌（Philips））；已有消歧，保留。（配对：philips / philips-3）"}
+{"action": "keep", "keep_slug": "sony-2", "drop_slug": "", "reason": "公司与其品牌形象/标志为不同对象（索尼公司（SONY） / 索尼品牌标志（SONY））；已有消歧，保留。（配对：sony-2 / sony-3）"}
+{"action": "keep", "keep_slug": "art", "drop_slug": "", "reason": "机构与概念/类型为不同对象（艺术合作社（Art） / 艺术（art））；已有消歧，保留。（配对：art / art-3）"}
+{"action": "keep", "keep_slug": "ibm", "drop_slug": "", "reason": "A=IBM（institution），B=institution（term，概念）。term 卡以 IBM 为例列于描述，alias 误挂导致同名；不是同一对象。已有消歧，保留（建议清理 term 的 IBM alias）。（配对：ibm / institution）"}
+{"action": "keep", "keep_slug": "school-of-design", "drop_slug": "", "reason": "机构与概念/类型为不同对象（芝加哥设计学校（School of Design） / 设计学校（school of design））；已有消歧，保留。（配对：school-of-design / school-of-design-2）"}
+{"action": "keep", "keep_slug": "total-design-2", "drop_slug": "", "reason": "机构与概念/类型为不同对象（“全部”设计事务所（Total Design） / 全方位设计（total design））；已有消歧，保留。（配对：total-design-2 / total-design-3）"}
+{"action": "keep", "keep_slug": "art-center-college-of-design", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（艺术中心设计学院（Art Center College of Design） / 洛杉矶艺术中心设计学院大楼（Art Center College of Design））；已有消歧，保留。（配对：art-center-college-of-design / art-center-college-of-design-3）"}
+{"action": "keep", "keep_slug": "arusu", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（Arusu / 恩地孝四郎版欧洲文学译本装帧（Arusu））；已有消歧，保留。（配对：arusu / arusu-2）"}
+{"action": "keep", "keep_slug": "at-2", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（美国电报电话公司（AT） / 美国电报电话公司大厦（AT））；已有消歧，保留。（配对：at-2 / at-3）"}
+{"action": "keep", "keep_slug": "bank-of-england", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（英国银行（Bank of England） / 英国银行本部（Bank of England））；已有消歧，保留。（配对：bank-of-england / bank-of-england-2）"}
+{"action": "keep", "keep_slug": "bell-telephone", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（贝尔电话公司（Bell Telephone） / 贝尔电话机（Bell telephone））；已有消歧，保留。（配对：bell-telephone / bell-telephone-2）"}
+{"action": "keep", "keep_slug": "chrysler", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（克莱斯勒汽车公司（Chrysler） / 克莱斯勒汽车（Chrysler））；已有消歧，保留。（配对：chrysler / chrysler-2）"}
+{"action": "keep", "keep_slug": "duralex", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（杜拉莱克斯（Duralex） / 杜拉莱克斯杯（Duralex））；已有消歧，保留。（配对：duralex / duralex-2）"}
+{"action": "keep", "keep_slug": "la-pavoni", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（拉帕沃尼公司（La Pavoni） / 帕沃尼咖啡机（La Pavoni））；已有消歧，保留。（配对：la-pavoni / la-pavoni-2）"}
+{"action": "keep", "keep_slug": "lord", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（洛德与泰勒时装公司（Lord） / 洛德与泰勒时装店（Lord））；已有消歧，保留。（配对：lord / lord-2）"}
+{"action": "keep", "keep_slug": "nikke", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（日本毛织股份有限公司（Nikke） / 冈山义八郎 日本毛织（Nikke）羊毛产品海报）；已有消歧，保留。（配对：nikke / nikke-2）"}
+{"action": "keep", "keep_slug": "nsu", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（联合公司（NSU） / 楔形汽车（NSU））；已有消歧，保留。（配对：nsu / nsu-2）"}
+{"action": "disambiguate", "keep_slug": "olivetti", "drop_slug": "", "reason": "A=奥利维蒂公司（institution），B=奥利弗蒂打字机（work）。公司与其产品不同对象；A 无 disambiguation，B 的消歧只指向专著 olivetti-3，未指向公司。需补双向消歧。（配对：olivetti / olivetti-2）"}
+{"action": "keep", "keep_slug": "studebaker", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（斯蒂庞克公司（Studebaker） / 斯蒂庞克汽车（Studebaker））；已有消歧，保留。（配对：studebaker / studebaker-2）"}
+{"action": "keep", "keep_slug": "sueet-mare", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（苏与玛尔公司（Sueet Mare） / 1925 年餐厅家具（Sueet Mare））；已有消歧，保留。（配对：sueet-mare / sueet-mare-2）"}
+{"action": "keep", "keep_slug": "taliesin", "drop_slug": "", "reason": "公司/机构与其建筑、产品等作品为不同对象（塔利埃森（Taliesin） / 塔里埃森（Taliesin））；已有消歧，保留。（配对：taliesin / taliesin-3）"}
+{"action": "keep", "keep_slug": "baroque", "drop_slug": "", "reason": "风格/运动与历史时期为不同对象（巴罗克风格（Baroque） / 巴洛克（Baroque））；已有消歧，保留。（配对：baroque / baroque-2）"}
+{"action": "keep", "keep_slug": "art-nouveau", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（新艺术运动（Art Nouveau） / 《新艺术》（Art Nouveau））；已有消歧，保留。（配对：art-nouveau / art-nouveau-2）"}
+{"action": "keep", "keep_slug": "international-style", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（国际风格（International Style） / 《国际风格》（International Style））；已有消歧，保留。（配对：international-style / international-style-2）"}
+{"action": "merge", "keep_slug": "avant-garde", "drop_slug": "avant-garde-2", "reason": "同一概念：先锋派/前卫（the avant-garde）。movement 卡给出术语起源与运动影响，3 来源；term 卡 3 条来源且描述为“1967 年重复 1917 年姿态”，未形成独立义项。按 movement/term 主类口径保留 movement，删除 term。"}
+{"action": "merge", "keep_slug": "high-tech-3", "drop_slug": "high-tech-style", "reason": "同一风格：高科技风格（High Tech / high-tech style）。movement 卡 4 来源、已含“high-tech style”别名（第39篇），term 卡仅 1 来源且同出第39篇。保留 movement，删除 term。"}
+{"action": "keep", "keep_slug": "postmodernism", "drop_slug": "", "reason": "A=后现代主义（movement，设计运动/风格），B=后现代主义/解构主义（term，史学/知识论思潮）。设计运动义与理论思潮义不同；已有双向消歧，保留。（配对：postmodernism / postmodernism-2）"}
+{"action": "keep", "keep_slug": "renaissance", "drop_slug": "", "reason": "风格/运动与历史时期为不同对象（文艺复兴时期（Renaissance） / 文艺复兴式（Renaissance））；已有消歧，保留。（配对：renaissance / renaissance-2）"}
+{"action": "keep", "keep_slug": "eva-plau", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（艾蒙娅·布罗（Eva Plau） / 大智浩邀在日开办色彩感觉研究讲习会（Eva Plau））；已有消歧，保留。（配对：eva-plau / eva-plau-2）"}
+{"action": "keep", "keep_slug": "frank-sander", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（弗兰克·桑德（Frank Sander） / 明志工专演讲（Frank Sander））；已有消歧，保留。（配对：frank-sander / frank-sander-2）"}
+{"action": "keep", "keep_slug": "conde-nast", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（康泰·纳仕（Condé Nast） / 康泰纳仕出版集团（Condé Nast））；已有消歧，保留。（配对：conde-nast / conde-nast-2）"}
+{"action": "keep", "keep_slug": "franz-schneider", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（弗朗茨·施耐德（Franz Schneider） / 弗兰茨·施奈德公司（Franz Schneider））；已有消歧，保留。（配对：franz-schneider / franz-schneider-2）"}
+{"action": "keep", "keep_slug": "george-edmund-street", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（乔治·斯特里特（George Edmund Street） / 乔治·斯特里特设计事务所（George Edmund Street））；已有消歧，保留。（配对：george-edmund-street / george-edmund-street-2）"}
+{"action": "keep", "keep_slug": "henry-kaiser", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（亨利·凯泽（Henry Kaiser） / 亨利·凯泽工程公司（Henry Kaiser））；已有消歧，保留。（配对：henry-kaiser / henry-kaiser-2）"}
+{"action": "keep", "keep_slug": "john-hutchison", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（约翰·饭奇逊（John Hutchison） / 约翰·饭奇逊建筑事务所（John Hutchison））；已有消歧，保留。（配对：john-hutchison / john-hutchison-2）"}
+{"action": "keep", "keep_slug": "pininfarina", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（平尼法利纳（Pininfarina） / 皮尼尼法里纳（Pininfarina））；已有消歧，保留。（配对：pininfarina / pininfarina-2）"}
+{"action": "keep", "keep_slug": "walls", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（华尔·吉培尔（Walls） / 华尔·吉培尔建筑事务所（Walls））；已有消歧，保留。（配对：walls / walls-2）"}
+{"action": "keep", "keep_slug": "lyonel-feininger", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（里昂·费宁格（Lyonel Feininger） / 《费宁格》（Lyonel Feininger））；已有消歧，保留。（配对：lyonel-feininger / lyonel-feininger-2）"}
+{"action": "keep", "keep_slug": "moholy-nagy", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（莫霍利-纳吉（Moholy-Nagy） / 《新视觉》（Moholy-Nagy））；已有消歧，保留。（配对：moholy-nagy / moholy-nagy-4）"}
+{"action": "keep", "keep_slug": "gombrich", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（E.H.贡布里希（Gombrich） / 圖 9 貢布里希「黑格爾體系」車輪圖式（Gombrich））；已有消歧，保留。（配对：gombrich / gombrich-2）"}
+{"action": "keep", "keep_slug": "jean-dupas", "drop_slug": "", "reason": "人物与以其命名的机构/作品/事件/出版物为不同对象（让·杜巴斯（Jean Dupas） / 1928 年两张法国海报（Jean Dupas））；已有消歧，保留。（配对：jean-dupas / jean-dupas-2）"}
+{"action": "keep", "keep_slug": "p-h", "drop_slug": "", "reason": "A=P H 莱文（person），B=PH4-3 台灯（work）。人名缩写与台灯型号偶然同形，不是同一对象；已有消歧，保留。（配对：p-h / ph）"}
+{"action": "keep", "keep_slug": "mit", "drop_slug": "", "reason": "地点与事件为不同对象（麻省理工学院（MIT） / 年设计思维研究会议（MIT））；已有消歧，保留。（配对：mit / mit-2）"}
+{"action": "merge", "keep_slug": "str-get", "drop_slug": "str-get-2", "reason": "同一对象：哥本哈根斯特鲁根步行街（Strøget）。place 与 infrastructure 卡同来源、同描述“哥本哈根主要步行街”，infrastructure 仅多“公共生活研究案例”一句。按街道主类保留 place，删除 infrastructure。"}
+{"action": "disambiguate", "keep_slug": "harvard-2", "drop_slug": "", "reason": "A=哈佛（place，大学城/所在地），B=哈佛大学（institution）。二者不同对象；但 A 的 disambiguation 指向不存在的 slug“harvard”，应改为 harvard-university，并与 B 双向确认。（配对：harvard-2 / harvard-university）"}
+{"action": "disambiguate", "keep_slug": "italy", "drop_slug": "", "reason": "A=意大利地区（place），B=意大利（polity，nation_state）。按 place/polity 分卡口径保留双卡；A 已指向 italy-2，B 无 disambiguation，需补政体侧消歧。（配对：italy / italy-2）"}
+{"action": "disambiguate", "keep_slug": "mexico", "drop_slug": "", "reason": "A=墨西哥地区（place），B=墨西哥（polity）。地理区域与政体不同层级，保留双卡；B 无 disambiguation，需补双向消歧。（配对：mexico / mexico-2）"}
+{"action": "disambiguate", "keep_slug": "prussia", "drop_slug": "", "reason": "A=普鲁士地区（place），B=普鲁士王国（polity）。区域与政体不同层级，保留双卡；B 无 disambiguation，需补双向消歧。（配对：prussia / prussia-2）"}
+{"action": "keep", "keep_slug": "switzerland", "drop_slug": "", "reason": "地理区域（place）与政体（polity）为不同层级对象（瑞士（Switzerland） / 瑞士联邦（Switzerland））；已有消歧，保留。（配对：switzerland / switzerland-2）"}
+{"action": "disambiguate", "keep_slug": "uganda", "drop_slug": "", "reason": "A=乌干达地区（place），B=乌干达（polity）。区域与政权不同层级，保留双卡；B 无 disambiguation，需补双向消歧。（配对：uganda / uganda-2）"}
+{"action": "keep", "keep_slug": "united-states", "drop_slug": "", "reason": "地理区域（place）与政体（polity）为不同层级对象（美国地区（United States region） / 美国（United States））；已有消歧，保留。（配对：united-states / united-states-2）"}
+{"action": "keep", "keep_slug": "ulm", "drop_slug": "", "reason": "刊物与地名/地点为不同对象（乌尔姆（Ulm） / 《乌尔姆》杂志（ulm））；已有消歧，保留。（配对：ulm / ulm-2）"}
+{"action": "merge", "keep_slug": "dessau-torten-2", "drop_slug": "dessau-torten", "reason": "同一对象：德绍-特尔滕工人住宅区。place 卡描述即该住宅区（“1926 年起标准化住宅建设”），work 卡补充格罗皮乌斯 1926-28、316 户；同来源。保留信息更完整的 work，删除 place。"}
+{"action": "merge", "keep_slug": "forbidden-city-2", "drop_slug": "forbidden-city", "reason": "同一对象：故宫/紫禁城（Forbidden City）建筑群。place 与 work 卡同来源；place 记“中国宫殿建筑代表”，work 记“北京城中央的宫殿建筑群”，实为同一建筑群。保留 work，删除 place。"}
+{"action": "disambiguate", "keep_slug": "ronchamp", "drop_slug": "", "reason": "A=朗香（place，教堂所在地），B=朗香教堂（work）。地点与建筑作品不同对象；两卡均无 disambiguation，需补双向消歧。（配对：ronchamp / ronchamp-chapel）"}
+{"action": "keep", "keep_slug": "weimar-republic", "drop_slug": "", "reason": "政体与时期为不同对象（魏玛共和国（Weimar Republic） / 魏玛共和国时期（Weimar Republic））；已有消歧，保留。（配对：weimar-republic / weimar-republic-2）"}
+{"action": "keep", "keep_slug": "ch37-polity-1081", "drop_slug": "", "reason": "A=联合王国（polity，nation_state），B=英国（place）。政体与地理区域分卡；A 已有指向 B 的消歧，B 的 disambiguation 仅写 place/polity，建议后续补全但当前可保留。（配对：ch37-polity-1081 / united-kingdom）"}
+{"action": "disambiguate", "keep_slug": "east-germany", "drop_slug": "", "reason": "A=民主德国（polity），B=东德地区（place）。政体与地理区域不同层级，保留双卡；B 的消歧指向不存在的 east-germany-2，应改为 east-germany；A 无消歧，需补双向。（配对：east-germany / east-germany-3）"}
+{"action": "disambiguate", "keep_slug": "soviet-union", "drop_slug": "", "reason": "A=苏联（polity），B=苏联地区（place）。政体与地理区域不同层级，保留双卡；A 无 disambiguation，B 已指向 soviet-union，需补政体侧消歧。（配对：soviet-union / soviet-union-2）"}
+{"action": "keep", "keep_slug": "west-germany", "drop_slug": "", "reason": "地理区域（place）与政体（polity）为不同层级对象（联邦德国（West Germany） / 西德（West Germany））；已有消歧，保留。（配对：west-germany / west-germany-2）"}
+{"action": "disambiguate", "keep_slug": "west-germany", "drop_slug": "", "reason": "A=联邦德国（polity），B=西德地区（place）。政体与地理区域不同层级，保留双卡；B 的 disambiguation 误指 west-germany-2（另一 place 卡），应改为 west-germany，并与 A 双向确认。（配对：west-germany / west-germany-3）"}
+{"action": "keep", "keep_slug": "u-s-s-r", "drop_slug": "", "reason": "两卡同名但指不同对象（苏联（U.S.S.R） / 建设中的苏联（USSR））；已有消歧，保留。（配对：u-s-s-r / ussr）"}
+{"action": "keep", "keep_slug": "design-method-2", "drop_slug": "", "reason": "方法概念与会议事件为不同对象（设计方法（design method） / “The Design Method”会议）；已有消歧，保留。（配对：design-method-2 / design-method-3）"}
+{"action": "keep", "keep_slug": "lecture", "drop_slug": "", "reason": "教学制度与演讲体裁为不同对象（讲座—研讨—辅导制（lecture, seminar and tutorial） / 演讲（lecture））；已有消歧，保留。（配对：lecture / lecture-2）"}
+{"action": "merge", "keep_slug": "ethnographic-techniques", "drop_slug": "ethnography", "reason": "同一方法：民族志（ethnography）。procedure 卡 aliases 直接含 ethnography，4 来源（含翁注重 2016），term 卡 3 来源同一文献且仅作“研究方法/知识体系”概述。按 procedure/term 主类口径保留 procedure，删除 term。"}
+{"action": "keep", "keep_slug": "construction", "drop_slug": "", "reason": "A=构筑/塑造（procedure，技术方式），B=《构成》（work，莫霍利-纳吉 1926 年蛋彩）。技法与画作不同对象；已有消歧，保留。（配对：construction / construction-2）"}
+{"action": "keep", "keep_slug": "computer", "drop_slug": "", "reason": "书与计算机为不同对象（《Computer》 / 计算机（computer））；已有消歧，保留。（配对：computer / computer-2）"}
+{"action": "keep", "keep_slug": "cetra-2", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《设计》杂志（CETRA） / 出版中华民国工业设计（CETRA））；已有消歧，保留。（配对：cetra-2 / cetra-3）"}
+{"action": "keep", "keep_slug": "conference-on-design-methods", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《Conference on Design Methods》 / 设计方法会议（Conference on Design Methods））；已有消歧，保留。（配对：conference-on-design-methods / conference-on-design-methods-2）"}
+{"action": "keep", "keep_slug": "design-and-culture", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《Design and Culture》 / 《Design and Culture》创刊）；已有消歧，保留。（配对：design-and-culture / design-and-culture-2）"}
+{"action": "keep", "keep_slug": "design-method", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《The Design Method》 / “The Design Method”会议）；已有消歧，保留。（配对：design-method / design-method-3）"}
+{"action": "keep", "keep_slug": "design-participation", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《设计参与》（Design Participation） / 1971 年\"设计参与\"国际会议（Design Participation））；已有消歧，保留。（配对：design-participation / design-participation-3）"}
+{"action": "keep", "keep_slug": "west", "drop_slug": "", "reason": "出版物（会议录/期刊/专著）与会议、创刊或改版事件为不同对象（《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》 / 创刊改版（West 86th St））；已有消歧，保留。（配对：west / west-2）"}
+{"action": "keep", "keep_slug": "house-style-manual", "drop_slug": "", "reason": "A=飞利浦 House Style Manual（publication，具体手册），B=设计手册（genre，体裁）。具体手册与体裁不同对象；已有消歧，保留。（配对：house-style-manual / house-style-manual-2）"}
+{"action": "keep", "keep_slug": "riba", "drop_slug": "", "reason": "出版物与机构为不同对象（《RIBA 杂志》（RIBA Journal） / 英国皇家建筑师学会（RIBA））；已有消歧，保留。（配对：riba / riba-2）"}
+{"action": "keep", "keep_slug": "total-design", "drop_slug": "", "reason": "出版物与机构为不同对象（《Total Design: Integrated Methods for Successful Product Engineering》 / “全部”设计事务所（Total Design））；已有消歧，保留。（配对：total-design / total-design-2）"}
+{"action": "keep", "keep_slug": "cultural-studies", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《文化研究》（Cultural Studies） / 文化研究（cultural studies））；已有消歧，保留。（配对：cultural-studies / cultural-studies-3）"}
+{"action": "keep", "keep_slug": "high-tech", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《高科技》（High Tech） / 高科技风格（High Tech））；已有消歧，保留。（配对：high-tech / high-tech-3）"}
+{"action": "keep", "keep_slug": "l-esprit-nouveau", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《新精神》（L'Esprit Nouveau） / 新精神运动（L'Esprit Nouveau））；已有消歧，保留。（配对：l-esprit-nouveau / l-esprit-nouveau-3）"}
+{"action": "keep", "keep_slug": "new-cultural-history", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《新文化史》（The New Cultural History） / 新文化史（new cultural history））；已有消歧，保留。（配对：new-cultural-history / new-cultural-history-2）"}
+{"action": "keep", "keep_slug": "post-modernism", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《后现代主义》（Post Modernism） / 后现代主义（postmodernism））；已有消歧，保留。（配对：post-modernism / postmodernism）"}
+{"action": "keep", "keep_slug": "retro", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《复古：复兴的文化》（Retro: The Culture of Revival） / 复古风格（retro））；已有消歧，保留。（配对：retro / retro-2）"}
+{"action": "keep", "keep_slug": "scandinavian-design", "drop_slug": "", "reason": "出版物与运动/风格为不同对象（《Scandinavian Design: Alternative Histories》 / 斯堪的纳维亚设计（Scandinavian design））；已有消歧，保留。（配对：scandinavian-design / scandinavian-design-2）"}
+{"action": "keep", "keep_slug": "past", "drop_slug": "", "reason": "书/报告与时期为不同对象（《Past, Present and Future: The Public Value of the Social Sciences and Humanities》 / 过去 15 年（past））；已有消歧，保留。（配对：past / past-2）"}
+{"action": "keep", "keep_slug": "west", "drop_slug": "", "reason": "刊物与地名/地点为不同对象（《West 86th St: A Journal of Decorative Arts, Design History, and Material Culture》 / 西方（West））；已有消歧，保留。（配对：west / west-3）"}
+{"action": "keep", "keep_slug": "design-method", "drop_slug": "", "reason": "书与方法/过程为不同对象（《The Design Method》 / 设计方法（design method））；已有消歧，保留。（配对：design-method / design-method-2）"}
+{"action": "merge", "keep_slug": "bauhausbucher-2", "drop_slug": "bauhausbucher", "reason": "同一对象：包豪斯丛书（Bauhausbücher）。publication 卡 sub_type 已是 publication_series，描述“丛书；正文只列总目”，与 series 卡“14 卷丛书系列”同来源同指。保留 series 主类，删除 publication。"}
+{"action": "keep", "keep_slug": "design-studies", "drop_slug": "", "reason": "A=《Design Studies》期刊（publication），B=“设计作为学科”系列论文（series）。期刊与系列论文不同对象；已有消歧，保留。（配对：design-studies / design-studies-2）"}
+{"action": "keep", "keep_slug": "philips-2", "drop_slug": "", "reason": "出版物与品牌/符号为不同对象（《飞利浦公司：设计的企业管理研究》（Philips） / 飞利浦品牌（Philips））；已有消歧，保留。（配对：philips-2 / philips-3）"}
+{"action": "keep", "keep_slug": "tupperware", "drop_slug": "", "reason": "出版物与品牌/符号为不同对象（《特百惠：1950 年代美国的塑料承诺》（Tupperware: the Promise of Plastic in 1950s America） / 特百惠（Tupperware））；已有消歧，保留。（配对：tupperware / tupperware-2）"}
+{"action": "keep", "keep_slug": "art-2", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《艺术》（Art） / 艺术（art））；已有消歧，保留双卡。（配对：art-2 / art-3）"}
+{"action": "keep", "keep_slug": "consumer-society", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《消费社会》（The Consumer Society: Myths and Structures） / 消费社会（consumer society））；已有消歧，保留双卡。（配对：consumer-society / consumer-society-2）"}
+{"action": "keep", "keep_slug": "consumption", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《消费、接受、趣味》（“Consumption, Reception, Taste”） / 消费（consumption））；已有消歧，保留双卡。（配对：consumption / consumption-2）"}
+{"action": "keep", "keep_slug": "cultural-biography-of-things", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《物的文化传记》（“The Cultural Biography of Things”） / 物的文化传记（cultural biography of things））；已有消歧，保留双卡。（配对：cultural-biography-of-things / cultural-biography-of-things-2）"}
+{"action": "keep", "keep_slug": "design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Design:Science:Method》 / 设计（design））；已有消歧，保留双卡。（配对：design / design-4）"}
+{"action": "keep", "keep_slug": "design-anthropology", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Design Anthropology: Object Culture in the 21st Century》 / 设计人类学（design anthropology））；已有消歧，保留双卡。（配对：design-anthropology / design-anthropology-2）"}
+{"action": "keep", "keep_slug": "design-cognition", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（克罗斯 2001b 章节（Design Cognition） / 设计认知（design cognition））；已有消歧，保留双卡。（配对：design-cognition / design-cognition-2）"}
+{"action": "keep", "keep_slug": "design-expertise", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《设计专长》（Design Expertise） / 设计专长（design expertise））；已有消歧，保留双卡。（配对：design-expertise / design-expertise-2）"}
+{"action": "keep", "keep_slug": "design-methods", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《设计方法：人类未来的种子》（Design Methods: Seeds of Human Futures） / 设计方法（design methods））；已有消歧，保留双卡。（配对：design-methods / design-methods-2）"}
+{"action": "keep", "keep_slug": "design-participation", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《设计参与》（Design Participation） / 设计参与（design participation））；已有消歧，保留双卡。（配对：design-participation / design-participation-2）"}
+{"action": "keep", "keep_slug": "design-science", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Design Science》 / 设计科学（design science））；已有消歧，保留双卡。（配对：design-science / design-science-2）"}
+{"action": "keep", "keep_slug": "design-studies", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Design Studies》 / 设计学（design studies））；已有消歧，保留双卡。（配对：design-studies / design-studies-3）"}
+{"action": "keep", "keep_slug": "encoding", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《编码，解码》（“Encoding, Decoding”） / 编码/解码（encoding/decoding））；已有消歧，保留双卡。（配对：encoding / encoding-2）"}
+{"action": "keep", "keep_slug": "engineering-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Engineering Design》 / 工程设计（engineering design））；已有消歧，保留双卡。（配对：engineering-design / engineering-design-2）"}
+{"action": "keep", "keep_slug": "epistemologies-of-the-south", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《南方认识论》（Epistemologies of the South） / 南方认识论（epistemologies of the South））；已有消歧，保留双卡。（配对：epistemologies-of-the-south / epistemologies-of-the-south-2）"}
+{"action": "keep", "keep_slug": "form", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（〈FORM/female FOLLOWS FUNCTION/male: Feminist Critiques of Design〉 / 形式（Form））；已有消歧，保留双卡。（配对：form / form-2）"}
+{"action": "keep", "keep_slug": "gender", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Gender, Taste and Material Culture in Britain and North America, 1700-1830》 / 社会性别（gender））；已有消歧，保留双卡。（配对：gender / gender-2）"}
+{"action": "keep", "keep_slug": "grammar-of-ornament-2", "drop_slug": "", "reason": "A=《装饰法则》（publication，琼斯 1856 年著作），B=装饰规则（term，原则）。著作与从中提炼的原则不同对象；已有消歧，保留。（配对：grammar-of-ornament-2 / grammar-of-ornament-principle）"}
+{"action": "keep", "keep_slug": "graphic-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Graphic Design: A New History》 / 平面设计（graphic design））；已有消歧，保留双卡。（配对：graphic-design / graphic-design-2）"}
+{"action": "keep", "keep_slug": "high-tech", "drop_slug": "", "reason": "A=《高科技》著作（publication），B=高技派（term）。著作与概念不同对象；B 已并入 movement high-tech-3，合并后应视为 publication 与 movement 的区分，保留。（配对：high-tech / high-tech-2）"}
+{"action": "keep", "keep_slug": "industrial-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《工业设计》（Industrial Design） / 工业设计（industrial design））；已有消歧，保留双卡。（配对：industrial-design / industrial-design-2）"}
+{"action": "keep", "keep_slug": "l-esprit-nouveau", "drop_slug": "", "reason": "A=《新精神》期刊（publication），B=新精神（term）。期刊与运动概念不同对象；B 已并入 movement l-esprit-nouveau-3，合并后应视为 publication 与 movement 的区分，保留。（配对：l-esprit-nouveau / l-esprit-nouveau-2）"}
+{"action": "keep", "keep_slug": "machine-art", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《机械艺术》（Machine Art） / 机器艺术（machine art））；已有消歧，保留双卡。（配对：machine-art / machine-art-2）"}
+{"action": "keep", "keep_slug": "non-material-society", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《非物质社会——后工业世界的设计、文化与技术》（Non-Material Society） / 非物质社会 / 非物质性（non-material society））；已有消歧，保留双卡。（配对：non-material-society / non-material-society-2）"}
+{"action": "keep", "keep_slug": "post-modernism", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《后现代主义》（Post Modernism） / 后现代主义/解构主义（postmodernism））；已有消歧，保留双卡。（配对：post-modernism / postmodernism-2）"}
+{"action": "keep", "keep_slug": "product-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《产品设计：基础与方法》（Product Design: Fundamentals and Methods） / 产品造型（product design））；已有消歧，保留双卡。（配对：product-design / product-design-2）"}
+{"action": "keep", "keep_slug": "public-sphere", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《公共领域》（“The Public Sphere”） / 公共领域（public sphere））；已有消歧，保留双卡。（配对：public-sphere / public-sphere-2）"}
+{"action": "keep", "keep_slug": "sciences-of-the-artificial", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《The Sciences of the Artificial》 / 人工科学（sciences of the artificial））；已有消歧，保留双卡。（配对：sciences-of-the-artificial / sciences-of-the-artificial-2）"}
+{"action": "keep", "keep_slug": "total-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（《Total Design: Integrated Methods for Successful Product Engineering》 / 全方位设计（total design））；已有消歧，保留双卡。（配对：total-design / total-design-3）"}
+{"action": "keep", "keep_slug": "visual-culture", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（〈Visual Culture, Art History and the Humanities〉 / 视觉文化（visual culture））；已有消歧，保留双卡。（配对：visual-culture / visual-culture-2）"}
+{"action": "keep", "keep_slug": "documenta", "drop_slug": "", "reason": "A=文件大展（series，展览系列），B=1955 年首届文件展（event）。系列与首届事件不同对象；已有消歧，保留。（配对：documenta / documenta-2）"}
+{"action": "keep", "keep_slug": "design-studies-2", "drop_slug": "", "reason": "A=设计作为学科系列论文（series），B=设计学（term，学科）。系列论文与学科不同对象；已有消歧，保留。（配对：design-studies-2 / design-studies-3）"}
+{"action": "keep", "keep_slug": "automobile", "drop_slug": "", "reason": "A=汽车（term，vehicle_type），B=汽车（device，vehicle）。类型名与器物为上下位不同对象，按“类型名与具体型号分离”保留双卡；已有消歧。（配对：automobile / automobile-2）"}
+{"action": "keep", "keep_slug": "karakuri", "drop_slug": "", "reason": "A=自动装置（term，技术类），B=司茶木偶（device，具体自动装置）。技术类与具体器物为上下位不同对象；已有消歧，保留。（配对：karakuri / karakuri-2）"}
+{"action": "keep", "keep_slug": "micro-processor", "drop_slug": "", "reason": "A=微型处理机（term，技术），B=微处理器（device，机器）。技术与器件上下位不同对象；已有消歧，保留。（配对：micro-processor / microprocessor）"}
+{"action": "keep", "keep_slug": "radio", "drop_slug": "", "reason": "A=广播（term，媒介），B=收音机（device，接收终端）。媒介与接收设备不同对象；已有消歧，保留。（配对：radio / radio-2）"}
+{"action": "keep", "keep_slug": "degenerate-art", "drop_slug": "", "reason": "A=堕落艺术（term，纳粹艺术标签），B=黑画展（event，颓废艺术展）。标签概念与展览事件不同对象；已有消歧，保留。（配对：degenerate-art / degenerate-art-2）"}
+{"action": "keep", "keep_slug": "design-participation-2", "drop_slug": "", "reason": "A=设计参与（term，概念），B=1971 年“设计参与”国际会议（event）。概念与会议不同对象；已有消歧，保留。（配对：design-participation-2 / design-participation-3）"}
+{"action": "keep", "keep_slug": "new-deal", "drop_slug": "", "reason": "A=新政（term，政策），B=1933 年罗斯福新政启动（event）。政策与启动事件不同对象；已有消歧，保留。（配对：new-deal / new-deal-2）"}
+{"action": "keep", "keep_slug": "noten", "drop_slug": "", "reason": "A=诺滕年度展览（term，展览系列），B=诺滕年度展览创办（event）。系列/类型与创办事件不同对象；已有消歧，保留。（配对：noten / noten-2）"}
+{"action": "merge", "keep_slug": "high-tech-3", "drop_slug": "high-tech-2", "reason": "同一风格：高技派/高科技风格（High-Tech / High Tech）。term 卡 1 来源、描述“材料利用与视觉形象”；movement 卡 4 来源、以裸露技术特征为标志，二者为同一风格的异名。并入 movement high-tech-3，删除 term high-tech-2。"}
+{"action": "merge", "keep_slug": "l-esprit-nouveau-3", "drop_slug": "l-esprit-nouveau-2", "reason": "同一运动/概念：新精神（L'Esprit Nouveau）。term 卡描述“继承立体派、推崇机械产品形式的运动”，movement 卡记柯布西耶与奥泽方发起，同指。保留 movement，删除 term。"}
+{"action": "merge", "keep_slug": "machine-aesthetics-2", "drop_slug": "machine-aesthetics", "reason": "同一概念：机器美学（machine aesthetic / machine aesthetics）。term 卡 6 来源、movement 卡 3 来源，描述均为以机器形式与逻辑为美，term 无独立义项。按 movement/term 主类口径保留 movement，删除 term。"}
+{"action": "merge", "keep_slug": "photogram", "drop_slug": "photogram-2", "reason": "同一技法：物影照片（photogram）。term 卡记“无相机曝光成像技法/门类”，procedure 卡记“不用相机直接曝光成像”，同指。保留 term（已有对 work 的消歧），删除 procedure。"}
+{"action": "keep", "keep_slug": "architecture", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（建筑学（architecture） / 《建筑：19 与 20 世纪》（Architecture））；已有消歧，保留双卡。（配对：architecture / architecture-2）"}
+{"action": "keep", "keep_slug": "cult-object", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（邪典物（cult object） / 《热门主题》（Cult Object））；已有消歧，保留双卡。（配对：cult-object / cult-object-2）"}
+{"action": "keep", "keep_slug": "culture-of-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（设计文化（culture of design） / 《设计的文化》（culture of design））；已有消歧，保留双卡。（配对：culture-of-design / culture-of-design-2）"}
+{"action": "keep", "keep_slug": "design-management", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（设计管理（design management） / 《设计管理》杂志（Design Management））；已有消歧，保留双卡。（配对：design-management / design-management-3）"}
+{"action": "keep", "keep_slug": "history-of-design", "drop_slug": "", "reason": "出版物（书/刊/论文）与概念为不同对象（设计的历史（history of design） / 《設計史》（History of Design））；已有消歧，保留双卡。（配对：history-of-design / history-of-design-2）"}
+{"action": "merge", "keep_slug": "bauhaus-dances-2", "drop_slug": "bauhaus-dances", "reason": "同一活动：包豪斯舞会/舞蹈（Bauhaus dances）。term 卡 sub_type event_type、描述“包豪斯社群舞蹈/舞会文化”；series 卡 2 来源、描述“定期舞会与舞蹈活动系列”，同来源同指。保留 series，删除 term。"}
+{"action": "merge", "keep_slug": "kite-festival-2", "drop_slug": "kite-festival", "reason": "同一活动：包豪斯风筝节。term 卡描述“包豪斯年度风筝活动”，series 卡描述“包豪斯年度风筝节系列”，同来源同指。保留 series，删除 term。"}
+{"action": "keep", "keep_slug": "abstraction", "drop_slug": "", "reason": "A=抽象（term，沃林格概念），B=《抽象》（work，拜耳 1928 年画作）。概念与同名画作不同对象；已有消歧，保留。（配对：abstraction / abstraction-2）"}
+{"action": "keep", "keep_slug": "monument", "drop_slug": "", "reason": "A=纪念碑（term，建筑类型），B=《纪念碑》（work，格罗皮乌斯 1921 年混凝土纪念碑）。类型与具体作品不同对象；已有消歧，保留。（配对：monument / monument-2）"}
+{"action": "keep", "keep_slug": "baltars", "drop_slug": "", "reason": "A=现代陶瓷茶具与盘子（work），B=瓷器车间创建（event）。产品与车间创建事件不同对象；已有消歧，保留。（配对：baltars / baltars-2）"}
+{"action": "merge", "keep_slug": "bk", "drop_slug": "bk-2", "reason": "同一对象：BK-651 型公共交通汽车。work 卡记产品，event 卡记“1963 年贾延良设计、郑可指导”的设计事件，描述与来源完全相同，实为一物。保留 work，删除 event。"}
+{"action": "merge", "keep_slug": "house", "drop_slug": "house-2", "reason": "同一对象：“阿姆霍恩”实验住宅。work 卡记 1923 年魏玛展览实验住宅及建造陈设，event 卡仅记“建成”，同来源同指。保留 work，删除 event。"}
+{"action": "keep", "keep_slug": "walsh-st-house", "drop_slug": "", "reason": "A=沃尔什街住宅（work），B=墨尔本 Walsh St House 研讨会（event）。住宅与在其地举办的研讨会不同对象；已有消歧，保留。（配对：walsh-st-house / walsh-st-house-2）"}
+{"action": "keep", "keep_slug": "poster", "drop_slug": "", "reason": "A=摄影蒙太奇海报（work，具体作品），B=海报（genre，体裁）。具体作品与体裁不同对象；已有消歧，保留。（配对：poster / poster-2）"}
+{"action": "keep", "keep_slug": "ocr", "drop_slug": "", "reason": "A=巴特衣神庙（work，OCR 为原文缩写/OCR 噪声），B=国立台湾工艺研究发展中心（institution）。神庙与台湾工艺机构缩写偶然同形；已有消歧，保留。（配对：ocr / ocr-2）"}
+{"action": "keep", "keep_slug": "rosenthal", "drop_slug": "", "reason": "A=罗维 2000 系列餐具（work），B=罗森塔尔（institution，瓷器公司）。产品线与公司不同对象；已有消歧，保留。（配对：rosenthal / rosenthal-2）"}
+{"action": "keep", "keep_slug": "weimar-bauhaus", "drop_slug": "", "reason": "A=魏玛包豪斯校长室（work，室内），B=魏玛包豪斯时期（period）。室内作品与历史阶段不同对象；已有消歧，保留。（配对：weimar-bauhaus / weimar-bauhaus-2）"}
+{"action": "keep", "keep_slug": "lucky-strike", "drop_slug": "", "reason": "A=幸运香烟包装（work），B=鲁基·斯特里克（person，原文作人名）。包装与人物不同对象；已有消歧，保留。（配对：lucky-strike / lucky-strike-2）"}
+{"action": "disambiguate", "keep_slug": "ocr", "drop_slug": "", "reason": "A=巴特衣神庙（work，OCR 为原文缩写/OCR 噪声），B=沃尔特·格罗皮乌斯（person）。B 的 alias“OCR”来自“沃尔特·格罗（OCR 截断）”，与神庙无关，不是同一对象。B 无 disambiguation，需补注并清理 alias。（配对：ocr / walter-gropius）"}
+{"action": "keep", "keep_slug": "white-house", "drop_slug": "", "reason": "A=白宫（work），B=D. 怀特豪斯（person）。建筑与人物姓氏偶然同形；已有消歧，保留。（配对：white-house / whitehouse）"}
+{"action": "keep", "keep_slug": "photo-gram", "drop_slug": "", "reason": "A=物影照片（work，莫霍利-纳吉 1923 年具体照片），B=物影照片制作（procedure）。具体照片与技法不同对象；procedure 已并入 term photogram，合并后为 work 与 term 的区分，保留。（配对：photo-gram / photogram-2）"}
+{"action": "keep", "keep_slug": "tempera", "drop_slug": "", "reason": "A=《蛋彩》（work，沙温斯基 1926 年画作），B=蛋彩/酪素/矿物颜料（procedure，颜料体系）。画作与颜料技法不同对象；已有消歧，保留。（配对：tempera / tempera-2）"}
+{"action": "keep", "keep_slug": "bauhaus-light", "drop_slug": "", "reason": "两卡同名但指不同对象（包豪斯灯（Bauhaus-Light） / 《尤克尔与瓦根费尔德的包豪斯灯》（The Bauhaus-Light…））；已有消歧，保留。（配对：bauhaus-light / bauhaus-light-2）"}
+{"action": "keep", "keep_slug": "dekorative-schrift", "drop_slug": "", "reason": "A=艾克曼字体手册封面（work），B=艾克曼字体手册（publication）。封面作品与手册不同对象；已有消歧，保留。（配对：dekorative-schrift / dekorative-schrift-2）"}
+{"action": "keep", "keep_slug": "eames-lounge-chair", "drop_slug": "", "reason": "两卡同名但指不同对象（伊姆斯躺椅（Eames Lounge Chair） / 《伊姆斯躺椅：现代设计图标》（The Eames Lounge Chair））；已有消歧，保留。（配对：eames-lounge-chair / eames-lounge-chair-2）"}
+{"action": "keep", "keep_slug": "olivetti-2", "drop_slug": "", "reason": "两卡同名但指不同对象（奥利弗蒂打字机（Olivetti） / 《奥里维蒂》（Olivetti））；已有消歧，保留。（配对：olivetti-2 / olivetti-3）"}
+{"action": "keep", "keep_slug": "special-bauhaus-number-of-junge-menschen", "drop_slug": "", "reason": "A=《Junge Menschen》特刊标题页（work），B=《青年人类》包豪斯特刊（publication）。标题页作品与特刊不同对象；已有消歧，保留。（配对：special-bauhaus-number-of-junge-menschen / special-bauhaus-number-of-junge-menschen-2）"}
+{"action": "keep", "keep_slug": "taurus", "drop_slug": "", "reason": "两卡同名但指不同对象（陶纳斯（Taurus） / 《金牛——挽救了福特公司的汽车的开发制造》（Taurus））；已有消歧，保留。（配对：taurus / taurus-2）"}
+{"action": "keep", "keep_slug": "helvetica", "drop_slug": "", "reason": "A=赫维提卡体（work，字体设计），B=赫维提卡体标志性字体形象（symbol）。字体设计与符号化形象不同对象；已有消歧，保留。（配对：helvetica / helvetica-2）"}
+{"action": "keep", "keep_slug": "composition", "drop_slug": "", "reason": "A=《构成 307 修改版》（work，康定斯基 1925 年油画），B=构成（term，形式课程概念）。画作与概念不同对象；已有消歧，保留。（配对：composition / composition-2）"}
+{"action": "keep", "keep_slug": "photo-gram", "drop_slug": "", "reason": "A=物影照片（work，具体照片），B=物影照片（term，技法/门类）。具体作品与技法不同对象；已有消歧，保留。（配对：photo-gram / photogram）"}
+{"action": "merge", "keep_slug": "universal-type", "drop_slug": "universal-type-2", "reason": "同一对象：拜耳 1925/1928 年通用字体（Universal type）。work 卡记具体字体设计，term 卡“由少量弧线、角度、直线构成的字体体系”同来源（MoMA 1938）且即指该字体。保留 work，删除 term。"}

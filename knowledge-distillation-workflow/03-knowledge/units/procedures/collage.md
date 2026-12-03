@@ -25,13 +25,13 @@ sources:
     chapter_id: ch18-avant-garde
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-29'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -46,6 +46,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
 - 拼贴（ch18-procedure-122）
 - ch18-procedure-122
+disambiguation: A=一般拼贴技法（把实物粘贴到画布），B=后现代主义处理历史装饰的“历史动机拼贴”设计方法，属不同 procedure。两卡均无 disambiguation，需补。（配对：collage / collage-2）
 ---
 
 ## 描述

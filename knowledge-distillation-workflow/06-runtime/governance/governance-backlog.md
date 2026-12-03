@@ -1,14 +1,16 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-03 19:08
+> Snapshot: 2026-12-03 20:48
 > Structural health: 93/130
-> Knowledge units: 13830
+> Knowledge units: 13797
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
 
-No active items.
+| ID | Issue | Scope | Status |
+|---|---|---|---|
+| P0-RULE-DRIFT | active rules differ from repository facts | 1 findings | open |
 
 ## System defects - P1
 
@@ -27,7 +29,7 @@ No active items.
 | P1-TRANSLATION-PUBLICATIONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: publications.language_original | 4 missing | open |
 | P1-TRANSLATION-PUBLICATIONS-NAME_ZH | translation field coverage incomplete: publications.name_zh | 4 missing | open |
 | P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 14 missing | open |
-| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 1926 missing | open |
+| P1-TRANSLATION-TERMS-LANGUAGE_ORIGINAL | translation field coverage incomplete: terms.language_original | 1916 missing | open |
 | P1-TRANSLATION-TERMS-NAME_ZH | translation field coverage incomplete: terms.name_zh | 14 missing | open |
 | P1-TRANSLATION-TERMS-TRANSLATION_STATUS | translation field coverage incomplete: terms.translation_status | 14 missing | open |
 | P1-DATAFLOW | source-to-processing dataflow is incomplete | 6 findings | open |
@@ -37,16 +39,16 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P2-CONTENT-TITLE | title format issue | 550 findings | open |
-| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 162 findings | open |
+| P2-CONTENT-TITLE | title format issue | 546 findings | open |
+| P2-CONTENT-CROSS | cross-type same-name object needs disambiguation | 152 findings | open |
 | P2-RUNTIME-EPHEMERAL | ephemeral runtime residue remains | 1 files | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 10998 | research_debt |
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 13830 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 10969 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 13797 | research_debt |
 | RD-LOW_CONFIDENCE_UNITS | knowledge units with low confidence | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)

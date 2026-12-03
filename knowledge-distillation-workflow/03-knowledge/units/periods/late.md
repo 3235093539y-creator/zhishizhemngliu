@@ -32,13 +32,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -50,7 +50,7 @@ topic_memberships:
 relations: []
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
-disambiguation: 同名缩写/字段相近：本卡为 19 世纪末（late 19th century）；与同组 late-2（1980 年代末（late 1980s）） 不是同一对象。
+disambiguation: 同名缩写/字段相近：本卡为 19 世纪末（late 19th century）；与同组 late-2（1980 年代末（late 1980s）） 不是同一对象。 A=19 世纪末，B=20 世纪末，是两个不同时段。A 现有 disambiguation 只区分 late-2（1980 年代末），未区分 late-3；B 无消歧，需补。（配对：late / late-3）
 aliases:
 - 19 世纪下半叶（late）
 - late 19th century

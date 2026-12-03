@@ -15,6 +15,7 @@ tags:
 - 第31篇
 - 第32篇
 - 第63篇
+- 第46篇
 sources:
 - citation: Grace Lees-Maffei and D. J. Huppatz, "Why Design History? A Multi-National Perspective on the State and Purpose of the Field," Arts and Humanities in Higher Education 12, no. 3 (2013).，设计史何为：多国视角下的学科现状与目的（Why Design History - A Multi-National
     Perspective）。
@@ -80,14 +81,21 @@ sources:
     source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
+- citation: 李砚祖编著：《外国设计艺术经典论著选读》下册，北京：清华大学出版社，2006。，李砚祖《外国设计艺术经典论著选读》下册。
+  location: 李砚祖《外国设计艺术经典论著选读》下册（行 700-700）
+  evidence_ref:
+    doc_id: 2006-li-yanzu-foreign-design-classics-vol2
+    source_file: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md
+    chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
+    chunk_id: null
 created: '2026-11-17'
 updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 9
+source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -108,11 +116,12 @@ aliases:
 - 2006-li-yanzu-foreign-design-classics-vol1-institution-154
 - 乌尔姆造型学院（Ulm School of Design）
 - Ulm School of Design
+- 乌尔姆艺术造型大学（Ulm School of Design）
 ---
 
 ## 描述
 
-毕尔 1951—1956 年任建筑和产品设计系主任；该校创始人之一
+包豪斯关闭二十年后继承其衣钵
 
 ## 核心内容
 
@@ -134,6 +143,26 @@ aliases:
 - **章节**: 第3篇 产品造型设计
 - **原文别名**: Ulm School of Design
 - **章节**: 第63篇 设计与理论——两种对立的观点
+- **原文别名**: Hfg Ulm；Ulm
+- **报告判定**: institution（design_school）
+- **来源**: 正文 L23
+- **原文别名**: Hfg Ulm；Ulm
+- **报告判定**: institution（design_school）
+- **来源**: 正文 L23
+- **类型**: institution
+- **章节**: 第3篇 产品造型设计
+- **原文别名**: Hfg Ulm；Ulm
+- **报告判定**: institution（design_school）
+- **来源**: 正文 L23
+- **原文别名**: Hfg Ulm；Ulm
+- **报告判定**: institution（design_school）
+- **来源**: 正文 L23
+- **类型**: institution
+- **章节**: 第3篇 产品造型设计
+- **原文别名**: Ulm School of Design
+- **章节**: 第63篇 设计与理论——两种对立的观点
+- **原文别名**: Ulm School of Design（原文“乌尔姆的艺术造型大学”）
+- **章节**: 第46篇 什么是“好的设计”与如何表现今天
 
 ## 在层级体系中的位置
 

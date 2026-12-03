@@ -11,6 +11,8 @@ tags:
 - research_method
 - 第6章
 - fieldwork／research_method
+- term
+- method
 sources:
 - citation: Grace Lees-Maffei, "The Production-Consumption-Mediation Paradigm," Journal of Design History 22, no. 4 (2009).，生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）。
   location: 生产—消费—中介范式（The Production-Consumption-Mediation Paradigm）（行 119-119）
@@ -41,14 +43,21 @@ sources:
     source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
+- citation: 翁注重（2016）。〈从设计史跨界书写探究设计文化研究〉。《设计学报》21(4)，45–60。，從設計史跨界書寫探究設計文化研究。
+  location: 從設計史跨界書寫探究設計文化研究（行 84-84）
+  evidence_ref:
+    doc_id: 2016-weng-zhuzhong-design-culture
+    source_file: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md
+    chapter_id: 2016-weng-zhuzhong-design-culture
+    chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
-source_count: 4
+source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -63,11 +72,15 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 aliases:
 - 民族志方法（ethnography）
 - ethnography
+- 民族志（ethnography）
+term_original: ethnography
+name_zh: 民族志
+translation_status: source_established
 ---
 
 ## 描述
 
-人类学田野方法；被倡议用于设计史
+研究方法/知识体系
 
 ## 核心内容
 
@@ -80,6 +93,17 @@ aliases:
 - **原文别名**: ethnography；ethnographic
 - **报告判定**: procedure（research_method）
 - **来源**: 正文 L31
+- **原文别名**: anthropological and ethnographic techniques
+- **报告判定**: procedure（design_method）
+- **来源**: 正文 L119
+- **原文别名**: anthropological and ethnographic techniques
+- **报告判定**: procedure（design_method）
+- **来源**: 正文 L119
+- **原文别名**: ethnography；ethnographic
+- **报告判定**: procedure（research_method）
+- **来源**: 正文 L31
+- **报告判定**: term（method）
+- **章节**: 第6章 從設計史跨界書寫探究設計文化研究
 
 ## 在层级体系中的位置
 

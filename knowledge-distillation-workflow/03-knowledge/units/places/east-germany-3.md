@@ -25,13 +25,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-03'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -50,7 +50,7 @@ aliases:
 - 东德（East Germany）
 - 民主德国（East Germany）
 - East Germany (region)
-disambiguation: 同名异指：本卡为东德地理区域；政体见 east-germany-2。
+disambiguation: 本卡为东德地理区域（place）；东德政体见 east-germany，二者不是同一对象。
 ---
 
 ## 描述

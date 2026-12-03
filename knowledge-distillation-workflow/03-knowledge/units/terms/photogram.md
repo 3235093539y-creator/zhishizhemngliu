@@ -7,6 +7,7 @@ tags:
 - 第3章
 - term
 - graphic_technique
+- procedure
 sources:
 - citation: 'Herbert Bayer, Walter Gropius, and Ise Gropius (eds.), Bauhaus 1919–1928, New York: Museum of Modern Art, 1938.，Bauhaus 1919–1928 (MoMA, 1938)。'
   location: Bauhaus 1919–1928 (MoMA, 1938)（行 2825-2825）
@@ -16,13 +17,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,17 +39,24 @@ term_original: photogram
 name_zh: 物影照片
 translation_status: source_established
 disambiguation: 同名异指：本卡为 物影照片（photogram）；同组另有 photo-gram（物影照片（Photo-gram）），不是同一对象。
+aliases:
+- 物影照片制作（photogram）
+- photogram
 ---
 
 ## 描述
 
-无相机曝光成像技法/门类
+不用相机直接曝光成像
 
 ## 核心内容
 
 - **原文别名**: photogram、exposure without a camera
 - **报告判定**: term（graphic_technique）
 - **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **原文别名**: photogram、exposure without a camera
+- **报告判定**: term（graphic_technique）
+- **章节**: 第3章 Bauhaus 1919–1928 (MoMA, 1938)
+- **报告判定**: procedure（graphic_technique）
 
 ## 在层级体系中的位置
 
