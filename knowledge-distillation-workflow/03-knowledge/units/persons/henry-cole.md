@@ -77,13 +77,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 9
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -123,6 +123,14 @@ relations:
   relation_type: associated_person
   note: 雇用森佩尔任教并吸收其博物馆主张
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: ../persons/gottfried-semper.md
+  relation_type: influenced_by
+  note: 反向：原文以“促使……的原因”指出森佩尔的博物馆主张影响了科尔的建馆决定；因带“很可能”推测语气，降为 tier2。
+  evidence: 森佩尔提出公众品位最有可能通过建立包含各个时期作品的装饰艺术博物馆来提升，这很可能是促使亨利·科尔建立产品博物馆（Museum of Manufactures）和之后南肯辛顿博物馆的原因。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md#L91-L91
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Henry Cole
 language_original: en
@@ -156,6 +164,7 @@ translation_status: source_established
 - [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（相关人物：展览委员会首要推动人，展后声望巩固）
 - [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（所创作：建成产品博物馆，1857年改称南肯辛顿博物馆）
 - [戈特弗里德·森佩尔（Gottfried Semper）](../persons/gottfried-semper.md)（相关人物：雇用森佩尔任教并吸收其博物馆主张）
+- [gottfried-semper](../persons/gottfried-semper.md)（influenced_by：反向：原文以“促使……的原因”指出森佩尔的博物馆主张影响了科尔的建馆决定；因带“很可能”推测语气，降为 tier2。）
 
 ## 验证状态
 

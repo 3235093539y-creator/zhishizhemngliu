@@ -54,13 +54,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -69,7 +69,15 @@ role_in_theme: key_work
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_work
-relations: []
+relations:
+- target: ../persons/corbusier.md
+  relation_type: created_by
+  note: 萨瓦公寓 → 勒·柯布西耶：原文所有格“Corbusier’s Villa Savoye”明确设计者。
+  evidence: Corbusier’s Villa Savoye
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L2287-L2287
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Villa Savoye
@@ -98,6 +106,7 @@ name_zh: 萨瓦公寓
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [corbusier](../persons/corbusier.md)（created_by：萨瓦公寓 → 勒·柯布西耶：原文所有格“Corbusier’s Villa Savoye”明确设计者。）
 
 ## 验证状态
 

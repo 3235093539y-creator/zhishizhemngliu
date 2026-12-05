@@ -2,7 +2,7 @@
 title: 《新版式》（Die Neue Typographie 1928）
 name_en: Die Neue Typographie
 type: publication
-sub_type: "monograph"
+sub_type: monograph
 tags:
 - 版式设计
 - 理论专著
@@ -15,13 +15,13 @@ sources:
     chapter_id: ch21-weimar
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -39,6 +39,14 @@ relations:
   relation_type: has_subject
   note: 系统阐述新版式准则
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../persons/jan-tschichold.md
+  relation_type: authored_by
+  note: 《新版式》（Die Neue Typographie 1928） → 扬·奇肖尔德（Jan Tschichold）
+  evidence: 扬·奇肖尔德1928年出版的'最为重要的著
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Die Neue Typographie 1928
 language_original: en
@@ -69,6 +77,7 @@ name_zh: 《新版式》
 
 - [扬·奇肖尔德（Jan Tschichold）](../persons/jan-tschichold.md)（文字作者：奇肖尔德著）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（论及：系统阐述新版式准则）
+- [jan-tschichold](../persons/jan-tschichold.md)（authored_by：《新版式》（Die Neue Typographie 1928） → 扬·奇肖尔德（Jan Tschichold））
 
 ## 验证状态
 

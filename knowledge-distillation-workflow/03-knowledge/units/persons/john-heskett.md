@@ -67,13 +67,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -89,6 +89,14 @@ relations:
   relation_type: author_of
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../terms/design-policy.md
+  relation_type: influenced
+  note: 约翰·赫斯克特（John Heskett） → 设计政策（design policy）
+  evidence: 影响设计史与设计政策
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: John Heskett
 language_original: en
@@ -119,6 +127,7 @@ translation_status: source_established
 
 - [克莱夫·迪尔洛特](clive-dilnot.md)：Heskett 文选的编者。
 - [工业设计](../publications/industrial-design.md)：Heskett 的代表著作之一。
+- [design-policy](../terms/design-policy.md)（influenced：约翰·赫斯克特（John Heskett） → 设计政策（design policy））
 
 ## 外部补足
 

@@ -379,13 +379,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 49
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 19
+version: 20
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -437,6 +437,14 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../publications/stavba.md
+  relation_type: author_of
+  note: 反向：原文明确《Stavba》经常刊登 Walter Gropius 的文章，publication→person；因未点名单篇作品列 tier2。
+  evidence: 通过经常刊登沃尔特·格罗皮乌斯(Walter Gropius)，密斯·凡·德·罗(Mies van der Rohe）及其他海外建筑师的文章来宣传纯粹主义（Purist）和构成主义（Constructivist）建筑。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md#L60-L60
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Walter Gropius
 language_original: en
@@ -486,6 +494,7 @@ disambiguation: A=国立台湾工艺研究发展中心（institution），B=沃�
 - [bauhaus-building](../works/bauhaus-building.md)（creator_of：反向：迪索包豪斯校舍（Bauhaus building） → 约翰·格罗（John S. Gero））
 - [fagus-factory](../works/fagus-factory.md)（creator_of：反向：法格斯鞋楦厂（Fagus Factory） → 约翰·格罗（John S. Gero））
 - [new-architecture-and-the-bauhaus](../publications/new-architecture-and-the-bauhaus.md)（author_of：反向：《新建筑与包豪斯》（New Architecture and the Bauhaus） → 约翰·格罗（John S. Gero））
+- [stavba](../publications/stavba.md)（author_of：反向：原文明确《Stavba》经常刊登 Walter Gropius 的文章，publication→person；因未点名单篇作品列 tier2。）
 
 ## 验证状态
 

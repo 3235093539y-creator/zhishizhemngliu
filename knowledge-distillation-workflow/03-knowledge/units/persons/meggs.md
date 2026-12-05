@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,14 @@ relations:
   note: 反向：《20世纪视觉传达设计史》（2018-zhu-shuai-century-chinese-design-research-sample-publication-116） → 梅格斯（Meggs）
   evidence: 梅格斯著
   evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research-sample/2018-zhu-shuai-century-chinese-design-research-sample.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/a-history-of-graphic-design.md
+  relation_type: author_of
+  note: 反向：《平面设计史》（A History of Graphic Design） → 梅格斯（Meggs）
+  evidence: 梅格斯著
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -71,6 +79,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2018-zhu-shuai-century-chinese-design-research-sample-publication-116](../publications/2018-zhu-shuai-century-chinese-design-research-sample-publication-116.md)（author_of：反向：《20世纪视觉传达设计史》（2018-zhu-shuai-century-chinese-design-research-sample-publication-116） → 梅格斯（Meggs））
+- [a-history-of-graphic-design](../publications/a-history-of-graphic-design.md)（author_of：反向：《平面设计史》（A History of Graphic Design） → 梅格斯（Meggs））
 
 ## 验证状态
 

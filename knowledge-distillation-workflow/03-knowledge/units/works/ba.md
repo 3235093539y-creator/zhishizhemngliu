@@ -26,13 +26,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -43,7 +43,23 @@ topic_memberships:
   role: key_work
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/antonio-parano.md
+  relation_type: created_by
+  note: 原文直述帕拉诺与潘泽里于1936年联合设计布雷达 Ba.88；作品—设计者关系明确。
+  evidence: 1936 年，安东尼·帕拉诺（Antonio Parano）和朱塞佩·潘泽里（Giuseppe Panzeri）联合设计了布雷达 Ba.88 机型 [Breda Ba.88 Lince（Lynx）]
+  evidence_ref: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md#L94-L94
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/giuseppe-panzeri.md
+  relation_type: created_by
+  note: 同一句明确潘泽里为布雷达 Ba.88 的联合设计者。
+  evidence: 1936 年，安东尼·帕拉诺（Antonio Parano）和朱塞佩·潘泽里（Giuseppe Panzeri）联合设计了布雷达 Ba.88 机型 [Breda Ba.88 Lince（Lynx）]
+  evidence_ref: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md#L94-L94
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Ba
@@ -72,6 +88,8 @@ aircraft
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [antonio-parano](../persons/antonio-parano.md)（created_by：原文直述帕拉诺与潘泽里于1936年联合设计布雷达 Ba.88；作品—设计者关系明确。）
+- [giuseppe-panzeri](../persons/giuseppe-panzeri.md)（created_by：同一句明确潘泽里为布雷达 Ba.88 的联合设计者。）
 
 ## 验证状态
 

@@ -32,7 +32,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A

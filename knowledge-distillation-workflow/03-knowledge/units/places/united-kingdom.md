@@ -597,13 +597,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 74
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 26
+version: 28
 evidence_status: source_backed
 disambiguation: place / polity
 relations:
@@ -615,6 +615,22 @@ relations:
   relation_type: host_of
   note: 万国工业博览会举办国
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: ../institutions/norwich-university-of-the-arts.md
+  relation_type: location_of
+  note: 反向：原文以“UK”直接标明诺里奇艺术大学位于英国；机构—地点关系明确。
+  evidence: Nicolas P. Maffei, Norwich University of the Arts, UK
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L85-L85
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/university-of-sussex.md
+  relation_type: location_of
+  note: 反向：原文机构名后紧接“UK”，明示其所在国。
+  evidence: University of Sussex, UK
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L21-L21
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: 2018-zhu-shuai-century-chinese-design-research-place-423
 name_zh: 英国
@@ -53915,6 +53931,8 @@ aliases:
 
 - [工业革命（Industrial Revolution）](../periods/industrial-revolution.md)（主办：1851年前后英国消耗世界三分之二的煤、半数的铁）
 - [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（主办：万国工业博览会举办国）
+- [norwich-university-of-the-arts](../institutions/norwich-university-of-the-arts.md)（location_of：反向：原文以“UK”直接标明诺里奇艺术大学位于英国；机构—地点关系明确。）
+- [university-of-sussex](../institutions/university-of-sussex.md)（location_of：反向：原文机构名后紧接“UK”，明示其所在国。）
 
 ## 验证状态
 

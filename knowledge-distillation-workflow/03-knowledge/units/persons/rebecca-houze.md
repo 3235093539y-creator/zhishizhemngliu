@@ -61,7 +61,7 @@ consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -80,6 +80,14 @@ relations:
   evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/northern-illinois-university.md
+  relation_type: associated_institution
+  note: 原文以括号直接标明丽贝卡·霍兹任职于北伊利诺伊大学；人物—机构关系明确。
+  evidence: Rebecca Houze (Northern Illinois University, USA)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L85-L85
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -110,6 +118,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [design-history-reader](../publications/design-history-reader.md)（author_of：反向：《The Design History Reader》 → 丽贝卡·霍兹（Rebecca Houze））
+- [northern-illinois-university](../institutions/northern-illinois-university.md)（associated_institution：原文以括号直接标明丽贝卡·霍兹任职于北伊利诺伊大学；人物—机构关系明确。）
 
 ## 验证状态
 

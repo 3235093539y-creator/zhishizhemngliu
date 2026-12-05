@@ -78,7 +78,7 @@ consensus: tentative
 source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -87,7 +87,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/ch20-event-173.md
+  relation_type: scene_of
+  note: 反向：全联盟印刷展览（ch20-event-173） → 莫斯科（Moscow）
+  evidence: 最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition）中的设计。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md#L212-L216
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: Moscow
@@ -268,6 +276,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ch20-event-173](../events/ch20-event-173.md)（scene_of：反向：全联盟印刷展览（ch20-event-173） → 莫斯科（Moscow））
 
 ## 验证状态
 

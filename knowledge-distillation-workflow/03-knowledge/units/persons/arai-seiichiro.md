@@ -16,13 +16,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/hoken.md
+  relation_type: associated_institution
+  note: 同一成员名单明确 Arai Seiichiro 为霍肯成员。
+  evidence: 霍肯的成员包括一些日本主流艺术的灵魂人物和平面设计师：Yamana Ayao；森田糖果公司的艺术总监Arai Seiichiro（1907—生卒不详）；Tada Hokuu（1889—1948）；以及1940年日本夏季奥运会海报竞赛决赛入围者，Kiichi Akabane（1910—？）
+  evidence_ref: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md#L758-L758
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Arai Seiichiro
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [hoken](../institutions/hoken.md)（associated_institution：同一成员名单明确 Arai Seiichiro 为霍肯成员。）
 
 ## 验证状态
 

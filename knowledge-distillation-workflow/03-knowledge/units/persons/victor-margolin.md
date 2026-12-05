@@ -157,13 +157,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 19
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -201,6 +201,14 @@ relations:
   relation_type: influenced_by
   note: 方法论参照（跨学科、年鉴学派）
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../publications/design-history-or-design-studies.md
+  relation_type: author_of
+  note: 反向：原文直述马格林撰有该文，出版物—作者关系明确。
+  evidence: '马格林（Victor Margolin）曾在其「设计史或设计研究：主体与方法」（Design history or design studies : subject matter and method）一文中（1992）'
+  evidence_ref: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md#L25-L25
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Victor Margolin
 language_original: en
@@ -238,6 +246,7 @@ translation_status: source_established
 - [芝加哥伊利诺伊大学（University of Illinois Chicago）](../institutions/university-of-illinois-chicago.md)（相关机构：在此教授设计史二十多年）
 - [刘易斯·芒福德（Lewis Mumford）](../persons/lewis-mumford.md)（受影响于：《技术与文明》是对其激励最大的著作）
 - [费尔南·布罗代尔（Fernand Braudel）](../persons/fernand-braudel.md)（受影响于：方法论参照（跨学科、年鉴学派））
+- [design-history-or-design-studies](../publications/design-history-or-design-studies.md)（author_of：反向：原文直述马格林撰有该文，出版物—作者关系明确。）
 
 ## 验证状态
 

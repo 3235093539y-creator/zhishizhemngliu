@@ -30,13 +30,13 @@ sources:
     chapter_id: ch07-cultural-exchange
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -54,6 +54,14 @@ relations:
   relation_type: influenced
   note: 殖民地印刷字体传统的形成背景
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: ../persons/william-caslon.md
+  relation_type: created_by
+  note: 卡斯隆体（Caslon type） → 威廉·卡斯隆（William Caslon）
+  evidence: 英国雕刻师威廉·卡斯隆设计
+  evidence_ref: 02-sources/2020-margolin-whd1-ch07-cultural-exchange/ch07-cultural-exchange.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Caslon type
 language_original: en
@@ -82,6 +90,7 @@ name_zh: 卡斯隆体
 
 - [英国（United Kingdom）](../places/united-kingdom.md)（位于：英国设计，主导殖民地印刷）
 - [《海湾圣诗》（Bay Psalm Book）](../publications/bay-psalm-book.md)（影响：殖民地印刷字体传统的形成背景）
+- [william-caslon](../persons/william-caslon.md)（created_by：卡斯隆体（Caslon type） → 威廉·卡斯隆（William Caslon））
 
 ## 验证状态
 

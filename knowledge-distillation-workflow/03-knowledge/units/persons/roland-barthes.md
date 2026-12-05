@@ -69,7 +69,7 @@ consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -86,6 +86,14 @@ relations:
   note: 反向：《流行体系》（Système de la Mode） → 罗兰·巴特（Roland Barthes）
   evidence: 巴特著
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/mythologies.md
+  relation_type: author_of
+  note: 反向：原文将《Mythologies》列为 Roland Barthes 的著作（同一句并列出两部文集）。
+  evidence: the work of Roland Barthes has been especially useful to design historians. The essays selected for Mythologies (translated into English in 1972) and Image-Music-Text
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L101-L101
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -119,6 +127,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [systeme-de-la-mode](../publications/systeme-de-la-mode.md)（author_of：反向：《流行体系》（Système de la Mode） → 罗兰·巴特（Roland Barthes））
+- [mythologies](../publications/mythologies.md)（author_of：反向：原文将《Mythologies》列为 Roland Barthes 的著作（同一句并列出两部文集）。）
 
 ## 验证状态
 

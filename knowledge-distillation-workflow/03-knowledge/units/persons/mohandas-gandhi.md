@@ -40,13 +40,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -62,18 +62,18 @@ relations:
   relation_type: influenced_by
   note: 《给未来者言》令甘地的生活发生巨大改变
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
-- target: terms/khadi.md
-  relation_type: popularized_by
-  note: 甘地使土布成为民族象征
-  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
-- target: works/charkha.md
-  relation_type: popularized_by
-  note: 甘地推介木质手摇纺车为抵抗工具
-  evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
 - target: events/swadeshi-movement.md
   relation_type: successor_of
   note: 甘地在20世纪20年代召集规模更大的抵抗英国货运动
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: ../publications/unto-this-last.md
+  relation_type: influenced_by
+  note: 莫罕达斯·甘地（Mohandas Gandhi） → 《给未来者言》（Unto This Last）
+  evidence: 受拉斯金《给未来者言》影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Mohandas Gandhi
 language_original: en
@@ -105,6 +105,7 @@ translation_status: source_established
 - [印度土布（Khadi）](../terms/khadi.md)（推广者：甘地使土布成为民族象征）
 - [纱车（Charkha）](../works/charkha.md)（推广者：甘地推介木质手摇纺车为抵抗工具）
 - [抵制英国货运动（Swadeshi Movement）](../events/swadeshi-movement.md)（继起于：甘地在20世纪20年代召集规模更大的抵抗英国货运动）
+- [unto-this-last](../publications/unto-this-last.md)（influenced_by：莫罕达斯·甘地（Mohandas Gandhi） → 《给未来者言》（Unto This Last））
 
 ## 验证状态
 

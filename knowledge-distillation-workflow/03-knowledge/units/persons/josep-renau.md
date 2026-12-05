@@ -16,13 +16,13 @@ sources:
     chapter_id: ch24-western-southern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -42,6 +42,14 @@ relations:
   relation_type: instantiates
   note: 内战共和党宣传海报的主要作者之一
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../persons/john-heartfield.md
+  relation_type: influenced_by
+  note: 反向：原文明确 Josep Renau 受 John Heartfield 照片蒙太奇技术影响，person→person。
+  evidence: 雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L310-L310
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Josep Renau
 language_original: en
@@ -72,6 +80,7 @@ translation_status: source_established
 
 - [蒙太奇（photomontage）](../procedures/photomontage-2.md)（使用方法：以照片合成与喷枪制作政治海报）
 - [海报（Poster）](../genres/poster-2.md)（体现：内战共和党宣传海报的主要作者之一）
+- [john-heartfield](../persons/john-heartfield.md)（influenced_by：反向：原文明确 Josep Renau 受 John Heartfield 照片蒙太奇技术影响，person→person。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/new-design-source-book.md
+  relation_type: author_of
+  note: 反向：同一句将 Felice Hodges 列为该书的编撰者之一。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Felice Hodges
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [new-design-source-book](../publications/new-design-source-book.md)（author_of：反向：同一句将 Felice Hodges 列为该书的编撰者之一。）
 
 ## 验证状态
 

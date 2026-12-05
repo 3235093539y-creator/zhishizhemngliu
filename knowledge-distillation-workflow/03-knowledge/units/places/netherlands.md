@@ -232,16 +232,32 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 26
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 14
+version: 15
 evidence_status: source_backed
 disambiguation: place / polity
-relations: []
+relations:
+- target: ../institutions/leiden-university.md
+  relation_type: location_of
+  note: 反向：原文机构与国名直接并置，明示莱顿大学在荷兰。
+  evidence: Leiden University, Netherlands
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L27-L27
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../works/fam.md
+  relation_type: location_of
+  note: 反向：原文直述 Fam 洗衣机设计于荷兰。
+  evidence: the Fam washing machine, designed in the Netherlands
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L39-L39
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch08-place-174
 name_zh: 荷兰
@@ -661,7 +677,8 @@ aliases:
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [leiden-university](../institutions/leiden-university.md)（location_of：反向：原文机构与国名直接并置，明示莱顿大学在荷兰。）
+- [fam](../works/fam.md)（location_of：反向：原文直述 Fam 洗衣机设计于荷兰。）
 
 ## 验证状态
 

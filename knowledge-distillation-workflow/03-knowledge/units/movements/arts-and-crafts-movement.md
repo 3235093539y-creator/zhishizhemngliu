@@ -278,13 +278,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 36
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 18
+version: 19
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -332,6 +332,14 @@ relations:
   relation_type: associated_person
   note: 库马拉斯瓦米与阿什比等成员的友谊
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: ../movements/modern-movement.md
+  relation_type: influenced
+  note: 原文直述工艺美术运动的原则被现代主义运动领导者改造吸收，运动—运动影响链明确；未出现 influence 一词，故记 tier2。
+  evidence: The Arts and Crafts Movement principles of fitness for purpose and truth to materials were adapted from hand crafting methods into design for mass production by the architects and designers who led the Modern Movement.
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L57-L57
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: Arts and Crafts movement
 name_zh: 工艺美术运动
@@ -390,6 +398,7 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 - [加拿大手工艺品行会（Canadian Handicrafts Guild）](../institutions/canadian-handicrafts-guild.md)（影响：行会以工艺美术运动的美学与社会议程组织生产）
 - [新西兰（New Zealand）](../places/new-zealand.md)（影响：经英国式艺术学校影响本国手工艺与家居设计）
 - [阿南达·库马拉斯瓦米（Ananda Kentish Coomaraswamy）](../persons/ananda-coomaraswamy.md)（相关人物：库马拉斯瓦米与阿什比等成员的友谊）
+- [modern-movement](../movements/modern-movement.md)（influenced：原文直述工艺美术运动的原则被现代主义运动领导者改造吸收，运动—运动影响链明确；未出现 influence 一词，故记 tier2。）
 
 ## 验证状态
 

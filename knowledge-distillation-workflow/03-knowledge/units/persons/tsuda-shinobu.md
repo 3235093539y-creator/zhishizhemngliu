@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/bijutsu-gakko.md
+  relation_type: associated_institution
+  note: 原文以同位语说明津田信夫为东京美术学校金属工艺教授。
+  evidence: 津田信夫（Tsuda Shinobu, 1875—1946），东京美术学校（Bijutsu Gakko）金属工艺的教授
+  evidence_ref: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L35-L35
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/mukei.md
+  relation_type: associated_institution
+  note: “他”回指津田信夫，原文直述其1926年成立无相；创始人—机构关系明确，列 tier2。
+  evidence: 当津田信夫返回日本后，他开始推广现代主义风格，由一些年轻的工艺师共同参与，在1926年成立了一个团体称之为无相（Mukei）。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L35-L35
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Tsuda Shinobu
@@ -62,6 +78,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [bijutsu-gakko](../institutions/bijutsu-gakko.md)（associated_institution：原文以同位语说明津田信夫为东京美术学校金属工艺教授。）
+- [mukei](../institutions/mukei.md)（associated_institution：“他”回指津田信夫，原文直述其1926年成立无相；创始人—机构关系明确，列 tier2。）
 
 ## 验证状态
 

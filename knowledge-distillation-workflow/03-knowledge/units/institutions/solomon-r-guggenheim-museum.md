@@ -24,7 +24,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -33,7 +33,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../persons/frank-lloyd-wright.md
+  relation_type: created_by
+  note: 同一句以赖特遗作列举古根海姆艺术博物馆，作品—创作者关系明确。
+  evidence: 赖特1867年6月8日生于美国威斯康星州，1959年4月9日与世长辞，享年91岁。在长达72年的创作生涯中，他为我们留下了数以百计优秀作品，其中有令我们难忘的“流水别墅”（Falling Water）和纽约古根海姆艺术博物馆（Solomon R. Guggenheim Museum）
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L2919-L2919
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Solomon R. Guggenheim Museum
@@ -71,6 +79,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [frank-lloyd-wright](../persons/frank-lloyd-wright.md)（created_by：同一句以赖特遗作列举古根海姆艺术博物馆，作品—创作者关系明确。）
 
 ## 验证状态
 

@@ -47,7 +47,7 @@ consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -62,6 +62,14 @@ relations:
   note: 反向：美国国家美术馆东馆（East Building） → 华盛顿（Washington）
   evidence: 他一生设计过许多作品，如位于华盛顿市的美国国家美术馆东馆，法国巴黎罗浮宫扩建工程，中国银行香港分行大厦，北京香山饭店等，这些都成为世界建筑史上的经典杰作，同时，也奠定了他在世界建筑界的重要地位。
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1116-L1120
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../events/ch29-event-333.md
+  relation_type: scene_of
+  note: 反向：第一届美洲国家国际会议（ch29-event-333） → 华盛顿（Washington）
+  evidence: 1889年，在华盛顿特区举行的第一届美洲国家国际会议上，旨在促进美国与拉丁美洲双边贸易的议案首次启动。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L18-L22
   relation_source: explicit
   confidence: medium
   review_status: evidence_backed_relation
@@ -134,6 +142,7 @@ aliases:
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [east-building](../works/east-building.md)（location_of：反向：美国国家美术馆东馆（East Building） → 华盛顿（Washington））
+- [ch29-event-333](../events/ch29-event-333.md)（scene_of：反向：第一届美洲国家国际会议（ch29-event-333） → 华盛顿（Washington））
 
 ## 验证状态
 

@@ -23,13 +23,13 @@ sources:
     chapter_id: ch32-near-middle-east
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -49,6 +49,22 @@ relations:
   relation_type: located_at
   note: 1938—1941年因躲避纳粹居留土耳其，参与女子学院
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../persons/catherine-beecher.md
+  relation_type: influenced_by
+  note: 反向：原文直述许特·利霍茨基的合理化家居观点受比彻与弗雷德里克激发；两位影响者同句并列，各自独立建边。
+  evidence: 这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L319-L319
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/christine-frederick.md
+  relation_type: influenced_by
+  note: 反向：同一句明确弗雷德里克对许特·利霍茨基设计观点的激发，单独建边。
+  evidence: 这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L319-L319
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 正文称'来自波兰'，通行文献多记其生于维也纳；且译注指出大部分文献记其名为Margarete而非正文首句的'玛格丽特'拼写差异，均待核。
 name_original: Grete Schütte-Lihotzky
@@ -83,6 +99,8 @@ translation_status: source_established
 
 - [法兰克福厨房（Frankfurt Kitchen）](../works/frankfurt-kitchen.md)（所创作：1920年代为法兰克福住宅开发设计的高效率厨房）
 - [土耳其（Turkey）](../places/turkey.md)（位于：1938—1941年因躲避纳粹居留土耳其，参与女子学院）
+- [catherine-beecher](../persons/catherine-beecher.md)（influenced_by：反向：原文直述许特·利霍茨基的合理化家居观点受比彻与弗雷德里克激发；两位影响者同句并列，各自独立建边。）
+- [christine-frederick](../persons/christine-frederick.md)（influenced_by：反向：同一句明确弗雷德里克对许特·利霍茨基设计观点的激发，单独建边。）
 
 ## 验证状态
 

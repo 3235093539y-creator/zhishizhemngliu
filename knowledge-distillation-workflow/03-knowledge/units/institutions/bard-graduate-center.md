@@ -24,13 +24,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -41,7 +41,15 @@ topic_memberships:
   role: key_institution
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/new-york.md
+  relation_type: located_at
+  note: 原文以同位语“Bard Graduate Center, New York”给出地点。
+  evidence: the Bard Graduate Center, New York
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L99-L99
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Bard Graduate Center
 language_original: en
@@ -68,6 +76,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
+- [new-york](../places/new-york.md)（located_at：原文以同位语“Bard Graduate Center, New York”给出地点。）
 
 ## 验证状态
 

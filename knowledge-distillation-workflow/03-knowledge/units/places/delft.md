@@ -39,13 +39,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -54,7 +54,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/delft-protocols-workshop.md
+  relation_type: scene_of
+  note: 反向：原文直述该国际工作坊在代尔夫特举行并成为 Delft Protocols Workshop。
+  evidence: The international workshop held in Delft later that year became the 'Delft Protocols Workshop'
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L127-L127
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: Delft
@@ -83,6 +91,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [delft-protocols-workshop](../events/delft-protocols-workshop.md)（scene_of：反向：原文直述该国际工作坊在代尔夫特举行并成为 Delft Protocols Workshop。）
 
 ## 验证状态
 

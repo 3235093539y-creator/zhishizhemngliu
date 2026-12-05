@@ -2,7 +2,7 @@
 title: 《设计史状态》（The State of Design History）
 name_en: The State of Design History
 type: publication
-sub_type: "article"
+sub_type: article
 tags:
 - 设计史反思
 sources:
@@ -14,13 +14,13 @@ sources:
     chapter_id: personal-afterword
     chunk_id: null
 created: '2026-11-10'
-updated: 2026-11-17
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,6 +38,14 @@ relations:
   relation_type: published_by
   note: 刊于最初两期
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: ../persons/clive-dilnot.md
+  relation_type: authored_by
+  note: 原文明确 Clive Dilnot 为《The State of Design History》两篇长文的作者。
+  evidence: Clive Dilnot‟s 1984 article in two parts, „The State of Design History‟
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L27-L27
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: The State of Design History
 language_original: en
@@ -67,6 +75,7 @@ verification_level: L1
 
 - [克莱夫·迪尔洛特（Clive Dilnot）](../persons/clive-dilnot.md)（作者为：作者）
 - [《设计问题》（Design Issues）](../publications/design-issues.md)（出版方：刊于最初两期）
+- [clive-dilnot](../persons/clive-dilnot.md)（authored_by：原文明确 Clive Dilnot 为《The State of Design History》两篇长文的作者。）
 
 ## 验证状态
 

@@ -119,13 +119,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 12
+version: 13
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -148,14 +148,6 @@ relations:
   note: 反向：慕尼黑奥林匹克运动会（2002-wang-shouzhi-history-of-modern-design-event-2564） → 慕尼黑（Munich）
   evidence: 1972年，艾舍为在德国慕尼黑举办的世界奥林匹克运动会设计全部标志，他运用自己的这个原则，设计出非常理性化的整套标志来，功能非常好，通过奥林匹克运动会，他的平面设计理论和风格影响了德国和世界各国的平面设计行业，成为新理性主义平面设计风格的基础。
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L8232-L8236
-  relation_source: explicit
-  confidence: medium
-  review_status: evidence_backed_relation
-- target: ../events/munich-olympics.md
-  relation_type: scene_of
-  note: 反向：1972 年慕尼黑奥运会（Munich Olympics） → 慕尼黑（Munich）
-  evidence: 1972年，艾舍为在德国慕尼黑举办的世界奥林匹克运动会设计全部标志，他运用自己的这个原则，设计出非常理性化的整套标志来，功能非常好。
-  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L879-L883
   relation_source: explicit
   confidence: medium
   review_status: evidence_backed_relation

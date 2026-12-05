@@ -16,13 +16,13 @@ sources:
     chapter_id: ch32-near-middle-east
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -40,6 +40,14 @@ relations:
   relation_type: associated_work
   note: 为展会与《巴勒斯坦商业艺术》小册子设计封面
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../movements/russian-constructivism.md
+  relation_type: influenced_by
+  note: 弗朗茨·克劳兹（Franz Krausz） → 俄国构成主义（Russian Constructivism）
+  evidence: 受俄国构成主义与德国新印刷格式影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Franz Krausz
 language_original: en
@@ -70,6 +78,7 @@ translation_status: source_established
 
 - [巴勒斯坦（Palestine）](../places/palestine.md)（位于：1930年代移居特拉维夫执业）
 - [列万特展览会（Levant Fair）](../events/levant-fair.md)（相关作品：为展会与《巴勒斯坦商业艺术》小册子设计封面）
+- [russian-constructivism](../movements/russian-constructivism.md)（influenced_by：弗朗茨·克劳兹（Franz Krausz） → 俄国构成主义（Russian Constructivism））
 
 ## 验证状态
 

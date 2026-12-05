@@ -16,13 +16,13 @@ sources:
     chapter_id: ch15-early-industrialization
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../persons/julio-ruelas.md
+  relation_type: influenced
+  note: 同一句明确博科林对鲁拉斯的影响。
+  evidence: 在那里，他受到象征主义画家马克斯·克林格尔（Max Klinger）、法兰兹·冯·斯托克（Franz von Stuck）以及19世纪德国浪漫主义画家阿诺德·博科林（Arnold Böcklin）的影响。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md#L46-L46
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Arnold Böcklin
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [julio-ruelas](../persons/julio-ruelas.md)（influenced：同一句明确博科林对鲁拉斯的影响。）
 
 ## 验证状态
 

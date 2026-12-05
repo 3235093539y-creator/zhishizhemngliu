@@ -25,13 +25,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -40,7 +40,23 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/arthur-pulos.md
+  relation_type: authored_by
+  note: 原文以“X 的《Y》”确认普洛斯为该出版物作者。
+  evidence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industrial Design）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L885-L885
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/pulos.md
+  relation_type: authored_by
+  note: 原文以“亚瑟·普罗斯（Arthur Pulos）的《美国设计伦理》”直接署名；pulos 在知识库中唯一对应 Arthur J. Pulos。
+  evidence: '亚瑟·普罗斯（Authur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industrial Design）是目前对美国工艺和发明最为权威的解读。'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md#L707-L707
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: American Design Ethic
@@ -70,6 +86,8 @@ Pulos，1983，MIT Press
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [arthur-pulos](../persons/arthur-pulos.md)（authored_by：原文以“X 的《Y》”确认普洛斯为该出版物作者。）
+- [pulos](../persons/pulos.md)（authored_by：原文以“亚瑟·普罗斯（Arthur Pulos）的《美国设计伦理》”直接署名；pulos 在知识库中唯一对应 Arthur J. Pulos。）
 
 ## 验证状态
 

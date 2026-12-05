@@ -40,13 +40,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -66,6 +66,14 @@ relations:
   relation_type: overlaps_with
   note: 总论将两书并置为设计史早期专题著作
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../persons/siegfried-giedion.md
+  relation_type: authored_by
+  note: 原文以“X 的经典之作《Y》”确认吉迪恩为该书作者。
+  evidence: '希格弗来德·基顿（Siegfried Giedion）的经典之作《机械化指挥：对匿名历史的贡献》（Mechanization Takes Command: A Contribution to Anonymous History）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L891-L891
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Mechanization Takes Command
 language_original: en
@@ -93,6 +101,7 @@ name_zh: 《机械至上》
 
 - [齐格弗里德·吉迪恩（Siegfried Giedion）](../persons/siegfried-giedion.md)（作者为：作者）
 - [《现代运动的先驱——从威廉·莫里斯到沃尔特·格罗皮乌斯》](../publications/pioneers-of-the-modern-movement.md)（交叠于：总论将两书并置为设计史早期专题著作）
+- [siegfried-giedion](../persons/siegfried-giedion.md)（authored_by：原文以“X 的经典之作《Y》”确认吉迪恩为该书作者。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: ch15-early-industrialization
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/angelo-agostini.md
+  relation_type: authored_by
+  note: 原文直述阿格斯蒂尼在《图画评论》发表系列绘画《As Aventuras de Zê Caipora》；以发表行为推定作者，tier2。
+  evidence: 在这本杂志中，他不仅发表了讽刺画，还发表过成系列的绘画作品，尤其是As Aventuras de Zê Caipora。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md#L232-L232
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: As Aventuras de Zê Caipora
@@ -61,6 +69,7 @@ name_zh: As Aventuras de Zê Caipora
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [angelo-agostini](../persons/angelo-agostini.md)（authored_by：原文直述阿格斯蒂尼在《图画评论》发表系列绘画《As Aventuras de Zê Caipora》；以发表行为推定作者，tier2。）
 
 ## 验证状态
 

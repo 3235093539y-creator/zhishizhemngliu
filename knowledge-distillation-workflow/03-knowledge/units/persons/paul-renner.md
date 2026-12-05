@@ -25,13 +25,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -47,6 +47,22 @@ relations:
   relation_type: associated_person
   note: 1927年聘其任教德国图书印刷大师学校
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../works/futura-typeface.md
+  relation_type: creator_of
+  note: 反向：原文以所有格“保罗·伦纳的‘未来体’”直接确认 Futura 的设计者。
+  evidence: “高迪”无衬线体（Goudy San Serif，1930）是保罗·伦纳的“未来体”（Futura）蹩脚的竞争对手。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L935-L935
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/debschitz-school.md
+  relation_type: associated_institution
+  note: 原文将伦纳列入德布茨学校1914年出售前培养的学生之中；学生—学校关系明确。
+  evidence: 在学校1914年出售之前所培养出来的学生中有索菲亚·陶柏（Sophie Tauber, 1889—1943年），她嫁给了阿尔萨斯艺术家汉斯·阿尔普（Hans Arp, 1886—1966年）。二人同时也是合作者，还有保罗·伦纳（Paul Renner, 1878—1956年），设计了福图拉（Futura）体的字体设计师。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md#L371-L371
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Paul Renner
 language_original: en
@@ -77,6 +93,8 @@ translation_status: source_established
 ## 相关知识元
 
 - [扬·奇肖尔德（Jan Tschichold）](../persons/jan-tschichold.md)（相关人物：1927年聘其任教德国图书印刷大师学校）
+- [futura-typeface](../works/futura-typeface.md)（creator_of：反向：原文以所有格“保罗·伦纳的‘未来体’”直接确认 Futura 的设计者。）
+- [debschitz-school](../institutions/debschitz-school.md)（associated_institution：原文将伦纳列入德布茨学校1914年出售前培养的学生之中；学生—学校关系明确。）
 
 ## 验证状态
 

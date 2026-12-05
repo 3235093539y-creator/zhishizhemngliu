@@ -341,13 +341,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 44
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 23
+version: 24
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -439,6 +439,22 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../persons/erhard-ratdolt.md
+  relation_type: influenced_by
+  note: 反向：原文明确拉特多尔特的书是威廉·莫里斯的“灵感源头”。
+  evidence: 此外艾哈德·拉特多尔特的有装饰性边框的书，也成为威廉·莫里斯的灵感源头（图17.23）。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md#L437-L437
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/jeh-macdonald.md
+  relation_type: influenced
+  note: 证据为所引史泰西文章标题，“The Influence of Morris, Ruskin, and Crane on J.E.H. Macdonald”明示莫里斯对麦克唐纳的影响；属文献标题明示，降为 tier2。
+  evidence: 'Harmonizing “Means and Purpose”: The Influence of Morris, Ruskin, and Crane on J.E.H.Macdonald'
+  evidence_ref: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md#L658-L658
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: William Morris
 language_original: en
@@ -481,6 +497,8 @@ translation_status: source_established
 - [stellen-interior](../works/stellen-interior.md)（creator_of：反向：斯坦顿住宅起居室（Stellen interior） → 卡米洛·莫里（Camilo Mori））
 - [story-of-the-glittering-plain](../works/story-of-the-glittering-plain.md)（creator_of：反向：《呼啸平原的故事》（Story of the Glittering Plain） → 卡米洛·莫里（Camilo Mori））
 - [works-of-geoffrey-chaucer](../works/works-of-geoffrey-chaucer.md)（creator_of：反向：《吉奥弗雷·乔梭作品集》（Works of Geoffrey Chaucer） → 卡米洛·莫里（Camilo Mori））
+- [erhard-ratdolt](../persons/erhard-ratdolt.md)（influenced_by：反向：原文明确拉特多尔特的书是威廉·莫里斯的“灵感源头”。）
+- [jeh-macdonald](../persons/jeh-macdonald.md)（influenced：证据为所引史泰西文章标题，“The Influence of Morris, Ruskin, and Crane on J.E.H. Macdonald”明示莫里斯对麦克唐纳的影响；属文献标题明示，降为 tier2。）
 
 ## 验证状态
 

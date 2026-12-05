@@ -544,16 +544,24 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 67
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 23
+version: 24
 evidence_status: source_backed
 disambiguation: place / polity
-relations: []
+relations:
+- target: ../institutions/gesellschaft-fur-designgeschichte.md
+  relation_type: location_of
+  note: 反向：原文明确该设计史学会位于德国。
+  evidence: Gesellschaft für Designgeschichte in Germany
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L33-L33
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 modern_name: 2018-zhu-shuai-century-chinese-design-research-place-100
 name_zh: 德国
@@ -6741,7 +6749,7 @@ aliases:
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [gesellschaft-fur-designgeschichte](../institutions/gesellschaft-fur-designgeschichte.md)（location_of：反向：原文明确该设计史学会位于德国。）
 
 ## 验证状态
 

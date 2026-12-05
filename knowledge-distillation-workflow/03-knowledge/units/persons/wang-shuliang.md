@@ -2,7 +2,7 @@
 title: 王树良（Wang Shuliang）
 name_en: Wang Shuliang
 type: person
-sub_type: "scholar"
+sub_type: scholar
 tags:
 - 中译本
 - 译者
@@ -15,13 +15,13 @@ sources:
     chapter_id: translator-afterword
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-11'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -35,6 +35,14 @@ relations:
   relation_type: contributor_to
   note: 中译本统稿主编，翻译总论/导论
   evidence: 来源：译后记（2020-margolin-whd1-frontmatter）
+- target: ../publications/world-history-of-design.md
+  relation_type: author_of
+  note: 反向：《世界设计史》（World History of Design） → 王树良（Wang Shuliang）
+  evidence: 编、王树良统稿
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/preface.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: 王树良
 language_original: zh
@@ -63,6 +71,7 @@ translation_status: original
 ## 相关知识元
 
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（贡献者：中译本统稿主编，翻译总论/导论）
+- [world-history-of-design](../publications/world-history-of-design.md)（author_of：反向：《世界设计史》（World History of Design） → 王树良（Wang Shuliang））
 
 ## 验证状态
 

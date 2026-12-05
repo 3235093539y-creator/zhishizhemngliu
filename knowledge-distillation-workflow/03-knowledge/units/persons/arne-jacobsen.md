@@ -45,7 +45,7 @@ consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -59,6 +59,14 @@ relations:
   relation_type: creator_of
   note: 反向：雅科布森茶壶（2002-wang-shouzhi-history-of-modern-design-work-1660） → 安尼·雅科布森（Arne Jacobsen）
   evidence: 雅科布森 1967 年设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/2002-wang-shouzhi-history-of-modern-design-work-1659.md
+  relation_type: creator_of
+  note: 反向：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → 安尼·雅科布森（Arne Jacobsen）
+  evidence: 雅科布森为 Fritz Hansen 设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high
@@ -102,6 +110,7 @@ aliases:
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2002-wang-shouzhi-history-of-modern-design-work-1660](../works/2002-wang-shouzhi-history-of-modern-design-work-1660.md)（creator_of：反向：雅科布森茶壶（2002-wang-shouzhi-history-of-modern-design-work-1660） → 安尼·雅科布森（Arne Jacobsen））
+- [2002-wang-shouzhi-history-of-modern-design-work-1659](../works/2002-wang-shouzhi-history-of-modern-design-work-1659.md)（creator_of：反向：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → 安尼·雅科布森（Arne Jacobsen））
 
 ## 验证状态
 

@@ -72,15 +72,32 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 5
+version: 7
 evidence_status: source_backed
 disambiguation: place / polity
+relations:
+- target: ../institutions/university-of-oslo.md
+  relation_type: location_of
+  note: 反向：原文以括号标注奥斯陆大学位于挪威；机构—地点关系明确。
+  evidence: Kjetil Fallan (University of Oslo, Norway)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L85-L85
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../events/making-and-unmaking-the-environment.md
+  relation_type: scene_of
+  note: 反向：原文将“Making and Unmaking the Environment”会议定于奥斯陆大学举行并在挪威。
+  evidence: Making and Unmaking the Environment, convened by Prof Kjetil Fallan from $7 ^ { \mathrm { t h } } { - } 9 ^ { \mathrm { t h } }$ September at the University of Oslo in Norway
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L17-L17
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 ---
 
 ## 描述
@@ -106,7 +123,8 @@ disambiguation: place / polity
 - scope_note: 主挂载 E.1（帝国、殖民与民族国家）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [university-of-oslo](../institutions/university-of-oslo.md)（location_of：反向：原文以括号标注奥斯陆大学位于挪威；机构—地点关系明确。）
+- [making-and-unmaking-the-environment](../events/making-and-unmaking-the-environment.md)（scene_of：反向：原文将“Making and Unmaking the Environment”会议定于奥斯陆大学举行并在挪威。）
 
 ## 验证状态
 

@@ -45,13 +45,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -60,7 +60,31 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/neil-mckendrick.md
+  relation_type: authored_by
+  note: 原文明确该书由三人共同编著，尼尔·麦肯德里克为署名作者之一；publication→person。
+  evidence: '尼尔·麦肯德里克（Neil McKendrick）、约翰·布鲁尔（John Brewer）和J.H.普拉姆（J.H. Plumb）共同编著的《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md#L707-L707
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/john-brewer.md
+  relation_type: authored_by
+  note: 原文明确该书由三人共同编著，约翰·布鲁尔为署名作者之一；publication→person。
+  evidence: '尼尔·麦肯德里克（Neil McKendrick）、约翰·布鲁尔（John Brewer）和J.H.普拉姆（J.H. Plumb）共同编著的《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md#L707-L707
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/j-h-plumb.md
+  relation_type: authored_by
+  note: 原文明确该书由三人共同编著，J.H.普拉姆为署名作者之一；publication→person。
+  evidence: '尼尔·麦肯德里克（Neil McKendrick）、约翰·布鲁尔（John Brewer）和J.H.普拉姆（J.H. Plumb）共同编著的《消费者市场的诞生：十八世纪英国的商业化》（The Birth of a Consumer Society: The Commercialization of Eighteenth-Century England）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch08-industrial-revolution/ch08-industrial-revolution.md#L707-L707
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: The Birth of a Consumer Society
@@ -89,6 +113,9 @@ name_zh: 《消费者社会的诞生》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [neil-mckendrick](../persons/neil-mckendrick.md)（authored_by：原文明确该书由三人共同编著，尼尔·麦肯德里克为署名作者之一；publication→person。）
+- [john-brewer](../persons/john-brewer.md)（authored_by：原文明确该书由三人共同编著，约翰·布鲁尔为署名作者之一；publication→person。）
+- [j-h-plumb](../persons/j-h-plumb.md)（authored_by：原文明确该书由三人共同编著，J.H.普拉姆为署名作者之一；publication→person。）
 
 ## 验证状态
 

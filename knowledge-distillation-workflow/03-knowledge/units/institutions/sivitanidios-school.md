@@ -16,13 +16,13 @@ sources:
     chapter_id: ch24-western-southern-europe
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -40,6 +40,14 @@ relations:
   relation_type: associated_work
   note: 以力学与工业化课程回应国家工业化诉求
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../places/athens.md
+  relation_type: located_at
+  note: 原文直述斯维塔蒂斯工艺美术学校于1926年在雅典成立，机构—地点关系明确。
+  evidence: 1926年在雅典成立的斯维塔蒂斯工艺美术学校（Sivitanidios School of Arts and Crafts）
+  evidence_ref: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md#L717-L717
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Sivitanidios School of Arts and Crafts
 language_original: en
@@ -70,6 +78,7 @@ translation_status: source_established
 
 - [埃莱夫塞里奥斯·韦尼泽洛斯（Eleuthérios Venizélos）](../persons/eleftherios-venizelos.md)（相关人物：出席开幕式并支持其办学方向）
 - [批量生产（mass production）](../procedures/mass-production-2.md)（相关作品：以力学与工业化课程回应国家工业化诉求）
+- [athens](../places/athens.md)（located_at：原文直述斯维塔蒂斯工艺美术学校于1926年在雅典成立，机构—地点关系明确。）
 
 ## 验证状态
 

@@ -65,7 +65,7 @@ consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -74,7 +74,15 @@ role_in_theme: historical_context
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: historical_context
-relations: []
+relations:
+- target: ../persons/reyner-banham.md
+  relation_type: authored_by
+  note: 原文将《第一机械年代》系于班汉姆名下；“祝词”一词带有前言/致敬文的轻微歧义，故列 tier2。
+  evidence: 在雷纳·班汉姆（Reyner Banham）著名的第一机械年代（the first machine age）的祝词中
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L4259-L4259
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 aliases:
@@ -127,6 +135,7 @@ disambiguation: 保留主类 period；原 term 小类已并入本卡。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [reyner-banham](../persons/reyner-banham.md)（authored_by：原文将《第一机械年代》系于班汉姆名下；“祝词”一词带有前言/致敬文的轻微歧义，故列 tier2。）
 
 ## 验证状态
 

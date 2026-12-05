@@ -58,7 +58,7 @@ consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -67,7 +67,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/ze-ev-raban.md
+  relation_type: influenced
+  note: 反向：泽埃夫·拉班（Ze'ev Raban） → 象征主义（Symbolism）
+  evidence: 受新艺术与象征主义影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 aliases:
@@ -189,6 +197,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ze-ev-raban](../persons/ze-ev-raban.md)（influenced：反向：泽埃夫·拉班（Ze'ev Raban） → 象征主义（Symbolism））
 
 ## 验证状态
 

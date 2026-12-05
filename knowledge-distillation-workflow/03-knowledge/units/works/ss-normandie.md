@@ -16,13 +16,13 @@ sources:
     chapter_id: ch22-france
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -42,6 +42,14 @@ relations:
   relation_type: influenced_by
   note: 其装饰取向受1925年博览会推动
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
+- target: ../persons/jean-dunand.md
+  relation_type: created_by
+  note: “诺曼底”号（SS Normandie） → 让·杜南（Jean Dunand）
+  evidence: 由艾斯珀特、帕图、帕孔、杜南、杜帕等上百名设计
+  evidence_ref: 02-sources/2020-margolin-whd2-ch22-france/ch22-france.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: SS Normandie
 language_original: en
@@ -70,6 +78,7 @@ name_zh: “诺曼底”号
 
 - [装饰艺术（Art Deco）](../movements/art-deco-3.md)（体现：室内采用装饰艺术与现代主义风格）
 - [1925年巴黎国际装饰艺术与现代工业博览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）](../events/exposition-internationale-arts-decoratifs-1925.md)（受影响于：其装饰取向受1925年博览会推动）
+- [jean-dunand](../persons/jean-dunand.md)（created_by：“诺曼底”号（SS Normandie） → 让·杜南（Jean Dunand））
 
 ## 验证状态
 

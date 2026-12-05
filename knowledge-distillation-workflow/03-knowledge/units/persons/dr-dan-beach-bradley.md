@@ -16,13 +16,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/abcfm.md
+  relation_type: associated_institution
+  note: 原文称布莱德利为“传教士代表公理会”；隶属关系需由“代表”推定，列 tier2。
+  evidence: 并由名为丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）的传教士代表公理会于1835年带回暹罗。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md#L230-L230
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Dr. Dan Beach Bradley
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [abcfm](../institutions/abcfm.md)（associated_institution：原文称布莱德利为“传教士代表公理会”；隶属关系需由“代表”推定，列 tier2。）
 
 ## 验证状态
 

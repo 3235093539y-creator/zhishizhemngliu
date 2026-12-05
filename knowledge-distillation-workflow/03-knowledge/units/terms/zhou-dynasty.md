@@ -16,13 +16,13 @@ sources:
     chapter_id: ch02-early-civilizations
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: C
@@ -43,10 +43,6 @@ relations:
 - target: procedures/iron-smelting.md
   relation_type: introducer_of
   note: 中国人自西周晚期开始冶铁并向铁器铸造发展
-  evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
-- target: publications/kaogongji.md
-  relation_type: has_subject
-  note: 周代《考工记》记述其手工业分工与生产管理
   evidence: 来源：第2章 早期文明（2020-margolin-whd1-ch02-early-civilizations）
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 term_original: Zhou dynasty

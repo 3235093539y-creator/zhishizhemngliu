@@ -16,13 +16,13 @@ sources:
     chapter_id: ch32-near-middle-east
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: C
@@ -32,10 +32,6 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations:
-- target: persons/boris-schatz.md
-  relation_type: creator_of
-  note: 1906年创办并主持校务
-  evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
 - target: places/palestine.md
   relation_type: located_at
   note: 设于耶路撒冷，在雅法门设销售亭

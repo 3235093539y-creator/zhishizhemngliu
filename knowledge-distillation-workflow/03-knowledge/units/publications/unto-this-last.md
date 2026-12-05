@@ -15,13 +15,13 @@ sources:
     chapter_id: ch10-arts-and-crafts
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -35,6 +35,14 @@ relations:
   relation_type: authored_by
   note: 拉斯金著
   evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: ../persons/mohandas-gandhi.md
+  relation_type: influenced
+  note: 反向：莫罕达斯·甘地（Mohandas Gandhi） → 《给未来者言》（Unto This Last）
+  evidence: 受拉斯金《给未来者言》影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch34-asia-india-burma/ch34-asia-india-burma.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Unto This Last
 language_original: en
@@ -62,6 +70,7 @@ name_zh: 《给未来者言》
 ## 相关知识元
 
 - [约翰·拉斯金（John Ruskin）](../persons/john-ruskin.md)（作者为：拉斯金著）
+- [mohandas-gandhi](../persons/mohandas-gandhi.md)（influenced：反向：莫罕达斯·甘地（Mohandas Gandhi） → 《给未来者言》（Unto This Last））
 
 ## 验证状态
 

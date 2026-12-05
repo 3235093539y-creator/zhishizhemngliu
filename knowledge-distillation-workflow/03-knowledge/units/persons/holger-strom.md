@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -39,6 +39,14 @@ relations:
   evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/kilkenny-design-workshops.md
+  relation_type: associated_institution
+  note: 原文称斯特罗姆“for Kilkenny Design Workshops”，表明其为该工坊设计，属机构关联。
+  evidence: Holger Strom for Kilkenny Design Workshops
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L39-L39
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -70,6 +78,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [iq](../works/iq.md)（creator_of：反向：IQ 台灯（IQ Lamp） → 霍尔格·斯特罗姆（Holger Strom））
+- [kilkenny-design-workshops](../institutions/kilkenny-design-workshops.md)（associated_institution：原文称斯特罗姆“for Kilkenny Design Workshops”，表明其为该工坊设计，属机构关联。）
 
 ## 验证状态
 

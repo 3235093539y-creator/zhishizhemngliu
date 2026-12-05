@@ -49,13 +49,13 @@ sources:
     chapter_id: 2013-lees-maffei-huppatz-why-design-history
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -64,7 +64,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/fragile-innovation.md
+  relation_type: author_of
+  note: 反向：原文直述《脆弱的创新：希腊设计史》为阿蒂米斯·亚戈的著作，作者关系明确。
+  evidence: '阿蒂米斯·亚戈（Artemis Yagou）的《脆弱的创新：希腊设计史》（Fragile Innovation: Episodes in Greek Design History）'
+  evidence_ref: 02-sources/2020-margolin-whd2-ch24-western-southern-europe/ch24-western-southern-europe.md#L775-L775
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Artemis Yagou
@@ -95,6 +103,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [fragile-innovation](../publications/fragile-innovation.md)（author_of：反向：原文直述《脆弱的创新：希腊设计史》为阿蒂米斯·亚戈的著作，作者关系明确。）
 
 ## 验证状态
 

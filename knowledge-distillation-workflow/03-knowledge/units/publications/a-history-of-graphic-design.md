@@ -40,7 +40,7 @@ consensus: tentative
 source_count: 3
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 3
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: A
@@ -58,6 +58,22 @@ relations:
   relation_type: overlaps_with
   note: 总论同段列举的学科教材群
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../persons/meggs.md
+  relation_type: authored_by
+  note: 《平面设计史》（A History of Graphic Design） → 梅格斯（Meggs）
+  evidence: 梅格斯著
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/philip-b-meggs.md
+  relation_type: authored_by
+  note: 原文以所有格明确 Philip B. Meggs 为该书作者。
+  evidence: Philip B. Meggs‟ History of Graphic Design (1983)
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L25-L25
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: A History of Graphic Design
 language_original: en
@@ -96,6 +112,8 @@ aliases:
 
 - [菲利普·梅格斯（Philip Meggs）](../persons/philip-b-meggs.md)（作者为：作者）
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（交叠于：总论同段列举的学科教材群）
+- [meggs](../persons/meggs.md)（authored_by：《平面设计史》（A History of Graphic Design） → 梅格斯（Meggs））
+- [philip-b-meggs](../persons/philip-b-meggs.md)（authored_by：原文以所有格明确 Philip B. Meggs 为该书作者。）
 
 ## 验证状态
 

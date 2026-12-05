@@ -252,13 +252,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 32
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 22
+version: 25
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -310,6 +310,30 @@ relations:
   relation_type: influenced
   note: 《给未来者言》改变了甘地的生活
   evidence: 来源：第34章 亚洲：印度、缅甸及其他地区（2020-margolin-whd2-ch34-asia-india-burma）
+- target: ../polities/ch13-polity-526.md
+  relation_type: influenced
+  note: 约翰·拉斯金 → 工艺美术运动（ch13-polity-526）：原文称拉斯金以其“生活艺术化”思想引领后来的艺术与手工艺美术运动，人物对运动的影响方向明确。
+  evidence: 拉斯金以其生活艺术化的思想，引领了后来的艺术与手工艺美术运动
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L452-L452
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/frederick-brigden-sr.md
+  relation_type: influenced
+  note: 原文后半句明确“拉斯金的观念对他影响很深”，person→person 影响关系成立；仅取影响，不取“求学”。
+  evidence: 布里格登也曾在沃津曼大学向约翰·拉斯金学习素描，而拉斯金关于艺术工匠而非美术家的观念对他影响很深。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch14-canada-australia-nz/ch14-canada-australia-nz.md#L74-L74
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/jeh-macdonald.md
+  relation_type: influenced
+  note: 同一文章标题明示拉斯金对麦克唐纳的影响；属文献标题明示，降为 tier2。
+  evidence: 'Harmonizing “Means and Purpose”: The Influence of Morris, Ruskin, and Crane on J.E.H.Macdonald'
+  evidence_ref: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md#L658-L658
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: John Ruskin
 language_original: en
@@ -342,7 +366,9 @@ translation_status: source_established
 
 - [工艺美术运动](../movements/arts-and-crafts-movement.md)：拉斯金的手工艺伦理与中世纪主义是工艺美术运动的重要思想来源。
 - [威廉·莫里斯](william-morris.md)：莫里斯直接继承并实践拉斯金的主张。
-
+- [ch13-polity-526](../polities/ch13-polity-526.md)（influenced：约翰·拉斯金 → 工艺美术运动（ch13-polity-526）：原文称拉斯金以其“生活艺术化”思想引领后来的艺术与手工艺美术运动，人物对运动的影响方向明确。）
+- [frederick-brigden-sr](../persons/frederick-brigden-sr.md)（influenced：原文后半句明确“拉斯金的观念对他影响很深”，person→person 影响关系成立；仅取影响，不取“求学”。）
+- [jeh-macdonald](../persons/jeh-macdonald.md)（influenced：同一文章标题明示拉斯金对麦克唐纳的影响；属文献标题明示，降为 tier2。）
 
 ## 外部补足
 

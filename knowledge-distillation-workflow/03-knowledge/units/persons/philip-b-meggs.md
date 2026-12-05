@@ -60,7 +60,7 @@ consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -74,6 +74,14 @@ relations:
   relation_type: author_of
   note: 作者
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../publications/a-history-of-graphic-design.md
+  relation_type: author_of
+  note: 反向：原文以所有格明确 Philip B. Meggs 为该书作者。
+  evidence: Philip B. Meggs‟ History of Graphic Design (1983)
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L25-L25
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Philip B. Meggs
@@ -113,6 +121,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [a-history-of-graphic-design](../publications/a-history-of-graphic-design.md)（author_of：反向：原文以所有格明确 Philip B. Meggs 为该书作者。）
 
 ## 验证状态
 

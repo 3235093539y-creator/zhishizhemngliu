@@ -16,13 +16,13 @@ sources:
     chapter_id: ch32-near-middle-east
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-26
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +44,14 @@ relations:
   relation_type: overlaps_with
   note: 同以希伯来字母作现代版面实验，但拉班坚持圣经图像而非构成主义
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../movements/symbolism.md
+  relation_type: influenced_by
+  note: 泽埃夫·拉班（Ze'ev Raban） → 象征主义（Symbolism）
+  evidence: 受新艺术与象征主义影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Ze'ev Raban
 language_original: en
@@ -76,6 +84,7 @@ verification_level: L1
 - [贝扎雷艺术与手工艺学校（Bezalel School of Arts and Crafts）](../institutions/bezalel-school-of-arts-and-crafts.md)（相关机构：1912年入校任教至1929年关闭）
 - [巴勒斯坦（Palestine）](../places/palestine.md)（位于：在耶路撒冷从事教学与设计）
 - [埃尔·李西茨基（El Lissitzky）](../persons/el-lissitzky.md)（交叠于：同以希伯来字母作现代版面实验，但拉班坚持圣经图像而非构成主义）
+- [symbolism](../movements/symbolism.md)（influenced_by：泽埃夫·拉班（Ze'ev Raban） → 象征主义（Symbolism））
 
 ## 验证状态
 

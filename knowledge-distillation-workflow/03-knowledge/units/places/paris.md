@@ -386,13 +386,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 49
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 21
+version: 22
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -401,7 +401,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../institutions/ecole-nationale-superieure-des-arts-decoratifs-2.md
+  relation_type: location_of
+  note: 反向：巴黎国立高等装饰艺术学院 → 巴黎：原文“established at the École Nationale Supérieure des Arts Décoratifs ... in Paris”明确校址。
+  evidence: the École Nationale Supérieure des Arts Décoratifs (National Higher School in the Decorative Arts) in Paris
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L230-L230
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: Paris
@@ -37317,6 +37325,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ecole-nationale-superieure-des-arts-decoratifs-2](../institutions/ecole-nationale-superieure-des-arts-decoratifs-2.md)（location_of：反向：巴黎国立高等装饰艺术学院 → 巴黎：原文“established at the École Nationale Supérieure des Arts Décoratifs ... in Paris”明确校址。）
 
 ## 验证状态
 

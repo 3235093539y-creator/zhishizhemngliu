@@ -2,7 +2,7 @@
 title: '《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000）'
 name_en: 'History of Design: Decorative Arts and Material Culture 1400-2000'
 type: publication
-sub_type: "edited_volume"
+sub_type: edited_volume
 tags:
 - 设计史
 - 物质文化
@@ -15,13 +15,13 @@ sources:
     chapter_id: general-introduction
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -39,6 +39,14 @@ relations:
   relation_type: overlaps_with
   note: 总论同段（教材群与巴德研究中心）叙述的学科著作
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../persons/susan-weber.md
+  relation_type: authored_by
+  note: '《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000） → 苏珊·韦伯（Susan Weber）'
+  evidence: 巴德研究中心帕特·克拉姆与苏珊·韦伯编
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: 'History of Design: Decorative Arts and Material Culture 1400-2000'
 language_original: en
@@ -67,6 +75,7 @@ name_zh: 《设计史：1400—2000年的装饰艺术和物质文化》
 
 - [巴德研究中心（Bard Graduate Center）](../institutions/bard-graduate-center.md)（出版方：编辑出版方）
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（交叠于：总论同段（教材群与巴德研究中心）叙述的学科著作）
+- [susan-weber](../persons/susan-weber.md)（authored_by：《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400-2000） → 苏珊·韦伯（Susan Weber））
 
 ## 验证状态
 

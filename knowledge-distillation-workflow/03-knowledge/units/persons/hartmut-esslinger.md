@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,14 @@ relations:
   note: 反向：NeXT 电脑（NeXT computer） → 哈特穆特·艾斯林格（Hartmut Esslinger）
   evidence: 乔布斯创想、艾斯林格设计
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/frogdesign.md
+  relation_type: associated_institution
+  note: 原文直接称 Esslinger 为 frogdesign 设计顾问公司创始人，人物—机构关系明确。
+  evidence: Hartmut Esslinger 是 “frogdesign” 设计顾问公司的创始人
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L981-L981
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -71,6 +79,7 @@ frogdesign 创始人
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [next-computer](../works/next-computer.md)（creator_of：反向：NeXT 电脑（NeXT computer） → 哈特穆特·艾斯林格（Hartmut Esslinger））
+- [frogdesign](../institutions/frogdesign.md)（associated_institution：原文直接称 Esslinger 为 frogdesign 设计顾问公司创始人，人物—机构关系明确。）
 
 ## 验证状态
 

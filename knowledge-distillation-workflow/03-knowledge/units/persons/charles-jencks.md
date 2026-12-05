@@ -48,13 +48,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -86,14 +86,6 @@ relations:
   relation_type: author_of
   note: 反向：《现代建筑运动》（Modern Movements in Architecture） → 查尔斯·詹克斯（Charles Jencks）
   evidence: 查尔斯·詹克斯著
-  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
-  relation_source: explicit
-  confidence: high
-  review_status: evidence_backed_relation
-- target: ../publications/modern-movements-in-architecture.md
-  relation_type: author_of
-  note: 反向：《建筑上的现代主义运动》（Modern Movements in Architecture） → 查尔斯·詹克斯（Charles Jencks）
-  evidence: 詹克斯著
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high

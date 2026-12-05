@@ -30,13 +30,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -45,7 +45,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/current-state-of-design-history.md
+  relation_type: author_of
+  note: 反向：同上句，原文明确大卫·布罗迪为该专号编辑之一；按编者署名记 authored_by，tier2。
+  evidence: a special issue of the Journal of Design History (22, no. 4) on “The Current State of Design History,” edited by Hazel Clark and David Brody
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L91-L91
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: David Brody
@@ -76,6 +84,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [current-state-of-design-history](../publications/current-state-of-design-history.md)（author_of：反向：同上句，原文明确大卫·布罗迪为该专号编辑之一；按编者署名记 authored_by，tier2。）
 
 ## 验证状态
 

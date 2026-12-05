@@ -16,13 +16,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/leicester.md
+  relation_type: located_at
+  note: 新步行博物馆与美术馆 → 莱斯特：原文“New Walk Museum & Art Gallery in Leicester”明确馆址。
+  evidence: New Walk Museum & Art Gallery in Leicester
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L170-L170
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: New Walk Museum
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [leicester](../places/leicester.md)（located_at：新步行博物馆与美术馆 → 莱斯特：原文“New Walk Museum & Art Gallery in Leicester”明确馆址。）
 
 ## 验证状态
 

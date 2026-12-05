@@ -26,13 +26,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: 2026-11-26
 review_due: '2027-11-17'
-version: 8
+version: 9
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: B
@@ -60,6 +60,22 @@ relations:
   relation_type: associated_institution
   note: 其建立装饰艺术博物馆提升公众品位的建议可能促成产品博物馆
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: ../publications/wissenschaft-industrie-und-kunst.md
+  relation_type: author_of
+  note: 反向：原文直述森佩尔于1852年出版该书，作者关系明确。
+  evidence: 1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+  evidence_ref: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md#L91-L91
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/henry-cole.md
+  relation_type: influenced
+  note: 原文以“促使……的原因”指出森佩尔的博物馆主张影响了科尔的建馆决定；因带“很可能”推测语气，降为 tier2。
+  evidence: 森佩尔提出公众品位最有可能通过建立包含各个时期作品的装饰艺术博物馆来提升，这很可能是促使亨利·科尔建立产品博物馆（Museum of Manufactures）和之后南肯辛顿博物馆的原因。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md#L91-L91
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Gottfried Semper
 language_original: en
@@ -92,6 +108,8 @@ verification_level: L1
 - [亨利·科尔（Henry Cole）](../persons/henry-cole.md)（相关人物：科尔圈中好友，被聘为艺术学校教师）
 - [克里斯托弗·德雷瑟（Christopher Dresser）](../persons/christopher-dresser.md)（影响：德雷瑟是森佩尔设计学校的学生）
 - [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（相关机构：其建立装饰艺术博物馆提升公众品位的建议可能促成产品博物馆）
+- [wissenschaft-industrie-und-kunst](../publications/wissenschaft-industrie-und-kunst.md)（author_of：反向：原文直述森佩尔于1852年出版该书，作者关系明确。）
+- [henry-cole](../persons/henry-cole.md)（influenced：原文以“促使……的原因”指出森佩尔的博物馆主张影响了科尔的建馆决定；因带“很可能”推测语气，降为 tier2。）
 
 ## 验证状态
 

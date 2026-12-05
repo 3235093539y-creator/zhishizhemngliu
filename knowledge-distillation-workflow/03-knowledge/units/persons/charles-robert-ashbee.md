@@ -67,13 +67,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -99,6 +99,14 @@ relations:
   relation_type: influenced_by
   note: 延续莫里斯艺术与生活融合的理想
   evidence: 来源：第10章 手工艺理想与艺术运动：英国及其他地区（2020-margolin-whd1-ch10-arts-and-crafts）
+- target: ../institutions/guild-of-handicraft.md
+  relation_type: associated_institution
+  note: 原文称“阿什比的手工艺行会（Guild of Handicraft）”，明确人物与该行会的从属/创办关系。
+  evidence: 查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）
+  evidence_ref: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md#L77-L77
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Charles Robert Ashbee
 language_original: en
@@ -132,6 +140,7 @@ translation_status: source_established
 - [约翰·拉斯金（John Ruskin）](../persons/john-ruskin.md)（受影响于：以拉斯金式工艺理想组织耶路撒冷手工艺复兴；在汤恩比大厦组织小组学习拉斯金著作）
 - [工艺美术运动（Arts and Crafts movement）](../movements/arts-and-crafts-movement.md)（相关人物：英国工艺美术运动的领袖人物与道德价值观阐述者）
 - [威廉·莫里斯（William Morris）](../persons/william-morris.md)（受影响于：延续莫里斯艺术与生活融合的理想）
+- [guild-of-handicraft](../institutions/guild-of-handicraft.md)（associated_institution：原文称“阿什比的手工艺行会（Guild of Handicraft）”，明确人物与该行会的从属/创办关系。）
 
 ## 验证状态
 

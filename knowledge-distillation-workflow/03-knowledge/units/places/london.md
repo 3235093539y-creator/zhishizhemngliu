@@ -330,13 +330,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 41
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 19
+version: 22
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -345,7 +345,39 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../institutions/society-of-arts.md
+  relation_type: location_of
+  note: 反向：英国艺术协会 → 伦敦：原文“Entries were exhibited at the Society’s rooms in London”表明协会场址在伦敦。
+  evidence: Entries were exhibited at the Society’s rooms in London
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L439-L439
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/geffrye-museum.md
+  relation_type: location_of
+  note: 反向：原文以“in London”直述杰弗瑞博物馆所在地。
+  evidence: for instance at the Geffrye Museum in London
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L70-L70
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../events/at-cross-purposes.md
+  relation_type: scene_of
+  note: 反向：原文直述“At Cross Purposes”会议于伦敦考陶尔德艺术学院举行；事件—地点关系明确（地点由“London’s Courtauld”给出）。
+  evidence: a 2011 conference at London’s Courtauld Institute of Art
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L53-L53
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/courtauld-institute-of-art.md
+  relation_type: location_of
+  note: 反向：原文以“London’s Courtauld Institute of Art”直接标明该学院位于伦敦；机构—地点关系明确。
+  evidence: a 2011 conference at London’s Courtauld Institute of Art
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L53-L53
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: London
@@ -9609,6 +9641,10 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [society-of-arts](../institutions/society-of-arts.md)（location_of：反向：英国艺术协会 → 伦敦：原文“Entries were exhibited at the Society’s rooms in London”表明协会场址在伦敦。）
+- [geffrye-museum](../institutions/geffrye-museum.md)（location_of：反向：原文以“in London”直述杰弗瑞博物馆所在地。）
+- [at-cross-purposes](../events/at-cross-purposes.md)（scene_of：反向：原文直述“At Cross Purposes”会议于伦敦考陶尔德艺术学院举行；事件—地点关系明确（地点由“London’s Courtauld”给出）。）
+- [courtauld-institute-of-art](../institutions/courtauld-institute-of-art.md)（location_of：反向：原文以“London’s Courtauld Institute of Art”直接标明该学院位于伦敦；机构—地点关系明确。）
 
 ## 验证状态
 

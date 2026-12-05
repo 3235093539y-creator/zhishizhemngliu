@@ -24,13 +24,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -41,7 +41,15 @@ topic_memberships:
   role: key_person
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../persons/grete-schutte-lihotzky.md
+  relation_type: influenced
+  note: 同一句明确弗雷德里克对许特·利霍茨基设计观点的激发，单独建边。
+  evidence: 这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L319-L319
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Christine Frederick
@@ -71,6 +79,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [grete-schutte-lihotzky](../persons/grete-schutte-lihotzky.md)（influenced：同一句明确弗雷德里克对许特·利霍茨基设计观点的激发，单独建边。）
 
 ## 验证状态
 

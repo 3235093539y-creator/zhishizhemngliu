@@ -59,13 +59,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -84,6 +84,14 @@ relations:
   evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../periods/machine-age.md
+  relation_type: author_of
+  note: 反向：原文将《第一机械年代》系于班汉姆名下；“祝词”一词带有前言/致敬文的轻微歧义，故列 tier2。
+  evidence: 在雷纳·班汉姆（Reyner Banham）著名的第一机械年代（the first machine age）的祝词中
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L4259-L4259
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -114,6 +122,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [theory-and-design-in-the-first-machine-age](../publications/theory-and-design-in-the-first-machine-age.md)（author_of：反向：《第一机器时代的理论与设计》（Theory and Design in the First Machine Age） → 雷纳·班纳姆（Reyner Banham））
+- [machine-age](../periods/machine-age.md)（author_of：反向：原文将《第一机械年代》系于班汉姆名下；“祝词”一词带有前言/致敬文的轻微歧义，故列 tier2。）
 
 ## 验证状态
 

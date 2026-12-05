@@ -54,13 +54,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -69,7 +69,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/norway.md
+  relation_type: located_at
+  note: 原文以括号标注奥斯陆大学位于挪威；机构—地点关系明确。
+  evidence: Kjetil Fallan (University of Oslo, Norway)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L85-L85
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: University of Oslo
@@ -99,6 +107,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [norway](../places/norway.md)（located_at：原文以括号标注奥斯陆大学位于挪威；机构—地点关系明确。）
 
 ## 验证状态
 

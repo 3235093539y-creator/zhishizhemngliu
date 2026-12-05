@@ -39,13 +39,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -71,6 +71,14 @@ relations:
   relation_type: has_subject
   note: 卷一主线叙述水晶宫展览与科尔设计文化
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: ../persons/wang-shuliang.md
+  relation_type: authored_by
+  note: 《世界设计史》（World History of Design） → 王树良（Wang Shuliang）
+  evidence: 编、王树良统稿
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/preface.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: World History of Design
 language_original: en
@@ -102,6 +110,7 @@ name_zh: 《世界设计史》
 - [江苏凤凰美术出版社](../institutions/jiangsu-phoenix-fine-arts-publishing.md)（出版方：中译本出版方）
 - [《凯尔经》（Book of Kells）](../carriers/book-of-kells.md)（论及：卷一导论以凯尔经展示精心装饰书卷的文本媒介阶段）
 - [1851年水晶宫展览](../events/1851-crystal-palace-exhibition.md)（论及：卷一主线叙述水晶宫展览与科尔设计文化）
+- [wang-shuliang](../persons/wang-shuliang.md)（authored_by：《世界设计史》（World History of Design） → 王树良（Wang Shuliang））
 
 ## 验证状态
 

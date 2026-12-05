@@ -39,13 +39,13 @@ sources:
     chapter_id: ch23-britain
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: D
@@ -77,6 +77,14 @@ relations:
   relation_type: member_of
   note: 1933年起任该委员会主席
   evidence: 来源：第23章 英国（2020-margolin-whd2-ch23-britain）
+- target: ../institutions/london-underground.md
+  relation_type: associated_institution
+  note: 原文称弗兰克·皮克为伦敦地铁宣传主任，属明确任职关系。
+  evidence: 他们之中有哈利·皮奇《伦敦地铁》（London Underground）宣传主任弗兰克·皮克（Frank Pick, 1878—1941年）
+  evidence_ref: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md#L342-L342
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Frank Pick
 language_original: en
@@ -109,6 +117,7 @@ verification_level: L1
 - [设计与产业协会（Design and Industries Association）](../institutions/design-and-industries-association.md)（成员：1915年创建参与者之一）
 - [亨利·贝克（Henry Beck）](../persons/henry-beck.md)（相关人物：支持并采纳贝克1933年的地铁示意图）
 - [艺术与工业委员会（Council for Art and Industry）](../institutions/council-for-art-and-industry.md)（成员：1933年起任该委员会主席）
+- [london-underground](../institutions/london-underground.md)（associated_institution：原文称弗兰克·皮克为伦敦地铁宣传主任，属明确任职关系。）
 
 ## 验证状态
 

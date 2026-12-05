@@ -69,13 +69,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 8
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 6
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -119,6 +119,22 @@ relations:
   relation_type: associated_person
   note: 与比尔在瑞士新版面实践上互为参照
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../publications/die-neue-typographie.md
+  relation_type: author_of
+  note: 反向：《新版式》（Die Neue Typographie 1928） → 扬·奇肖尔德（Jan Tschichold）
+  evidence: 扬·奇肖尔德1928年出版的'最为重要的著
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../movements/functionalism.md
+  relation_type: influenced
+  note: 原文明确 functionalism 的发展受 Jan Tschichold 设计原则影响，person→movement。
+  evidence: 其发展深受德国平面设计师扬·奇肖尔德（Jan Tschichold）设计原则的影响。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md#L207-L207
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Jan Tschichold
 language_original: en
@@ -154,6 +170,8 @@ translation_status: source_established
 - [德国（Germany）](../places/germany.md)（位于：德国排版师）
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（所创作：发起并系统化新版面运动）
 - [马克斯·比尔（Max Bill）](../persons/max-bill.md)（相关人物：与比尔在瑞士新版面实践上互为参照）
+- [die-neue-typographie](../publications/die-neue-typographie.md)（author_of：反向：《新版式》（Die Neue Typographie 1928） → 扬·奇肖尔德（Jan Tschichold））
+- [functionalism](../movements/functionalism.md)（influenced：原文明确 functionalism 的发展受 Jan Tschichold 设计原则影响，person→movement。）
 
 ## 验证状态
 

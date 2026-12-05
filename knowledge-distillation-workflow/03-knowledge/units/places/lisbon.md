@@ -33,13 +33,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -48,7 +48,23 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/portuguese-world-exhibition-1940.md
+  relation_type: scene_of
+  note: 反向：1940年葡萄牙世界博览会（Portuguese World Exhibition 1940） → 里斯本（Lisbon）
+  evidence: 在里斯本举办
+  evidence_ref: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/iade.md
+  relation_type: location_of
+  note: 反向：原文直述设计史在里斯本 IADE 作为独立科目教授，机构—地点关系明确。
+  evidence: design history is taught as a discrete subject at IADE in Lisbon
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L87-L87
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: Lisbon
@@ -77,6 +93,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [portuguese-world-exhibition-1940](../events/portuguese-world-exhibition-1940.md)（scene_of：反向：1940年葡萄牙世界博览会（Portuguese World Exhibition 1940） → 里斯本（Lisbon））
+- [iade](../institutions/iade.md)（location_of：反向：原文直述设计史在里斯本 IADE 作为独立科目教授，机构—地点关系明确。）
 
 ## 验证状态
 

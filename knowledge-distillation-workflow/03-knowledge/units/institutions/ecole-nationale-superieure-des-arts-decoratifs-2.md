@@ -23,13 +23,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,7 +38,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/paris.md
+  relation_type: located_at
+  note: 巴黎国立高等装饰艺术学院 → 巴黎：原文“established at the École Nationale Supérieure des Arts Décoratifs ... in Paris”明确校址。
+  evidence: the École Nationale Supérieure des Arts Décoratifs (National Higher School in the Decorative Arts) in Paris
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L230-L230
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: École Nationale Supérieure des Arts Décoratifs
@@ -69,6 +77,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [paris](../places/paris.md)（located_at：巴黎国立高等装饰艺术学院 → 巴黎：原文“established at the École Nationale Supérieure des Arts Décoratifs ... in Paris”明确校址。）
 
 ## 验证状态
 

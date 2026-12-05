@@ -16,13 +16,13 @@ sources:
     chapter_id: ch31-commonwealth
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -32,10 +32,6 @@ topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
 relations:
-- target: persons/jean-marie-gauvreau.md
-  relation_type: creator_of
-  note: 1930年创办并长期主持校务
-  evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
 - target: places/canada.md
   relation_type: located_at
   note: 设于蒙特利尔

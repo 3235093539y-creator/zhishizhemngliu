@@ -41,13 +41,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -63,6 +63,22 @@ relations:
   relation_type: associated_institution
   note: 艺术总监，设计其全部书籍封面
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../persons/josep-renau.md
+  relation_type: influenced
+  note: 原文明确 Josep Renau 受 John Heartfield 照片蒙太奇技术影响，person→person。
+  evidence: 雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L310-L310
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/ludwig-hohlwein.md
+  relation_type: influenced_by
+  note: 反向：原文以“出于……仰慕”说明哈特菲尔德因霍尔韦恩海报艺术而赴慕尼黑学习商业艺术；未用“影响”一词，按仰慕—动机关系降为 tier2。
+  evidence: 出于年轻时对路德维希·霍尔韦恩（Ludwig Hohlwein）海报艺术的仰慕，哈特菲尔德在慕尼黑工艺美术学院学习了商业艺术。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch21-weimar/ch21-weimar.md#L35-L35
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: John Heartfield
 language_original: en
@@ -94,6 +110,8 @@ translation_status: source_established
 ## 相关知识元
 
 - [马利克出版社（Malik-Verlag）](../institutions/malik-verlag.md)（相关机构：艺术总监，设计其全部书籍封面）
+- [josep-renau](../persons/josep-renau.md)（influenced：原文明确 Josep Renau 受 John Heartfield 照片蒙太奇技术影响，person→person。）
+- [ludwig-hohlwein](../persons/ludwig-hohlwein.md)（influenced_by：反向：原文以“出于……仰慕”说明哈特菲尔德因霍尔韦恩海报艺术而赴慕尼黑学习商业艺术；未用“影响”一词，按仰慕—动机关系降为 tier2。）
 
 ## 验证状态
 

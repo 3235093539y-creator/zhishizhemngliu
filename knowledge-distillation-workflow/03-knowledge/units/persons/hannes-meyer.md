@@ -118,13 +118,13 @@ sources:
     chapter_id: 2018-zhu-shuai-century-chinese-design-research-sample
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -144,6 +144,14 @@ relations:
   relation_type: overlaps_with
   note: 1930年被迫辞职后率'包豪斯旅'赴苏参加第一个五年计划项目
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../institutions/architecture-department.md
+  relation_type: associated_institution
+  note: 原文明确 Hannes Meyer 任建筑系主任，随后短期任包豪斯校长。
+  evidence: Hannes Meyer became head of the Architecture Department and, after Gropius left in 1928, Director of the entire Bauhaus for a short period.
+  evidence_ref: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md#L2098-L2098
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Hannes Meyer
 language_original: en
@@ -175,6 +183,7 @@ translation_status: source_established
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：第二任校长（1928—1930））
 - [苏联（Soviet Union）](../polities/soviet-union.md)（交叠于：1930年被迫辞职后率'包豪斯旅'赴苏参加第一个五年计划项目）
+- [architecture-department](../institutions/architecture-department.md)（associated_institution：原文明确 Hannes Meyer 任建筑系主任，随后短期任包豪斯校长。）
 
 ## 验证状态
 

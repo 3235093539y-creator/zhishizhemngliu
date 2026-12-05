@@ -90,13 +90,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 11
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -105,7 +105,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/umist.md
+  relation_type: associated_institution
+  note: 原文称该工业设计技术硕士课程由 J. Christopher Jones 在 UMIST 主持；人物—机构关联明确。
+  evidence: the Masters course in Industrial Design Technology run by J. Christopher Jones at the University of Manchester Institute of Science and Technology (UMIST)
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L19-L19
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../publications/how-my-thoughts-about-design-methods-have-changed-during-the-years.md
+  relation_type: author_of
+  note: 反向：书目条以“Jones, J C”署名该文；该 KU 的 provenance 同指本行，身份可确认，故收为 tier2。
+  evidence: 8 Jones, J C, How My Thoughts About Design Methods Have Changed During the Years
+  evidence_ref: 02-sources/2001-cross-designerly-ways-of-knowing-discipline-science/2001-cross-designerly-ways-of-knowing-discipline-science.md#L89-L89
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: J. Christopher Jones
@@ -144,6 +160,8 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [umist](../institutions/umist.md)（associated_institution：原文称该工业设计技术硕士课程由 J. Christopher Jones 在 UMIST 主持；人物—机构关联明确。）
+- [how-my-thoughts-about-design-methods-have-changed-during-the-years](../publications/how-my-thoughts-about-design-methods-have-changed-during-the-years.md)（author_of：反向：书目条以“Jones, J C”署名该文；该 KU 的 provenance 同指本行，身份可确认，故收为 tier2。）
 
 ## 验证状态
 

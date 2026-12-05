@@ -33,13 +33,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -54,6 +54,14 @@ relations:
   note: 反向：伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames）
   evidence: 查尔斯与雷·伊姆斯设计
   evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/cranbrook.md
+  relation_type: associated_institution
+  note: 原文直述雷·伊姆斯为克兰布鲁克学生。
+  evidence: 作为克兰布鲁克（Cranbrook）学生的查尔斯、雷·伊姆斯、艾罗·萨里宁（Eero Saarinen）在1940年就因
+  evidence_ref: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md#L461-L461
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -86,6 +94,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [eames-lounge-chair](../works/eames-lounge-chair.md)（creator_of：反向：伊姆斯躺椅（Eames Lounge Chair） → 雷·伊姆斯（Ray Eames））
+- [cranbrook](../institutions/cranbrook.md)（associated_institution：原文直述雷·伊姆斯为克兰布鲁克学生。）
 
 ## 验证状态
 

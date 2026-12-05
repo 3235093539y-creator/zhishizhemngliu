@@ -92,13 +92,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 11
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -130,10 +130,6 @@ relations:
   relation_type: associated_person
   note: 佩尼奥的排版观与其决裂式主张不同
   evidence: 来源：第22章 法国（2020-margolin-whd2-ch22-france）
-- target: persons/jan-tschichold.md
-  relation_type: creator_of
-  note: 奇肖尔德系统化其原则并推广
-  evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
 - target: persons/piet-zwart.md
   relation_type: associated_person
   note: 荷兰主要信徒，以建筑式版面实践

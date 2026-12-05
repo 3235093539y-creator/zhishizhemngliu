@@ -151,13 +151,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 16
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 12
+version: 13
 evidence_status: source_backed
 relations:
 - target: terms/hieroglyphs.md
@@ -180,6 +180,14 @@ relations:
   relation_type: contains
   note: 1932年由埃及银行创办的国家航空公司
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../publications/abou-naddara.md
+  relation_type: location_of
+  note: 反向：原文直述该杂志1877年在埃及出版；出版物—地点关系明确。
+  evidence: '第一本带有漫画的阿拉伯语杂志Abou Naddara: Organe de la Jeunesse d''Egypte于1877年在埃及出版。'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md#L455-L455
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 modern_name: ch08-place-199
 name_zh: 埃及
@@ -254,6 +262,7 @@ aliases:
 - [埃及银行（Bank Misr）](../institutions/misr-bank.md)（包含：1920年由政府出资设立、创办近20家企业的银行）
 - [《新月》（Al-Hilal）](../publications/al-hilal.md)（包含：在开罗出版并成为首个大众画报的杂志）
 - [埃及航空公司（Misr Egyptian Airlines）](../institutions/misr-egyptian-airlines.md)（包含：1932年由埃及银行创办的国家航空公司）
+- [abou-naddara](../publications/abou-naddara.md)（location_of：反向：原文直述该杂志1877年在埃及出版；出版物—地点关系明确。）
 
 ## 验证状态
 

@@ -24,13 +24,13 @@ sources:
     chapter_id: 2009-lees-maffei-production-consumption-mediation
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -41,7 +41,15 @@ topic_memberships:
   role: key_person
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/more-work-for-mother.md
+  relation_type: author_of
+  note: 反向：原文以所有格明确 Ruth Schwarz-Cowan 为该著作作者。
+  evidence: Ruth Schwarz-Cowan‟s More Work for Mother
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L111-L111
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Ruth Schwarz Cowan
@@ -71,6 +79,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [more-work-for-mother](../publications/more-work-for-mother.md)（author_of：反向：原文以所有格明确 Ruth Schwarz-Cowan 为该著作作者。）
 
 ## 验证状态
 

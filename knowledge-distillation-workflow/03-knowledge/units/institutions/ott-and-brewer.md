@@ -16,13 +16,13 @@ sources:
     chapter_id: ch13-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/new-jersey.md
+  relation_type: located_at
+  note: 奥特和布鲁尔公司（Ott and Brewer） → 新泽西（New Jersey）
+  evidence: 这在奥特和布鲁尔公司（Ott and Brewer）生产的瓷瓶的形状和装饰中显而易见，该公司位于新泽西州的特伦顿，在博览会时期是美国最成功的陶瓷厂商之一。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L199-L203
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Ott and Brewer
@@ -62,6 +70,7 @@ company；institution；特伦顿陶瓷厂商
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [new-jersey](../places/new-jersey.md)（located_at：奥特和布鲁尔公司（Ott and Brewer） → 新泽西（New Jersey））
 
 ## 验证状态
 

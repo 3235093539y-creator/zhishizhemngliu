@@ -80,6 +80,7 @@ def main() -> int:
     parser.add_argument("--out-dir", type=Path, default=OUT_DIR)
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
+    parser.add_argument("--all", action="store_true", help="scan all units")
     args = parser.parse_args()
 
     units = {}
@@ -93,8 +94,8 @@ def main() -> int:
             "en": fm.get("name_en", ""), "aliases": fm.get("aliases") or [], "fm": fm,
             "desc": desc.group(1).strip() if desc else "",
         }
-    new_slugs = set()
-    for path in (args.new_yaml or D8_YAML):
+    new_slugs = set(units) if args.all else set()
+    for path in ([] if args.all else (args.new_yaml or D8_YAML)):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for ku in data.get("kus") or []:
             if ku.get("slug") in units:

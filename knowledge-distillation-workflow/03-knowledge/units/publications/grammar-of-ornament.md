@@ -38,13 +38,13 @@ sources:
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 3
+version: 4
 evidence_status: source_backed
 relations:
 - target: persons/owen-jones.md
@@ -59,6 +59,14 @@ relations:
   relation_type: contains
   note: 书中提出37项设计原则与装饰法则
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: ../persons/owen-jones.md
+  relation_type: authored_by
+  note: 原文直述《装饰法则》为欧文·琼斯最重要的文献，作者归属明确；同段另述其1856年论述，可互证。
+  evidence: 欧文·琼斯（Owen Jones）最重要的文献《装饰法则》（The Grammar of Ornament）
+  evidence_ref: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md#L258-L258
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 ---
 
 ## 描述
@@ -83,7 +91,7 @@ relations:
 ## 相关知识元
 
 - [工艺美术运动](../movements/arts-and-crafts-movement.md)：该书为 19 世纪装饰改革与图案教学提供了重要语汇。
-
+- [owen-jones](../persons/owen-jones.md)（authored_by：原文直述《装饰法则》为欧文·琼斯最重要的文献，作者归属明确；同段另述其1856年论述，可互证。）
 
 ## 外部补足
 

@@ -23,13 +23,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,7 +38,32 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../publications/more-work-for-mother.md
+  relation_type: author_of
+  note: 反向：原文以书名、引文（Cowan,1983）及“Cowan这部巨作”确认考恩为该著作作者。
+  evidence: 另一本被视为 STS 如椽之作：More Work for Mother— The Ironies of HouseholdTechnology from the Open Hearth to the Microwave，歷史学家 Ruth Schwartz Cowan 检视 20 世纪家用科技（domestic technology）的革新，非但没有减轻家庭主妇的家务勞动，反而「带给妈妈更多工作」（Cowan,1983）。Cowan对家用科技的歷史研究，对于有志于探讨「科技与性别」的后继者饶富启发，如
+    CynthiaCockburn 和 Susan Ormrod 针对微波炉的研究（Cockburn & Ormrod, 1993）。同样地，More Work for Mother也对女性主义设计史的研究展开，奠定基础；Cowan这部巨作
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L54-L54
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/cynthia-cockburn.md
+  relation_type: influenced
+  note: 原文称 Cowan 对家用科技的历史研究对有志于“科技与性别”的后继者饶富启发，并以 Cynthia Cockburn 的微波炉研究为例。
+  evidence: Cowan对家用科技的歷史研究，对于有志于探讨「科技与性别」的后继者饶富启发，如 CynthiaCockburn 和 Susan Ormrod 针对微波炉的研究
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L54-L54
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/susan-ormrod.md
+  relation_type: influenced
+  note: 同一句以 Susan Ormrod 的微波炉研究作为受 Cowan 启发之后继研究例证。
+  evidence: Cowan对家用科技的歷史研究，对于有志于探讨「科技与性别」的后继者饶富启发，如 CynthiaCockburn 和 Susan Ormrod 针对微波炉的研究
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L54-L54
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Ruth Schwartz Cowan
@@ -69,6 +94,9 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [more-work-for-mother](../publications/more-work-for-mother.md)（author_of：反向：原文以书名、引文（Cowan,1983）及“Cowan这部巨作”确认考恩为该著作作者。）
+- [cynthia-cockburn](../persons/cynthia-cockburn.md)（influenced：原文称 Cowan 对家用科技的历史研究对有志于“科技与性别”的后继者饶富启发，并以 Cynthia Cockburn 的微波炉研究为例。）
+- [susan-ormrod](../persons/susan-ormrod.md)（influenced：同一句以 Susan Ormrod 的微波炉研究作为受 Cowan 启发之后继研究例证。）
 
 ## 验证状态
 

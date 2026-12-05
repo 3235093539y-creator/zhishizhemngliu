@@ -285,13 +285,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 35
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 16
+version: 17
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -300,7 +300,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../institutions/bard-graduate-center.md
+  relation_type: location_of
+  note: 反向：原文以同位语“Bard Graduate Center, New York”给出地点。
+  evidence: the Bard Graduate Center, New York
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L99-L99
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: New York
@@ -2648,6 +2656,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [bard-graduate-center](../institutions/bard-graduate-center.md)（location_of：反向：原文以同位语“Bard Graduate Center, New York”给出地点。）
 
 ## 验证状态
 

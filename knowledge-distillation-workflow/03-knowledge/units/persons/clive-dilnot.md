@@ -87,13 +87,13 @@ sources:
     chapter_id: 2016-lees-maffei-design-history-state-of-the-art
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -109,6 +109,14 @@ relations:
   relation_type: author_of
   note: 作者
   evidence: 来源：个人附记（2020-margolin-whd1-frontmatter）
+- target: ../publications/the-state-of-design-history.md
+  relation_type: author_of
+  note: 反向：原文明确 Clive Dilnot 为《The State of Design History》两篇长文的作者。
+  evidence: Clive Dilnot‟s 1984 article in two parts, „The State of Design History‟
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L27-L27
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Clive Dilnot
 language_original: en
@@ -138,6 +146,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [约翰·赫斯克特](john-heskett.md)：Dilnot 主编其文选，二人同属设计史/设计研究脉络。
+- [the-state-of-design-history](../publications/the-state-of-design-history.md)（author_of：反向：原文明确 Clive Dilnot 为《The State of Design History》两篇长文的作者。）
 
 ## 外部补足
 

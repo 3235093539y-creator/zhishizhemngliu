@@ -105,13 +105,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 12
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -143,6 +143,14 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../publications/new-design-source-book.md
+  relation_type: author_of
+  note: 反向：原文称该书由 Penny Sparke 等五人（1995）所编撰；按编撰责任记 authored_by。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Penny Sparke
 language_original: en
@@ -173,6 +181,7 @@ translation_status: source_established
 - [《20世纪的设计与文化导论》](../publications/introduction-to-design-and-culture.md)（作者：作者）
 - [as-long-as-it-s-pink](../publications/as-long-as-it-s-pink.md)（author_of：反向：《只要它是粉色》（As Long As It’s Pink） → 潘尼·斯帕克（Penny Sparke））
 - [introduction-to-design-and-culture-2](../publications/introduction-to-design-and-culture-2.md)（author_of：反向：《设计与文化导论，1900 至今》（An Introduction to Design and Culture, 1900 to the Present） → 潘尼·斯帕克（Penny Sparke））
+- [new-design-source-book](../publications/new-design-source-book.md)（author_of：反向：原文称该书由 Penny Sparke 等五人（1995）所编撰；按编撰责任记 authored_by。）
 
 ## 验证状态
 

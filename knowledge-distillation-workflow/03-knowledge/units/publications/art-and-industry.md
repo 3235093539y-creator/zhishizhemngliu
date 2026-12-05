@@ -24,13 +24,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -39,7 +39,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/herbert-read.md
+  relation_type: authored_by
+  note: 原文以“赫伯特·里德的《艺术与工业》（Art and Industry）”直接署名。
+  evidence: 赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）
+  evidence_ref: 02-sources/2020-margolin-whd2-ch31-commonwealth/ch31-commonwealth.md#L299-L299
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Art and Industry
@@ -68,6 +76,7 @@ name_zh: 《艺术与工业》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [herbert-read](../persons/herbert-read.md)（authored_by：原文以“赫伯特·里德的《艺术与工业》（Art and Industry）”直接署名。）
 
 ## 验证状态
 

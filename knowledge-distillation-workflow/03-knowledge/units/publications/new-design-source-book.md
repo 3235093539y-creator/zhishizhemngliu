@@ -39,13 +39,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -54,7 +54,47 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/penny-sparke.md
+  relation_type: authored_by
+  note: 原文称该书由 Penny Sparke 等五人（1995）所编撰；按编撰责任记 authored_by。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/felice-hodges.md
+  relation_type: authored_by
+  note: 同一句将 Felice Hodges 列为该书的编撰者之一。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/emma-dent-coad.md
+  relation_type: authored_by
+  note: 同一句将 Emma Dent Coad 列为该书的编撰者之一。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/anne-stone.md
+  relation_type: authored_by
+  note: 同一句将 Anne Stone 列为该书的编撰者之一。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/hugh-aldersey-williams.md
+  relation_type: authored_by
+  note: 同一句将 Hugh Aldersey-Williams 列为该书的编撰者之一。
+  evidence: 设计史家 Penny Sparke、Felice Hodges、Emma Dent Coad、Anne Stone 及 Hugh Aldersey-Williams（1995）所编撰的设计图集性质 The New DesignSource Book一书
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L84-L84
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: New Design Source Book
@@ -83,6 +123,11 @@ J. Sparke 著，李玉龙、张建成合译，1993 年；英文原版 1992 年
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [penny-sparke](../persons/penny-sparke.md)（authored_by：原文称该书由 Penny Sparke 等五人（1995）所编撰；按编撰责任记 authored_by。）
+- [felice-hodges](../persons/felice-hodges.md)（authored_by：同一句将 Felice Hodges 列为该书的编撰者之一。）
+- [emma-dent-coad](../persons/emma-dent-coad.md)（authored_by：同一句将 Emma Dent Coad 列为该书的编撰者之一。）
+- [anne-stone](../persons/anne-stone.md)（authored_by：同一句将 Anne Stone 列为该书的编撰者之一。）
+- [hugh-aldersey-williams](../persons/hugh-aldersey-williams.md)（authored_by：同一句将 Hugh Aldersey-Williams 列为该书的编撰者之一。）
 
 ## 验证状态
 

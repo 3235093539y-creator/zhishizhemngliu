@@ -23,13 +23,13 @@ sources:
     chapter_id: 2017-lees-maffei-design-history-at-40
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -38,7 +38,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/umea-institute-of-design.md
+  relation_type: associated_institution
+  note: 原文“of”直接表明罗森巴克所属于默奥设计学院。
+  evidence: Søren Rosenbak of Umeå Institute of Design
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L23-L23
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: Søren Rosenbak
@@ -69,6 +77,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [umea-institute-of-design](../institutions/umea-institute-of-design.md)（associated_institution：原文“of”直接表明罗森巴克所属于默奥设计学院。）
 
 ## 验证状态
 

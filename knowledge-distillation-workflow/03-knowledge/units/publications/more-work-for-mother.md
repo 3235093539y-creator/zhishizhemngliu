@@ -31,13 +31,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -46,7 +46,24 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/ruth-schwarz-cowan.md
+  relation_type: authored_by
+  note: 原文以所有格明确 Ruth Schwarz-Cowan 为该著作作者。
+  evidence: Ruth Schwarz-Cowan‟s More Work for Mother
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L111-L111
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/ruth-schwartz-cowan.md
+  relation_type: authored_by
+  note: 原文以书名、引文（Cowan,1983）及“Cowan这部巨作”确认考恩为该著作作者。
+  evidence: 另一本被视为 STS 如椽之作：More Work for Mother— The Ironies of HouseholdTechnology from the Open Hearth to the Microwave，歷史学家 Ruth Schwartz Cowan 检视 20 世纪家用科技（domestic technology）的革新，非但没有减轻家庭主妇的家务勞动，反而「带给妈妈更多工作」（Cowan,1983）。Cowan对家用科技的歷史研究，对于有志于探讨「科技与性别」的后继者饶富启发，如
+    CynthiaCockburn 和 Susan Ormrod 针对微波炉的研究（Cockburn & Ormrod, 1993）。同样地，More Work for Mother也对女性主义设计史的研究展开，奠定基础；Cowan这部巨作
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L54-L54
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: More Work for Mother
@@ -75,6 +92,8 @@ name_zh: 《为母更忙》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ruth-schwarz-cowan](../persons/ruth-schwarz-cowan.md)（authored_by：原文以所有格明确 Ruth Schwarz-Cowan 为该著作作者。）
+- [ruth-schwartz-cowan](../persons/ruth-schwartz-cowan.md)（authored_by：原文以书名、引文（Cowan,1983）及“Cowan这部巨作”确认考恩为该著作作者。）
 
 ## 验证状态
 

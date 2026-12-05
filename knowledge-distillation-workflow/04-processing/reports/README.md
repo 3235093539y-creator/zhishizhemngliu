@@ -66,5 +66,8 @@
 | `relation-batch-10.md` | D11 新增 KU 关系 R10 | 41 候选、27 批准、51 边；孤立 0 |
 | `remaining-debts-2026-12-03.md` | 跨类型同名与标题格式债务 | 17 组合并、49 张消歧、82 个标题修正 |
 | `full-duplicate-review-2026-12-03.md` | 全库边界模糊/含义重复复审 | 243 候选、33 合并、26 组消歧；同类型同名 0 |
+| `relation-network-review-2026-12-05.md` | 全库关系网复审 | 30,937→30,877；重复边 0；同向 inverse 0 |
+| `relation-coverage-2026-12-05.md` | 关系覆盖率与遗漏串联 | 383 候选、29 通过、58 边；孤岛 12,400→12,371 |
+| `source-relation-extraction-2026-12-06.md` | 来源逐段抽取 + Wikidata/LCNAF | 52 来源、244 通过；孤岛 12,400→12,085 |
 
 > 该报告用于后续 ingest / KU 建条；不进入 `03-knowledge/` 作为已建知识。

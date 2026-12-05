@@ -88,13 +88,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 10
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 8
+version: 9
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -114,6 +114,14 @@ relations:
   relation_type: associated_person
   note: 吉迪恩邀阿尔托经其Wohnbedarf连锁店在瑞士分销家具
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: ../publications/mechanization-takes-command.md
+  relation_type: author_of
+  note: 反向：原文以“X 的经典之作《Y》”确认吉迪恩为该书作者。
+  evidence: '希格弗来德·基顿（Siegfried Giedion）的经典之作《机械化指挥：对匿名历史的贡献》（Mechanization Takes Command: A Contribution to Anonymous History）'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch13-america/ch13-america.md#L891-L891
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Siegfried Giedion
 language_original: en
@@ -145,7 +153,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [现代主义](../movements/modernism.md)：Giedion 的现代建筑史叙述与 modernism 运动互为语境。
-
+- [mechanization-takes-command](../publications/mechanization-takes-command.md)（author_of：反向：原文以“X 的经典之作《Y》”确认吉迪恩为该书作者。）
 
 ## 外部补足
 

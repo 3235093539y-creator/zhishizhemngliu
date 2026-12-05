@@ -58,7 +58,7 @@ consensus: tentative
 source_count: 5
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -80,6 +80,14 @@ relations:
   relation_type: contains
   note: 1930年代监管并新建国营工厂的银行
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../institutions/izmir-university-of-economics.md
+  relation_type: location_of
+  note: 反向：原文在“In neighbouring Turkey”语境下给出该大学，机构—国家关系明确。
+  evidence: In neighbouring Turkey, standalone Design History course are not the norm. For example, at the Izmir University of Economics
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L95-L95
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 modern_name: Turkey
 name_zh: 土耳其
@@ -132,6 +140,7 @@ aliases:
 - [奥斯曼帝国（Ottoman Empire）](../polities/ottoman-empire.md)（继起于：1923年继承帝国核心疆域并废除君主制）
 - [穆斯塔法·凯末尔·阿塔图尔克（Mustafa Kemal Atatürk）](../persons/mustafa-kemal-ataturk.md)（统治者为：1923年起任首任总统并主导改革）
 - [苏美尔银行（Sümerbank）](../institutions/sumerbank.md)（包含：1930年代监管并新建国营工厂的银行）
+- [izmir-university-of-economics](../institutions/izmir-university-of-economics.md)（location_of：反向：原文在“In neighbouring Turkey”语境下给出该大学，机构—国家关系明确。）
 
 ## 验证状态
 

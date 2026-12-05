@@ -16,13 +16,13 @@ sources:
     chapter_id: ch15-early-industrialization
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/angelo-agostini.md
+  relation_type: authored_by
+  note: 原文直述阿格斯蒂尼在《里约生活》上发表系列故事《As Aventuras de Nhô Quim》，并称其为同名连环画的早期版本；“发表”未明言“创作”，降为 tier2。
+  evidence: 在最后这份刊物上，他发表了一则带有系列形象的故事——As Aventuras de Nhô Quim，这是同名连环画的早期版本。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md#L232-L232
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: As Aventuras de Nhô Quim
@@ -61,6 +69,7 @@ name_zh: As Aventuras de Nhô Quim
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [angelo-agostini](../persons/angelo-agostini.md)（authored_by：原文直述阿格斯蒂尼在《里约生活》上发表系列故事《As Aventuras de Nhô Quim》，并称其为同名连环画的早期版本；“发表”未明言“创作”，降为 tier2。）
 
 ## 验证状态
 

@@ -722,7 +722,7 @@ consensus: tentative
 source_count: 90
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 26
+version: 28
 evidence_status: source_backed
 disambiguation: 同名异指：本卡为美国地理区域；政体见 united-states-2。
 relations:
@@ -734,6 +734,22 @@ relations:
   relation_type: influenced_by
   note: 殖民统治塑造其早期工艺与印刷业
   evidence: 来源：第7章 文化的交汇（2020-margolin-whd1-ch07-cultural-exchange）
+- target: ../institutions/xerox-parc.md
+  relation_type: location_of
+  note: 反向：同一括号以“, USA”直接标明该研究中心所在国家。
+  evidence: Scott Minneman (Xerox Palo Alto Research Center, USA)
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L127-L127
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/northern-illinois-university.md
+  relation_type: location_of
+  note: 反向：原文以“USA”直接标明北伊利诺伊大学位于美国；机构—地点关系明确。
+  evidence: Rebecca Houze (Northern Illinois University, USA)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L85-L85
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 aliases:
 - 美国（United States）
 - 美国（2018-zhu-shuai-century-chinese-design-research-place-111）
@@ -197402,6 +197418,8 @@ translation_status: source_established
 
 - [英国（United Kingdom）](../places/united-kingdom.md)（受影响于：英属殖民地，1776年宣布独立）
 - [殖民主义（colonialism）](../terms/colonialism.md)（受影响于：殖民统治塑造其早期工艺与印刷业）
+- [xerox-parc](../institutions/xerox-parc.md)（location_of：反向：同一括号以“, USA”直接标明该研究中心所在国家。）
+- [northern-illinois-university](../institutions/northern-illinois-university.md)（location_of：反向：原文以“USA”直接标明北伊利诺伊大学位于美国；机构—地点关系明确。）
 
 ## 验证状态
 

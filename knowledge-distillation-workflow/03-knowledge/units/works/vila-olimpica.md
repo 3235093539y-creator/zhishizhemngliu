@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -37,6 +37,14 @@ relations:
   note: 巴塞罗那奥林匹亚村（Vila Olimpica） → 弗兰克·盖里（Frank Gehry）
   evidence: 盖里设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../places/barcelona.md
+  relation_type: located_at
+  note: 巴塞罗那奥林匹亚村（vila-olimpica，work）→ 巴塞罗那（barcelona，place）。原文在列举作品时以同位语明确给出作品所在地 Barcelona。
+  evidence: 巴塞罗那的奥林匹亚村(Vila Olimpica, Barcelona, 1989, 1991-1992)
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L9733-L9733
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -70,6 +78,7 @@ name_zh: 巴塞罗那奥林匹亚村
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [frank-gehry](../persons/frank-gehry.md)（created_by：巴塞罗那奥林匹亚村（Vila Olimpica） → 弗兰克·盖里（Frank Gehry））
+- [barcelona](../places/barcelona.md)（located_at：巴塞罗那奥林匹亚村（vila-olimpica，work）→ 巴塞罗那（barcelona，place）。原文在列举作品时以同位语明确给出作品所在地 Barcelona。）
 
 ## 验证状态
 

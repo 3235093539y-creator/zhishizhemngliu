@@ -24,13 +24,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -39,7 +39,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../persons/alfred-leete.md
+  relation_type: influenced_by
+  note: 反向：原文称弗拉格“援引”利特的一战招募海报设计，属明确视觉借鉴；译为 influenced（利特→弗拉格）。
+  evidence: 英国画家阿尔弗雷德·利特（Alfred Leete）设计的第一次世界大战的招募海报和詹姆斯·蒙哥马利·弗拉格（James Montgomery Flagg）援引它为美军招募设计的海报
+  evidence_ref: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md#L46-L46
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: James Montgomery Flagg
@@ -69,6 +77,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [alfred-leete](../persons/alfred-leete.md)（influenced_by：反向：原文称弗拉格“援引”利特的一战招募海报设计，属明确视觉借鉴；译为 influenced（利特→弗拉格）。）
 
 ## 验证状态
 

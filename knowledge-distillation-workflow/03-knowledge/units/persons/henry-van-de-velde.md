@@ -76,13 +76,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -118,6 +118,22 @@ relations:
   relation_type: uses_procedure
   note: 在 ISAD 印刷厂率先以未来体排印比利时文本
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../terms/arts-and-crafts-school.md
+  relation_type: associated_institution
+  note: “taking over ... from”与“successor”明确 van de Velde 原任该工艺美术学校职位，格罗皮乌斯接任其职务。
+  evidence: his taking over the Academy for Arts and Crafts from the distinguished Belgian architect, Henry van de Velde, who had himself suggested Gropius as his successor
+  evidence_ref: 02-sources/1938-bayer-gropius-bauhaus-moma/1938-bayer-gropius-bauhaus-moma.md#L631-L631
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/societe-les-vingt.md
+  relation_type: associated_institution
+  note: “这个团体”回指前句“二十人”（Société les Vingt）；凡·德·维尔德1888年加入，因需回指列 tier2。
+  evidence: 1888年，亨利·凡·德·维尔德（Henry van de Velde, 1863—1957年）加入了这个团体。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch12-art-nouveau/ch12-art-nouveau.md#L29-L29
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Henry van de Velde
 language_original: en
@@ -151,6 +167,8 @@ translation_status: source_established
 - [高等装饰艺术学院（ISAD / 拉坎布尔）](../institutions/isad-la-cambre.md)（所创作：1927年创办并主持高等装饰艺术学院）
 - [“7艺术”运动（7 Arts）](../terms/seven-arts.md)（交叠于：与“7艺术”同倡工业材料与标准化，但路径为学院建制）
 - [未来体（Futura）](../works/futura-typeface.md)（使用方法：在 ISAD 印刷厂率先以未来体排印比利时文本）
+- [arts-and-crafts-school](../terms/arts-and-crafts-school.md)（associated_institution：“taking over ... from”与“successor”明确 van de Velde 原任该工艺美术学校职位，格罗皮乌斯接任其职务。）
+- [societe-les-vingt](../institutions/societe-les-vingt.md)（associated_institution：“这个团体”回指前句“二十人”（Société les Vingt）；凡·德·维尔德1888年加入，因需回指列 tier2。）
 
 ## 验证状态
 

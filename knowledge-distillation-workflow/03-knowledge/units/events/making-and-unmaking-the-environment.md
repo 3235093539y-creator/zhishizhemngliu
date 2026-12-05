@@ -36,7 +36,7 @@ consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -53,6 +53,14 @@ relations:
   evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
   relation_source: explicit
   confidence: medium
+  review_status: evidence_backed_relation
+- target: ../places/norway.md
+  relation_type: occurred_at
+  note: 原文将“Making and Unmaking the Environment”会议定于奥斯陆大学举行并在挪威。
+  evidence: Making and Unmaking the Environment, convened by Prof Kjetil Fallan from $7 ^ { \mathrm { t h } } { - } 9 ^ { \mathrm { t h } }$ September at the University of Oslo in Norway
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L17-L17
+  relation_source: explicit
+  confidence: high
   review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -80,6 +88,7 @@ uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说�
 ## 相关知识元
 
 - [oslo](../places/oslo.md)（occurred_at：“制造与拆解环境”会议（Making and Unmaking the Environment） → 奥斯陆（Oslo））
+- [norway](../places/norway.md)（occurred_at：原文将“Making and Unmaking the Environment”会议定于奥斯陆大学举行并在挪威。）
 
 ## 验证状态
 

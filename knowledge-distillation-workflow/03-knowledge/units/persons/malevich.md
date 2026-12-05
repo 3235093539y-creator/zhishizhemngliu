@@ -38,13 +38,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -53,7 +53,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/unovis.md
+  relation_type: associated_institution
+  note: 原文以“马列维奇的UNOVIS集团”明确 Malevich 与该机构的归属关系，person→institution；因系所有格表述列 tier2。
+  evidence: 此外他还是卡济米尔·马列维奇（Kazimir Malevich）在斯摩棱斯克的UNOVIS集团代表。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md#L304-L304
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Malevich
@@ -83,6 +91,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [unovis](../institutions/unovis.md)（associated_institution：原文以“马列维奇的UNOVIS集团”明确 Malevich 与该机构的归属关系，person→institution；因系所有格表述列 tier2。）
 
 ## 验证状态
 

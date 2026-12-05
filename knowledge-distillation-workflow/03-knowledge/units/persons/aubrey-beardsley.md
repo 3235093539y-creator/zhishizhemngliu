@@ -73,13 +73,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 8
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -106,6 +106,14 @@ relations:
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/paul-iribe.md
+  relation_type: influenced
+  note: 原文称艾里布的绘画带有比亚兹莱插画风格的痕迹，属风格影响；未用“影响”一词，降为 tier2。
+  evidence: 艾里布的绘画中不仅一处带有奥布里·比亚兹莱（Aubrey Beardsley）插画风格的痕迹，尤其是比亚兹莱那精致的线条，还有浅浅的阴影和空白的背景（图17.17）。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch17-euro-american-modern/ch17-euro-american-modern.md#L297-L297
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Aubrey Beardsley
@@ -136,6 +144,7 @@ translation_status: source_established
 - [日本（Japan）](../places/japan.md)（受影响于：日本印刷品中修长的女性形象刺激了其风格）
 - [凯姆斯科特出版社（Kelmscott Press）](../institutions/kelmscott-press.md)（相关机构：丹特委托其将凯尔姆斯哥特的书籍装饰风格用于大众读物）
 - [studio-cover](../works/studio-cover.md)（creator_of：反向：《工作室》首期封面（Studio cover） → 奥博利·比亚兹莱（Aubrey Beardsley））
+- [paul-iribe](../persons/paul-iribe.md)（influenced：原文称艾里布的绘画带有比亚兹莱插画风格的痕迹，属风格影响；未用“影响”一词，降为 tier2。）
 
 ## 验证状态
 

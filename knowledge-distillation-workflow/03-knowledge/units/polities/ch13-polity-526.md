@@ -25,13 +25,13 @@ sources:
     chapter_id: ch14-canada-australia-nz
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-28'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -40,7 +40,15 @@ role_in_theme: historical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: historical_context
-relations: []
+relations:
+- target: ../persons/john-ruskin.md
+  relation_type: influenced_by
+  note: 反向：约翰·拉斯金 → 工艺美术运动（ch13-polity-526）：原文称拉斯金以其“生活艺术化”思想引领后来的艺术与手工艺美术运动，人物对运动的影响方向明确。
+  evidence: 拉斯金以其生活艺术化的思想，引领了后来的艺术与手工艺美术运动
+  evidence_ref: 02-sources/2018-zhu-shuai-century-chinese-design-research/2018-zhu-shuai-century-chinese-design-research.md#L452-L452
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 aliases:
@@ -76,6 +84,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [john-ruskin](../persons/john-ruskin.md)（influenced_by：反向：约翰·拉斯金 → 工艺美术运动（ch13-polity-526）：原文称拉斯金以其“生活艺术化”思想引领后来的艺术与手工艺美术运动，人物对运动的影响方向明确。）
 
 ## 验证状态
 

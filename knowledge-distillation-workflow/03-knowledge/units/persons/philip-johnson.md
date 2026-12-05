@@ -92,7 +92,7 @@ consensus: tentative
 source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -123,6 +123,14 @@ relations:
   note: 反向：《台阶、椅子和公共广场》（2006-li-yanzu-foreign-design-classics-vol2-publication-666） → 菲利普·约翰逊（Philip Johnson）
   evidence: 菲利普·约翰逊著
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/museum-of-modern-art.md
+  relation_type: associated_institution
+  note: 原文以“MoMA curator”明确 Philip Johnson 与纽约现代艺术博物馆的任职关系。
+  evidence: MoMA curator Philip Johnson‟s Machine Art of 1934
+  evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L57-L57
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -158,6 +166,7 @@ MoMA 策展人
 - [at-3](../works/at-3.md)（creator_of：反向：美国电报电话公司大厦（AT） → 杰拉尔德·飞利浦（Gerald Philips））
 - [crystal-cathedral](../works/crystal-cathedral.md)（creator_of：反向：水晶大教堂（Crystal Cathedral） → 杰拉尔德·飞利浦（Gerald Philips））
 - [2006-li-yanzu-foreign-design-classics-vol2-publication-666](../publications/2006-li-yanzu-foreign-design-classics-vol2-publication-666.md)（author_of：反向：《台阶、椅子和公共广场》（2006-li-yanzu-foreign-design-classics-vol2-publication-666） → 菲利普·约翰逊（Philip Johnson））
+- [museum-of-modern-art](../institutions/museum-of-modern-art.md)（associated_institution：原文以“MoMA curator”明确 Philip Johnson 与纽约现代艺术博物馆的任职关系。）
 
 ## 验证状态
 

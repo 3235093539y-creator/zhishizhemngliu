@@ -16,13 +16,13 @@ sources:
     chapter_id: ch36-asia-japan
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/mukei.md
+  relation_type: associated_institution
+  note: 同一句将松田冈（Matsuda Gonroku）列为无相主要成员。
+  evidence: 其中的主要成员是高村丰周（Takamura Toyochika, 1890—1972），这是津田信夫的一个学生，由其他人推荐加入，另外还有金属工艺师内藤春治（Naito Haruji, 1895—1979）、漆器艺术家山崎（Yamazaki Kakutaro, 1899—1984）和松田冈（Matsuda Gonroku, 1896—1986）。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch36-asia-japan/ch36-asia-japan.md#L35-L35
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Matsuda Gonroku
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [mukei](../institutions/mukei.md)（associated_institution：同一句将松田冈（Matsuda Gonroku）列为无相主要成员。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/karl-marx.md
+  relation_type: authored_by
+  note: 原文直述《共产党宣言》的作者为卡尔·马克思与恩格斯；马克思 slug 在候选内，恩格斯 slug 未在候选，故仅建马克思一条。
+  evidence: 《共产党宣言》（Communist Manifesto）的作者卡尔·马克思（Karl Marx）和弗里德里希·恩格斯（Friedrich Engels）
+  evidence_ref: 02-sources/2020-margolin-whd2-ch20-soviet-union/ch20-soviet-union.md#L29-L29
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 title_original: Communist Manifesto
@@ -61,6 +69,7 @@ name_zh: 《共产党宣言》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [karl-marx](../persons/karl-marx.md)（authored_by：原文直述《共产党宣言》的作者为卡尔·马克思与恩格斯；马克思 slug 在候选内，恩格斯 slug 未在候选，故仅建马克思一条。）
 
 ## 验证状态
 

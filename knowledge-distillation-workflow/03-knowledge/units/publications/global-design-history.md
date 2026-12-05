@@ -65,13 +65,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 4
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -87,6 +87,30 @@ relations:
   relation_type: cited_by
   note: 《世界设计史》总论引证其为全球视角翻开新的一页
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../persons/glenn-adamson.md
+  relation_type: authored_by
+  note: 《全球设计史》（Global Design History） → 格伦·亚当森（Glenn Adamson）
+  evidence: 格伦·亚当森、乔治·雷诺士、萨拉·特斯勒编
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/giorgio-riello.md
+  relation_type: authored_by
+  note: 原文明确《Global Design History》为三人合编文集，乔治·里埃洛为编者之一；按编者署名记 authored_by，tier2。
+  evidence: Adamson, Giorgio Riello, and Sarah Teasley’s edited collection, Global Design History (2011)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L97-L97
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../persons/sarah-teasley.md
+  relation_type: authored_by
+  note: 同上句，莎拉·蒂斯利为该文集合编者之一；按编者署名记 authored_by，tier2。
+  evidence: Adamson, Giorgio Riello, and Sarah Teasley’s edited collection, Global Design History (2011)
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L97-L97
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Global Design History
 language_original: en
@@ -112,6 +136,9 @@ name_zh: 《全球设计史》
 ## 相关知识元
 
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（被引证：《世界设计史》总论引证其为全球视角翻开新的一页）
+- [glenn-adamson](../persons/glenn-adamson.md)（authored_by：《全球设计史》（Global Design History） → 格伦·亚当森（Glenn Adamson））
+- [giorgio-riello](../persons/giorgio-riello.md)（authored_by：原文明确《Global Design History》为三人合编文集，乔治·里埃洛为编者之一；按编者署名记 authored_by，tier2。）
+- [sarah-teasley](../persons/sarah-teasley.md)（authored_by：同上句，莎拉·蒂斯利为该文集合编者之一；按编者署名记 authored_by，tier2。）
 
 ## 验证状态
 

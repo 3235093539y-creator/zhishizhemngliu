@@ -54,7 +54,7 @@ consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -63,7 +63,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../movements/arts-and-crafts-movement.md
+  relation_type: influenced_by
+  note: 反向：原文直述工艺美术运动的原则被现代主义运动领导者改造吸收，运动—运动影响链明确；未出现 influence 一词，故记 tier2。
+  evidence: The Arts and Crafts Movement principles of fitness for purpose and truth to materials were adapted from hand crafting methods into design for mass production by the architects and designers who led the Modern Movement.
+  evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L57-L57
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 aliases:
@@ -97,6 +105,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [arts-and-crafts-movement](../movements/arts-and-crafts-movement.md)（influenced_by：反向：原文直述工艺美术运动的原则被现代主义运动领导者改造吸收，运动—运动影响链明确；未出现 influence 一词，故记 tier2。）
 
 ## 验证状态
 

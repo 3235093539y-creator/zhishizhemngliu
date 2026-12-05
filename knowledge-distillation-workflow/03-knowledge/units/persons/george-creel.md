@@ -16,13 +16,13 @@ sources:
     chapter_id: ch19-world-war-one
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,23 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/committee-on-public-information.md
+  relation_type: associated_institution
+  note: 原文直述克瑞尔率领公共信息委员会。
+  evidence: 机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领
+  evidence_ref: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md#L71-L71
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/division-of-pictorial-publicity.md
+  relation_type: creator_of
+  note: 反向：原文直述克瑞尔创建绘画宣传部。
+  evidence: 克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity）
+  evidence_ref: 02-sources/2020-margolin-whd1-ch19-world-war-one/ch19-world-war-one.md#L71-L71
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: George Creel
@@ -62,6 +78,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [committee-on-public-information](../institutions/committee-on-public-information.md)（associated_institution：原文直述克瑞尔率领公共信息委员会。）
+- [division-of-pictorial-publicity](../institutions/division-of-pictorial-publicity.md)（creator_of：反向：原文直述克瑞尔创建绘画宣传部。）
 
 ## 验证状态
 

@@ -294,7 +294,7 @@ consensus: tentative
 source_count: 35
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 10
+version: 11
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -303,7 +303,15 @@ role_in_theme: term_anchor
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/jan-tschichold.md
+  relation_type: influenced_by
+  note: 反向：原文明确 functionalism 的发展受 Jan Tschichold 设计原则影响，person→movement。
+  evidence: 其发展深受德国平面设计师扬·奇肖尔德（Jan Tschichold）设计原则的影响。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md#L207-L207
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 aliases:
@@ -558,6 +566,7 @@ disambiguation: 保留主类 movement；原 term 小类已并入本卡。
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [jan-tschichold](../persons/jan-tschichold.md)（influenced_by：反向：原文明确 functionalism 的发展受 Jan Tschichold 设计原则影响，person→movement。）
 
 ## 验证状态
 

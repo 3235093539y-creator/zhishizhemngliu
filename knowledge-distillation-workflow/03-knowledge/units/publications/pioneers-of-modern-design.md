@@ -53,13 +53,13 @@ sources:
     chapter_id: 2006-feng-yonghua-design-style-factors
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -76,6 +76,22 @@ relations:
   evidence_ref: 02-sources/2009-lees-maffei-production-consumption-mediation/2009-lees-maffei-production-consumption-mediation.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/pevsner.md
+  relation_type: authored_by
+  note: 书目条明确署名 Pevsner, Nikolaus 为该书作者。
+  evidence: 27.Pevsner, Nikolaus, 1949, Pioneers of Modern Design—From W. Morris to W. Gropius, MO M A, New York.
+  evidence_ref: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md#L354-L354
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/museum-of-modern-art.md
+  relation_type: published_by
+  note: 书目条以“MO M A”（Museum of Modern Art）为出版者，出版—机构关系明确；缩写按原样保留。
+  evidence: Pioneers of Modern Design—From W. Morris to W. Gropius, MO M A, New York.
+  evidence_ref: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md#L354-L354
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -105,6 +121,8 @@ name_zh: 《现代设计的先驱者》
 ## 相关知识元
 
 - [nikolaus-pevsner](../persons/nikolaus-pevsner.md)（authored_by：《现代设计的先驱者》（Pioneers of Modern Design） → 尼古拉斯·佩夫斯纳（Nikolaus Pevsner））
+- [pevsner](../persons/pevsner.md)（authored_by：书目条明确署名 Pevsner, Nikolaus 为该书作者。）
+- [museum-of-modern-art](../institutions/museum-of-modern-art.md)（published_by：书目条以“MO M A”（Museum of Modern Art）为出版者，出版—机构关系明确；缩写按原样保留。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: ch15-early-industrialization
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -31,7 +31,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../places/egypt.md
+  relation_type: located_at
+  note: 原文直述该杂志1877年在埃及出版；出版物—地点关系明确。
+  evidence: '第一本带有漫画的阿拉伯语杂志Abou Naddara: Organe de la Jeunesse d''Egypte于1877年在埃及出版。'
+  evidence_ref: 02-sources/2020-margolin-whd1-ch15-early-industrialization/ch15-early-industrialization.md#L455-L455
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 title_original: Abou Naddara
@@ -61,6 +69,7 @@ Abou Naddara: Organe de la Jeunesse d'Egypte，1877 年；图 15.11（原文图�
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [egypt](../places/egypt.md)（located_at：原文直述该杂志1877年在埃及出版；出版物—地点关系明确。）
 
 ## 验证状态
 

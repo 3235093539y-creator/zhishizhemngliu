@@ -466,3 +466,39 @@
 - **关系**：31,004→30,937；孤立 0。
 - **验证**：字段/层级/关系审计 0；`pre_commit_check` 0；`audit_repo --strict` 0。
 - **报告**：`04-processing/reports/full-duplicate-review-2026-12-03.md`。
+
+## v11.7 全库关系网复审（2026-12-05）
+
+- **新增审计**：`05-scripts/audit_relation_semantics.py`（重复三元组/同对多类型/端点类型/证据/枢纽）。
+- **结构修复**：重复边 48→0；同向 inverse 12→0；总边 30,937→30,877。
+- **索引生成器**：`build_relation_index.py` 输出前按 `(source,target,type)` 去重。
+- **剩余**：端点类型不匹配 152 条、explicit 缺 evidence_ref 1,338 条、高度 >50 节点 13 个。
+- **验证**：broken/invalid/missing inverse/weak 0；孤立 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/relation-network-review-2026-12-05.md`。
+
+## v11.8 关系覆盖率与遗漏知识元串联（2026-12-05）
+
+- **覆盖率审计**：`05-scripts/audit_relation_coverage.py`；语义孤岛 12,400/13,797。
+- **全库扫描**：`plan_new_unit_relations.py --all`、`plan_source_relations.py --all`，候选 383。
+- **复核**：29 通过、354 拒绝；新增 58 条边（29 对 + inverse）。
+- **结果**：语义边 2,819→2,877；语义孤岛 12,400→12,371。
+- **验证**：关系总边 30,935；重复 0；同向 inverse 0；孤立 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/relation-coverage-2026-12-05.md`。
+
+## v11.9 来源逐段关系抽取 + 权威补全（2026-12-06）
+
+- **窗口**：Top 8 来源，306 段。
+- **文本抽取**：68 通过、61 对、106 边；类型 authored_by 22、located_at 16、associated_institution 16、created_by 12。
+- **权威**：Wikidata 扫描 100、命中 8（Alfred H. Barr → MoMA/Harvard/Princeton）；LCNAF 100、命中 0。
+- **覆盖率**：语义边 2,819→2,987；语义孤岛 12,400→12,265；总边 31,045。
+- **验证**：重复三元组 0；同向 inverse 0；孤立 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/source-relation-extraction-2026-12-06.md`。
+
+## v11.10 来源逐段抽取扩批（2026-12-06）
+
+- **覆盖**：累计 52 个来源有可抽取窗口；9 个来源无“同段两个可识别 KU”。
+- **通过**：本轮追加 176 条，累计 244 条。
+- **类型**：authored_by 82、associated_institution 74、located_at 35、created_by 27、influenced 21、occurred_at 4、published_by 1。
+- **覆盖率**：语义边 2,987→3,226；语义孤岛 12,265→12,085；总边 31,284。
+- **验证**：重复三元组 0；同向 inverse 0；孤立 0；`pre_commit_check` 0；`audit_repo --strict` 0。
+- **报告**：`04-processing/reports/source-relation-extraction-2026-12-06.md`。

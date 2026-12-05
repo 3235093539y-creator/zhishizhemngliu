@@ -16,13 +16,13 @@ sources:
     chapter_id: ch29-latin-america-cuba-mexico-brazil
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/washington.md
+  relation_type: occurred_at
+  note: 第一届美洲国家国际会议（ch29-event-333） → 华盛顿（Washington）
+  evidence: 1889年，在华盛顿特区举行的第一届美洲国家国际会议上，旨在促进美国与拉丁美洲双边贸易的议案首次启动。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L18-L22
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 ---
@@ -58,6 +66,7 @@ uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [washington](../places/washington.md)（occurred_at：第一届美洲国家国际会议（ch29-event-333） → 华盛顿（Washington））
 
 ## 验证状态
 

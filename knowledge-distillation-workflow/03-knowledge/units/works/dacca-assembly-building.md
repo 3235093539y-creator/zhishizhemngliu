@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -33,6 +33,14 @@ topic_memberships:
   role: key_work
 relations:
 - target: ../persons/louis-kahn.md
+  relation_type: created_by
+  note: 达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021）
+  evidence: 路易·汉设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/2002-wang-shouzhi-history-of-modern-design-person-2021.md
   relation_type: created_by
   note: 达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021）
   evidence: 路易·汉设计
@@ -70,6 +78,7 @@ name_zh: 达卡议会大厦
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [louis-kahn](../persons/louis-kahn.md)（created_by：达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021））
+- [2002-wang-shouzhi-history-of-modern-design-person-2021](../persons/2002-wang-shouzhi-history-of-modern-design-person-2021.md)（created_by：达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021））
 
 ## 验证状态
 

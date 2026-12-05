@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,23 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../works/cactus.md
+  relation_type: creator_of
+  note: 反向：“卡克图斯”衣架（cactus，work）→ 阿基佐姆小组（archizoom，institution）。原文直接以“阿基佐姆小组设计的”指认设计者。
+  evidence: 阿基佐姆小组（Archizoom Group）设计的“卡克图斯”（Cactus）衣架和“卡皮特洛”（Capitello）椅子
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L2408-L2408
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/capitello.md
+  relation_type: creator_of
+  note: 反向：“卡皮特洛”椅子（capitello，work）→ 阿基佐姆小组（archizoom，institution）。同一句直接指认设计者。
+  evidence: 阿基佐姆小组（Archizoom Group）设计的“卡克图斯”（Cactus）衣架和“卡皮特洛”（Capitello）椅子
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L2408-L2408
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Archizoom
@@ -62,6 +78,8 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [cactus](../works/cactus.md)（creator_of：反向：“卡克图斯”衣架（cactus，work）→ 阿基佐姆小组（archizoom，institution）。原文直接以“阿基佐姆小组设计的”指认设计者。）
+- [capitello](../works/capitello.md)（creator_of：反向：“卡皮特洛”椅子（capitello，work）→ 阿基佐姆小组（archizoom，institution）。同一句直接指认设计者。）
 
 ## 验证状态
 

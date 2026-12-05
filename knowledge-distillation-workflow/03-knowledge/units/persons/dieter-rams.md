@@ -87,13 +87,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 10
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 7
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -151,6 +151,14 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../works/sk.md
+  relation_type: creator_of
+  note: 反向：“SK4”收录机（sk，work）→ 迪特·兰姆斯（dieter-rams，person）。原文直述 SK4 是拉姆斯的设计。
+  evidence: 许多拉姆斯的设计创造了设计历史。首先就是著名的1956年的“SK4”收录机
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L2402-L2402
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Dieter Rams
@@ -194,6 +202,7 @@ aliases:
 - [braun-et](../works/braun-et.md)（creator_of：反向：ET22 电子计算器（Braun ET） → 迪特·兰姆斯（Dieter Rams））
 - [braun-sk](../works/braun-sk.md)（creator_of：反向：SK4 型收音唱机（Braun SK） → 迪特·兰姆斯（Dieter Rams））
 - [tg](../works/tg.md)（creator_of：反向：布劳恩 TG-50 磁带录音机 → 迪特·兰姆斯（Dieter Rams））
+- [sk](../works/sk.md)（creator_of：反向：“SK4”收录机（sk，work）→ 迪特·兰姆斯（dieter-rams，person）。原文直述 SK4 是拉姆斯的设计。）
 
 ## 验证状态
 

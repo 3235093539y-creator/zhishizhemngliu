@@ -129,7 +129,7 @@ consensus: tentative
 source_count: 15
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -203,6 +203,38 @@ relations:
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
+- target: ../publications/the-culture-of-design.md
+  relation_type: author_of
+  note: 反向：原文以“Guy Julier 教授撰写的 The culture of design”明确作者。
+  evidence: Guy Julier 教授撰写的 The culture of design
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L17-L17
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/royal-college-of-art.md
+  relation_type: associated_institution
+  note: 原文称 Julier 于 1980 年代中期就读英国皇家艺术学院；人物—机构（学生）关联明确。
+  evidence: Julier于 1980年代中期，就读英国皇家艺术学院（Royal College of Art）
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L17-L17
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/dictionary-of-design-since.md
+  relation_type: author_of
+  note: 反向：同一句将 The Dictionary of Design Since 1900 列为 Julier 的著作；主语承前为 Julier。
+  evidence: 其他相关著述包括：New Spanish Design（1991）、The Dictionary of Design Since 1900（1993）
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L17-L17
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../institutions/victoria.md
+  relation_type: associated_institution
+  note: 原文明确 Julier 任职于 Victoria & Albert Museum。
+  evidence: Julier 同时任职于 Victoria & Albert Museum
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L17-L17
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Guy Julier
 language_original: en
@@ -238,6 +270,10 @@ translation_status: source_established
 - [experimenta](../publications/experimenta.md)（author_of：反向：《Experimenta》 → 盖·尤利耶尔（Guy Julier））
 - [journal-of-visual-culture](../publications/journal-of-visual-culture.md)（author_of：反向：《Journal of Visual Culture》 → 盖·尤利耶尔（Guy Julier））
 - [new-spanish-design](../publications/new-spanish-design.md)（author_of：反向：《New Spanish Design》 → 盖·尤利耶尔（Guy Julier））
+- [the-culture-of-design](../publications/the-culture-of-design.md)（author_of：反向：原文以“Guy Julier 教授撰写的 The culture of design”明确作者。）
+- [royal-college-of-art](../institutions/royal-college-of-art.md)（associated_institution：原文称 Julier 于 1980 年代中期就读英国皇家艺术学院；人物—机构（学生）关联明确。）
+- [dictionary-of-design-since](../publications/dictionary-of-design-since.md)（author_of：反向：同一句将 The Dictionary of Design Since 1900 列为 Julier 的著作；主语承前为 Julier。）
+- [victoria](../institutions/victoria.md)（associated_institution：原文明确 Julier 任职于 Victoria & Albert Museum。）
 
 ## 验证状态
 

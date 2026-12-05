@@ -29,7 +29,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +44,14 @@ relations:
   note: 《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek）
   evidence: 帕帕奈克著
   evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/papanek.md
+  relation_type: authored_by
+  note: 原文书目条以 Victor Papanek 署名《The Green Imperative》；publication→person。
+  evidence: 'Papanek, Victor. 1995. The Green Imperative: Ecology and Ethics in Design and Architecture.'
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L193-L193
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -76,6 +84,7 @@ name_zh: 《绿色律令》
 ## 相关知识元
 
 - [victor-papanek](../persons/victor-papanek.md)（authored_by：《绿色律令》（The Green Imperative） → 维克多·帕帕奈克（Victor Papanek））
+- [papanek](../persons/papanek.md)（authored_by：原文书目条以 Victor Papanek 署名《The Green Imperative》；publication→person。）
 
 ## 验证状态
 

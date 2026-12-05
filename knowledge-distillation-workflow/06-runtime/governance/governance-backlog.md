@@ -1,16 +1,14 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-12-03 20:48
+> Snapshot: 2026-12-06 02:14
 > Structural health: 93/130
 > Knowledge units: 13797
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
 
-| ID | Issue | Scope | Status |
-|---|---|---|---|
-| P0-RULE-DRIFT | active rules differ from repository facts | 1 findings | open |
+No active items.
 
 ## System defects - P1
 
@@ -59,6 +57,6 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-12-03 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-12-03 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-12-03 | completed |
+| C-FM | required frontmatter coverage complete | 2026-12-06 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-12-06 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-12-06 | completed |

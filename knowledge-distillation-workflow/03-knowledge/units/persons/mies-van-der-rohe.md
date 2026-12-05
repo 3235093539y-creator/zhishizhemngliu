@@ -181,13 +181,13 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 22
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 10
+version: 11
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -205,6 +205,14 @@ relations:
   relation_type: associated_institution
   note: 末任校长（1930—1933）
   evidence: 来源：第21章 魏玛德国（2020-margolin-whd2-ch21-weimar）
+- target: ../publications/stavba.md
+  relation_type: author_of
+  note: 反向：原文明确《Stavba》经常刊登 Mies van der Rohe 的文章，publication→person；因未点名单篇作品列 tier2。
+  evidence: 通过经常刊登沃尔特·格罗皮乌斯(Walter Gropius)，密斯·凡·德·罗(Mies van der Rohe）及其他海外建筑师的文章来宣传纯粹主义（Purist）和构成主义（Constructivist）建筑。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch25-central-eastern-europe/ch25-central-eastern-europe.md#L60-L60
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Mies van der Rohe
 language_original: en
@@ -245,6 +253,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - [包豪斯（Bauhaus）](../institutions/bauhaus.md)（相关机构：末任校长（1930—1933））
+- [stavba](../publications/stavba.md)（author_of：反向：原文明确《Stavba》经常刊登 Mies van der Rohe 的文章，publication→person；因未点名单篇作品列 tier2。）
 
 ## 验证状态
 

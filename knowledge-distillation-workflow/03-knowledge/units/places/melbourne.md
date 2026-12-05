@@ -40,7 +40,7 @@ consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -49,7 +49,15 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../institutions/swinburne-university-of-technology.md
+  relation_type: location_of
+  note: 反向：原文以同位语给出斯威本科技大学位于墨尔本。
+  evidence: Swinburne University of Technology, Melbourne
+  evidence_ref: 02-sources/2013-lees-maffei-huppatz-why-design-history/2013-lees-maffei-huppatz-why-design-history.md#L105-L105
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: Melbourne
@@ -86,6 +94,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [swinburne-university-of-technology](../institutions/swinburne-university-of-technology.md)（location_of：反向：原文以同位语给出斯威本科技大学位于墨尔本。）
 
 ## 验证状态
 

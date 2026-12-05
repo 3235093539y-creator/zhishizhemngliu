@@ -54,13 +54,13 @@ sources:
     chapter_id: 2016-palmer-dodson-aesthetics
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -69,7 +69,15 @@ role_in_theme: key_publication
 topic_memberships:
 - topic: topics/print-and-exhibition-culture.md
   role: key_publication
-relations: []
+relations:
+- target: ../persons/grace-lees-maffei.md
+  relation_type: authored_by
+  note: 原文书目条以二人署名列出《Why Design History?》，格雷斯·李斯-马费伊为作者之一；publication→person。
+  evidence: Huppatz, Daniel J. and Grace Lees-Maffei. 2013. “Why Design History? A Multi-National Perspective on the State and Purpose of the Field.”
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L161-L161
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: Why Design History
@@ -98,6 +106,7 @@ name_zh: 〈Why Design History? A Multi-National Perspective on the State and Pu
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [grace-lees-maffei](../persons/grace-lees-maffei.md)（authored_by：原文书目条以二人署名列出《Why Design History?》，格雷斯·李斯-马费伊为作者之一；publication→person。）
 
 ## 验证状态
 

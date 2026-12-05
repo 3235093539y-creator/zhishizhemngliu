@@ -55,13 +55,19 @@ def api(params):
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--new-yaml", nargs="+", type=Path, required=True)
+    parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
+    parser.add_argument("--all", action="store_true")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=100)
     args = parser.parse_args()
 
     new = set()
-    for path in args.new_yaml:
+    if args.all:
+        rels = yaml.safe_load((BASE / "03-knowledge" / "quality" / "relation-index.yml").read_text(encoding="utf-8")) or []
+        linked = {Path(r.get("source", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        linked |= {Path(r.get("target", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        new = None  # filled after units loaded
+    for path in ([] if args.all else args.new_yaml):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for ku in data.get("kus") or []:
             new.add(ku.get("slug"))
@@ -80,9 +86,13 @@ def main() -> int:
                     if key:
                         index.setdefault((fm.get("type"), key), path.stem)
 
+    if args.all:
+        linked = {Path(r.get("source", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        linked |= {Path(r.get("target", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        new = {slug for slug in units if slug not in linked}
     targets = [
-        slug for slug in sorted(new)
-        if slug in units and units[slug]["type"] in {"person", "institution", "publication", "work"} and units[slug]["en"]
+        slug for slug in sorted(new or [])
+        if slug in units and units[slug]["type"] in {"person", "institution", "publication", "work"} and units[slug]["en"] and units[slug]["en"].strip().lower() != slug.lower()
     ]
     targets.sort(key=lambda s: ({"person": 0, "publication": 1, "work": 2, "institution": 3}[units[s]["type"]], s))
     targets = targets[: args.limit]
@@ -94,7 +104,7 @@ def main() -> int:
         hit = None
         for item in search.get("search") or []:
             label = item.get("label") or ""
-            if norm(label) == norm(unit["en"]) or norm(unit["en"]).endswith(norm(label)):
+            if norm(label) == norm(unit["en"]) or norm(label) == norm(re.split(r"（|\(", unit["en"])[0]):
                 hit = item; break
         if not hit:
             continue

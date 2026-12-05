@@ -33,13 +33,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -69,6 +69,14 @@ relations:
   relation_type: associated_work
   note: 成为该院印刷厂的标准现代字体
   evidence: 来源：第24章 西欧与南欧（2020-margolin-whd2-ch24-western-southern-europe）
+- target: ../persons/paul-renner.md
+  relation_type: created_by
+  note: 原文以所有格“保罗·伦纳的‘未来体’”直接确认 Futura 的设计者。
+  evidence: “高迪”无衬线体（Goudy San Serif，1930）是保罗·伦纳的“未来体”（Futura）蹩脚的竞争对手。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L935-L935
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Futura
 language_original: en
@@ -99,6 +107,7 @@ name_zh: 未来体
 - [新版式（Die Neue Typographie）](../terms/new-typography.md)（派生于：新版式无衬线主张的字体实现）
 - [亨利·凡·德·维尔德（Henry van de Velde）](../persons/henry-van-de-velde.md)（相关人物：在 ISAD 印刷厂率先以其排印文本）
 - [高等装饰艺术学院（ISAD / 拉坎布尔）](../institutions/isad-la-cambre.md)（相关作品：成为该院印刷厂的标准现代字体）
+- [paul-renner](../persons/paul-renner.md)（created_by：原文以所有格“保罗·伦纳的‘未来体’”直接确认 Futura 的设计者。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: ch37-world-war-two
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../places/ohio.md
+  relation_type: located_at
+  note: 空军航空医学实验室（ch37-institution-576） → 俄亥俄州（Ohio）
+  evidence: 进行该研究的一个主要的部门是位于俄亥俄州代顿市（Dayton）的空军航空医学实验室。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch37-world-war-two/ch37-world-war-two.md#L492-L496
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: ch37-institution-576
@@ -62,6 +70,7 @@ research_body；新增；B-17 控制面板重设计
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ohio](../places/ohio.md)（located_at：空军航空医学实验室（ch37-institution-576） → 俄亥俄州（Ohio））
 
 ## 验证状态
 

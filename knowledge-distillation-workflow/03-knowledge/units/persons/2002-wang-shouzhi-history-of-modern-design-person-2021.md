@@ -30,7 +30,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -43,6 +43,14 @@ relations:
 - target: ../works/2002-wang-shouzhi-history-of-modern-design-work-2064.md
   relation_type: creator_of
   note: 反向：孟加拉国会大厦（2002-wang-shouzhi-history-of-modern-design-work-2064） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021）
+  evidence: 路易·汉设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../works/dacca-assembly-building.md
+  relation_type: creator_of
+  note: 反向：达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021）
   evidence: 路易·汉设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
@@ -79,6 +87,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2002-wang-shouzhi-history-of-modern-design-work-2064](../works/2002-wang-shouzhi-history-of-modern-design-work-2064.md)（creator_of：反向：孟加拉国会大厦（2002-wang-shouzhi-history-of-modern-design-work-2064） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021））
+- [dacca-assembly-building](../works/dacca-assembly-building.md)（creator_of：反向：达卡议会大厦（Dacca Assembly Building） → 路易·汉（2002-wang-shouzhi-history-of-modern-design-person-2021））
 
 ## 验证状态
 

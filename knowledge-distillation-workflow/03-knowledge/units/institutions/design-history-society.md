@@ -80,13 +80,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 9
 last_verified: 2026-11-17
 review_due: '2027-11-10'
-version: 10
+version: 11
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: A
@@ -99,7 +99,15 @@ topic_memberships:
   role: key_institution
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/england.md
+  relation_type: located_at
+  note: 原文直述设计史学会1977年创立于英格兰。
+  evidence: the Design History Society, founded in England in 1977
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L11-L11
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Design History Society
 language_original: en
@@ -130,6 +138,7 @@ verification_level: L1
 ## 相关知识元
 
 - 暂无正式关系（见 relation-index.yml）
+- [england](../places/england.md)（located_at：原文直述设计史学会1977年创立于英格兰。）
 
 ## 验证状态
 

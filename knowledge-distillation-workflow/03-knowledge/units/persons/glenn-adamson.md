@@ -61,7 +61,7 @@ consensus: tentative
 source_count: 6
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -76,6 +76,14 @@ relations:
   note: 反向：《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson）
   evidence: 格伦·亚当森编
   evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/global-design-history.md
+  relation_type: author_of
+  note: 反向：《全球设计史》（Global Design History） → 格伦·亚当森（Glenn Adamson）
+  evidence: 格伦·亚当森、乔治·雷诺士、萨拉·特斯勒编
+  evidence_ref: 02-sources/2020-margolin-whd1-frontmatter/general-introduction.md#L1
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -108,6 +116,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [craft-reader](../publications/craft-reader.md)（author_of：反向：《工艺读本》（The Craft Reader） → 格伦·亚当森（Glenn Adamson））
+- [global-design-history](../publications/global-design-history.md)（author_of：反向：《全球设计史》（Global Design History） → 格伦·亚当森（Glenn Adamson））
 
 ## 验证状态
 

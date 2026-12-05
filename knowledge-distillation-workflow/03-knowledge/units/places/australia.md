@@ -121,13 +121,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 10
+version: 11
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -145,6 +145,14 @@ relations:
   relation_type: instantiates
   note: 白澳政策与原住民同化政策是殖民地治理逻辑的延续
   evidence: 来源：第31章 英联邦国家：加拿大、澳大利亚和新西兰（2020-margolin-whd2-ch31-commonwealth）
+- target: ../institutions/university-of-queensland.md
+  relation_type: location_of
+  note: 反向：原文以“University of Queensland, Australia”同位语直接给出该校所在国家。
+  evidence: David Radcliffe (University of Queensland, Australia)
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L127-L127
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 modern_name: Australia
 name_zh: 澳大利亚
@@ -184,6 +192,7 @@ aliases:
 
 - [澳大利亚制造优先联盟（Australian Made Preference League）](../institutions/australian-made-preference-league.md)（包含：1924年成立的制造优先联盟，以白色大火车巡展推销国货）
 - [殖民主义（colonialism）](../terms/colonialism.md)（体现：白澳政策与原住民同化政策是殖民地治理逻辑的延续）
+- [university-of-queensland](../institutions/university-of-queensland.md)（location_of：反向：原文以“University of Queensland, Australia”同位语直接给出该校所在国家。）
 
 ## 验证状态
 

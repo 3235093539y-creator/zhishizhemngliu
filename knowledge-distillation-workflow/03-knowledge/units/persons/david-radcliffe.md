@@ -16,13 +16,13 @@ sources:
     chapter_id: 2010-cross-developing-design-as-a-discipline
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/university-of-queensland.md
+  relation_type: associated_institution
+  note: 原文在会议参与者介绍中以括号标明 David Radcliffe 的所属机构为昆士兰大学；人物—机构关联明确。
+  evidence: David Radcliffe (University of Queensland, Australia)
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L127-L127
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 name_original: David Radcliffe
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [university-of-queensland](../institutions/university-of-queensland.md)（associated_institution：原文在会议参与者介绍中以括号标明 David Radcliffe 的所属机构为昆士兰大学；人物—机构关联明确。）
 
 ## 验证状态
 

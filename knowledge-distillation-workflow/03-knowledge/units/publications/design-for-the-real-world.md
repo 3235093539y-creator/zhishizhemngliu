@@ -63,13 +63,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 7
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 7
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -84,6 +84,14 @@ relations:
   note: 《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek）
   evidence: 帕帕奈克著
   evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/papanek.md
+  relation_type: authored_by
+  note: 原文书目条以 Victor Papanek 署名《Design for the Real World》；publication→person。
+  evidence: 'Papanek, Victor. 1971. Design for the Real World: Human Ecology and Social Change.'
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L189-L189
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -115,6 +123,7 @@ name_zh: 《为真实世界而设计》
 ## 相关知识元
 
 - [victor-papanek](../persons/victor-papanek.md)（authored_by：《为真实世界而设计》（Design for the Real World） → 维克多·帕帕奈克（Victor Papanek））
+- [papanek](../persons/papanek.md)（authored_by：原文书目条以 Victor Papanek 署名《Design for the Real World》；publication→person。）
 
 ## 验证状态
 

@@ -25,13 +25,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -40,7 +40,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/storehouse.md
+  relation_type: associated_institution
+  note: 原文以“他的Storehouse集团”明确把 Terence Conran 与 Storehouse 集团关联；同句的兼并行为不在允许关系类型内，仅取人物—机构关联。
+  evidence: 他的Storehouse集团兼并了Mothercare, British Home Stores, Richard Shops, 及Heals
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1159-L1159
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Terence Conran
@@ -70,6 +78,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [storehouse](../institutions/storehouse.md)（associated_institution：原文以“他的Storehouse集团”明确把 Terence Conran 与 Storehouse 集团关联；同句的兼并行为不在允许关系类型内，仅取人物—机构关联。）
 
 ## 验证状态
 

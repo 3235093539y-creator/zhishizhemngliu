@@ -105,7 +105,7 @@ consensus: tentative
 source_count: 12
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -130,6 +130,14 @@ relations:
   note: 反向：《管理行为》（Administrative Behavior） → 赫伯特·西蒙（Herbert Simon）
   evidence: 西蒙组织管理研究著
   evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/sciences-of-the-artificial.md
+  relation_type: author_of
+  note: 反向：原文以“In his book ... Herbert Simon”明确西蒙为《The Sciences of the Artificial》作者。
+  evidence: In his book The Sciences of the Artificial, Herbert Simon laid out
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L91-L91
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -172,6 +180,7 @@ aliases:
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [2006-li-yanzu-foreign-design-classics-vol1-publication-006](../publications/2006-li-yanzu-foreign-design-classics-vol1-publication-006.md)（author_of：反向：《人工模型》（2006-li-yanzu-foreign-design-classics-vol1-publication-006） → 赫伯特·西蒙（Herbert Simon））
 - [administrative-behavior](../publications/administrative-behavior.md)（author_of：反向：《管理行为》（Administrative Behavior） → 赫伯特·西蒙（Herbert Simon））
+- [sciences-of-the-artificial](../publications/sciences-of-the-artificial.md)（author_of：反向：原文以“In his book ... Herbert Simon”明确西蒙为《The Sciences of the Artificial》作者。）
 
 ## 验证状态
 

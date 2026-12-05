@@ -127,13 +127,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 15
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 9
+version: 10
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -152,6 +152,14 @@ relations:
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L3296-L3300
   relation_source: explicit
   confidence: medium
+  review_status: evidence_backed_relation
+- target: ../works/vila-olimpica.md
+  relation_type: location_of
+  note: 反向：巴塞罗那奥林匹亚村（vila-olimpica，work）→ 巴塞罗那（barcelona，place）。原文在列举作品时以同位语明确给出作品所在地 Barcelona。
+  evidence: 巴塞罗那的奥林匹亚村(Vila Olimpica, Barcelona, 1989, 1991-1992)
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L9733-L9733
+  relation_source: explicit
+  confidence: high
   review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
@@ -217,6 +225,7 @@ aliases:
 
 - 暂无正式关系（见 relation-index.yml）
 - [barcelona-world-s-fair](../events/barcelona-world-s-fair.md)（scene_of：反向：1929 年巴塞罗那世界博览会（Barcelona World's Fair） → 巴塞罗那（Barcelona））
+- [vila-olimpica](../works/vila-olimpica.md)（location_of：反向：巴塞罗那奥林匹亚村（vila-olimpica，work）→ 巴塞罗那（barcelona，place）。原文在列举作品时以同位语明确给出作品所在地 Barcelona。）
 
 ## 验证状态
 

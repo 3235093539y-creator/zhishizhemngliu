@@ -16,13 +16,13 @@ sources:
     chapter_id: ch29-latin-america-cuba-mexico-brazil
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,21 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/sao-paulo.md
+  relation_type: occurred_at
+  note: 现代艺术周（ch29-event-368） → 圣保罗（São Paulo）
+  evidence: '## 平面设计
+
+
+    ## 现代艺术周（Semana de Arte Moderna）的影响
+
+
+    现代艺术是通过1922年在圣保罗举行的现代艺术周引入巴西的，这次活动是为了与纪念巴西脱离葡萄牙获得独立而举办的巴西独立百周年国际展览会（International Exhibition of the Centennial of Brazilian Independence）相呼应。'
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L479-L483
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 ---
@@ -58,6 +72,7 @@ Semana de Arte Moderna，1922；exhibition
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [sao-paulo](../places/sao-paulo.md)（occurred_at：现代艺术周（ch29-event-368） → 圣保罗（São Paulo））
 
 ## 验证状态
 

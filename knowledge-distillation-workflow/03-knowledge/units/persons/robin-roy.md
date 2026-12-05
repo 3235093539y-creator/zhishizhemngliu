@@ -45,7 +45,7 @@ consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 3
+version: 4
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -62,6 +62,14 @@ relations:
   note: 反向：《人造未来》（Man-Made Futures） → 罗宾·罗伊（Robin Roy）
   evidence: 克罗斯、艾略特、罗伊编
   evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/design-methods-manual.md
+  relation_type: author_of
+  note: 反向：原文称该《设计方法手册》由作者与 Robin Roy 合著（Cross and Roy, 1975）。
+  evidence: with Robin Roy (another ex-student of Chris Jones), was a Design Methods Manual (Cross and Roy, 1975)
+  evidence_ref: 02-sources/2010-cross-developing-design-as-a-discipline/2010-cross-developing-design-as-a-discipline.md#L69-L69
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -95,6 +103,7 @@ translation_status: source_established
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [man-made-futures](../publications/man-made-futures.md)（author_of：反向：《人造未来》（Man-Made Futures） → 罗宾·罗伊（Robin Roy））
+- [design-methods-manual](../publications/design-methods-manual.md)（author_of：反向：原文称该《设计方法手册》由作者与 Robin Roy 合著（Cross and Roy, 1975）。）
 
 ## 验证状态
 

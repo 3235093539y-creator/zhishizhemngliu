@@ -16,13 +16,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-12-03'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../publications/making-space.md
+  relation_type: creator_of
+  note: 反向：原文明确该书由 Matrix 女建筑师小组提出/撰写；作者为机构性团体，故用 created_by（work→institution）而非 authored_by。
+  evidence: '在《创造空间:女性与人工环境》(Making Space: Women and Man-Made Environment)一书中,Matrix 女建筑师小组提出'
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L4279-L4279
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Matrix
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [making-space](../publications/making-space.md)（creator_of：反向：原文明确该书由 Matrix 女建筑师小组提出/撰写；作者为机构性团体，故用 created_by（work→institution）而非 authored_by。）
 
 ## 验证状态
 

@@ -23,13 +23,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -38,7 +38,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/bbc.md
+  relation_type: associated_institution
+  note: 尼克·莱文森 → BBC：原文“The BBC was represented by Nick Levinson (Senior Producer)”表明其作为 BBC 资深制片人代表 BBC 参与 A305 课程团队。
+  evidence: The BBC was represented by Nick Levinson (Senior Producer)
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L2058-L2058
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Nick Levinson
@@ -69,6 +77,7 @@ BBC A305 高级制片人
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [bbc](../institutions/bbc.md)（associated_institution：尼克·莱文森 → BBC：原文“The BBC was represented by Nick Levinson (Senior Producer)”表明其作为 BBC 资深制片人代表 BBC 参与 A305 课程团队。）
 
 ## 验证状态
 

@@ -16,13 +16,13 @@ sources:
     chapter_id: ch27-italy-germany-ussr-portugal
     chunk_id: null
 created: '2026-11-17'
-updated: 2026-11-17
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-17
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: partially_verified
 primary_domain: world-design-history
 primary_dimension: E
@@ -46,6 +46,14 @@ relations:
   relation_type: associated_institution
   note: 新国家体制宣传工程的高潮
   evidence: 来源：第27章 意大利、德国、苏联和葡萄牙（2020-margolin-whd2-ch27-italy-germany-ussr-portugal）
+- target: ../places/lisbon.md
+  relation_type: occurred_at
+  note: 1940年葡萄牙世界博览会（Portuguese World Exhibition 1940） → 里斯本（Lisbon）
+  evidence: 在里斯本举办
+  evidence_ref: 02-sources/2020-margolin-whd2-ch27-italy-germany-ussr-portugal/ch27-italy-germany-ussr-portugal.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 verification_level: L1
 ---
@@ -74,6 +82,7 @@ verification_level: L1
 - [法西斯革命展（Mostra della Rivoluzione Fascista 1932）](../events/mostra-della-rivoluzione-fascista-1932.md)（受影响于：以罗马法西斯革命展为灵感来源）
 - [安东尼奥·费罗（António Ferro）](../persons/antonio-ferro.md)（相关人物：费罗团队策划执行）
 - [葡萄牙「新国家」（Estado Novo）](../polities/estado-novo.md)（相关机构：新国家体制宣传工程的高潮）
+- [lisbon](../places/lisbon.md)（occurred_at：1940年葡萄牙世界博览会（Portuguese World Exhibition 1940） → 里斯本（Lisbon））
 
 ## 验证状态
 

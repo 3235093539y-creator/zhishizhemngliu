@@ -50,13 +50,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol1
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 5
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 4
+version: 5
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -67,7 +67,23 @@ topic_memberships:
   role: key_publication
 - topic: topics/design-definition-boundary.md
   role: term_anchor
-relations: []
+relations:
+- target: ../persons/mary-douglas.md
+  relation_type: authored_by
+  note: 原文明确《商品的世界》一书由玛丽·道格拉斯与巴伦·伊舍伍德共同提出论述，取道格拉斯为该著作作者之一。
+  evidence: 在一本名为《商品的世界》(The World of Goods)的书中，人类学家玛丽·道格拉斯(Mary Douglas)和经济学家巴伦·伊舍伍德(Baron Isherwood)提供了一种被称为“消费人类学”的研究思路
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1267-L1267
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/baron-isherwood.md
+  relation_type: authored_by
+  note: 同一句明确伊舍伍德为《商品的世界》的共同作者。
+  evidence: 在一本名为《商品的世界》(The World of Goods)的书中，人类学家玛丽·道格拉斯(Mary Douglas)和经济学家巴伦·伊舍伍德(Baron Isherwood)提供了一种被称为“消费人类学”的研究思路
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol1/2006-li-yanzu-foreign-design-classics-vol1.md#L1267-L1267
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 title_original: The World of Goods
@@ -96,6 +112,8 @@ name_zh: 《物之世界》
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [mary-douglas](../persons/mary-douglas.md)（authored_by：原文明确《商品的世界》一书由玛丽·道格拉斯与巴伦·伊舍伍德共同提出论述，取道格拉斯为该著作作者之一。）
+- [baron-isherwood](../persons/baron-isherwood.md)（authored_by：同一句明确伊舍伍德为《商品的世界》的共同作者。）
 
 ## 验证状态
 

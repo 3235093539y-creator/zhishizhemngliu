@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -35,6 +35,14 @@ relations:
 - target: ../persons/hansen.md
   relation_type: created_by
   note: 7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → F. 汉森（F. Hansen）
+  evidence: 雅科布森为 Fritz Hansen 设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/arne-jacobsen.md
+  relation_type: created_by
+  note: 7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → 安尼·雅科布森（Arne Jacobsen）
   evidence: 雅科布森为 Fritz Hansen 设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
@@ -70,6 +78,7 @@ name_zh: 7 号椅
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [hansen](../persons/hansen.md)（created_by：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → F. 汉森（F. Hansen））
+- [arne-jacobsen](../persons/arne-jacobsen.md)（created_by：7 号椅（2002-wang-shouzhi-history-of-modern-design-work-1659） → 安尼·雅科布森（Arne Jacobsen））
 
 ## 验证状态
 

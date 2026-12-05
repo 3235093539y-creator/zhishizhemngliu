@@ -112,13 +112,13 @@ sources:
     chapter_id: 2006-li-yanzu-foreign-design-classics-vol2
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 13
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 5
+version: 6
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -150,6 +150,14 @@ relations:
   relation_type: associated_work
   note: 设计1937巴黎与1939纽约世博芬兰馆
   evidence: 来源：第26章 斯堪的纳维亚（2020-margolin-whd2-ch26-scandinavia）
+- target: ../works/paimio-tuberculosis-sanatorium.md
+  relation_type: creator_of
+  note: 反向：帕米欧结核病疗养院（paimio-tuberculosis-sanatorium，work）→ 阿尔瓦·阿尔托（alvar-aalto，person）。前句主语为阿尔托，此句称该疗养院为其代表作，设计者指认明确。
+  evidence: 代表作有帕米欧结核病疗养院（Paimio Tuberculosis Sanatorium）
+  evidence_ref: 02-sources/2006-li-yanzu-foreign-design-classics-vol2/2006-li-yanzu-foreign-design-classics-vol2.md#L1818-L1818
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: Alvar Aalto
 language_original: en
@@ -182,6 +190,7 @@ translation_status: source_established
 - [拜米欧41号扶手椅（Paimio Armchair 41）](../works/paimio-armchair-41.md)（所创作：1932年设计拜米欧41号扶手椅）
 - [马塞尔·布劳耶（Marcel Breuer）](../persons/marcel-breuer.md)（受影响于：早期偏爱布劳耶钢管家具，后以曲木替代）
 - [世界博览会（World's fair）](../series/worlds-fair.md)（相关作品：设计1937巴黎与1939纽约世博芬兰馆）
+- [paimio-tuberculosis-sanatorium](../works/paimio-tuberculosis-sanatorium.md)（creator_of：反向：帕米欧结核病疗养院（paimio-tuberculosis-sanatorium，work）→ 阿尔瓦·阿尔托（alvar-aalto，person）。前句主语为阿尔托，此句称该疗养院为其代表作，设计者指认明确。）
 
 ## 验证状态
 

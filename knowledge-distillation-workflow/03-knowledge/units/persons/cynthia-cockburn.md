@@ -16,13 +16,13 @@ sources:
     chapter_id: 2016-weng-zhuzhong-design-culture
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/design-history-institutionalization.md
   role: key_person
-relations: []
+relations:
+- target: ../persons/ruth-schwartz-cowan.md
+  relation_type: influenced_by
+  note: 反向：原文称 Cowan 对家用科技的历史研究对有志于“科技与性别”的后继者饶富启发，并以 Cynthia Cockburn 的微波炉研究为例。
+  evidence: Cowan对家用科技的歷史研究，对于有志于探讨「科技与性别」的后继者饶富启发，如 CynthiaCockburn 和 Susan Ormrod 针对微波炉的研究
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L54-L54
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: A.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 name_original: Cynthia Cockburn
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ruth-schwartz-cowan](../persons/ruth-schwartz-cowan.md)（influenced_by：反向：原文称 Cowan 对家用科技的历史研究对有志于“科技与性别”的后继者饶富启发，并以 Cynthia Cockburn 的微波炉研究为例。）
 
 ## 验证状态
 

@@ -49,13 +49,19 @@ def label_of(uri: str) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--new-yaml", nargs="+", type=Path, required=True)
+    parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
+    parser.add_argument("--all", action="store_true")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=0)
     args = parser.parse_args()
 
     new = set()
-    for path in args.new_yaml:
+    if args.all:
+        rels = yaml.safe_load((BASE / "03-knowledge" / "quality" / "relation-index.yml").read_text(encoding="utf-8")) or []
+        linked = {Path(r.get("source", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        linked |= {Path(r.get("target", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        new = None
+    for path in ([] if args.all else args.new_yaml):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for ku in data.get("kus") or []:
             new.add(ku.get("slug"))
@@ -74,10 +80,14 @@ def main() -> int:
                     if key:
                         index.setdefault((fm.get("type"), key), path.stem)
 
+    if args.all:
+        linked = {Path(r.get("source", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        linked |= {Path(r.get("target", "")).stem for r in rels if r.get("relation_type") != "member_of"}
+        new = {slug for slug in units if slug not in linked}
     rows = []
     targets = [
-        slug for slug in sorted(new)
-        if slug in units and units[slug]["type"] in {"person", "institution"} and units[slug]["en"]
+        slug for slug in sorted(new or [])
+        if slug in units and units[slug]["type"] in {"person", "institution"} and units[slug]["en"] and units[slug]["en"].strip().lower() != slug.lower()
     ]
     if args.limit:
         targets = targets[: args.limit]
@@ -90,9 +100,13 @@ def main() -> int:
         except Exception:
             continue
         hit = None
-        last = norm(unit["en"].split()[-1])
+        def key(label):
+            parts = [x.strip() for x in str(label).split(",")]
+            text = (parts[1] + " " + parts[0]) if len(parts) >= 2 else str(label)
+            text = re.sub(r"\d{4}.*$", "", text).strip()
+            return norm(text)
         for item in hits:
-            if last and last in norm(item.get("suggestLabel", "")):
+            if key(item.get("suggestLabel", "")) in {norm(unit["en"]), norm(re.split(r"（|\(", unit["en"])[0])}:
                 hit = item
                 break
         if not hit:

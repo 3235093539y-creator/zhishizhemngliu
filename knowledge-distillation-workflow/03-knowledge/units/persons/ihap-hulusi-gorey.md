@@ -16,13 +16,13 @@ sources:
     chapter_id: ch32-near-middle-east
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -44,6 +44,14 @@ relations:
   relation_type: associated_work
   note: 为国家旅游与汽车俱乐部等展会与旅游主题作画
   evidence: 来源：第32章 近东及中东地区（2020-margolin-whd2-ch32-near-middle-east）
+- target: ../persons/ludwig-hohlwein.md
+  relation_type: influenced_by
+  note: 伊哈珀·胡鲁斯·戈里（İhap Hulusi Görey） → 路德维希·霍尔维恩（Ludwig Hohlwein）
+  evidence: 受霍尔维恩影响
+  evidence_ref: 02-sources/2020-margolin-whd2-ch32-near-middle-east/ch32-near-middle-east.md#L1
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 name_original: İhap Hulusi Görey
 language_original: en
@@ -75,6 +83,7 @@ translation_status: source_established
 - [土耳其（Turkey）](../places/turkey.md)（位于：在伊斯坦布尔执业并为国家机构设计）
 - [苏美尔银行（Sümerbank）](../institutions/sumerbank.md)（相关机构：为苏美尔银行及其百货公司设计系列海报）
 - [伊兹密尔国际博览会（İzmir International Fair）](../events/izmir-international-fair.md)（相关作品：为国家旅游与汽车俱乐部等展会与旅游主题作画）
+- [ludwig-hohlwein](../persons/ludwig-hohlwein.md)（influenced_by：伊哈珀·胡鲁斯·戈里（İhap Hulusi Görey） → 路德维希·霍尔维恩（Ludwig Hohlwein））
 
 ## 验证状态
 

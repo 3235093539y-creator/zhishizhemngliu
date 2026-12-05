@@ -16,13 +16,13 @@ sources:
     chapter_id: 2020-dohmen-art-history-design-dialogue
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: evidence_event
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: evidence_event
-relations: []
+relations:
+- target: ../places/leicester.md
+  relation_type: occurred_at
+  note: Suits and Saris 展 → 莱斯特：原文“the exhibition Suits and Saris staged at New Walk Museum & Art Gallery in Leicester”明确举办地。
+  evidence: the exhibition Suits and Saris staged at New Walk Museum & Art Gallery in Leicester
+  evidence_ref: 02-sources/2020-dohmen-art-history-design-dialogue/2020-dohmen-art-history-design-dialogue.md#L170-L170
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ---
@@ -58,6 +66,7 @@ uncertainty_note: 候选来自分类报告，desc 未逐条回核原文
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [leicester](../places/leicester.md)（occurred_at：Suits and Saris 展 → 莱斯特：原文“the exhibition Suits and Saris staged at New Walk Museum & Art Gallery in Leicester”明确举办地。）
 
 ## 验证状态
 

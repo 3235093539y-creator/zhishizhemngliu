@@ -32,7 +32,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: E
@@ -41,7 +41,21 @@ role_in_theme: geographical_context
 topic_memberships:
 - topic: topics/design-under-political-economy.md
   role: geographical_context
-relations: []
+relations:
+- target: ../events/ch29-event-368.md
+  relation_type: scene_of
+  note: 反向：现代艺术周（ch29-event-368） → 圣保罗（São Paulo）
+  evidence: '## 平面设计
+
+
+    ## 现代艺术周（Semana de Arte Moderna）的影响
+
+
+    现代艺术是通过1922年在圣保罗举行的现代艺术周引入巴西的，这次活动是为了与纪念巴西脱离葡萄牙获得独立而举办的巴西独立百周年国际展览会（International Exhibition of the Centennial of Brazilian Independence）相呼应。'
+  evidence_ref: 02-sources/2020-margolin-whd2-ch29-latin-america-cuba-mexico-brazil/ch29-latin-america-cuba-mexico-brazil.md#L479-L483
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: E.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
 modern_name: São Paulo
@@ -79,6 +93,7 @@ aliases:
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [ch29-event-368](../events/ch29-event-368.md)（scene_of：反向：现代艺术周（ch29-event-368） → 圣保罗（São Paulo））
 
 ## 验证状态
 

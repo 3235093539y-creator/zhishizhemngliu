@@ -111,6 +111,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out-dir", type=Path, default=OUT_DIR)
     parser.add_argument("--new-yaml", nargs="*", type=Path, default=[])
+    parser.add_argument("--all", action="store_true", help="scan all units, not only new ledgers")
     args = parser.parse_args()
 
     units = {}
@@ -126,7 +127,9 @@ def main() -> int:
         }
 
     new_slugs = set()
-    if args.new_yaml:
+    if args.all:
+        new_slugs = set(units)
+    elif args.new_yaml:
         for path in args.new_yaml:
             data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             for ku in data.get("kus") or []:

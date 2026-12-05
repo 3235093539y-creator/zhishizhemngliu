@@ -2,7 +2,7 @@
 title: 《设计文化》（The Culture of Design）
 name_en: The Culture of Design
 type: publication
-sub_type: "monograph"
+sub_type: monograph
 tags:
 - 设计文化
 sources:
@@ -14,13 +14,13 @@ sources:
     chapter_id: general-introduction
     chunk_id: null
 created: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-10'
 review_due: '2027-11-10'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -38,6 +38,14 @@ relations:
   relation_type: cited_by
   note: 总论引证其设计文化观点
   evidence: 来源：总论（2020-margolin-whd1-frontmatter）
+- target: ../persons/guy-julier.md
+  relation_type: authored_by
+  note: 原文以“Guy Julier 教授撰写的 The culture of design”明确作者。
+  evidence: Guy Julier 教授撰写的 The culture of design
+  evidence_ref: 02-sources/2016-weng-zhuzhong-design-culture/2016-weng-zhuzhong-design-culture.md#L17-L17
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: The Culture of Design
 language_original: en
@@ -65,6 +73,7 @@ name_zh: 《设计文化》
 
 - [盖·尤利耶尔（Guy Julier）](../persons/guy-julier.md)（作者为：作者）
 - [《世界设计史》（World History of Design）](../publications/world-history-of-design.md)（被引证：总论引证其设计文化观点）
+- [guy-julier](../persons/guy-julier.md)（authored_by：原文以“Guy Julier 教授撰写的 The culture of design”明确作者。）
 
 ## 验证状态
 

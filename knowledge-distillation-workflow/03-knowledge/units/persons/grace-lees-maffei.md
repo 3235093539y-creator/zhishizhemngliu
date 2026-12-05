@@ -217,7 +217,7 @@ consensus: tentative
 source_count: 27
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 6
+version: 8
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -242,6 +242,30 @@ relations:
   note: 反向：《标志性设计：50 件物的 50 个故事》（Iconic Designs） → 格雷斯·李斯-马费伊（Grace Lees-Maffei）
   evidence: 李斯-马费伊编
   evidence_ref: 02-sources/2016-palmer-dodson-aesthetics/2016-palmer-dodson-aesthetics.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../publications/designing-worlds.md
+  relation_type: author_of
+  note: 反向：原文书目条明确《Designing Worlds》由 Fallan 与格雷斯·李斯-马费伊共同编辑；按编者署名记 authored_by，tier2。
+  evidence: 'Fallan, Kjetil and Grace Lees-Maffei, eds. 2016. Designing Worlds: National Design Histories in an Age of Globalization'
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L143-L143
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
+- target: ../publications/why-design-history.md
+  relation_type: author_of
+  note: 反向：原文书目条以二人署名列出《Why Design History?》，格雷斯·李斯-马费伊为作者之一；publication→person。
+  evidence: Huppatz, Daniel J. and Grace Lees-Maffei. 2013. “Why Design History? A Multi-National Perspective on the State and Purpose of the Field.”
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L161-L161
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/university-of-hertfordshire.md
+  relation_type: associated_institution
+  note: 原文署名行直接以逗号标注李斯-马费伊所属赫特福德大学。
+  evidence: Grace Lees-Maffei, University of Hertfordshire
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L7-L7
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -275,6 +299,9 @@ translation_status: source_established
 
 - [design-history-reader](../publications/design-history-reader.md)（author_of：反向：《The Design History Reader》 → 格雷斯·李斯-马费伊（Grace Lees-Maffei））
 - [iconic-designs](../publications/iconic-designs.md)（author_of：反向：《标志性设计：50 件物的 50 个故事》（Iconic Designs） → 格雷斯·李斯-马费伊（Grace Lees-Maffei））
+- [designing-worlds](../publications/designing-worlds.md)（author_of：反向：原文书目条明确《Designing Worlds》由 Fallan 与格雷斯·李斯-马费伊共同编辑；按编者署名记 authored_by，tier2。）
+- [why-design-history](../publications/why-design-history.md)（author_of：反向：原文书目条以二人署名列出《Why Design History?》，格雷斯·李斯-马费伊为作者之一；publication→person。）
+- [university-of-hertfordshire](../institutions/university-of-hertfordshire.md)（associated_institution：原文署名行直接以逗号标注李斯-马费伊所属赫特福德大学。）
 
 ## 验证状态
 

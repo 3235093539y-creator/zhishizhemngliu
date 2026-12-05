@@ -22,7 +22,7 @@ consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -35,6 +35,14 @@ relations:
 - target: ../persons/gerrit-rietveld.md
   relation_type: created_by
   note: 曲折椅（Zig-Zag Chair） → 杰克·里特（Jack Little）
+  evidence: 里特维特设计
+  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/rietveld.md
+  relation_type: created_by
+  note: 曲折椅（Zig-Zag Chair） → 里特维特（Rietveld）
   evidence: 里特维特设计
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L1
   relation_source: explicit
@@ -70,6 +78,7 @@ name_zh: 曲折椅
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
 - [gerrit-rietveld](../persons/gerrit-rietveld.md)（created_by：曲折椅（Zig-Zag Chair） → 杰克·里特（Jack Little））
+- [rietveld](../persons/rietveld.md)（created_by：曲折椅（Zig-Zag Chair） → 里特维特（Rietveld））
 
 ## 验证状态
 

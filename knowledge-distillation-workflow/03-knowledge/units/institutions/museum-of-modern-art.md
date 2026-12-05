@@ -136,15 +136,23 @@ sources:
     chapter_id: 1938-bayer-gropius-bauhaus-moma
     chunk_id: null
 created: '2026-11-11'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 14
 last_verified: '2026-11-11'
 review_due: '2027-11-11'
-version: 9
+version: 12
 evidence_status: source_backed
-relations: []
+relations:
+- target: ../publications/pioneers-of-modern-design.md
+  relation_type: publisher_of
+  note: 反向：书目条以“MO M A”（Museum of Modern Art）为出版者，出版—机构关系明确；缩写按原样保留。
+  evidence: Pioneers of Modern Design—From W. Morris to W. Gropius, MO M A, New York.
+  evidence_ref: 02-sources/2006-feng-yonghua-design-style-factors/2006-feng-yonghua-design-style-factors.md#L354-L354
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: MoMA
 language_original: en
@@ -181,7 +189,7 @@ museum；institution；跨章复用，_glossary 已登记
 - scope_note: 主挂载 D.1（印刷与展览文化中的设计改良）。 跨切面关系以 relations 为准。
 ## 相关知识元
 
-- 待补（目标 KU 与 relation 确认后再补）
+- [pioneers-of-modern-design](../publications/pioneers-of-modern-design.md)（publisher_of：反向：书目条以“MO M A”（Museum of Modern Art）为出版者，出版—机构关系明确；缩写按原样保留。）
 
 ## 验证状态
 

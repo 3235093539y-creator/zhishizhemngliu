@@ -29,7 +29,7 @@ consensus: tentative
 source_count: 2
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: D
@@ -46,6 +46,14 @@ relations:
   evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L1
   relation_source: explicit
   confidence: high
+  review_status: evidence_backed_relation
+- target: ../persons/grace-lees-maffei.md
+  relation_type: authored_by
+  note: 原文书目条明确《Designing Worlds》由 Fallan 与格雷斯·李斯-马费伊共同编辑；按编者署名记 authored_by，tier2。
+  evidence: 'Fallan, Kjetil and Grace Lees-Maffei, eds. 2016. Designing Worlds: National Design Histories in an Age of Globalization'
+  evidence_ref: 02-sources/2016-lees-maffei-design-history-state-of-the-art/2016-lees-maffei-design-history-state-of-the-art.md#L143-L143
+  relation_source: explicit
+  confidence: medium
   review_status: evidence_backed_relation
 hierarchy_scope_note: D.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告正文表；desc 取报告身份/说明，未逐句回核原文
@@ -76,6 +84,7 @@ name_zh: 《设计世界：全球化时代的国别设计史》
 ## 相关知识元
 
 - [kjetil-fallan](../persons/kjetil-fallan.md)（authored_by：《设计世界：全球化时代的国别设计史》（Designing Worlds） → 谢蒂尔·法伦（Kjetil Fallan））
+- [grace-lees-maffei](../persons/grace-lees-maffei.md)（authored_by：原文书目条明确《Designing Worlds》由 Fallan 与格雷斯·李斯-马费伊共同编辑；按编者署名记 authored_by，tier2。）
 
 ## 验证状态
 

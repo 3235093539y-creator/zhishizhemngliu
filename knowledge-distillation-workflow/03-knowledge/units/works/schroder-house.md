@@ -31,13 +31,13 @@ sources:
     chapter_id: 2002-wang-shouzhi-history-of-modern-design
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-26'
+updated: '2026-12-05'
 confidence: medium
 consensus: tentative
 source_count: 3
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -52,14 +52,6 @@ relations:
   note: 什罗德住宅（Schroder House） → 乌特列芝（Utrecht）
   evidence: 里特维特设计的、位于乌特列芝(Utrecht)的什罗特房子，因为被什罗特本人和他的家人反复装修内部，变得面目全非，1985年什罗德夫人去世，这栋房子被完全按照原来的设计进行改造，工程从1985年一直延续到1987年，结果是恢复了里特维特设计的原来面貌。
   evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L3852-L3856
-  relation_source: explicit
-  confidence: medium
-  review_status: evidence_backed_relation
-- target: ../places/utrecht.md
-  relation_type: located_at
-  note: 什罗德住宅（Schroder House） → 乌特列支（Utrecht）
-  evidence: 里特维特受美国建筑师弗兰克·赖特的影响，在1925年设计了位于乌特列支的什罗德住宅(the Schroeder Housein Utrecht)，此建筑的风格完全是“风格派”的立体性体现。
-  evidence_ref: 02-sources/2002-wang-shouzhi-history-of-modern-design/2002-wang-shouzhi-history-of-modern-design.md#L8347-L8351
   relation_source: explicit
   confidence: medium
   review_status: evidence_backed_relation

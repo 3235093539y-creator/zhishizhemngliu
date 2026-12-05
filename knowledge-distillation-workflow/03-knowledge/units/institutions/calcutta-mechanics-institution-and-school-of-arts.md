@@ -16,13 +16,13 @@ sources:
     chapter_id: ch16-asia-africa-preindustrial
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_institution
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_institution
-relations: []
+relations:
+- target: ../persons/frederick-corbyn.md
+  relation_type: created_by
+  note: 原文直述柯本成立该研究所与艺术学校。
+  evidence: 1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）。
+  evidence_ref: 02-sources/2020-margolin-whd1-ch16-asia-africa-preindustrial/ch16-asia-africa-preindustrial.md#L61-L61
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Calcutta Mechanics' Institution and School of Arts
@@ -62,6 +70,7 @@ design_school；institution；1839 柯本创办
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [frederick-corbyn](../persons/frederick-corbyn.md)（created_by：原文直述柯本成立该研究所与艺术学校。）
 
 ## 验证状态
 

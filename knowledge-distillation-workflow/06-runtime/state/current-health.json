@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T20:48:02",
+  "timestamp": "2026-12-06T02:14:36",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -9452,8 +9452,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 2291,
-    "explicit_relations_with_evidence": 2291
+    "explicit_relations": 2687,
+    "explicit_relations_with_evidence": 2687
   },
   "source_hash": {
     "total_sources": 0,
@@ -9994,13 +9994,8 @@
     ]
   },
   "rule_drift": {
-    "findings": 1,
-    "details": [
-      {
-        "issue": "script_not_in_settings",
-        "script": "05-scripts/audit_near_duplicates.py"
-      }
-    ]
+    "findings": 0,
+    "details": []
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
@@ -10066,9 +10061,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 30937,
-    "explicit_relation_count": 2291,
-    "inferred_relation_count": 28646,
+    "relation_index_total": 31284,
+    "explicit_relation_count": 2687,
+    "inferred_relation_count": 28597,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,

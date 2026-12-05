@@ -392,6 +392,17 @@ for rel in relations:
 
 relations.extend(bidir_add)
 
+# ── Deduplicate identical (source, target, relation_type) triples ──
+_seen_triples = set()
+_deduped = []
+for _rel in relations:
+    _key = (_rel.get("source"), _rel.get("target"), _rel.get("relation_type"))
+    if _key in _seen_triples:
+        continue
+    _seen_triples.add(_key)
+    _deduped.append(_rel)
+relations = _deduped
+
 # ── Output ──
 total = len(relations)
 sources = defaultdict(int)

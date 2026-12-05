@@ -16,13 +16,13 @@ sources:
     chapter_id: ch28-america
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: C
@@ -31,7 +31,15 @@ role_in_theme: key_person
 topic_memberships:
 - topic: topics/industrial-production-and-craft.md
   role: key_person
-relations: []
+relations:
+- target: ../institutions/lanston-monotype.md
+  relation_type: associated_institution
+  note: 原文以“1902年加入这家公司”及“接任……担任兰斯顿的美术总监”说明赫斯在兰斯顿的任职；句法略绕，列 tier2。
+  evidence: 高迪接任1902年加入这家公司的索尔·赫斯（Sol Hess, 1886—1953）担任兰斯顿的美术总监。
+  evidence_ref: 02-sources/2020-margolin-whd2-ch28-america/ch28-america.md#L935-L935
+  relation_source: explicit
+  confidence: medium
+  review_status: evidence_backed_relation
 hierarchy_scope_note: C.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 uncertainty_note: 候选来自分类报告主表，desc 未逐句回核原文
 name_original: Sol Hess
@@ -62,6 +70,7 @@ translation_status: source_established
 ## 相关知识元
 
 - 本条目的关系经由其他知识元的反向关系建立（见 relation-index.yml）
+- [lanston-monotype](../institutions/lanston-monotype.md)（associated_institution：原文以“1902年加入这家公司”及“接任……担任兰斯顿的美术总监”说明赫斯在兰斯顿的任职；句法略绕，列 tier2。）
 
 ## 验证状态
 

@@ -43,7 +43,7 @@ consensus: tentative
 source_count: 4
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 2
+version: 3
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: A
@@ -58,6 +58,14 @@ relations:
   note: 反向：扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez）
   evidence: Meroz 与 Gimeno Martínez 提出
   evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L1
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
+- target: ../institutions/vrije-universiteit-amsterdam.md
+  relation_type: associated_institution
+  note: 原文以括号直接标注希梅诺·马丁内斯任职阿姆斯特丹自由大学。
+  evidence: Dr Javier Gimeno Martínez (Vrije Universiteit Amsterdam)
+  evidence_ref: 02-sources/2017-lees-maffei-design-history-at-40/2017-lees-maffei-design-history-at-40.md#L35-L35
   relation_source: explicit
   confidence: high
   review_status: evidence_backed_relation
@@ -91,6 +99,7 @@ translation_status: source_established
 ## 相关知识元
 
 - [expanded-domain](../terms/expanded-domain.md)（introducer_of：反向：扩展领域（expanded domain） → 哈维尔·希梅诺·马丁内斯（Javier Gimeno Martínez））
+- [vrije-universiteit-amsterdam](../institutions/vrije-universiteit-amsterdam.md)（associated_institution：原文以括号直接标注希梅诺·马丁内斯任职阿姆斯特丹自由大学。）
 
 ## 验证状态
 

@@ -15,13 +15,13 @@ sources:
     chapter_id: ch09-exhibition-era-britain
     chunk_id: null
 created: '2026-11-17'
-updated: '2026-11-17'
+updated: '2026-11-26'
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: '2026-11-17'
 review_due: '2027-11-17'
-version: 1
+version: 2
 evidence_status: source_backed
 primary_domain: world-design-history
 primary_dimension: B
@@ -43,6 +43,14 @@ relations:
   relation_type: associated_work
   note: 其博物馆主张可能促成南肯辛顿产品博物馆的建立
   evidence: 来源：第9章 博览会时代：英国（2020-margolin-whd1-ch09-exhibition-era-britain）
+- target: ../persons/gottfried-semper.md
+  relation_type: authored_by
+  note: 原文直述森佩尔于1852年出版该书，作者关系明确。
+  evidence: 1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）
+  evidence_ref: 02-sources/2020-margolin-whd1-ch09-exhibition-era-britain/ch09-exhibition-era-britain.md#L91-L91
+  relation_source: explicit
+  confidence: high
+  review_status: evidence_backed_relation
 hierarchy_scope_note: B.1 提供主导航；KU 可在其他 Topic 中承担不同角色。
 title_original: Wissenschaft, Industrie und Kunst
 language_original: en
@@ -73,6 +81,7 @@ name_zh: 《科学、工业与艺术》
 - [戈特弗里德·森佩尔（Gottfried Semper）](../persons/gottfried-semper.md)（作者为：森佩尔1852年出版）
 - [1851年水晶宫展览（Crystal Palace Exhibition 1851）](../events/1851-crystal-palace-exhibition.md)（论及：书中批评水晶宫世博会的风格混杂）
 - [肯辛顿博物馆（Kensington Museum）](../institutions/kensington-museum.md)（相关作品：其博物馆主张可能促成南肯辛顿产品博物馆的建立）
+- [gottfried-semper](../persons/gottfried-semper.md)（authored_by：原文直述森佩尔于1852年出版该书，作者关系明确。）
 
 ## 验证状态
 
