@@ -1,3 +1,9 @@
+# 世界设计史 · 三维力导向知识图谱
+
+> **[打开交互式知识图谱](knowledge-distillation-workflow/06-ui-preview/world-design-history-3d-graph.html)**
+
+---
+
 # 工作流系统完整复刻
 
 已将当前项目的完整工作流导出为 **knowledge-distillation-workflow.zip**。先将压缩包解压到原仓库之外的独立目录，再阅读包内 `REUSE.md`。
